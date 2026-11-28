@@ -1,0 +1,101 @@
+{
+ "data": "2026-11-29",
+ "blocos": [
+  {
+   "quem": "maressa",
+   "texto": "Bom dia. Hoje é domingo, 29 de novembro. Este é o Nevasca em 10 minutos, o podcast do jornal A Nevasca. Eu sou Maressa Neves."
+  },
+  {
+   "quem": "junior",
+   "texto": "E eu sou Junior Neves. No fim do programa, tem também a decisão da Suprema Corte do Canadá sobre símbolos religiosos no serviço público."
+  },
+  {
+   "quem": "maressa",
+   "texto": "A Polícia Federal reescreveu os relatórios sobre ministros do Supremo no caso do Banco Master, e os nomes dos policiais sumiram."
+  },
+  {
+   "quem": "junior",
+   "texto": "O governo anunciou para março uma bolsa de setecentos reais por mês para estudantes de baixa renda das universidades federais."
+  },
+  {
+   "quem": "maressa",
+   "texto": "E a Espanha vai às urnas hoje, com a direita na frente das pesquisas."
+  },
+  {
+   "quem": "maressa",
+   "texto": "Para entender. A Polícia Federal analisou o celular do banqueiro Daniel Vorcaro, dono do Banco Master. O presidente do Supremo, Edson Fachin, pediu à PF relatórios sobre o que esse material dizia de ministros da Corte. Neves, o que aconteceu com esses relatórios?"
+  },
+  {
+   "quem": "junior",
+   "texto": "A primeira versão ficou pronta em 3 de novembro, assinada por oito policiais, com nome e sobrenome. O diretor-geral da PF, Andrei Rodrigues, rejeitou o texto e mandou refazer. A segunda versão chegou ao Supremo no dia 18, com uma diferença visível: no lugar dos nomes, só números de matrícula. Quem revelou isso foi o jornal O Globo, e a notícia foi repercutida pela Gazeta do Povo, pelo Antagonista e por outros veículos neste sábado."
+  },
+  {
+   "quem": "maressa",
+   "texto": "E mudou só a assinatura?"
+  },
+  {
+   "quem": "junior",
+   "texto": "Não. Segundo O Globo, a nova versão sobre o ministro Alexandre de Moraes deixou de fora quarenta e sete mensagens que o Vorcaro mandou para ele e um contrato de cento e trinta e um milhões de reais entre o banco e o escritório de advocacia da mulher do ministro. A versão sobre o ministro Dias Toffoli não inclui negócios do banqueiro com parentes dele ligados a um resort. E os textos sobre Moraes e André Mendonça foram escritos por um único agente, que entrou na PF em 2022 e não trabalhava no caso."
+  },
+  {
+   "quem": "maressa",
+   "texto": "E o que a Polícia Federal diz?"
+  },
+  {
+   "quem": "junior",
+   "texto": "A PF nega que tenha escondido alguma coisa. A explicação é que o Fachin pediu um relatório descritivo, e colocar as mensagens e os contratos seria investigar ministros sem autorização do Supremo. A direção também diz que esse material não apareceu nas palavras-chave que o tribunal mandou usar. Os dois delegados que coordenavam a investigação perderam os cargos de chefia. E, até a noite de sábado, Moraes e Toffoli não tinham se manifestado, segundo os veículos."
+  },
+  {
+   "quem": "maressa",
+   "texto": "E agora, o que acontece?"
+  },
+  {
+   "quem": "junior",
+   "texto": "Os relatórios foram enviados ao procurador-geral da República, Paulo Gonet. É ele quem pode pedir mais informações ou propor alguma investigação. As reportagens não registram inquérito aberto contra nenhum ministro. O relatório sobre o Mendonça, que diz não ter encontrado conversa dele com o Vorcaro, foi tornado público a pedido do próprio ministro."
+  },
+  {
+   "quem": "maressa",
+   "texto": "Agora, o bolso, com a bolsa nova para universitários. Neves, como vai funcionar o Pé-de-Meia Universitário?"
+  },
+  {
+   "quem": "junior",
+   "texto": "O ministro da Educação, Leonardo Barchini, anunciou neste sábado, numa transmissão com o Lula, que o programa deve começar em março. O aluno de universidade federal inscrito no CadÚnico, o cadastro das famílias de baixa renda, recebe setecentos reais por mês, durante os dez meses de aula. E tem mais duzentos e cinquenta por mês guardados numa poupança. Num curso de quatro anos, essa poupança chega a dez mil reais."
+  },
+  {
+   "quem": "maressa",
+   "texto": "E qualquer um que está no cadastro recebe?"
+  },
+  {
+   "quem": "junior",
+   "texto": "Não automaticamente. O MEC ainda vai definir os critérios de seleção, e quem já tem outra bolsa fica de fora. A poupança só sai se o aluno terminar o curso. O ministro disse: só vai receber a poupança se você concluir o seu curso. Segundo a Gazeta do Povo, o programa vai custar quatro bilhões e seiscentos milhões de reais. O governo ainda não disse quantos estudantes vão ser atendidos nem de onde sai o dinheiro."
+  },
+  {
+   "quem": "maressa",
+   "texto": "E agora, o comentário do Doido sobre a fé no serviço público do Canadá. Isto é opinião."
+  },
+  {
+   "quem": "junior",
+   "tipo": "comentario",
+   "tema": "Canadá: professor, juiz e policial proibidos de usar crucifixo, véu ou turbante",
+   "pontos": [
+    "O fato: a Suprema Corte do Canadá manteve a lei de Quebec que proíbe professores, juízes, policiais e promotores de usar símbolos religiosos no trabalho.",
+    "Um dado: o presidente da Corte reconheceu que a maioria dos atingidos são mulheres muçulmanas; bispos católicos e a Organização Mundial Sikh criticaram.",
+    "Argumento: Estado laico não impõe religião, mas também não obriga o cidadão a esconder a fé para servir ao público.",
+    "O outro lado: Quebec diz que quem exerce autoridade em nome do Estado deve parecer neutro, e a lei foi aprovada pelo parlamento eleito.",
+    "Pergunta: se alguém propuser isso no Brasil, quem defende o professor que usa uma cruz no pescoço?"
+   ]
+  },
+  {
+   "quem": "maressa",
+   "texto": "Rapidinhas. Uma pesquisa Brazil Pulse mostra que três em cada quatro brasileiros confiam nas Forças Armadas, enquanto o Supremo tem a confiança de metade. Um artigo da lei do exame de Medicina pode livrar de punição noventa e nove cursos mal avaliados. Lula pediu desculpas à família de Fernando Henrique Cardoso, depois de chamá-lo de morto-vivo. Em Taiwan, a oposição manteve a prefeitura da capital nas eleições locais de sábado. E na Espanha, que vota hoje, o primeiro-ministro Pedro Sánchez tenta evitar a derrota numa eleição que ele mesmo antecipou depois de perder votações sobre moradia."
+  },
+  {
+   "quem": "junior",
+   "texto": "Este foi o Nevasca em 10 minutos. As matérias completas, com todas as fontes, estão em anevasca.com.br."
+  },
+  {
+   "quem": "maressa",
+   "texto": "Até amanhã."
+  }
+ ]
+}

@@ -1,762 +1,599 @@
 {
- "data": "2026-11-28",
- "dataExtenso": "Sábado, 28 de novembro de 2026",
- "numero": 11,
- "atualizadoEm": "27/11/2026, 22h (Brasília)",
+ "data": "2026-11-29",
+ "dataExtenso": "Domingo, 29 de novembro de 2026",
+ "numero": 12,
+ "atualizadoEm": "28/11/2026, 21h (Brasília)",
  "indicadores": [
   {
    "rotulo": "Dólar",
    "valor": "R$ 5,51",
-   "nota": "Fechamento de 27/11, queda de 4%; Suno e Metrópoles"
+   "nota": "Fechamento de sexta, 27/11; Suno e Metrópoles"
   },
   {
    "rotulo": "Ibovespa",
    "valor": "176.573 pts",
-   "nota": "Fechamento de 27/11, queda de 0,13%; alta de 6,13% na semana, segundo a Suno"
+   "nota": "Fechamento de sexta, 27/11; Suno"
   },
   {
-   "rotulo": "Superávit de outubro",
-   "valor": "R$ 52,3 bi",
-   "nota": "Governo Central, Tesouro Nacional; Correio Braziliense"
+   "rotulo": "Confiança nas Forças Armadas",
+   "valor": "74%",
+   "nota": "Pesquisa Brazil Pulse, 25 e 26/11; TV Sim Brasil"
   },
   {
-   "rotulo": "Déficit no ano",
-   "valor": "R$ 37,9 bi",
-   "nota": "Governo Central, janeiro a outubro; Tesouro Nacional"
+   "rotulo": "Confiança no STF",
+   "valor": "50%",
+   "nota": "Pesquisa Brazil Pulse, 25 e 26/11; TV Sim Brasil"
   }
  ],
  "manchete": {
-  "secao": "STF",
-  "titulo": "Dino congela R$ 79 milhões em emendas de Flávio Bolsonaro, que está nos EUA desde outubro",
-  "linhaFina": "O ministro vê possível quebra de decoro, dá cinco dias ao Senado para explicar como o senador exerce o mandato fora do país e manda rastrear de onde partiram as 14 indicações.",
-  "resumo": "O ministro Flávio Dino, do STF, suspendeu 14 emendas do senador Flávio Bolsonaro ao Orçamento de 2027, que somam 79 milhões e 300 mil reais. O senador está nos Estados Unidos desde o fim de outubro. Dino quer saber, em cinco dias, quem enviou as indicações e de onde.",
+  "secao": "PF",
+  "titulo": "PF refaz relatórios sobre ministros do STF sem o nome dos agentes e sem mensagens de Vorcaro a Moraes, diz O Globo",
+  "linhaFina": "As versões entregues a Fachin trazem só números de matrícula. A apuração é de O Globo, repercutida por outros veículos. A direção da PF nega omissão e diz que seguiu os limites fixados pelo Supremo; dois delegados que coordenavam a investigação perderam a chefia.",
+  "resumo": "A Polícia Federal refez os relatórios sobre ministros do Supremo no caso do Banco Master. Segundo O Globo, as novas versões não trazem o nome dos policiais e deixaram de fora as 47 mensagens de Daniel Vorcaro a Alexandre de Moraes. A direção da PF nega ter omitido informação e diz que cumpriu o que o STF pediu.",
   "texto": [
-   "O ministro Flávio Dino, do Supremo Tribunal Federal, suspendeu nesta sexta-feira (27) as 14 emendas individuais do senador Flávio Bolsonaro (PL-RJ) ao Orçamento de 2027. Juntas, somam R$ 79,3 milhões. O senador está nos Estados Unidos desde o fim de outubro, e Dino agora quer saber quem enviou as indicações e de onde.",
-   "As emendas foram apresentadas no prazo aberto pelo Congresso, de 6 a 23 de novembro. Segundo a decisão, relatada por Metrópoles, ICL Notícias e O Antagonista, o senador passou todo esse período fora do país. Para o ministro, a saída pode configurar quebra de decoro parlamentar. \"O senador evadiu-se e encontra-se fora do país\", escreveu Dino, para quem o objetivo foi escapar de uma ordem do próprio STF.",
-   "A ordem que Flávio teria evitado é do ministro Alexandre de Moraes, que determinou a entrega dos passaportes e proibiu o senador de deixar o país, numa investigação da Polícia Federal que tem como alvos Flávio e Willer Tomaz. Segundo o Diário do Grande ABC, o senador saiu do Brasil dois dias depois de perder a eleição presidencial para Lula, passando por Foz do Iguaçu e pela Argentina antes de voar para Miami. O jornal relata que a medida cautelar foi pedida sete minutos depois do resultado do segundo turno e concedida por Moraes no dia seguinte. O Diário do Grande ABC fala em saída no dia 27 de outubro; os demais veículos citam 28 de outubro.",
-   "A decisão suspende de imediato a tramitação das 14 emendas e qualquer ato para executá-las. Segundo o ND Mais, Dino também declarou nulas eventuais indicações de beneficiários, ordens de prioridade e pedidos de remanejamento feitos pelo senador ou em nome dele. O Senado tem cinco dias para dizer em que condições Flávio exerce o mandato, se a Casa autorizou a viagem e se ele está em missão oficial.",
-   "O ministro pediu ainda os recibos das emendas e os registros do sistema Lexor, usado para enviá-las, com usuários, datas, horários, endereços de IP e geolocalização de cada acesso entre 6 e 23 de novembro. Flávio também tem cinco dias para se manifestar. Como está em local considerado incerto, será intimado por edital. A Procuradoria-Geral da República foi comunicada.",
-   "Dino apoiou-se no artigo 57 da Constituição, segundo o qual o Congresso se reúne na Capital Federal, e numa decisão de dezembro de 2025 sobre os deputados Eduardo Bolsonaro e Alexandre Ramagem, que também moram nos Estados Unidos. Aquela decisão foi referendada por unanimidade no plenário. Segundo o ICL, o ministro escreveu que não há mandato legítimo \"com sede permanente em Washington, Miami, Paris ou Roma\" e considerou o caso de Flávio potencialmente mais grave.",
-   "A ação partiu de um pedido do deputado Alencar Santana (PT-SP), apresentado na quinta-feira (26), que pedia o bloqueio total e a nulidade das emendas. Segundo o Metrópoles, Dino atendeu o pedido em parte. A indicação das verbas tinha sido revelada pela CNN Brasil, e o senador usou a cota máxima a que tem direito. A Revista Oeste também noticiou a decisão.",
-   "Nove das 14 emendas iriam para o Rio de Janeiro, estado de Flávio. Segundo o Metrópoles, R$ 16,1 milhões seriam para assistência hospitalar e ambulatorial no estado, R$ 14,7 milhões para atenção especializada em saúde e R$ 11 milhões para segurança pública, com recursos também para as Forças Armadas. Segundo o Imirante, que reproduziu informações da CNN Brasil, a lista incluía oncologia e a manutenção da prontidão militar. Duque de Caxias e Bom Jesus do Itabapoana estão entre os municípios citados. Até a noite de sexta, nenhum dos veículos consultados havia registrado resposta do senador.",
-   "Depois dos esclarecimentos, Dino fará a análise definitiva e poderá levar a decisão a referendo do plenário do STF. O Orçamento de 2027 ainda depende do relatório preliminar do senador Eduardo Braga (MDB-AM) e da votação no Congresso."
+   "A Polícia Federal refez os relatórios sobre ministros do STF no caso do Banco Master e tirou deles o nome dos policiais que os escreveram. As novas versões também deixam de fora material sobre Alexandre de Moraes e Dias Toffoli, segundo a Gazeta do Povo e O Antagonista, que repercutiram reportagem de O Globo.",
+   "Os relatórios originais foram protocolados em 3 de novembro, com as assinaturas de oito policiais: quatro agentes e quatro delegados, todos identificados pelo nome. As novas versões, entregues ao presidente do STF, Edson Fachin, em 18 de novembro, trazem apenas números de matrícula. \"Os novos documentos trazem apenas números de matrícula dos servidores\", resume a Gazeta do Povo.",
+   "A mudança também atingiu o conteúdo. Segundo as reportagens, o texto sobre Moraes não traz as 47 mensagens que o banqueiro Daniel Vorcaro, dono do Master, enviou ao ministro, nem o contrato de R$ 131 milhões entre o banco e o escritório de advocacia da mulher dele, Viviane Barci de Moraes. O de Toffoli não inclui as transações de Vorcaro com familiares do ministro ligadas ao resort Tayayá.",
+   "Segundo O Globo, citado pela Gazeta do Povo e pelo ContraFatos, uma busca pelo nome de Moraes no programa de análise usado pela PF encontra duas minutas do contrato com o escritório de Viviane, e o último registro de edição aponta para um usuário identificado como \"Ministro Alexandre de Moraes\". Nada disso consta da nova versão. As reportagens não registram resposta do ministro sobre esse ponto.",
+   "De acordo com O Globo, citado pelos veículos, os textos sobre Moraes e André Mendonça foram escritos por um único agente, que entrou na PF em 2022 e não tinha trabalhado no caso. O relatório sobre Mendonça registra que não foram encontradas conversas dele com Vorcaro, e foi tornado público por Fachin em 20 de novembro, a pedido do próprio ministro, segundo o ContraFatos. Há relatório também sobre Kassio Nunes Marques.",
+   "A ordem para refazer os textos partiu do diretor-geral da PF, Andrei Rodrigues, que rejeitou as primeiras versões. Segundo o Brasil em Folhas e o ContraFatos, ele avaliou que incluir as mensagens, os contratos e o caso Tayayá poderia configurar \"ato investigativo não autorizado\", porque Fachin pediu documentos de natureza descritiva. A direção também alegou que esses registros não apareceram nas buscas pelas palavras-chave definidas pelo STF.",
+   "Andrei Rodrigues também destituiu dos cargos de chefia os delegados Daniel Mostardeiro Cola e Wedson Cajé Lopes, que coordenavam a investigação. Segundo o ContraFatos, a cúpula viu como \"quebra de confiança\" a iniciativa de protocolar os originais no sistema interno da PF sem exame prévio da direção. Ainda segundo o ContraFatos, a coordenação da nova versão ficou com Victor Arruda, chefe da área que cuida de inquéritos nos tribunais superiores, que não assinou os textos. O diretor de Combate ao Crime Organizado e à Corrupção, Dennis Cali, também quis examinar o conteúdo antes do envio ao Supremo, segundo o Brasil em Folhas.",
+   "A PF nega ter omitido informações e afirma que os relatórios respeitaram as determinações de Fachin. Andrei Rodrigues negou crise na corporação e atribuiu as críticas a manifestações isoladas, segundo o ContraFatos. Até a noite de sábado, os veículos consultados não registravam manifestação de Moraes ou de Toffoli. A Revista Oeste também noticiou o caso.",
+   "Fachin encaminhou os relatórios ao procurador-geral da República, Paulo Gonet. Segundo a Gazeta do Povo, depois da reformulação a PF preparou relatórios também sobre Cármen Lúcia, Flávio Dino, Gilmar Mendes, Luiz Fux e o próprio Fachin. Nenhuma das reportagens informa a abertura de inquérito contra ministros nem prazo para uma decisão da PGR."
   ],
-  "grafico": {
-   "tipo": "barras",
-   "titulo": "Para onde iriam as maiores emendas de Flávio",
-   "subtitulo": "Valores indicados ao Orçamento de 2027, em milhões de reais",
-   "prefixo": "R$ ",
-   "sufixo": " mi",
-   "casas": 1,
-   "dados": [
-    {
-     "rotulo": "Hospitais e ambulatórios no RJ",
-     "valor": 16.1,
-     "destaque": true
-    },
-    {
-     "rotulo": "Atenção especializada em saúde",
-     "valor": 14.7
-    },
-    {
-     "rotulo": "Segurança pública no RJ",
-     "valor": 11.0
-    }
-   ],
-   "fonte": {
-    "nome": "Metrópoles",
-    "url": "https://www.metropoles.com/colunas/manoela-alcantara/dino-suspende-r-794-milhoes-em-emendas-indicadas-por-flavio-bolsonaro"
-   }
-  },
   "fontes": [
    {
-    "nome": "Metrópoles",
-    "url": "https://www.metropoles.com/colunas/manoela-alcantara/dino-suspende-r-794-milhoes-em-emendas-indicadas-por-flavio-bolsonaro"
-   },
-   {
-    "nome": "ICL Notícias",
-    "url": "https://iclnoticias.com.br/dino-suspende-emendas-de-flavio/"
-   },
-   {
-    "nome": "ND Mais",
-    "url": "https://ndmais.com.br/politica/dino-suspende-14-emendas-de-flavio-bolsonaro/"
+    "nome": "Gazeta do Povo",
+    "url": "https://www.gazetadopovo.com.br/republica/pf-muda-relatorios-ministros-stf-esconde-nomes-agentes/"
    },
    {
     "nome": "O Antagonista",
-    "url": "https://oantagonista.com.br/brasil/dino-suspende-emendas-apresentadas-por-flavio/"
+    "url": "https://oantagonista.com.br/brasil/relatorios-da-pf-sobre-ministros-do-stf-omitem-nomes-de-agentes-responsaveis/"
    },
    {
-    "nome": "Diário do Grande ABC",
-    "url": "https://www.dgabc.com.br/Noticia/4371216/dino-bloqueia-emendas-individuais-de-flavio-bolsonaro"
+    "nome": "Brasil em Folhas — nomes omitidos",
+    "url": "https://brasilemfolhas.com.br/2026/11/relatorios-da-pf-sobre-ministros-do-stf-omitem-nomes-de-agentes/"
    },
    {
-    "nome": "Imirante (com CNN Brasil)",
-    "url": "https://imirante.com/noticias/brasil/2026/11/27/ipolitica-flavio-bolsonaro-emendas-suspensas-decisao"
+    "nome": "Brasil em Folhas — relatórios refeitos",
+    "url": "https://brasilemfolhas.com.br/2026/11/pf-refaz-relatorios-sobre-ministros-do-stf-sem-assinaturas-originais/"
+   },
+   {
+    "nome": "ContraFatos",
+    "url": "https://www.contrafatos.com.br/relatorios-da-pf-sobre-ministros-do-stf-nao-trazem-nomes-dos-agentes-e-citam-so-matriculas"
    },
    {
     "nome": "Revista Oeste",
-    "url": "https://revistaoeste.com/politica/dino-suspende-quase-r-80-mi-em-emendas-parlamentares-de-flavio/"
+    "url": "https://revistaoeste.com/politica/novos-relatorios-da-pf-sobre-ministros-do-stf-omitem-nomes-dos-agentes-responsaveis/"
    }
-  ],
-  "imagem": {
-   "arquivo": "img/ed-2026-11-28/manchete.jpg",
-   "legenda": "O ministro Flávio Dino durante sessão plenária do Supremo Tribunal Federal, em foto de arquivo.",
-   "credito": "Antonio Augusto/STF"
-  }
+  ]
  },
  "destaques": [
   {
-   "secao": "Câmbio",
-   "titulo": "Dólar cai 4% num só dia e fecha a R$ 5,51 com Trabuco a caminho da Fazenda",
-   "linhaFina": "A moeda americana acumula queda de 7% na semana. O Ibovespa recua 0,13% depois do salto de 6% da véspera, mas fecha a melhor semana desde o primeiro turno.",
-   "resumo": "O dólar caiu 4% nesta sexta e fechou perto de 5 reais e 51 centavos, a quinta queda seguida. Na semana, recuou 7%. A Bolsa ficou praticamente estável, depois de subir 6% na quinta com a escolha de Luiz Carlos Trabuco para a Fazenda.",
+   "secao": "Educação",
+   "titulo": "Governo anuncia Pé-de-Meia Universitário para março, com bolsa de R$ 700 e poupança liberada só na formatura",
+   "linhaFina": "O programa vale primeiro para alunos de baixa renda das universidades federais inscritos no CadÚnico. O custo inicial é de R$ 4,6 bilhões, segundo a Gazeta do Povo; o MEC ainda vai definir os critérios de seleção.",
+   "resumo": "O ministro da Educação anunciou que o Pé-de-Meia Universitário deve começar em março. O estudante de baixa renda de universidade federal recebe 700 reais por mês e guarda mais 250 numa poupança, que só pode sacar ao se formar. É preciso estar no CadÚnico, mas isso não garante a vaga: o MEC ainda vai definir os critérios.",
    "texto": [
-    "O dólar comercial caiu 4% nesta sexta-feira (27) e fechou a R$ 5,51, segundo a Suno e o Metrópoles. Foi a quinta queda seguida. Na semana, a moeda recuou 7,03%, depois de ter passado de R$ 6 na segunda-feira (23). O movimento segue a escolha de Luiz Carlos Trabuco, presidente do Conselho do Bradesco, para o Ministério da Fazenda.",
-    "O Ibovespa teve outro dia. O índice chegou a 183,6 mil pontos na máxima, mas devolveu os ganhos e fechou em queda de 0,13%, aos 176.573 pontos. Na quinta-feira (26), dia do anúncio, tinha subido 6,07%. Com isso, a semana terminou com alta de 6,13%, a melhor desde o primeiro turno da eleição presidencial, segundo a Suno.",
-    "Entre as maiores altas do dia, Tenda subiu 13,02%, MRV 11,07%, Hapvida 10% e Magazine Luiza 9,74%. A B3, dona da própria Bolsa, ganhou 6,62%. Do outro lado, Natura caiu 6,54%, Suzano 5,27% e Embraer 3,88%. Petrobras e Vale recuaram mais de 2%, segundo a Suno.",
-    "Para Ricardo Trevisan, presidente da Gravus Capital, a escolha \"afasta o receio de um nome heterodoxo na Fazenda\", disse ele à Exame. Ele ressalvou que a recuperação depende de medidas concretas para controlar gastos. Segundo a mesma revista, o Bradesco BBI vê espaço para alta de até 30% das ações brasileiras em dólar, desde que a confiança na política fiscal volte.",
-    "No exterior, as Bolsas de Nova York subiram num pregão mais curto, depois do feriado de Ação de Graças: o Dow Jones ganhou 1,18%, o S&P 500 1,60% e o Nasdaq 2,31%. Trabuco assume a Fazenda em 2027, no quarto mandato de Lula. Até agora, o governo não anunciou as medidas fiscais que o novo ministro vai conduzir."
+    "O Pé-de-Meia Universitário deve começar em março de 2027, com bolsa mensal de R$ 700 para alunos de baixa renda. Além disso, o estudante guarda R$ 250 por mês numa poupança que só recebe ao se formar. O anúncio foi feito pelo ministro da Educação, Leonardo Barchini, neste sábado (28), numa transmissão ao vivo com o presidente Lula e o deputado André Janones.",
+    "Na primeira etapa, o programa atende alunos de graduação das universidades federais inscritos no CadÚnico, o cadastro de famílias de baixa renda, que não recebam outra bolsa ou auxílio estudantil, segundo o Diário do Nordeste e o Poder News. O CadÚnico reúne famílias com renda de até meio salário mínimo por pessoa, hoje R$ 810,50, segundo o Poder News. Estar no cadastro não garante a vaga: o MEC ainda vai detalhar os critérios de seleção.",
+    "A bolsa é paga durante os dez meses do ano letivo, o que soma R$ 7 mil por ano. A poupança, nos mesmos dez meses, chega a R$ 10 mil num curso de quatro anos. \"Só vai receber a poupança se você concluir o seu curso\", disse Barchini. As reportagens divergem sobre a correção desse valor: o Poder News fala em correção pela inflação, e o ICL Notícias diz que ela é calculada à parte.",
+    "Segundo a Gazeta do Povo, o custo inicial do programa é de R$ 4,6 bilhões. O benefício foi promessa de campanha de Lula na disputa pela reeleição. Numa segunda etapa, o MEC pretende estender a bolsa a estudantes que entraram em faculdades privadas pelo Prouni ou pelo Fies, segundo o Diário do Nordeste.",
+    "Na mesma transmissão, o ministro disse que o Pé-de-Meia do ensino médio será estendido em 2027 a todos os alunos da rede pública, o que levaria o programa de 4,5 milhões para mais de 7 milhões de estudantes, segundo ele. O número de universitários atendidos e a fonte dos recursos ainda não foram informados."
    ],
-   "grafico": {
-    "tipo": "barras",
-    "titulo": "Quem mais subiu e caiu no Ibovespa na sexta",
-    "subtitulo": "Variação no fechamento de 27/11, em %",
-    "sufixo": "%",
-    "casas": 2,
-    "dados": [
-     {
-      "rotulo": "Tenda",
-      "valor": 13.02,
-      "destaque": true
-     },
-     {
-      "rotulo": "MRV",
-      "valor": 11.07
-     },
-     {
-      "rotulo": "Hapvida",
-      "valor": 10.0
-     },
-     {
-      "rotulo": "Magazine Luiza",
-      "valor": 9.74
-     },
-     {
-      "rotulo": "Suzano",
-      "valor": -5.27
-     },
-     {
-      "rotulo": "Natura",
-      "valor": -6.54
-     }
-    ],
-    "fonte": {
-     "nome": "Suno",
-     "url": "https://www.suno.com.br/noticias/ibovespa-hoje-27-novembro-trabuco-dolar-queda/"
-    }
-   },
    "fontes": [
     {
-     "nome": "Suno",
-     "url": "https://www.suno.com.br/noticias/ibovespa-hoje-27-novembro-trabuco-dolar-queda/"
+     "nome": "Diário do Nordeste",
+     "url": "https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/pe-de-meia-universitario-deve-iniciar-em-marco-de-2027-diz-ministro-da-educacao-1.3808780"
     },
     {
-     "nome": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/dolar-despenca-4-e-fecha-cotado-a-r-551-com-efeito-trabuco-bolsa-sobe"
+     "nome": "Poder News",
+     "url": "https://podernews.com.br/2026/11/28/pe-de-meia-universitario-comeca-em-marco-com-bolsa-de-r-700-diz-ministro/"
     },
     {
-     "nome": "Exame",
-     "url": "https://exame.com/invest/mercados/ibovespa-hoje-27-11-2026/"
-    },
-    {
-     "nome": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/dolar-cai-quase-4-e-fecha-em-r-551-apos-anuncio-de-trabuco"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-28/destaque-1.jpg",
-    "legenda": "Cédulas de dólar dos Estados Unidos, em foto de arquivo.",
-    "credito": "Valter Campanato/Agência Brasil"
-   }
-  },
-  {
-   "secao": "Contas públicas",
-   "titulo": "Governo fecha outubro com sobra de R$ 52,3 bilhões, a maior para o mês desde 2016",
-   "linhaFina": "A receita cresce 5,6% acima da inflação e a despesa fica estável, mas o ano ainda acumula déficit de R$ 37,9 bilhões até outubro.",
-   "resumo": "As contas do governo federal tiveram superávit de 52 bilhões e 300 milhões de reais em outubro, o melhor resultado para o mês desde 2016, descontada a inflação. A arrecadação subiu e os gastos ficaram estáveis. De janeiro a outubro, porém, o governo ainda gastou 37 bilhões e 900 milhões a mais do que arrecadou.",
-   "texto": [
-    "O Governo Central teve superávit primário de R$ 52,3 bilhões em outubro, informou o Tesouro nesta sexta-feira (27). A conta reúne Tesouro Nacional, Previdência Social e Banco Central. É o melhor resultado para o mês desde 2016, descontada a inflação, segundo a Gazeta do Povo e o Melhor Investimento. O resultado não apaga o déficit acumulado no ano.",
-    "O número veio acima do esperado. A mediana do Prisma Fiscal, pesquisa do próprio Ministério da Fazenda com analistas, apontava superávit de R$ 43,4 bilhões. Em outubro de 2025, a sobra tinha sido de R$ 36,6 bilhões. O Tesouro e o Banco Central tiveram resultado positivo de R$ 73,7 bilhões, e a Previdência ficou negativa em R$ 21,4 bilhões.",
-    "A diferença veio da arrecadação. A receita líquida somou R$ 253,1 bilhões, alta real de 5,6%, enquanto a despesa ficou em R$ 200,9 bilhões, com queda real de 0,2%. Segundo o Correio Braziliense, as receitas com exploração de petróleo, como royalties e participação especial, cresceram 42,4% acima da inflação. O IPI subiu 43,3% e o Imposto de Renda, 6,5%.",
-    "No acumulado de janeiro a outubro, o governo tem déficit de R$ 37,9 bilhões, 42,2% menor, em termos reais, que os R$ 63,7 bilhões do mesmo período de 2025. As receitas do ano somam R$ 2,13 trilhões e as despesas, R$ 2,17 trilhões. Só a Previdência acumula rombo de R$ 324,6 bilhões, segundo a Gazeta do Povo.",
-    "A meta de 2026 é de superávit de 0,25% do PIB, com tolerância que admite resultado zero, e a lei permite descontar parte dos precatórios da conta, segundo o Melhor Investimento. O relatório bimestral divulgado na terça-feira (24) projeta déficit de R$ 89,3 bilhões no ano. O resultado de novembro sai no fim de dezembro."
-   ],
-   "grafico": {
-    "tipo": "barras",
-    "titulo": "Resultado do Governo Central em outubro",
-    "subtitulo": "Superávit primário, em bilhões de reais",
-    "prefixo": "R$ ",
-    "sufixo": " bi",
-    "casas": 1,
-    "dados": [
-     {
-      "rotulo": "Out/2025",
-      "valor": 36.6
-     },
-     {
-      "rotulo": "Esperado (Prisma Fiscal)",
-      "valor": 43.4
-     },
-     {
-      "rotulo": "Out/2026",
-      "valor": 52.3,
-      "destaque": true
-     }
-    ],
-    "fonte": {
-     "nome": "Tesouro Nacional, via Correio Braziliense e Gazeta do Povo",
-     "url": "https://www.correiobraziliense.com.br/economia/2026/11/7545460-governo-central-registra-superavit-de-rs-523-bi-em-outubro-aponta-tesouro.html"
-    }
-   },
-   "fontes": [
-    {
-     "nome": "Correio Braziliense",
-     "url": "https://www.correiobraziliense.com.br/economia/2026/11/7545460-governo-central-registra-superavit-de-rs-523-bi-em-outubro-aponta-tesouro.html"
+     "nome": "ICL Notícias",
+     "url": "https://iclnoticias.com.br/ministro-da-educacao-afirma-que-pe-de-meia-universitario-deve-comecar-em-marco/"
     },
     {
      "nome": "Gazeta do Povo",
-     "url": "https://www.gazetadopovo.com.br/economia/governo-lula-acumula-rombo-37-9-bilhoes-janeiro-outubro/"
-    },
-    {
-     "nome": "Melhor Investimento",
-     "url": "https://melhorinvestimento.net/noticias/superavit-primario-outubro-2026"
-    },
-    {
-     "nome": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/contas-do-governo-tem-superavit-de-r-523-bilhoes-em-outubro"
+     "url": "https://www.gazetadopovo.com.br/republica/ao-custo-4-6-bilhoes-pe-de-meia-universitario-comeca-marco/"
     }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-28/destaque-2.jpg",
-    "legenda": "Prédios da Esplanada dos Ministérios, em Brasília, em foto de arquivo.",
-    "credito": "Rafa Neddermeyer/Agência Brasil"
-   }
+   ]
   },
   {
    "secao": "Fazenda",
-   "titulo": "Trabuco ganha elogio de Alcolumbre e aceno de Motta, e CUT e CTB ficam fora de nota de apoio",
-   "linhaFina": "Cinco centrais desejam êxito ao futuro ministro. No PSOL, Glauber Braga fala em \"estelionato eleitoral\", e Flávio Bolsonaro diz que Lula \"virou Faria Limer\".",
-   "resumo": "A escolha do banqueiro Luiz Carlos Trabuco para a Fazenda agradou aos presidentes do Senado e da Câmara. Cinco centrais sindicais assinaram uma nota de apoio, mas a CUT e a CTB ficaram de fora. Lula disse nesta sexta que vai ajustar as contas sem cortar benefícios dos mais pobres.",
+   "titulo": "Lula pede confiança em Trabuco e diz que não chamaria Levy de volta à Fazenda",
+   "linhaFina": "Numa live com Janones, o presidente chamou o futuro ministro de companheiro \"de muito caráter\" Levy, ministro em 2015, foi indicação do próprio Trabuco.",
+   "resumo": "Lula defendeu neste sábado a escolha do banqueiro Luiz Carlos Trabuco para o Ministério da Fazenda e pediu que confiem nele. O presidente disse que não traria de volta Joaquim Levy, ministro de Dilma em 2015 e indicado na época pelo próprio Trabuco.",
    "texto": [
-    "A escolha de Luiz Carlos Trabuco para o Ministério da Fazenda agradou aos presidentes do Senado, Davi Alcolumbre, e da Câmara, Hugo Motta. Motta ofereceu trabalhar com ele numa agenda de desenvolvimento. Já a CUT e a CTB, as centrais sindicais mais próximas do PT, ficaram fora de uma nota de apoio assinada por outras cinco, segundo a Gazeta do Povo.",
-    "Trabuco, de 75 anos, preside o Conselho de Administração do Bradesco. Entrou no banco em 1969, aos 17 anos, e foi presidente-executivo de 2009 a 2018, segundo o Metrópoles. Formado em Filosofia, participa do Conselhão de Lula desde 2023. Em 2014, segundo o mesmo site, recusou a Fazenda no segundo governo Dilma e indicou Joaquim Levy. O anúncio foi feito na quinta-feira (26), depois de uma reunião no Palácio da Alvorada.",
-    "Em nota, Alcolumbre disse conhecer Trabuco \"há muitos anos\" e ter \"profunda admiração por seu trabalho\", segundo a Rádio Senado. A Força Sindical, a UGT, a CSB, a NCST e a Pública desejaram \"boa sorte e pleno êxito ao novo ministro\". As cinco pediram juros menores, combate à informalidade, menos impostos sobre o trabalhador e correção de distorções nas emendas parlamentares.",
-    "À esquerda, o deputado Lindbergh Farias (PT-RJ) comparou o momento à passagem de Levy pela Fazenda, e Glauber Braga (PSOL-RJ) falou em \"estelionato eleitoral\". Na oposição, Flávio Bolsonaro disse que Lula \"virou Faria Limer\", e o líder do PL na Câmara, Sóstenes Cavalcante, também criticou a escolha. O ministro Wellington Dias descreveu Trabuco como \"humanista\".",
-    "Lula falou do assunto nesta sexta, em evento com estudantes em Niterói (RJ). Disse que o governo terá de ajustar as contas, mas que \"não haverá hipótese\" de cortar benefícios dos mais pobres, segundo a Gazeta do Povo. A data da posse de Trabuco e as primeiras medidas ainda não foram anunciadas."
+    "Lula defendeu neste sábado (28) a escolha de Luiz Carlos Trabuco para a Fazenda e disse que não convidaria Joaquim Levy. \"Se eu confio nele, pode confiar\", afirmou, numa transmissão nas redes sociais com o deputado André Janones, segundo o Estadão Conteúdo, reproduzido pelo Terra e pelo O Povo.",
+    "Lula chamou Trabuco, presidente do Conselho de Administração do Bradesco, de companheiro, de pessoa de confiança e \"de muito caráter\". Disse que jamais traria alguém para trabalhar contra os pobres. Também contou que Trabuco ajudou o PT a conseguir um cartão de crédito nos anos 1990.",
+    "Em 2014, Dilma Rousseff tentou levar Trabuco para a Fazenda; ele recusou e indicou Levy, que ficou 11 meses no cargo em 2015, sob críticas do próprio PT. Sobre o economista, Lula disse: \"eu não traria para ser ministro da Fazenda\". Na semana, o deputado Lindbergh Farias (PT-RJ) tinha comparado o momento à passagem de Levy pela Fazenda, segundo a Gazeta do Povo.",
+    "A escolha de Trabuco, anunciada na quinta-feira (26), dividiu a esquerda. A CUT e a CTB ficaram fora de uma nota de apoio de outras cinco centrais sindicais, e parte do PT vê a indicação com desconfiança, segundo o Terra. A Revista Oeste também registrou a defesa feita por Lula.",
+    "Segundo a Suno, a confirmação de Trabuco ajudou a reduzir os prêmios de risco. Na sexta-feira (27), o dólar caiu 4% e fechou a R$ 5,51, e a Bolsa encerrou a melhor semana desde o primeiro turno. Trabuco assume em 2027, no quarto mandato de Lula. A data da posse e as primeiras medidas ainda não foram anunciadas."
    ],
    "fontes": [
+    {
+     "nome": "Terra (Estadão Conteúdo)",
+     "url": "https://www.terra.com.br/noticias/brasil/politica/lula-diz-que-nao-convidaria-levy-para-fazenda-e-afirma-que-trabuco-e-serio-e-de-confianca,4d12d64539d90501787fa999852efd2183ka69gm.html"
+    },
+    {
+     "nome": "O Povo (Agência Estado)",
+     "url": "https://www.opovo.com.br/noticias/economia/2026/11/28/lula-diz-que-nao-convidaria-levy-para-fazenda-e-afirma-que-trabuco-e-serio-e-de-confianca.html"
+    },
+    {
+     "nome": "Revista Oeste",
+     "url": "https://revistaoeste.com/politica/lula-afirma-que-nao-convidaria-joaquim-levy-para-a-fazenda-e-elogia-trabuco/"
+    },
     {
      "nome": "Gazeta do Povo — reações a Trabuco",
      "url": "https://www.gazetadopovo.com.br/republica/governo-lula-anuncia-luiz-carlos-trabuco-para-o-ministerio-da-fazenda/"
     },
     {
-     "nome": "Gazeta do Povo — centrais sindicais",
-     "url": "https://www.gazetadopovo.com.br/republica/centrais-sindicais-esquerda-recusam-apoio-trabuco/"
-    },
-    {
-     "nome": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/dolar-despenca-4-e-fecha-cotado-a-r-551-com-efeito-trabuco-bolsa-sobe"
-    },
-    {
-     "nome": "Rádio Senado — Boletim.leg",
-     "url": "https://www12.senado.leg.br/radio/1/boletim.leg/2026/11/27/boletim-leg-edicao-das-14h"
-    },
-    {
-     "nome": "Gazeta do Povo",
-     "url": "https://www.gazetadopovo.com.br/republica/lula-necessidade-ajuste-defende-cautela-gastos-saude-educacao/"
-    },
-    {
-     "nome": "Agência Brasil — repercussão",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/veja-repercussao-da-escolha-de-trabuco-para-o-ministerio-da-fazenda"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-28/destaque-3.jpg",
-    "legenda": "Luiz Carlos Trabuco Cappi fala na tribuna do Senado, em foto de arquivo.",
-    "credito": "Edilson Rodrigues/Agência Senado"
-   }
-  }
- ],
- "politica": [
-  {
-   "secao": "TSE",
-   "titulo": "Relator no TSE vota para anular 118 mil votos de Ney Santos, e Toffoli segura o desfecho",
-   "linhaFina": "Eleito deputado pelo Republicanos em São Paulo, o ex-prefeito de Embu das Artes é réu por ligação com o PCC. A anulação pode passar uma cadeira ao MDB.",
-   "resumo": "O relator do caso no Tribunal Superior Eleitoral votou para barrar o deputado eleito Ney Santos, do Republicanos, e anular seus 118 mil votos. Ele é réu sob acusação de ligação com o PCC e nega. Um pedido de vista do ministro Dias Toffoli suspendeu o julgamento, sem data para voltar.",
-   "texto": [
-    "O relator no Tribunal Superior Eleitoral, Floriano de Azevedo Marques, votou para barrar o deputado eleito Ney Santos (Republicanos-SP) e anular seus 118.566 votos. O julgamento foi suspenso por um pedido de vista do ministro Dias Toffoli e não tem data para voltar, segundo o NC News. A Revista Oeste também noticiou o caso. A posse dos deputados é em 1º de fevereiro.",
-    "Claudinei Alves dos Santos, o Ney Santos, foi prefeito de Embu das Artes de 2017 a 2024. É réu na Operação Xibalba, do Gaeco do Ministério Público de São Paulo, acusado de liderar organização criminosa ligada ao PCC e de lavagem de dinheiro do tráfico. Os investigadores atribuem a ele 130 atos de lavagem, segundo a TV Sim Brasil. A acusação afirma que parte do dinheiro financiou campanhas dele.",
-    "No voto, apresentado em 20 de novembro, o relator falou em \"conjunto probatório robusto e contundente, ao menos para os fins eleitorais\". O caso chegou ao TSE por recurso do Ministério Público Eleitoral contra o Tribunal Regional Eleitoral de São Paulo, que tinha autorizado a candidatura por 3 votos a 2. A defesa nega vínculo com a facção e diz que as acusações não afastam a presunção de inocência.",
-    "O resultado mexe na bancada paulista. O Republicanos elegeu seis deputados por São Paulo. Se os votos forem anulados sem repasse ao partido, como propõe o relator, a sigla fica com cinco, e o MDB passa de quatro para cinco, o que pode beneficiar o ex-prefeito de São Bernardo do Campo Orlando Morando. O TSE também pode rejeitar a candidatura e manter os votos na conta do partido, o que levaria o primeiro suplente, Marco Vinholi, com 81.445 votos, à vaga.",
-    "O voto do relator, sozinho, não decide o caso. Os demais ministros ainda vão votar depois que Toffoli devolver o processo. Em novembro, o TSE avaliava casos de dez eleitos suspeitos de ligação com o crime organizado, segundo a TV Sim Brasil."
-   ],
-   "fontes": [
-    {
-     "nome": "NC News",
-     "url": "https://ncnews.com.br/2026/11/27/republicanos-pode-perder-cadeira-na-camara-se-tse-anular-votos-de-ney-santos-acusado-de-ligacao-com-o-pcc/"
-    },
-    {
-     "nome": "TV Sim Brasil",
-     "url": "https://tvsimbrasil.com.br/sp/embu-das-artes/eleicoes-2026/noticia/2026/11/20/tse-vota-barrar-posse-ney-santos-ligado-pcc"
-    },
-    {
-     "nome": "Revista Oeste",
-     "url": "https://revistaoeste.com/politica/deputado-acusado-de-ligacao-com-o-pcc-pode-ter-votos-anulados-pelo-tse/"
-    },
-    {
-     "nome": "Revista Oeste — efeito na bancada",
-     "url": "https://revistaoeste.com/politica/julgamento-no-tse-pode-tirar-vaga-do-republicanos-em-sp-e-beneficiar-o-mdb"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-28/politica-1.jpg",
-    "legenda": "O ministro Dias Toffoli na bancada do STF durante a sessão plenária de 13 de maio de 2026, em foto de arquivo.",
-    "credito": "Gustavo Moreno/STF"
-   }
-  },
-  {
-   "secao": "Bolsonaro",
-   "titulo": "Bolsonaro melhora na UTI, volta a se alimentar e segue sem previsão de alta",
-   "linhaFina": "Internado desde 20 de novembro com obstrução intestinal, depois agravada por pneumonia nos dois pulmões, o ex-presidente deve passar de 7 a 10 dias no antibiótico, segundo seu cardiologista.",
-   "resumo": "Jair Bolsonaro apresenta boa evolução, segundo o boletim desta sexta do hospital DF Star, em Brasília. O intestino voltou a funcionar e ele já recebe dieta líquida. Os médicos descartam cirurgia por enquanto, e não há previsão de alta.",
-   "texto": [
-    "O ex-presidente Jair Bolsonaro apresenta \"boa evolução, com melhora clínica e laboratorial\", segundo o boletim desta sexta-feira (27) do hospital DF Star, em Brasília. O intestino voltou a funcionar sozinho e ele já aceita dieta líquida. Ainda assim, segue na UTI e \"sem previsão de alta hospitalar\", diz o boletim, assinado por cinco médicos.",
-    "Bolsonaro foi internado em 20 de novembro com fortes dores abdominais. A tomografia mostrou obstrução quase total do intestino delgado, segundo a TV Sim Brasil. Dois dias depois, o quadro piorou: ele teve calafrios, queda na oxigenação do sangue e pneumonia nos dois pulmões. Os médicos atribuem a pneumonia à aspiração de conteúdo do sistema digestivo depois de um vômito.",
-    "A equipe mantém antibióticos e fisioterapia e descarta, por ora, uma cirurgia, que só será reavaliada se houver piora. O cirurgião Cláudio Birolini atribui o problema às aderências formadas pelas operações feitas desde a facada de 2018. O cardiologista Brasil Caiado disse à Gazeta do Povo que a pneumonia é de \"grau menor do que a internação de março\". Segundo a TV Sim Brasil, ele estima de 7 a 10 dias de antibiótico.",
-    "Na quinta-feira (26), a ex-primeira-dama Michelle Bolsonaro disse que o marido estava mais animado, saiu do quarto e fez fisioterapia. \"A sonda foi fechada e ele já recebeu gelatina\", afirmou. A Revista Oeste também noticiou a mudança na sonda nasogástrica.",
-    "Bolsonaro cumpre pena pela condenação no processo da trama golpista. Segundo a Gazeta do Povo, a internação de março levou o ex-presidente à prisão domiciliar humanitária. Em 25 de novembro, completou um ano preso, lembrou a TV Sim Brasil."
-   ],
-   "fontes": [
-    {
-     "nome": "Gazeta do Povo",
-     "url": "https://www.gazetadopovo.com.br/republica/bolsonaro-boa-evolucao-tratamento-segue-uti-sem-previsao-alta/"
-    },
-    {
-     "nome": "TV Sim Brasil",
-     "url": "https://tvsimbrasil.com.br/df/brasilia/politica/noticia/2026/11/27/bolsonaro-tem-melhora-clinica-intestino-volta-funcionar"
-    },
-    {
-     "nome": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/bolsonaro-segue-internado-na-uti-sem-previsao-de-alta"
-    },
-    {
-     "nome": "Revista Oeste — boletim",
-     "url": "https://revistaoeste.com/politica/bolsonaro-tem-boa-evolucao-e-melhora-clinica-e-laboratorial-diz-boletim/"
-    },
-    {
-     "nome": "Revista Oeste — sonda",
-     "url": "https://revistaoeste.com/politica/bolsonaro-retira-sonda-nasogastrica-e-ja-realiza-algumas-atividades-no-hospital-diz-michelle/"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-28/politica-2.jpg",
-    "legenda": "O ex-presidente Jair Bolsonaro, em foto de arquivo.",
-    "credito": "Tânia Rego/Agência Brasil/Arquivo"
-   }
-  },
-  {
-   "secao": "Senado",
-   "titulo": "Senado pode votar na terça a PEC que dá ao DF a chave do próprio fundo",
-   "linhaFina": "Na terça também pode ir a voto o projeto que reduz de três anos para 30 dias a quarentena de dirigentes de estatais e agências. Marinho e Mourão votaram contra a urgência.",
-   "resumo": "O Senado pode votar na terça, primeiro de dezembro, a proposta que deixa o governo do Distrito Federal decidir como usar o Fundo Constitucional. Também pode ir a voto o projeto que reduz para 30 dias a quarentena de quem vai dirigir estatais e agências reguladoras. A oposição critica esse segundo texto.",
-   "texto": [
-    "O Senado pode votar na terça-feira (1º) a proposta que dá ao governo do Distrito Federal o controle sobre o uso do Fundo Constitucional. A votação da emenda à Constituição está prevista em dois turnos no mesmo dia. Na mesma sessão, o plenário pode votar o projeto que reduz de três anos para 30 dias a quarentena para cargos de direção em estatais e agências reguladoras. Para este, ainda não há acordo.",
-    "A PEC 1/2025, do senador Izalci Lucas (PL-DF), mantém a União como financiadora de parte das despesas do DF, mas transfere ao governo local a decisão sobre o dinheiro usado para as polícias Civil, Penal e Militar, o Corpo de Bombeiros e outros serviços. \"Hoje é o único estado que tem que pedir autorização para fazer concurso\", disse Izalci à Rádio Senado. O pedido de votação rápida teve apoio de outros 79 parlamentares, de Alcolumbre e da líder do governo, senadora Teresa Leitão. Se aprovada, segue para a Câmara.",
-    "O projeto da quarentena ganhou urgência na quarta-feira (25), em votação simbólica, com dois votos contrários: Rogério Marinho (PL-RN) e Hamilton Mourão (Republicanos-RS). Segundo a Gazeta do Povo, o texto também eleva de 0,5% para até 2% da receita bruta o limite de gastos das estatais com publicidade e patrocínio, e muda regras de despesas em ano eleitoral. Um levantamento citado pelo jornal aponta que Lula poderia indicar até 25 cargos em 12 agências reguladoras ainda neste ano.",
-    "Marinho disse que a mudança pode facilitar indicações de pessoas ligadas a partidos e lembrou a \"ocupação indiscriminada de cargos em diversas estatais\" no início do governo. A senadora Daniella Ribeiro (PP-PB), autora do pedido de urgência, respondeu que o projeto não altera a Lei das Estatais. A relatora é Eliziane Gama (PT-MA), que não se reelegeu em outubro.",
-    "Segundo a Gazeta do Povo, Alcolumbre pode levar o mérito da quarentena direto ao plenário na terça, e o governo quer aprovar o texto antes do recesso, que começa em 23 de dezembro. A Agência Senado também registrou que a quarentena pode ser votada na próxima semana."
-   ],
-   "fontes": [
-    {
-     "nome": "Rádio Senado — PEC do Fundo do DF",
-     "url": "https://www12.senado.leg.br/radio/1/noticia/2026/11/27/autonomia-sobre-fundo-constitucional-do-df-pode-ser-votada-em-plenario-no-dia-1o"
-    },
-    {
-     "nome": "Gazeta do Povo — quarentena nas estatais",
-     "url": "https://www.gazetadopovo.com.br/republica/senado-aprova-urgencia-reducao-quarentena-diretoria-estatais/"
-    },
-    {
-     "nome": "Agência Senado",
-     "url": "https://www12.senado.leg.br/noticias/videos/2026/11/senadores-destacam-qualidades-de-indicado-a-fazenda-e-apontam-desafios"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-28/politica-3.jpg",
-    "legenda": "O senador Izalci Lucas (PL-DF), autor da PEC do Fundo Constitucional do DF, fala no plenário do Senado em 25 de novembro de 2026, em foto de arquivo.",
-    "credito": "Ton Molina/Agência Senado"
-   }
-  },
-  {
-   "secao": "Itamaraty",
-   "titulo": "Chanceler da Venezuela vem a Brasília na segunda com dívida de US$ 1,1 bilhão no BNDES na mesa",
-   "linhaFina": "Primeira visita oficial de Oliver Blanco ocorre depois que Lula e a presidente interina Delcy Rodríguez decidiram retomar plenamente as relações, abaladas desde 2024.",
-   "resumo": "O chanceler venezuelano, Oliver Blanco, se reúne com Mauro Vieira em Brasília na segunda-feira. Na pauta está a retomada das relações e uma dívida de 1 bilhão e 100 milhões de dólares com o BNDES. Caracas quer empresas brasileiras de volta; o Itamaraty quer entender quanta autonomia o novo governo venezuelano tem diante dos Estados Unidos.",
-   "texto": [
-    "O chanceler da Venezuela, Oliver Blanco, faz na segunda-feira (30) sua primeira visita oficial a Brasília, para se reunir com o ministro Mauro Vieira. Na pauta está a retomada das relações e uma dívida de US$ 1,1 bilhão com o BNDES, em aberto desde 2018, segundo a TV Sim Brasil. A dívida trava novos créditos públicos a empresas brasileiras que queiram atuar no país vizinho.",
-    "O encontro foi combinado no início de novembro, quando os dois chanceleres se reuniram em Madri, segundo o Brasil de Fato. Na ocasião, discutiram comércio e cooperação amazônica, informou a Reuters. Em 11 de novembro, na COP31, na Turquia, Lula e a presidente interina venezuelana, Delcy Rodríguez, concordaram em restabelecer plenamente as relações, num primeiro encontro presencial, segundo o Brasil em Folhas.",
-    "As relações se deterioraram em 2024, quando o Brasil não reconheceu a vitória declarada de Nicolás Maduro na eleição. Em 3 de janeiro de 2026, uma intervenção dos Estados Unidos capturou Maduro e a mulher, Cilia Flores. Delcy assumiu a Presidência interinamente. O governo brasileiro condenou a ação americana como violação da soberania. Maduro está preso nos Estados Unidos.",
-    "Caracas quer a volta de empresas brasileiras e investimentos em petróleo, gás e infraestrutura. O Itamaraty, segundo a TV Sim Brasil, quer antes entender o grau de autonomia do governo venezuelano diante de Washington. Blanco já se reuniu com o secretário de Estado americano, Marco Rubio. Em 2025, o Brasil vendeu US$ 838 milhões à Venezuela e comprou US$ 349 milhões.",
-    "Depois da reunião, o ministro de Minas e Energia, Alexandre Silveira, deve ir a Caracas para tratar de petróleo e gás, ainda sem data. O governo prevê convidar Delcy para a posse de Lula, em 5 de janeiro de 2027; a presença dela não está confirmada."
-   ],
-   "grafico": {
-    "tipo": "barras",
-    "titulo": "Comércio entre Brasil e Venezuela em 2025",
-    "subtitulo": "Em milhões de dólares",
-    "prefixo": "US$ ",
-    "sufixo": " mi",
-    "casas": 1,
-    "dados": [
-     {
-      "rotulo": "Brasil vendeu",
-      "valor": 838.0,
-      "destaque": true
-     },
-     {
-      "rotulo": "Brasil comprou",
-      "valor": 349.1
-     }
-    ],
-    "fonte": {
-     "nome": "TV Sim Brasil",
-     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/27/chanceler-da-venezuela-visita-brasilia-divida-bndes"
-    }
-   },
-   "fontes": [
-    {
-     "nome": "TV Sim Brasil — visita do chanceler",
-     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/27/chanceler-da-venezuela-visita-brasilia-divida-bndes"
-    },
-    {
-     "nome": "TV Sim Brasil — retomada das relações",
-     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/27/venezuela-brasil-retomam-relacoes-apos-captura-maduro"
-    },
-    {
-     "nome": "Brasil de Fato",
-     "url": "https://www.brasildefato.com.br/2026/11/04/mauro-vieira-e-chanceler-da-venezuela-se-reunem-em-madri-e-planejam-novo-encontro-em-brasilia/"
-    },
-    {
-     "nome": "Reuters, via The Star",
-     "url": "https://www.thestar.com.my/news/world/2026/11/04/brazil-venezuela-foreign-ministers-discuss-trade-amazon-cooperation"
-    },
-    {
-     "nome": "Brasil em Folhas",
-     "url": "https://brasilemfolhas.com.br/2026/11/brasil-e-venezuela-decidem-restabelecer-plenamente-relacoes-bilaterais/"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-28/politica-4.jpg",
-    "legenda": "O chanceler Mauro Vieira durante declaração à imprensa no Palácio do Itamaraty, em 7 de março de 2023, em foto de arquivo.",
-    "credito": "Marcelo Camargo/Agência Brasil"
-   }
-  }
- ],
- "mundo": [
-  {
-   "secao": "Ucrânia",
-   "titulo": "Trump pede a Putin que recue de toda agressão na Europa, e Zelensky estranha o \"amigo\"",
-   "linhaFina": "O americano relata conversas com o russo na China. Kushner diz que as negociações estão travadas no território, enquanto a Rússia lança 113 drones contra a rede elétrica ucraniana.",
-   "resumo": "Donald Trump disse ter pedido a Vladimir Putin que recue de toda agressão militar na Europa, para fechar logo um acordo com a Ucrânia. Volodymyr Zelensky achou estranho Trump chamar Putin de amigo e pediu mais pressão sobre Moscou. Na quarta-feira, ataques russos causaram falta de luz em seis regiões ucranianas.",
-   "texto": [
-    "Donald Trump disse ter pedido a Vladimir Putin que recue de \"toda agressão militar contra territórios em toda a Europa\". O objetivo, segundo o presidente americano, é fechar rápido um acordo entre Rússia e Ucrânia. A mensagem saiu na quinta-feira (26), na rede Truth Social, e se refere a conversas dos dois na China, segundo a ABC australiana e a Gazeta do Povo. Do outro lado, Volodymyr Zelensky chamou de \"estranho\" Trump tratar Putin como amigo.",
-    "Na publicação, Trump escreveu que milhares de pessoas morrem todos os meses na guerra e chamou o conflito de \"um completo banho de sangue\". Seu genro e negociador, Jared Kushner, disse que Putin concordou em não usar armas nucleares, mas admitiu que as conversas estão num \"pequeno impasse\" sobre território, segundo a ABC.",
-    "Zelensky respondeu com cobrança. Segundo o Washington Post, o presidente ucraniano estranhou o tratamento de amigo e pediu que os Estados Unidos aumentem a pressão sobre Moscou. A rádio pública americana WBUR registrou frustração em Kiev com a fala de Trump, no momento em que a guerra entra em seu quinto inverno.",
-    "A cobrança veio depois de mais uma noite de ataques. Na quarta-feira, a Rússia lançou mísseis balísticos e 113 drones contra a Ucrânia. Houve falta de luz em seis regiões, e o governo ucraniano relatou ataques a 20 locais. \"Os russos continuam mirando subestações, linhas de transmissão e toda a rede elétrica\", disse Zelensky. O país relata falta de interceptadores antiaéreos.",
-    "Zelensky alertou para um novo ataque em massa contra a rede de energia, e a Ucrânia diz que continuará atacando instalações de energia russas. A reportagem da ABC não registrou resposta do Kremlin à mensagem de Trump."
-   ],
-   "fontes": [
-    {
-     "nome": "ABC News (Austrália)",
-     "url": "https://www.abc.net.au/news/2026-11-27/trump-urges-putin-to-pull-back-military-aggression/107433138"
-    },
-    {
-     "nome": "The Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/11/27/trump-defends-putin-friendship-that-zelensky-calls-strange/"
-    },
-    {
-     "nome": "WBUR (Here & Now)",
-     "url": "https://www.wbur.org/hereandnow/2026/11/27/trump-putin-friend-ukraine"
-    },
-    {
-     "nome": "Gazeta do Povo",
-     "url": "https://www.gazetadopovo.com.br/mundo/trump-diz-que-pediu-a-putin-para-conter-agressao-na-europa/"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-28/mundo-1.jpg",
-    "legenda": "Donald Trump recebe Volodymyr Zelensky na Casa Branca em 17 de outubro de 2025, em foto de arquivo.",
-    "credito": "Official White House Photo by Juliana Luz"
-   }
-  },
-  {
-   "secao": "Israel",
-   "titulo": "Eisenkot acusa Likud de enrolar, e Netanyahu estuda aceitar ser o segundo num rodízio",
-   "linhaFina": "Nenhum bloco chegou às 61 cadeiras na eleição de outubro. O ex-chefe do Exército tem até 6 de dezembro para formar governo e segundo a TV israelense, se prepara para dar posse ao governo já na próxima semana.",
-   "resumo": "Gadi Eisenkot, encarregado de formar o novo governo de Israel, acusou o partido de Benjamin Netanyahu de não apresentar nenhuma proposta em duas semanas. Segundo a TV israelense, Netanyahu se prepara para oferecer um rodízio em que Eisenkot seria o primeiro-ministro na primeira metade. O prazo vence em 6 de dezembro.",
-   "texto": [
-    "Gadi Eisenkot, encarregado de formar o governo de Israel, acusou nesta sexta-feira (27) o Likud de Benjamin Netanyahu de enrolar as negociações. Segundo ele, o partido não pôs \"uma única proposta concreta na mesa\" em duas semanas. Para ele, a intenção é deixar o prazo correr até o fim do mandato que recebeu. Ao mesmo tempo, Netanyahu se prepara para oferecer a Eisenkot um rodízio no cargo, segundo a imprensa israelense.",
-    "Nenhum bloco chegou à maioria de 61 das 120 cadeiras na eleição de 27 de outubro. Netanyahu e os partidos de direita e ultraortodoxos somaram 53. Eisenkot e seus aliados presumidos, 48, segundo a Al Jazeera. O presidente Isaac Herzog deu a Eisenkot, do partido Yashar, a tarefa de montar o governo. O prazo vence em 6 de dezembro e pode ser prorrogado por 14 dias.",
-    "Segundo o Canal 13, citado pelo Times of Israel, Netanyahu estaria pronto a ser o segundo primeiro-ministro num rodízio, com Eisenkot na primeira metade. A emissora pública Kan diz que a oferta foi feita por canais informais. O Likud acusa Eisenkot de montar um \"perigoso governo de esquerda\" e diz que continua aberto a um governo de união. Em 22 de novembro, o partido já tinha negado outra versão de rodízio publicada pelo Canal 14.",
-    "Eisenkot segue cético e se prepara para dar posse ao governo na próxima semana, segundo o Canal 13. Ele já tem acordos com os Democratas, de Yair Golan, e com o Yisrael Beiteinu, de Avigdor Liberman, que juntos somam 36 cadeiras, e prometeu aos dois não se unir ao Likud sem o aval deles. Naftali Bennett pode votar contra um governo de Eisenkot formado antes de esgotadas as conversas com Netanyahu.",
-    "O partido árabe Ra'am ofereceu apoio às decisões de segurança de um eventual governo por quatro anos, em troca de ministérios e investimento em comunidades árabes, segundo o Canal 12, citado pela agência ANI. Não há data marcada para a votação de confiança no Parlamento."
-   ],
-   "grafico": {
-    "tipo": "barras",
-    "titulo": "Ninguém chegou à maioria no Parlamento",
-    "subtitulo": "Cadeiras de cada bloco no Knesset, de 120",
-    "casas": 0,
-    "dados": [
-     {
-      "rotulo": "Bloco de Netanyahu",
-      "valor": 53
-     },
-     {
-      "rotulo": "Eisenkot e aliados",
-      "valor": 48,
-      "destaque": true
-     },
-     {
-      "rotulo": "Maioria necessária",
-      "valor": 61
-     }
-    ],
-    "fonte": {
-     "nome": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/27/israels-eisenkot-accuses-netanyahus-party-of-stalling-coalition-talks"
-    }
-   },
-   "fontes": [
-    {
-     "nome": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/27/israels-eisenkot-accuses-netanyahus-party-of-stalling-coalition-talks"
-    },
-    {
-     "nome": "The Times of Israel",
-     "url": "https://www.timesofisrael.com/liveblog-november-27-2026/"
-    },
-    {
-     "nome": "ANI, via The Tribune",
-     "url": "https://www.tribuneindia.com/news/coalition/netanyahu-weighs-offering-eisenkot-rotating-pm-deal-amid-coalition-uncertainty-israeli-media"
-    },
-    {
-     "nome": "JFeed",
-     "url": "https://www.jfeed.com/news-israel/netanyahu-eisenkot-rotation-unity-government"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-28/mundo-2.jpg",
-    "legenda": "Benjamin Netanyahu e Donald Trump no Salão Oval da Casa Branca em 28 de julho de 2026, em foto de arquivo.",
-    "credito": "Official White House Photo by Daniel Torok"
-   }
-  },
-  {
-   "secao": "Gaza",
-   "titulo": "Israel ataca família de filho do líder do Hamas, e ministério de Gaza conta 1.705 mortos desde a trégua",
-   "linhaFina": "Izzeldeen al-Hayya sobrevive ao bombardeio em Gaza, mas parentes ficam feridos. O Hamas acusa Israel de violar o cessar-fogo; o Exército israelense não comenta o ataque.",
-   "resumo": "Um ataque aéreo israelense atingiu nesta sexta o apartamento da família de um filho do líder do Hamas, Khalil al-Hayya, na Cidade de Gaza. Ele sobreviveu, mas parentes ficaram feridos. Outros ataques mataram quatro palestinos. Pelas contas do Ministério da Saúde de Gaza, controlado pelo Hamas, já são mais de 1.700 mortos desde o cessar-fogo.",
-   "texto": [
-    "Um ataque aéreo israelense atingiu nesta sexta-feira (27) o apartamento da família de Izzeldeen al-Hayya, filho do líder do Hamas, Khalil al-Hayya. O prédio fica no bairro de Al Rimal, no oeste da Cidade de Gaza. Ele e a família sobreviveram, mas vários parentes ficaram feridos, segundo a Al Jazeera e a agência EFE. Outros ataques mataram quatro palestinos no mesmo dia.",
-    "Pelos números do Ministério da Saúde de Gaza, controlado pelo Hamas, pelo menos 1.705 pessoas morreram e 6.163 ficaram feridas desde o cessar-fogo de outubro de 2025. Só na quinta-feira (26), foram dez mortos. O total desde 7 de outubro de 2023, quando o ataque do Hamas matou 1.200 pessoas em Israel e levou 251 reféns, chega a 74.772, segundo o mesmo ministério.",
-    "O Hamas chamou o ataque de \"ato covarde\" e acusou Israel de tentar assassinar o filho do líder e de continuar violando o acordo de cessar-fogo. Khalil al-Hayya chefia o grupo desde julho de 2026 e escapou de um ataque israelense em Doha, no Catar, em 2025. O grupo citou ameaças do ministro da Defesa israelense, Israel Katz.",
-    "O Exército de Israel não se pronunciou sobre o ataque, segundo a EFE. Informou que desmontou quatro instalações de armas do braço militar do Hamas na Cidade de Gaza na noite anterior. Segundo o Times of Israel, os militares também disseram ter matado dois \"terroristas\" que trabalhavam como vigias de uma clínica dos Médicos Sem Fronteiras. A organização disse estar \"devastada e indignada\" com a morte de dois colegas e afirma que 17 funcionários seus já morreram em Gaza.",
-    "Os ataques seguiram em outros pontos do território. Em Jabalia, um drone atingiu um veículo e matou Khaled Assaf, segundo a agência palestina Wafa; três corpos foram encontrados em Rafah, e uma criança ficou ferida em Khan Younis. O Exército israelense afirmou que o hospital Al-Ahli Baptist abrigava um centro de interrogatório do Hamas, acusação que o grupo chamou de ridícula. A Diocese Episcopal de Jerusalém, responsável pelo hospital, disse desconhecer esse centro, segundo a Al Jazeera."
-   ],
-   "fontes": [
-    {
-     "nome": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/27/israel-kills-four-in-gaza-as-hamas-chief-al-hayyas-son-survives-strike"
-    },
-    {
-     "nome": "EFE, via Infobae",
-     "url": "https://www.infobae.com/america/agencias/2026/11/27/hamas-condena-un-ataque-israeli-contra-el-hijo-de-su-dirigente-en-la-franja-de-gaza/"
-    },
-    {
-     "nome": "The Times of Israel",
-     "url": "https://www.timesofisrael.com/liveblog-november-27-2026/"
+     "nome": "Suno — mercado de sexta",
+     "url": "https://www.suno.com.br/noticias/ibovespa-hoje-27-novembro-trabuco-dolar-queda/"
     }
    ]
   },
   {
-   "secao": "Argentina",
-   "titulo": "Senado argentino aprova suspender as prévias de 2027 e transforma em lei o freio às apostas online",
-   "linhaFina": "A suspensão das PASO passa por 43 a 29 e segue para a Câmara. A lei contra o vício em jogo, aprovada por 72 a 0, proíbe menores nas plataformas e restringe a publicidade.",
-   "resumo": "O Senado da Argentina aprovou a suspensão das primárias obrigatórias de 2027, uma vitória do governo Milei que ainda depende da Câmara. Por unanimidade, os senadores também transformaram em lei um projeto que proíbe menores de apostar online e restringe a propaganda das casas de apostas.",
+   "secao": "Contas públicas",
+   "titulo": "STF marca para 11 de dezembro julgamento de súmula que pode barrar leis sem fonte de custeio",
+   "linhaFina": "A proposta de Gilmar Mendes declara inconstitucional a lei que cria gasto obrigatório ou corta imposto sem estimar o impacto e sem compensação. Se aprovada, vale para todos os tribunais.",
+   "resumo": "O Supremo vai julgar a partir de 11 de dezembro uma súmula que pode derrubar leis que criam gastos ou cortam impostos sem dizer de onde sai o dinheiro. A proposta é do ministro Gilmar Mendes. A Advocacia-Geral da União apoia e quer que a regra alcance também projetos ainda em tramitação.",
    "texto": [
-    "O Senado da Argentina aprovou na quinta-feira (26), por 43 votos a 29, a suspensão das primárias obrigatórias de 2027. As PASO, primárias abertas, simultâneas e obrigatórias, só saem do calendário se a Câmara dos Deputados também aprovar. Na mesma sessão, os senadores aprovaram por 72 a 0 a lei de prevenção da ludopatia, o vício em jogo, que proíbe menores de apostar em plataformas online.",
-    "O governo de Javier Milei argumenta que as primárias geram desgaste desnecessário e encarecem a eleição, segundo o Diario Popular. O Congresso já as tinha suspendido em 2025, só para aquele ano; sem nova lei, voltariam em 2027. A chefe do bloco governista A Liberdade Avança, Patricia Bullrich, defende acabar de vez com elas. \"Eram umas PASO inventadas\", disse, segundo a Noticias Argentinas.",
-    "O texto prevê ainda impedir a candidatura de condenados em segunda instância por crime doloso, a chamada Ficha Limpa, permitir a filiação partidária digital, cortar pela metade o tempo de propaganda eleitoral gratuita e tornar obrigatório o debate presidencial no segundo turno, segundo o portal El1. Sem as primárias, cada partido escolheria seus candidatos pelas próprias regras, até 30 de agosto.",
-    "O peronismo votou contra. O líder do bloco justicialista, José Mayans, chamou a proposta de \"mais uma mentira do governo\". Maximiliano Abad, da UCR, apoiou a suspensão a pedido dos governadores radicais e disse que a Ficha Limpa \"não é proscrição, não é contra ninguém\".",
-    "A lei de ludopatia já tinha passado pela Câmara em 2024 e agora está aprovada. Ela restringe publicidade, promoção e patrocínio de apostas online em redes sociais, na televisão e em camisas de times, e exige verificação biométrica de idade. O Poder Executivo terá 120 dias para regulamentá-la. O Senado também aprovou, por 71 votos, um projeto contra o jogo ilegal que prevê bloqueio de sites não autorizados."
+    "O Supremo começa a julgar em 11 de dezembro uma súmula contra as pautas-bomba, leis que criam gasto ou cortam imposto sem compensação. A data foi marcada pelo presidente da Corte, Edson Fachin, segundo a Agência Brasil, reproduzida pela CartaCapital.",
+    "A proposta é do ministro Gilmar Mendes, de junho deste ano. O texto declara inconstitucional a lei ou o ato normativo que crie ou altere despesa obrigatória, conceda benefício fiscal ou implique renúncia de receita sem estimativa prévia de impacto no orçamento e sem medidas de compensação, como exige a Lei de Responsabilidade Fiscal. A regra valeria para União, estados, Distrito Federal e municípios.",
+    "O julgamento será no plenário virtual, de 11 a 18 de dezembro, segundo a Agência Brasil e o Francês News. Um pedido de vista ou de destaque de qualquer ministro pode interromper a votação. Se aprovada, a súmula passa a ser obrigatória para todos os tribunais do país, em qualquer instância.",
+    "A Advocacia-Geral da União apoia a proposta e diz que ela \"assegura a prudência fiscal\". O órgão quer ir além: pede que a tese alcance também projetos de lei sem fonte de custeio, e não só leis já aprovadas. Segundo a Agência Brasil e o Francês News, a ideia surgiu depois de uma reunião em que o atual ministro da Fazenda, Dario Durigan, levou a Fachin e a Gilmar preocupação com projetos de grande impacto fiscal aprovados pelo Congresso.",
+    "As reportagens consultadas não registraram ainda reação de parlamentares à proposta. O novo Congresso, eleito em outubro, toma posse em fevereiro."
    ],
    "fontes": [
     {
-     "nome": "Diario Popular",
-     "url": "https://www.diariopopular.com.ar/politica/el-senado-aprobo-la-suspension-las-paso-2027-y-sanciono-la-ley-ludopatia-n931177"
+     "nome": "Agência Brasil, via CartaCapital",
+     "url": "https://www.cartacapital.com.br/justica/stf-marca-para-dezembro-analise-sobre-pautas-bomba/"
     },
     {
-     "nome": "El1",
-     "url": "https://el1.com.ar/politica/nacional-politica/el-senado-convirtio-en-ley-el-proyecto-de-prevencion-de-la-ludopatia-y-otorgo-media-sancion-a-la-reforma-electoral"
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/stf-marca-para-11-de-dezembro-analise-de-sumula-sobre-pautas-bomba"
     },
     {
-     "nome": "Noticias Argentinas",
-     "url": "https://noticiasargentinas.com/politica/el-senado-sesionara--manana-con-la-suspension-de-las-paso-y-la-ley-de-ludopatia-como-ejes-centrales_a6b076749790b0872f31c5332"
+     "nome": "Francês News",
+     "url": "https://francesnews.com.br/post/2026/11/28/47698-supremo-pode-travar-pautas-bomba-do-congresso-julgamento-de-sumula-proposta-por-gilmar-comeca-dia-11"
     }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-28/mundo-4.jpg",
-    "legenda": "O presidente argentino Javier Milei em reunião com Donald Trump, em foto de arquivo.",
-    "credito": "Official White House Photo by Molly Riley"
-   }
+   ]
   }
  ],
- "cultura": [
+ "politica": [
   {
-   "secao": "Entrevista",
-   "titulo": "Reverendo Jeferson, de Tupã: “Nós, cristãos, temos um sério problema de memória”",
-   "linhaFina": "A entrevista completa do pastor da Igreja Presbiteriana de Tupã, gravada antes do culto de Ação de Graças: da origem bíblica da data ao recado final ao leitor.",
-   "resumo": "O Reverendo Jeferson Alfredo Pereira, pastor da Igreja Presbiteriana de Tupã, fala da origem bíblica da Ação de Graças, da herança dos puritanos, do Natal e de como agradecer num ano difícil. A conversa foi gravada em 24 de novembro, antes do culto. Esta é a versão completa, editada para leitura.",
+   "secao": "Educação",
+   "titulo": "Artigo incluído na lei do exame de Medicina pode livrar 99 cursos mal avaliados de medidas do MEC",
+   "linhaFina": "O trecho entrou no relatório horas antes da votação, a pedido da bancada do União Brasil, e Lula não o vetou. O MEC ainda analisa o alcance; a maioria dos cursos é privada.",
+   "resumo": "Uma lei sancionada por Lula em novembro pode anular as medidas aplicadas pelo MEC a 99 cursos de Medicina que foram mal no exame nacional do setor. O artigo foi incluído no último momento, a pedido de deputados do União Brasil. O MEC diz que ainda estuda o efeito.",
    "texto": [
-    "O Reverendo Jeferson Alfredo Pereira, pastor da Igreja Presbiteriana de Tupã, conversou com Junior Neves, editor do A Nevasca, em 24 de novembro, dois dias antes do culto de Ação de Graças da igreja. A reportagem especial de 26 de novembro usou trechos dessa conversa. Esta é a entrevista completa, editada para leitura: cortamos repetições e digressões, sem mudar o sentido das respostas.",
-    "Junior Neves: Qual é a origem bíblica de separar um dia para dar graças a Deus?",
-    "Reverendo Jeferson: A origem bíblica para agradecer ao Senhor por todas as coisas não nasce no Novo Testamento, vem do Antigo. O povo de Israel tinha festas solenes, como a Festa dos Tabernáculos. Eram celebrações de gratidão, e o Salmo 100 já fala disso: “Entrai por suas portas com ações de graças”. No Novo Testamento, o apóstolo Paulo escreve, em 1 Tessalonicenses 5.18: “Em tudo dai graças, porque esta é a vontade de Deus em Cristo Jesus para convosco”. Então a origem bíblica é dupla: cerimonial no Antigo Testamento e, na Nova Aliança, um mandamento ético do Senhor para vivermos em constante gratidão.",
-    "Reverendo Jeferson: Gosto de pensar no sétimo dia, quando Deus descansa: o próprio Deus, olhando tudo o que fez, e tudo era muito bom. Nós separamos um dia específico no ano para agradecer, para tentar, naquele dia, ter uma cosmovisão diferente: não reclamar, não murmurar. É estar preparado para uma celebração de agradecimento, e isso faz muito bem ao cristão.",
-    "Junior Neves: Os peregrinos que celebraram a primeira Ação de Graças nos Estados Unidos, em 1621, vinham da tradição puritana e calvinista. O que essa herança tem a ver com a Igreja Presbiteriana do Brasil hoje?",
-    "Reverendo Jeferson: Tem tudo a ver, porque a gente é uma cepa da mesma raiz. Os peregrinos de 1621 eram herdeiros da Reforma calvinista. Eles entendiam que toda a vida era vivida sob um lema: coram Deo, “diante de Deus”. As bênçãos, materiais ou espirituais, vinham sempre da mão soberana de Deus. Aquela celebração não era simplesmente um festival de colheita. Era o reconhecimento de que, mesmo depois de um inverno devastador, a sobrevivência e a provisão eram dádivas imerecidas do Criador.",
-    "Reverendo Jeferson: Para nós, hoje, isso é herança, porque é a nossa cosmovisão. A teologia do pacto, que nós seguimos, está baseada na soberania de Deus e nos ensina que não somos donos do nosso destino nem daquilo que possuímos. O Senhor é soberano e dono de tudo, e somos agradecidos por Ele colocar as coisas em nossas mãos, como bons mordomos. Celebrar a Ação de Graças é, portanto, um ato de resistência contra a autossuficiência, aquele “cara, olha como eu sou bom, olha como eu conquistei, olha tudo isso que eu tenho”. A gente faz o contrário: agradece ao Senhor, como aqueles peregrinos agradeceram, e depende dele dia após dia, como eles dependiam.",
-    "Junior Neves: O senhor mencionou o carpe diem. Ele não seria simplesmente curtir a vida?",
-    "Reverendo Jeferson: Se a gente o divorciar do coram Deo, sim. Pense na faca com que você passa manteiga no pão: se você a divorcia da sua ética, do seu cristianismo, pode matar alguém com ela. Então o carpe diem, divorciado do coram Deo, dessa dependência e dessa gratidão ao Senhor por tudo, se torna libertinagem. A linha entre liberdade e libertinagem é muito tênue, e é o Espírito Santo de Deus, na nossa vida, que nos faz discernir. Cada dia é uma nova oportunidade de fazer, para a glória de Deus, o que eu não fiz ontem. Outra coisa importante da Igreja Presbiteriana do Brasil: quer comamos, quer bebamos, quer façamos qualquer outra coisa, tudo se faça para a glória de Deus. Coram Deo.",
-    "Junior Neves: Os puritanos não guardavam o Natal, mas guardavam dias de ação de graças. Como a Igreja Reformada separa uma coisa da outra?",
-    "Reverendo Jeferson: Quando falamos dos puritanos, não podemos nos basear só no que aquele povo fazia naquela época. Eles são um bom exemplo, são nossos peregrinos e antepassados, mas não é só isso que forma a Igreja. A Igreja é constituída da Palavra de Deus, da cultura e da história através dos tempos. Hoje o Natal não é apenas a celebração do nascimento de Cristo: virou luzes, música e comércio. Os puritanos não guardavam o Natal, primeiro, porque não tinham informações exatas sobre o nascimento de Cristo. E eu penso que preferiam agradecer em um dia específico do ano e viver todos os dias o nascimento de Cristo, em vez de agradecer em um só dia e não ter um coração grato nos outros. Essa é a grande diferença entre a Ação de Graças e o Natal.",
-    "Reverendo Jeferson: Para nós, hoje, é mais comum porque há uma certa liberdade cultural. Temos irmãos que têm árvore de Natal, presentes e decoração, e outros que, como os puritanos do passado, não celebram o Natal. Estão todos em comunhão. Lembro como se fosse ontem: cheguei à igreja depois do Natal, olhei para uma criança e perguntei o que ela tinha dado de presente. A mãe puxou a criança, olhou nos meus olhos e disse: “Pastor, nós não celebramos o Natal lá em casa”. Fiquei constrangido, mas é uma liberdade da pessoa não trocar presentes nesse dia. Nós trocamos porque, de novo, eu penso que a ação de graças em novembro ecoa no Natal, em 25 de dezembro: temos um coração grato porque lembramos o nascimento do nosso Salvador.",
-    "Reverendo Jeferson: Hoje temos um Natal muito comercial e um Dia de Ação de Graças muito familiar. Mesmo quem não vai à igreja na quinta-feira, de alguma maneira lembra da data e, no almoço, no jantar ou no fim de semana seguinte, agradece a Deus.",
-    "Junior Neves: Quem não guarda o Natal não estaria adotando um pensamento judaizante?",
-    "Reverendo Jeferson: Na minha visão, bem pequena, e deixe-me fazer um comparativo perigoso: os fariseus eram um partido judeu que guardava as leis de Deus. No afã de guardar, criaram inúmeras outras leis sobre leis, e hoje, quando se fala em fariseu, não se lembra de alguém que quer defender a Palavra de Deus, mas de alguém religioso. Os puritanos também foram mal interpretados durante muitos anos. No afã de fazer tudo para Deus, buscavam base concreta na Palavra, e para a comemoração do Natal não havia nada ali. Por isso eu não acho que seja judaizante. Judaizante seria, por exemplo, quem hoje, na Páscoa, come ervas amargas e assa o cordeiro, algo do Antigo Testamento que, na Nova Aliança, não existe mais.",
-    "Reverendo Jeferson: A interpretação puritana era que a Ação de Graças não estava acima do nascimento de Cristo, mas era um dia que se podia separar sem a consciência pesada de perguntar se foi naquele dia que Jesus nasceu ou se é certo trocar presentes. Os puritanos tinham muito esse pensamento de comunhão e, de novo, o coram Deo: glorificar o Senhor em tudo o que se faz.",
-    "Junior Neves: O Catecismo de Heidelberg chama a vida cristã de vida de gratidão. Por que ter um dia especial, se agradecer deveria ser todos os dias?",
-    "Reverendo Jeferson: Quando Zacarias Ursino escreveu o Catecismo de Heidelberg, ele propôs que a nossa vida inteira fosse de gratidão, lembrada todos os dias. O Dia de Ação de Graças nada mais é do que a ênfase, o ápice dessa vida de gratidão. Nesse dia a gente para e lembra de todos os outros dias do ano em que já viveu em gratidão, comendo, bebendo e trabalhando para a glória de Deus, e agradece. O catecismo é uma orientação para que a gente não esqueça. Nós, cristãos, temos um sério problema de memória: a gente esquece muito rápido das bênçãos de Deus e lembra constantemente das dificuldades. Mas não podemos deixar de lado esse dia, porque nele a gente, solenemente, de modo muito cuidadoso com esse termo, para e lembra, em comunhão, como igreja.",
-    "Junior Neves: Então o dia tem um efeito simbólico?",
-    "Reverendo Jeferson: Tem um efeito de apontar: olha, nossa vida deve ser assim. Nem todo dia a gente acorda agradecendo. Tem dia que acorda apressado, tem dia que acorda doente, e nem todos sabem ser gratos em tudo. Dar graças a Deus por todas as coisas é algo que o Espírito Santo faz no coração de cada um. E, quanto mais velho a gente vai ficando, e aqui cuidado com o termo, quanto mais vovô eu vou ficando, mais crítico eu fico. Isso é complicado. Por isso o catecismo nos lembra de ter uma vida inteira de gratidão.",
-    "Junior Neves: Há quanto tempo a Igreja Presbiteriana de Tupã realiza o culto de Ação de Graças? Tem alguma história marcante dessa celebração?",
-    "Reverendo Jeferson: Nossa igreja celebra o culto de Ação de Graças há, no mínimo, quatro anos, que é o tempo em que eu estou pastoreando aqui. Não sei se, nos 77 anos da igreja, houve outra época com esse bom costume, mas, desde que cheguei a Tupã, o conselho deliberou celebrar o dia de maneira especial. O momento mais marcante é o da famosa Mesa da Comunhão, que ecoa várias vezes durante o ano e nasceu da Ação de Graças. A cada ano temos a oportunidade de testemunhar, e os irmãos ficam esperando uns dos outros o que cada um tem para contar.",
-    "Reverendo Jeferson: Neste ano tivemos algo muito grande: um irmão que enfrentou um câncer. Foram mais de 30 dias de tratamento, indo e voltando, com a igreja e os irmãos orando por ele. Quando ele chegou e testemunhou que estava curado, foi tremendo. Fica a gratidão a Deus, que permite uma doença grave dessas e cura por meio do tratamento, da constância e da disposição de seguir o tratamento. A gente sabe que é a mão do Senhor fazendo. Não temos uma única história do culto de Ação de Graças, mas a cada celebração anual temos ótimas histórias marcantes, que guardamos no coração.",
-    "Junior Neves: Ou seja, o culto celebra as bênçãos que Deus fez na vida da igreja?",
-    "Reverendo Jeferson: Isso. Ele celebra a gratidão, e não só a do ano: são 77 anos em que a gente entende que Deus mantém as nossas portas abertas. Nos últimos quatro anos, separamos um dia e um culto para dizer ao Senhor que Ele tem sido muito bom conosco.",
-    "Junior Neves: Como vai ser o culto de quinta-feira? (Pergunta feita antes do culto, realizado em 26 de novembro.)",
-    "Reverendo Jeferson: Começa às 19h30. Não temos um tema específico. O culto reúne toda a nossa Igreja Presbiteriana do Brasil em Tupã, hoje com aproximadamente 26 famílias convidadas. O texto base provavelmente será 1 Tessalonicenses 5.18, “Em tudo dai graças”, que é a convocação de Paulo ao povo de Deus, com coração grato. Logo após o culto temos a Mesa da Comunhão: cada família traz um prato, e as famílias que não podem contribuir são abençoadas pelas demais. É um momento de sorriso, de felicidade. O culto é mais enxuto, menor que o culto solene de domingo, para haver tempo da celebração depois e dos testemunhos que sempre compartilhamos durante a mesa.",
-    "Junior Neves: Num ano difícil para muitas famílias, o que significa agradecer a Deus mesmo assim?",
-    "Reverendo Jeferson: A Igreja Presbiteriana do Brasil em Tupã tem pregado constantemente, nos 52 domingos do ano, a respeito da fé em Deus. Não temos escondido o que a Palavra do Senhor nos promete: dias ainda mais difíceis. Os dias são difíceis, o amor tem esfriado. A nossa esperança é que celebrações como essa reanimem a nossa fé, fortaleçam os joelhos trôpegos e as mãos fracas. Esse é um dia especial para olharmos de novo para o Senhor, e não para os problemas.",
-    "Reverendo Jeferson: Não é fazer de conta, do tipo “deixa eu fazer de conta aqui, porque daqui a pouco volto para casa, e lá é de verdade”. Às vezes o culto é tão bom que a gente não quer voltar para casa, porque lá em casa a louça ainda está na pia do domingo ao meio-dia. Mas, quando celebramos a Ação de Graças, celebramos na fé de que o Senhor vai cuidar do seu povo. O pão nosso de cada dia Ele nos dá hoje, cuida do seu povo, abraça o seu povo. Ainda que os dias sejam difíceis e possam ficar mais difíceis antes da volta de Cristo, a nossa esperança é que o Senhor guardará o seu povo até aquele grande dia.",
-    "Junior Neves: Para uma pessoa que não é cristã e vê esse dia como uma festa americana, o que o senhor diria?",
-    "Reverendo Jeferson: Eu diria que a gente não importa dos americanos somente coisas ruins, e que o que celebramos aqui não vem deles. A Ação de Graças vem da Palavra de Deus, das Sagradas Escrituras. Não vem somente do povo puritano. É o nosso respirar de todos os dias, porque, como diz o Catecismo de Heidelberg, a nossa vida é uma vida de gratidão. Por isso eu convido quem talvez não compreenda, ou não concorde com essa festa americana, a estar conosco no culto, às 19h30, a ouvir a Palavra de Deus e, quem sabe, o Espírito Santo o convença de que agradecer é muito melhor do que reclamar.",
-    "Junior Neves: Que mensagem o senhor deixaria para o leitor do A Nevasca?",
-    "Reverendo Jeferson: Existe um Deus todo-poderoso, eterno e misericordioso, que merece a nossa gratidão. Merece que a gente pare e diga: “Senhor, muito obrigado”. Mesmo que a gente não O conheça profundamente, mesmo que não O conheça o suficiente, e para alguns leitores pode ser assim, precisamos parar e dizer: “Senhor, muito obrigado, de verdade, por todas as bênçãos que o Senhor tem nos dado”.",
-    "A Nevasca agradece ao Reverendo Jeferson pela entrevista e pela generosidade com que recebeu o jornal."
+    "Um artigo da lei do Enamed, o exame nacional dos cursos de Medicina, pode anular as medidas contra 99 cursos com mau desempenho. A Lei 15.527, sancionada por Lula em 6 de novembro, diz que só valem para aplicar medidas contra cursos as avaliações feitas depois da sua publicação, segundo a Gazeta do Povo e a Folha de S.Paulo, reproduzida pelo ICL Notícias.",
+    "No primeiro Enamed, de 2025, 107 dos 350 cursos avaliados tiveram nota 1 ou 2, numa escala de 1 a 5. Desses, 99 estão sob a fiscalização direta do MEC, a maioria de instituições privadas. Em março, o ministério aplicou medidas cautelares. Segundo a Folha, 8 cursos tiveram o vestibular suspenso, 12 perderam metade das vagas, 33 perderam um quarto, e 42 passaram a ser supervisionados; a reportagem não detalha os demais.",
+    "O trecho que muda isso, o artigo 14, entrou numa nova versão do relatório às 10h50 de 15 de outubro, horas antes da votação na comissão especial, segundo a Folha. O relator da medida provisória que deu origem à lei, deputado Dr. Luizinho (PP-RJ), atendeu a um pedido da bancada do União Brasil. O deputado Moses Rodrigues (União-CE), presidente de uma associação de mantenedoras, confirmou a demanda. Dr. Luizinho disse à Gazeta que o governo participou da negociação e que o MEC concordou.",
+    "O MEC informou que sua consultoria jurídica analisa o alcance do artigo e que \"ainda não há conclusão\". Também afirma que as medidas de março não são penalidades, e sim cautelares. Lula vetou outro trecho da lei, mas não esse. Entidades das faculdades privadas defendem a revogação das medidas, e o pesquisador Mário Scheffer, da USP, disse à Folha que a anistia \"não é bem-vinda\".",
+    "No exame, 67% dos formandos atingiram a proficiência esperada, segundo dados do Inep citados pela Gazeta. Nas faculdades privadas com fins lucrativos, foram 57,2%; nas federais, 83,1%. Os resultados da segunda edição do Enamed estão previstos para dezembro, e o MEC avalia oficializar a revogação das medidas antes disso, segundo a Folha."
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "Quem atingiu a proficiência no Enamed",
+    "subtitulo": "Formandos com desempenho adequado, em %",
+    "sufixo": "%",
+    "casas": 1,
+    "dados": [
+     {
+      "rotulo": "Federais",
+      "valor": 83.1
+     },
+     {
+      "rotulo": "Média geral",
+      "valor": 67.0
+     },
+     {
+      "rotulo": "Privadas com fins lucrativos",
+      "valor": 57.2,
+      "destaque": true
+     }
+    ],
+    "fonte": {
+     "nome": "Inep, via Gazeta do Povo",
+     "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/governo-lula-aceitou-acordo-que-pode-anistiar-99-cursos-de-medicina-com-mau-desempenho/"
+    }
+   },
+   "fontes": [
+    {
+     "nome": "Gazeta do Povo",
+     "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/governo-lula-aceitou-acordo-que-pode-anistiar-99-cursos-de-medicina-com-mau-desempenho/"
+    },
+    {
+     "nome": "Folha de S.Paulo, via ICL Notícias",
+     "url": "https://iclnoticias.com.br/lei-do-enamed-livra-de-punicoes-99-cursos/"
+    }
+   ]
+  },
+  {
+   "secao": "Pesquisa",
+   "titulo": "Forças Armadas, PF e Igreja Católica lideram confiança dos brasileiros; STF fica com 50% e Câmara, 46%",
+   "linhaFina": "Pesquisa Brazil Pulse feita nesta semana põe Polícia Federal e Igreja Católica logo atrás dos militares. Congresso fecha a lista das dez instituições.",
+   "resumo": "Três em cada quatro brasileiros dizem confiar nas Forças Armadas, segundo pesquisa Brazil Pulse feita nesta semana. A Polícia Federal e a Igreja Católica vêm logo depois. O Supremo tem a confiança de metade dos entrevistados, e a Câmara e o Senado ficam no fim da lista.",
+   "texto": [
+    "As Forças Armadas são a instituição em que os brasileiros mais confiam, com 74%, segundo pesquisa Brazil Pulse divulgada nesta semana. A Polícia Federal tem 73% e a Igreja Católica, 72%, um empate técnico pela margem de erro. O Supremo Tribunal Federal aparece com 50%, à frente apenas do Senado, com 48%, e da Câmara dos Deputados, com 46%.",
+    "O instituto ouviu 2 mil pessoas com 16 anos ou mais em 25 e 26 de novembro, segundo a TV Sim Brasil e o Diário do Acre. A margem de erro é de 2,2 pontos percentuais, com 95% de confiança. A pesquisa não mede intenção de voto.",
+    "No meio da lista estão as igrejas evangélicas, com 63%, a imprensa, com 57%, o Tribunal Superior Eleitoral, com 54%, e a Presidência da República, com 53%. Em relação a setembro, as Forças Armadas subiram de 68% para 74%, as igrejas evangélicas de 56% para 63% e a Presidência de 46% para 53%. A PF caiu dois pontos.",
+    "A TV Sim Brasil lembra que, em setembro, outras pesquisas mediram 56% de desconfiança no STF, mas ressalva que as metodologias são diferentes e não permitem comparação direta. Segundo a Revista Sociedade Militar, que cita reportagem do UOL, a mesma pesquisa mostra 42% de pessimistas e 37% de otimistas com a economia."
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "Em quem os brasileiros confiam",
+    "subtitulo": "Entrevistados que dizem confiar em cada instituição, em %",
+    "sufixo": "%",
+    "casas": 0,
+    "dados": [
+     {
+      "rotulo": "Forças Armadas",
+      "valor": 74,
+      "destaque": true
+     },
+     {
+      "rotulo": "Polícia Federal",
+      "valor": 73
+     },
+     {
+      "rotulo": "Igreja Católica",
+      "valor": 72
+     },
+     {
+      "rotulo": "Igrejas evangélicas",
+      "valor": 63
+     },
+     {
+      "rotulo": "Imprensa",
+      "valor": 57
+     },
+     {
+      "rotulo": "TSE",
+      "valor": 54
+     },
+     {
+      "rotulo": "Presidência",
+      "valor": 53
+     },
+     {
+      "rotulo": "STF",
+      "valor": 50
+     },
+     {
+      "rotulo": "Senado",
+      "valor": 48
+     },
+     {
+      "rotulo": "Câmara",
+      "valor": 46
+     }
+    ],
+    "fonte": {
+     "nome": "Brazil Pulse, via TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/28/forcas-armadas-instituicao-mais-confiavel-brasil"
+    }
+   },
+   "fontes": [
+    {
+     "nome": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/28/forcas-armadas-instituicao-mais-confiavel-brasil"
+    },
+    {
+     "nome": "Diário do Acre",
+     "url": "https://diariodoacre.com.br/forcas-armadas-lideram-ranking-de-confianca-dos-brasileiros-aponta-pesquisa/"
+    },
+    {
+     "nome": "Revista Sociedade Militar",
+     "url": "https://www.sociedademilitar.com.br/2026/11/forcas-armadas-se-tornam-a-instituicao-mais-confiavel-do-brasil-com-aprovacao-de-74-dos-entrevistados-em-nova-pesquisa-nacional-fplv.html"
+    },
+    {
+     "nome": "Revista Oeste",
+     "url": "https://revistaoeste.com/politica/forcas-armadas-sao-a-instituicao-em-que-os-brasileiros-mais-confiam-sugere-pesquisa/"
+    }
+   ]
+  },
+  {
+   "secao": "STF",
+   "titulo": "Van Hattem tem dois votos para virar réu por discursos na tribuna, e Senado vai ao STF defender a imunidade",
+   "linhaFina": "Dino e Moraes aceitaram a denúncia por calúnia e injúria contra um delegado da PF. Zanin levou o caso ao plenário presencial, ainda sem data.",
+   "resumo": "Dois ministros do Supremo já votaram para tornar réu o deputado Marcel van Hattem, do Novo, por críticas feitas na tribuna a um delegado da Polícia Federal. O julgamento saiu do plenário virtual e não tem data. O Senado mandou sua advocacia defender a imunidade dos parlamentares.",
+   "texto": [
+    "Os ministros Flávio Dino e Alexandre de Moraes votaram para tornar réu o deputado Marcel van Hattem (Novo-RS) por calúnia e injúria. As acusações envolvem o então delegado da Polícia Federal Fábio Shor. Van Hattem foi eleito senador em outubro. As acusações se referem a discursos feitos na tribuna da Câmara. Um pedido de destaque do ministro Cristiano Zanin levou o caso ao plenário presencial da Primeira Turma, ainda sem data, segundo a BBC News Brasil.",
+    "A denúncia da Procuradoria-Geral da República, de 2025, trata de quatro episódios de 2024. Van Hattem chamou Shor de \"covarde\" e de \"abusador de autoridade\" e falou em \"relatórios absolutamente fraudulentos contra pessoas inocentes\". Shor hoje assessora o gabinete de Moraes. A PGR diz que a crítica foi feita de forma abusiva; somadas, as penas máximas chegam a quatro anos.",
+    "Dino é o relator. O julgamento começou no plenário virtual em 20 de novembro, e Moraes antecipou o voto no dia seguinte, acompanhando o relator. No voto, Moraes afirmou que a imunidade não pode servir de \"verdadeiro escudo protetivo para a prática de atividades ilícitas\". Cabe à presidente da Turma, Cármen Lúcia, marcar a nova data.",
+    "A reação veio do Congresso. Em 24 de novembro, o presidente do Senado, Davi Alcolumbre (União-AP), determinou que a Advocacia do Senado atue no STF em defesa da imunidade, depois de cobrança do líder da oposição, Rogério Marinho (PL-RN), para quem excessos devem ser julgados pelos conselhos de ética. Na Câmara, deputados discutiram mecanismos para proteger o colega, segundo a Gazeta do Povo. \"A imunidade parlamentar é material para o uso da tribuna\", disse Van Hattem à BBC.",
+    "Se a maioria da Turma aceitar a denúncia, Van Hattem vira réu e abre-se uma ação penal, com direito de defesa e novo julgamento, que pode ou não terminar em condenação. O caso corre enquanto o deputado se prepara para assumir uma cadeira no Senado em fevereiro."
    ],
    "fontes": [
     {
-     "nome": "Entrevista do A Nevasca com o Reverendo Jeferson Alfredo Pereira, gravada em 24/11/2026"
+     "nome": "BBC News Brasil, via O Povo",
+     "url": "https://www.opovo.com.br/agencia/bbc/2026/11/25/julgamento-de-van-hattem-no-stf-e-o-primeiro-round-da-guerra-entre-senado-e-supremo-em-2027.html"
+    },
+    {
+     "nome": "Gazeta do Povo — resumo da semana",
+     "url": "https://www.gazetadopovo.com.br/republica/resumo-da-semana-camara-desafia-stf-para-salvar-mandato-e-imunidade-de-van-hattem/"
+    },
+    {
+     "nome": "Gazeta do Povo — Flávio defende Van Hattem",
+     "url": "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-questiona-stf-e-defende-imunidade-parlamentar-de-van-hattem/"
+    },
+    {
+     "nome": "Revista Oeste",
+     "url": "https://revistaoeste.com/politica/stf-decide-se-van-hattem-vira-reu-por-discurso-na-camara/"
     }
+   ]
+  },
+  {
+   "secao": "Planalto",
+   "titulo": "Lula pede desculpas à família de FHC e admite gafe depois de chamá-lo de \"morto-vivo\"",
+   "linhaFina": "O ex-presidente tem 95 anos e Alzheimer em estágio avançado. O presidente do PSDB, Aécio Neves, tinha chamado a fala de \"lamentável\".",
+   "resumo": "Um dia depois de chamar Fernando Henrique Cardoso de morto-vivo, Lula pediu desculpas à família do ex-presidente e reconheceu que errou. FHC tem 95 anos e Alzheimer avançado. O pedido veio numa transmissão ao vivo neste sábado.",
+   "texto": [
+    "O presidente Lula pediu desculpas neste sábado (28) à família de Fernando Henrique Cardoso, um dia depois de chamar o ex-presidente de \"morto-vivo\". FHC tem 95 anos e Alzheimer em estágio avançado. Lula reconheceu que cometeu uma gafe, segundo a Agência Brasil e a Gazeta do Povo.",
+    "O pedido foi feito numa transmissão ao vivo nas redes sociais com o deputado André Janones, a mesma em que Lula defendeu Luiz Carlos Trabuco e o ministro da Educação anunciou o Pé-de-Meia Universitário, segundo o O Povo.",
+    "A fala original foi feita na sexta-feira (27), em agenda no Hospital Universitário Gaffrée e Guinle, no Rio de Janeiro. Lula contou ter visitado FHC e disse que o ex-presidente \"não vive, na verdade é um morto-vivo\", segundo a Gazeta do Povo e o Metrópoles. Na mesma agenda, Lula, de 81 anos, disse estar em melhor forma do que aos 57, quando assumiu a Presidência pela primeira vez.",
+    "Em nota, o presidente nacional do PSDB, Aécio Neves, chamou a fala de \"lamentável\" e disse que FHC deve ser lembrado pela contribuição que deu ao país. Fernando Henrique está interditado judicialmente desde abril de 2026, por decisão pedida pela família.",
+    "No início do mês, um influenciador filmou a casa do ex-presidente, e a Polícia Civil de São Paulo investiga o caso, segundo a Gazeta do Povo."
    ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-28/pastor-entrevista.jpg",
-    "legenda": "O Reverendo Jeferson Alfredo Pereira, pastor da Igreja Presbiteriana de Tupã, no púlpito da igreja.",
-    "credito": "Foto: Junior Neves"
-   }
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-pede-desculpa-por-fala-sobre-saude-de-fernando-henrique-cardoso"
+    },
+    {
+     "nome": "Gazeta do Povo — desculpas",
+     "url": "https://www.gazetadopovo.com.br/republica/lula-desculpas-chamar-fhc-morto-vivo-admite-gafe/"
+    },
+    {
+     "nome": "Gazeta do Povo — fala original",
+     "url": "https://www.gazetadopovo.com.br/republica/lula-chama-fhc-de-morto-vivo-em-discurso-para-idosos-no-rio/"
+    },
+    {
+     "nome": "O Povo",
+     "url": "https://www.opovo.com.br/noticias/economia/2026/11/28/lula-diz-que-nao-convidaria-levy-para-fazenda-e-afirma-que-trabuco-e-serio-e-de-confianca.html"
+    },
+    {
+     "nome": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/lula-fhc-morto-vivo"
+    }
+   ]
   }
  ],
+ "mundo": [
+  {
+   "secao": "Espanha",
+   "titulo": "Espanha vota neste domingo com o PP de Feijóo à frente nas pesquisas e Sánchez sob pressão",
+   "linhaFina": "A eleição foi antecipada depois que o governo perdeu votações sobre moradia. Pesquisas apontam que PP e Vox juntos passariam das 176 cadeiras da maioria.",
+   "resumo": "Os espanhóis vão às urnas neste domingo numa eleição antecipada. As pesquisas mostram o Partido Popular, de centro-direita, à frente dos socialistas de Pedro Sánchez, e o Vox em crescimento. Somados, os dois partidos da direita teriam maioria, segundo a maior parte dos levantamentos.",
+   "texto": [
+    "A Espanha escolhe neste domingo (29) um novo Parlamento, numa eleição antecipada que pode tirar do poder o socialista Pedro Sánchez, primeiro-ministro desde 2018. A maior parte das pesquisas põe o Partido Popular, de Alberto Núñez Feijóo, à frente, e indica que PP e Vox juntos passariam da maioria de 176 das 350 cadeiras, segundo a InfoMoney e a IstoÉ Dinheiro.",
+    "A eleição estava prevista para 2027, mas foi antecipada depois de uma derrota do governo no Congresso, no início de outubro, quando dois decretos sobre moradia foram rejeitados com o voto contrário do partido catalão Junts. Sánchez convocou a votação dois dias depois de uma manifestação contra o preço dos aluguéis.",
+    "Na pesquisa da 40dB para o El País e a Cadena SER, o PP tem 31,8%, o PSOE 30,9% e o Vox 17,3%; a diferença entre os dois primeiros está dentro da margem de erro. PP, Vox e o regional UPN somariam 187 deputados, e o Vox passaria de 33 para 57. Os institutos Ipsos, GAD3 e NC Report também põem o PP à frente, por 0,5 a 4,7 pontos. A exceção é o CIS, instituto público dirigido por José Félix Tezanos, que dá 34,4% ao PSOE e 24,7% ao PP.",
+    "A média de pesquisas do site Demócrata aponta PP com 128 cadeiras, PSOE com 116 e Vox com 63, o que daria 191 à soma de PP e Vox. Segundo a SocioMétrica, 68,3% dos espanhóis desaprovam a gestão de Sánchez. A divulgação de novas pesquisas está proibida desde terça-feira (24), como manda a lei eleitoral espanhola.",
+    "Se nenhum candidato conseguir 176 votos na primeira votação de investidura, o Parlamento vota de novo 48 horas depois, e basta a maioria simples. Lula visitou Sánchez em Madri em 16 de novembro e disse que seria \"muito importante\" a vitória do socialista, segundo a IstoÉ Dinheiro. A Revista Oeste também acompanha a votação."
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "O que diz a pesquisa 40dB",
+    "subtitulo": "Intenção de voto para o Parlamento espanhol, em %",
+    "sufixo": "%",
+    "casas": 1,
+    "dados": [
+     {
+      "rotulo": "PP (Feijóo)",
+      "valor": 31.8,
+      "destaque": true
+     },
+     {
+      "rotulo": "PSOE (Sánchez)",
+      "valor": 30.9
+     },
+     {
+      "rotulo": "Vox (Abascal)",
+      "valor": 17.3
+     }
+    ],
+    "fonte": {
+     "nome": "40dB, via InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/eleicoes-na-espanha-o-que-dizem-as-ultimas-pesquisas-e-o-que-esta-em-jogo/"
+    }
+   },
+   "fontes": [
+    {
+     "nome": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/eleicoes-na-espanha-o-que-dizem-as-ultimas-pesquisas-e-o-que-esta-em-jogo/"
+    },
+    {
+     "nome": "IstoÉ Dinheiro",
+     "url": "https://istoedinheiro.com.br/eleicoes-espanha-2026-pesquisas-pp-psoe-vox"
+    },
+    {
+     "nome": "Demócrata",
+     "url": "https://www.democrata.es/en/general-elections-spain/the-definitive-survey-of-surveys-feijoo-would-beat-sanchez-on-29n-and-would-add-191-seats-with-vox/"
+    },
+    {
+     "nome": "Revista Oeste",
+     "url": "https://revistaoeste.com/mundo/eleicoes-na-espanha-crise-politica/"
+    }
+   ]
+  },
+  {
+   "secao": "Taiwan",
+   "titulo": "Oposição mantém Taipé nas eleições locais de Taiwan, e partido do governo retoma Taichung",
+   "linhaFina": "Nacionalistas e governistas dividem as prefeituras na apuração parcial. Na véspera, 33 aviões e 8 navios chineses circundaram a ilha.",
+   "resumo": "O Kuomintang, partido de oposição em Taiwan, manteve a prefeitura de Taipé nas eleições locais deste sábado. O Partido Democrático Progressista, do presidente Lai Ching-te, recuperou Taichung, a segunda maior cidade. Na apuração parcial, os dois partidos dividiam as prefeituras.",
+   "texto": [
+    "O Kuomintang, o partido nacionalista que faz oposição ao governo de Taiwan, manteve a prefeitura de Taipé nas eleições locais deste sábado (28). O prefeito Chiang Wan-an se declarou reeleito, e o candidato governista, Puma Shen, reconheceu a derrota, segundo a Al Jazeera e a agência oficial Focus Taiwan. O Partido Democrático Progressista, do presidente Lai Ching-te, recuperou Taichung.",
+    "Na apuração parcial, o Kuomintang também ficou com Nova Taipé, onde Lee Shu-chuan liderava por 50,7% a 48,8% quando a rival reconheceu a derrota, e Taoyuan. O partido do governo ganhou Taichung, a segunda cidade mais populosa, com Ho Hsin-chun, além de Kaohsiung e Tainan, onde Chen Ting-fei será a primeira mulher a governar a cidade. Na contagem das 20h50 de Taipé, cada partido tinha nove prefeituras e condados, um independente vencia na cidade de Hsinchu, e três seguiam indefinidos.",
+    "O resultado é melhor para os governistas do que o de 2022, quando o Kuomintang ganhou 14 das 22 prefeituras e condados, e o Partido Democrático Progressista ficou com 5. Desta vez, o partido do governo virou o condado de Hsinchu, que não governava desde 1997. Em Hualien, a diferença era de menos de 500 votos, e um candidato independente vai pedir recontagem.",
+    "A eleição foi feita sob pressão militar. Na sexta-feira (27), 33 aviões de guerra e 8 navios chineses circundaram a ilha, segundo o Ministério da Defesa de Taiwan. A China considera Taiwan parte de seu território e não descarta o uso da força. A campanha, porém, girou em torno de transporte, creches e meio ambiente, segundo a Al Jazeera. A Revista Oeste também noticiou a votação.",
+    "Os eleitores votaram ainda num referendo nacional sobre o fim da política de banimento da energia nuclear. Às 21h, o \"sim\" tinha 7,1 milhões de votos, acima do mínimo exigido de 5 milhões, mas o resultado dependia de anúncio oficial da Comissão Eleitoral Central."
+   ],
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
+    },
+    {
+     "nome": "Focus Taiwan",
+     "url": "https://focustaiwan.tw/politics/202611285002"
+    },
+    {
+     "nome": "Revista Oeste",
+     "url": "https://revistaoeste.com/mundo/taiwan-vai-as-urnas-neste-sabado-sob-pressao-militar-da-china/"
+    }
+   ]
+  },
+  {
+   "secao": "Canadá",
+   "titulo": "Suprema Corte do Canadá mantém lei de Quebec que proíbe símbolos religiosos para professores, juízes e policiais",
+   "linhaFina": "Por maioria, a Corte validou a Lei 21 com base na cláusula que permite à província afastar direitos da Carta. Bispos católicos, muçulmanos e sikhs reagiram.",
+   "resumo": "A Suprema Corte do Canadá manteve a lei de Quebec que proíbe professores, juízes e policiais de usar símbolos religiosos no trabalho, como crucifixo, véu ou turbante. Só caiu um trecho sobre deputados. Grupos religiosos criticaram a decisão.",
+   "texto": [
+    "A Suprema Corte do Canadá manteve na sexta-feira (27) a lei de Quebec que proíbe símbolos religiosos para servidores com autoridade. É a Lei 21, de 2019. A regra vale para juízes, policiais, promotores, diretores de escola e professores, entre outros, segundo a CTV News e o HR Reporter. Os recursos contra a lei foram rejeitados.",
+    "A decisão se apoia na chamada cláusula \"não obstante\", que permite a uma província aprovar leis que afastam alguns direitos da Carta canadense por cinco anos renováveis. Para o presidente da Corte, Richard Wagner, a lei \"está enraizada no compromisso legítimo e histórico de Quebec\" com a laicidade do Estado. Ele reconheceu que a maioria dos atingidos são mulheres muçulmanas.",
+    "Os sete juízes se dividiram em quatro conjuntos de votos. Em votos parcialmente divergentes, quatro deles afirmaram que os tribunais podem declarar que uma lei protegida pela cláusula viola a Carta, mesmo sem derrubá-la. O único trecho derrubado, por unanimidade, foi o que obrigava deputados da Assembleia de Quebec a manter o rosto descoberto, por violar o direito de ser eleito.",
+    "O premiê de Quebec, Paul St-Pierre Plamondon, falou em \"bom dia para a laicidade\". O primeiro-ministro Mark Carney disse respeitar a decisão. O Conselho Nacional dos Muçulmanos Canadenses chamou o dia de \"momento sombrio\", e a Organização Mundial Sikh disse que não aceitará tratamento de cidadão de segunda classe. Bispos católicos manifestaram \"profunda preocupação\", segundo a Gazeta do Povo.",
+    "A lei foi aprovada em 2019 e renovada por Quebec em 2024, como exige a cláusula. Uma nova renovação será necessária em 2029."
+   ],
+   "fontes": [
+    {
+     "nome": "CTV News, via CP24",
+     "url": "https://www.cp24.com/news/canada/2026/11/27/supreme-court-of-canada-upholds-quebecs-secularism-law/"
+    },
+    {
+     "nome": "HR Reporter",
+     "url": "https://www.hrreporter.com/focus-areas/diversity/supreme-court-of-canada-upholds-quebecs-secularism-law/395217"
+    },
+    {
+     "nome": "NewsCubby",
+     "url": "https://www.newscubby.com/briefings/quebec-bill-21-supreme-court-canada-upholds-religious-symbols-ban-november-27-2026"
+    },
+    {
+     "nome": "Gazeta do Povo",
+     "url": "https://www.gazetadopovo.com.br/mundo/suprema-corte-do-canada-proibe-simbolos-religiosos-no-servico-publico/"
+    }
+   ]
+  },
+  {
+   "secao": "Venezuela",
+   "titulo": "EUA fecham acordo militar com a Venezuela, onde já administram contas do petróleo",
+   "linhaFina": "Pacto assinado em 18 de novembro, em Caracas, pelo secretário de Defesa americano prevê treino e inteligência conjuntos. Texto não foi divulgado, e ONG venezuelana critica a falta de transparência.",
+   "resumo": "Pouco mais de dez meses depois de capturar Nicolás Maduro, os Estados Unidos fecharam um acordo de cooperação militar com o governo interino da Venezuela. Washington também administra contas que recebem dinheiro do petróleo venezuelano. O texto do acordo militar não foi divulgado.",
+   "texto": [
+    "Os Estados Unidos têm um acordo militar com a Venezuela que prevê treino conjunto, troca de inteligência e envio de equipamentos. O pacto, detalhado pela InfoMoney e pelo SBT News, foi firmado em Caracas pelo secretário de Defesa americano, Pete Hegseth, e pelo ministro da Defesa venezuelano, Gustavo González López, em 18 de novembro. O texto não foi divulgado.",
+    "Foi a primeira visita oficial de uma autoridade americana a Caracas desde a operação que capturou Nicolás Maduro, em janeiro. Hegseth foi recebido pela presidente interina, Delcy Rodríguez, que chamou o acordo de \"histórico\". Segundo a Gazeta do Povo, o foco são operações contra a facção Tren de Aragua e a guerrilha ELN.",
+    "O petróleo é a outra frente. Segundo a Gazeta do Povo, o Tesouro americano administra as contas que recebem a receita do petróleo venezuelano e decide o uso do dinheiro, embora a maior parte já tenha sido liberada a Caracas. Um acordo comercial de agosto deu a uma empresa americana o direito de explorar 17 campos, com cerca de um quinto das reservas do país, segundo o SBT News. Os detalhes variam entre as reportagens.",
+    "A ONG de direitos humanos Alerta Venezuela critica a falta de transparência e lembra que González López comandou o serviço de inteligência num período de forte repressão. Para a entidade, o acordo pode ter problemas constitucionais, porque o governo é interino. Nos Estados Unidos, Hegseth enfrenta um pedido de impeachment que cita a captura de Maduro sem declaração de guerra, segundo o SBT News.",
+    "A Venezuela tem eleição presidencial prevista para 2027, segundo a Gazeta do Povo. Na segunda-feira (30), o chanceler venezuelano, Oliver Blanco, deve se reunir com Mauro Vieira em Brasília, segundo a TV Sim Brasil."
+   ],
+   "fontes": [
+    {
+     "nome": "Gazeta do Povo",
+     "url": "https://www.gazetadopovo.com.br/mundo/governo-trump-firma-acordo-militar-com-a-venezuela-e-assume-controle-do-petroleo/"
+    },
+    {
+     "nome": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/mundo/eua-firmam-acordo-de-cooperacao-militar-com-a-venezuela"
+    },
+    {
+     "nome": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/eua-e-venezuela-retomam-cooperacao-militar-apos-mais-de-20-anos-entenda-o-acordo/"
+    },
+    {
+     "nome": "Alerta Venezuela",
+     "url": "https://alertavenezuela.org/blog/2026/11/27/una-cooperacion-militar-que-desafia-la-transicion-en-venezuela"
+    }
+   ]
+  }
+ ],
+ "cultura": [],
  "paraEntender": {
-  "titulo": "O que está em jogo nas emendas de Flávio",
+  "titulo": "Os relatórios da PF sobre ministros do STF",
   "itens": [
-   "O que é emenda individual. Cada deputado e cada senador pode indicar uma parte do Orçamento da União para obras e serviços em seus estados. Flávio usou a cota máxima: 14 emendas, que somam R$ 79,3 milhões.",
-   "Quando foram feitas. O Congresso abriu o prazo de 6 a 23 de novembro para as indicações ao Orçamento de 2027. Segundo a decisão de Dino, o senador estava nos Estados Unidos durante todo o período.",
-   "Por que Dino agiu. Para o ministro, sair do país para escapar de uma ordem do STF pode ser quebra de decoro, e o mandato não pode ser exercido de fora do país. Ele usou como base o artigo 57 da Constituição e a decisão sobre Eduardo Bolsonaro e Alexandre Ramagem, de dezembro de 2025.",
-   "O que ele pediu. O Senado tem cinco dias para dizer se autorizou a viagem e para entregar os registros de quem acessou o sistema das emendas, com IP e localização. Flávio também tem cinco dias para responder.",
-   "O que vem agora. Com as respostas, Dino decide de forma definitiva e pode levar o caso ao plenário do STF. O Orçamento de 2027 ainda precisa ser votado pelo Congresso."
+   "De onde vêm. A PF analisou o celular do banqueiro Daniel Vorcaro, dono do Banco Master, liquidado. O presidente do STF, Edson Fachin, pediu relatórios descritivos sobre o que o material dizia de ministros da Corte.",
+   "A primeira versão. Protocolada em 3 de novembro, tinha a assinatura de oito policiais, identificados pelo nome, segundo as reportagens.",
+   "A segunda versão. O diretor-geral da PF, Andrei Rodrigues, rejeitou os textos e mandou refazê-los. As novas versões, entregues em 18 de novembro, trazem só números de matrícula e deixam de fora mensagens e contratos ligados a Moraes e Toffoli.",
+   "O argumento da PF. Incluir esse material seria ato de investigação que o STF não autorizou, e os registros não teriam aparecido nas palavras-chave definidas pela Corte. A PF nega ter omitido informação.",
+   "O que vem agora. Fachin mandou os relatórios ao procurador-geral, Paulo Gonet. As reportagens não registram inquérito aberto contra ministros nem prazo para a PGR se manifestar."
   ],
   "fontes": [
    {
-    "nome": "Metrópoles",
-    "url": "https://www.metropoles.com/colunas/manoela-alcantara/dino-suspende-r-794-milhoes-em-emendas-indicadas-por-flavio-bolsonaro"
+    "nome": "Gazeta do Povo",
+    "url": "https://www.gazetadopovo.com.br/republica/pf-muda-relatorios-ministros-stf-esconde-nomes-agentes/"
    },
    {
-    "nome": "ICL Notícias",
-    "url": "https://iclnoticias.com.br/dino-suspende-emendas-de-flavio/"
+    "nome": "ContraFatos",
+    "url": "https://www.contrafatos.com.br/relatorios-da-pf-sobre-ministros-do-stf-nao-trazem-nomes-dos-agentes-e-citam-so-matriculas"
    },
    {
-    "nome": "O Antagonista",
-    "url": "https://oantagonista.com.br/brasil/dino-suspende-emendas-apresentadas-por-flavio/"
+    "nome": "Brasil em Folhas — relatórios refeitos",
+    "url": "https://brasilemfolhas.com.br/2026/11/pf-refaz-relatorios-sobre-ministros-do-stf-sem-assinaturas-originais/"
    }
   ],
   "materia": "manchete"
  },
  "breves": [
   {
-   "texto": "Educação básica. Foi publicada a Lei 15.555, que inclui no Estatuto da Criança e do Adolescente a oferta obrigatória e gratuita da educação dos 4 aos 17 anos, da pré-escola ao ensino médio. O texto é da deputada Laura Carneiro (PSD-RJ).",
-   "fonte": {
-    "nome": "Agência Senado",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/11/27/sancionada-lei-que-atualiza-eca-para-garantir-educacao-basica-obrigatoria"
-   }
-  },
-  {
-   "texto": "Lula e FHC. Em visita a um hospital no Rio, Lula disse ter visitado Fernando Henrique Cardoso, de 95 anos e com Alzheimer, e o chamou de \"morto-vivo\". O presidente do PSDB, Aécio Neves, classificou a fala de \"lamentável\".",
-   "fonte": {
-    "nome": "Metrópoles",
-    "url": "https://www.metropoles.com/brasil/lula-fhc-morto-vivo"
-   }
-  },
-  {
-   "texto": "Apostas. O governo identificou 86,1 mil sites, perfis, grupos e canais ligados a apostas ilegais nos dois primeiros meses de fiscalização após a proibição das bets. Do total, 75,6 mil sites foram encaminhados para bloqueio.",
+   "texto": "Conta de luz. A Aneel manteve a bandeira verde em dezembro, sem cobrança extra, pelo terceiro mês seguido, apesar das preocupações com o El Niño.",
    "fonte": {
     "nome": "Gazeta do Povo",
-    "url": "https://www.gazetadopovo.com.br/republica/governo-lula-mira-86-mil-sites-perfis-apostas-apos-proibicao-bets/"
+    "url": "https://www.gazetadopovo.com.br/brasil/aneel-mantem-bandeira-verde-conta-luz-dezembro/"
    }
   },
   {
-   "texto": "Chapecoense. O acidente com o avião que levava a equipe da Chapecoense completa dez anos neste sábado (28). Morreram 71 pessoas e seis sobreviveram. O senador Izalci Lucas, relator da CPI do caso, lamenta a demora no pagamento das indenizações.",
+   "texto": "Mega-Sena. O concurso 3.092 sorteia neste domingo (29), a partir das 11h, prêmio estimado em R$ 82 milhões.",
    "fonte": {
-    "nome": "Rádio Senado — Boletim.leg",
-    "url": "https://www12.senado.leg.br/radio/1/boletim.leg/2026/11/27/boletim-leg-edicao-das-14h"
+    "nome": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-82-milhoes-neste-domingo"
    }
   },
   {
-   "texto": "Cinema. Jogos Vorazes: Amanhecer na Colheita somava US$ 174,9 milhões nos Estados Unidos e no Canadá até a quinta-feira de Ação de Graças, primeiro lugar nas bilheterias, e quase US$ 280 milhões no mundo.",
+   "texto": "Alemanha. O Parlamento alemão aprovou por 316 votos a 260 o orçamento de 2027, com 139,4 bilhões de euros para a defesa, o maior valor desde o fim da Guerra Fria.",
    "fonte": {
-    "nome": "The Numbers",
-    "url": "https://www.the-numbers.com/movie/Hunger-Games-The-Sunrise-on-the-Reaping-%282026%29"
+    "nome": "Gazeta do Povo",
+    "url": "https://www.gazetadopovo.com.br/mundo/alemanha-aprova-maior-orcamento-militar-desde-o-fim-da-guerra-fria/"
+   }
+  },
+  {
+   "texto": "Malvinas. O Tribunal Internacional do Direito do Mar rejeitou as medidas cautelares pedidas pela Argentina para barrar a exploração de petróleo nas ilhas, em disputa com o Reino Unido.",
+   "fonte": {
+    "nome": "Gazeta do Povo",
+    "url": "https://www.gazetadopovo.com.br/mundo/tribunal-internacional-rejeita-pedido-argentina-barrar-exploracao-petroleo-malvinas/"
+   }
+  },
+  {
+   "texto": "Coreia do Norte. O regime de Kim Jong-un declarou persona non grata o diplomata suíço Sylvain Astier e deu 48 horas para ele deixar o país.",
+   "fonte": {
+    "nome": "Gazeta do Povo",
+    "url": "https://www.gazetadopovo.com.br/mundo/coreia-do-norte-expulsa-diplomata-suico-e-fecha-representacao-na-capital-apos-sancao/"
    }
   }
  ],
  "editorial": {
   "secao": "Editorial",
   "linhaFina": "Opinião",
-  "resumo": "O senador Flávio Bolsonaro saiu do país depois de uma ordem de Moraes, e o temor de ser o próximo alvo é razoável para quem vê perseguição política no processo contra o pai. O erro de Flávio Dino é congelar, sozinho, verbas que serviriam ao eleitor do Rio.",
-  "titulo": "O senador está em Miami, mas o problema está em Brasília",
+  "resumo": "Se os relatórios da PF sobre ministros do Supremo seguiram as regras, a forma de provar isso é simples: mostrar a primeira versão e o nome de quem a assinou.",
+  "titulo": "Relatório sem nome não protege ninguém, só esconde",
   "texto": [
-   "Os fatos primeiro. Flávio Bolsonaro está nos Estados Unidos desde o fim de outubro, depois de uma ordem do ministro Alexandre de Moraes para entregar o passaporte. Segundo o Diário do Grande ABC, a medida foi pedida sete minutos depois do resultado do segundo turno e concedida no dia seguinte. Nesta sexta, o ministro Flávio Dino congelou os R$ 79,3 milhões em emendas que o senador indicou ao Orçamento de 2027.",
-   "Agora a opinião, que é do jornal. O julgamento que mandou Jair Bolsonaro para a prisão foi, na nossa avaliação, um processo viciado, conduzido por quem se coloca ao mesmo tempo como vítima e como juiz. Quem acompanhou isso tem motivo de sobra para temer que o filho fosse o próximo. Ninguém pode afirmar o que teria acontecido se ele ficasse, mas o temor não é capricho nem fuga: é prudência. A tradição reformada ensina a respeitar a autoridade, e ensina também que o magistrado existe para ser motivo de temor para quem faz o mal, não para quem faz o bem (Rm 13.3-4).",
-   "Por isso a decisão de Dino erra de alvo. Quem fica sem o dinheiro não é o senador: são o hospital, o ambulatório e a segurança pública do Rio de Janeiro, destino de nove das quatorze emendas. O eleitor fluminense votou num senador e agora vê as verbas travadas por decisão de um ministro só, que ainda manda rastrear a localização de quem acessou o sistema das emendas. A Constituição entrega às Casas do Congresso o julgamento do decoro dos seus membros. Abraham Kuyper chamaria isso de soberania das esferas: o Senado não julga processos do Supremo, e o Supremo não deveria fazer as vezes de Conselho de Ética.",
-   "O Senado deve responder a Dino e, sobretudo, decidir ele mesmo, pelo voto dos pares, o que fazer com o caso. E o plenário do STF, se for chamado a referendar a decisão, deve devolver à Casa o que é da Casa. Perseguição não se combate com mais um ato de força: combate-se com a lei, e a lei diz quem julga cada coisa. Cada um no seu lugar, e o país anda melhor."
+   "Oito policiais assinaram, com nome e sobrenome, os primeiros relatórios sobre o que o celular de Daniel Vorcaro dizia de ministros do Supremo. Duas semanas depois, as versões entregues ao presidente da Corte vieram com números de matrícula no lugar dos nomes, sem as 47 mensagens do banqueiro a Alexandre de Moraes e sem as transações com familiares de Dias Toffoli ligadas ao resort Tayayá. Os dois delegados que coordenavam a investigação perderam a chefia. Em Brasília, até a burocracia aprendeu a usar o apagador. A pergunta que fica é simples: se não havia nada de errado na primeira versão, por que foi preciso tirar dela até os nomes de quem a escreveu?",
+   "A Polícia Federal tem uma explicação, e ela merece ser ouvida: o ministro Edson Fachin pediu documentos descritivos, e ir além disso seria investigar ministros sem autorização. É um argumento jurídico respeitável. Mas, se a regra era essa, ela vale para o conteúdo, não para a assinatura. Nenhum limite fixado pelo Supremo exigia que os autores sumissem. Um relatório oficial sem autor identificado é um documento que ninguém pode cobrar, corrigir ou contestar, e isso não protege a instituição. Protege apenas quem não quer aparecer. E abre espaço para a suspeita de que a hierarquia, e não a prova, decidiu o que o Supremo podia ler sobre si mesmo.",
+   "A tradição reformada aprendeu cedo que poder sem prestação de contas apodrece, por melhores que sejam as intenções de quem o exerce. Por isso Calvino preferia magistrados que se vigiassem uns aos outros a confiar na virtude de um só. A Escritura é mais direta: quem pratica a verdade vem para a luz (Jo 3.21). Quando a polícia que deveria investigar se põe a editar o que diz sobre os juízes que a supervisionam, o problema deixa de ser de um ou outro ministro e passa a ser do sistema inteiro.",
+   "O caminho é simples e não depende de teoria nenhuma. O procurador-geral Paulo Gonet recebeu os relatórios e pode pedir as duas versões. O Senado pode convocar o diretor-geral da PF para explicar a troca. E os próprios ministros citados, se nada têm a temer, deveriam ser os primeiros a pedir que tudo venha a público, como fez André Mendonça. Num Supremo em que só metade dos brasileiros diz confiar, a luz é o melhor remédio que a Corte tem à mão."
   ],
   "fontes": [
    {
-    "nome": "Metrópoles",
-    "url": "https://www.metropoles.com/colunas/manoela-alcantara/dino-suspende-r-794-milhoes-em-emendas-indicadas-por-flavio-bolsonaro"
+    "nome": "Gazeta do Povo",
+    "url": "https://www.gazetadopovo.com.br/republica/pf-muda-relatorios-ministros-stf-esconde-nomes-agentes/"
    },
    {
-    "nome": "ICL Notícias",
-    "url": "https://iclnoticias.com.br/dino-suspende-emendas-de-flavio/"
-   },
-   {
-    "nome": "Diário do Grande ABC"
+    "nome": "ContraFatos",
+    "url": "https://www.contrafatos.com.br/relatorios-da-pf-sobre-ministros-do-stf-nao-trazem-nomes-dos-agentes-e-citam-so-matriculas"
    }
   ]
  }
