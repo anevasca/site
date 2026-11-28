@@ -66,7 +66,15 @@
     "nome": "Revista Oeste",
     "url": "https://revistaoeste.com/politica/novos-relatorios-da-pf-sobre-ministros-do-stf-omitem-nomes-dos-agentes-responsaveis/"
    }
-  ]
+  ],
+  "imagem": {
+   "arquivo": "img/ed-2026-11-29/manchete.jpg",
+   "legenda": "Plenário do Supremo Tribunal Federal, em Brasília, em foto de arquivo.",
+   "credito": "STF/Wikimedia Commons",
+   "origem": "https://commons.wikimedia.org/wiki/File:STF_Plenario.jpg",
+   "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "rotuloLicenca": "CC BY-SA 3.0"
+  }
  },
  "destaques": [
   {
@@ -98,7 +106,15 @@
      "nome": "Gazeta do Povo",
      "url": "https://www.gazetadopovo.com.br/republica/ao-custo-4-6-bilhoes-pe-de-meia-universitario-comeca-marco/"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-29/destaque-1.jpg",
+    "legenda": "Estudantes em auditório da Universidade de Brasília, em foto de arquivo.",
+    "credito": "Secom/UnB",
+    "origem": "https://commons.wikimedia.org/wiki/File:Estudantes_estrangeiros_s%C3%A3o_recebidos_na_UnB_(38984801850).jpg",
+    "licenca": "https://creativecommons.org/licenses/by/2.0/",
+    "rotuloLicenca": "CC BY 2.0"
+   }
   },
   {
    "secao": "Fazenda",
@@ -133,7 +149,15 @@
      "nome": "Suno — mercado de sexta",
      "url": "https://www.suno.com.br/noticias/ibovespa-hoje-27-novembro-trabuco-dolar-queda/"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-29/destaque-2.jpg",
+    "legenda": "Luiz Inácio Lula da Silva durante pronunciamento no Palácio do Planalto, em foto de arquivo.",
+    "credito": "Ricardo Stuckert/PR",
+    "origem": "https://commons.wikimedia.org/wiki/File:06.09.2025_%E2%80%93_Pronunciamento_%C3%A0_na%C3%A7%C3%A3o.jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rotuloLicenca": "CC BY-SA 4.0"
+   }
   },
   {
    "secao": "Contas públicas",
@@ -160,7 +184,15 @@
      "nome": "Francês News",
      "url": "https://francesnews.com.br/post/2026/11/28/47698-supremo-pode-travar-pautas-bomba-do-congresso-julgamento-de-sumula-proposta-por-gilmar-comeca-dia-11"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-29/destaque-3.jpg",
+    "legenda": "Gilmar Mendes, à esquerda, e Celso de Mello no plenário do STF, em 2017, em foto de arquivo.",
+    "credito": "José Cruz/Agência Brasil",
+    "origem": "https://commons.wikimedia.org/wiki/File:Gilmar_Mendes_e_Celso_de_Mello.jpg",
+    "licenca": "https://creativecommons.org/licenses/by/3.0/br/",
+    "rotuloLicenca": "CC BY 3.0 BR"
+   }
   }
  ],
  "politica": [
@@ -211,7 +243,15 @@
      "nome": "Folha de S.Paulo, via ICL Notícias",
      "url": "https://iclnoticias.com.br/lei-do-enamed-livra-de-punicoes-99-cursos/"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-29/politica-1.jpg",
+    "legenda": "Fachada do Ministério da Educação, na Esplanada dos Ministérios, em Brasília, em foto de arquivo.",
+    "credito": "Marcos Oliveira/Agência Senado",
+    "origem": "https://commons.wikimedia.org/wiki/File:Fachada_do_Minist%C3%A9rio_da_Educa%C3%A7%C3%A3o_(MEC)_(15835268074).jpg",
+    "licenca": "https://creativecommons.org/licenses/by/2.0/",
+    "rotuloLicenca": "CC BY 2.0"
+   }
   },
   {
    "secao": "Pesquisa",
@@ -295,7 +335,15 @@
      "nome": "Revista Oeste",
      "url": "https://revistaoeste.com/politica/forcas-armadas-sao-a-instituicao-em-que-os-brasileiros-mais-confiam-sugere-pesquisa/"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-29/politica-2.jpg",
+    "legenda": "Militares do Exército no desfile de 7 de Setembro de 2024, em Brasília, em foto de arquivo.",
+    "credito": "Cadu Gomes/VPR",
+    "origem": "https://commons.wikimedia.org/wiki/File:07-09-2024_Desfile_C%C3%ADvico_Militar_de_7_de_setembro_na_Esplanada_dos_Minist%C3%A9rios_em_Bras%C3%ADlia_(53976469792).jpg",
+    "licenca": "https://creativecommons.org/licenses/by/2.0/",
+    "rotuloLicenca": "CC BY 2.0"
+   }
   },
   {
    "secao": "STF",
@@ -326,7 +374,13 @@
      "nome": "Revista Oeste",
      "url": "https://revistaoeste.com/politica/stf-decide-se-van-hattem-vira-reu-por-discurso-na-camara/"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-29/politica-3.jpg",
+    "legenda": "O deputado Marcel van Hattem (Novo-RS) discursa no plenário da Câmara, em foto de arquivo.",
+    "credito": "Mário Agra/Câmara dos Deputados",
+    "origem": "https://www.camara.leg.br/noticias/1129612-van-hattem-defende-combate-a-corrupcao-e-diz-que-camara-esta-rebaixada-na-relacao-entre-poderes"
+   }
   },
   {
    "secao": "Planalto",
@@ -361,7 +415,15 @@
      "nome": "Metrópoles",
      "url": "https://www.metropoles.com/brasil/lula-fhc-morto-vivo"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-29/politica-4.jpg",
+    "legenda": "Fernando Henrique Cardoso passa em revista a tropa na posse presidencial de 1995, em foto de arquivo.",
+    "credito": "Arquivo Senado Federal",
+    "origem": "https://commons.wikimedia.org/wiki/File:Posse_Presidencial_1995_-_Fernando_Henrique_Cardoso_-_55489939715.jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rotuloLicenca": "CC BY-SA 4.0"
+   }
   }
  ],
  "mundo": [
@@ -420,7 +482,13 @@
      "nome": "Revista Oeste",
      "url": "https://revistaoeste.com/mundo/eleicoes-na-espanha-crise-politica/"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-29/mundo-1.jpg",
+    "legenda": "Pedro Sánchez preside reunião do Conselho de Ministros no Palácio da Moncloa, em Madri, em 2025, em foto de arquivo.",
+    "credito": "Pool Moncloa/Borja Puig de la Bellacasa",
+    "origem": "https://commons.wikimedia.org/wiki/File:Primer_Consejo_de_Ministros_de_2025.jpg"
+   }
   },
   {
    "secao": "Taiwan",
@@ -447,7 +515,15 @@
      "nome": "Revista Oeste",
      "url": "https://revistaoeste.com/mundo/taiwan-vai-as-urnas-neste-sabado-sob-pressao-militar-da-china/"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-29/mundo-2.jpg",
+    "legenda": "Chiang Wan-an, prefeito de Taipé, em foto de arquivo.",
+    "credito": "Hoshi Ogiwara e Long Hsu/Wikimedia Commons",
+    "origem": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E5%B8%82%E9%95%B7%E8%94%A3%E8%90%AC%E5%AE%89.jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rotuloLicenca": "CC BY-SA 4.0"
+   }
   },
   {
    "secao": "Canadá",
@@ -478,7 +554,15 @@
      "nome": "Gazeta do Povo",
      "url": "https://www.gazetadopovo.com.br/mundo/suprema-corte-do-canada-proibe-simbolos-religiosos-no-servico-publico/"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-29/mundo-3.jpg",
+    "legenda": "Prédio da Suprema Corte do Canadá, em Ottawa, em foto de arquivo.",
+    "credito": "D. Gordon E. Robertson/Wikimedia Commons",
+    "origem": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Canada%2C_Ottawa.jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "rotuloLicenca": "CC BY-SA 3.0"
+   }
   },
   {
    "secao": "Venezuela",
@@ -509,7 +593,13 @@
      "nome": "Alerta Venezuela",
      "url": "https://alertavenezuela.org/blog/2026/11/27/una-cooperacion-militar-que-desafia-la-transicion-en-venezuela"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-29/mundo-4.jpg",
+    "legenda": "Pete Hegseth em retrato oficial do Departamento de Defesa dos Estados Unidos, em foto de arquivo.",
+    "credito": "DoD photo by Chad J. McNeeley",
+    "origem": "https://www.dvidshub.net/image/8844545/29th-secretary-defense-pete-hegseth-official-portrait"
+   }
   }
  ],
  "cultura": [],
