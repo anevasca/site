@@ -150,10 +150,10 @@ def pdf_conjunto(destino, titulo, rodape, ordem):
         except KeyError:
             pdfmetrics.registerFont(TTFont(nome, os.path.join(f, arq)))
     pdfmetrics.registerFontFamily("Franklin", normal="Franklin", bold="FranklinB", italic="Franklin", boldItalic="FranklinB")
-    cores = {"maressa": HexColor("#7a1f1f"), "junior": HexColor("#1b2a41")}
+    cores = {"maressa": HexColor("#9b1c1c"), "junior": HexColor("#1f4e8c")}
     topo = ParagraphStyle("t", fontName="FranklinB", fontSize=24, leading=28, textColor=HexColor("#121212"))
     sub = ParagraphStyle("s", fontName="Franklin", fontSize=13, leading=17, textColor=HexColor("#555555"))
-    sec = ParagraphStyle("sec", fontName="FranklinB", fontSize=18, leading=22, textColor=HexColor("#121212"), spaceBefore=10, spaceAfter=6)
+    sec = ParagraphStyle("sec", fontName="FranklinB", fontSize=18, leading=22, textColor=HexColor("#121212"), spaceBefore=10, spaceAfter=6, keepWithNext=1)
     corpo = ParagraphStyle("c", fontName="Franklin", fontSize=19, leading=29, textColor=HexColor("#121212"))
     nota = ParagraphStyle("n", fontName="Franklin", fontSize=13, leading=17, textColor=HexColor("#555555"))
     el = [Paragraph(titulo, topo), Spacer(1, 2 * mm), Paragraph(rodape, sub), Spacer(1, 6 * mm),
@@ -164,8 +164,10 @@ def pdf_conjunto(destino, titulo, rodape, ordem):
         nome = "NEVES" if b["quem"] == "junior" else "MARESSA"
         et = ParagraphStyle("e", fontName="FranklinB", fontSize=13, leading=16, textColor=cores[b["quem"]], spaceAfter=2, keepWithNext=1)
         el.append(Paragraph(nome, et))
+        # texto na cor de quem fala (pedido do Junior, 28/11/2026): Maressa em vinho, Neves em azul-marinho
+        fala = ParagraphStyle("f" + b["quem"], parent=corpo, textColor=cores[b["quem"]])
         for par in b["texto"].replace("&", "&amp;").replace("<", "&lt;").split("\n"):
-            el += [Paragraph(par.strip(), corpo), Spacer(1, 3 * mm)]
+            el += [Paragraph(par.strip(), fala), Spacer(1, 3 * mm)]
         el.append(Spacer(1, 4 * mm))
     el.append(Paragraph("[Pausa breve. Vinheta final original.]", nota))
     SimpleDocTemplate(destino, pagesize=A4, leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm,

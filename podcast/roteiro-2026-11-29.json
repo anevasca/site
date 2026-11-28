@@ -3,99 +3,93 @@
  "blocos": [
   {
    "quem": "maressa",
-   "texto": "Bom dia. Hoje é domingo, 29 de novembro. Este é o Nevasca em 10 minutos, o podcast do jornal A Nevasca. Eu sou Maressa Neves."
+   "texto": "Oi, eu sou Maressa Neves.",
+   "secao": "Abertura"
   },
   {
    "quem": "junior",
-   "texto": "E eu sou Junior Neves. No fim do programa, tem também a decisão da Suprema Corte do Canadá sobre símbolos religiosos no serviço público."
+   "texto": "E eu sou Junior Neves."
   },
   {
    "quem": "maressa",
-   "texto": "A Polícia Federal reescreveu os relatórios sobre ministros do Supremo no caso do Banco Master, e os nomes dos policiais sumiram."
+   "texto": "Hoje é domingo, 29 de novembro, e está no ar A Nevasca em 10 Minutos. A Polícia Federal refez os relatórios sobre ministros do Supremo, e o nome dos policiais sumiu. O governo promete bolsa para universitários a partir de março. E a Espanha vai às urnas hoje. No fim, o editorial, com o Neves."
+  },
+  {
+   "quem": "maressa",
+   "texto": "Segundo o jornal O Globo, a Polícia Federal refez os relatórios sobre ministros do Supremo no caso do Banco Master. A primeira versão, de 3 de novembro, tinha a assinatura de oito policiais, com nome e sobrenome. A nova, entregue ao presidente do Supremo, Edson Fachin, no dia 18, traz só números de matrícula.",
+   "secao": "Brasília"
   },
   {
    "quem": "junior",
-   "texto": "O governo anunciou para março uma bolsa de setecentos reais por mês para estudantes de baixa renda das universidades federais."
+   "texto": "A nova versão também deixou de fora material sobre dois ministros. No texto sobre Alexandre de Moraes, não aparecem quarenta e sete mensagens que o banqueiro Daniel Vorcaro mandou a ele, nem um contrato de cento e trinta e um milhões de reais entre o banco e o escritório da mulher do ministro. No de Dias Toffoli, ficaram de fora negócios do banqueiro com parentes dele ligados a um resort."
   },
   {
    "quem": "maressa",
-   "texto": "E a Espanha vai às urnas hoje, com a direita na frente das pesquisas."
-  },
-  {
-   "quem": "maressa",
-   "texto": "Para entender. A Polícia Federal analisou o celular do banqueiro Daniel Vorcaro, dono do Banco Master. O presidente do Supremo, Edson Fachin, pediu à PF relatórios sobre o que esse material dizia de ministros da Corte. Neves, o que aconteceu com esses relatórios?"
+   "texto": "A PF nega que tenha escondido informação. A direção diz que o Supremo pediu um relatório apenas descritivo, e que incluir mensagens e contratos seria investigar ministros sem autorização. Dois delegados que coordenavam a investigação perderam os cargos de chefia. Os relatórios estão com o procurador-geral da República, Paulo Gonet, e até a noite de sábado Moraes e Toffoli não tinham se manifestado."
   },
   {
    "quem": "junior",
-   "texto": "A primeira versão ficou pronta em 3 de novembro, assinada por oito policiais, com nome e sobrenome. O diretor-geral da PF, Andrei Rodrigues, rejeitou o texto e mandou refazer. A segunda versão chegou ao Supremo no dia 18, com uma diferença visível: no lugar dos nomes, só números de matrícula. Quem revelou isso foi o jornal O Globo, e a notícia foi repercutida pela Gazeta do Povo, pelo Antagonista e por outros veículos neste sábado."
+   "texto": "Ainda em Brasília: um artigo incluído na lei do exame nacional dos cursos de Medicina pode livrar noventa e nove cursos mal avaliados das medidas do MEC, como vestibular suspenso e corte de vagas. O trecho entrou no texto horas antes da votação, a pedido da bancada do União Brasil, e Lula não vetou. O MEC diz que ainda analisa o alcance."
   },
   {
    "quem": "maressa",
-   "texto": "E mudou só a assinatura?"
+   "texto": "No Supremo, os ministros Flávio Dino e Alexandre de Moraes já votaram para tornar réu o deputado Marcel van Hattem, do Novo, eleito senador em outubro, por críticas feitas da tribuna a um delegado da Polícia Federal. O julgamento foi para o plenário presencial, sem data. O Senado mandou sua advocacia ao Supremo para defender a imunidade dos parlamentares."
   },
   {
    "quem": "junior",
-   "texto": "Não. Segundo O Globo, a nova versão sobre o ministro Alexandre de Moraes deixou de fora quarenta e sete mensagens que o Vorcaro mandou para ele e um contrato de cento e trinta e um milhões de reais entre o banco e o escritório de advocacia da mulher do ministro. A versão sobre o ministro Dias Toffoli não inclui negócios do banqueiro com parentes dele ligados a um resort. E os textos sobre Moraes e André Mendonça foram escritos por um único agente, que entrou na PF em 2022 e não trabalhava no caso."
+   "texto": "Uma pesquisa Brazil Pulse feita nesta semana mostra que setenta e quatro por cento dos brasileiros confiam nas Forças Armadas, empatadas com a Polícia Federal e a Igreja Católica. O Supremo tem a confiança de metade dos entrevistados, e a Câmara fecha a lista, com quarenta e seis por cento."
   },
   {
    "quem": "maressa",
-   "texto": "E o que a Polícia Federal diz?"
+   "texto": "E Lula pediu desculpas à família de Fernando Henrique Cardoso, um dia depois de chamar o ex-presidente, que tem noventa e cinco anos e Alzheimer avançado, de morto-vivo. Ele admitiu a gafe numa transmissão ao vivo neste sábado."
+  },
+  {
+   "quem": "maressa",
+   "texto": "Na mesma transmissão, o ministro da Educação, Leonardo Barchini, anunciou que o Pé-de-Meia Universitário deve começar em março. O aluno de baixa renda de universidade federal inscrito no CadÚnico recebe setecentos reais por mês, durante os dez meses de aula.",
+   "secao": "Economia"
   },
   {
    "quem": "junior",
-   "texto": "A PF nega que tenha escondido alguma coisa. A explicação é que o Fachin pediu um relatório descritivo, e colocar as mensagens e os contratos seria investigar ministros sem autorização do Supremo. A direção também diz que esse material não apareceu nas palavras-chave que o tribunal mandou usar. Os dois delegados que coordenavam a investigação perderam os cargos de chefia. E, até a noite de sábado, Moraes e Toffoli não tinham se manifestado, segundo os veículos."
+   "texto": "E guarda mais duzentos e cinquenta reais por mês numa poupança, que só pode sacar quando se formar. Num curso de quatro anos, ela chega a dez mil reais. O MEC ainda vai definir os critérios de seleção. Segundo a Gazeta do Povo, o custo inicial é de quatro bilhões e seiscentos milhões de reais."
   },
   {
    "quem": "maressa",
-   "texto": "E agora, o que acontece?"
+   "texto": "Lula também defendeu Luiz Carlos Trabuco, o banqueiro que vai assumir a Fazenda, e pediu que confiem nele. E disse que não chamaria de volta Joaquim Levy, ministro de Dilma em 2015, que na época foi indicação do próprio Trabuco."
   },
   {
    "quem": "junior",
-   "texto": "Os relatórios foram enviados ao procurador-geral da República, Paulo Gonet. É ele quem pode pedir mais informações ou propor alguma investigação. As reportagens não registram inquérito aberto contra nenhum ministro. O relatório sobre o Mendonça, que diz não ter encontrado conversa dele com o Vorcaro, foi tornado público a pedido do próprio ministro."
+   "texto": "E o Supremo começa a julgar em 11 de dezembro uma proposta do ministro Gilmar Mendes contra as chamadas pautas-bomba: leis que criam gastos ou cortam impostos sem dizer de onde sai o dinheiro. Se for aprovada, a regra vale para todos os tribunais do país."
   },
   {
    "quem": "maressa",
-   "texto": "Agora, o bolso, com a bolsa nova para universitários. Neves, como vai funcionar o Pé-de-Meia Universitário?"
+   "texto": "Lá fora, a Espanha escolhe hoje um novo Parlamento, numa eleição antecipada pelo socialista Pedro Sánchez. As pesquisas mostram o Partido Popular, de centro-direita, à frente, e o Vox em crescimento. Juntos, os dois teriam maioria, segundo a maior parte dos levantamentos.",
+   "secao": "Mundo"
   },
   {
    "quem": "junior",
-   "texto": "O ministro da Educação, Leonardo Barchini, anunciou neste sábado, numa transmissão com o Lula, que o programa deve começar em março. O aluno de universidade federal inscrito no CadÚnico, o cadastro das famílias de baixa renda, recebe setecentos reais por mês, durante os dez meses de aula. E tem mais duzentos e cinquenta por mês guardados numa poupança. Num curso de quatro anos, essa poupança chega a dez mil reais."
+   "texto": "Em Taiwan, a oposição manteve a prefeitura da capital, Taipé, nas eleições locais de sábado. O partido do governo recuperou Taichung, a segunda maior cidade. Na véspera, aviões e navios chineses circundaram a ilha."
   },
   {
    "quem": "maressa",
-   "texto": "E qualquer um que está no cadastro recebe?"
+   "texto": "No Canadá, a Suprema Corte manteve a lei de Quebec que proíbe professores, juízes e policiais de usar símbolos religiosos no trabalho, como crucifixo, véu ou turbante. Bispos católicos e grupos muçulmanos e sikhs criticaram a decisão."
   },
   {
    "quem": "junior",
-   "texto": "Não automaticamente. O MEC ainda vai definir os critérios de seleção, e quem já tem outra bolsa fica de fora. A poupança só sai se o aluno terminar o curso. O ministro disse: só vai receber a poupança se você concluir o seu curso. Segundo a Gazeta do Povo, o programa vai custar quatro bilhões e seiscentos milhões de reais. O governo ainda não disse quantos estudantes vão ser atendidos nem de onde sai o dinheiro."
+   "texto": "E os Estados Unidos têm agora um acordo militar com a Venezuela, assinado em Caracas pelo secretário de Defesa, Pete Hegseth. Washington também administra as contas que recebem o dinheiro do petróleo venezuelano. O texto do acordo não foi divulgado."
   },
   {
    "quem": "maressa",
-   "texto": "E agora, o comentário do Doido sobre a fé no serviço público do Canadá. Isto é opinião."
+   "texto": "No editorial de hoje, Relatório sem nome não protege ninguém, só esconde. Com o Neves.",
+   "secao": "Editorial · Relatório sem nome não protege ninguém, só esconde"
   },
   {
    "quem": "junior",
-   "tipo": "comentario",
-   "tema": "Canadá: professor, juiz e policial proibidos de usar crucifixo, véu ou turbante",
-   "pontos": [
-    "O fato: a Suprema Corte do Canadá manteve a lei de Quebec que proíbe professores, juízes, policiais e promotores de usar símbolos religiosos no trabalho.",
-    "Um dado: o presidente da Corte reconheceu que a maioria dos atingidos são mulheres muçulmanas; bispos católicos e a Organização Mundial Sikh criticaram.",
-    "Argumento: Estado laico não impõe religião, mas também não obriga o cidadão a esconder a fé para servir ao público.",
-    "O outro lado: Quebec diz que quem exerce autoridade em nome do Estado deve parecer neutro, e a lei foi aprovada pelo parlamento eleito.",
-    "Pergunta: se alguém propuser isso no Brasil, quem defende o professor que usa uma cruz no pescoço?"
-   ]
+   "texto": "Oito policiais assinaram, com nome e sobrenome, os primeiros relatórios sobre o que o celular de Daniel Vorcaro dizia de ministros do Supremo. Duas semanas depois, as versões entregues ao presidente da Corte vieram com números de matrícula no lugar dos nomes, sem as 47 mensagens do banqueiro a Alexandre de Moraes e sem as transações com familiares de Dias Toffoli ligadas ao resort Tayayá. Os dois delegados que coordenavam a investigação perderam a chefia. Em Brasília, até a burocracia aprendeu a usar o apagador. A pergunta que fica é simples: se não havia nada de errado na primeira versão, por que foi preciso tirar dela até os nomes de quem a escreveu? A Polícia Federal tem uma explicação, e ela merece ser ouvida: o ministro Edson Fachin pediu documentos descritivos, e ir além disso seria investigar ministros sem autorização. É um argumento jurídico respeitável. Mas, se a regra era essa, ela vale para o conteúdo, não para a assinatura. Nenhum limite fixado pelo Supremo exigia que os autores sumissem. Um relatório oficial sem autor identificado é um documento que ninguém pode cobrar, corrigir ou contestar, e isso não protege a instituição. Protege apenas quem não quer aparecer. E abre espaço para a suspeita de que a hierarquia, e não a prova, decidiu o que o Supremo podia ler sobre si mesmo. A tradição reformada aprendeu cedo que poder sem prestação de contas apodrece, por melhores que sejam as intenções de quem o exerce. Por isso Calvino preferia magistrados que se vigiassem uns aos outros a confiar na virtude de um só. A Escritura é mais direta: quem pratica a verdade vem para a luz (Jo 3.21). Quando a polícia que deveria investigar se põe a editar o que diz sobre os juízes que a supervisionam, o problema deixa de ser de um ou outro ministro e passa a ser do sistema inteiro. O caminho é simples e não depende de teoria nenhuma. O procurador-geral Paulo Gonet recebeu os relatórios e pode pedir as duas versões. O Senado pode convocar o diretor-geral da PF para explicar a troca. E os próprios ministros citados, se nada têm a temer, deveriam ser os primeiros a pedir que tudo venha a público, como fez André Mendonça. Num Supremo em que só metade dos brasileiros diz confiar, a luz é o melhor remédio que a Corte tem à mão."
   },
   {
    "quem": "maressa",
-   "texto": "Rapidinhas. Uma pesquisa Brazil Pulse mostra que três em cada quatro brasileiros confiam nas Forças Armadas, enquanto o Supremo tem a confiança de metade. Um artigo da lei do exame de Medicina pode livrar de punição noventa e nove cursos mal avaliados. Lula pediu desculpas à família de Fernando Henrique Cardoso, depois de chamá-lo de morto-vivo. Em Taiwan, a oposição manteve a prefeitura da capital nas eleições locais de sábado. E na Espanha, que vota hoje, o primeiro-ministro Pedro Sánchez tenta evitar a derrota numa eleição que ele mesmo antecipou depois de perder votações sobre moradia."
-  },
-  {
-   "quem": "junior",
-   "texto": "Este foi o Nevasca em 10 minutos. As matérias completas, com todas as fontes, estão em anevasca.com.br."
-  },
-  {
-   "quem": "maressa",
-   "texto": "Até amanhã."
+   "texto": "Eu sou Maressa Neves, e este foi A Nevasca em 10 Minutos. As matérias completas, com todas as fontes, estão em anevasca.com.br. Obrigada pela companhia e até amanhã!",
+   "secao": "Despedida"
   }
  ]
 }
