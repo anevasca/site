@@ -1,0 +1,108 @@
+{
+ "data": "2026-11-30",
+ "blocos": [
+  {
+   "quem": "maressa",
+   "texto": "Oi, eu sou Maressa Neves.",
+   "secao": "Abertura"
+  },
+  {
+   "quem": "junior",
+   "texto": "E eu sou Junior Neves."
+  },
+  {
+   "quem": "maressa",
+   "texto": "Hoje é segunda-feira, 30 de novembro, e está no ar A Nevasca em 10 Minutos. O presidente do PL cancelou a reunião com Lula. O Partido Popular venceu a eleição na Espanha. E o Palmeiras é tetracampeão da Libertadores. No fim, o editorial, com o Neves."
+  },
+  {
+   "quem": "maressa",
+   "texto": "O presidente do PL, Valdemar Costa Neto, cancelou neste domingo a reunião que teria com Lula na terça-feira, às dezesseis horas, no Palácio do Planalto. Em nota, ele disse que o propósito do encontro foi deliberadamente distorcido e que nenhum deputado do PL será base do governo.",
+   "secao": "Brasília"
+  },
+  {
+   "quem": "junior",
+   "texto": "O cancelamento veio horas depois de o presidente do PT, Edinho Silva, dizer ao jornal O Globo que Valdemar tinha sinalizado interesse em aproximar parte da bancada do PL do governo. Valdemar diz que o único assunto seria a anistia aos condenados pelo oito de Janeiro. Edinho respondeu que o PT e Lula não aceitarão o pedido."
+  },
+  {
+   "quem": "maressa",
+   "texto": "O senador eleito Carlos Bolsonaro reagiu e criticou o veto do PT à anistia. As reportagens não informam se haverá nova data para a conversa."
+  },
+  {
+   "quem": "junior",
+   "texto": "Ainda em Brasília: o Supremo começa na sexta-feira o julgamento, no plenário virtual, da Lei da Dosimetria. Ela permite reduzir de um terço a dois terços a pena de quem participou dos atos em meio à multidão, e deixa de fora quem liderou ou financiou. Cerca de quatrocentos e cinquenta e cinco condenados poderão pedir revisão, entre eles Jair Bolsonaro."
+  },
+  {
+   "quem": "maressa",
+   "texto": "O julgamento vai até quinze de dezembro, e a Procuradoria-Geral da República é contra suspender a lei. Mesmo que ela seja mantida, a redução não é automática: cada condenação será analisada individualmente."
+  },
+  {
+   "quem": "junior",
+   "texto": "O presidente do Supremo, Edson Fachin, disse que é inadequado o presidente da Corte sugerir nomes a Lula para a vaga de Luís Roberto Barroso. Para ele, indicar é do presidente da República, e avaliar é do Senado."
+  },
+  {
+   "quem": "maressa",
+   "texto": "E a Associação Brasileira de Alzheimer divulgou uma carta aberta contra a fala de Lula, que chamou Fernando Henrique Cardoso de morto-vivo. A entidade reconhece que ele defendia o envelhecimento saudável, mas diz que nada justifica o descuido. Lula já havia pedido desculpas à família."
+  },
+  {
+   "quem": "junior",
+   "texto": "O Senado tem sessões na terça e na quarta. Na terça está prevista a votação do Estatuto do Aprendiz, adiada na semana passada por divergência sobre o cálculo das vagas, e de uma PEC que reajusta todo ano os repasses da União ao Fundo Constitucional do Distrito Federal. A pauta pode mudar até as sessões.",
+   "secao": "Economia"
+  },
+  {
+   "quem": "maressa",
+   "texto": "Luiz Carlos Trabuco, o futuro ministro da Fazenda, publicou um artigo no Estadão em que diz que os juros altos são o principal obstáculo à competitividade das empresas. Ele cita um estudo que estima o Custo Brasil em três vírgula cinco trilhões de reais por ano, vinte e sete vírgula cinco por cento do PIB. O texto foi escrito antes de ele aceitar o convite de Lula."
+  },
+  {
+   "quem": "junior",
+   "texto": "Já o ministro da Saúde, Alexandre Padilha, disse que o ajuste fiscal aprovado pelo Congresso não corta a Saúde e que o orçamento da pasta deve crescer ao menos vinte bilhões de reais em dois mil e vinte e sete. Sobre continuar no cargo, afirmou que quem decide é o presidente."
+  },
+  {
+   "quem": "maressa",
+   "texto": "Lá fora, o Partido Popular, de Alberto Núñez Feijóo, venceu as eleições gerais da Espanha. Com quase todos os votos apurados, tem cento e trinta e dois deputados, contra cento e dezesseis do PSOE, de Pedro Sánchez, e cinquenta e dois do Vox.",
+   "secao": "Mundo"
+  },
+  {
+   "quem": "junior",
+   "texto": "A maioria absoluta é de cento e setenta e seis das trezentas e cinquenta cadeiras. PP e Vox somam cento e oitenta e quatro. Sánchez ligou para Feijóo para cumprimentá-lo e disse que é um dia triste para o país."
+  },
+  {
+   "quem": "maressa",
+   "texto": "A China disse que a reunificação com Taiwan é inevitável, depois de o partido governista taiwanês ter ganhos expressivos nas eleições locais de sábado. Pequim promete combater as forças separatistas. Taipé respondeu pedindo diálogo."
+  },
+  {
+   "quem": "junior",
+   "texto": "Na Ucrânia, Zelensky disse que o país aceita parar os combates nas linhas atuais, o que chamou de grande concessão, sem reconhecer a soberania russa sobre os territórios ocupados. O Kremlin confirma uma nova rodada de negociações em Abu Dhabi, mediada pelos Estados Unidos, ainda sem data."
+  },
+  {
+   "quem": "maressa",
+   "texto": "E a SpaceX negou uma reportagem do Washington Post segundo a qual o Irã teria usado o Starlink, seu serviço de internet por satélite, em ataques contra forças americanas. A empresa chamou a matéria de manifestamente falsa. O Pentágono disse não conhecer o relatório citado pelo jornal."
+  },
+  {
+   "quem": "junior",
+   "texto": "Nos esportes: o Palmeiras venceu o Estudiantes por um a zero, no sábado, em Montevidéu, e é tetracampeão da Libertadores. O gol foi de Ramón Sosa, aos seis minutos do segundo tempo. O clube iguala o Flamengo como o brasileiro com mais títulos. Para Abel Ferreira, é a terceira Libertadores no comando.",
+   "secao": "Esporte"
+  },
+  {
+   "quem": "maressa",
+   "texto": "No editorial de hoje, Reunião anunciada por terceiros costuma morrer antes de começar. Com o Neves.",
+   "secao": "Editorial · Reunião anunciada por terceiros costuma morrer antes de começar"
+  },
+  {
+   "quem": "junior",
+   "texto": "Horas depois de o presidente do PT, Edinho Silva, dizer ao O Globo que Valdemar Costa Neto havia sinalizado interesse em aproximar parte do PL do governo, o presidente do PL cancelou a reunião com Lula marcada para terça, às dezesseis horas, no Planalto. Escreveu que o propósito do encontro foi deliberadamente distorcido e que nenhum deputado do PL será base do governo. Uma conversa que ainda nem tinha acontecido já tinha duas versões públicas, e nenhuma delas era a dos dois que se sentariam à mesa."
+  },
+  {
+   "quem": "junior",
+   "texto": "Os fatos ajudam a entender por que ela era frágil. Valdemar dizia que ia tratar só de anistia. Edinho dizia que a anistia é inegociável e que nem o PT nem Lula aceitariam o pedido. Um encontro em que um lado leva um pedido e o outro avisa de antemão que vai recusá-lo não é negociação, é audiência com resultado conhecido. Quem vai à reunião para ouvir não precisa de intermediário, e quem vai para pedir também não."
+  },
+  {
+   "quem": "junior",
+   "texto": "A regra é velha e vale para os dois lados: combina-se a pauta com a outra parte e só depois se fala à imprensa. Se alguém queria de fato conversar, perdeu a oportunidade ao falar primeiro. Se queria outra coisa, a reunião cancelada entregou exatamente o que prometia."
+  },
+  {
+   "quem": "maressa",
+   "texto": "Eu sou Maressa Neves, e este foi A Nevasca em 10 Minutos. As matérias completas, com todas as fontes, estão em anevasca.com.br. Obrigada pela companhia e até amanhã!",
+   "secao": "Despedida"
+  }
+ ]
+}
