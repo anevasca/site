@@ -1,0 +1,72 @@
+[
+ {
+  "hora": "13h00",
+  "secao": "Planalto",
+  "titulo": "Lula diz que quer elevar o investimento para mais de 20% do PIB no quarto mandato",
+  "linhaFina": "Presidente afirma que a taxa está em 16,7% e lembra que chegou a 21% em 2010. Falou após a corrida do MEC, em Brasília.",
+  "resumo": "O presidente Lula disse neste domingo que quer levar o investimento do país para mais de 20% do PIB no quarto mandato. Segundo ele, a taxa hoje é de 16,7%. Lula lembrou que ela chegou a 21% em 2010.",
+  "texto": [
+   "O presidente Luiz Inácio Lula da Silva (PT) disse neste domingo (29) que quer elevar a taxa de investimento do Brasil de 16,7% para mais de 20% do PIB durante o quarto mandato. A declaração foi registrada pela Agência Brasil e pelo Poder360.",
+   "Lula afirmou que o percentual atual é “muito pouco” e lembrou que já chegou a 21%, em 2010, último ano do segundo mandato dele. Segundo o presidente, o objetivo é ter indústria digital, indústria criativa, economia verde e uma indústria competitiva. Ele acrescentou que pretende transformar o país em exportador de inteligência, além de commodities.",
+   "A fala foi dada depois da corrida e caminhada de 3 quilômetros promovida pelo Ministério da Educação na Esplanada dos Ministérios, em Brasília, nos 96 anos da pasta. Lula fez o trajeto ao lado da primeira-dama, Janja, em cerca de 35 minutos, e recebeu um troféu com a inscrição “tetra”.",
+   "No discurso, o presidente disse que a educação se mobilizou na eleição e que o governo vai continuar investindo na área. No fim do evento, reafirmou o compromisso de universalizar o Pé-de-Meia Universitário, para estudantes de baixa renda inscritos no Cadastro Único que cursam universidades federais."
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/lula-diz-que-continuara-investir-em-educacao-no-quarto-mandato"
+   },
+   {
+    "nome": "Poder360",
+    "url": "https://www.poder360.com.br/poder-governo/lula-quer-elevar-investimentos-para-mais-de-20-do-pib/"
+   }
+  ],
+  "grafico": {
+   "tipo": "barras",
+   "titulo": "Taxa de investimento no Brasil",
+   "subtitulo": "Em % do PIB, segundo Lula",
+   "prefixo": "",
+   "sufixo": "%",
+   "casas": 1,
+   "dados": [
+    {
+     "rotulo": "2010",
+     "valor": 21.0
+    },
+    {
+     "rotulo": "Hoje",
+     "valor": 16.7,
+     "destaque": true
+    }
+   ],
+   "fonte": {
+    "nome": "Poder360",
+    "url": "https://www.poder360.com.br/poder-governo/lula-quer-elevar-investimentos-para-mais-de-20-do-pib/"
+   }
+  }
+ },
+ {
+  "hora": "13h00",
+  "secao": "Economia",
+  "titulo": "Serpro vai construir dois data centers, a R$ 3 bilhões, para a reforma tributária",
+  "linhaFina": "Centros em Brasília e São Paulo ficam prontos até 2028. A reforma deve gerar 110 bilhões de transações por ano, mais que o Pix.",
+  "resumo": "O Serpro, estatal de tecnologia do governo, vai construir dois data centers até 2028, um em Brasília e outro em São Paulo. O custo é de cerca de R$ 3 bilhões, do orçamento da própria empresa. A reforma tributária deve gerar 110 bilhões de transações por ano.",
+  "texto": [
+   "O Serpro, empresa pública que opera os sistemas digitais do governo federal, vai construir dois data centers até 2028 para processar os dados da reforma tributária, que deve gerar 110 bilhões de transações por ano, volume maior que o do Pix. A informação é da Folha e da Gazeta do Povo.",
+   "O investimento é de cerca de R$ 3 bilhões, pagos com o orçamento da própria estatal. Um centro será em Brasília, onde a obra já começou, e outro em São Paulo. O de Brasília vai consumir 12 megawatts de energia, seis vezes a capacidade atual.",
+   "Segundo o presidente do Serpro, Wilton Mota, em entrevista à Folha, o sistema da reforma exigirá de 18 mil a 20 mil transações por segundo. Ele disse que hoje 60% do processamento da empresa é feito fora do Brasil por falta de capacidade, principalmente para inteligência artificial.",
+   "O projeto faz parte da política de soberania digital do governo Lula: a ideia é guardar e processar os dados sensíveis dos brasileiros em território nacional. Mota disse que o plano prevê, no futuro, mais dois centros, um no Sul e outro no Nordeste.",
+   "Entidades empresariais pedem o adiamento das mudanças da reforma por dificuldades de adaptação ao sistema, segundo a Folha. A diretora de desenvolvimento do Serpro, Ariadne Fonseca, disse que boa parte do sistema já está pronta. O cashback deve começar em janeiro de 2027, e o split payment, hoje em testes, em agosto."
+  ],
+  "fontes": [
+   {
+    "nome": "Folha de S.Paulo",
+    "url": "https://c-level.folha.uol.com.br/ia/2026/11/serpro-vai-construir-dois-data-centers-a-r-3-bi-para-processar-informacoes-da-reforma-tributaria-diz-presidente.shtml"
+   },
+   {
+    "nome": "Gazeta do Povo",
+    "url": "https://www.gazetadopovo.com.br/economia/governo-preve-gastar-3-bilhoes-data-centers-reforma-tributaria/"
+   }
+  ]
+ }
+]
