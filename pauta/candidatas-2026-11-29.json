@@ -1,0 +1,502 @@
+{
+  "gerado_em": "2026-11-29T14:37:35.070546-03:00",
+  "janela_horas": 20,
+  "avisos": [
+    "Revista Oeste: XML não bem formado em https://revistaoeste.com/feed/, tentando modo tolerante (unbound prefix: line 76, column 67)",
+    "Agência Câmara de Notícias: https://www2.camara.leg.br/agencia-app/agenciaCamaraRSS: HTTP Error 404: Not Found",
+    "Agência Câmara de Notícias: https://www2.camara.leg.br/agencia-app/agenciaCamaraRSS/POLITICA: HTTP Error 404: Not Found",
+    "Agência Câmara de Notícias: https://www2.camara.leg.br/agencia-app/agenciaCamaraRSS/ECONOMIA: HTTP Error 404: Not Found",
+    "Agência Senado: XML não bem formado em https://www12.senado.leg.br/noticias/ultimas/RSS, tentando modo tolerante (mismatched tag: line 184, column 2)",
+    "Agência Senado: https://www12.senado.leg.br/noticias/ultimas/RSS: respondeu, mas sem itens reconhecíveis"
+  ],
+  "candidatas": [
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Cristãos do Iraque lançam podcast para documentar presença na região",
+      "link": "https://www.gazetadopovo.com.br/mundo/cristaos-do-iraque-lancam-podcast-para-documentar-presenca-na-regiao/",
+      "resumo": "Diocese de Basra inaugura primeiro projeto de mídia caldeu com podcast que documenta história cristã no sul do Iraque e promove diálogo entre comunidades.",
+      "publicado_em": "2026-11-28T22:07:02+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Expansão dos carros elétricos desafia oficinas e assistência técnica no Brasil",
+      "link": "https://www.gazetadopovo.com.br/automoveis/manutencao-carros-eletricos-expansao-desafia-oficinas-e-assistencia-tecnica-brasil/",
+      "resumo": "Manutenção de carros elétricos: expansão de veículos eletrificados no Brasil desafia oficinas, que não conseguem acompanhar demanda.",
+      "publicado_em": "2026-11-28T23:19:01+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Michelle será decisiva na escolha de candidatura da direita à chefia do Senado",
+      "link": "https://www.gazetadopovo.com.br/republica/michelle-sera-decisiva-na-escolha-de-candidatura-da-direita-a-chefia-do-senado/",
+      "resumo": "Declaração pública de apoio de Michelle Bolsonaro a um dos nomes da direita na briga pela presidência do Senado poderá ter impacto decisivo.",
+      "publicado_em": "2026-11-28T23:31:08+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Valdemar vai se reunir com Lula para discutir indulto aos condenados do 8 de Janeiro",
+      "link": "https://www.gazetadopovo.com.br/republica/reuniao-de-valdemar-com-lula/",
+      "resumo": "Reunião de Valdemar com Lula está prevista para terça (1º). O presidente do PL quer discutir indulto aos condenados pelo 8 de Janeiro",
+      "publicado_em": "2026-11-29T00:08:34+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "De Boticário a Gerdau: empresas cortam investimentos em meio a juros altos e incertezas",
+      "link": "https://www.gazetadopovo.com.br/economia/empresas-investimentos-boticario-gerdau-corte-juros-incertezas/",
+      "resumo": "Redução de investimentos atinge empresas de diferentes setores, diante do custo do crédito e incertezas econômicas.",
+      "publicado_em": "2026-11-29T00:09:38+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Espanha vai às urnas em eleição que pode fortalecer a direita",
+      "link": "https://www.gazetadopovo.com.br/mundo/espanha-vai-urnas-eleicao-pode-fortalecer-direita/",
+      "resumo": "Eleições legislativas na Espanha serão realizadas neste domingo (29), com o conservador PP podendo formar maioria com o Vox no Congresso",
+      "publicado_em": "2026-11-29T00:19:38+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Adeus, árvore de Natal: Milão terá “árvore do presente”",
+      "link": "https://www.gazetadopovo.com.br/ideias/adeus-arvore-de-natal-milao-tera-arvore-do-presente/",
+      "resumo": "Na metrópole italiana, as referências ao Natal têm sido apagadas.",
+      "publicado_em": "2026-11-29T00:40:07+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Ex-sócio de Vorcaro ligado ao PT da Bahia volta à prisão",
+      "link": "https://www.gazetadopovo.com.br/republica/caso-master-augusto-lima-preso-novamente/",
+      "resumo": "A PF voltou a prender Augusto Lima, ex-sócio de Vorcaro no Banco Master, e investiga a ligação dele com o senador Jaques Wagner (PT-BA)",
+      "publicado_em": "2026-11-29T01:15:58+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Oficinas mecânicas brasileiras enfrentam dificuldades para reparar carros elétricos",
+      "link": "https://www.gazetadopovo.com.br/automoveis/oficinas-mecanicas-brasileiras-enfrentam-dificuldades-para-reparar-carros-eletricos/",
+      "resumo": "Com 1 milhão de eletrificados no Brasil, a falta de manutenção de carros elétricos em oficinas independentes vira desafio. Veja os impactos para o consumidor.",
+      "publicado_em": "2026-11-29T03:19:45+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Michelle Bolsonaro define rumos da direita na disputa pela presidência do Senado",
+      "link": "https://www.gazetadopovo.com.br/republica/michelle-bolsonaro-define-rumos-da-direita-na-disputa-pela-presidencia-do-senado/",
+      "resumo": "Michelle Bolsonaro é peça-chave na disputa pela presidência do Senado entre Marinho e Tereza Cristina. Veja como o apoio dela impacta a direita contra Alcolumbre.",
+      "publicado_em": "2026-11-29T03:32:17+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Gigantes do mercado nacional suspendem projetos de expansão e cortam gastos",
+      "link": "https://www.gazetadopovo.com.br/economia/gigantes-do-mercado-nacional-suspendem-projetos-de-expansao-e-cortam-gastos/",
+      "resumo": "Descubra por que gigantes como Boticário e Gerdau estão cortando investimentos no Brasil. Entenda o impacto dos juros altos e da incerteza econômica.",
+      "publicado_em": "2026-11-29T04:10:24+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "O câmbio não pede passaporte: desvalorização do real cai na conta de todos os brasileiros",
+      "link": "https://www.gazetadopovo.com.br/opiniao/artigos/o-cambio-nao-pede-passaporte-desvalorizacao-do-real-cai-na-conta-de-todos-os-brasileiros/",
+      "resumo": "O real foi a moeda que mais se desvalorizou no mundo entre a véspera do segundo turno e o início de novembro: 8,3% frente ao dólar. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-11-29T10:00:00+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Os quatro cavaleiros do Apocalipse que governam o Brasil",
+      "link": "https://www.gazetadopovo.com.br/opiniao/artigos/os-quatro-cavaleiros-do-apocalipse-que-governam-o-brasil/",
+      "resumo": "O Brasil de hoje também tem seus quatro cavaleiros, representados por Lula, o Supremo Tribunal Federal, o Senado e a Câmara dos Deputados. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-11-29T11:00:00+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Cardeal espanhol revela segredo para perseverar na vocação aos 90 anos",
+      "link": "https://www.gazetadopovo.com.br/mundo/cardeal-espanhol-revela-segredo-para-perseverar-na-vocacao-aos-90-anos/",
+      "resumo": "Cardeal Antonio María Rouco Varela completa 50 anos como bispo e 90 anos de idade, revelando o segredo para manter a vocação sacerdotal viva ao longo das décadas.",
+      "publicado_em": "2026-11-29T12:07:17+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Receita descarta adiamento e promete tolerância a erros para início da reforma tributária",
+      "link": "https://www.gazetadopovo.com.br/economia/receita-descarta-adiamento-promete-tolerancia-erros-inicio-reforma-tributaria/",
+      "resumo": "Secretário Robinson Barreirinhas confirma início do novo sistema em 1º de janeiro de 2027, apesar das dificuldades de empresas. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-11-29T12:53:17+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Bispos católicos do Canadá temem pelo futuro da liberdade religiosa no país",
+      "link": "https://www.gazetadopovo.com.br/mundo/bispos-catolicos-do-canada-temem-pelo-futuro-da-liberdade-religiosa-no-pais/",
+      "resumo": "Conferência dos Bispos Católicos do Canadá manifesta profunda preocupação após Suprema Corte manter lei que proíbe símbolos religiosos no serviço público de Quebec.",
+      "publicado_em": "2026-11-29T13:07:11+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Como era a relação de amizade de ex-sócio de Vorcaro e ex-líder de Lula",
+      "link": "https://www.gazetadopovo.com.br/republica/como-era-relacao-amizade-ex-socio-vorcaro-ex-lider-lula/",
+      "resumo": "Prisão de Augusto Lima, ex-sócio de Daniel Vorcaro, reacende questionamentos sobre a proximidade com o senador petista. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-11-29T13:56:28+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Como esta fruta nacional ganhou fama de superalimento",
+      "link": "https://www.gazetadopovo.com.br/brasil/murici-fruta-nacional-superalimento/",
+      "resumo": "Fruta nativa concentra três vezes mais fibras que a maçã e supera banana em proteínas. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-11-29T14:12:34+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "O que impede o PL de lançar uma candidatura competitiva contra Hugo Motta",
+      "link": "https://www.gazetadopovo.com.br/republica/o-que-impede-o-pl-de-lancar-uma-candidatura-competitiva-contra-hugo-motta/",
+      "resumo": "PL precisa vencer racha interno, falta de votos e a máquina de Hugo Motta para disputar o comando da Câmara. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-11-29T14:12:42+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Em um mês no Haiti, Bukele ganha apoio e o combate às gangues mata mais criminosos",
+      "link": "https://www.gazetadopovo.com.br/mundo/ofensiva-de-bukele-no-haiti/",
+      "resumo": "A ofensiva de Bukele no Haiti completa um mês com apoio nas ruas e mais mortes nos confrontos",
+      "publicado_em": "2026-11-29T14:27:09+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Governo prevê gastar R$ 3 bilhões em data centers para reforma tributária",
+      "link": "https://www.gazetadopovo.com.br/economia/governo-preve-gastar-3-bilhoes-data-centers-reforma-tributaria/",
+      "resumo": "Serpro construirá estruturas em Brasília e São Paulo até 2028 para processar até 110 bilhões de transações por ano. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-11-29T14:33:18+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Bolsonaro evolui alimentação no hospital, mas sem previsão de alta",
+      "link": "https://www.gazetadopovo.com.br/republica/bolsonaro-evolui-alimentacao-hospital-sem-previsao-alta/",
+      "resumo": "Saúde do ex-presidente apresenta melhora após quadro de suboclusão intestinal e broncopneumonia. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-11-29T14:52:47+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Papa Leão XIV alerta para o vazio das noites sem sono e convoca fiéis ao silêncio",
+      "link": "https://www.gazetadopovo.com.br/mundo/papa-leao-xiv-alerta-para-o-vazio-das-noites-sem-sono-e-convoca-fieis-ao-silencio/",
+      "resumo": "No primeiro domingo do Advento, Papa Leão XIV reflete sobre as noites insones dos jovens e convida católicos a cultivar o silêncio para ouvir a voz de Deus durante a preparação para o Natal.",
+      "publicado_em": "2026-11-29T15:07:05+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "PT fecha a porta para anistia do 8 de Janeiro antes de reunião entre Lula e Valdemar",
+      "link": "https://www.gazetadopovo.com.br/republica/pt-fecha-a-porta-para-anistia-do-8-de-janeiro-antes-de-reuniao-entre-lula-e-valdemar/",
+      "resumo": "Edinho Silva diz que benefício é inegociável. Encontro entre Lula e o chefe do PL deve discutir anistia e apoio político ao governo. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-11-29T15:39:23+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "titulo": "Razer aprimora microfone para gamers com IA e processamento de 32 bits",
+      "link": "https://revistaoeste.com/tecnologia/razer-aprimora-microfone-para-gamers-com-ia-e-processamento-de-32-bits/",
+      "resumo": "A Razer lançou, em 21 de julho de 2026, o Seiren V3 Chroma 32-Bit DSP, versão atualizada do microfone USB que a fabricante comercializa desde 2024 para gamers e streamers . O modelo mantém o design original, mas incorpora um processador digital de sinais de 32 bits, tecnologia que até então era o pr",
+      "publicado_em": "2026-11-29T16:00:00+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Por que os muçulmanos serão maioria em 2035 – e o que isso significa para o Ocidente",
+      "link": "https://www.gazetadopovo.com.br/opiniao/artigos/por-que-os-muculmanos-serao-maioria-em-2035-e-o-que-isso-significa-para-o-ocidente/",
+      "resumo": "Mudanças demográficas como o aumento da população muçulmana nos países europeus, vão criar um Ocidente radicalmente diferente. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-11-29T16:00:00+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Cardeal espanhol Antonio Rouco Varela celebra trajetória na Igreja aos 90 anos",
+      "link": "https://www.gazetadopovo.com.br/mundo/cardeal-espanhol-antonio-rouco-varela-celebra-trajetoria-na-igreja-aos-90-anos/",
+      "resumo": "O cardeal Antonio Rouco Varela celebra 90 anos de vida e 50 de bispo. Confira suas reflexões sobre fé, a Jornada Mundial da Juventude e a vocação religiosa.",
+      "publicado_em": "2026-11-29T16:07:43+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Predador marinho venenoso que devora 20 peixes em 30 minutos aparece no Brasil",
+      "link": "https://www.gazetadopovo.com.br/brasil/predador-marinho-venenoso-peixe-leao/",
+      "resumo": "Com 18 espinhos venenosos e voracidade de até 20 peixes em 30 minutos, predador preocupa especialistas. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-11-29T16:25:24+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "titulo": "Árvore de Natal da Lagoa é inaugurada no Rio de Janeiro e celebra 30 anos",
+      "link": "https://revistaoeste.com/brasil/arvore-de-natal-da-lagoa-rio-de-janeiro-2026/",
+      "resumo": "A tradicional Árvore de Natal da Lagoa Rodrigo de Freitas, na zona sul do Rio de Janeiro, foi inaugurada neste sábado, 28. A edição deste ano celebra os 30 anos da atração, que se tornou um dos principais símbolos das festividades natalinas da capital fluminense. Montada no Complexo Lagoon, a estrut",
+      "publicado_em": "2026-11-29T16:34:00+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "titulo": "Operação mapeia queimadas no Pará e suspeita de ação criminosa",
+      "link": "https://revistaoeste.com/brasil/operacao-mapeia-queimadas-no-para-e-suspeita-de-acao-criminosa/",
+      "resumo": "Uma operação no Pará detectou mais de 15 focos de incêndio sob suspeita de ação criminosa. A Polícia Civil receberá os registros obtidos durante a inspeção aérea em Belém, na sexta-feira 27, para apurar a origem das queimadas e identificar os responsáveis. + Leia mais notícias de Brasil em Oeste A f",
+      "publicado_em": "2026-11-29T16:35:35+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "titulo": "União Europeia discute futuro das relações comerciais com os EUA",
+      "link": "https://revistaoeste.com/mundo/uniao-europeia-discute-futuro-das-relacoes-comerciais-com-os-eua/",
+      "resumo": "Os ministros responsáveis pela política comercial dos 27 países da União Europeia (UE) se reúnem nesta segunda-feira, 30, em Bruxelas, na Bélgica, para discutir as relações econômicas com os Estados Unidos e a segurança comercial do bloco. O encontro, organizado pelo Conselho da União Europeia, cont",
+      "publicado_em": "2026-11-29T16:36:40+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "titulo": "Valdemar planeja levar mais de 30 parlamentares do PL para a base de Lula",
+      "link": "https://revistaoeste.com/politica/valdemar-mira-dino-e-negocia-30-do-pl-na-base-de-lula-segundo-edinho-silva/",
+      "resumo": "O presidente nacional do Partido Liberal (PL), Valdemar Costa Neto, planeja levar mais de 30 parlamentares da legenda para a base do governo do presidente Luiz Inácio Lula da Silva (PT). O movimento ocorre em meio à articulação para um encontro entre os dois na próxima terça-feira, 1º, no Palácio do",
+      "publicado_em": "2026-11-29T16:52:08+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "titulo": "Trabuco vai resolver o problema?",
+      "link": "https://revistaoeste.com/economia/trabuco-vai-resolver-o-problema/",
+      "resumo": "Vamos compreender quem é Luiz Carlos Trabuco Cappi e o contexto de seu convite. Aos 75 anos, natural de Marília (SP), é formado em filosofia, com pós-graduação em sociopsicologia, não sendo, portanto, economista de formação. Construiu praticamente toda a sua carreira no Bradesco, onde ingressou como",
+      "publicado_em": "2026-11-29T17:00:00+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Por que o alerta de “A geração ansiosa” é tão importante",
+      "link": "https://www.gazetadopovo.com.br/vozes/samia-marsili/a-geracao-ansiosa-jonathan-haidt/",
+      "resumo": "\"A geração ansiosa\", de Jonathan Haidt, mostra como, em pouco tempo, deixamos de oferecer às crianças uma infância baseada em brincar, e passamos a oferecer uma infância baseada no celular.",
+      "publicado_em": "2026-11-29T17:00:00+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Cientistas desenvolvem nanorrobôs que atravessam barreira do cérebro para levar medicamentos a tumores",
+      "link": "https://www.gazetadopovo.com.br/saude/brainbots-levam-medicamentos-ao-cerebro/",
+      "resumo": "BrainBots da Caltech atravessaram a barreira hematoencefálica em camundongos e levaram medicamentos ao cérebro.",
+      "publicado_em": "2026-11-29T17:00:00+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Corte canadense valida lei de Quebec que proíbe o uso de símbolos religiosos",
+      "link": "https://www.gazetadopovo.com.br/mundo/corte-canadense-valida-lei-de-quebec-que-proibe-o-uso-de-simbolos-religiosos/",
+      "resumo": "A Suprema Corte do Canadá validou a Lei 21 de Quebec, que veda símbolos religiosos no serviço público. Entenda o impacto na liberdade religiosa no país.",
+      "publicado_em": "2026-11-29T17:08:14+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "titulo": "A Palestina de todas as causas",
+      "link": "https://revistaoeste.com/mundo/a-palestina-de-todas-as-causas/",
+      "resumo": "A triste condição de professores e alunos na França. A alta dos aluguéis em Madri. A exploração de petróleo na foz do Amazonas. O que estes temas têm a ver com a guerra em Gaza? Nada, a não ser que você tenha interesse e criatividade para criar uma conexão artificial. Greta Thunberg deu seu empurrão",
+      "publicado_em": "2026-11-29T17:16:00+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "titulo": "Trabuco vê juros altos como obstáculo à competitividade do Brasil",
+      "link": "https://revistaoeste.com/economia/trabuco-ve-juros-altos-como-obstaculo-a-competitividade-do-brasil/",
+      "resumo": "O próximo ministro da Fazenda, Luiz Carlos Trabuco, considera que o custo Brasil, que prejudica a cadeia produtiva, precisa ser tratado com paciência. A opinião foi publicada neste domingo, 29, em coluna no jornal O Estado de S. Paulo , antes de ele aceitar, na quinta-feira 26, o convite feito pelo ",
+      "publicado_em": "2026-11-29T17:21:23+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Netanyahu oferece dividir o poder, mas líder da oposição tenta formar governo sem ele",
+      "link": "https://www.gazetadopovo.com.br/mundo/netanyahu-eisenkot-sem-acordo-israel/",
+      "resumo": "Netanyahu e Eisenkot se reúnem em Tel Aviv, mas o líder da oposição mantém o plano de formar governo com seus aliados",
+      "publicado_em": "2026-11-29T17:23:03+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "titulo": "STF pode esvaziar imunidade parlamentar ao tornar Van Hattem réu, alertam especialistas",
+      "link": "https://revistaoeste.com/politica/stf-pode-esvaziar-imunidade-parlamentar-ao-tornar-van-hattem-reu-alertam-especialistas/",
+      "resumo": "A possibilidade de transformar o deputado e senador eleito Marcel Van Hattem (Novo-RS) em réu por declarações feitas durante a fiscalização de um delegado da Polícia Federal pode abrir caminho para uma interpretação mais restritiva da imunidade parlamentar. Especialistas ouvidos por Oeste alertam qu",
+      "publicado_em": "2026-11-29T17:30:00+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "titulo": "Farmacêuticas nacionais concentram 81% das vendas no Brasil",
+      "link": "https://revistaoeste.com/economia/farmaceuticas-nacionais-concentram-81-das-vendas-no-brasil/",
+      "resumo": "Os laboratórios farmacêuticos de capital nacional registraram aumento de faturamento em todas as categorias do setor durante o terceiro trimestre de 2026. De acordo com um levantamento inédito da Associação dos Laboratórios Farmacêuticos Nacionais (Alanac) , elaborado com base em dados da IQVIA, as ",
+      "publicado_em": "2026-11-29T17:34:53+00:00"
+    },
+    {
+      "fonte": "Banco Central do Brasil (notícias)",
+      "prioridade": 2,
+      "titulo": "Fórum Pix projeta avanços para 2027",
+      "link": "https://www.bcb.gov.br/detalhenoticia/21337/noticia",
+      "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Banco Central do Brasil (notícias)",
+      "prioridade": 2,
+      "titulo": "Bancos centrais de países de língua portuguesa criam rede permanente de cooperação",
+      "link": "https://www.bcb.gov.br/detalhenoticia/21328/noticia",
+      "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Banco Central do Brasil (notícias)",
+      "prioridade": 2,
+      "titulo": "Aprender Valor amplia conteúdo e passa a oferecer educação previdenciária nas escolas",
+      "link": "https://www.bcb.gov.br/detalhenoticia/21327/noticia",
+      "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Banco Central do Brasil (notícias)",
+      "prioridade": 2,
+      "titulo": "Pix celebra 6 anos como motor de inclusão e eficiência financeira em todo o Brasil",
+      "link": "https://www.bcb.gov.br/detalhenoticia/21320/noticia",
+      "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Banco Central do Brasil (notícias)",
+      "prioridade": 2,
+      "titulo": "Novas regras reforçam segurança e ampliam uso do Open Finance por clientes pessoas jurídicas",
+      "link": "https://www.bcb.gov.br/detalhenoticia/21313/noticia",
+      "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Banco Central do Brasil (notícias)",
+      "prioridade": 2,
+      "titulo": "BC reforça proteção ao consumidor com novas regras para oferta e contratação de crédito",
+      "link": "https://www.bcb.gov.br/detalhenoticia/21310/noticia",
+      "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Banco Central do Brasil (notícias)",
+      "prioridade": 2,
+      "titulo": "Consulta propõe mais transparência e priorização do interesse do cliente na distribuição de produtos de captação",
+      "link": "https://www.bcb.gov.br/detalhenoticia/21308/noticia",
+      "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Banco Central do Brasil (notícias)",
+      "prioridade": 2,
+      "titulo": "Inscrições para três vagas do Programa de Estágio de Pós-Graduação em Pesquisa (PEPP) são prorrogadas até 13 de novembro",
+      "link": "https://www.bcb.gov.br/detalhenoticia/21307/noticia",
+      "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Banco Central do Brasil (notícias)",
+      "prioridade": 2,
+      "titulo": "BC passa a divulgar mensalmente indicadores de reajustes salariais negociados",
+      "link": "https://www.bcb.gov.br/detalhenoticia/21280/noticia",
+      "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Banco Central do Brasil (notícias)",
+      "prioridade": 2,
+      "titulo": "BC moderniza apresentação de dados sobre atuação no mercado de câmbio",
+      "link": "https://www.bcb.gov.br/detalhenoticia/21279/noticia",
+      "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "titulo": "Lula participa de corrida do MEC em Brasília",
+      "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/lula-participa-de-corrida-do-mec-em-brasilia",
+      "resumo": "O presidente Luiz Inácio Lula da Silva participou da Corrida e Caminhada MEC 2026, neste domingo (29), realizada na Esplanada dos Ministérios, em Brasília. Lula fez o percurso em torno de 35 minutos, com caminhada e pequenas corrida. O presidente largou às 7h30, no horário de Brasília, acompanhado d",
+      "publicado_em": "2026-11-29T10:13:00-03:00"
+    },
+    {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "titulo": "Recordar TV festeja os 79 anos da sambista Alcione neste domingo",
+      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/recordar-tv-festeja-os-79-anos-da-sambista-alcione-neste-domingo",
+      "resumo": "Em homenagem à cantora e compositora Alcione que completou 79 anos no último dia 21, o programa Recordar TV deste domingo (29), às 19h, na TV Brasil, reúne entrevistas e performances da diva com imagens raras da sambista gravadas pela extinta TVE do Rio de Janeiro na década de 1980. A edição inédita",
+      "publicado_em": "2026-11-29T10:24:00-03:00"
+    },
+    {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "titulo": "Lula diz que continuará a investir em educação no quarto mandato",
+      "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/lula-diz-que-continuara-investir-em-educacao-no-quarto-mandato",
+      "resumo": "O presidente Luiz Inácio Lula da Silva disse, neste domingo (29), que o quarto mandato presidencial será o “mandato de sua vida” com o objetivo de garantir crescimento econômico contínuo do país, sem retrocessos. “Eu estou predestinado a fazer esse país crescer [...]. O Brasil tem 16,7% de investime",
+      "publicado_em": "2026-11-29T10:48:00-03:00"
+    },
+    {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "titulo": "Inmet emite alerta de chuvas e risco de alagamentos em 11 estados",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/inmet-emite-alerta-de-chuvas-e-risco-de-alagamentos-em-11-estados",
+      "resumo": "O Instituto Nacional de Meteorologia (Inmet) emitiu neste domingo (29) alertas meteorológicos para diversas regiões do Brasil, indicando risco de chuvas intensas, alagamentos, transbordamentos de rios e deslizamentos de encostas. Os avisos atingem áreas de Minas Gerais, do Rio de Janeiro, de São Pau",
+      "publicado_em": "2026-11-29T12:07:00-03:00"
+    },
+    {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "titulo": "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/rio-de-janeiro-registra-mais-de-20-mil-casos-de-covid-19-em-2026",
+      "resumo": "Do início de 2026 até 27 de novembro, foram registrados 20.196 casos confirmados, 656 internações e 81 óbitos por covid-19 no estado do Rio de Janeiro. Desse total, 2.424 foram registrados na última semana epidemiológica, entre 15 e 21 de novembro. Com aumento de casos no estado, a Secretaria de Est",
+      "publicado_em": "2026-11-29T12:07:00-03:00"
+    },
+    {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "titulo": "Mega-Sena acumula, e próximo prêmio será de R$ 88 milhões",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-acumula-e-proximo-premio-sera-de-r-88-milhoes",
+      "resumo": "Nenhum apostador acertou as seis dezenas do Concurso 3.092 da Mega-Sena, sorteado neste domingo (29). O prêmio acumulou e está estimado em R$ 88 milhões para o próximo sorteio. Os números sorteados são: 03 - 29 - 30 - 39 - 44 - 51. 46 apostas acertaram cinco dezenas e irão receber R$ 40.340,53 cada ",
+      "publicado_em": "2026-11-29T12:33:00-03:00"
+    },
+    {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "titulo": "Justiça mantém prisão preventiva do atacante David Corrêa, do Vasco",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/justica-mantem-prisao-preventiva-do-atacante-david-correa-do-vasco",
+      "resumo": "O jogador do Vasco da Gama, David Corrêa da Fonseca, conhecido como DVD, teve a prisão preventiva mantida em audiência de custódia realizada neste sábado (28), no Rio de Janeiro. A prisão foi decretada pela juíza Cristina Ellen Pimenta Bernardo, da 5ª Vara Criminal de Serra, na Grande Vitória. O atl",
+      "publicado_em": "2026-11-29T12:39:00-03:00"
+    },
+    {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "titulo": "Enade: universitários de 18 áreas da graduação fazem prova nesta tarde",
+      "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/enade-universitarios-de-18-areas-da-graduacao-fazem-prova-nesta-tarde",
+      "resumo": "Estudantes universitários concluintes e ingressantes de 18 cursos de bacharelado e superiores de tecnologia fazem, neste domingo (29), o Exame Nacional de Desempenho dos Estudantes (Enade) 2026, aplicado em todos os estados e no Distrito Federal. A avaliação teórica é obrigatória para o estudante co",
+      "publicado_em": "2026-11-29T12:53:00-03:00"
+    },
+    {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "titulo": "Santarém tem 172 casos de intoxicação por fumaça e decreta emergência",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/santarem-tem-172-casos-de-intoxicacao-por-fumaca-e-decreta-emergencia",
+      "resumo": "A prefeitura de Santarém (PA) contabilizou pelo menos 172 atendimentos relacionados à exposição à fumaça até 28 de novembro e decretou situação de emergência em saúde pública por 180 dias devido aos impactos dos incêndios florestais sobre a população. A medida foi adotada em meio à persistência de í",
+      "publicado_em": "2026-11-29T13:13:00-03:00"
+    },
+    {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "titulo": "Morre Oswaldo Lopes, ex-presidente da TV Encontro das Águas",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/morre-oswaldo-lopes-ex-presidente-da-tv-encontro-das-aguas",
+      "resumo": "O jornalista Oswaldo Lopes Filho, ex-presidente da TV Encontro das Águas, morreu neste sábado (28), aos 72 anos, em São Paulo. Oswaldo esteve à frente da rádio e da TV pública do Amazonas de janeiro de 2019 até junho de 2026, período que expandiu o sinal para todos os 62 municípios do estado. A emis",
+      "publicado_em": "2026-11-29T13:44:00-03:00"
+    }
+  ]
+}
