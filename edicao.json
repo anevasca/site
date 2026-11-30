@@ -1,555 +1,424 @@
 {
- "data": "2026-11-30",
- "dataExtenso": "Segunda-feira, 30 de novembro de 2026",
- "numero": 13,
- "atualizadoEm": "29/11/2026, 23h30 (Brasília)",
- "indicadores": [
-  {
-   "rotulo": "Dólar",
-   "valor": "R$ 5,51",
-   "nota": "Fechamento de sexta, 27/11; Suno e Metrópoles"
-  },
-  {
-   "rotulo": "Ibovespa",
-   "valor": "176.573 pts",
-   "nota": "Fechamento de sexta, 27/11; Suno"
-  },
-  {
-   "rotulo": "Condenados com pena em revisão",
-   "valor": "455",
-   "nota": "Lei da Dosimetria; julgamento no STF a partir de 4/12; SpaceMoney"
-  }
- ],
- "manchete": {
-  "secao": "Política",
-  "titulo": "Valdemar cancela reunião com Lula e diz que o PT distorceu o propósito do encontro; “nenhum deputado do PL será base do governo”",
-  "linhaFina": "O encontro estava marcado para terça, 1º de dezembro, às 16h, no Planalto. O presidente do PL diz que trataria só de anistia. Edinho Silva, presidente do PT, havia dito que a anistia é inegociável.",
-  "resumo": "O presidente do PL, Valdemar Costa Neto, cancelou neste domingo a reunião que teria com Lula na terça. Ele diz que integrantes do PT distorceram o objetivo da conversa, que seria só a anistia aos condenados pelo 8 de Janeiro. O PT diz que a anistia não será aceita.",
-  "texto": [
-   "O presidente do PL, Valdemar Costa Neto, cancelou neste domingo (29) a reunião que teria com o presidente Lula na terça-feira (1º), às 16h, no Palácio do Planalto. Em nota, ele acusou integrantes do PT de “distorção deliberada” do propósito do encontro e afirmou que nenhum deputado do PL será base do governo, segundo a Metrópoles e O Antagonista.",
-   "Os dois lados davam versões diferentes para a conversa. Horas antes, o presidente do PT, Edinho Silva, havia dito ao jornal O Globo que Valdemar sinalizara interesse em aproximar parte da bancada do PL do governo, segundo O Antagonista. Valdemar já vinha dizendo que trataria só de anistia e que não negociava ministérios, segundo a Metrópoles.",
-   "Na nota, divulgada à noite, Valdemar escreveu que a oposição ao governo e a luta pela anistia são inegociáveis. Disse que só aceitara abrir um canal de diálogo com Lula para discutir uma saída para o tema e que o partido seguirá defendendo o perdão a Jair Bolsonaro e aos demais condenados pelos ataques de 8 de janeiro, segundo O Antagonista. O texto também lembra que Lula foi anistiado em abril de 1993 e diz que esse direito não pode ser tratado de forma diferente agora, segundo a Metrópoles.",
-   "Edinho afirmou, segundo a Gazeta do Povo, que o PT e Lula não aceitarão negociar anistia a condenados pelo 8 de Janeiro, nem a quem planejou o golpe e o assassinato do presidente e do vice. Disse que o governo pode buscar apoio político em outros partidos sem abrir mão de posições fundamentais e defendeu a formação de uma base parlamentar para o projeto de Lula. Para ele, uma aproximação com o PL não significa aceitar a anistia, e Bolsonaro pediu uma solução para todos os condenados do 8 de Janeiro, não só para a própria situação.",
-   "O senador eleito Carlos Bolsonaro (PL-SC) reagiu em rede social: “As palavras do presidente do PT mostram para não acreditarmos em Papai Noel!”, segundo a Gazeta do Povo. O jornal registra que Valdemar disse ter autorização de Jair Bolsonaro para tratar do tema e que o partido não faria oposição radical caso Lula concedesse o benefício.",
-   "O PL terá a maior bancada do próximo Congresso, com 121 deputados federais e 28 senadores, segundo a Gazeta do Povo. Dados do STF apresentados em 19 de novembro indicam que 1.535 pessoas foram responsabilizadas criminalmente pelos ataques de 8 de janeiro, 455 delas por crimes graves, como golpe de Estado e abolição violenta do Estado Democrático de Direito, e que cerca de 200 continuam presas, segundo a mesma reportagem.",
-   "No Supremo, o julgamento da Lei da Dosimetria, que recalcula as penas dos condenados, começa na sexta-feira (4). Integrantes da Corte veem a análise como alternativa à discussão de uma anistia ampla, segundo o ICL Notícias. As reportagens consultadas não informam se haverá nova data para a reunião e não registram manifestação de Lula ou do Planalto sobre o cancelamento."
+  "data": "2026-12-01",
+  "dataExtenso": "Terça-feira, 1º de dezembro de 2026",
+  "numero": 14,
+  "atualizadoEm": "30/11/2026, 19h30 (Brasília)",
+  "indicadores": [
+    {
+      "rotulo": "Dólar",
+      "valor": "R$ 5,57",
+      "nota": "Fechamento de segunda, 30/11; Money Times e InfoMoney"
+    },
+    {
+      "rotulo": "Ibovespa",
+      "valor": "cerca de 177,9 mil pts",
+      "nota": "Fim da tarde de segunda, 30/11 (fechamento exato a conferir); InfoMoney"
+    },
+    {
+      "rotulo": "IPCA 2026 (Focus)",
+      "valor": "5,17%",
+      "nota": "Boletim Focus de 30/11; Agência Brasil e Istoé Dinheiro"
+    }
   ],
-  "fontes": [
-   {
-    "nome": "Gazeta do Povo",
-    "url": "https://www.gazetadopovo.com.br/republica/carlos-bolsonaro-reage-edinho-silva-critica-veto-pt-anistia/"
-   },
-   {
-    "nome": "Metrópoles",
-    "url": "https://www.metropoles.com/brasil/valdemar-cancela-reuniao-com-lula-e-diz-que-pt-distorceu-proposito-de-ato"
-   },
-   {
-    "nome": "O Antagonista",
-    "url": "https://oantagonista.com.br/brasil/valdemar-cancela-reuniao-com-lula/"
-   },
-   {
-    "nome": "SpaceMoney (blog de Andréia Sadi, g1)",
-    "url": "https://spacemoney.com.br/politica/valdemar-cancela-reuniao-lula-pl-oposicao"
-   },
-   {
-    "nome": "ICL Notícias",
-    "url": "https://iclnoticias.com.br/lei-da-dosimetria-beneficia-golpistas/"
-   }
+  "manchete": {
+    "secao": "Política",
+    "titulo": "Valdemar quer remarcar encontro com Lula e propõe indulto presidencial no lugar da anistia; “ficar preso não é fácil”",
+    "linhaFina": "O presidente do PL diz que o cancelamento não fechou o diálogo, que o partido continua na oposição e que Bolsonaro autorizou a conversa. Edinho Silva, presidente do PT, nega que a anistia estivesse em pauta.",
+    "resumo": "O presidente do PL, Valdemar Costa Neto, disse nesta segunda-feira que quer remarcar a reunião com o presidente Lula, cancelada por ele no domingo. Agora defende um indulto presidencial em vez de anistia. O PL, segundo ele, segue na oposição. Edinho Silva, presidente do PT, nega que a anistia fosse tema do encontro.",
+    "texto": [
+      "O presidente nacional do PL, Valdemar Costa Neto, afirmou nesta segunda-feira (30) que pretende remarcar a reunião com o presidente Lula, que ele mesmo cancelou no domingo (29), e que quer discutir um indulto presidencial para os condenados pela tentativa de golpe de Estado, entre eles Jair Bolsonaro. A declaração foi dada em entrevista ao Estúdio i, da GloboNews, segundo o SBT News, a Revista Oeste e o blog de Andréia Sadi, no g1.",
+      "O encontro estava marcado para esta terça-feira (1º), às 16h, no Palácio do Planalto. Foi desfeito depois de um desentendimento público com o presidente do PT, Edinho Silva, sobre o objetivo da conversa. Valdemar diz que levaria o tema da anistia. Edinho nega que a anistia estivesse em pauta e afirma que a intenção era aproximar parte da bancada do PL do governo federal, de acordo com o SBT News e o Mixvale.",
+      "É nesse ponto que o presidente do PL muda o nome do pedido. Diante da resistência do PT, passou a defender o indulto presidencial como alternativa à anistia, para libertar militares, mulheres e outros presos, segundo o SBT News. Valdemar disse ter o maior interesse em conversar com Lula porque “ficar preso não é fácil”. O próprio Valdemar ficou preso de 2013 a 2014, após a condenação no mensalão, e foi beneficiado por um indulto da então presidente Dilma Rousseff, lembra o mesmo veículo.",
+      "Segundo Valdemar, Bolsonaro autorizou a reunião por meio de um de seus advogados, e Michelle Bolsonaro confirmou o aval. O último contato direto dele com Lula foi em 2021, quando o PL discutia a filiação do ex-presidente, conforme o Diário Carioca e o SBT News. Valdemar afirmou manter boa relação com o petista e disse acreditar que Lula sente mais saudade dele do que o contrário.",
+      "O cancelamento do domingo ocorreu, segundo o SBT News, depois de críticas internas nos dois lados. Edinho Silva disse que Valdemar “arrumaria 30 votos” com Lula; Valdemar reagiu afirmando que não sabia como faria isso. O NC News registra que o presidente do PL disse ter ficado surpreso com as declarações do presidente do PT. Sobre as manifestações contrárias à reunião nas redes, Valdemar disse que as ignora, conforme o SBT News.",
+      "Sobre a posição do partido, Valdemar repetiu que o PL continua na oposição, ainda que possa apoiar propostas de interesse do país, segundo a Revista Oeste e o SpaceMoney. Ao mesmo tempo, admitiu que uma minoria de deputados pode buscar aproximação com o governo para levar recursos às suas bases, mas negou que exista um movimento organizado na bancada, de acordo com o SBT News. Também negou ter prometido a Edinho os votos de 30 deputados.",
+      "Valdemar elogiou ainda a escolha de Luiz Carlos Trabuco para o Ministério da Fazenda, segundo a Revista Oeste e o Mixvale. Nos textos consultados não há resposta do Planalto ao pedido de indulto nem data nova para a reunião.",
+      "Pela Constituição, a anistia é votada pelo Congresso e o indulto é decreto do presidente da República. Na prática, a troca de palavra leva a decisão do plenário para a caneta de Lula, que até agora não se manifestou sobre o assunto."
+    ],
+    "fontes": [
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/valdemar-quer-remarcar-reuniao-com-lula-e-elogia-escolha-de-trabuco/"
+      },
+      {
+        "nome": "SBT News",
+        "url": "https://sbtnews.sbt.com.br/noticia/politica/valdemar-diz-querer-remarcar-reuniao-cancelada-com-lula"
+      },
+      {
+        "nome": "SpaceMoney (blog de Andréia Sadi, g1)",
+        "url": "https://www.spacemoney.com.br/politica/valdemar-lula-reuniao-remarcada"
+      },
+      {
+        "nome": "Diário Carioca",
+        "url": "https://www.diariocarioca.com/2026/11/30/politica/valdemar-quer-remarcar-reuniao-com-lula/"
+      },
+      {
+        "nome": "Mixvale",
+        "url": "https://www.mixvale.com.br/2026/11/30/valdemar-costa-neto-quer-remarcar-encontro-com-lula-e-elogia-luiz-carlos-trabuco-na-fazenda-e-alckmin"
+      }
+    ],
+    "imagem": {
+      "arquivo": "img/ed-2026-12-01/manchete.jpg",
+      "legenda": "Valdemar Costa Neto, presidente do PL, recebe uma réplica do Monumento às Bandeiras em sessão solene da Alesp, em fevereiro de 2026, em foto de arquivo",
+      "credito": "Agência Alesp",
+      "origem": "https://www.al.sp.gov.br/noticia/album/?id=509725",
+      "licenca": "https://creativecommons.org/licenses/by/4.0/",
+      "rotuloLicenca": "CC BY 4.0"
+    }
+  },
+  "destaques": [
+    {
+      "secao": "Economia",
+      "titulo": "Dólar sobe cerca de 1% e fecha a R$ 5,57 depois de cinco quedas seguidas; Ibovespa avança para perto de 178 mil pontos",
+      "linhaFina": "A moeda americana voltou a subir em dia de fechamento da PTAX do mês. A Bolsa teve alta confortável, mas as ações da Petrobras caíram depois de um corte de recomendação do JPMorgan.",
+      "resumo": "O dólar subiu quase 1% nesta segunda-feira e fechou a R$ 5,57, depois de cinco quedas seguidas. O Ibovespa avançou para perto de 178 mil pontos. As ações da Petrobras caíram, depois de o banco americano JPMorgan cortar a recomendação para a empresa.",
+      "texto": [
+        "O dólar comercial fechou a segunda-feira (30) em alta de cerca de 1%, cotado a R$ 5,568, e interrompeu uma sequência de cinco quedas seguidas, segundo o Money Times e o InfoMoney. O Money Times registra alta de 0,95%; o InfoMoney, de 0,97%. A diferença é de arredondamento entre as casas.",
+        "O movimento veio em dia de fechamento da PTAX do mês, a taxa de câmbio de referência calculada pelo Banco Central. O Money Times descreve a alta como um reposicionamento do mercado depois das quedas da semana passada, que tiveram como pano de fundo a boa repercussão da escolha de Luiz Carlos Trabuco para o Ministério da Fazenda, e diz que a moeda acompanhou o dólar global.",
+        "Na Bolsa, o Ibovespa subiu para perto de 177,9 mil pontos no fim da tarde, segundo o InfoMoney, contra 176.573 pontos na sexta-feira, o que dá uma alta em torno de 0,7%. Por volta das 11h20, a Folha de Campo Grande registrava 177.688 pontos, alta de 0,63%. O fechamento oficial do dia deve ser conferido na B3. As ações da Vale subiram, os grandes bancos ficaram mistos e os juros futuros recuaram.",
+        "As ações da Petrobras caíram. O JPMorgan reduziu a recomendação para a estatal, com uma “relação risco-retorno menos convincente”, segundo o InfoMoney. A empresa não se manifestou nas matérias consultadas.",
+        "Na sexta-feira (27), o dólar havia fechado a R$ 5,51 e o Ibovespa, a 176.573 pontos, conforme a edição de ontem desta Nevasca, com base em Suno e Metrópoles. A alta desta segunda recompõe parte do recuo da semana passada, segundo o Money Times.",
+        "O Boletim Focus, divulgado de manhã, elevou a projeção do dólar para o fim de 2026, de R$ 5,55 para R$ 5,60, segundo a Folha de Campo Grande. O dólar fechou o dia abaixo desse valor."
+      ],
+      "fontes": [
+        {
+          "nome": "Money Times",
+          "url": "https://www.moneytimes.com.br/tempo-real-30-11-2026-davs/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-30112026/"
+        },
+        {
+          "nome": "Folha de Campo Grande",
+          "url": "https://folhacg.com.br/mercado-financeiro/ibovespa-avanca-aos-177-mil-pontos-e-dolar-sobe/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-01/destaque-1.jpg",
+        "legenda": "Cédulas de 100 reais no bolso de uma calça jeans, em foto de arquivo",
+        "credito": "Rafa Neddermeyer/Agência Brasil",
+        "origem": "https://agenciabrasil.ebc.com.br/foto/2026-07/dinheiro-moeda-real-1783695571-2"
+      }
+    },
+    {
+      "secao": "Economia",
+      "titulo": "Focus eleva a inflação de 2027 pela sétima semana, a 5,19%, e corta o crescimento de 2027 para 0,90%",
+      "linhaFina": "Para 2026, a previsão do IPCA subiu a 5,17%, acima do teto da meta. A Selic de fim de ano segue em 13,75%. O Caged de outubro, segundo o InfoMoney, ficou bem abaixo do esperado.",
+      "resumo": "O mercado financeiro elevou de novo a previsão de inflação, para 5,17% em 2026 e 5,19% em 2027, segundo o Boletim Focus do Banco Central. Também cortou o crescimento de 2027 para 0,90% e manteve a Selic de fim de ano em 13,75%.",
+      "texto": [
+        "O Boletim Focus desta segunda-feira (30), do Banco Central, mostrou nova alta nas expectativas de inflação. A projeção para o IPCA de 2026 passou de 5,15% para 5,17%, a segunda alta seguida. Para 2027, subiu de 5,12% para 5,19%, a sétima elevação consecutiva, segundo o Istoé Dinheiro, o Itatiaia e a Agência Brasil.",
+        "Os dois números estão acima do teto da meta. O objetivo central é de 3%, com tolerância de 1,5 ponto percentual para mais ou para menos, o que limita o teto em 4,5%, lembram o JB e o Itatiaia.",
+        "No crescimento, o mercado reduziu a projeção do PIB de 2027 de 1,00% para 0,90%, o sétimo corte seguido, segundo o Paraíba Business. Para 2026, a expectativa ficou em 1,70%. A Selic projetada para o fim do ano permaneceu em 13,75% ao ano, sem mudança, de acordo com a Agência Brasil. A projeção do dólar para o fim de 2026 subiu de R$ 5,55 para R$ 5,60.",
+        "O Focus é uma mediana das previsões: metade das instituições consultadas prevê mais, metade prevê menos que o número divulgado. Em 2027, a inflação esperada subiu 0,07 ponto percentual em apenas uma semana, de 5,12% para 5,19%.",
+        "O Focus reúne respostas de instituições financeiras coletadas até sexta-feira (27), segundo o Melhor Investimento, ou seja, antes do pregão desta segunda. Não incorpora, portanto, a reação do mercado de hoje.",
+        "No mesmo dia, o Novo Caged mostrou a abertura de 3.271 vagas formais de trabalho em outubro, resultado “bem abaixo do esperado”, segundo o InfoMoney. A matéria consultada não traz a expectativa dos analistas nem a comparação com outubro do ano passado."
+      ],
+      "fontes": [
+        {
+          "nome": "Istoé Dinheiro",
+          "url": "https://istoedinheiro.com.br/boletim-focus-30-11-2026-inflacao-selic-pib-dolar"
+        },
+        {
+          "nome": "Itatiaia",
+          "url": "https://www.itatiaia.com.br/economia/boletim-focus-mercado-eleva-projecoes-de-inflacao-para-2026-e-2027/"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-11/boletim-focus-mercado-eleva-previsao-de-inflacao-para-517-em-2026"
+        },
+        {
+          "nome": "Paraíba Business",
+          "url": "https://paraibabusiness.com.br/focus-eleva-inflacao-de-2026-a-517-e-reduz-pib-de-2027-a-090/"
+        },
+        {
+          "nome": "JB",
+          "url": "https://www.jb.com.br/economia/2026/11/1061698-boletim-focus-eleva-projecao-da-inflacao-e-do-dolar-para-2026.html"
+        },
+        {
+          "nome": "InfoMoney (Caged)",
+          "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-30112026/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-01/destaque-2.jpg",
+        "legenda": "Fachada do edifício-sede do Banco Central do Brasil, em Brasília, em foto de arquivo",
+        "credito": "Leonardo Sá/Agência Senado",
+        "origem": "https://commons.wikimedia.org/wiki/File:Imagens_de_Bras%C3%ADlia_Banco_Central_do_Brasil_(52781202542).jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
+      }
+    },
+    {
+      "secao": "Economia",
+      "titulo": "Dívida bruta chega a 83,7% do PIB em outubro, o maior nível desde março de 2021",
+      "linhaFina": "São R$ 11,3 trilhões. Em 2026, a dívida já subiu 5,1 pontos percentuais em relação ao PIB. Os juros foram o principal peso do mês, segundo o Banco Central.",
+      "resumo": "A dívida bruta do governo geral chegou a 83,7% do PIB em outubro, o equivalente a R$ 11,3 trilhões. É o maior nível desde março de 2021. Em 2026, a dívida já subiu 5,1 pontos percentuais em relação ao PIB.",
+      "texto": [
+        "A Dívida Bruta do Governo Geral chegou a 83,7% do Produto Interno Bruto em outubro, o equivalente a R$ 11,3 trilhões, segundo as Estatísticas Fiscais divulgadas pelo Banco Central nesta segunda-feira (30). O número reúne a dívida do governo federal, do INSS e dos governos estaduais e municipais, de acordo com a 18horas e o Portal AZ.",
+        "É o maior patamar desde março de 2021, quando o país ainda sentia os efeitos da pandemia, segundo o TMC e o Atlas Público. Em relação a setembro, quando estava em 82,95% do PIB, a alta foi de cerca de 0,8 ponto percentual. Há um ano, em outubro de 2025, a dívida estava em 78,3%.",
+        "O Banco Central atribui a alta do mês principalmente aos juros nominais apropriados, que pesaram 0,9 ponto percentual, e à desvalorização cambial, que contribuiu com 0,2 ponto, segundo o Portal AZ e a 18horas. No acumulado de 2026, a dívida já cresceu 5,1 pontos percentuais do PIB.",
+        "Desde o fim de 2022, quando a dívida bruta equivalia a 71,7% do PIB, o indicador avançou 12 pontos percentuais, segundo o TMC. O Atlas Público afirma que o nível de outubro é o maior em 67 meses.",
+        "O custo dos juros aparece também na conta de 12 meses: segundo a Rede98, os juros somaram R$ 1,216 trilhão, o equivalente a 9,03% do PIB, contra R$ 987,2 bilhões um ano antes. O TMC aponta o custo de carregamento da dívida como a principal pressão do mês.",
+        "O texto da Folhapress, publicado pelo jornal O Tempo, diz que a comparação com o PIB serve para medir se a dívida do governo é sustentável e que a trajetória da dívida bruta é um dos focos de preocupação do mercado financeiro."
+      ],
+      "fontes": [
+        {
+          "nome": "O Tempo (Folhapress)",
+          "url": "https://www.otempo.com.br/economia/2026/11/30/divida-bruta-do-pais-sobe-para-o-nivel-mais-alto-em-cinco-anos-e-chega-a-83-7-do-pib"
+        },
+        {
+          "nome": "Portal AZ",
+          "url": "https://www.portalaz.com.br/noticia/economia/100231/divida-bruta-do-brasil-chega-a-837-do-pib-em-outubro-aponta-banco-central/"
+        },
+        {
+          "nome": "TMC",
+          "url": "https://tmc.com.br/economia/divida-publica-bruta-83-pib-outubro-juros-banco-central/"
+        },
+        {
+          "nome": "Atlas Público",
+          "url": "https://atlaspublico.com.br/bcb/noticias/divida-bruta-sobe-a-83-7pct-do-pib-em-outubro-maior-nivel-105999"
+        },
+        {
+          "nome": "18horas",
+          "url": "https://18horas.com.br/brasil/divida-bruta-do-governo-geral-avanca-para-837-do-pib-em-outubro-aponta-banco-central/"
+        },
+        {
+          "nome": "Rede98",
+          "url": "https://rede98.com.br/noticias/economia/divida-publica-brasileira-sobe-para-837-do-pib-e-chega-a-r-113-trilhoes/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-01/destaque-3.jpg",
+        "legenda": "Fachada do Ministério da Fazenda com o letreiro do órgão, na Esplanada dos Ministérios, em Brasília, em foto de arquivo",
+        "credito": "Rafa Neddermeyer/Agência Brasil",
+        "origem": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-05/governo-bloqueia-r-221-bi-do-orcamento-de-2026"
+      }
+    }
   ],
-  "imagem": {
-   "arquivo": "img/ed-2026-11-30/manchete.jpg",
-   "legenda": "Valdemar Costa Neto, presidente nacional do PL, durante coletiva de imprensa em Brasília, em foto de arquivo",
-   "credito": "Valter Campanato/Agência Brasil",
-   "origem": "https://agenciabrasil.ebc.com.br/foto/2022-11/o-presidente-nacional-do-partido-liberal-pl-valdemar-costa-neto-fala-com-imprensa-no-centro-de-eventos-e-convencoes-brasil-em-brasilia-5"
+  "politica": [
+    {
+      "secao": "Planalto",
+      "titulo": "Senado pode votar nesta terça projeto que acaba com a quarentena de 36 meses para dirigentes de agências reguladoras",
+      "linhaFina": "Cento e duas entidades, entre elas a CNI e a CBIC, pedem a rejeição. A relatora, Eliziane Gama, propõe trocar o prazo pelo desligamento da função partidária até a posse.",
+      "resumo": "O Senado pode votar nesta terça-feira um projeto que acaba com a quarentena de 36 meses para indicados a agências reguladoras. Hoje ela vale para quem ocupou cargo decisório em partido ou na organização de campanha. Cento e duas entidades pedem a rejeição.",
+      "texto": [
+        "O Senado pode votar nesta terça-feira (1º) o Projeto de Lei 2.896/2022, que flexibiliza as regras para a indicação de dirigentes de agências reguladoras federais. O texto substitutivo da relatora, a senadora Eliziane Gama (PSD-MA), elimina a quarentena de 36 meses hoje exigida de quem atuou em estruturas decisórias de partidos políticos ou na organização de campanhas eleitorais, segundo o jornal O Tempo, a Telesíntese e a Gazeta do Povo.",
+        "A urgência foi aprovada na quarta-feira (25), com votos contrários dos senadores Hamilton Mourão (Republicanos-RS) e Rogério Marinho (PL-RN), de acordo com o Brasil em Folhas. O presidente do Senado, Davi Alcolumbre, anunciou a votação para esta terça, segundo a Tribuna do Sertão.",
+        "O parecer de Eliziane Gama propõe trocar a quarentena por outra exigência: os indicados precisam estar desligados das funções partidárias ou de campanha quando tomarem posse. O substitutivo mantém as exigências de qualificação técnica e experiência profissional, além da aprovação dos nomes pelo Senado, segundo a Gazeta do Povo. A relatora também retirou do texto as mudanças para as estatais e manteve a Lei das Estatais como está, inclusive os 36 meses.",
+        "O projeto veio da Câmara, que aprovou em 2022 uma redução do prazo para 30 dias tanto para estatais quanto para agências, segundo o Brasil em Folhas. Se o Senado alterar o texto, ele volta à Câmara.",
+        "Um manifesto divulgado na quinta-feira (26) por 102 entidades pede ao Senado que rejeite o projeto ou, ao menos, retire a urgência e envie o texto às comissões. Assinam o documento a Confederação Nacional da Indústria (CNI), a Câmara Brasileira da Indústria da Construção (CBIC), a Firjan e associações como a Abear, das empresas aéreas. As entidades alertam para o risco de interferência política nas agências.",
+        "As mudanças atingiriam, segundo o Portal VV8, agências como Aneel, ANP, Anatel, ANM, ANTT, Antaq, Anac, ANA, Anvisa, ANS e Ancine. A Gazeta do Povo afirma que o texto abre caminho para o loteamento político desses órgãos; a relatora propõe trocar o prazo pelo desligamento das funções partidárias até a posse."
+      ],
+      "fontes": [
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/11/27/mais-de-100-entidades-pressionam-senado-contra-flexibilizacao-de-regras-para-agencias-reguladoras"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/senado-pode-abrir-caminho-loteamento-politico-agencias-reguladoras/"
+        },
+        {
+          "nome": "Telesíntese",
+          "url": "https://telesintese.com.br/senado-acelera-projeto-que-acaba-com-quarentena-politica-para-diretores-da-anatel/"
+        },
+        {
+          "nome": "Tribuna do Sertão",
+          "url": "https://www.tribunadosertao.com.br/politica/2026/11/25/1030382-senado-acelera-projeto-sobre-nomeacoes-e-relatora-propoe-manter-regras-das-estatais"
+        },
+        {
+          "nome": "Brasil em Folhas",
+          "url": "https://brasilemfolhas.com.br/2026/11/entidades-pedem-que-senado-rejeite-flexibilizacao-em-agencias-reguladoras/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-01/politica-1.jpg",
+        "legenda": "Vista do plenário do Senado Federal, em Brasília, em foto de arquivo",
+        "credito": "Marcos Oliveira/Agência Senado",
+        "origem": "https://commons.wikimedia.org/wiki/File:PlenarioSenadoFederal.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "secao": "Planalto",
+      "titulo": "TCU fixa os coeficientes do FPM de 2027; prefeituras têm 30 dias para contestar",
+      "linhaFina": "A Decisão Normativa 223 foi publicada nesta segunda. O interior fica com 86,4% do fundo, as capitais com 10% e a reserva com 3,6%. Municípios que perderam população seguem protegidos por regra de transição.",
+      "resumo": "O Tribunal de Contas da União publicou nesta segunda-feira os coeficientes do Fundo de Participação dos Municípios para 2027. As prefeituras têm 30 dias para contestar os cálculos. Os índices valem a partir de 1º de janeiro.",
+      "texto": [
+        "O Tribunal de Contas da União publicou nesta segunda-feira (30), no Diário Oficial da União, a Decisão Normativa nº 223, que fixa os coeficientes individuais do Fundo de Participação dos Municípios (FPM) para 2027. Os índices passam a valer em 1º de janeiro de 2027, e os municípios têm 30 dias, contados da publicação, para contestar os cálculos, segundo o Atlas Público e a Tribuna PR.",
+        "A decisão foi aprovada na sessão do plenário de quarta-feira (25), sob a relatoria do ministro Benjamin Zymler, e assinada no mesmo dia pelo presidente do TCU, Vital do Rêgo, de acordo com o Estado Político e o Francês News. Ela abrange os 5.570 municípios do país.",
+        "A divisão segue a regra de sempre: 86,4% do fundo vai para os municípios do interior, 10% para as capitais e 3,6% para os da reserva, que são cidades que não são capitais e têm 142,6 mil habitantes ou mais, segundo a Tribuna PR. O FPM é formado por 25,5% da arrecadação do Imposto de Renda e por 25,5% da do IPI. O coeficiente de cada cidade depende da população e da renda per capita do estado.",
+        "Municípios que perderam habitantes continuam, em parte, protegidos por uma regra de transição. Em 2027, a redução aplicada a eles chega a 40% da diferença entre o coeficiente antigo e o atual, conforme a Lei Complementar 198/2023, segundo o Francês News. Em Alagoas, 28 dos 101 municípios do interior estão nessa regra. Em Pernambuco, são 30.",
+        "No Mato Grosso, 19 prefeituras começam 2027 com proteção menor contra a queda nos repasses, segundo o Fatos de MT. Quem discordar dos números pode protocolar contestação nas secretarias do TCU nos estados ou na sede, em Brasília, de acordo com o Libertas e o Fatos de MT."
+      ],
+      "fontes": [
+        {
+          "nome": "Atlas Público",
+          "url": "https://atlaspublico.com.br/noticias/tcu-aprova-coeficientes-do-fpm-de-2027-e-abre-prazo-de-30-106116"
+        },
+        {
+          "nome": "Tribuna PR",
+          "url": "https://www.tribunapr.com.br/noticias/economia/tcu-define-distribuicao-do-fpm-para-2027-com-864-ao-interior/"
+        },
+        {
+          "nome": "Estado Político",
+          "url": "https://www.estadopolitico.com.br/fpm-2027-veja-quanto-cabera-a-cada-um-dos-62-municipios-do-amazonas/"
+        },
+        {
+          "nome": "Francês News",
+          "url": "https://francesnews.com.br/post/2026/11/30/47798-28-municipios-de-alagoas-seguem-em-transicao-do-fpm-e-terao-novo-corte-gradual-em-2027"
+        },
+        {
+          "nome": "Libertas",
+          "url": "https://libertas-mg.com.br/tcu-estabelece-cotas-do-fundo-de-participacao-dos-municipios-para-2027/"
+        },
+        {
+          "nome": "Fatos de MT",
+          "url": "https://www.fatosdematogrosso.com.br/geral/dezenove-prefeituras-de-mt-terao-participacao-menor-nos-repasses-do-fpm-em-2027/19596"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-01/politica-2.jpg",
+        "legenda": "Fachada da sede do Tribunal de Contas da União, em Brasília, em foto de arquivo",
+        "credito": "Leopoldo Silva/Agência Senado",
+        "origem": "https://commons.wikimedia.org/wiki/File:Fachada_Tribunal_de_Contas_da_Uni%C3%A3o_-_TCU_(40014115302).jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
+      }
+    }
+  ],
+  "mundo": [
+    {
+      "secao": "Espanha",
+      "titulo": "Sánchez deixa a liderança do PSOE e não vai assumir a cadeira de deputado, um dia depois da derrota na eleição da Espanha",
+      "linhaFina": "O PSOE caiu de 121 para 116 cadeiras. Uma gestora comanda o partido até um congresso extraordinário, previsto para maio de 2027. Sánchez segue como primeiro-ministro em funções.",
+      "resumo": "O primeiro-ministro espanhol, Pedro Sánchez, anunciou nesta segunda-feira que deixa o comando do Partido Socialista, o PSOE, um dia depois das eleições. O partido ficou com 116 cadeiras. Uma gestora vai conduzir a legenda até um congresso extraordinário.",
+      "texto": [
+        "O primeiro-ministro da Espanha em funções, Pedro Sánchez, anunciou nesta segunda-feira (30), na reunião da direção do PSOE, que deixa a secretaria-geral do partido, um dia depois das eleições gerais de domingo (29). Também confirmou que não vai assumir a cadeira de deputado, segundo o Infobae e o El Esquiú. “Desde hoje sou mais um militante”, disse, de acordo com o Infobae.",
+        "O PSOE terminou a eleição com 116 deputados, cinco a menos que em 2023, quando elegeu 121, segundo o El Diario de Madrid e o Telecinco. Manchetes do Infobae sobre a apuração indicam que o Partido Popular ganhou a eleição e que, somado ao Vox, teria maioria absoluta, e que o rei abrirá a rodada de consultas para a formação do governo.",
+        "O partido passa a ser conduzido por uma comissão gestora até um congresso extraordinário. O El Diario de Madrid e o El Esquiú falam em uma transição até maio de 2027. O Telecinco informa que dirigentes socialistas olham para Patxi López para presidir a gestora.",
+        "Sánchez continua à frente do governo em funções enquanto o novo Executivo não é formado. As reações já começaram. O ex-primeiro-ministro Felipe González considerou a decisão “lógica” e “coerente” depois do resultado, e ministros do governo em funções elogiaram Sánchez nas redes sociais, segundo o Telecinco.",
+        "Resta saber quem herda o partido: o Infobae fala em um PSOE “sem sucessor claro”. A Nevasca não encontrou, nas fontes consultadas, o resultado final detalhado do PP e do Vox nem a data do congresso, e a matéria do Infobae é marcada como em atualização."
+      ],
+      "fontes": [
+        {
+          "nome": "Infobae",
+          "url": "https://www.infobae.com/espana/2026/11/30/pedro-sanchez-dimite-deja-su-cargo-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29n/"
+        },
+        {
+          "nome": "El Diario de Madrid",
+          "url": "https://www.eldiariodemadrid.es/politica/pedro-sanchez-deja-secretaria-general-psoe-elecciones-29n-2026/20261130114529148364.html"
+        },
+        {
+          "nome": "El Esquiú",
+          "url": "https://www.elesquiu.com/internacionales/2026/11/30/pedro-sanchez-renuncia-al-psoe-y-a-su-banca-tras-la-derrota-electoral-605320.html"
+        },
+        {
+          "nome": "Telecinco",
+          "url": "https://telecinco.es/noticias/espana/20261130/ultima-hora-analisis-elecciones-generales-espana-2026_18_020848842.html"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-01/mundo-1.jpg",
+        "legenda": "Pedro Sánchez preside a reunião do Conselho de Ministros da Espanha de 7 de janeiro de 2025, em Madri, em foto de arquivo",
+        "credito": "Pool Moncloa/Borja Puig de la Bellacasa",
+        "origem": "https://commons.wikimedia.org/wiki/File:Primer_Consejo_de_Ministros_de_2025.jpg",
+        "licenca": "https://www.lamoncloa.gob.es/Paginas/es_AvisoLegal.aspx",
+        "rotuloLicenca": "Reprodução autorizada com indicação da fonte e da data"
+      }
+    },
+    {
+      "secao": "Espanha",
+      "titulo": "YPF, Eni e XRG assinam a decisão final de investimento do Argentina LNG, de US$ 50,75 bilhões, o maior projeto privado da história argentina",
+      "linhaFina": "O acordo foi assinado em Buenos Aires com a presença do presidente Javier Milei. O projeto prevê produzir e exportar gás natural liquefeito da formação de Vaca Muerta.",
+      "resumo": "A petroleira argentina YPF e as sócias Eni, da Itália, e XRG, dos Emirados Árabes, assinaram nesta segunda-feira a decisão final de investimento do projeto Argentina LNG. São 50,75 bilhões de dólares para exportar gás liquefeito de Vaca Muerta.",
+      "texto": [
+        "A petroleira estatal argentina YPF e as sócias Eni, da Itália, e XRG, braço de gás da estatal ADNOC, dos Emirados Árabes, assinaram nesta segunda-feira (30) a decisão final de investimento do projeto Argentina LNG, segundo o Infobae e a agência EFE. O valor previsto é de US$ 50,75 bilhões, o que faz dele o maior investimento privado da história argentina, segundo o Infobae.",
+        "A cerimônia foi no Palácio Libertad, em Buenos Aires, e contou com mais de 500 convidados e delegações internacionais, segundo o El Sol. Estavam no palco o presidente e CEO da YPF, Horacio Marín, o CEO da Eni, Claudio Descalzi, e Mohamed Al Aryani, presidente da divisão internacional de gás da XRG. O presidente Javier Milei falou na assinatura e arredondou o valor para 51 bilhões, em discurso publicado pela Casa Rosada.",
+        "Na tribuna, Milei classificou o investimento como “la inversión más grande de la historia argentina”, segundo a Casa Rosada. Também estavam na cerimônia a presidente da Eni, Giuseppina Di Foggia, e o diretor de operações da empresa, Guido Brusco, de acordo com o El Sol.",
+        "O projeto prevê produzir e exportar gás natural liquefeito (GNL) de Vaca Muerta, a formação de hidrocarbonetos do sul do país, segundo a EFE. Marín, visivelmente emocionado, chamou o dia de “bisagra” para a Argentina, segundo o Examedia, que informa que a meta é fazer do país o sexto maior exportador de GNL do mundo.",
+        "A assinatura marca o início da fase de execução, e não da operação, segundo o Alerta Digital. O Examedia diz que foram quase dois anos de trabalho e um contrato de 3.200 páginas. As matérias consultadas não trazem cronograma de produção nem críticas ao acordo."
+      ],
+      "fontes": [
+        {
+          "nome": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/11/30/argentina-lng-se-firmo-el-historico-acuerdo-que-permitira-concretar-la-mayor-inversion-privada-de-la-historia-del-pais/"
+        },
+        {
+          "nome": "EFE (via Yahoo Notícias)",
+          "url": "https://es-us.noticias.yahoo.com/ypf-eni-compa%C3%B1%C3%ADa-emirat%C3%AD-firman-160929480.html"
+        },
+        {
+          "nome": "Casa Rosada",
+          "url": "https://www.casarosada.gob.ar/slider-principal/51448-discurso-del-presidente-javier-milei-en-la-firma-del-acuerdo-entre-ypf-eni-y-xrg-para-el-desarrollo-del-megaproyecto-de-inversion-argentina-lng-en-el-palacio-libertad"
+        },
+        {
+          "nome": "El Sol",
+          "url": "https://www.elsol.com.ar/el-pais/se-firmo-el-acuerdo-por-us50-mil-millones-para-el-megaproyecto-argentina-lng/"
+        },
+        {
+          "nome": "Examedia",
+          "url": "https://www.examedia.com.ar/portada/post/88334044"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-01/mundo-2.jpg",
+        "legenda": "Javier Milei discursa na Conferência de Ação Política Conservadora (CPAC) de 2025, em Maryland, nos Estados Unidos, em foto de arquivo",
+        "credito": "Gage Skidmore",
+        "origem": "https://commons.wikimedia.org/wiki/File:Javier_Milei_(54360813463).jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "rotuloLicenca": "CC BY-SA 2.0"
+      }
+    }
+  ],
+  "cultura": [],
+  "paraEntender": {
+    "titulo": "Anistia, indulto e graça: quem decide cada um",
+    "itens": [
+      "Anistia. É uma lei votada pelo Congresso Nacional que perdoa crimes de um grupo de pessoas. Depois de aprovada, vai à sanção ou ao veto do presidente da República.",
+      "Indulto. É um decreto do presidente da República, previsto no artigo 84 da Constituição, que perdoa a pena de um grupo de condenados. Costuma ser assinado no fim do ano.",
+      "Graça. É o indulto individual, concedido a uma pessoa em particular.",
+      "Comutação. Reduz a pena, sem apagá-la.",
+      "O que Valdemar propõe. Segundo o SBT News, um indulto presidencial no lugar da anistia, para libertar militares, mulheres e outros presos. Na prática, a decisão sai do Congresso e vai para o presidente.",
+      "O que diz Edinho Silva. Para o presidente do PT, a anistia não estava em pauta; a intenção, segundo ele, era aproximar parte da bancada do PL do governo, de acordo com o SBT News.",
+      "O que falta. Nos textos consultados não há resposta do Planalto ao pedido de indulto nem data nova para a reunião."
+    ]
+  },
+  "breves": [
+    {
+      "texto": "Israel. Gadi Eisenkot, encarregado de formar o próximo governo, tem até 6 de dezembro, com possível prorrogação até 20 de dezembro. Se falhar, Benjamin Netanyahu volta a ter a chance de tentar, segundo o IBTimes.",
+      "fonte": {
+        "nome": "IBTimes",
+        "url": "https://www.ibtimes.co.uk/netanyahu-iran-warning-eisenkot-unity-government-1832534"
+      }
+    },
+    {
+      "texto": "Mato Grosso. Dezenove prefeituras começam 2027 com proteção menor contra a queda do FPM, segundo o Fatos de MT, porque o corte no ganho garantido pela regra de transição sobe para 40%.",
+      "fonte": {
+        "nome": "Fatos de MT",
+        "url": "https://www.fatosdematogrosso.com.br/geral/dezenove-prefeituras-de-mt-terao-participacao-menor-nos-repasses-do-fpm-em-2027/19596"
+      }
+    },
+    {
+      "texto": "Espanha. Manchetes do Infobae sobre a apuração das eleições de domingo indicam que o rei abrirá consultas e que o líder do PP, Alberto Núñez Feijóo, poderia ser empossado presidente do Governo no fim de janeiro.",
+      "fonte": {
+        "nome": "Infobae",
+        "url": "https://www.infobae.com/espana/2026/11/30/pedro-sanchez-dimite-deja-su-cargo-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29n/"
+      }
+    }
+  ],
+  "editorial": {
+    "secao": "Editorial",
+    "linhaFina": "Opinião",
+    "resumo": "Valdemar Costa Neto trocou a anistia pelo indulto e quer remarcar a conversa com Lula. Para a Nevasca, Bolsonaro é preso político, condenado em julgamento viciado. O indulto não é confissão de culpa. É a saída mais prática e pacífica, já que anular o processo é quase impossível.",
+    "titulo": "Indulto é caminho, não confissão de culpa",
+    "texto": [
+      "O pedido de Valdemar Costa Neto não custa nada e rende de qualquer jeito. Se Lula aceitar o indulto, o presidente do PL entrega à sua base o que ela quer. Se recusar, Valdemar poderá dizer que tentou soltar Bolsonaro e que quem não quis foi o PT. A Nevasca não afirma que seja esse o plano. Afirma que é esse o efeito: a reunião que ele mesmo cancelou no domingo voltou na segunda como pedido de indulto, antes de ter data, lista ou resposta.",
+      "Os conservadores conhecem esse caminho. O fundador do Novo, João Amoêdo, acabou fora do partido que criou depois que a ala conservadora cobrou coerência e assumiu o comando. Quem fala em nome de uma causa sem procuração da base paga com a confiança dela. Valdemar tenta agora reconstruí-la como arauto de Bolsonaro, mas a base vai lembrar que ele ficou preso no mensalão e foi beneficiado por um indulto de Dilma Rousseff. Conhece o instrumento por dentro, e é por isso que precisa explicá-lo melhor.",
+      "Para esta Nevasca, o caso de Bolsonaro nunca foi de clemência. É de justiça. Entendemos que ele é preso político, condenado em julgamento viciado e inconstitucional, como a maioria dos presos do 8 de janeiro, que nem deveriam estar onde estão. A Escritura é dura com isso: quem justifica o perverso e quem condena o justo são igualmente abomináveis ao Senhor (Provérbios 17.15). O magistrado de Romanos 13 é terror para as más obras, não para as boas (13.3-4). E Calvino ensinava, nas Institutas (IV.20), que o governante existe para proteger os inocentes e conter os culpados, e não o contrário.",
+      "Por isso o indulto não pode ser vendido como favor. Pedir clemência é aceitar a condenação, e a Nevasca não a aceita. Mas anular o processo é, na prática, quase impossível, e o indulto é a ferramenta que está na mão do presidente para resolver o caso de forma mais rápida e pacífica. Aceitar o caminho não é aceitar a sentença. Justamente por isso a conversa com Lula tem de ser às claras: que Valdemar diga quem entra e com que critério, e que Lula responda. Se for só palco, quem paga é quem está preso."
+    ]
   }
- },
- "destaques": [
-  {
-   "secao": "Economia",
-   "titulo": "Trabuco, futuro ministro da Fazenda, diz em artigo que juros altos são o principal obstáculo à competitividade do país",
-   "linhaFina": "O texto saiu no Estadão e foi escrito antes de ele aceitar o convite de Lula. Cita estudo que estima o Custo Brasil em R$ 3,5 trilhões por ano, 27,5% do PIB de 2025.",
-   "resumo": "Luiz Carlos Trabuco, que será ministro da Fazenda, publicou artigo em que diz que o custo do dinheiro, os juros, é o principal freio às empresas brasileiras. Ele pede paciência e diálogo para reduzir o Custo Brasil. O texto foi escrito antes do convite de Lula.",
-   "texto": [
-    "O futuro ministro da Fazenda, Luiz Carlos Trabuco, afirmou em artigo publicado neste domingo (29) pelo Estadão que o custo do capital, ou seja, os juros elevados, é o principal obstáculo à competitividade das empresas brasileiras. Segundo ele, o Brasil mantém há anos uma das taxas de juros mais altas do mundo, e o dinheiro caro inibe investimentos, inovação e empreendedorismo, segundo a Revista Oeste e o Agora Litoral.",
-    "O texto foi escrito antes de Trabuco aceitar, na quinta-feira (26), o convite de Lula para comandar a Fazenda a partir de 2027, segundo a Brasil em Folhas. Ele preside o Conselho de Administração do Bradesco. O artigo apresenta um diagnóstico: não traz medidas concretas nem cronograma e não menciona a Selic nem a dívida pública, segundo a mesma reportagem.",
-    "Trabuco sustenta que enfrentar o custo do capital é a condição central para resolver os demais problemas de produtividade, segundo o Agora Litoral. Entre os outros entraves, cita a logística: falhas no transporte de insumos e na entrega de produtos podem anular os ganhos de uma indústria que modernizou seus processos internos. Para ele, o custo recai sobre o consumidor, por preços mais altos ou menor oferta de produtos.",
-    "O futuro ministro usa um levantamento do Movimento Brasil Competitivo (MBC), com apoio técnico da Monitor Deloitte, que estima o Custo Brasil em R$ 3,5 trilhões por ano, o equivalente a 27,5% do PIB de 2025. Pela primeira vez, a conta inclui juros reais, insegurança e ilegalidade, segundo a Folha de Pernambuco. Por isso, o valor não é comparável ao da medição anterior, de R$ 2,9 trilhões, ou 22,8% do PIB.",
-    "Segundo o estudo, a infraestrutura é o maior gargalo, com R$ 805 bilhões por ano, seguida pelo capital humano (R$ 681 bilhões) e pelo custo de financiar um negócio (R$ 648 bilhões), que inclui R$ 363 bilhões em juros reais. A tributação soma R$ 457 bilhões, o ambiente jurídico e regulatório R$ 451 bilhões, a integração às cadeias globais R$ 227 bilhões e a segurança R$ 192 bilhões. O custo logístico subiu de 12,2% do PIB em 2018 para 15,5% em 2024, enquanto a média dos países da OCDE caiu de 10,1% para 9,8%, segundo a Folha de Pernambuco.",
-    "O levantamento também aponta avanços em escolaridade, digitalização de serviços públicos e abertura de empresas. Trabuco diz que reduzir o Custo Brasil interessa a empresas, trabalhadores e aos três Poderes, que isso exige ações de curto, médio e longo prazo e que as demandas da indústria, da agropecuária, dos transportes e dos serviços não devem ser tratadas isoladamente. Ele prevê que novos avanços serão ainda mais relevantes em 2027 e pede paciência, diálogo e perseverança, segundo o Agora Litoral e a Brasil em Folhas.",
-    "O que o futuro ministro fará a respeito dos juros ainda não foi dito. A taxa básica, a Selic, é decidida pelo Comitê de Política Monetária do Banco Central, e não pelo ministro da Fazenda."
-   ],
-   "fontes": [
-    {
-     "nome": "Revista Oeste",
-     "url": "https://revistaoeste.com/economia/trabuco-ve-juros-altos-como-obstaculo-a-competitividade-do-brasil/"
-    },
-    {
-     "nome": "Agora Litoral",
-     "url": "https://agoralitoral.com.br/2026/11/29/luiz-carlos-trabuco-aponta-juros-altos-como-barreira-para-o-custo-brasil/"
-    },
-    {
-     "nome": "Brasil em Folhas",
-     "url": "https://brasilemfolhas.com.br/2026/11/trabuco-aponta-juros-altos-como-maior-entrave-a-competitividade-brasileira/"
-    },
-    {
-     "nome": "Folha de Pernambuco",
-     "url": "https://www.folhape.com.br/economia/juro-alto-crime-e-infraestrutura-precaria-custo-brasil-chega-a-r/524861/"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-30/destaque-1.jpg",
-    "legenda": "Luiz Carlos Trabuco fala ao microfone em Brasília, em foto de arquivo",
-    "credito": "Edílson Rodrigues/Agência Senado",
-    "origem": "https://agenciabrasil.ebc.com.br/es/economia/noticia/2026-11/el-banquero-luiz-carlos-trabuco-sera-el-nuevo-ministro-de-hacienda"
-   }
-  },
-  {
-   "secao": "Economia",
-   "titulo": "Padilha diz que o ajuste fiscal não corta a Saúde e que o orçamento da pasta deve crescer ao menos R$ 20 bilhões em 2027",
-   "linhaFina": "O ministro afirmou neste domingo que a decisão sobre sua permanência no cargo é de Lula. Estimativas de especialistas apontam perda para o piso da Saúde em 2027.",
-   "resumo": "O ministro da Saúde, Alexandre Padilha, disse que o ajuste fiscal aprovado pelo Congresso não corta a Saúde e que o orçamento da pasta sobe ao menos R$ 20 bilhões em 2027. Ele afirmou que quem decide se ele continua é Lula.",
-   "texto": [
-    "O ministro da Saúde, Alexandre Padilha, afirmou neste domingo (29), em Brasília, que o ajuste fiscal aprovado pelo Congresso não representa corte no orçamento da Saúde. Segundo ele, as regras em vigor já preveem um aumento de ao menos R$ 20 bilhões para a pasta em 2027, segundo O Antagonista e o Farol da Bahia.",
-    "Padilha disse que a redução de isenções tributárias de grandes grupos econômicos pode ampliar a arrecadação e fazer o aumento superar esse valor, segundo o Farol da Bahia. O ministro evitou comentar outras medidas de contenção de despesas em discussão e disse que cabe a Lula e à equipe econômica definir os próximos passos.",
-    "Questionado sobre a atuação de Luiz Carlos Trabuco na política econômica e sobre mudanças na tributação dos mais ricos, Padilha evitou comentar especulações e disse confiar no compromisso do governo com a responsabilidade fiscal e social, segundo O Antagonista.",
-    "Sobre continuar no cargo no próximo mandato, ele disse que ainda não conversou com Lula e que a decisão cabe ao presidente, segundo o Farol da Bahia. Padilha é filiado ao PT e assumiu o ministério em março de 2025, no lugar de Nísia Trindade; antes, comandava a Secretaria de Relações Institucionais, segundo O Antagonista.",
-    "A afirmação de que não há corte é contestada por especialistas e entidades. O economista Felipe Salto, da Warren Investimentos, estima que a Saúde pode deixar de receber R$ 9 bilhões em 2027 com a mudança no cálculo do piso, e a Consultoria de Orçamentos do Senado calcula R$ 6,8 bilhões, segundo o g1, citado pelo Futuro da Saúde. O pacote exclui receitas do petróleo do cálculo da receita corrente líquida, que serve de base para o piso, até 2030, e o Conselho Nacional de Saúde criticou a flexibilização, segundo o BP Money.",
-    "O ministro do Planejamento, Bruno Moretti, sustenta que o orçamento da Saúde ainda cresce cerca de R$ 20 bilhões, segundo o BP Money. Os números não se anulam: um trata do crescimento do orçamento, o outro, do piso mínimo."
-   ],
-   "fontes": [
-    {
-     "nome": "O Antagonista",
-     "url": "https://oantagonista.com.br/brasil/padilha-diz-que-lula-decidira-se-ele-continua-no-ministerio-da-saude/"
-    },
-    {
-     "nome": "Farol da Bahia",
-     "url": "https://www.faroldabahia.com.br/noticia/padilha-preve-ao-menos-rusd-20-bilhoes-a-mais-para-a-saude-em-2027-e-nega-corte-no-orcamento"
-    },
-    {
-     "nome": "BP Money",
-     "url": "https://bpmoney.com.br/?p=437075"
-    },
-    {
-     "nome": "Futuro da Saúde",
-     "url": "https://futurodasaude.com.br/?p=52913"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-30/destaque-2.jpg",
-    "legenda": "O ministro da Saúde, Alexandre Padilha, durante coletiva sobre a preparação do Brasil para a COP31, em foto de arquivo",
-    "credito": "Fabio Rodrigues-Pozzebom/Agência Brasil",
-    "origem": "https://agenciabrasil.ebc.com.br/en/foto/2026-11/coletiva-ministro-padilha-1793806478-0"
-   }
-  },
-  {
-   "secao": "Congresso",
-   "titulo": "Senado tem duas sessões na semana, com Estatuto do Aprendiz e PEC do Fundo do DF na terça, 1º de dezembro",
-   "linhaFina": "A votação do Estatuto do Aprendiz já havia sido adiada por divergência sobre o cálculo das vagas. A pauta pode mudar até as sessões.",
-   "resumo": "O plenário do Senado tem sessões na terça e na quarta. Na terça está prevista a votação do Estatuto do Aprendiz, adiada na semana passada, e de uma PEC sobre o Fundo Constitucional do Distrito Federal.",
-   "texto": [
-    "O plenário do Senado tem duas sessões deliberativas marcadas para a semana: terça-feira (1º) e quarta-feira (2), ambas ainda em fase de discussão e sujeitas a inclusão e retirada de itens, segundo o Atlas Público. Na terça, está previsto o Estatuto do Aprendiz (PL 6.461/2019), cuja votação já foi adiada e depende de um acerto sobre como calcular as vagas.",
-    "O projeto, relatado pelo senador Veneziano Vital do Rêgo (MDB-PB), reúne numa só lei as regras da aprendizagem profissional, hoje espalhadas em decretos, e altera a CLT e duas outras leis, segundo o Atlas Público e o Sou Brasília, que cita a Agência Senado. Mantém para médias e grandes empresas uma cota de 5% a 15% de aprendizes entre os trabalhadores, torna a contratação facultativa para empresas com menos de sete empregados e dá preferência a adolescentes de 14 a 18 anos incompletos. Pessoas com deficiência podem ser aprendizes sem limite máximo de idade.",
-    "A votação foi adiada na semana passada por divergência sobre como calcular o número de vagas de aprendizagem que empresas de certos setores devem oferecer, segundo o Diap. O texto veio da Câmara, onde foi apresentado pelo deputado André de Paula (PSD-PE), e foi aprovado em agosto pela Comissão de Assuntos Sociais, que o enviou ao plenário com urgência, segundo a Agência Senado.",
-    "Se o Senado aprovar o texto sem mudanças, ele segue para sanção; se alterar, volta à Câmara, segundo o Sou Brasília. Para o jovem que busca a primeira vaga, o efeito só aparece depois da sanção e da regulamentação; até lá, valem as regras atuais da Lei da Aprendizagem.",
-    "Também na terça está a PEC 1/2025, que determina que os repasses da União ao Fundo Constitucional do Distrito Federal sejam corrigidos todo ano pela variação da receita corrente líquida da União. Entram ainda o PL 2.896/2022, relatado pela senadora Eliziane Gama, sobre vedações à indicação de pessoas para conselhos e diretorias de estatais e sobre gastos com publicidade e patrocínio, e o PL 3.446/2019, que inclui a equoterapia entre as práticas integrativas oferecidas pelo SUS, segundo o Atlas Público.",
-    "Na quarta, a pauta inclui o PLP 80/2026, que prorroga a não incidência do AFRMM, taxa sobre o frete marítimo, na cabotagem e na navegação interior; o PL 5.807/2025, relatado por Humberto Costa, que tipifica no Código Penal a posse de artefatos e embalagens destinados à falsificação de alimentos, bebidas ou suplementos; o PL 1.134/2025, relatado por Laércio Oliveira, sobre segurança e saúde de motoristas profissionais; e um acordo do Mercosul de proteção a mulheres em situação de violência de gênero (PDL 274/2026), segundo o Atlas Público. O boletim não traz os horários das sessões."
-   ],
-   "fontes": [
-    {
-     "nome": "Atlas Público",
-     "url": "https://atlaspublico.com.br/boletins/senado-discute-estatuto-do-aprendiz-e-regra-para-recursos-105876"
-    },
-    {
-     "nome": "Diap",
-     "url": "https://www.diap.org.br/index.php/noticias/noticias/93298-agenda-do-diap-ajuste-fiscal-vira-lei-e-senado-adia-votacao-do-estatuto-do-aprendiz"
-    },
-    {
-     "nome": "Sou Brasília (Agência Senado)",
-     "url": "https://soubrasilia.com/estatuto-aprendiz-pl-6461-2019-plenario-senado-cota-5-15-por-cento-4-novembro-2026/"
-    },
-    {
-     "nome": "Agência Senado",
-     "url": "https://www12.senado.leg.br/noticias/materias/2026/08/11/estatuto-do-aprendiz-vai-a-plenario-com-urgencia"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-30/destaque-3.jpg",
-    "legenda": "Vista do plenário do Senado Federal, em Brasília, em foto de arquivo",
-    "credito": "Marcos Oliveira/Agência Senado",
-    "origem": "https://commons.wikimedia.org/wiki/File:PlenarioSenadoFederal.jpg",
-    "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "rotuloLicenca": "CC BY-SA 4.0"
-   }
-  }
- ],
- "politica": [
-  {
-   "secao": "Planalto",
-   "titulo": "Associação Brasileira de Alzheimer repudia fala de Lula sobre FHC: “nada justifica o descuido”",
-   "linhaFina": "A carta aberta, noticiada neste domingo, 29, reconhece que Lula falava em defesa do envelhecimento saudável. Ele já havia pedido desculpas.",
-   "resumo": "A Associação Brasileira de Alzheimer divulgou carta aberta contra a fala de Lula, que chamou Fernando Henrique Cardoso de “morto-vivo”. A entidade diz que quem vive com demência continua sendo pessoa, com direitos e sentimentos.",
-   "texto": [
-    "A Associação Brasileira de Alzheimer, a ABRAz, divulgou uma carta aberta contra a fala em que o presidente Lula chamou o ex-presidente Fernando Henrique Cardoso, de 95 anos, de “morto-vivo”. FHC tem Alzheimer em estágio avançado e está sob cuidados permanentes, segundo O Tempo e O Sul.",
-    "Lula disse a frase na sexta-feira (27), durante visita ao Hospital Universitário Gaffrée e Guinle, na Tijuca, no Rio de Janeiro. Lá ele conheceu o Grupo Renascer, programa de envelhecimento saudável, e assinou um protocolo de intenções para um serviço especializado em envelhecimento e longevidade saudável, segundo O Tempo e a InfoMoney. Disse ter visitado FHC recentemente e afirmou que o ex-presidente já não reconhecia os filhos, segundo O Tempo. Mencionou ainda a possibilidade de criar um ministério dedicado ao tema.",
-    "Na noite de sexta, a Fundação FHC publicou nota no X dizendo que as palavras do presidente não correspondem aos fatos, segundo a InfoMoney. No sábado (28), em transmissão ao vivo com o deputado André Janones (Rede-MG), Lula pediu desculpas a Paulo Henrique, filho de FHC, à família e ao povo brasileiro, chamou a fala de gafe e prometeu não repeti-la. Disse que quis dizer que não quer “exílio” para os idosos, segundo a InfoMoney e O Tempo.",
-    "Na carta, a ABRAz reconhece que o comentário veio num contexto de defesa do envelhecimento saudável, mas diz que nada justifica o descuido, nem a boa intenção, segundo a InfoMoney. A entidade afirma que a pessoa com demência continua capaz de sentir, criar vínculos e responder a estímulos, mesmo em estágios avançados, e que reconhecer sua dignidade não significa ignorar a gravidade da doença.",
-    "Para a ABRAz, falas desse tipo vindas de uma autoridade ferem a dignidade de quem tem demência e não pode se defender, aumentam o sofrimento de familiares que já convivem com culpa e medo de julgamento, reforçam a ideia errada de que a demência é o fim da vida e podem levar famílias a esconder o diagnóstico por vergonha, segundo a InfoMoney e o Agora RN.",
-    "A entidade lembra que desde 2024 vale a Lei 14.878, que instituiu a Política Nacional de Cuidado Integral às Pessoas com Doença de Alzheimer e Outras Demências, e diz que sua aplicação depende também da forma como governantes e legisladores falam do assunto, segundo a InfoMoney. Defende ainda ampliar o aprendizado da população sobre envelhecimento e demência e pede que o episódio vire aprendizado, segundo O Tempo."
-   ],
-   "fontes": [
-    {
-     "nome": "O Tempo",
-     "url": "https://www.otempo.com.br/politica/governo/2026/11/29/associacao-de-alzheimer-critica-lula-por-fala-sobre-fhc-nada-justifica-o-descuido"
-    },
-    {
-     "nome": "InfoMoney",
-     "url": "https://www.infomoney.com.br/brasil/associacao-critica-fala-de-lula-sobre-fhc-quem-vive-com-demencia-nao-e-morto-vivo/"
-    },
-    {
-     "nome": "O Sul",
-     "url": "https://www.osul.com.br/associacao-de-alzheimer-reage-a-fala-de-lula-sobre-o-ex-presidente-fernando-henrique-cardoso-e-diz-que-uma-pessoa-com-demencia-vive/"
-    },
-    {
-     "nome": "Agora RN",
-     "url": "https://agorarn.com.br/brasil/abraz-carta-lula-fhc-alzheimer/"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-30/politica-1.jpg",
-    "legenda": "Fernando Henrique Cardoso passa em revista à tropa durante sua primeira posse presidencial, em 1995, em foto de arquivo",
-    "credito": "Arquivo Senado Federal",
-    "origem": "https://commons.wikimedia.org/wiki/File:Posse_Presidencial_1995_-_Fernando_Henrique_Cardoso_-_55489939715.jpg",
-    "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "rotuloLicenca": "CC BY-SA 4.0"
-   }
-  },
-  {
-   "secao": "STF",
-   "titulo": "Fachin diz que é inadequado o presidente do STF sugerir nomes a Lula para a vaga de Barroso",
-   "linhaFina": "O presidente do Supremo afirmou que a escolha é do presidente da República e que cabe ao Senado avaliar o indicado.",
-   "resumo": "Edson Fachin disse que não cabe a ele sugerir nomes a Lula para a vaga aberta com a saída de Luís Roberto Barroso. Segundo ele, indicar é prerrogativa do presidente, e avaliar é papel do Senado.",
-   "texto": [
-    "O presidente do Supremo Tribunal Federal, Edson Fachin, disse neste domingo (29) que considera inadequado que o presidente do STF indique nomes ao presidente da República para a Corte. Para ele, a prática contraria a separação dos Poderes, princípio republicano basilar da Constituição, segundo a Gazeta do Povo e o Brasil 247. A declaração foi publicada pela Folha de S.Paulo, segundo o Brasil 247.",
-    "Fachin afirmou que cabe ao Senado avaliar a indicação presidencial, em sabatina, verificando os requisitos constitucionais de saber jurídico e reputação ilibada, segundo a Gazeta do Povo e o Brasil 247. Ele não citou nominalmente o presidente do Senado, Davi Alcolumbre, que vem apresentando opções a Lula, segundo A Tarde.",
-    "A vaga é a deixada pela aposentadoria do ministro Luís Roberto Barroso, em outubro de 2025. O Senado rejeitou, em 29 de abril, a indicação do advogado-geral da União, Jorge Messias, e a cadeira segue desocupada, segundo a Gazeta do Povo. Em 13 de novembro, Fachin havia defendido publicamente a indicação de uma mulher negra para a Corte, segundo a Gazeta do Povo e a Band.",
-    "Há cobrança para que Lula anuncie o nome até esta segunda-feira (30), e a expectativa é de que a indicação chegue ao Senado a tempo de ser analisada ainda em 2026, segundo A Tarde. Entidades jurídicas e setores do PT defendem uma mulher negra, e o STF nunca teve uma ministra negra. Entre os nomes que circulam estão a advogada Edilene Lôbo, ex-ministra substituta do TSE, e o presidente do STJ, Luis Felipe Salomão, sugerido por Alcolumbre.",
-    "Lula teria considerado insistir em Messias, que enfrenta resistência no Senado, e não deve adotar o nome do senador Rodrigo Pacheco (PSB-MG), segundo o Brasil 247. A Gazeta do Povo diz que a possibilidade de indicar uma mulher ganhou força depois do impasse e que Lula busca um nome capaz de evitar nova derrota no Senado.",
-    "Segundo o Brasil 247, Lula previa se reunir no fim de semana com os ministros do STF Gilmar Mendes, Alexandre de Moraes, Cristiano Zanin e Flávio Dino, e as articulações envolvem Alcolumbre e o presidente da Câmara, Hugo Motta, para encontrar um nome com respaldo parlamentar. Nenhuma das reportagens informa o nome escolhido."
-   ],
-   "fontes": [
-    {
-     "nome": "Gazeta do Povo",
-     "url": "https://www.gazetadopovo.com.br/republica/fachin-rejeita-interferencia-escolha-lula-novo-ministro-stf/"
-    },
-    {
-     "nome": "Brasil 247",
-     "url": "https://www.brasil247.com/brasil/fachin-defende-prerrogativa-de-lula-para-indicar-ministros-ao-stf/"
-    },
-    {
-     "nome": "A Tarde",
-     "url": "https://atarde.com.br/politica/presidente-do-stf-critica-pressao-para-lula-indicar-novo-ministro-1411053"
-    },
-    {
-     "nome": "Boca",
-     "url": "https://boca.com.br/justica/fachin-afirma-que-escolha-de-novo-ministro-do-stf-e-prerrogativa-do-senado"
-    },
-    {
-     "nome": "Band",
-     "url": "https://www.band.com.br/politica/edson-fachin-defende-que-lula-indique-ministra-negra-ao-stf"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-30/politica-2.jpg",
-    "legenda": "O ministro Edson Fachin durante sessão plenária do Supremo Tribunal Federal, em foto de arquivo",
-    "credito": "Antonio Cruz/Agência Brasil",
-    "origem": "https://commons.wikimedia.org/wiki/File:Edson_Fachin.jpg",
-    "licenca": "https://creativecommons.org/licenses/by/3.0/br/",
-    "rotuloLicenca": "CC BY 3.0 BR"
-   }
-  },
-  {
-   "secao": "STF",
-   "titulo": "STF começa na sexta, 4, o julgamento da Lei da Dosimetria, que pode reduzir penas de 455 condenados pelo 8 de Janeiro",
-   "linhaFina": "O julgamento é no plenário virtual e vai até 15 de dezembro. A PGR é contra suspender a lei. Entre os possíveis beneficiados está Jair Bolsonaro.",
-   "resumo": "O Supremo julga a partir de sexta, 4 de dezembro, quatro ações contra a Lei da Dosimetria. Se a lei for mantida, cerca de 455 condenados pelo 8 de Janeiro e pela trama golpista poderão pedir revisão das penas, entre eles Jair Bolsonaro.",
-   "texto": [
-    "O Supremo Tribunal Federal começa na sexta-feira (4) o julgamento, no plenário virtual, da constitucionalidade da Lei da Dosimetria, segundo o SpaceMoney, que cita o g1, e a TV Sim Brasil. São quatro ações (ADIs 7966, 7967, 7968 e 7969), e os votos podem ser depositados das 11h de 4 de dezembro às 23h59 de 15 de dezembro, segundo a TV Sim Brasil.",
-    "Se a lei for mantida, cerca de 455 condenados por crimes graves ligados ao 8 de Janeiro e à tentativa de golpe poderão pedir revisão das penas, entre eles o ex-presidente Jair Bolsonaro, segundo a TV Sim Brasil. A aplicação não é automática: cada condenação será analisada individualmente, e o relator, Alexandre de Moraes, avaliará os pedidos das defesas e do Ministério Público, segundo o ICL Notícias e o Piranot.",
-    "A Primeira Turma fixou a pena de Bolsonaro em 27 anos e 3 meses de prisão, a mais alta do grupo. Por ter sido condenado como líder da trama golpista, ele não entra na redução prevista para quem agiu em contexto de multidão, mas pode ser alcançado pela proibição de somar penas e pela progressão de regime após um sexto da pena, segundo o Piranot. A defesa calcula que a condenação poderia cair para pouco mais de 19 anos, com progressão após cerca de três anos, segundo o Piranot e o ICL Notícias.",
-    "As ações foram apresentadas pela Associação Brasileira de Imprensa, pela federação PSOL-Rede, pelo PDT e pela federação formada por PT, PCdoB e PV. Elas apontam vício na tramitação no Congresso e violação aos princípios da proporcionalidade e da proteção da democracia, segundo o ICL Notícias e o Piranot. A Procuradoria-Geral da República deu parecer contra a suspensão da lei e defende sua validade: para o procurador-geral, Paulo Gonet, a norma tem caráter geral e não individualiza beneficiários, segundo o Piranot e a TV Sim Brasil. A Advocacia-Geral da União defende que a lei é inconstitucional, segundo a TV Sim Brasil.",
-    "Lula vetou a lei em janeiro, e o Congresso derrubou o veto em 30 de abril, por 318 a 144 na Câmara e 49 a 24 no Senado. A norma foi promulgada em 8 de maio, e Moraes suspendeu sua aplicação no dia seguinte, o que mantém paradas as execuções penais dos condenados até a decisão do plenário, segundo a TV Sim Brasil e o Piranot. A TV Sim Brasil diz que Moraes levou 177 dias para pautar o caso, depois de cobrança dos presidentes do Senado, Davi Alcolumbre, e da Câmara, Hugo Motta.",
-    "Nos bastidores, ministros avaliam que a maioria da Corte tende a validar a lei, com ajustes pontuais, segundo o ICL Notícias e o Piranot, que cita a TV Globo. Os votos individuais não foram divulgados. Qualquer ministro pode pedir vista, o que amplia a análise, ou destaque, que leva o caso ao plenário presencial, e ambos podem adiar a conclusão."
-   ],
-   "fontes": [
-    {
-     "nome": "SpaceMoney (g1)",
-     "url": "https://www.spacemoney.com.br/politica/stf-lei-dosimetria-455-condenados"
-    },
-    {
-     "nome": "TV Sim Brasil",
-     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/29/lei-dosimetria-stf-julga-pena-condenados-8-de-janeiro"
-    },
-    {
-     "nome": "ICL Notícias",
-     "url": "https://iclnoticias.com.br/lei-da-dosimetria-beneficia-golpistas/"
-    },
-    {
-     "nome": "Piranot",
-     "url": "https://www.piranot.com.br/2026/11/29/noticias/politica/stf-julga-lei-dosimetria-penas/"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-30/politica-3.jpg",
-    "legenda": "Plenário do Supremo Tribunal Federal, em Brasília, em foto de arquivo",
-    "credito": "STF",
-    "origem": "https://commons.wikimedia.org/wiki/File:STF_Plenario.jpg",
-    "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "rotuloLicenca": "CC BY-SA 3.0"
-   }
-  }
- ],
- "mundo": [
-  {
-   "secao": "Espanha",
-   "titulo": "PP vence eleição na Espanha e soma maioria absoluta com o Vox; Sánchez diz que é um “dia triste” para o país",
-   "linhaFina": "Com mais de 99,5% apurado, o PP tem 132 cadeiras, o PSOE 116 e o Vox 52. Os dois partidos de direita somam 184, e 186 com os dois deputados da UPN.",
-   "resumo": "O Partido Popular, de Alberto Núñez Feijóo, venceu as eleições gerais da Espanha. Com o Vox, soma mais que as 176 cadeiras da maioria absoluta. Pedro Sánchez ligou para Feijóo e chamou o resultado de dia triste.",
-   "texto": [
-    "O Partido Popular (PP), de Alberto Núñez Feijóo, venceu as eleições gerais da Espanha neste domingo (29). Com 99,56% dos votos apurados, tem 132 cadeiras, contra 116 do PSOE, de Pedro Sánchez, e 52 do Vox, de Santiago Abascal, segundo o El Español. O PSOE perdeu cinco cadeiras em relação às 121 de 2023, e o Vox, que tinha 33, ganhou 19.",
-    "A maioria absoluta é de 176 das 350 cadeiras do Congresso. PP e Vox somam 184, e chegam a 186 com os dois deputados da UPN, aliada do PP, segundo o El Español e o elDiario.es. Entre os demais, a ERC elegeu 11 deputados, a Frente Ampla 10, o EH Bildu 7, o Junts 5, o Adelante Andalucía 4, o PNV 3 e o BNG 3, segundo o El Español.",
-    "A participação foi alta: às 18h, estava em 68,15%, contra 53,13% no mesmo horário das eleições de 2023, segundo o elDiario.es.",
-    "Sánchez reconheceu a vitória do PP e disse que, se a direita e a ultradireita formarem governo, o PSOE liderará a oposição. A Executiva Federal do partido se reúne na segunda-feira, às 11h, na sede da rua Ferraz, segundo o El Español. Ele ligou para Feijóo para cumprimentá-lo, segundo a CNN em Espanhol, e chamou o resultado de “dia triste para o nosso país”, segundo o elDiario.es.",
-    "Feijóo disse que o PP conseguiu “derrubar o muro”, prometeu governar para todos os espanhóis e afirmou que começa a trabalhar na segunda-feira, segundo o El Español. Cumprimentou Abascal como o candidato que mais subiu em votos e em porcentagem. Um analista citado pelo jornal viu no discurso o início de uma aproximação com o Vox.",
-    "O Junts caiu de 7 para 5 cadeiras, seu pior resultado em eleições gerais, e perdeu a representação por Tarragona, segundo o El Español. Ada Colau, da Frente Ampla, disse que a estratégia do voto útil não funcionou e pediu coordenação das esquerdas. O presidente argentino, Javier Milei, cumprimentou Feijóo e Abascal.",
-    "Não há acordo anunciado entre PP e Vox, e as fontes consultadas não informam a data da investidura nem se o Vox entrará no governo ou apenas o apoiará. O candidato precisa de maioria absoluta na primeira votação; se não a obtiver, basta a maioria simples numa segunda votação, 48 horas depois, segundo o El Español."
-   ],
-   "fontes": [
-    {
-     "nome": "elDiario.es",
-     "url": "https://www.eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html"
-    },
-    {
-     "nome": "El Español",
-     "url": "https://elespanol.com/espana/20261129/resultados-elecciones-generales-espana-2026-escrutinio-directo-sanchez-pierde/1003744472492_10.html"
-    },
-    {
-     "nome": "CNN en Español",
-     "url": "https://cnnespanol.cnn.com/2026/11/29/espana/live-news/elecciones-en-vivo-sanchez-feijoo-abascal-colau-resultados-orix"
-    },
-    {
-     "nome": "Infobae",
-     "url": "https://www.infobae.com/espana/2026/11/29/elecciones-generales-en-espana-29-n-en-directo-apertura-de-las-mesas-electorales-y-ultima-hora-de-los-candidatos/"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-30/mundo-1.jpg",
-    "legenda": "Detalhe da fachada do Congresso dos Deputados, em Madri, em foto de arquivo",
-    "credito": "Emilio J. Rodríguez Posada",
-    "origem": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(25880382965).jpg",
-    "licenca": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "rotuloLicenca": "CC BY-SA 2.0"
-   }
-  },
-  {
-   "secao": "Taiwan",
-   "titulo": "China diz que a “reunificação” com Taiwan é inevitável, após ganhos do partido governista nas eleições locais da ilha",
-   "linhaFina": "Pequim promete combater as forças separatistas e se opor a interferência externa. Taipé pede que a China tenha uma abordagem pragmática e dialogue.",
-   "resumo": "Depois das eleições locais de sábado em Taiwan, em que o partido governista teve ganhos expressivos, o governo chinês disse que a reunificação é uma tendência histórica inevitável. Taipé respondeu pedindo diálogo.",
-   "texto": [
-    "O governo chinês afirmou neste domingo (29) que a “reunificação” com Taiwan é uma tendência histórica inevitável. A declaração veio um dia depois das eleições locais da ilha, em que o Partido Democrático Progressista (PDP), no poder, teve ganhos expressivos, segundo a Al Jazeera e a agência Lusa.",
-    "O PDP conquistou 10 das 22 prefeituras e chefias de condado em disputa, o dobro de 2022 e sua melhor marca em uma década, segundo a Al Jazeera. O Kuomintang (KMT), principal partido da oposição, ficou com 11, três a menos que na eleição anterior, segundo a Lusa. A eleição, chamada de “nove em um”, levou cerca de 20 milhões de eleitores às urnas para escolher cargos locais em todos os níveis.",
-    "O PDP retomou Taichung, a segunda cidade mais populosa, depois de oito anos: a deputada Ho Hsin-chun venceu o candidato do KMT, Johnny Chiang. O KMT manteve Taipé, onde o prefeito Chiang Wan-an derrotou o deputado do PDP Puma Shen, que consta de uma lista de procurados da polícia chinesa por suposta atividade separatista, segundo a Al Jazeera. Os temas locais dominaram as campanhas mais do que a relação com a China, segundo a mesma reportagem.",
-    "A porta-voz do Gabinete para Assuntos de Taiwan, Zhang Han, disse que Pequim “tomou nota” dos resultados e que, por mais que o panorama político da ilha mude, isso não altera a tendência da reunificação, segundo a Lusa. Segundo ela, a opinião majoritária em Taiwan é por paz, desenvolvimento e cooperação entre os dois lados do estreito, segundo a Al Jazeera.",
-    "A China prometeu combater com firmeza as forças separatistas da independência de Taiwan e se opor a forças externas, referência velada aos Estados Unidos, segundo a Lusa. Pequim considera Taiwan parte inalienável de seu território e não descarta usar a força para assumir o controle da ilha, segundo a Al Jazeera e a Lusa.",
-    "O Conselho para Assuntos Continentais de Taiwan pediu que Pequim adote uma abordagem pragmática diante dos resultados e dialogue com o governo eleito democraticamente, segundo a Al Jazeera, e pediu diálogo sem pré-condições, segundo a The News. O presidente William Lai Ching-te, que também preside o PDP, diz que só os taiwaneses podem decidir o futuro da ilha, e Pequim se recusa a conversar com ele, segundo a Al Jazeera.",
-    "Antes da votação, o Ministério da Defesa de Taiwan registrou 33 aeronaves militares chinesas, oito navios de guerra e quatro navios oficiais ao redor da ilha entre 6h de sexta e 6h de sábado, e descreveu o aumento de sexta como uma patrulha conjunta de prontidão para combate, segundo a Al Jazeera. A reportagem diz que o resultado pode indicar o apoio aos partidos para a eleição presidencial de 2028, mas lembra que a história costuma mostrar o contrário."
-   ],
-   "fontes": [
-    {
-     "nome": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains"
-    },
-    {
-     "nome": "Lusa (Correio da Manhã)",
-     "url": "https://www.correiodamanhacanada.com/china-alerta-que-mudancas-politicas-em-taiwan-nao-impedem-reunificacao-inevitavel/"
-    },
-    {
-     "nome": "The News (Paquistão)",
-     "url": "https://www.thenews.com.pk/latest/1425613-china-says-taiwan-reunification-inevitable-after-dpp-election-gains"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-30/mundo-2.jpg",
-    "legenda": "Palácio Presidencial de Taiwan, em Taipé, em foto de arquivo",
-    "credito": "CEphoto, Uwe Aranas",
-    "origem": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Presidential-Office-Building-01.jpg",
-    "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "rotuloLicenca": "CC BY-SA 3.0"
-   }
-  },
-  {
-   "secao": "Ucrânia",
-   "titulo": "Zelensky diz aceitar cessar-fogo nas linhas atuais; Kremlin confirma nova rodada de negociações em Abu Dhabi, sem data",
-   "linhaFina": "O presidente ucraniano chama a proposta de grande concessão, sem reconhecer a soberania russa sobre os territórios ocupados. Moscou critica a atuação da Europa.",
-   "resumo": "Em entrevista à Al Jazeera, Volodymyr Zelensky disse que a Ucrânia aceita parar os combates onde as tropas estão. O Kremlin diz que há nova rodada de negociações em Abu Dhabi, ainda sem data.",
-   "texto": [
-    "O presidente da Ucrânia, Volodymyr Zelensky, disse neste domingo (29) que o país aceita interromper os combates nas atuais linhas de frente da guerra com a Rússia. Ele chamou a proposta de grande concessão e afirmou que isso não significa reconhecer a soberania russa sobre os territórios ocupados, segundo a Revista Oeste.",
-    "Em entrevista à Al Jazeera, citada pelo Instituto GSEC, Zelensky disse que Kiev está pronta para parar onde as tropas estão e negociar a partir daí, o que definiu como um compromisso muito grande. Afirmou que o presidente russo, Vladimir Putin, não quer deixar o território ucraniano e que espera dos Estados Unidos um acordo que não seja pago apenas pela Ucrânia.",
-    "Zelensky espera uma nova rodada de negociações em Abu Dhabi, mediada pelos Estados Unidos, e pretende intensificar o contato com o Congresso americano, segundo a Revista Oeste. O porta-voz do Kremlin, Dmitri Peskov, disse à agência RIA Novosti que há uma nova rodada prevista, sem data; será a primeira desde a de Genebra, em fevereiro, segundo o Instituto GSEC. O texto consultado não registra resposta do Kremlin à proposta de cessar-fogo nas linhas atuais.",
-    "Peskov também disse que as declarações dos países europeus não ajudam o processo diplomático conduzido pelos EUA. Segundo ele, Moscou recebeu indicações de que os europeus não querem um formato bilateral e preferem um modelo trilateral, segundo a Renascença.",
-    "A guerra continuou no domingo. Autoridades ucranianas relataram uma mulher morta em Kiev, onde cinco pessoas ficaram feridas, uma morta em Zaporizhzhia, uma morta em Odessa e sete mortos e sete feridos em uma empresa atingida em Nizhyn, na região de Chernihiv, segundo o Instituto GSEC. O prefeito de Moscou, Serguei Sobyanin, disse que 542 drones se dirigiram à região da capital entre a tarde de sábado e a manhã de domingo, e 105 foram destruídos na aproximação; os aeroportos de Vnukovo e Sheremetyevo tiveram restrições. Os danos alegados pelos dois lados não têm verificação independente.",
-    "As reportagens consultadas não informam quando a nova rodada deve acontecer nem detalham garantias de segurança para a Ucrânia."
-   ],
-   "fontes": [
-    {
-     "nome": "Revista Oeste",
-     "url": "https://revistaoeste.com/mundo/zelensky-diz-que-aceita-cessar-fogo-nas-atuais-linhas-de-frente/"
-    },
-    {
-     "nome": "Renascença",
-     "url": "https://rr.pt/noticia/mundo/2026/11/29/kremlin-acusa-europa-de-dificultar-negociacoes-para-a-paz-na-ucrania/495591/"
-    },
-    {
-     "nome": "Instituto GSEC",
-     "url": "https://institutogsec.substack.com/p/destaques-da-geopolitica-29-nov-2026"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-30/mundo-3.jpg",
-    "legenda": "Volodymyr Zelensky durante encontro com chefes de governo da Albânia, de Montenegro e da Macedônia do Norte, em Kiev, em foto de arquivo",
-    "credito": "Presidência da Ucrânia (site oficial)/Wikimedia Commons",
-    "origem": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_2022.jpg",
-    "licenca": "https://creativecommons.org/licenses/by/4.0/",
-    "rotuloLicenca": "CC BY 4.0"
-   }
-  },
-  {
-   "secao": "Oriente Médio",
-   "titulo": "SpaceX nega relato do Washington Post de que o Irã usou o Starlink em ataques a forças dos EUA",
-   "linhaFina": "A empresa chama a reportagem de “manifestamente falsa”. O Pentágono diz desconhecer o relatório citado pelo jornal.",
-   "resumo": "O Washington Post disse que o Irã usou o serviço de internet por satélite Starlink contra forças americanas. A SpaceX nega, diz não ter evidência e pede retratação. O Pentágono afirma não conhecer o relatório.",
-   "texto": [
-    "A SpaceX rejeitou neste domingo (29) a reportagem do Washington Post segundo a qual o Irã teria usado o Starlink, seu serviço de internet por satélite, em ataques contra forças dos Estados Unidos. A empresa a chamou de “manifestamente falsa”, segundo a CNN Brasil, que cita a Reuters.",
-    "O jornal havia publicado no sábado (28), citando duas pessoas a par das discussões internas da empresa, que Elon Musk ficou furioso ao saber de dois usos não autorizados do Starlink ligados a esforços do Irã contra os americanos, segundo a CNN Brasil. Segundo o StockAnalysis, o Post diz que uma atualização confidencial do Comando Central dos EUA, apresentada ao secretário de Defesa, Pete Hegseth, no verão, descrevia o Irã usando o Starlink para comandar suas forças e conduzir ataques com drones. A reportagem não explica como os terminais teriam chegado ao Irã.",
-    "Em postagem no X, a SpaceX disse não ter evidência, nem interna nem do Pentágono, de que forças iranianas tenham usado o Starlink e que avisou o jornal semanas antes de que a história era falsa. Pediu que o Post se retrate e se desculpe, segundo o StockAnalysis e a CNN Brasil. A empresa afirma que a reportagem saiu na mesma semana em que o Irã ameaçou o Starlink, depois de apontar a SpaceX como alvo militar, segundo o StockAnalysis.",
-    "O porta-voz do Pentágono, Sean Parnell, escreveu no X que o departamento não tem registro de nenhum relatório do Comando Central ao gabinete do secretário sobre o tema e que avisou o jornal antes da publicação. Ele não disse se o Irã usou o Starlink, segundo o StockAnalysis. O Departamento de Defesa também disse à Reuters não conhecer o relatório, e o Ministério das Relações Exteriores do Irã não respondeu de imediato ao pedido de comentário, segundo a CNN Brasil.",
-    "O deputado Jim Himes, que presidirá o Comitê de Inteligência da Câmara dos EUA a partir de janeiro, disse à CNN que o caso é um dos pontos que a SpaceX precisa esclarecer, segundo o StockAnalysis. Ele afirmou que os parlamentares precisam entender se e como o Irã pode ter usado o serviço para alvejar militares americanos. Himes já vinha pressionando a empresa por relatos de que o Starshield, a versão militar do Starlink, teria sido desacelerado na Ucrânia.",
-    "O Starlink não tem licença para operar no Irã, mas Musk já havia dito que o serviço está ativo no país, segundo a CNN Brasil. As ações da SpaceX não foram negociadas desde a sexta (27), e a segunda (30) é o primeiro pregão desde a reportagem e o desmentido, segundo o StockAnalysis."
-   ],
-   "fontes": [
-    {
-     "nome": "CNN Brasil (Reuters)",
-     "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/spacex-nega-uso-da-starlink-pelo-ira-para-atacar-forcas-dos-eua/"
-    },
-    {
-     "nome": "SpaceMoney",
-     "url": "https://www.spacemoney.com.br/economia/exterior/spacex-desmente-starlink-no-ira"
-    },
-    {
-     "nome": "StockAnalysis",
-     "url": "https://stockanalysis.com/news/spacex-denies-iran-starlink-report/"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-30/mundo-4.jpg",
-    "legenda": "Foguete Falcon 9 da SpaceX decola da Flórida na missão Crew-13, em foto de arquivo",
-    "credito": "NASA/John Kraus",
-    "origem": "https://commons.wikimedia.org/wiki/File:NASA's_SpaceX_Crew-13_Launch_(NHQ20261001_admin_0005).jpg",
-    "licenca": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
-    "rotuloLicenca": "Domínio público"
-   }
-  }
- ],
- "cultura": [
-  {
-   "secao": "Esporte",
-   "titulo": "Palmeiras vence o Estudiantes por 1 a 0 e é tetracampeão da Libertadores",
-   "linhaFina": "Ramón Sosa, que começou como titular numa escolha de Abel Ferreira, fez o gol aos seis minutos do segundo tempo, em Montevidéu. O clube iguala o Flamengo em número de títulos.",
-   "resumo": "O Palmeiras venceu o Estudiantes por 1 a 0, no sábado, 28, no Estádio Centenário, em Montevidéu, e conquistou a quarta Libertadores da sua história. O gol foi de Ramón Sosa, aos seis minutos do segundo tempo.",
-   "texto": [
-    "O Palmeiras é tetracampeão da Copa Libertadores. No sábado (28), no Estádio Centenário, em Montevidéu, o time venceu o Estudiantes, da Argentina, por 1 a 0, com gol do paraguaio Ramón Sosa aos seis minutos do segundo tempo, segundo a Gazeta Esportiva e a ISTOÉ.",
-    "No lance, Arthur, que entrou no intervalo no lugar do lesionado Piquerez, cruzou pela esquerda, Jhon Arias desviou de leve e Sosa apareceu livre para finalizar de primeira, segundo o Canal GOAT e a Gazeta Esportiva. Abel Ferreira surpreendeu ao escalar Sosa como titular no lugar de Vitor Roque; sobre a escolha, disse: “Eu escolho aqueles que estão melhores no momento.”",
-    "O Palmeiras dominou o primeiro tempo e acertou a trave aos 44 minutos, em cruzamento de Lucas Evangelista que desviou no zagueiro Marcos Rojo; nos acréscimos, o goleiro Fernando Muslera defendeu uma cabeçada de Murilo. Depois do gol, o Estudiantes pressionou, e o goleiro Carlos Miguel foi decisivo em lances como uma bicicleta de Guido Carrillo e um cruzamento de Tiago Palacios. O árbitro, o venezuelano Jesús Valenzuela, deu oito minutos de acréscimo, e o resultado se manteve. Não houve expulsões, segundo a Gazeta Esportiva e o Canal GOAT.",
-    "Os títulos do clube na competição são de 1999, 2020, 2021 e 2026, segundo o Canal GOAT. Com a conquista, o Palmeiras iguala o Flamengo como o clube brasileiro com mais Libertadores, e o Brasil passa a somar 26 títulos, contra 25 da Argentina, segundo o Canal GOAT e a Gazeta Esportiva. Para Abel Ferreira, é a terceira Libertadores no comando do Palmeiras, depois das de 2020 e 2021.",
-    "O título estende para oito edições seguidas a sequência de campeões brasileiros, iniciada depois do título do River Plate em 2018, segundo o Canal GOAT. O Palmeiras reverte o vice-campeonato do ano passado, diante do Flamengo, e levanta a taça no mesmo estádio da conquista de 2021, segundo a Gazeta Esportiva. O campeão recebe US$ 25 milhões, segundo o Canal GOAT.",
-    "O Estudiantes buscava o quinto título, depois dos de 1968, 1969, 1970 e 2009. A final repetiu a de 1968, vencida pelos argentinos depois de três jogos. O goleiro Muslera, de 40 anos, anunciou a aposentadoria logo após a partida, segundo o Canal GOAT. Antes da bola rolar, houve um minuto de silêncio pelas vítimas do acidente aéreo da Chapecoense, que completou 10 anos neste sábado, segundo a Gazeta Esportiva.",
-    "O Palmeiras volta a campo na quarta-feira (2), às 21h30, contra o Coritiba, no Nubank Parque, pela 38ª rodada do Campeonato Brasileiro, segundo a Gazeta Esportiva."
-   ],
-   "fontes": [
-    {
-     "nome": "Gazeta Esportiva",
-     "url": "https://www.gazetaesportiva.com/campeonatos/libertadores-da-america/palmeiras-x-estudiantes-final-libertadores-2026-2/"
-    },
-    {
-     "nome": "ISTOÉ",
-     "url": "https://istoe.com.br/palmeiras-estudiantes-tetracampeao-libertadores-2026"
-    },
-    {
-     "nome": "Canal GOAT",
-     "url": "https://canalgoat.com.br/noticias/libertadores/palmeiras-vence-o-estudiantes-com-gol-de-ramon-sosa-e-e-tetracampeao-da-libertadores.html"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-30/cultura-1.jpg",
-    "legenda": "Vista aérea do Estádio Centenário, em Montevidéu, em foto de arquivo",
-    "credito": "Marcelo Campi",
-    "origem": "https://commons.wikimedia.org/wiki/File:Estadio_Centenario_(vista_a%C3%A9rea).jpg",
-    "licenca": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "rotuloLicenca": "CC BY-SA 2.0"
-   }
-  }
- ],
- "paraEntender": {
-  "titulo": "A Lei da Dosimetria, que o STF começa a julgar na sexta",
-  "itens": [
-   "O que é. A Lei 15.402/2026 muda a forma de calcular as penas por crimes contra o Estado Democrático de Direito, segundo o NC News.",
-   "O que muda. Permite reduzir a pena de um terço a dois terços de quem participou dos atos em meio à multidão, segundo o SpaceMoney. A lei também impede somar as penas de golpe de Estado e de tentativa de abolição violenta do Estado Democrático de Direito quando os crimes ocorrem nas mesmas circunstâncias, e a progressão de regime passa a ser possível após um sexto da pena, segundo o Piranot.",
-   "Quem fica de fora. Condenados que exerceram papel de liderança ou financiaram os atos, segundo o Diário do Centro do Mundo.",
-   "Como chegou ao Supremo. O Congresso aprovou o projeto em dezembro de 2025, Lula vetou o texto em janeiro, e o veto foi derrubado em abril. A lei foi promulgada em 8 de maio, e Moraes suspendeu sua aplicação no dia seguinte, segundo o Correio da Manhã e a TV Sim Brasil.",
-   "Quantos podem pedir revisão. Cerca de 455 condenados pelos dois crimes mais graves, num universo de 1.535 réus responsabilizados pelos ataques de 8 de janeiro, segundo o Piranot.",
-   "Quem contesta e quem defende. A Associação Brasileira de Imprensa, PSOL e Rede, PDT e PT, PCdoB e PV pedem que a lei seja derrubada, e a Advocacia-Geral da União defende que ela é inconstitucional. A Procuradoria-Geral da República defende a validade, segundo o Piranot e a TV Sim Brasil.",
-   "Como segue. O STF julga quatro ações no plenário virtual, de 4 a 15 de dezembro. A redução não é automática: cada caso será analisado individualmente, segundo o ICL Notícias."
-  ]
- },
- "breves": [
-  {
-   "texto": "Ucrânia. O Ministério da Defesa da Rússia disse ter atacado a fábrica de cigarros da Philip Morris em Kharkiv, alegando que ela produzia munição para o Exército ucraniano. Outra fonte citada fala em nove feridos; as autoridades ucranianas não se manifestaram até a publicação.",
-   "fonte": {
-    "nome": "Mixvale",
-    "url": "https://www.mixvale.com.br/2026/11/29/russia-alega-municao-em-fabrica-da-philip-morris-em-kharkiv-na-ucrania/"
-   }
-  },
-  {
-   "texto": "Rússia. O Ministério da Defesa russo diz ter derrubado 1.017 drones ucranianos neste domingo, centenas deles rumo à região de Moscou. Os ataques na Ucrânia e na Rússia deixaram ao menos quatro mortos e mais de 20 feridos.",
-   "fonte": {
-    "nome": "Mixvale",
-    "url": "https://www.mixvale.com.br/2026/11/29/russia-diz-ter-derrubado-mais-de-mil-drones-ucranianos-em-um-dia/"
-   }
-  },
-  {
-   "texto": "Kremlin. Dmitri Peskov diz que as declarações de países europeus não ajudam o processo diplomático conduzido pelos EUA e que Moscou recebeu sinais de que a Europa prefere negociar num formato trilateral.",
-   "fonte": {
-    "nome": "Renascença",
-    "url": "https://rr.pt/noticia/mundo/2026/11/29/kremlin-acusa-europa-de-dificultar-negociacoes-para-a-paz-na-ucrania/495591/"
-   }
-  },
-  {
-   "texto": "Taiwan. O governo de Taiwan rejeitou a posição de Pequim de que a unificação é inevitável, segundo a emissora sul-coreana SBS.",
-   "fonte": {
-    "nome": "SBS News",
-    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008868689"
-   }
-  }
- ],
- "editorial": {
-  "secao": "Editorial",
-  "linhaFina": "Opinião",
-  "resumo": "Quando o presidente do PT descreve o que o presidente do PL vai dizer antes de a reunião acontecer, o encontro já perdeu o sentido.",
-  "titulo": "Reunião anunciada por terceiros costuma morrer antes de começar",
-  "texto": [
-   "Horas depois de o presidente do PT, Edinho Silva, dizer ao O Globo que Valdemar Costa Neto havia sinalizado interesse em aproximar parte do PL do governo, o presidente do PL cancelou a reunião com Lula marcada para terça, às 16h, no Planalto. Escreveu que o propósito do encontro foi deliberadamente distorcido e que nenhum deputado do PL será base do governo. Uma conversa que ainda nem tinha acontecido já tinha duas versões públicas, e nenhuma delas era a dos dois que se sentariam à mesa.",
-   "Os fatos ajudam a entender por que ela era frágil. Valdemar dizia que ia tratar só de anistia. Edinho dizia que a anistia é inegociável e que nem o PT nem Lula aceitariam o pedido. Um encontro em que um lado leva um pedido e o outro avisa de antemão que vai recusá-lo não é negociação, é audiência com resultado conhecido. Quem vai à reunião para ouvir não precisa de intermediário, e quem vai para pedir também não.",
-   "A regra é velha e vale para os dois lados: combina-se a pauta com a outra parte e só depois se fala à imprensa. Se alguém queria de fato conversar, perdeu a oportunidade ao falar primeiro. Se queria outra coisa, a reunião cancelada entregou exatamente o que prometia."
-  ]
- }
 }
