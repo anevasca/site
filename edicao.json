@@ -48,7 +48,13 @@
     "nome": "SpaceMoney (blog de Andréia Sadi, g1)",
     "url": "https://spacemoney.com.br/politica/valdemar-cancela-reuniao-lula-pl-oposicao"
    }
-  ]
+  ],
+  "imagem": {
+   "arquivo": "img/ed-2026-11-30/manchete.jpg",
+   "legenda": "Valdemar Costa Neto, presidente nacional do PL, durante coletiva de imprensa em Brasília, em foto de arquivo",
+   "credito": "Valter Campanato/Agência Brasil",
+   "origem": "https://agenciabrasil.ebc.com.br/foto/2022-11/o-presidente-nacional-do-partido-liberal-pl-valdemar-costa-neto-fala-com-imprensa-no-centro-de-eventos-e-convencoes-brasil-em-brasilia-5"
+  }
  },
  "destaques": [
   {
@@ -75,7 +81,13 @@
      "nome": "Brasil em Folhas",
      "url": "https://brasilemfolhas.com.br/2026/11/trabuco-aponta-juros-altos-como-maior-entrave-a-competitividade-brasileira/"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-30/destaque-1.jpg",
+    "legenda": "Luiz Carlos Trabuco fala ao microfone em Brasília, em foto de arquivo",
+    "credito": "Edílson Rodrigues/Agência Senado",
+    "origem": "https://agenciabrasil.ebc.com.br/es/economia/noticia/2026-11/el-banquero-luiz-carlos-trabuco-sera-el-nuevo-ministro-de-hacienda"
+   }
   },
   {
    "secao": "Economia",
@@ -96,7 +108,13 @@
      "nome": "Farol da Bahia",
      "url": "https://www.faroldabahia.com.br/noticia/padilha-preve-ao-menos-rusd-20-bilhoes-a-mais-para-a-saude-em-2027-e-nega-corte-no-orcamento"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-30/destaque-2.jpg",
+    "legenda": "O ministro da Saúde, Alexandre Padilha, durante coletiva sobre a preparação do Brasil para a COP31, em foto de arquivo",
+    "credito": "Fabio Rodrigues-Pozzebom/Agência Brasil",
+    "origem": "https://agenciabrasil.ebc.com.br/en/foto/2026-11/coletiva-ministro-padilha-1793806478-0"
+   }
   },
   {
    "secao": "Congresso",
@@ -118,7 +136,15 @@
      "nome": "Diap",
      "url": "https://www.diap.org.br/index.php/noticias/noticias/93298-agenda-do-diap-ajuste-fiscal-vira-lei-e-senado-adia-votacao-do-estatuto-do-aprendiz"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-30/destaque-3.jpg",
+    "legenda": "Vista do plenário do Senado Federal, em Brasília, em foto de arquivo",
+    "credito": "Marcos Oliveira/Agência Senado",
+    "origem": "https://commons.wikimedia.org/wiki/File:PlenarioSenadoFederal.jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rotuloLicenca": "CC BY-SA 4.0"
+   }
   }
  ],
  "politica": [
@@ -150,7 +176,15 @@
      "nome": "Agora RN",
      "url": "https://agorarn.com.br/brasil/abraz-carta-lula-fhc-alzheimer/"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-30/politica-1.jpg",
+    "legenda": "Fernando Henrique Cardoso passa em revista à tropa durante sua primeira posse presidencial, em 1995, em foto de arquivo",
+    "credito": "Arquivo Senado Federal",
+    "origem": "https://commons.wikimedia.org/wiki/File:Posse_Presidencial_1995_-_Fernando_Henrique_Cardoso_-_55489939715.jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rotuloLicenca": "CC BY-SA 4.0"
+   }
   },
   {
    "secao": "STF",
@@ -180,7 +214,15 @@
      "nome": "Boca",
      "url": "https://boca.com.br/justica/fachin-afirma-que-escolha-de-novo-ministro-do-stf-e-prerrogativa-do-senado"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-30/politica-2.jpg",
+    "legenda": "O ministro Edson Fachin durante sessão plenária do Supremo Tribunal Federal, em foto de arquivo",
+    "credito": "Antonio Cruz/Agência Brasil",
+    "origem": "https://commons.wikimedia.org/wiki/File:Edson_Fachin.jpg",
+    "licenca": "https://creativecommons.org/licenses/by/3.0/br/",
+    "rotuloLicenca": "CC BY 3.0 BR"
+   }
   },
   {
    "secao": "STF",
@@ -210,7 +252,15 @@
      "nome": "Piranot",
      "url": "https://www.piranot.com.br/2026/11/29/noticias/politica/stf-julga-lei-dosimetria-penas/"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-30/politica-3.jpg",
+    "legenda": "Plenário do Supremo Tribunal Federal, em Brasília, em foto de arquivo",
+    "credito": "STF",
+    "origem": "https://commons.wikimedia.org/wiki/File:STF_Plenario.jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "rotuloLicenca": "CC BY-SA 3.0"
+   }
   }
  ],
  "mundo": [
@@ -242,7 +292,15 @@
      "nome": "Infobae",
      "url": "https://www.infobae.com/espana/2026/11/29/elecciones-generales-en-espana-29-n-en-directo-apertura-de-las-mesas-electorales-y-ultima-hora-de-los-candidatos/"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-30/mundo-1.jpg",
+    "legenda": "Detalhe da fachada do Congresso dos Deputados, em Madri, em foto de arquivo",
+    "credito": "Emilio J. Rodríguez Posada",
+    "origem": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(25880382965).jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "rotuloLicenca": "CC BY-SA 2.0"
+   }
   },
   {
    "secao": "Taiwan",
@@ -268,7 +326,15 @@
      "nome": "The News (Paquistão)",
      "url": "https://www.thenews.com.pk/latest/1425613-china-says-taiwan-reunification-inevitable-after-dpp-election-gains"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-30/mundo-2.jpg",
+    "legenda": "Palácio Presidencial de Taiwan, em Taipé, em foto de arquivo",
+    "credito": "CEphoto, Uwe Aranas",
+    "origem": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Presidential-Office-Building-01.jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "rotuloLicenca": "CC BY-SA 3.0"
+   }
   },
   {
    "secao": "Ucrânia",
@@ -294,7 +360,15 @@
      "nome": "Instituto GSEC",
      "url": "https://institutogsec.substack.com/p/destaques-da-geopolitica-29-nov-2026"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-30/mundo-3.jpg",
+    "legenda": "Volodymyr Zelensky durante encontro com chefes de governo da Albânia, de Montenegro e da Macedônia do Norte, em Kiev, em foto de arquivo",
+    "credito": "Presidência da Ucrânia (site oficial)/Wikimedia Commons",
+    "origem": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_2022.jpg",
+    "licenca": "https://creativecommons.org/licenses/by/4.0/",
+    "rotuloLicenca": "CC BY 4.0"
+   }
   },
   {
    "secao": "Oriente Médio",
@@ -320,7 +394,15 @@
      "nome": "StockAnalysis",
      "url": "https://stockanalysis.com/news/spacex-denies-iran-starlink-report/"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-30/mundo-4.jpg",
+    "legenda": "Foguete Falcon 9 da SpaceX decola da Flórida na missão Crew-13, em foto de arquivo",
+    "credito": "NASA/John Kraus",
+    "origem": "https://commons.wikimedia.org/wiki/File:NASA's_SpaceX_Crew-13_Launch_(NHQ20261001_admin_0005).jpg",
+    "licenca": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+    "rotuloLicenca": "Domínio público"
+   }
   }
  ],
  "cultura": [
@@ -348,7 +430,15 @@
      "nome": "Canal GOAT",
      "url": "https://canalgoat.com.br/noticias/libertadores/palmeiras-vence-o-estudiantes-com-gol-de-ramon-sosa-e-e-tetracampeao-da-libertadores.html"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-30/cultura-1.jpg",
+    "legenda": "Vista aérea do Estádio Centenário, em Montevidéu, em foto de arquivo",
+    "credito": "Marcelo Campi",
+    "origem": "https://commons.wikimedia.org/wiki/File:Estadio_Centenario_(vista_a%C3%A9rea).jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "rotuloLicenca": "CC BY-SA 2.0"
+   }
   }
  ],
  "paraEntender": {
