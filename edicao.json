@@ -1,8 +1,8 @@
 {
- "data": "2026-11-29",
- "dataExtenso": "Domingo, 29 de novembro de 2026",
- "numero": 12,
- "atualizadoEm": "28/11/2026, 21h (Brasília)",
+ "data": "2026-11-30",
+ "dataExtenso": "Segunda-feira, 30 de novembro de 2026",
+ "numero": 13,
+ "atualizadoEm": "29/11/2026, 23h30 (Brasília)",
  "indicadores": [
   {
    "rotulo": "Dólar",
@@ -15,673 +15,541 @@
    "nota": "Fechamento de sexta, 27/11; Suno"
   },
   {
-   "rotulo": "Confiança nas Forças Armadas",
-   "valor": "74%",
-   "nota": "Pesquisa Brazil Pulse, 25 e 26/11; TV Sim Brasil"
-  },
-  {
-   "rotulo": "Confiança no STF",
-   "valor": "50%",
-   "nota": "Pesquisa Brazil Pulse, 25 e 26/11; TV Sim Brasil"
+   "rotulo": "Condenados com pena em revisão",
+   "valor": "455",
+   "nota": "Lei da Dosimetria; julgamento no STF a partir de 4/12; SpaceMoney"
   }
  ],
  "manchete": {
-  "secao": "PF",
-  "titulo": "PF refaz relatórios sobre ministros do STF sem o nome dos agentes e sem mensagens de Vorcaro a Moraes, diz O Globo",
-  "linhaFina": "As versões entregues a Fachin trazem só números de matrícula. A apuração é de O Globo, repercutida por outros veículos. A direção da PF nega omissão e diz que seguiu os limites fixados pelo Supremo; dois delegados que coordenavam a investigação perderam a chefia.",
-  "resumo": "A Polícia Federal refez os relatórios sobre ministros do Supremo no caso do Banco Master. Segundo O Globo, as novas versões não trazem o nome dos policiais e deixaram de fora as 47 mensagens de Daniel Vorcaro a Alexandre de Moraes. A direção da PF nega ter omitido informação e diz que cumpriu o que o STF pediu.",
+  "secao": "Política",
+  "titulo": "Valdemar cancela reunião com Lula e diz que o PT distorceu o propósito do encontro; “nenhum deputado do PL será base do governo”",
+  "linhaFina": "O encontro estava marcado para terça, 1º de dezembro, às 16h, no Planalto. O presidente do PL diz que trataria só de anistia. Edinho Silva, presidente do PT, havia dito que a anistia é inegociável.",
+  "resumo": "O presidente do PL, Valdemar Costa Neto, cancelou neste domingo a reunião que teria com Lula na terça. Ele diz que integrantes do PT distorceram o objetivo da conversa, que seria só a anistia aos condenados pelo 8 de Janeiro. O PT diz que a anistia não será aceita.",
   "texto": [
-   "A Polícia Federal refez os relatórios sobre ministros do STF no caso do Banco Master e tirou deles o nome dos policiais que os escreveram. As novas versões também deixam de fora material sobre Alexandre de Moraes e Dias Toffoli, segundo a Gazeta do Povo e O Antagonista, que repercutiram reportagem de O Globo.",
-   "Os relatórios originais foram protocolados em 3 de novembro, com as assinaturas de oito policiais: quatro agentes e quatro delegados, todos identificados pelo nome. As novas versões, entregues ao presidente do STF, Edson Fachin, em 18 de novembro, trazem apenas números de matrícula. \"Os novos documentos trazem apenas números de matrícula dos servidores\", resume a Gazeta do Povo.",
-   "A mudança também atingiu o conteúdo. Segundo as reportagens, o texto sobre Moraes não traz as 47 mensagens que o banqueiro Daniel Vorcaro, dono do Master, enviou ao ministro, nem o contrato de R$ 131 milhões entre o banco e o escritório de advocacia da mulher dele, Viviane Barci de Moraes. O de Toffoli não inclui as transações de Vorcaro com familiares do ministro ligadas ao resort Tayayá.",
-   "Segundo O Globo, citado pela Gazeta do Povo e pelo ContraFatos, uma busca pelo nome de Moraes no programa de análise usado pela PF encontra duas minutas do contrato com o escritório de Viviane, e o último registro de edição aponta para um usuário identificado como \"Ministro Alexandre de Moraes\". Nada disso consta da nova versão. As reportagens não registram resposta do ministro sobre esse ponto.",
-   "De acordo com O Globo, citado pelos veículos, os textos sobre Moraes e André Mendonça foram escritos por um único agente, que entrou na PF em 2022 e não tinha trabalhado no caso. O relatório sobre Mendonça registra que não foram encontradas conversas dele com Vorcaro, e foi tornado público por Fachin em 20 de novembro, a pedido do próprio ministro, segundo o ContraFatos. Há relatório também sobre Kassio Nunes Marques.",
-   "A ordem para refazer os textos partiu do diretor-geral da PF, Andrei Rodrigues, que rejeitou as primeiras versões. Segundo o Brasil em Folhas e o ContraFatos, ele avaliou que incluir as mensagens, os contratos e o caso Tayayá poderia configurar \"ato investigativo não autorizado\", porque Fachin pediu documentos de natureza descritiva. A direção também alegou que esses registros não apareceram nas buscas pelas palavras-chave definidas pelo STF.",
-   "Andrei Rodrigues também destituiu dos cargos de chefia os delegados Daniel Mostardeiro Cola e Wedson Cajé Lopes, que coordenavam a investigação. Segundo o ContraFatos, a cúpula viu como \"quebra de confiança\" a iniciativa de protocolar os originais no sistema interno da PF sem exame prévio da direção. Ainda segundo o ContraFatos, a coordenação da nova versão ficou com Victor Arruda, chefe da área que cuida de inquéritos nos tribunais superiores, que não assinou os textos. O diretor de Combate ao Crime Organizado e à Corrupção, Dennis Cali, também quis examinar o conteúdo antes do envio ao Supremo, segundo o Brasil em Folhas.",
-   "A PF nega ter omitido informações e afirma que os relatórios respeitaram as determinações de Fachin. Andrei Rodrigues negou crise na corporação e atribuiu as críticas a manifestações isoladas, segundo o ContraFatos. Até a noite de sábado, os veículos consultados não registravam manifestação de Moraes ou de Toffoli. A Revista Oeste também noticiou o caso.",
-   "Fachin encaminhou os relatórios ao procurador-geral da República, Paulo Gonet. Segundo a Gazeta do Povo, depois da reformulação a PF preparou relatórios também sobre Cármen Lúcia, Flávio Dino, Gilmar Mendes, Luiz Fux e o próprio Fachin. Nenhuma das reportagens informa a abertura de inquérito contra ministros nem prazo para uma decisão da PGR."
+   "O presidente do PL, Valdemar Costa Neto, cancelou neste domingo (29) a reunião que teria com o presidente Lula na terça-feira (1º), às 16h, no Palácio do Planalto. Em nota, ele acusou integrantes do PT de “distorção deliberada” do propósito do encontro e afirmou que nenhum deputado do PL será base do governo, segundo a Metrópoles e O Antagonista.",
+   "Os dois lados davam versões diferentes para a conversa. Horas antes, o presidente do PT, Edinho Silva, havia dito ao jornal O Globo que Valdemar sinalizara interesse em aproximar parte da bancada do PL do governo, segundo O Antagonista. Valdemar já vinha dizendo que trataria só de anistia e que não negociava ministérios, segundo a Metrópoles.",
+   "Na nota, divulgada à noite, Valdemar escreveu que a oposição ao governo e a luta pela anistia são inegociáveis. Disse que só aceitara abrir um canal de diálogo com Lula para discutir uma saída para o tema e que o partido seguirá defendendo o perdão a Jair Bolsonaro e aos demais condenados pelos ataques de 8 de janeiro, segundo O Antagonista. O texto também lembra que Lula foi anistiado em abril de 1993 e diz que esse direito não pode ser tratado de forma diferente agora, segundo a Metrópoles.",
+   "Edinho afirmou, segundo a Gazeta do Povo, que o PT e Lula não aceitarão negociar anistia a condenados pelo 8 de Janeiro, nem a quem planejou o golpe e o assassinato do presidente e do vice. Disse que o governo pode buscar apoio político em outros partidos sem abrir mão de posições fundamentais e defendeu a formação de uma base parlamentar para o projeto de Lula. Para ele, uma aproximação com o PL não significa aceitar a anistia, e Bolsonaro pediu uma solução para todos os condenados do 8 de Janeiro, não só para a própria situação.",
+   "O senador eleito Carlos Bolsonaro (PL-SC) reagiu em rede social: “As palavras do presidente do PT mostram para não acreditarmos em Papai Noel!”, segundo a Gazeta do Povo. O jornal registra que Valdemar disse ter autorização de Jair Bolsonaro para tratar do tema e que o partido não faria oposição radical caso Lula concedesse o benefício.",
+   "O PL terá a maior bancada do próximo Congresso, com 121 deputados federais e 28 senadores, segundo a Gazeta do Povo. Dados do STF apresentados em 19 de novembro indicam que 1.535 pessoas foram responsabilizadas criminalmente pelos ataques de 8 de janeiro, 455 delas por crimes graves, como golpe de Estado e abolição violenta do Estado Democrático de Direito, e que cerca de 200 continuam presas, segundo a mesma reportagem.",
+   "No Supremo, o julgamento da Lei da Dosimetria, que recalcula as penas dos condenados, começa na sexta-feira (4). Integrantes da Corte veem a análise como alternativa à discussão de uma anistia ampla, segundo o ICL Notícias. As reportagens consultadas não informam se haverá nova data para a reunião e não registram manifestação de Lula ou do Planalto sobre o cancelamento."
   ],
   "fontes": [
    {
     "nome": "Gazeta do Povo",
-    "url": "https://www.gazetadopovo.com.br/republica/pf-muda-relatorios-ministros-stf-esconde-nomes-agentes/"
+    "url": "https://www.gazetadopovo.com.br/republica/carlos-bolsonaro-reage-edinho-silva-critica-veto-pt-anistia/"
+   },
+   {
+    "nome": "Metrópoles",
+    "url": "https://www.metropoles.com/brasil/valdemar-cancela-reuniao-com-lula-e-diz-que-pt-distorceu-proposito-de-ato"
    },
    {
     "nome": "O Antagonista",
-    "url": "https://oantagonista.com.br/brasil/relatorios-da-pf-sobre-ministros-do-stf-omitem-nomes-de-agentes-responsaveis/"
+    "url": "https://oantagonista.com.br/brasil/valdemar-cancela-reuniao-com-lula/"
    },
    {
-    "nome": "Brasil em Folhas — nomes omitidos",
-    "url": "https://brasilemfolhas.com.br/2026/11/relatorios-da-pf-sobre-ministros-do-stf-omitem-nomes-de-agentes/"
+    "nome": "SpaceMoney (blog de Andréia Sadi, g1)",
+    "url": "https://spacemoney.com.br/politica/valdemar-cancela-reuniao-lula-pl-oposicao"
    },
    {
-    "nome": "Brasil em Folhas — relatórios refeitos",
-    "url": "https://brasilemfolhas.com.br/2026/11/pf-refaz-relatorios-sobre-ministros-do-stf-sem-assinaturas-originais/"
-   },
-   {
-    "nome": "ContraFatos",
-    "url": "https://www.contrafatos.com.br/relatorios-da-pf-sobre-ministros-do-stf-nao-trazem-nomes-dos-agentes-e-citam-so-matriculas"
-   },
-   {
-    "nome": "Revista Oeste",
-    "url": "https://revistaoeste.com/politica/novos-relatorios-da-pf-sobre-ministros-do-stf-omitem-nomes-dos-agentes-responsaveis/"
+    "nome": "ICL Notícias",
+    "url": "https://iclnoticias.com.br/lei-da-dosimetria-beneficia-golpistas/"
    }
   ],
   "imagem": {
-   "arquivo": "img/ed-2026-11-29/manchete.jpg",
-   "legenda": "Plenário do Supremo Tribunal Federal, em Brasília, em foto de arquivo.",
-   "credito": "STF/Wikimedia Commons",
-   "origem": "https://commons.wikimedia.org/wiki/File:STF_Plenario.jpg",
-   "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "rotuloLicenca": "CC BY-SA 3.0"
+   "arquivo": "img/ed-2026-11-30/manchete.jpg",
+   "legenda": "Valdemar Costa Neto, presidente nacional do PL, durante coletiva de imprensa em Brasília, em foto de arquivo",
+   "credito": "Valter Campanato/Agência Brasil",
+   "origem": "https://agenciabrasil.ebc.com.br/foto/2022-11/o-presidente-nacional-do-partido-liberal-pl-valdemar-costa-neto-fala-com-imprensa-no-centro-de-eventos-e-convencoes-brasil-em-brasilia-5"
   }
  },
  "destaques": [
   {
-   "secao": "Educação",
-   "titulo": "Governo anuncia Pé-de-Meia Universitário para março, com bolsa de R$ 700 e poupança liberada só na formatura",
-   "linhaFina": "O programa vale primeiro para alunos de baixa renda das universidades federais inscritos no CadÚnico. O custo inicial é de R$ 4,6 bilhões, segundo a Gazeta do Povo; o MEC ainda vai definir os critérios de seleção.",
-   "resumo": "O ministro da Educação anunciou que o Pé-de-Meia Universitário deve começar em março. O estudante de baixa renda de universidade federal recebe 700 reais por mês e guarda mais 250 numa poupança, que só pode sacar ao se formar. É preciso estar no CadÚnico, mas isso não garante a vaga: o MEC ainda vai definir os critérios.",
+   "secao": "Economia",
+   "titulo": "Trabuco, futuro ministro da Fazenda, diz em artigo que juros altos são o principal obstáculo à competitividade do país",
+   "linhaFina": "O texto saiu no Estadão e foi escrito antes de ele aceitar o convite de Lula. Cita estudo que estima o Custo Brasil em R$ 3,5 trilhões por ano, 27,5% do PIB de 2025.",
+   "resumo": "Luiz Carlos Trabuco, que será ministro da Fazenda, publicou artigo em que diz que o custo do dinheiro, os juros, é o principal freio às empresas brasileiras. Ele pede paciência e diálogo para reduzir o Custo Brasil. O texto foi escrito antes do convite de Lula.",
    "texto": [
-    "O Pé-de-Meia Universitário deve começar em março de 2027, com bolsa mensal de R$ 700 para alunos de baixa renda. Além disso, o estudante guarda R$ 250 por mês numa poupança que só recebe ao se formar. O anúncio foi feito pelo ministro da Educação, Leonardo Barchini, neste sábado (28), numa transmissão ao vivo com o presidente Lula e o deputado André Janones.",
-    "Na primeira etapa, o programa atende alunos de graduação das universidades federais inscritos no CadÚnico, o cadastro de famílias de baixa renda, que não recebam outra bolsa ou auxílio estudantil, segundo o Diário do Nordeste e o Poder News. O CadÚnico reúne famílias com renda de até meio salário mínimo por pessoa, hoje R$ 810,50, segundo o Poder News. Estar no cadastro não garante a vaga: o MEC ainda vai detalhar os critérios de seleção.",
-    "A bolsa é paga durante os dez meses do ano letivo, o que soma R$ 7 mil por ano. A poupança, nos mesmos dez meses, chega a R$ 10 mil num curso de quatro anos. \"Só vai receber a poupança se você concluir o seu curso\", disse Barchini. As reportagens divergem sobre a correção desse valor: o Poder News fala em correção pela inflação, e o ICL Notícias diz que ela é calculada à parte.",
-    "Segundo a Gazeta do Povo, o custo inicial do programa é de R$ 4,6 bilhões. O benefício foi promessa de campanha de Lula na disputa pela reeleição. Numa segunda etapa, o MEC pretende estender a bolsa a estudantes que entraram em faculdades privadas pelo Prouni ou pelo Fies, segundo o Diário do Nordeste.",
-    "Na mesma transmissão, o ministro disse que o Pé-de-Meia do ensino médio será estendido em 2027 a todos os alunos da rede pública, o que levaria o programa de 4,5 milhões para mais de 7 milhões de estudantes, segundo ele. O número de universitários atendidos e a fonte dos recursos ainda não foram informados."
+    "O futuro ministro da Fazenda, Luiz Carlos Trabuco, afirmou em artigo publicado neste domingo (29) pelo Estadão que o custo do capital, ou seja, os juros elevados, é o principal obstáculo à competitividade das empresas brasileiras. Segundo ele, o Brasil mantém há anos uma das taxas de juros mais altas do mundo, e o dinheiro caro inibe investimentos, inovação e empreendedorismo, segundo a Revista Oeste e o Agora Litoral.",
+    "O texto foi escrito antes de Trabuco aceitar, na quinta-feira (26), o convite de Lula para comandar a Fazenda a partir de 2027, segundo a Brasil em Folhas. Ele preside o Conselho de Administração do Bradesco. O artigo apresenta um diagnóstico: não traz medidas concretas nem cronograma e não menciona a Selic nem a dívida pública, segundo a mesma reportagem.",
+    "Trabuco sustenta que enfrentar o custo do capital é a condição central para resolver os demais problemas de produtividade, segundo o Agora Litoral. Entre os outros entraves, cita a logística: falhas no transporte de insumos e na entrega de produtos podem anular os ganhos de uma indústria que modernizou seus processos internos. Para ele, o custo recai sobre o consumidor, por preços mais altos ou menor oferta de produtos.",
+    "O futuro ministro usa um levantamento do Movimento Brasil Competitivo (MBC), com apoio técnico da Monitor Deloitte, que estima o Custo Brasil em R$ 3,5 trilhões por ano, o equivalente a 27,5% do PIB de 2025. Pela primeira vez, a conta inclui juros reais, insegurança e ilegalidade, segundo a Folha de Pernambuco. Por isso, o valor não é comparável ao da medição anterior, de R$ 2,9 trilhões, ou 22,8% do PIB.",
+    "Segundo o estudo, a infraestrutura é o maior gargalo, com R$ 805 bilhões por ano, seguida pelo capital humano (R$ 681 bilhões) e pelo custo de financiar um negócio (R$ 648 bilhões), que inclui R$ 363 bilhões em juros reais. A tributação soma R$ 457 bilhões, o ambiente jurídico e regulatório R$ 451 bilhões, a integração às cadeias globais R$ 227 bilhões e a segurança R$ 192 bilhões. O custo logístico subiu de 12,2% do PIB em 2018 para 15,5% em 2024, enquanto a média dos países da OCDE caiu de 10,1% para 9,8%, segundo a Folha de Pernambuco.",
+    "O levantamento também aponta avanços em escolaridade, digitalização de serviços públicos e abertura de empresas. Trabuco diz que reduzir o Custo Brasil interessa a empresas, trabalhadores e aos três Poderes, que isso exige ações de curto, médio e longo prazo e que as demandas da indústria, da agropecuária, dos transportes e dos serviços não devem ser tratadas isoladamente. Ele prevê que novos avanços serão ainda mais relevantes em 2027 e pede paciência, diálogo e perseverança, segundo o Agora Litoral e a Brasil em Folhas.",
+    "O que o futuro ministro fará a respeito dos juros ainda não foi dito. A taxa básica, a Selic, é decidida pelo Comitê de Política Monetária do Banco Central, e não pelo ministro da Fazenda."
    ],
    "fontes": [
-    {
-     "nome": "Diário do Nordeste",
-     "url": "https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/pe-de-meia-universitario-deve-iniciar-em-marco-de-2027-diz-ministro-da-educacao-1.3808780"
-    },
-    {
-     "nome": "Poder News",
-     "url": "https://podernews.com.br/2026/11/28/pe-de-meia-universitario-comeca-em-marco-com-bolsa-de-r-700-diz-ministro/"
-    },
-    {
-     "nome": "ICL Notícias",
-     "url": "https://iclnoticias.com.br/ministro-da-educacao-afirma-que-pe-de-meia-universitario-deve-comecar-em-marco/"
-    },
-    {
-     "nome": "Gazeta do Povo",
-     "url": "https://www.gazetadopovo.com.br/republica/ao-custo-4-6-bilhoes-pe-de-meia-universitario-comeca-marco/"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-29/destaque-1.jpg",
-    "legenda": "O ministro da Educação, Leonardo Barchini, durante a entrevista de 4 de novembro de 2026 ao programa Bom Dia, Ministro, em que comentou o Pé-de-Meia Universitário, em foto de arquivo.",
-    "credito": "Fabio Rodrigues-Pozzebom/Agência Brasil"
-   }
-  },
-  {
-   "secao": "Fazenda",
-   "titulo": "Lula pede confiança em Trabuco e diz que não chamaria Levy de volta à Fazenda",
-   "linhaFina": "Numa live com Janones, o presidente chamou o futuro ministro de companheiro \"de muito caráter\" Levy, ministro em 2015, foi indicação do próprio Trabuco.",
-   "resumo": "Lula defendeu neste sábado a escolha do banqueiro Luiz Carlos Trabuco para o Ministério da Fazenda e pediu que confiem nele. O presidente disse que não traria de volta Joaquim Levy, ministro de Dilma em 2015 e indicado na época pelo próprio Trabuco.",
-   "texto": [
-    "Lula defendeu neste sábado (28) a escolha de Luiz Carlos Trabuco para a Fazenda e disse que não convidaria Joaquim Levy. \"Se eu confio nele, pode confiar\", afirmou, numa transmissão nas redes sociais com o deputado André Janones, segundo o Estadão Conteúdo, reproduzido pelo Terra e pelo O Povo.",
-    "Lula chamou Trabuco, presidente do Conselho de Administração do Bradesco, de companheiro, de pessoa de confiança e \"de muito caráter\". Disse que jamais traria alguém para trabalhar contra os pobres. Também contou que Trabuco ajudou o PT a conseguir um cartão de crédito nos anos 1990.",
-    "Em 2014, Dilma Rousseff tentou levar Trabuco para a Fazenda; ele recusou e indicou Levy, que ficou 11 meses no cargo em 2015, sob críticas do próprio PT. Sobre o economista, Lula disse: \"eu não traria para ser ministro da Fazenda\". Na semana, o deputado Lindbergh Farias (PT-RJ) tinha comparado o momento à passagem de Levy pela Fazenda, segundo a Gazeta do Povo.",
-    "A escolha de Trabuco, anunciada na quinta-feira (26), dividiu a esquerda. A CUT e a CTB ficaram fora de uma nota de apoio de outras cinco centrais sindicais, e parte do PT vê a indicação com desconfiança, segundo o Terra. A Revista Oeste também registrou a defesa feita por Lula.",
-    "Segundo a Suno, a confirmação de Trabuco ajudou a reduzir os prêmios de risco. Na sexta-feira (27), o dólar caiu 4% e fechou a R$ 5,51, e a Bolsa encerrou a melhor semana desde o primeiro turno. Trabuco assume em 2027, no quarto mandato de Lula. A data da posse e as primeiras medidas ainda não foram anunciadas."
-   ],
-   "fontes": [
-    {
-     "nome": "Terra (Estadão Conteúdo)",
-     "url": "https://www.terra.com.br/noticias/brasil/politica/lula-diz-que-nao-convidaria-levy-para-fazenda-e-afirma-que-trabuco-e-serio-e-de-confianca,4d12d64539d90501787fa999852efd2183ka69gm.html"
-    },
-    {
-     "nome": "O Povo (Agência Estado)",
-     "url": "https://www.opovo.com.br/noticias/economia/2026/11/28/lula-diz-que-nao-convidaria-levy-para-fazenda-e-afirma-que-trabuco-e-serio-e-de-confianca.html"
-    },
     {
      "nome": "Revista Oeste",
-     "url": "https://revistaoeste.com/politica/lula-afirma-que-nao-convidaria-joaquim-levy-para-a-fazenda-e-elogia-trabuco/"
+     "url": "https://revistaoeste.com/economia/trabuco-ve-juros-altos-como-obstaculo-a-competitividade-do-brasil/"
     },
     {
-     "nome": "Gazeta do Povo — reações a Trabuco",
-     "url": "https://www.gazetadopovo.com.br/republica/governo-lula-anuncia-luiz-carlos-trabuco-para-o-ministerio-da-fazenda/"
+     "nome": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/11/29/luiz-carlos-trabuco-aponta-juros-altos-como-barreira-para-o-custo-brasil/"
     },
     {
-     "nome": "Suno — mercado de sexta",
-     "url": "https://www.suno.com.br/noticias/ibovespa-hoje-27-novembro-trabuco-dolar-queda/"
+     "nome": "Brasil em Folhas",
+     "url": "https://brasilemfolhas.com.br/2026/11/trabuco-aponta-juros-altos-como-maior-entrave-a-competitividade-brasileira/"
+    },
+    {
+     "nome": "Folha de Pernambuco",
+     "url": "https://www.folhape.com.br/economia/juro-alto-crime-e-infraestrutura-precaria-custo-brasil-chega-a-r/524861/"
     }
    ],
    "imagem": {
-    "arquivo": "img/ed-2026-11-29/destaque-2.jpg",
-    "legenda": "Luiz Inácio Lula da Silva durante pronunciamento no Palácio do Planalto, em foto de arquivo.",
-    "credito": "Ricardo Stuckert/PR",
-    "origem": "https://commons.wikimedia.org/wiki/File:06.09.2025_%E2%80%93_Pronunciamento_%C3%A0_na%C3%A7%C3%A3o.jpg",
-    "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "rotuloLicenca": "CC BY-SA 4.0"
+    "arquivo": "img/ed-2026-11-30/destaque-1.jpg",
+    "legenda": "Luiz Carlos Trabuco fala ao microfone em Brasília, em foto de arquivo",
+    "credito": "Edílson Rodrigues/Agência Senado",
+    "origem": "https://agenciabrasil.ebc.com.br/es/economia/noticia/2026-11/el-banquero-luiz-carlos-trabuco-sera-el-nuevo-ministro-de-hacienda"
    }
   },
   {
-   "secao": "Contas públicas",
-   "titulo": "STF marca para 11 de dezembro julgamento de súmula que pode barrar leis sem fonte de custeio",
-   "linhaFina": "A proposta de Gilmar Mendes declara inconstitucional a lei que cria gasto obrigatório ou corta imposto sem estimar o impacto e sem compensação. Se aprovada, vale para todos os tribunais.",
-   "resumo": "O Supremo vai julgar a partir de 11 de dezembro uma súmula que pode derrubar leis que criam gastos ou cortam impostos sem dizer de onde sai o dinheiro. A proposta é do ministro Gilmar Mendes. A Advocacia-Geral da União apoia e quer que a regra alcance também projetos ainda em tramitação.",
+   "secao": "Economia",
+   "titulo": "Padilha diz que o ajuste fiscal não corta a Saúde e que o orçamento da pasta deve crescer ao menos R$ 20 bilhões em 2027",
+   "linhaFina": "O ministro afirmou neste domingo que a decisão sobre sua permanência no cargo é de Lula. Estimativas de especialistas apontam perda para o piso da Saúde em 2027.",
+   "resumo": "O ministro da Saúde, Alexandre Padilha, disse que o ajuste fiscal aprovado pelo Congresso não corta a Saúde e que o orçamento da pasta sobe ao menos R$ 20 bilhões em 2027. Ele afirmou que quem decide se ele continua é Lula.",
    "texto": [
-    "O Supremo começa a julgar em 11 de dezembro uma súmula contra as pautas-bomba, leis que criam gasto ou cortam imposto sem compensação. A data foi marcada pelo presidente da Corte, Edson Fachin, segundo a Agência Brasil, reproduzida pela CartaCapital.",
-    "A proposta é do ministro Gilmar Mendes, de junho deste ano. O texto declara inconstitucional a lei ou o ato normativo que crie ou altere despesa obrigatória, conceda benefício fiscal ou implique renúncia de receita sem estimativa prévia de impacto no orçamento e sem medidas de compensação, como exige a Lei de Responsabilidade Fiscal. A regra valeria para União, estados, Distrito Federal e municípios.",
-    "O julgamento será no plenário virtual, de 11 a 18 de dezembro, segundo a Agência Brasil e o Francês News. Um pedido de vista ou de destaque de qualquer ministro pode interromper a votação. Se aprovada, a súmula passa a ser obrigatória para todos os tribunais do país, em qualquer instância.",
-    "A Advocacia-Geral da União apoia a proposta e diz que ela \"assegura a prudência fiscal\". O órgão quer ir além: pede que a tese alcance também projetos de lei sem fonte de custeio, e não só leis já aprovadas. Segundo a Agência Brasil e o Francês News, a ideia surgiu depois de uma reunião em que o atual ministro da Fazenda, Dario Durigan, levou a Fachin e a Gilmar preocupação com projetos de grande impacto fiscal aprovados pelo Congresso.",
-    "As reportagens consultadas não registraram ainda reação de parlamentares à proposta. O novo Congresso, eleito em outubro, toma posse em fevereiro."
+    "O ministro da Saúde, Alexandre Padilha, afirmou neste domingo (29), em Brasília, que o ajuste fiscal aprovado pelo Congresso não representa corte no orçamento da Saúde. Segundo ele, as regras em vigor já preveem um aumento de ao menos R$ 20 bilhões para a pasta em 2027, segundo O Antagonista e o Farol da Bahia.",
+    "Padilha disse que a redução de isenções tributárias de grandes grupos econômicos pode ampliar a arrecadação e fazer o aumento superar esse valor, segundo o Farol da Bahia. O ministro evitou comentar outras medidas de contenção de despesas em discussão e disse que cabe a Lula e à equipe econômica definir os próximos passos.",
+    "Questionado sobre a atuação de Luiz Carlos Trabuco na política econômica e sobre mudanças na tributação dos mais ricos, Padilha evitou comentar especulações e disse confiar no compromisso do governo com a responsabilidade fiscal e social, segundo O Antagonista.",
+    "Sobre continuar no cargo no próximo mandato, ele disse que ainda não conversou com Lula e que a decisão cabe ao presidente, segundo o Farol da Bahia. Padilha é filiado ao PT e assumiu o ministério em março de 2025, no lugar de Nísia Trindade; antes, comandava a Secretaria de Relações Institucionais, segundo O Antagonista.",
+    "A afirmação de que não há corte é contestada por especialistas e entidades. O economista Felipe Salto, da Warren Investimentos, estima que a Saúde pode deixar de receber R$ 9 bilhões em 2027 com a mudança no cálculo do piso, e a Consultoria de Orçamentos do Senado calcula R$ 6,8 bilhões, segundo o g1, citado pelo Futuro da Saúde. O pacote exclui receitas do petróleo do cálculo da receita corrente líquida, que serve de base para o piso, até 2030, e o Conselho Nacional de Saúde criticou a flexibilização, segundo o BP Money.",
+    "O ministro do Planejamento, Bruno Moretti, sustenta que o orçamento da Saúde ainda cresce cerca de R$ 20 bilhões, segundo o BP Money. Os números não se anulam: um trata do crescimento do orçamento, o outro, do piso mínimo."
    ],
    "fontes": [
     {
-     "nome": "Agência Brasil, via CartaCapital",
-     "url": "https://www.cartacapital.com.br/justica/stf-marca-para-dezembro-analise-sobre-pautas-bomba/"
+     "nome": "O Antagonista",
+     "url": "https://oantagonista.com.br/brasil/padilha-diz-que-lula-decidira-se-ele-continua-no-ministerio-da-saude/"
     },
     {
-     "nome": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/stf-marca-para-11-de-dezembro-analise-de-sumula-sobre-pautas-bomba"
+     "nome": "Farol da Bahia",
+     "url": "https://www.faroldabahia.com.br/noticia/padilha-preve-ao-menos-rusd-20-bilhoes-a-mais-para-a-saude-em-2027-e-nega-corte-no-orcamento"
     },
     {
-     "nome": "Francês News",
-     "url": "https://francesnews.com.br/post/2026/11/28/47698-supremo-pode-travar-pautas-bomba-do-congresso-julgamento-de-sumula-proposta-por-gilmar-comeca-dia-11"
+     "nome": "BP Money",
+     "url": "https://bpmoney.com.br/?p=437075"
+    },
+    {
+     "nome": "Futuro da Saúde",
+     "url": "https://futurodasaude.com.br/?p=52913"
     }
    ],
    "imagem": {
-    "arquivo": "img/ed-2026-11-29/destaque-3.jpg",
-    "legenda": "Gilmar Mendes, à esquerda, e Celso de Mello no plenário do STF, em 2017, em foto de arquivo.",
-    "credito": "José Cruz/Agência Brasil",
-    "origem": "https://commons.wikimedia.org/wiki/File:Gilmar_Mendes_e_Celso_de_Mello.jpg",
-    "licenca": "https://creativecommons.org/licenses/by/3.0/br/",
-    "rotuloLicenca": "CC BY 3.0 BR"
+    "arquivo": "img/ed-2026-11-30/destaque-2.jpg",
+    "legenda": "O ministro da Saúde, Alexandre Padilha, durante coletiva sobre a preparação do Brasil para a COP31, em foto de arquivo",
+    "credito": "Fabio Rodrigues-Pozzebom/Agência Brasil",
+    "origem": "https://agenciabrasil.ebc.com.br/en/foto/2026-11/coletiva-ministro-padilha-1793806478-0"
+   }
+  },
+  {
+   "secao": "Congresso",
+   "titulo": "Senado tem duas sessões na semana, com Estatuto do Aprendiz e PEC do Fundo do DF na terça, 1º de dezembro",
+   "linhaFina": "A votação do Estatuto do Aprendiz já havia sido adiada por divergência sobre o cálculo das vagas. A pauta pode mudar até as sessões.",
+   "resumo": "O plenário do Senado tem sessões na terça e na quarta. Na terça está prevista a votação do Estatuto do Aprendiz, adiada na semana passada, e de uma PEC sobre o Fundo Constitucional do Distrito Federal.",
+   "texto": [
+    "O plenário do Senado tem duas sessões deliberativas marcadas para a semana: terça-feira (1º) e quarta-feira (2), ambas ainda em fase de discussão e sujeitas a inclusão e retirada de itens, segundo o Atlas Público. Na terça, está previsto o Estatuto do Aprendiz (PL 6.461/2019), cuja votação já foi adiada e depende de um acerto sobre como calcular as vagas.",
+    "O projeto, relatado pelo senador Veneziano Vital do Rêgo (MDB-PB), reúne numa só lei as regras da aprendizagem profissional, hoje espalhadas em decretos, e altera a CLT e duas outras leis, segundo o Atlas Público e o Sou Brasília, que cita a Agência Senado. Mantém para médias e grandes empresas uma cota de 5% a 15% de aprendizes entre os trabalhadores, torna a contratação facultativa para empresas com menos de sete empregados e dá preferência a adolescentes de 14 a 18 anos incompletos. Pessoas com deficiência podem ser aprendizes sem limite máximo de idade.",
+    "A votação foi adiada na semana passada por divergência sobre como calcular o número de vagas de aprendizagem que empresas de certos setores devem oferecer, segundo o Diap. O texto veio da Câmara, onde foi apresentado pelo deputado André de Paula (PSD-PE), e foi aprovado em agosto pela Comissão de Assuntos Sociais, que o enviou ao plenário com urgência, segundo a Agência Senado.",
+    "Se o Senado aprovar o texto sem mudanças, ele segue para sanção; se alterar, volta à Câmara, segundo o Sou Brasília. Para o jovem que busca a primeira vaga, o efeito só aparece depois da sanção e da regulamentação; até lá, valem as regras atuais da Lei da Aprendizagem.",
+    "Também na terça está a PEC 1/2025, que determina que os repasses da União ao Fundo Constitucional do Distrito Federal sejam corrigidos todo ano pela variação da receita corrente líquida da União. Entram ainda o PL 2.896/2022, relatado pela senadora Eliziane Gama, sobre vedações à indicação de pessoas para conselhos e diretorias de estatais e sobre gastos com publicidade e patrocínio, e o PL 3.446/2019, que inclui a equoterapia entre as práticas integrativas oferecidas pelo SUS, segundo o Atlas Público.",
+    "Na quarta, a pauta inclui o PLP 80/2026, que prorroga a não incidência do AFRMM, taxa sobre o frete marítimo, na cabotagem e na navegação interior; o PL 5.807/2025, relatado por Humberto Costa, que tipifica no Código Penal a posse de artefatos e embalagens destinados à falsificação de alimentos, bebidas ou suplementos; o PL 1.134/2025, relatado por Laércio Oliveira, sobre segurança e saúde de motoristas profissionais; e um acordo do Mercosul de proteção a mulheres em situação de violência de gênero (PDL 274/2026), segundo o Atlas Público. O boletim não traz os horários das sessões."
+   ],
+   "fontes": [
+    {
+     "nome": "Atlas Público",
+     "url": "https://atlaspublico.com.br/boletins/senado-discute-estatuto-do-aprendiz-e-regra-para-recursos-105876"
+    },
+    {
+     "nome": "Diap",
+     "url": "https://www.diap.org.br/index.php/noticias/noticias/93298-agenda-do-diap-ajuste-fiscal-vira-lei-e-senado-adia-votacao-do-estatuto-do-aprendiz"
+    },
+    {
+     "nome": "Sou Brasília (Agência Senado)",
+     "url": "https://soubrasilia.com/estatuto-aprendiz-pl-6461-2019-plenario-senado-cota-5-15-por-cento-4-novembro-2026/"
+    },
+    {
+     "nome": "Agência Senado",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/08/11/estatuto-do-aprendiz-vai-a-plenario-com-urgencia"
+    }
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-30/destaque-3.jpg",
+    "legenda": "Vista do plenário do Senado Federal, em Brasília, em foto de arquivo",
+    "credito": "Marcos Oliveira/Agência Senado",
+    "origem": "https://commons.wikimedia.org/wiki/File:PlenarioSenadoFederal.jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rotuloLicenca": "CC BY-SA 4.0"
    }
   }
  ],
  "politica": [
   {
-   "secao": "Educação",
-   "titulo": "Artigo incluído na lei do exame de Medicina pode livrar 99 cursos mal avaliados de medidas do MEC",
-   "linhaFina": "O trecho entrou no relatório horas antes da votação, a pedido da bancada do União Brasil, e Lula não o vetou. O MEC ainda analisa o alcance; a maioria dos cursos é privada.",
-   "resumo": "Uma lei sancionada por Lula em novembro pode anular as medidas aplicadas pelo MEC a 99 cursos de Medicina que foram mal no exame nacional do setor. O artigo foi incluído no último momento, a pedido de deputados do União Brasil. O MEC diz que ainda estuda o efeito.",
-   "texto": [
-    "Um artigo da lei do Enamed, o exame nacional dos cursos de Medicina, pode anular as medidas contra 99 cursos com mau desempenho. A Lei 15.527, sancionada por Lula em 6 de novembro, diz que só valem para aplicar medidas contra cursos as avaliações feitas depois da sua publicação, segundo a Gazeta do Povo e a Folha de S.Paulo, reproduzida pelo ICL Notícias.",
-    "No primeiro Enamed, de 2025, 107 dos 350 cursos avaliados tiveram nota 1 ou 2, numa escala de 1 a 5. Desses, 99 estão sob a fiscalização direta do MEC, a maioria de instituições privadas. Em março, o ministério aplicou medidas cautelares. Segundo a Folha, 8 cursos tiveram o vestibular suspenso, 12 perderam metade das vagas, 33 perderam um quarto, e 42 passaram a ser supervisionados; a reportagem não detalha os demais.",
-    "O trecho que muda isso, o artigo 14, entrou numa nova versão do relatório às 10h50 de 15 de outubro, horas antes da votação na comissão especial, segundo a Folha. O relator da medida provisória que deu origem à lei, deputado Dr. Luizinho (PP-RJ), atendeu a um pedido da bancada do União Brasil. O deputado Moses Rodrigues (União-CE), presidente de uma associação de mantenedoras, confirmou a demanda. Dr. Luizinho disse à Gazeta que o governo participou da negociação e que o MEC concordou.",
-    "O MEC informou que sua consultoria jurídica analisa o alcance do artigo e que \"ainda não há conclusão\". Também afirma que as medidas de março não são penalidades, e sim cautelares. Lula vetou outro trecho da lei, mas não esse. Entidades das faculdades privadas defendem a revogação das medidas, e o pesquisador Mário Scheffer, da USP, disse à Folha que a anistia \"não é bem-vinda\".",
-    "No exame, 67% dos formandos atingiram a proficiência esperada, segundo dados do Inep citados pela Gazeta. Nas faculdades privadas com fins lucrativos, foram 57,2%; nas federais, 83,1%. Os resultados da segunda edição do Enamed estão previstos para dezembro, e o MEC avalia oficializar a revogação das medidas antes disso, segundo a Folha."
-   ],
-   "grafico": {
-    "tipo": "barras",
-    "titulo": "Quem atingiu a proficiência no Enamed",
-    "subtitulo": "Formandos com desempenho adequado, em %",
-    "sufixo": "%",
-    "casas": 1,
-    "dados": [
-     {
-      "rotulo": "Federais",
-      "valor": 83.1
-     },
-     {
-      "rotulo": "Média geral",
-      "valor": 67.0
-     },
-     {
-      "rotulo": "Privadas com fins lucrativos",
-      "valor": 57.2,
-      "destaque": true
-     }
-    ],
-    "fonte": {
-     "nome": "Inep, via Gazeta do Povo",
-     "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/governo-lula-aceitou-acordo-que-pode-anistiar-99-cursos-de-medicina-com-mau-desempenho/"
-    }
-   },
-   "fontes": [
-    {
-     "nome": "Gazeta do Povo",
-     "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/governo-lula-aceitou-acordo-que-pode-anistiar-99-cursos-de-medicina-com-mau-desempenho/"
-    },
-    {
-     "nome": "Folha de S.Paulo, via ICL Notícias",
-     "url": "https://iclnoticias.com.br/lei-do-enamed-livra-de-punicoes-99-cursos/"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-29/politica-1.jpg",
-    "legenda": "Fachada do Ministério da Educação, na Esplanada dos Ministérios, em Brasília, em foto de arquivo.",
-    "credito": "Marcos Oliveira/Agência Senado",
-    "origem": "https://commons.wikimedia.org/wiki/File:Fachada_do_Minist%C3%A9rio_da_Educa%C3%A7%C3%A3o_(MEC)_(15835268074).jpg",
-    "licenca": "https://creativecommons.org/licenses/by/2.0/",
-    "rotuloLicenca": "CC BY 2.0"
-   }
-  },
-  {
-   "secao": "Pesquisa",
-   "titulo": "Forças Armadas, PF e Igreja Católica lideram confiança dos brasileiros; STF fica com 50% e Câmara, 46%",
-   "linhaFina": "Pesquisa Brazil Pulse feita nesta semana põe Polícia Federal e Igreja Católica logo atrás dos militares. Congresso fecha a lista das dez instituições.",
-   "resumo": "Três em cada quatro brasileiros dizem confiar nas Forças Armadas, segundo pesquisa Brazil Pulse feita nesta semana. A Polícia Federal e a Igreja Católica vêm logo depois. O Supremo tem a confiança de metade dos entrevistados, e a Câmara e o Senado ficam no fim da lista.",
-   "texto": [
-    "As Forças Armadas são a instituição em que os brasileiros mais confiam, com 74%, segundo pesquisa Brazil Pulse divulgada nesta semana. A Polícia Federal tem 73% e a Igreja Católica, 72%, um empate técnico pela margem de erro. O Supremo Tribunal Federal aparece com 50%, à frente apenas do Senado, com 48%, e da Câmara dos Deputados, com 46%.",
-    "O instituto ouviu 2 mil pessoas com 16 anos ou mais em 25 e 26 de novembro, segundo a TV Sim Brasil e o Diário do Acre. A margem de erro é de 2,2 pontos percentuais, com 95% de confiança. A pesquisa não mede intenção de voto.",
-    "No meio da lista estão as igrejas evangélicas, com 63%, a imprensa, com 57%, o Tribunal Superior Eleitoral, com 54%, e a Presidência da República, com 53%. Em relação a setembro, as Forças Armadas subiram de 68% para 74%, as igrejas evangélicas de 56% para 63% e a Presidência de 46% para 53%. A PF caiu dois pontos.",
-    "A TV Sim Brasil lembra que, em setembro, outras pesquisas mediram 56% de desconfiança no STF, mas ressalva que as metodologias são diferentes e não permitem comparação direta. Segundo a Revista Sociedade Militar, que cita reportagem do UOL, a mesma pesquisa mostra 42% de pessimistas e 37% de otimistas com a economia."
-   ],
-   "grafico": {
-    "tipo": "barras",
-    "titulo": "Em quem os brasileiros confiam",
-    "subtitulo": "Entrevistados que dizem confiar em cada instituição, em %",
-    "sufixo": "%",
-    "casas": 0,
-    "dados": [
-     {
-      "rotulo": "Forças Armadas",
-      "valor": 74,
-      "destaque": true
-     },
-     {
-      "rotulo": "Polícia Federal",
-      "valor": 73
-     },
-     {
-      "rotulo": "Igreja Católica",
-      "valor": 72
-     },
-     {
-      "rotulo": "Igrejas evangélicas",
-      "valor": 63
-     },
-     {
-      "rotulo": "Imprensa",
-      "valor": 57
-     },
-     {
-      "rotulo": "TSE",
-      "valor": 54
-     },
-     {
-      "rotulo": "Presidência",
-      "valor": 53
-     },
-     {
-      "rotulo": "STF",
-      "valor": 50
-     },
-     {
-      "rotulo": "Senado",
-      "valor": 48
-     },
-     {
-      "rotulo": "Câmara",
-      "valor": 46
-     }
-    ],
-    "fonte": {
-     "nome": "Brazil Pulse, via TV Sim Brasil",
-     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/28/forcas-armadas-instituicao-mais-confiavel-brasil"
-    }
-   },
-   "fontes": [
-    {
-     "nome": "TV Sim Brasil",
-     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/28/forcas-armadas-instituicao-mais-confiavel-brasil"
-    },
-    {
-     "nome": "Diário do Acre",
-     "url": "https://diariodoacre.com.br/forcas-armadas-lideram-ranking-de-confianca-dos-brasileiros-aponta-pesquisa/"
-    },
-    {
-     "nome": "Revista Sociedade Militar",
-     "url": "https://www.sociedademilitar.com.br/2026/11/forcas-armadas-se-tornam-a-instituicao-mais-confiavel-do-brasil-com-aprovacao-de-74-dos-entrevistados-em-nova-pesquisa-nacional-fplv.html"
-    },
-    {
-     "nome": "Revista Oeste",
-     "url": "https://revistaoeste.com/politica/forcas-armadas-sao-a-instituicao-em-que-os-brasileiros-mais-confiam-sugere-pesquisa/"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-29/politica-2.jpg",
-    "legenda": "Militares do Exército no desfile de 7 de Setembro de 2024, em Brasília, em foto de arquivo.",
-    "credito": "Cadu Gomes/VPR",
-    "origem": "https://commons.wikimedia.org/wiki/File:07-09-2024_Desfile_C%C3%ADvico_Militar_de_7_de_setembro_na_Esplanada_dos_Minist%C3%A9rios_em_Bras%C3%ADlia_(53976469792).jpg",
-    "licenca": "https://creativecommons.org/licenses/by/2.0/",
-    "rotuloLicenca": "CC BY 2.0"
-   }
-  },
-  {
-   "secao": "STF",
-   "titulo": "Van Hattem tem dois votos para virar réu por discursos na tribuna, e Senado vai ao STF defender a imunidade",
-   "linhaFina": "Dino e Moraes aceitaram a denúncia por calúnia e injúria contra um delegado da PF. Zanin levou o caso ao plenário presencial, ainda sem data.",
-   "resumo": "Dois ministros do Supremo já votaram para tornar réu o deputado Marcel van Hattem, do Novo, por críticas feitas na tribuna a um delegado da Polícia Federal. O julgamento saiu do plenário virtual e não tem data. O Senado mandou sua advocacia defender a imunidade dos parlamentares.",
-   "texto": [
-    "Os ministros Flávio Dino e Alexandre de Moraes votaram para tornar réu o deputado Marcel van Hattem (Novo-RS) por calúnia e injúria. As acusações envolvem o então delegado da Polícia Federal Fábio Shor. Van Hattem foi eleito senador em outubro. As acusações se referem a discursos feitos na tribuna da Câmara. Um pedido de destaque do ministro Cristiano Zanin levou o caso ao plenário presencial da Primeira Turma, ainda sem data, segundo a BBC News Brasil.",
-    "A denúncia da Procuradoria-Geral da República, de 2025, trata de quatro episódios de 2024. Van Hattem chamou Shor de \"covarde\" e de \"abusador de autoridade\" e falou em \"relatórios absolutamente fraudulentos contra pessoas inocentes\". Shor hoje assessora o gabinete de Moraes. A PGR diz que a crítica foi feita de forma abusiva; somadas, as penas máximas chegam a quatro anos.",
-    "Dino é o relator. O julgamento começou no plenário virtual em 20 de novembro, e Moraes antecipou o voto no dia seguinte, acompanhando o relator. No voto, Moraes afirmou que a imunidade não pode servir de \"verdadeiro escudo protetivo para a prática de atividades ilícitas\". Cabe à presidente da Turma, Cármen Lúcia, marcar a nova data.",
-    "A reação veio do Congresso. Em 24 de novembro, o presidente do Senado, Davi Alcolumbre (União-AP), determinou que a Advocacia do Senado atue no STF em defesa da imunidade, depois de cobrança do líder da oposição, Rogério Marinho (PL-RN), para quem excessos devem ser julgados pelos conselhos de ética. Na Câmara, deputados discutiram mecanismos para proteger o colega, segundo a Gazeta do Povo. \"A imunidade parlamentar é material para o uso da tribuna\", disse Van Hattem à BBC.",
-    "Se a maioria da Turma aceitar a denúncia, Van Hattem vira réu e abre-se uma ação penal, com direito de defesa e novo julgamento, que pode ou não terminar em condenação. O caso corre enquanto o deputado se prepara para assumir uma cadeira no Senado em fevereiro."
-   ],
-   "fontes": [
-    {
-     "nome": "BBC News Brasil, via O Povo",
-     "url": "https://www.opovo.com.br/agencia/bbc/2026/11/25/julgamento-de-van-hattem-no-stf-e-o-primeiro-round-da-guerra-entre-senado-e-supremo-em-2027.html"
-    },
-    {
-     "nome": "Gazeta do Povo — resumo da semana",
-     "url": "https://www.gazetadopovo.com.br/republica/resumo-da-semana-camara-desafia-stf-para-salvar-mandato-e-imunidade-de-van-hattem/"
-    },
-    {
-     "nome": "Gazeta do Povo — Flávio defende Van Hattem",
-     "url": "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-questiona-stf-e-defende-imunidade-parlamentar-de-van-hattem/"
-    },
-    {
-     "nome": "Revista Oeste",
-     "url": "https://revistaoeste.com/politica/stf-decide-se-van-hattem-vira-reu-por-discurso-na-camara/"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-29/politica-3.jpg",
-    "legenda": "O deputado Marcel van Hattem (Novo-RS) discursa no plenário da Câmara, em foto de arquivo.",
-    "credito": "Mário Agra/Câmara dos Deputados",
-    "origem": "https://www.camara.leg.br/noticias/1129612-van-hattem-defende-combate-a-corrupcao-e-diz-que-camara-esta-rebaixada-na-relacao-entre-poderes"
-   }
-  },
-  {
    "secao": "Planalto",
-   "titulo": "Lula pede desculpas à família de FHC e admite gafe depois de chamá-lo de \"morto-vivo\"",
-   "linhaFina": "O ex-presidente tem 95 anos e Alzheimer em estágio avançado. O presidente do PSDB, Aécio Neves, tinha chamado a fala de \"lamentável\".",
-   "resumo": "Um dia depois de chamar Fernando Henrique Cardoso de morto-vivo, Lula pediu desculpas à família do ex-presidente e reconheceu que errou. FHC tem 95 anos e Alzheimer avançado. O pedido veio numa transmissão ao vivo neste sábado.",
+   "titulo": "Associação Brasileira de Alzheimer repudia fala de Lula sobre FHC: “nada justifica o descuido”",
+   "linhaFina": "A carta aberta, noticiada neste domingo, 29, reconhece que Lula falava em defesa do envelhecimento saudável. Ele já havia pedido desculpas.",
+   "resumo": "A Associação Brasileira de Alzheimer divulgou carta aberta contra a fala de Lula, que chamou Fernando Henrique Cardoso de “morto-vivo”. A entidade diz que quem vive com demência continua sendo pessoa, com direitos e sentimentos.",
    "texto": [
-    "O presidente Lula pediu desculpas neste sábado (28) à família de Fernando Henrique Cardoso, um dia depois de chamar o ex-presidente de \"morto-vivo\". FHC tem 95 anos e Alzheimer em estágio avançado. Lula reconheceu que cometeu uma gafe, segundo a Agência Brasil e a Gazeta do Povo.",
-    "O pedido foi feito numa transmissão ao vivo nas redes sociais com o deputado André Janones, a mesma em que Lula defendeu Luiz Carlos Trabuco e o ministro da Educação anunciou o Pé-de-Meia Universitário, segundo o O Povo.",
-    "A fala original foi feita na sexta-feira (27), em agenda no Hospital Universitário Gaffrée e Guinle, no Rio de Janeiro. Lula contou ter visitado FHC e disse que o ex-presidente \"não vive, na verdade é um morto-vivo\", segundo a Gazeta do Povo e o Metrópoles. Na mesma agenda, Lula, de 81 anos, disse estar em melhor forma do que aos 57, quando assumiu a Presidência pela primeira vez.",
-    "Em nota, o presidente nacional do PSDB, Aécio Neves, chamou a fala de \"lamentável\" e disse que FHC deve ser lembrado pela contribuição que deu ao país. Fernando Henrique está interditado judicialmente desde abril de 2026, por decisão pedida pela família.",
-    "No início do mês, um influenciador filmou a casa do ex-presidente, e a Polícia Civil de São Paulo investiga o caso, segundo a Gazeta do Povo."
+    "A Associação Brasileira de Alzheimer, a ABRAz, divulgou uma carta aberta contra a fala em que o presidente Lula chamou o ex-presidente Fernando Henrique Cardoso, de 95 anos, de “morto-vivo”. FHC tem Alzheimer em estágio avançado e está sob cuidados permanentes, segundo O Tempo e O Sul.",
+    "Lula disse a frase na sexta-feira (27), durante visita ao Hospital Universitário Gaffrée e Guinle, na Tijuca, no Rio de Janeiro. Lá ele conheceu o Grupo Renascer, programa de envelhecimento saudável, e assinou um protocolo de intenções para um serviço especializado em envelhecimento e longevidade saudável, segundo O Tempo e a InfoMoney. Disse ter visitado FHC recentemente e afirmou que o ex-presidente já não reconhecia os filhos, segundo O Tempo. Mencionou ainda a possibilidade de criar um ministério dedicado ao tema.",
+    "Na noite de sexta, a Fundação FHC publicou nota no X dizendo que as palavras do presidente não correspondem aos fatos, segundo a InfoMoney. No sábado (28), em transmissão ao vivo com o deputado André Janones (Rede-MG), Lula pediu desculpas a Paulo Henrique, filho de FHC, à família e ao povo brasileiro, chamou a fala de gafe e prometeu não repeti-la. Disse que quis dizer que não quer “exílio” para os idosos, segundo a InfoMoney e O Tempo.",
+    "Na carta, a ABRAz reconhece que o comentário veio num contexto de defesa do envelhecimento saudável, mas diz que nada justifica o descuido, nem a boa intenção, segundo a InfoMoney. A entidade afirma que a pessoa com demência continua capaz de sentir, criar vínculos e responder a estímulos, mesmo em estágios avançados, e que reconhecer sua dignidade não significa ignorar a gravidade da doença.",
+    "Para a ABRAz, falas desse tipo vindas de uma autoridade ferem a dignidade de quem tem demência e não pode se defender, aumentam o sofrimento de familiares que já convivem com culpa e medo de julgamento, reforçam a ideia errada de que a demência é o fim da vida e podem levar famílias a esconder o diagnóstico por vergonha, segundo a InfoMoney e o Agora RN.",
+    "A entidade lembra que desde 2024 vale a Lei 14.878, que instituiu a Política Nacional de Cuidado Integral às Pessoas com Doença de Alzheimer e Outras Demências, e diz que sua aplicação depende também da forma como governantes e legisladores falam do assunto, segundo a InfoMoney. Defende ainda ampliar o aprendizado da população sobre envelhecimento e demência e pede que o episódio vire aprendizado, segundo O Tempo."
    ],
    "fontes": [
     {
-     "nome": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-pede-desculpa-por-fala-sobre-saude-de-fernando-henrique-cardoso"
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/politica/governo/2026/11/29/associacao-de-alzheimer-critica-lula-por-fala-sobre-fhc-nada-justifica-o-descuido"
     },
     {
-     "nome": "Gazeta do Povo — desculpas",
-     "url": "https://www.gazetadopovo.com.br/republica/lula-desculpas-chamar-fhc-morto-vivo-admite-gafe/"
+     "nome": "InfoMoney",
+     "url": "https://www.infomoney.com.br/brasil/associacao-critica-fala-de-lula-sobre-fhc-quem-vive-com-demencia-nao-e-morto-vivo/"
     },
     {
-     "nome": "Gazeta do Povo — fala original",
-     "url": "https://www.gazetadopovo.com.br/republica/lula-chama-fhc-de-morto-vivo-em-discurso-para-idosos-no-rio/"
+     "nome": "O Sul",
+     "url": "https://www.osul.com.br/associacao-de-alzheimer-reage-a-fala-de-lula-sobre-o-ex-presidente-fernando-henrique-cardoso-e-diz-que-uma-pessoa-com-demencia-vive/"
     },
     {
-     "nome": "O Povo",
-     "url": "https://www.opovo.com.br/noticias/economia/2026/11/28/lula-diz-que-nao-convidaria-levy-para-fazenda-e-afirma-que-trabuco-e-serio-e-de-confianca.html"
-    },
-    {
-     "nome": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/lula-fhc-morto-vivo"
+     "nome": "Agora RN",
+     "url": "https://agorarn.com.br/brasil/abraz-carta-lula-fhc-alzheimer/"
     }
    ],
    "imagem": {
-    "arquivo": "img/ed-2026-11-29/politica-4.jpg",
-    "legenda": "Fernando Henrique Cardoso passa em revista a tropa na posse presidencial de 1995, em foto de arquivo.",
+    "arquivo": "img/ed-2026-11-30/politica-1.jpg",
+    "legenda": "Fernando Henrique Cardoso passa em revista à tropa durante sua primeira posse presidencial, em 1995, em foto de arquivo",
     "credito": "Arquivo Senado Federal",
     "origem": "https://commons.wikimedia.org/wiki/File:Posse_Presidencial_1995_-_Fernando_Henrique_Cardoso_-_55489939715.jpg",
     "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rotuloLicenca": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "secao": "STF",
+   "titulo": "Fachin diz que é inadequado o presidente do STF sugerir nomes a Lula para a vaga de Barroso",
+   "linhaFina": "O presidente do Supremo afirmou que a escolha é do presidente da República e que cabe ao Senado avaliar o indicado.",
+   "resumo": "Edson Fachin disse que não cabe a ele sugerir nomes a Lula para a vaga aberta com a saída de Luís Roberto Barroso. Segundo ele, indicar é prerrogativa do presidente, e avaliar é papel do Senado.",
+   "texto": [
+    "O presidente do Supremo Tribunal Federal, Edson Fachin, disse neste domingo (29) que considera inadequado que o presidente do STF indique nomes ao presidente da República para a Corte. Para ele, a prática contraria a separação dos Poderes, princípio republicano basilar da Constituição, segundo a Gazeta do Povo e o Brasil 247. A declaração foi publicada pela Folha de S.Paulo, segundo o Brasil 247.",
+    "Fachin afirmou que cabe ao Senado avaliar a indicação presidencial, em sabatina, verificando os requisitos constitucionais de saber jurídico e reputação ilibada, segundo a Gazeta do Povo e o Brasil 247. Ele não citou nominalmente o presidente do Senado, Davi Alcolumbre, que vem apresentando opções a Lula, segundo A Tarde.",
+    "A vaga é a deixada pela aposentadoria do ministro Luís Roberto Barroso, em outubro de 2025. O Senado rejeitou, em 29 de abril, a indicação do advogado-geral da União, Jorge Messias, e a cadeira segue desocupada, segundo a Gazeta do Povo. Em 13 de novembro, Fachin havia defendido publicamente a indicação de uma mulher negra para a Corte, segundo a Gazeta do Povo e a Band.",
+    "Há cobrança para que Lula anuncie o nome até esta segunda-feira (30), e a expectativa é de que a indicação chegue ao Senado a tempo de ser analisada ainda em 2026, segundo A Tarde. Entidades jurídicas e setores do PT defendem uma mulher negra, e o STF nunca teve uma ministra negra. Entre os nomes que circulam estão a advogada Edilene Lôbo, ex-ministra substituta do TSE, e o presidente do STJ, Luis Felipe Salomão, sugerido por Alcolumbre.",
+    "Lula teria considerado insistir em Messias, que enfrenta resistência no Senado, e não deve adotar o nome do senador Rodrigo Pacheco (PSB-MG), segundo o Brasil 247. A Gazeta do Povo diz que a possibilidade de indicar uma mulher ganhou força depois do impasse e que Lula busca um nome capaz de evitar nova derrota no Senado.",
+    "Segundo o Brasil 247, Lula previa se reunir no fim de semana com os ministros do STF Gilmar Mendes, Alexandre de Moraes, Cristiano Zanin e Flávio Dino, e as articulações envolvem Alcolumbre e o presidente da Câmara, Hugo Motta, para encontrar um nome com respaldo parlamentar. Nenhuma das reportagens informa o nome escolhido."
+   ],
+   "fontes": [
+    {
+     "nome": "Gazeta do Povo",
+     "url": "https://www.gazetadopovo.com.br/republica/fachin-rejeita-interferencia-escolha-lula-novo-ministro-stf/"
+    },
+    {
+     "nome": "Brasil 247",
+     "url": "https://www.brasil247.com/brasil/fachin-defende-prerrogativa-de-lula-para-indicar-ministros-ao-stf/"
+    },
+    {
+     "nome": "A Tarde",
+     "url": "https://atarde.com.br/politica/presidente-do-stf-critica-pressao-para-lula-indicar-novo-ministro-1411053"
+    },
+    {
+     "nome": "Boca",
+     "url": "https://boca.com.br/justica/fachin-afirma-que-escolha-de-novo-ministro-do-stf-e-prerrogativa-do-senado"
+    },
+    {
+     "nome": "Band",
+     "url": "https://www.band.com.br/politica/edson-fachin-defende-que-lula-indique-ministra-negra-ao-stf"
+    }
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-30/politica-2.jpg",
+    "legenda": "O ministro Edson Fachin durante sessão plenária do Supremo Tribunal Federal, em foto de arquivo",
+    "credito": "Antonio Cruz/Agência Brasil",
+    "origem": "https://commons.wikimedia.org/wiki/File:Edson_Fachin.jpg",
+    "licenca": "https://creativecommons.org/licenses/by/3.0/br/",
+    "rotuloLicenca": "CC BY 3.0 BR"
+   }
+  },
+  {
+   "secao": "STF",
+   "titulo": "STF começa na sexta, 4, o julgamento da Lei da Dosimetria, que pode reduzir penas de 455 condenados pelo 8 de Janeiro",
+   "linhaFina": "O julgamento é no plenário virtual e vai até 15 de dezembro. A PGR é contra suspender a lei. Entre os possíveis beneficiados está Jair Bolsonaro.",
+   "resumo": "O Supremo julga a partir de sexta, 4 de dezembro, quatro ações contra a Lei da Dosimetria. Se a lei for mantida, cerca de 455 condenados pelo 8 de Janeiro e pela trama golpista poderão pedir revisão das penas, entre eles Jair Bolsonaro.",
+   "texto": [
+    "O Supremo Tribunal Federal começa na sexta-feira (4) o julgamento, no plenário virtual, da constitucionalidade da Lei da Dosimetria, segundo o SpaceMoney, que cita o g1, e a TV Sim Brasil. São quatro ações (ADIs 7966, 7967, 7968 e 7969), e os votos podem ser depositados das 11h de 4 de dezembro às 23h59 de 15 de dezembro, segundo a TV Sim Brasil.",
+    "Se a lei for mantida, cerca de 455 condenados por crimes graves ligados ao 8 de Janeiro e à tentativa de golpe poderão pedir revisão das penas, entre eles o ex-presidente Jair Bolsonaro, segundo a TV Sim Brasil. A aplicação não é automática: cada condenação será analisada individualmente, e o relator, Alexandre de Moraes, avaliará os pedidos das defesas e do Ministério Público, segundo o ICL Notícias e o Piranot.",
+    "A Primeira Turma fixou a pena de Bolsonaro em 27 anos e 3 meses de prisão, a mais alta do grupo. Por ter sido condenado como líder da trama golpista, ele não entra na redução prevista para quem agiu em contexto de multidão, mas pode ser alcançado pela proibição de somar penas e pela progressão de regime após um sexto da pena, segundo o Piranot. A defesa calcula que a condenação poderia cair para pouco mais de 19 anos, com progressão após cerca de três anos, segundo o Piranot e o ICL Notícias.",
+    "As ações foram apresentadas pela Associação Brasileira de Imprensa, pela federação PSOL-Rede, pelo PDT e pela federação formada por PT, PCdoB e PV. Elas apontam vício na tramitação no Congresso e violação aos princípios da proporcionalidade e da proteção da democracia, segundo o ICL Notícias e o Piranot. A Procuradoria-Geral da República deu parecer contra a suspensão da lei e defende sua validade: para o procurador-geral, Paulo Gonet, a norma tem caráter geral e não individualiza beneficiários, segundo o Piranot e a TV Sim Brasil. A Advocacia-Geral da União defende que a lei é inconstitucional, segundo a TV Sim Brasil.",
+    "Lula vetou a lei em janeiro, e o Congresso derrubou o veto em 30 de abril, por 318 a 144 na Câmara e 49 a 24 no Senado. A norma foi promulgada em 8 de maio, e Moraes suspendeu sua aplicação no dia seguinte, o que mantém paradas as execuções penais dos condenados até a decisão do plenário, segundo a TV Sim Brasil e o Piranot. A TV Sim Brasil diz que Moraes levou 177 dias para pautar o caso, depois de cobrança dos presidentes do Senado, Davi Alcolumbre, e da Câmara, Hugo Motta.",
+    "Nos bastidores, ministros avaliam que a maioria da Corte tende a validar a lei, com ajustes pontuais, segundo o ICL Notícias e o Piranot, que cita a TV Globo. Os votos individuais não foram divulgados. Qualquer ministro pode pedir vista, o que amplia a análise, ou destaque, que leva o caso ao plenário presencial, e ambos podem adiar a conclusão."
+   ],
+   "fontes": [
+    {
+     "nome": "SpaceMoney (g1)",
+     "url": "https://www.spacemoney.com.br/politica/stf-lei-dosimetria-455-condenados"
+    },
+    {
+     "nome": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/29/lei-dosimetria-stf-julga-pena-condenados-8-de-janeiro"
+    },
+    {
+     "nome": "ICL Notícias",
+     "url": "https://iclnoticias.com.br/lei-da-dosimetria-beneficia-golpistas/"
+    },
+    {
+     "nome": "Piranot",
+     "url": "https://www.piranot.com.br/2026/11/29/noticias/politica/stf-julga-lei-dosimetria-penas/"
+    }
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-30/politica-3.jpg",
+    "legenda": "Plenário do Supremo Tribunal Federal, em Brasília, em foto de arquivo",
+    "credito": "STF",
+    "origem": "https://commons.wikimedia.org/wiki/File:STF_Plenario.jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "rotuloLicenca": "CC BY-SA 3.0"
    }
   }
  ],
  "mundo": [
   {
    "secao": "Espanha",
-   "titulo": "Espanha vota neste domingo com o PP de Feijóo à frente nas pesquisas e Sánchez sob pressão",
-   "linhaFina": "A eleição foi antecipada depois que o governo perdeu votações sobre moradia. Pesquisas apontam que PP e Vox juntos passariam das 176 cadeiras da maioria.",
-   "resumo": "Os espanhóis vão às urnas neste domingo numa eleição antecipada. As pesquisas mostram o Partido Popular, de centro-direita, à frente dos socialistas de Pedro Sánchez, e o Vox em crescimento. Somados, os dois partidos da direita teriam maioria, segundo a maior parte dos levantamentos.",
+   "titulo": "PP vence eleição na Espanha e soma maioria absoluta com o Vox; Sánchez diz que é um “dia triste” para o país",
+   "linhaFina": "Com mais de 99,5% apurado, o PP tem 132 cadeiras, o PSOE 116 e o Vox 52. Os dois partidos de direita somam 184, e 186 com os dois deputados da UPN.",
+   "resumo": "O Partido Popular, de Alberto Núñez Feijóo, venceu as eleições gerais da Espanha. Com o Vox, soma mais que as 176 cadeiras da maioria absoluta. Pedro Sánchez ligou para Feijóo e chamou o resultado de dia triste.",
    "texto": [
-    "A Espanha escolhe neste domingo (29) um novo Parlamento, numa eleição antecipada que pode tirar do poder o socialista Pedro Sánchez, primeiro-ministro desde 2018. A maior parte das pesquisas põe o Partido Popular, de Alberto Núñez Feijóo, à frente, e indica que PP e Vox juntos passariam da maioria de 176 das 350 cadeiras, segundo a InfoMoney e a IstoÉ Dinheiro.",
-    "A eleição estava prevista para 2027, mas foi antecipada depois de uma derrota do governo no Congresso, no início de outubro, quando dois decretos sobre moradia foram rejeitados com o voto contrário do partido catalão Junts. Sánchez convocou a votação dois dias depois de uma manifestação contra o preço dos aluguéis.",
-    "Na pesquisa da 40dB para o El País e a Cadena SER, o PP tem 31,8%, o PSOE 30,9% e o Vox 17,3%; a diferença entre os dois primeiros está dentro da margem de erro. PP, Vox e o regional UPN somariam 187 deputados, e o Vox passaria de 33 para 57. Os institutos Ipsos, GAD3 e NC Report também põem o PP à frente, por 0,5 a 4,7 pontos. A exceção é o CIS, instituto público dirigido por José Félix Tezanos, que dá 34,4% ao PSOE e 24,7% ao PP.",
-    "A média de pesquisas do site Demócrata aponta PP com 128 cadeiras, PSOE com 116 e Vox com 63, o que daria 191 à soma de PP e Vox. Segundo a SocioMétrica, 68,3% dos espanhóis desaprovam a gestão de Sánchez. A divulgação de novas pesquisas está proibida desde terça-feira (24), como manda a lei eleitoral espanhola.",
-    "Se nenhum candidato conseguir 176 votos na primeira votação de investidura, o Parlamento vota de novo 48 horas depois, e basta a maioria simples. Lula visitou Sánchez em Madri em 16 de novembro e disse que seria \"muito importante\" a vitória do socialista, segundo a IstoÉ Dinheiro. A Revista Oeste também acompanha a votação."
+    "O Partido Popular (PP), de Alberto Núñez Feijóo, venceu as eleições gerais da Espanha neste domingo (29). Com 99,56% dos votos apurados, tem 132 cadeiras, contra 116 do PSOE, de Pedro Sánchez, e 52 do Vox, de Santiago Abascal, segundo o El Español. O PSOE perdeu cinco cadeiras em relação às 121 de 2023, e o Vox, que tinha 33, ganhou 19.",
+    "A maioria absoluta é de 176 das 350 cadeiras do Congresso. PP e Vox somam 184, e chegam a 186 com os dois deputados da UPN, aliada do PP, segundo o El Español e o elDiario.es. Entre os demais, a ERC elegeu 11 deputados, a Frente Ampla 10, o EH Bildu 7, o Junts 5, o Adelante Andalucía 4, o PNV 3 e o BNG 3, segundo o El Español.",
+    "A participação foi alta: às 18h, estava em 68,15%, contra 53,13% no mesmo horário das eleições de 2023, segundo o elDiario.es.",
+    "Sánchez reconheceu a vitória do PP e disse que, se a direita e a ultradireita formarem governo, o PSOE liderará a oposição. A Executiva Federal do partido se reúne na segunda-feira, às 11h, na sede da rua Ferraz, segundo o El Español. Ele ligou para Feijóo para cumprimentá-lo, segundo a CNN em Espanhol, e chamou o resultado de “dia triste para o nosso país”, segundo o elDiario.es.",
+    "Feijóo disse que o PP conseguiu “derrubar o muro”, prometeu governar para todos os espanhóis e afirmou que começa a trabalhar na segunda-feira, segundo o El Español. Cumprimentou Abascal como o candidato que mais subiu em votos e em porcentagem. Um analista citado pelo jornal viu no discurso o início de uma aproximação com o Vox.",
+    "O Junts caiu de 7 para 5 cadeiras, seu pior resultado em eleições gerais, e perdeu a representação por Tarragona, segundo o El Español. Ada Colau, da Frente Ampla, disse que a estratégia do voto útil não funcionou e pediu coordenação das esquerdas. O presidente argentino, Javier Milei, cumprimentou Feijóo e Abascal.",
+    "Não há acordo anunciado entre PP e Vox, e as fontes consultadas não informam a data da investidura nem se o Vox entrará no governo ou apenas o apoiará. O candidato precisa de maioria absoluta na primeira votação; se não a obtiver, basta a maioria simples numa segunda votação, 48 horas depois, segundo o El Español."
    ],
-   "grafico": {
-    "tipo": "barras",
-    "titulo": "O que diz a pesquisa 40dB",
-    "subtitulo": "Intenção de voto para o Parlamento espanhol, em %",
-    "sufixo": "%",
-    "casas": 1,
-    "dados": [
-     {
-      "rotulo": "PP (Feijóo)",
-      "valor": 31.8,
-      "destaque": true
-     },
-     {
-      "rotulo": "PSOE (Sánchez)",
-      "valor": 30.9
-     },
-     {
-      "rotulo": "Vox (Abascal)",
-      "valor": 17.3
-     }
-    ],
-    "fonte": {
-     "nome": "40dB, via InfoMoney",
-     "url": "https://www.infomoney.com.br/mundo/eleicoes-na-espanha-o-que-dizem-as-ultimas-pesquisas-e-o-que-esta-em-jogo/"
-    }
-   },
    "fontes": [
     {
-     "nome": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mundo/eleicoes-na-espanha-o-que-dizem-as-ultimas-pesquisas-e-o-que-esta-em-jogo/"
+     "nome": "elDiario.es",
+     "url": "https://www.eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html"
     },
     {
-     "nome": "IstoÉ Dinheiro",
-     "url": "https://istoedinheiro.com.br/eleicoes-espanha-2026-pesquisas-pp-psoe-vox"
+     "nome": "El Español",
+     "url": "https://elespanol.com/espana/20261129/resultados-elecciones-generales-espana-2026-escrutinio-directo-sanchez-pierde/1003744472492_10.html"
     },
     {
-     "nome": "Demócrata",
-     "url": "https://www.democrata.es/en/general-elections-spain/the-definitive-survey-of-surveys-feijoo-would-beat-sanchez-on-29n-and-would-add-191-seats-with-vox/"
+     "nome": "CNN en Español",
+     "url": "https://cnnespanol.cnn.com/2026/11/29/espana/live-news/elecciones-en-vivo-sanchez-feijoo-abascal-colau-resultados-orix"
     },
     {
-     "nome": "Revista Oeste",
-     "url": "https://revistaoeste.com/mundo/eleicoes-na-espanha-crise-politica/"
+     "nome": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/11/29/elecciones-generales-en-espana-29-n-en-directo-apertura-de-las-mesas-electorales-y-ultima-hora-de-los-candidatos/"
     }
    ],
    "imagem": {
-    "arquivo": "img/ed-2026-11-29/mundo-1.jpg",
-    "legenda": "Pedro Sánchez preside reunião do Conselho de Ministros no Palácio da Moncloa, em Madri, em 2025, em foto de arquivo.",
-    "credito": "Pool Moncloa/Borja Puig de la Bellacasa",
-    "origem": "https://commons.wikimedia.org/wiki/File:Primer_Consejo_de_Ministros_de_2025.jpg"
+    "arquivo": "img/ed-2026-11-30/mundo-1.jpg",
+    "legenda": "Detalhe da fachada do Congresso dos Deputados, em Madri, em foto de arquivo",
+    "credito": "Emilio J. Rodríguez Posada",
+    "origem": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(25880382965).jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "rotuloLicenca": "CC BY-SA 2.0"
    }
   },
   {
    "secao": "Taiwan",
-   "titulo": "Oposição mantém Taipé nas eleições locais de Taiwan, e partido do governo retoma Taichung",
-   "linhaFina": "Nacionalistas e governistas dividem as prefeituras na apuração parcial. Na véspera, 33 aviões e 8 navios chineses circundaram a ilha.",
-   "resumo": "O Kuomintang, partido de oposição em Taiwan, manteve a prefeitura de Taipé nas eleições locais deste sábado. O Partido Democrático Progressista, do presidente Lai Ching-te, recuperou Taichung, a segunda maior cidade. Na apuração parcial, os dois partidos dividiam as prefeituras.",
+   "titulo": "China diz que a “reunificação” com Taiwan é inevitável, após ganhos do partido governista nas eleições locais da ilha",
+   "linhaFina": "Pequim promete combater as forças separatistas e se opor a interferência externa. Taipé pede que a China tenha uma abordagem pragmática e dialogue.",
+   "resumo": "Depois das eleições locais de sábado em Taiwan, em que o partido governista teve ganhos expressivos, o governo chinês disse que a reunificação é uma tendência histórica inevitável. Taipé respondeu pedindo diálogo.",
    "texto": [
-    "O Kuomintang, o partido nacionalista que faz oposição ao governo de Taiwan, manteve a prefeitura de Taipé nas eleições locais deste sábado (28). O prefeito Chiang Wan-an se declarou reeleito, e o candidato governista, Puma Shen, reconheceu a derrota, segundo a Al Jazeera e a agência oficial Focus Taiwan. O Partido Democrático Progressista, do presidente Lai Ching-te, recuperou Taichung.",
-    "Na apuração parcial, o Kuomintang também ficou com Nova Taipé, onde Lee Shu-chuan liderava por 50,7% a 48,8% quando a rival reconheceu a derrota, e Taoyuan. O partido do governo ganhou Taichung, a segunda cidade mais populosa, com Ho Hsin-chun, além de Kaohsiung e Tainan, onde Chen Ting-fei será a primeira mulher a governar a cidade. Na contagem das 20h50 de Taipé, cada partido tinha nove prefeituras e condados, um independente vencia na cidade de Hsinchu, e três seguiam indefinidos.",
-    "O resultado é melhor para os governistas do que o de 2022, quando o Kuomintang ganhou 14 das 22 prefeituras e condados, e o Partido Democrático Progressista ficou com 5. Desta vez, o partido do governo virou o condado de Hsinchu, que não governava desde 1997. Em Hualien, a diferença era de menos de 500 votos, e um candidato independente vai pedir recontagem.",
-    "A eleição foi feita sob pressão militar. Na sexta-feira (27), 33 aviões de guerra e 8 navios chineses circundaram a ilha, segundo o Ministério da Defesa de Taiwan. A China considera Taiwan parte de seu território e não descarta o uso da força. A campanha, porém, girou em torno de transporte, creches e meio ambiente, segundo a Al Jazeera. A Revista Oeste também noticiou a votação.",
-    "Os eleitores votaram ainda num referendo nacional sobre o fim da política de banimento da energia nuclear. Às 21h, o \"sim\" tinha 7,1 milhões de votos, acima do mínimo exigido de 5 milhões, mas o resultado dependia de anúncio oficial da Comissão Eleitoral Central."
+    "O governo chinês afirmou neste domingo (29) que a “reunificação” com Taiwan é uma tendência histórica inevitável. A declaração veio um dia depois das eleições locais da ilha, em que o Partido Democrático Progressista (PDP), no poder, teve ganhos expressivos, segundo a Al Jazeera e a agência Lusa.",
+    "O PDP conquistou 10 das 22 prefeituras e chefias de condado em disputa, o dobro de 2022 e sua melhor marca em uma década, segundo a Al Jazeera. O Kuomintang (KMT), principal partido da oposição, ficou com 11, três a menos que na eleição anterior, segundo a Lusa. A eleição, chamada de “nove em um”, levou cerca de 20 milhões de eleitores às urnas para escolher cargos locais em todos os níveis.",
+    "O PDP retomou Taichung, a segunda cidade mais populosa, depois de oito anos: a deputada Ho Hsin-chun venceu o candidato do KMT, Johnny Chiang. O KMT manteve Taipé, onde o prefeito Chiang Wan-an derrotou o deputado do PDP Puma Shen, que consta de uma lista de procurados da polícia chinesa por suposta atividade separatista, segundo a Al Jazeera. Os temas locais dominaram as campanhas mais do que a relação com a China, segundo a mesma reportagem.",
+    "A porta-voz do Gabinete para Assuntos de Taiwan, Zhang Han, disse que Pequim “tomou nota” dos resultados e que, por mais que o panorama político da ilha mude, isso não altera a tendência da reunificação, segundo a Lusa. Segundo ela, a opinião majoritária em Taiwan é por paz, desenvolvimento e cooperação entre os dois lados do estreito, segundo a Al Jazeera.",
+    "A China prometeu combater com firmeza as forças separatistas da independência de Taiwan e se opor a forças externas, referência velada aos Estados Unidos, segundo a Lusa. Pequim considera Taiwan parte inalienável de seu território e não descarta usar a força para assumir o controle da ilha, segundo a Al Jazeera e a Lusa.",
+    "O Conselho para Assuntos Continentais de Taiwan pediu que Pequim adote uma abordagem pragmática diante dos resultados e dialogue com o governo eleito democraticamente, segundo a Al Jazeera, e pediu diálogo sem pré-condições, segundo a The News. O presidente William Lai Ching-te, que também preside o PDP, diz que só os taiwaneses podem decidir o futuro da ilha, e Pequim se recusa a conversar com ele, segundo a Al Jazeera.",
+    "Antes da votação, o Ministério da Defesa de Taiwan registrou 33 aeronaves militares chinesas, oito navios de guerra e quatro navios oficiais ao redor da ilha entre 6h de sexta e 6h de sábado, e descreveu o aumento de sexta como uma patrulha conjunta de prontidão para combate, segundo a Al Jazeera. A reportagem diz que o resultado pode indicar o apoio aos partidos para a eleição presidencial de 2028, mas lembra que a história costuma mostrar o contrário."
    ],
    "fontes": [
     {
      "nome": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
+     "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains"
     },
     {
-     "nome": "Focus Taiwan",
-     "url": "https://focustaiwan.tw/politics/202611285002"
+     "nome": "Lusa (Correio da Manhã)",
+     "url": "https://www.correiodamanhacanada.com/china-alerta-que-mudancas-politicas-em-taiwan-nao-impedem-reunificacao-inevitavel/"
     },
     {
-     "nome": "Revista Oeste",
-     "url": "https://revistaoeste.com/mundo/taiwan-vai-as-urnas-neste-sabado-sob-pressao-militar-da-china/"
+     "nome": "The News (Paquistão)",
+     "url": "https://www.thenews.com.pk/latest/1425613-china-says-taiwan-reunification-inevitable-after-dpp-election-gains"
     }
    ],
    "imagem": {
-    "arquivo": "img/ed-2026-11-29/mundo-2.jpg",
-    "legenda": "Chiang Wan-an, prefeito de Taipé, em foto de arquivo.",
-    "credito": "Hoshi Ogiwara e Long Hsu/Wikimedia Commons",
-    "origem": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E5%B8%82%E9%95%B7%E8%94%A3%E8%90%AC%E5%AE%89.jpg",
-    "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "rotuloLicenca": "CC BY-SA 4.0"
-   }
-  },
-  {
-   "secao": "Canadá",
-   "titulo": "Suprema Corte do Canadá mantém lei de Quebec que proíbe símbolos religiosos para professores, juízes e policiais",
-   "linhaFina": "Por maioria, a Corte validou a Lei 21 com base na cláusula que permite à província afastar direitos da Carta. Bispos católicos, muçulmanos e sikhs reagiram.",
-   "resumo": "A Suprema Corte do Canadá manteve a lei de Quebec que proíbe professores, juízes e policiais de usar símbolos religiosos no trabalho, como crucifixo, véu ou turbante. Só caiu um trecho sobre deputados. Grupos religiosos criticaram a decisão.",
-   "texto": [
-    "A Suprema Corte do Canadá manteve na sexta-feira (27) a lei de Quebec que proíbe símbolos religiosos para servidores com autoridade. É a Lei 21, de 2019. A regra vale para juízes, policiais, promotores, diretores de escola e professores, entre outros, segundo a CTV News e o HR Reporter. Os recursos contra a lei foram rejeitados.",
-    "A decisão se apoia na chamada cláusula \"não obstante\", que permite a uma província aprovar leis que afastam alguns direitos da Carta canadense por cinco anos renováveis. Para o presidente da Corte, Richard Wagner, a lei \"está enraizada no compromisso legítimo e histórico de Quebec\" com a laicidade do Estado. Ele reconheceu que a maioria dos atingidos são mulheres muçulmanas.",
-    "Os sete juízes se dividiram em quatro conjuntos de votos. Em votos parcialmente divergentes, quatro deles afirmaram que os tribunais podem declarar que uma lei protegida pela cláusula viola a Carta, mesmo sem derrubá-la. O único trecho derrubado, por unanimidade, foi o que obrigava deputados da Assembleia de Quebec a manter o rosto descoberto, por violar o direito de ser eleito.",
-    "O premiê de Quebec, Paul St-Pierre Plamondon, falou em \"bom dia para a laicidade\". O primeiro-ministro Mark Carney disse respeitar a decisão. O Conselho Nacional dos Muçulmanos Canadenses chamou o dia de \"momento sombrio\", e a Organização Mundial Sikh disse que não aceitará tratamento de cidadão de segunda classe. Bispos católicos manifestaram \"profunda preocupação\", segundo a Gazeta do Povo.",
-    "A lei foi aprovada em 2019 e renovada por Quebec em 2024, como exige a cláusula. Uma nova renovação será necessária em 2029."
-   ],
-   "fontes": [
-    {
-     "nome": "CTV News, via CP24",
-     "url": "https://www.cp24.com/news/canada/2026/11/27/supreme-court-of-canada-upholds-quebecs-secularism-law/"
-    },
-    {
-     "nome": "HR Reporter",
-     "url": "https://www.hrreporter.com/focus-areas/diversity/supreme-court-of-canada-upholds-quebecs-secularism-law/395217"
-    },
-    {
-     "nome": "NewsCubby",
-     "url": "https://www.newscubby.com/briefings/quebec-bill-21-supreme-court-canada-upholds-religious-symbols-ban-november-27-2026"
-    },
-    {
-     "nome": "Gazeta do Povo",
-     "url": "https://www.gazetadopovo.com.br/mundo/suprema-corte-do-canada-proibe-simbolos-religiosos-no-servico-publico/"
-    }
-   ],
-   "imagem": {
-    "arquivo": "img/ed-2026-11-29/mundo-3.jpg",
-    "legenda": "Prédio da Suprema Corte do Canadá, em Ottawa, em foto de arquivo.",
-    "credito": "D. Gordon E. Robertson/Wikimedia Commons",
-    "origem": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Canada%2C_Ottawa.jpg",
+    "arquivo": "img/ed-2026-11-30/mundo-2.jpg",
+    "legenda": "Palácio Presidencial de Taiwan, em Taipé, em foto de arquivo",
+    "credito": "CEphoto, Uwe Aranas",
+    "origem": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Presidential-Office-Building-01.jpg",
     "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
     "rotuloLicenca": "CC BY-SA 3.0"
    }
   },
   {
-   "secao": "Venezuela",
-   "titulo": "EUA fecham acordo militar com a Venezuela, onde já administram contas do petróleo",
-   "linhaFina": "Pacto assinado em 18 de novembro, em Caracas, pelo secretário de Defesa americano prevê treino e inteligência conjuntos. Texto não foi divulgado, e ONG venezuelana critica a falta de transparência.",
-   "resumo": "Pouco mais de dez meses depois de capturar Nicolás Maduro, os Estados Unidos fecharam um acordo de cooperação militar com o governo interino da Venezuela. Washington também administra contas que recebem dinheiro do petróleo venezuelano. O texto do acordo militar não foi divulgado.",
+   "secao": "Ucrânia",
+   "titulo": "Zelensky diz aceitar cessar-fogo nas linhas atuais; Kremlin confirma nova rodada de negociações em Abu Dhabi, sem data",
+   "linhaFina": "O presidente ucraniano chama a proposta de grande concessão, sem reconhecer a soberania russa sobre os territórios ocupados. Moscou critica a atuação da Europa.",
+   "resumo": "Em entrevista à Al Jazeera, Volodymyr Zelensky disse que a Ucrânia aceita parar os combates onde as tropas estão. O Kremlin diz que há nova rodada de negociações em Abu Dhabi, ainda sem data.",
    "texto": [
-    "Os Estados Unidos têm um acordo militar com a Venezuela que prevê treino conjunto, troca de inteligência e envio de equipamentos. O pacto, detalhado pela InfoMoney e pelo SBT News, foi firmado em Caracas pelo secretário de Defesa americano, Pete Hegseth, e pelo ministro da Defesa venezuelano, Gustavo González López, em 18 de novembro. O texto não foi divulgado.",
-    "Foi a primeira visita oficial de uma autoridade americana a Caracas desde a operação que capturou Nicolás Maduro, em janeiro. Hegseth foi recebido pela presidente interina, Delcy Rodríguez, que chamou o acordo de \"histórico\". Segundo a Gazeta do Povo, o foco são operações contra a facção Tren de Aragua e a guerrilha ELN.",
-    "O petróleo é a outra frente. Segundo a Gazeta do Povo, o Tesouro americano administra as contas que recebem a receita do petróleo venezuelano e decide o uso do dinheiro, embora a maior parte já tenha sido liberada a Caracas. Um acordo comercial de agosto deu a uma empresa americana o direito de explorar 17 campos, com cerca de um quinto das reservas do país, segundo o SBT News. Os detalhes variam entre as reportagens.",
-    "A ONG de direitos humanos Alerta Venezuela critica a falta de transparência e lembra que González López comandou o serviço de inteligência num período de forte repressão. Para a entidade, o acordo pode ter problemas constitucionais, porque o governo é interino. Nos Estados Unidos, Hegseth enfrenta um pedido de impeachment que cita a captura de Maduro sem declaração de guerra, segundo o SBT News.",
-    "A Venezuela tem eleição presidencial prevista para 2027, segundo a Gazeta do Povo. Na segunda-feira (30), o chanceler venezuelano, Oliver Blanco, deve se reunir com Mauro Vieira em Brasília, segundo a TV Sim Brasil."
+    "O presidente da Ucrânia, Volodymyr Zelensky, disse neste domingo (29) que o país aceita interromper os combates nas atuais linhas de frente da guerra com a Rússia. Ele chamou a proposta de grande concessão e afirmou que isso não significa reconhecer a soberania russa sobre os territórios ocupados, segundo a Revista Oeste.",
+    "Em entrevista à Al Jazeera, citada pelo Instituto GSEC, Zelensky disse que Kiev está pronta para parar onde as tropas estão e negociar a partir daí, o que definiu como um compromisso muito grande. Afirmou que o presidente russo, Vladimir Putin, não quer deixar o território ucraniano e que espera dos Estados Unidos um acordo que não seja pago apenas pela Ucrânia.",
+    "Zelensky espera uma nova rodada de negociações em Abu Dhabi, mediada pelos Estados Unidos, e pretende intensificar o contato com o Congresso americano, segundo a Revista Oeste. O porta-voz do Kremlin, Dmitri Peskov, disse à agência RIA Novosti que há uma nova rodada prevista, sem data; será a primeira desde a de Genebra, em fevereiro, segundo o Instituto GSEC. O texto consultado não registra resposta do Kremlin à proposta de cessar-fogo nas linhas atuais.",
+    "Peskov também disse que as declarações dos países europeus não ajudam o processo diplomático conduzido pelos EUA. Segundo ele, Moscou recebeu indicações de que os europeus não querem um formato bilateral e preferem um modelo trilateral, segundo a Renascença.",
+    "A guerra continuou no domingo. Autoridades ucranianas relataram uma mulher morta em Kiev, onde cinco pessoas ficaram feridas, uma morta em Zaporizhzhia, uma morta em Odessa e sete mortos e sete feridos em uma empresa atingida em Nizhyn, na região de Chernihiv, segundo o Instituto GSEC. O prefeito de Moscou, Serguei Sobyanin, disse que 542 drones se dirigiram à região da capital entre a tarde de sábado e a manhã de domingo, e 105 foram destruídos na aproximação; os aeroportos de Vnukovo e Sheremetyevo tiveram restrições. Os danos alegados pelos dois lados não têm verificação independente.",
+    "As reportagens consultadas não informam quando a nova rodada deve acontecer nem detalham garantias de segurança para a Ucrânia."
    ],
    "fontes": [
     {
-     "nome": "Gazeta do Povo",
-     "url": "https://www.gazetadopovo.com.br/mundo/governo-trump-firma-acordo-militar-com-a-venezuela-e-assume-controle-do-petroleo/"
+     "nome": "Revista Oeste",
+     "url": "https://revistaoeste.com/mundo/zelensky-diz-que-aceita-cessar-fogo-nas-atuais-linhas-de-frente/"
     },
     {
-     "nome": "SBT News",
-     "url": "https://sbtnews.sbt.com.br/noticia/mundo/eua-firmam-acordo-de-cooperacao-militar-com-a-venezuela"
+     "nome": "Renascença",
+     "url": "https://rr.pt/noticia/mundo/2026/11/29/kremlin-acusa-europa-de-dificultar-negociacoes-para-a-paz-na-ucrania/495591/"
     },
     {
-     "nome": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mundo/eua-e-venezuela-retomam-cooperacao-militar-apos-mais-de-20-anos-entenda-o-acordo/"
-    },
-    {
-     "nome": "Alerta Venezuela",
-     "url": "https://alertavenezuela.org/blog/2026/11/27/una-cooperacion-militar-que-desafia-la-transicion-en-venezuela"
+     "nome": "Instituto GSEC",
+     "url": "https://institutogsec.substack.com/p/destaques-da-geopolitica-29-nov-2026"
     }
    ],
    "imagem": {
-    "arquivo": "img/ed-2026-11-29/mundo-4.jpg",
-    "legenda": "Pete Hegseth em retrato oficial do Departamento de Defesa dos Estados Unidos, em foto de arquivo.",
-    "credito": "DoD photo by Chad J. McNeeley",
-    "origem": "https://www.dvidshub.net/image/8844545/29th-secretary-defense-pete-hegseth-official-portrait"
+    "arquivo": "img/ed-2026-11-30/mundo-3.jpg",
+    "legenda": "Volodymyr Zelensky durante encontro com chefes de governo da Albânia, de Montenegro e da Macedônia do Norte, em Kiev, em foto de arquivo",
+    "credito": "Presidência da Ucrânia (site oficial)/Wikimedia Commons",
+    "origem": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_2022.jpg",
+    "licenca": "https://creativecommons.org/licenses/by/4.0/",
+    "rotuloLicenca": "CC BY 4.0"
+   }
+  },
+  {
+   "secao": "Oriente Médio",
+   "titulo": "SpaceX nega relato do Washington Post de que o Irã usou o Starlink em ataques a forças dos EUA",
+   "linhaFina": "A empresa chama a reportagem de “manifestamente falsa”. O Pentágono diz desconhecer o relatório citado pelo jornal.",
+   "resumo": "O Washington Post disse que o Irã usou o serviço de internet por satélite Starlink contra forças americanas. A SpaceX nega, diz não ter evidência e pede retratação. O Pentágono afirma não conhecer o relatório.",
+   "texto": [
+    "A SpaceX rejeitou neste domingo (29) a reportagem do Washington Post segundo a qual o Irã teria usado o Starlink, seu serviço de internet por satélite, em ataques contra forças dos Estados Unidos. A empresa a chamou de “manifestamente falsa”, segundo a CNN Brasil, que cita a Reuters.",
+    "O jornal havia publicado no sábado (28), citando duas pessoas a par das discussões internas da empresa, que Elon Musk ficou furioso ao saber de dois usos não autorizados do Starlink ligados a esforços do Irã contra os americanos, segundo a CNN Brasil. Segundo o StockAnalysis, o Post diz que uma atualização confidencial do Comando Central dos EUA, apresentada ao secretário de Defesa, Pete Hegseth, no verão, descrevia o Irã usando o Starlink para comandar suas forças e conduzir ataques com drones. A reportagem não explica como os terminais teriam chegado ao Irã.",
+    "Em postagem no X, a SpaceX disse não ter evidência, nem interna nem do Pentágono, de que forças iranianas tenham usado o Starlink e que avisou o jornal semanas antes de que a história era falsa. Pediu que o Post se retrate e se desculpe, segundo o StockAnalysis e a CNN Brasil. A empresa afirma que a reportagem saiu na mesma semana em que o Irã ameaçou o Starlink, depois de apontar a SpaceX como alvo militar, segundo o StockAnalysis.",
+    "O porta-voz do Pentágono, Sean Parnell, escreveu no X que o departamento não tem registro de nenhum relatório do Comando Central ao gabinete do secretário sobre o tema e que avisou o jornal antes da publicação. Ele não disse se o Irã usou o Starlink, segundo o StockAnalysis. O Departamento de Defesa também disse à Reuters não conhecer o relatório, e o Ministério das Relações Exteriores do Irã não respondeu de imediato ao pedido de comentário, segundo a CNN Brasil.",
+    "O deputado Jim Himes, que presidirá o Comitê de Inteligência da Câmara dos EUA a partir de janeiro, disse à CNN que o caso é um dos pontos que a SpaceX precisa esclarecer, segundo o StockAnalysis. Ele afirmou que os parlamentares precisam entender se e como o Irã pode ter usado o serviço para alvejar militares americanos. Himes já vinha pressionando a empresa por relatos de que o Starshield, a versão militar do Starlink, teria sido desacelerado na Ucrânia.",
+    "O Starlink não tem licença para operar no Irã, mas Musk já havia dito que o serviço está ativo no país, segundo a CNN Brasil. As ações da SpaceX não foram negociadas desde a sexta (27), e a segunda (30) é o primeiro pregão desde a reportagem e o desmentido, segundo o StockAnalysis."
+   ],
+   "fontes": [
+    {
+     "nome": "CNN Brasil (Reuters)",
+     "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/spacex-nega-uso-da-starlink-pelo-ira-para-atacar-forcas-dos-eua/"
+    },
+    {
+     "nome": "SpaceMoney",
+     "url": "https://www.spacemoney.com.br/economia/exterior/spacex-desmente-starlink-no-ira"
+    },
+    {
+     "nome": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/spacex-denies-iran-starlink-report/"
+    }
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-30/mundo-4.jpg",
+    "legenda": "Foguete Falcon 9 da SpaceX decola da Flórida na missão Crew-13, em foto de arquivo",
+    "credito": "NASA/John Kraus",
+    "origem": "https://commons.wikimedia.org/wiki/File:NASA's_SpaceX_Crew-13_Launch_(NHQ20261001_admin_0005).jpg",
+    "licenca": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+    "rotuloLicenca": "Domínio público"
    }
   }
  ],
- "cultura": [],
- "paraEntender": {
-  "titulo": "Os relatórios da PF sobre ministros do STF",
-  "itens": [
-   "De onde vêm. A PF analisou o celular do banqueiro Daniel Vorcaro, dono do Banco Master, liquidado. O presidente do STF, Edson Fachin, pediu relatórios descritivos sobre o que o material dizia de ministros da Corte.",
-   "A primeira versão. Protocolada em 3 de novembro, tinha a assinatura de oito policiais, identificados pelo nome, segundo as reportagens.",
-   "A segunda versão. O diretor-geral da PF, Andrei Rodrigues, rejeitou os textos e mandou refazê-los. As novas versões, entregues em 18 de novembro, trazem só números de matrícula e deixam de fora mensagens e contratos ligados a Moraes e Toffoli.",
-   "O argumento da PF. Incluir esse material seria ato de investigação que o STF não autorizou, e os registros não teriam aparecido nas palavras-chave definidas pela Corte. A PF nega ter omitido informação.",
-   "O que vem agora. Fachin mandou os relatórios ao procurador-geral, Paulo Gonet. As reportagens não registram inquérito aberto contra ministros nem prazo para a PGR se manifestar."
-  ],
-  "fontes": [
-   {
-    "nome": "Gazeta do Povo",
-    "url": "https://www.gazetadopovo.com.br/republica/pf-muda-relatorios-ministros-stf-esconde-nomes-agentes/"
-   },
-   {
-    "nome": "ContraFatos",
-    "url": "https://www.contrafatos.com.br/relatorios-da-pf-sobre-ministros-do-stf-nao-trazem-nomes-dos-agentes-e-citam-so-matriculas"
-   },
-   {
-    "nome": "Brasil em Folhas — relatórios refeitos",
-    "url": "https://brasilemfolhas.com.br/2026/11/pf-refaz-relatorios-sobre-ministros-do-stf-sem-assinaturas-originais/"
+ "cultura": [
+  {
+   "secao": "Esporte",
+   "titulo": "Palmeiras vence o Estudiantes por 1 a 0 e é tetracampeão da Libertadores",
+   "linhaFina": "Ramón Sosa, que começou como titular numa escolha de Abel Ferreira, fez o gol aos seis minutos do segundo tempo, em Montevidéu. O clube iguala o Flamengo em número de títulos.",
+   "resumo": "O Palmeiras venceu o Estudiantes por 1 a 0, no sábado, 28, no Estádio Centenário, em Montevidéu, e conquistou a quarta Libertadores da sua história. O gol foi de Ramón Sosa, aos seis minutos do segundo tempo.",
+   "texto": [
+    "O Palmeiras é tetracampeão da Copa Libertadores. No sábado (28), no Estádio Centenário, em Montevidéu, o time venceu o Estudiantes, da Argentina, por 1 a 0, com gol do paraguaio Ramón Sosa aos seis minutos do segundo tempo, segundo a Gazeta Esportiva e a ISTOÉ.",
+    "No lance, Arthur, que entrou no intervalo no lugar do lesionado Piquerez, cruzou pela esquerda, Jhon Arias desviou de leve e Sosa apareceu livre para finalizar de primeira, segundo o Canal GOAT e a Gazeta Esportiva. Abel Ferreira surpreendeu ao escalar Sosa como titular no lugar de Vitor Roque; sobre a escolha, disse: “Eu escolho aqueles que estão melhores no momento.”",
+    "O Palmeiras dominou o primeiro tempo e acertou a trave aos 44 minutos, em cruzamento de Lucas Evangelista que desviou no zagueiro Marcos Rojo; nos acréscimos, o goleiro Fernando Muslera defendeu uma cabeçada de Murilo. Depois do gol, o Estudiantes pressionou, e o goleiro Carlos Miguel foi decisivo em lances como uma bicicleta de Guido Carrillo e um cruzamento de Tiago Palacios. O árbitro, o venezuelano Jesús Valenzuela, deu oito minutos de acréscimo, e o resultado se manteve. Não houve expulsões, segundo a Gazeta Esportiva e o Canal GOAT.",
+    "Os títulos do clube na competição são de 1999, 2020, 2021 e 2026, segundo o Canal GOAT. Com a conquista, o Palmeiras iguala o Flamengo como o clube brasileiro com mais Libertadores, e o Brasil passa a somar 26 títulos, contra 25 da Argentina, segundo o Canal GOAT e a Gazeta Esportiva. Para Abel Ferreira, é a terceira Libertadores no comando do Palmeiras, depois das de 2020 e 2021.",
+    "O título estende para oito edições seguidas a sequência de campeões brasileiros, iniciada depois do título do River Plate em 2018, segundo o Canal GOAT. O Palmeiras reverte o vice-campeonato do ano passado, diante do Flamengo, e levanta a taça no mesmo estádio da conquista de 2021, segundo a Gazeta Esportiva. O campeão recebe US$ 25 milhões, segundo o Canal GOAT.",
+    "O Estudiantes buscava o quinto título, depois dos de 1968, 1969, 1970 e 2009. A final repetiu a de 1968, vencida pelos argentinos depois de três jogos. O goleiro Muslera, de 40 anos, anunciou a aposentadoria logo após a partida, segundo o Canal GOAT. Antes da bola rolar, houve um minuto de silêncio pelas vítimas do acidente aéreo da Chapecoense, que completou 10 anos neste sábado, segundo a Gazeta Esportiva.",
+    "O Palmeiras volta a campo na quarta-feira (2), às 21h30, contra o Coritiba, no Nubank Parque, pela 38ª rodada do Campeonato Brasileiro, segundo a Gazeta Esportiva."
+   ],
+   "fontes": [
+    {
+     "nome": "Gazeta Esportiva",
+     "url": "https://www.gazetaesportiva.com/campeonatos/libertadores-da-america/palmeiras-x-estudiantes-final-libertadores-2026-2/"
+    },
+    {
+     "nome": "ISTOÉ",
+     "url": "https://istoe.com.br/palmeiras-estudiantes-tetracampeao-libertadores-2026"
+    },
+    {
+     "nome": "Canal GOAT",
+     "url": "https://canalgoat.com.br/noticias/libertadores/palmeiras-vence-o-estudiantes-com-gol-de-ramon-sosa-e-e-tetracampeao-da-libertadores.html"
+    }
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-11-30/cultura-1.jpg",
+    "legenda": "Vista aérea do Estádio Centenário, em Montevidéu, em foto de arquivo",
+    "credito": "Marcelo Campi",
+    "origem": "https://commons.wikimedia.org/wiki/File:Estadio_Centenario_(vista_a%C3%A9rea).jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "rotuloLicenca": "CC BY-SA 2.0"
    }
-  ],
-  "materia": "manchete"
+  }
+ ],
+ "paraEntender": {
+  "titulo": "A Lei da Dosimetria, que o STF começa a julgar na sexta",
+  "itens": [
+   "O que é. A Lei 15.402/2026 muda a forma de calcular as penas por crimes contra o Estado Democrático de Direito, segundo o NC News.",
+   "O que muda. Permite reduzir a pena de um terço a dois terços de quem participou dos atos em meio à multidão, segundo o SpaceMoney. A lei também impede somar as penas de golpe de Estado e de tentativa de abolição violenta do Estado Democrático de Direito quando os crimes ocorrem nas mesmas circunstâncias, e a progressão de regime passa a ser possível após um sexto da pena, segundo o Piranot.",
+   "Quem fica de fora. Condenados que exerceram papel de liderança ou financiaram os atos, segundo o Diário do Centro do Mundo.",
+   "Como chegou ao Supremo. O Congresso aprovou o projeto em dezembro de 2025, Lula vetou o texto em janeiro, e o veto foi derrubado em abril. A lei foi promulgada em 8 de maio, e Moraes suspendeu sua aplicação no dia seguinte, segundo o Correio da Manhã e a TV Sim Brasil.",
+   "Quantos podem pedir revisão. Cerca de 455 condenados pelos dois crimes mais graves, num universo de 1.535 réus responsabilizados pelos ataques de 8 de janeiro, segundo o Piranot.",
+   "Quem contesta e quem defende. A Associação Brasileira de Imprensa, PSOL e Rede, PDT e PT, PCdoB e PV pedem que a lei seja derrubada, e a Advocacia-Geral da União defende que ela é inconstitucional. A Procuradoria-Geral da República defende a validade, segundo o Piranot e a TV Sim Brasil.",
+   "Como segue. O STF julga quatro ações no plenário virtual, de 4 a 15 de dezembro. A redução não é automática: cada caso será analisado individualmente, segundo o ICL Notícias."
+  ]
  },
  "breves": [
   {
-   "texto": "Conta de luz. A Aneel manteve a bandeira verde em dezembro, sem cobrança extra, pelo terceiro mês seguido, apesar das preocupações com o El Niño.",
+   "texto": "Ucrânia. O Ministério da Defesa da Rússia disse ter atacado a fábrica de cigarros da Philip Morris em Kharkiv, alegando que ela produzia munição para o Exército ucraniano. Outra fonte citada fala em nove feridos; as autoridades ucranianas não se manifestaram até a publicação.",
    "fonte": {
-    "nome": "Gazeta do Povo",
-    "url": "https://www.gazetadopovo.com.br/brasil/aneel-mantem-bandeira-verde-conta-luz-dezembro/"
+    "nome": "Mixvale",
+    "url": "https://www.mixvale.com.br/2026/11/29/russia-alega-municao-em-fabrica-da-philip-morris-em-kharkiv-na-ucrania/"
    }
   },
   {
-   "texto": "Mega-Sena. O concurso 3.092 sorteia neste domingo (29), a partir das 11h, prêmio estimado em R$ 82 milhões.",
+   "texto": "Rússia. O Ministério da Defesa russo diz ter derrubado 1.017 drones ucranianos neste domingo, centenas deles rumo à região de Moscou. Os ataques na Ucrânia e na Rússia deixaram ao menos quatro mortos e mais de 20 feridos.",
    "fonte": {
-    "nome": "Agência Brasil",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-82-milhoes-neste-domingo"
+    "nome": "Mixvale",
+    "url": "https://www.mixvale.com.br/2026/11/29/russia-diz-ter-derrubado-mais-de-mil-drones-ucranianos-em-um-dia/"
    }
   },
   {
-   "texto": "Alemanha. O Parlamento alemão aprovou por 316 votos a 260 o orçamento de 2027, com 139,4 bilhões de euros para a defesa, o maior valor desde o fim da Guerra Fria.",
+   "texto": "Kremlin. Dmitri Peskov diz que as declarações de países europeus não ajudam o processo diplomático conduzido pelos EUA e que Moscou recebeu sinais de que a Europa prefere negociar num formato trilateral.",
    "fonte": {
-    "nome": "Gazeta do Povo",
-    "url": "https://www.gazetadopovo.com.br/mundo/alemanha-aprova-maior-orcamento-militar-desde-o-fim-da-guerra-fria/"
+    "nome": "Renascença",
+    "url": "https://rr.pt/noticia/mundo/2026/11/29/kremlin-acusa-europa-de-dificultar-negociacoes-para-a-paz-na-ucrania/495591/"
    }
   },
   {
-   "texto": "Malvinas. O Tribunal Internacional do Direito do Mar rejeitou as medidas cautelares pedidas pela Argentina para barrar a exploração de petróleo nas ilhas, em disputa com o Reino Unido.",
+   "texto": "Taiwan. O governo de Taiwan rejeitou a posição de Pequim de que a unificação é inevitável, segundo a emissora sul-coreana SBS.",
    "fonte": {
-    "nome": "Gazeta do Povo",
-    "url": "https://www.gazetadopovo.com.br/mundo/tribunal-internacional-rejeita-pedido-argentina-barrar-exploracao-petroleo-malvinas/"
-   }
-  },
-  {
-   "texto": "Coreia do Norte. O regime de Kim Jong-un declarou persona non grata o diplomata suíço Sylvain Astier e deu 48 horas para ele deixar o país.",
-   "fonte": {
-    "nome": "Gazeta do Povo",
-    "url": "https://www.gazetadopovo.com.br/mundo/coreia-do-norte-expulsa-diplomata-suico-e-fecha-representacao-na-capital-apos-sancao/"
+    "nome": "SBS News",
+    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008868689"
    }
   }
  ],
  "editorial": {
   "secao": "Editorial",
   "linhaFina": "Opinião",
-  "resumo": "Se os relatórios da PF sobre ministros do Supremo seguiram as regras, a forma de provar isso é simples: mostrar a primeira versão e o nome de quem a assinou.",
-  "titulo": "Relatório sem nome não protege ninguém, só esconde",
+  "resumo": "Quando o presidente do PT descreve o que o presidente do PL vai dizer antes de a reunião acontecer, o encontro já perdeu o sentido.",
+  "titulo": "Reunião anunciada por terceiros costuma morrer antes de começar",
   "texto": [
-   "Oito policiais assinaram, com nome e sobrenome, os primeiros relatórios sobre o que o celular de Daniel Vorcaro dizia de ministros do Supremo. Duas semanas depois, as versões entregues ao presidente da Corte vieram com números de matrícula no lugar dos nomes, sem as 47 mensagens do banqueiro a Alexandre de Moraes e sem as transações com familiares de Dias Toffoli ligadas ao resort Tayayá. Os dois delegados que coordenavam a investigação perderam a chefia. Em Brasília, até a burocracia aprendeu a usar o apagador. A pergunta que fica é simples: se não havia nada de errado na primeira versão, por que foi preciso tirar dela até os nomes de quem a escreveu?",
-   "A Polícia Federal tem uma explicação, e ela merece ser ouvida: o ministro Edson Fachin pediu documentos descritivos, e ir além disso seria investigar ministros sem autorização. É um argumento jurídico respeitável. Mas, se a regra era essa, ela vale para o conteúdo, não para a assinatura. Nenhum limite fixado pelo Supremo exigia que os autores sumissem. Um relatório oficial sem autor identificado é um documento que ninguém pode cobrar, corrigir ou contestar, e isso não protege a instituição. Protege apenas quem não quer aparecer. E abre espaço para a suspeita de que a hierarquia, e não a prova, decidiu o que o Supremo podia ler sobre si mesmo.",
-   "A tradição reformada aprendeu cedo que poder sem prestação de contas apodrece, por melhores que sejam as intenções de quem o exerce. Por isso Calvino preferia magistrados que se vigiassem uns aos outros a confiar na virtude de um só. A Escritura é mais direta: quem pratica a verdade vem para a luz (Jo 3.21). Quando a polícia que deveria investigar se põe a editar o que diz sobre os juízes que a supervisionam, o problema deixa de ser de um ou outro ministro e passa a ser do sistema inteiro.",
-   "O caminho é simples e não depende de teoria nenhuma. O procurador-geral Paulo Gonet recebeu os relatórios e pode pedir as duas versões. O Senado pode convocar o diretor-geral da PF para explicar a troca. E os próprios ministros citados, se nada têm a temer, deveriam ser os primeiros a pedir que tudo venha a público, como fez André Mendonça. Num Supremo em que só metade dos brasileiros diz confiar, a luz é o melhor remédio que a Corte tem à mão."
-  ],
-  "fontes": [
-   {
-    "nome": "Gazeta do Povo",
-    "url": "https://www.gazetadopovo.com.br/republica/pf-muda-relatorios-ministros-stf-esconde-nomes-agentes/"
-   },
-   {
-    "nome": "ContraFatos",
-    "url": "https://www.contrafatos.com.br/relatorios-da-pf-sobre-ministros-do-stf-nao-trazem-nomes-dos-agentes-e-citam-so-matriculas"
-   }
+   "Horas depois de o presidente do PT, Edinho Silva, dizer ao O Globo que Valdemar Costa Neto havia sinalizado interesse em aproximar parte do PL do governo, o presidente do PL cancelou a reunião com Lula marcada para terça, às 16h, no Planalto. Escreveu que o propósito do encontro foi deliberadamente distorcido e que nenhum deputado do PL será base do governo. Uma conversa que ainda nem tinha acontecido já tinha duas versões públicas, e nenhuma delas era a dos dois que se sentariam à mesa.",
+   "Os fatos ajudam a entender por que ela era frágil. Valdemar dizia que ia tratar só de anistia. Edinho dizia que a anistia é inegociável e que nem o PT nem Lula aceitariam o pedido. Um encontro em que um lado leva um pedido e o outro avisa de antemão que vai recusá-lo não é negociação, é audiência com resultado conhecido. Quem vai à reunião para ouvir não precisa de intermediário, e quem vai para pedir também não.",
+   "A regra é velha e vale para os dois lados: combina-se a pauta com a outra parte e só depois se fala à imprensa. Se alguém queria de fato conversar, perdeu a oportunidade ao falar primeiro. Se queria outra coisa, a reunião cancelada entregou exatamente o que prometia."
   ]
  }
 }
