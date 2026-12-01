@@ -198,7 +198,35 @@ def validar_edicoes_antigas():
             continue
         anterior = git_mostrar(rel)
         if anterior is not None and anterior != atual:
-            erro(f"{rel}: edição antiga foi alterada. Edição publicada não se muda.")
+            for problema in _alteracoes_sem_correcao(anterior, atual):
+                erro(f"{rel}: {problema}. Edição publicada não se muda, "
+                     "exceto matéria corrigida com nota que começa com 'Correção' no texto.")
+
+
+def _tem_nota_correcao(item):
+    texto = item.get("texto") if isinstance(item, dict) else None
+    return isinstance(texto, list) and any(
+        isinstance(p, str) and p.strip().startswith("Correção") for p in texto)
+
+
+def _alteracoes_sem_correcao(anterior, atual):
+    """Lista o que mudou numa edição já publicada sem trazer a nota de Correção."""
+    problemas = []
+    for chave in sorted(set(anterior) | set(atual)):
+        a, b = anterior.get(chave), atual.get(chave)
+        if a == b:
+            continue
+        if (isinstance(a, list) and isinstance(b, list) and len(a) == len(b)
+                and all(isinstance(x, dict) for x in a + b)):
+            for i, (x, y) in enumerate(zip(a, b)):
+                if x != y and not _tem_nota_correcao(y):
+                    problemas.append(f"'{chave}[{i}]' foi alterada sem nota de Correção")
+        elif isinstance(a, dict) and isinstance(b, dict):
+            if not _tem_nota_correcao(b):
+                problemas.append(f"'{chave}' foi alterada sem nota de Correção")
+        else:
+            problemas.append(f"'{chave}' foi alterado")
+    return problemas
 
 
 def main():

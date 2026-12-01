@@ -199,12 +199,14 @@
   "politica": [
     {
       "secao": "Planalto",
-      "titulo": "Senado pode votar nesta terça projeto que acaba com a quarentena de 36 meses para dirigentes de agências reguladoras",
+      "titulo": "Senado adia a votação do fim da quarentena de 36 meses em agências reguladoras, depois de cancelar as sessões de terça pela morte de Eunício Oliveira",
       "linhaFina": "Cento e duas entidades, entre elas a CNI e a CBIC, pedem a rejeição. A relatora, Eliziane Gama, propõe trocar o prazo pelo desligamento da função partidária até a posse.",
-      "resumo": "O Senado pode votar nesta terça-feira um projeto que acaba com a quarentena de 36 meses para indicados a agências reguladoras. Hoje ela vale para quem ocupou cargo decisório em partido ou na organização de campanha. Cento e duas entidades pedem a rejeição.",
+      "resumo": "O Senado adiou a votação do projeto que acaba com a quarentena de 36 meses para indicados a agências reguladoras. As sessões de terça foram canceladas pela morte de Eunício Oliveira. Os trabalhos devem voltar na quarta-feira.",
       "texto": [
-        "O Senado pode votar nesta terça-feira (1º) o Projeto de Lei 2.896/2022, que flexibiliza as regras para a indicação de dirigentes de agências reguladoras federais. O texto substitutivo da relatora, a senadora Eliziane Gama (PSD-MA), elimina a quarentena de 36 meses hoje exigida de quem atuou em estruturas decisórias de partidos políticos ou na organização de campanhas eleitorais, segundo o jornal O Tempo, a Telesíntese e a Gazeta do Povo.",
-        "A urgência foi aprovada na quarta-feira (25), com votos contrários dos senadores Hamilton Mourão (Republicanos-RS) e Rogério Marinho (PL-RN), de acordo com o Brasil em Folhas. O presidente do Senado, Davi Alcolumbre, anunciou a votação para esta terça, segundo a Tribuna do Sertão.",
+        "Correção (1º/12, 9h50): a versão anterior desta matéria informava que o Senado poderia votar o projeto nesta terça-feira (1º). A informação estava errada: o Senado cancelou, ainda na segunda-feira (30), as sessões de segunda e de terça em razão da morte do ex-presidente da Casa Eunício Oliveira, e a votação foi adiada. O episódio do podcast de hoje repete a informação anterior.",
+        "O Senado cancelou as sessões do plenário e das comissões de segunda (30) e de terça (1º) em razão da morte de Eunício Oliveira, aos 74 anos, e deve retomar os trabalhos na quarta-feira (2), segundo o Metro 1 e o Repórter Diário. Com isso, o projeto saiu da pauta de terça. O presidente do Senado, Davi Alcolumbre, manteve a sessão de quarta, mas não transferiu para ela as pautas suspensas, e pode incluí-las como extrapauta, segundo o Brasil em Folhas.",
+        "O Projeto de Lei 2.896/2022, que flexibiliza as regras para a indicação de dirigentes de agências reguladoras federais, tinha votação prevista no Senado para terça-feira (1º). O texto substitutivo da relatora, a senadora Eliziane Gama (PSD-MA), elimina a quarentena de 36 meses hoje exigida de quem atuou em estruturas decisórias de partidos políticos ou na organização de campanhas eleitorais, segundo o jornal O Tempo, a Telesíntese e a Gazeta do Povo.",
+        "A urgência foi aprovada na quarta-feira (25), com votos contrários dos senadores Hamilton Mourão (Republicanos-RS) e Rogério Marinho (PL-RN), de acordo com o Brasil em Folhas. O presidente do Senado, Davi Alcolumbre, havia anunciado a votação para terça-feira (1º), segundo a Tribuna do Sertão.",
         "O parecer de Eliziane Gama propõe trocar a quarentena por outra exigência: os indicados precisam estar desligados das funções partidárias ou de campanha quando tomarem posse. O substitutivo mantém as exigências de qualificação técnica e experiência profissional, além da aprovação dos nomes pelo Senado, segundo a Gazeta do Povo. A relatora também retirou do texto as mudanças para as estatais e manteve a Lei das Estatais como está, inclusive os 36 meses.",
         "O projeto veio da Câmara, que aprovou em 2022 uma redução do prazo para 30 dias tanto para estatais quanto para agências, segundo o Brasil em Folhas. Se o Senado alterar o texto, ele volta à Câmara.",
         "Um manifesto divulgado na quinta-feira (26) por 102 entidades pede ao Senado que rejeite o projeto ou, ao menos, retire a urgência e envie o texto às comissões. Assinam o documento a Confederação Nacional da Indústria (CNI), a Câmara Brasileira da Indústria da Construção (CBIC), a Firjan e associações como a Abear, das empresas aéreas. As entidades alertam para o risco de interferência política nas agências.",
@@ -230,6 +232,22 @@
         {
           "nome": "Brasil em Folhas",
           "url": "https://brasilemfolhas.com.br/2026/11/entidades-pedem-que-senado-rejeite-flexibilizacao-em-agencias-reguladoras/"
+        },
+        {
+          "nome": "Metro 1",
+          "url": "https://www.metro1.com.br/noticias/politica/192177,morte-de-eunicio-oliveira-suspende-sessoes-do-senado-e-adia-votacoes"
+        },
+        {
+          "nome": "Brasil em Folhas (cancelamento)",
+          "url": "https://brasilemfolhas.com.br/2026/11/senado-cancela-votacoes-apos-morte-de-eunicio-oliveira/"
+        },
+        {
+          "nome": "Gazeta do Povo (cancelamento)",
+          "url": "https://www.gazetadopovo.com.br/republica/congresso-cancela-votacoes-importantes-morte-eunicio-oliveira/"
+        },
+        {
+          "nome": "Repórter Diário",
+          "url": "https://www.reporterdiario.com.br/noticia/3936964/luto-por-eunicio-oliveira-faz-senado-cancelar-atividades/"
         }
       ],
       "imagem": {
