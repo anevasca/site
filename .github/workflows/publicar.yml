@@ -12,7 +12,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "30 7 * * *" # 4h30 horário de Brasília (UTC-3) — publicação programada da edição do dia
+    - cron: "0 5 * * *" # dispara às 2h UTC (2h de Brasília); com o atraso típico do GitHub Actions chega entre 5h e 6h de Brasília
   workflow_dispatch:
 
 permissions:
