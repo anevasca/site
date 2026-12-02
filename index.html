@@ -229,6 +229,17 @@
   .artigo-pag .selo.azul span{background:var(--azul)}
   .bloco-coluna .epigrafe{font-style:italic;color:var(--cinza);margin:-8px 0 12px}
   .em-breve{font-style:italic;color:var(--cinza)}
+  .destaque-coluna{display:grid;grid-template-columns:230px 1fr;gap:30px;align-items:center;background:var(--azul);color:#fff;padding:28px 32px;margin:0 0 6px}
+  .destaque-coluna .retrato{display:block;aspect-ratio:4/5;overflow:hidden;border-radius:3px;border:3px solid rgba(255,255,255,.85)}
+  .destaque-coluna .retrato img{width:100%;height:100%;object-fit:cover;object-position:50% 15%;display:block}
+  .destaque-coluna .kicker{color:#e6c995;margin:0 0 10px;font-size:12px}
+  .destaque-coluna h2{font-family:var(--titulo);font-weight:900;font-size:40px;line-height:1.08;margin:0 0 12px}
+  .destaque-coluna h2 a{color:#fff;text-decoration:none}
+  .destaque-coluna .fina{font-size:18px;line-height:1.4;color:#dfe3ec;margin:0 0 14px}
+  .destaque-coluna .por{font-family:var(--sans);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#b9c0d0;margin:0 0 16px}
+  .destaque-coluna .ler{display:inline-block;font-family:var(--sans);font-weight:800;font-size:14px;letter-spacing:.04em;background:#fff;color:var(--azul);padding:12px 22px;text-decoration:none;border-radius:2px}
+  .destaque-coluna .ler:hover{background:#e6c995}
+  @media (max-width:700px){ .destaque-coluna{grid-template-columns:1fr;gap:18px;padding:22px 18px} .destaque-coluna .retrato{aspect-ratio:1/1;max-width:260px} .destaque-coluna h2{font-size:30px} }
   .chamada-coluna{margin-top:18px;padding-top:14px;border-top:3px double var(--tinta)}
   .chamada-coluna h3{font-family:var(--titulo);font-size:21px;line-height:1.2;margin:0 0 4px}
   .chamada-coluna .por{font-family:var(--sans);font-size:12px;color:var(--cinza);margin:0}
@@ -549,8 +560,9 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
          ps(m.texto.slice(0,ed.data === "2026-11-26" ? 5 : 3)) + '</div>' + grafico(m.grafico) + (m.texto.length>3?'<p class="leia"><a href="#'+pre+'manchete">Leia a matéria completa →</a></p>':'') + fontes(m.fontes) + share(pre+"manchete", m.titulo) + '</article></div>';
     var resumoEd = e.texto[0];
     h += '<div class="col"><aside class="editorial"><div class="selo"><span>Editorial</span><em>Opinião do jornal</em></div><h2><a href="#'+pre+'editorial">'+esc(e.titulo)+'</a></h2><p>'+esc(resumoEd)+'</p>'+
-         '<a class="leia" href="#'+pre+'editorial">Ler o editorial completo →</a></aside><div id="chamada-coluna"></div></div>';
+         '<a class="leia" href="#'+pre+'editorial">Ler o editorial completo →</a></aside></div>';
     h += '</section>';
+    h += '<div id="destaque-coluna"></div>';
     h += '<div id="podcast-capa"></div>';
     h += '<div id="ultimas-capa"></div>';
     if(ed.politica && ed.politica.length){
@@ -584,9 +596,13 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
       if(u && urg && ed.data === hoje) urg.innerHTML = '<a class="urgente" href="#'+u.id+'"><b>Urgente</b><span>'+esc(u.hora)+' · '+esc(u.titulo)+'</span></a>';
     });
     getColunas().then(function(l){
-      if(!l.length) return;
-      var c = l[0], el = document.getElementById("chamada-coluna"); if(!el) return;
-      el.innerHTML = '<div class="chamada-coluna"><p class="kicker azul">'+NOME_COLUNA+'</p><h3><a href="#coluna-'+esc(c.id)+'">'+esc(c.titulo)+'</a></h3><div class="autor"><img src="img/autor/doido-neves.jpg" alt="Doido Neves" loading="lazy"><p class="por">Por '+AUTOR+' · '+dataBR(c.data)+'</p></div></div>';
+      var c = l.filter(function(x){ return x.data === ed.data; })[0] || (ed.data === hoje ? l[0] : null);
+      var el = document.getElementById("destaque-coluna"); if(!c || !el) return;
+      var u = '#coluna-'+esc(c.id);
+      el.innerHTML = '<aside class="destaque-coluna"><a class="retrato" href="'+u+'"><img src="img/autor/doido-neves.jpg" alt="Doido Neves, autor da coluna" loading="lazy"></a>'+
+        '<div><p class="kicker">'+NOME_COLUNA+' · A coluna de '+AUTOR+'</p><h2><a href="'+u+'">'+esc(c.titulo)+'</a></h2>'+
+        (c.linhaFina?'<p class="fina">'+esc(c.linhaFina)+'</p>':'')+'<p class="por">Por '+AUTOR+' · '+dataBR(c.data)+'</p>'+
+        '<a class="ler" href="'+u+'">Ler a coluna →</a></div></aside>';
     });
   }
 
