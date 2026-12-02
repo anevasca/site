@@ -1,0 +1,289 @@
+{
+  "data": "2026-12-02",
+  "dataExtenso": "Quarta-feira, 2 de dezembro de 2026",
+  "numero": 15,
+  "atualizadoEm": "01/12/2026, 23h59 (Brasília)",
+  "indicadores": [
+    {
+      "rotulo": "Dólar",
+      "valor": "R$ 5,59",
+      "nota": "Fechamento de terça, 01/12; Rádio Pampa e Agora Litoral"
+    },
+    {
+      "rotulo": "Ibovespa",
+      "valor": "174.631 pts",
+      "nota": "Fechamento de terça, 01/12; queda de 2,08%; Metro News"
+    },
+    {
+      "rotulo": "IPCA 2026 (Focus)",
+      "valor": "5,17%",
+      "nota": "Boletim Focus de 30/11; Agência Brasil e Istoé Dinheiro"
+    }
+  ],
+  "manchete": {
+    "secao": "Política",
+    "titulo": "Lula adia a indicação de Salomão ao STF depois de racha entre ministros; Alcolumbre restringe a escolha a dois nomes",
+    "linhaFina": "O presidente estava perto de fechar o nome do presidente do STJ, mas recuou depois da reação de ministros do Supremo e de aliados. Segundo a Folha, o presidente do Senado só vê votos para Salomão e para o desembargador Ney Bello.",
+    "resumo": "O presidente Lula adiou a indicação do presidente do STJ, Luís Felipe Salomão, para a vaga de Barroso no Supremo. Ministros da Corte divergem sobre o nome. Segundo a Folha, o presidente do Senado, Davi Alcolumbre, sinalizou que só Salomão e o desembargador Ney Bello teriam votos para ser aprovados.",
+    "texto": [
+      "O presidente Luiz Inácio Lula da Silva (PT) adiou a escolha do presidente do Superior Tribunal de Justiça (STJ), Luís Felipe Salomão, para a vaga aberta no Supremo Tribunal Federal (STF) com a aposentadoria de Luís Roberto Barroso, segundo a Folha de S.Paulo, reproduzida pelo Correio Braziliense, pelo Estado de Minas e pelo Jornal de Brasília. Lula estava prestes a fechar o nome, e a decisão foi suspensa na noite de segunda-feira (30), depois que ministros da Corte e aliados do governo reagiram à possibilidade.",
+      "Salomão tem o apoio do ministro Alexandre de Moraes e do presidente do Senado, Davi Alcolumbre (União Brasil-AP). De acordo com a Folha, nenhum ministro do STF vetou o nome dele, o que ampliou o favoritismo. O preferido de Flávio Dino e de Gilmar Mendes é o desembargador federal Ney Bello, do Tribunal Regional Federal da 1ª Região (TRF-1). Um esforço para encontrar um nome de consenso entre a cúpula do Senado e ministros do Supremo não teve sucesso, segundo o mesmo jornal.",
+      "Na coluna de Mônica Bergamo, também na Folha, segundo o InfoMoney, Alcolumbre sinalizou a Lula que apenas Salomão e Bello teriam condições de obter a aprovação dos senadores. A indicação exige pelo menos 41 votos, a maioria absoluta do Senado. Segundo a avaliação citada pela Folha, Bello poderia enfrentar resistência por ser próximo de Dino, autor de decisões duras sobre emendas parlamentares, e por ter relação ruim com Kassio Nunes Marques, influente entre senadores de oposição. Alcolumbre também excluiu o nome de Rodrigo Mudrovitsch, presidente da Corte Interamericana de Direitos Humanos e próximo de Gilmar.",
+      "A Folha informa que pesou, para o adiamento, o argumento de que indicar Salomão colidiria com a proposta de reforma do Judiciário. Aliados também alertaram que nomear alguém sem o aval prévio do Senado poderia levar a nova derrota, como a de Jorge Messias, rejeitado pelos senadores em abril, o que não acontecia desde o século 19. À medida que Salomão crescia, outros aliados se mobilizaram pela nomeação de uma mulher, com apoio da primeira-dama, Janja. Pelo relato de aliados, Lula também avalia priorizar a composição com o Congresso e indicar um homem. Segundo o InfoMoney, o presidente disse a interlocutores na segunda-feira que prefere Salomão, mas a preferência ainda não é uma decisão.",
+      "O Globo, em texto republicado pelo Terra Brasil Notícias, informa que auxiliares próximos de Lula passaram a chamar de “consórcio” a atuação coordenada de Alcolumbre, Moraes e Cristiano Zanin para convencê-lo a indicar Salomão. O jornal afirma que Gilmar Mendes não foi consultado antes das conversas, o que teria causado indignação no decano. Ainda segundo O Globo, Moraes já havia defendido Salomão em 2023, nas vagas de Ricardo Lewandowski e de Rosa Weber, e Lula escolheu Zanin e Dino.",
+      "A vaga está aberta desde a aposentadoria antecipada de Barroso, anunciada em 9 de outubro de 2025. O InfoMoney diz que não há data definida para a indicação, que pode ficar para 2027, e lembra que o Congresso é renovado em fevereiro, com uma composição que o texto descreve como mais favorável à oposição. O Supremo tem 11 ministros, e o nome indicado precisa passar pela sabatina e pelo plenário do Senado.",
+      "Nos textos consultados não há declaração pública de Lula nem do Planalto sobre o adiamento. A reportagem da Folha também não informa a posição de Zanin ou de Luiz Fux sobre os nomes em disputa."
+    ],
+    "fontes": [
+      {
+        "nome": "Jornal de Brasília (Folhapress)",
+        "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/disputa-por-vaga-no-stf-provoca-racha-entre-ministros-da-corte-e-pressiona-lula/"
+      },
+      {
+        "nome": "Correio Braziliense",
+        "url": "https://www.correiobraziliense.com.br/politica/2026/12/7547288-vaga-no-stf-nomes-sugeridos-a-lula-dividem-ministros-da-corte.html"
+      },
+      {
+        "nome": "InfoMoney",
+        "url": "https://www.infomoney.com.br/politica/alcolumbre-restringe-opcoes-de-lula-para-vaga-no-stf-a-dois-nomes-diz-jornal/"
+      },
+      {
+        "nome": "Terra Brasil Notícias (O Globo)",
+        "url": "https://terrabrasilnoticias.com/2026/12/disputa-pela-vaga-de-barroso-expoe-articulacao-secreta-entre-ministros-do-stf-e-senado/"
+      },
+      {
+        "nome": "Congresso em Foco",
+        "url": "https://www.congressoemfoco.com.br/noticia/112820/aposentadoria-de-barroso-abre-nova-vaga-para-indicacao-de-lula"
+      }
+    ],
+    "imagem": {
+      "arquivo": "img/ed-2026-12-02/manchete.jpg",
+      "legenda": "Ilustração gerada por IA: poltrona vazia em plenário de tribunal.",
+      "credito": "Imagem gerada por IA (ChatGPT)"
+    }
+  },
+  "destaques": [
+    {
+      "secao": "Economia",
+      "titulo": "Ibovespa cai 2,08%, para 174.631 pontos, e dólar sobe 0,33%, a R$ 5,59, no primeiro pregão de dezembro",
+      "linhaFina": "A Bolsa devolveu parte da alta de segunda-feira depois do primeiro discurso de Luiz Carlos Trabuco, indicado para a Fazenda, e de dados de emprego fortes nos Estados Unidos. O dólar acompanhou a moeda americana no exterior.",
+      "resumo": "O Ibovespa caiu 2,08% nesta terça-feira e fechou aos 174.631 pontos. O dólar subiu 0,33% e terminou a R$ 5,59. Segundo os veículos consultados, pesaram o discurso de Trabuco e dados de emprego dos Estados Unidos.",
+      "texto": [
+        "O Ibovespa, principal índice da B3, fechou a terça-feira (1º) em queda de 2,08%, aos 174.631 pontos, perto da mínima do dia, segundo o Agora Litoral, o Metro News e a Rádio Pampa. O volume financeiro foi de R$ 31,69 bilhões, de acordo com o Metro News. Na segunda-feira, a Bolsa havia subido em meio à queda dos juros futuros.",
+        "O dólar comercial avançou 0,33% e encerrou o dia cotado a R$ 5,5865, segundo a Rádio Pampa e O Repórter. Na máxima, chegou a R$ 5,591, e a mínima foi de R$ 5,539. A Rádio Pampa atribui a alta ao avanço do índice global do dólar, que mede a moeda americana contra uma cesta de divisas.",
+        "O Agora Litoral diz que o mercado reagiu aos pronunciamentos de Luiz Carlos Trabuco, indicado para o Ministério da Fazenda, durante evento da Febraban. A TV Sim Brasil informa que o discurso foi visto como protocolar pelo mercado. O que pesou mais, segundo essa emissora, foram os dados de emprego dos Estados Unidos: o relatório Jolts mostrou 7,739 milhões de vagas abertas em outubro, acima do esperado, e reforçou a aposta em juros mais altos do Fed, o banco central americano.",
+        "A Rádio Pampa afirma que a queda do Ibovespa foi puxada por ações de bancos e de empresas ligadas ao mercado doméstico, e que o movimento também refletiu a realização de lucros depois do bom desempenho de novembro. Nos textos consultados não há comentário do Ministério da Fazenda sobre o dia no mercado.",
+        "Na segunda-feira (30), segundo a edição de ontem desta Nevasca, o dólar havia fechado a R$ 5,57, depois de cinco quedas seguidas. Com a alta desta terça, a moeda ficou a pouco mais de um centavo de R$ 5,60, a projeção do Boletim Focus para o fim de 2026."
+      ],
+      "fontes": [
+        {
+          "nome": "Agora Litoral",
+          "url": "https://agoralitoral.com.br/2026/12/01/dolar-sobe-033-e-fecha-a-r-5587-ibovespa-cai-208/"
+        },
+        {
+          "nome": "Rádio Pampa",
+          "url": "https://www.radiopampa.com.br/dolar-sobe-e-fecha-a-r-558-bolsa-cai-mais-de-2/"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/01/dolar-sobe-5-59-ibovespa-cai-2-dados-eua"
+        },
+        {
+          "nome": "Metro News",
+          "url": "https://metronews.com.br/dolar-sobe-e-encerra-dia-acima-de-r-558-enquanto-ibovespa-recua/"
+        },
+        {
+          "nome": "O Repórter",
+          "url": "https://oreporter.com/economia/dolar-sobe-ibovespa-cai-2-08-por-cento-1-dezembro-2026"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-02/destaque-1.jpg",
+        "legenda": "Ilustração gerada por IA sobre a alta do dólar e a queda da bolsa.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "politica": [
+    {
+      "secao": "Planalto",
+      "titulo": "PGR pede que a PF amplie os relatórios sobre quatro ministros do STF citados no celular de Vorcaro",
+      "linhaFina": "Para a Procuradoria, as restrições impostas ao trabalho da Polícia Federal impediram uma análise mais ampla. Na segunda-feira, Fachin disse que o plenário decide ainda este ano quem relata o caso Master.",
+      "resumo": "A Procuradoria-Geral da República pediu ao presidente do STF, Edson Fachin, que a Polícia Federal amplie os relatórios sobre quatro ministros citados no celular de Daniel Vorcaro. São Toffoli, Nunes Marques, Moraes e Mendonça. Fachin disse que o plenário decide ainda este ano quem relata o caso.",
+      "texto": [
+        "A Procuradoria-Geral da República (PGR) pediu nesta terça-feira (1º) ao presidente do Supremo Tribunal Federal (STF), Edson Fachin, que determine à Polícia Federal (PF) a complementação dos relatórios sobre as menções a quatro ministros da Corte no celular de Daniel Vorcaro, ex-dono do Banco Master, segundo a Revista Oeste, a Gazeta do Povo e O Antagonista.",
+        "A manifestação abrange quatro petições que correm sob sigilo no STF e dizem respeito a Dias Toffoli, Kassio Nunes Marques, Alexandre de Moraes e André Mendonça, de acordo com a Oeste e a Rede 98. Na avaliação da PGR, as restrições impostas à PF durante a elaboração dos relatórios impediram uma análise mais abrangente do material apreendido, segundo a Oeste. O ND Mais registra que áudios, imagens e documentos ficaram fora dos relatórios.",
+        "O Antagonista diz que a PGR descreve o trabalho da PF como “preliminar e descritivo” e pede o cruzamento de informações. A Gazeta do Povo acrescenta que a própria PF afirmou que os relatórios apenas exemplificaram algumas das pesquisas feitas. No relatório sobre Mendonça, o único disponível para consulta pública, a PF diz não ter identificado registros de comunicação direta entre o ex-banqueiro e o relator do caso. De acordo com o portal 40graus, desde outubro a PF estava autorizada apenas a identificar as menções e a contextualizar as conversas, sob diretrizes fixadas por Fachin, segundo o Termômetro da Política.",
+        "Na segunda-feira (30), em Fortaleza, Fachin afirmou que o plenário do Supremo deve decidir ainda em 2026 se o caso volta ao relator original, Mendonça, ou se terá outro encaminhamento, segundo a Gazeta do Povo e a Folhapress. Os processos foram para a Presidência da Corte em 12 de setembro, depois que Moraes apontou supostos indícios de improbidade administrativa, abuso de autoridade e crime de responsabilidade na condução de Mendonça, de acordo com a Gazeta. Em 29 de outubro, Fachin devolveu a Mendonça as investigações sobre descontos ilegais do INSS e manteve o caso Master na Presidência por até 90 dias.",
+        "A defesa de Vorcaro contestou a presença de Fachin no caso em 12 e 16 de novembro e pediu que o decano, Gilmar Mendes, assumisse a relatoria, segundo a TV Sim Brasil. O julgamento sobre a abertura de investigação contra Moraes está suspenso por um pedido de vista de Flávio Dino, e o STF entra em recesso em 20 de dezembro, conforme a Gazeta do Povo.",
+        "Os relatórios tratam de menções aos ministros nas conversas de Vorcaro. Nos textos consultados não há resposta dos ministros citados nem de Fachin ao pedido da PGR."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/no-ponto/master-pgr-pede-ampliacao-de-relatorios-da-pf-que-citam-4-ministros-do-stf/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/pgr-quer-que-pf-aprofunde-relatorios-sobre-ministros-citados-no-caso-master/"
+        },
+        {
+          "nome": "O Antagonista",
+          "url": "https://oantagonista.com.br/brasil/caso-master-pgr-pede-complementacao-de-relatorios-da-pf-sobre-ministros-do-stf/"
+        },
+        {
+          "nome": "ND Mais",
+          "url": "https://ndmais.com.br/justica/pgr-aponta-lacunas-relatorios-ministros-stf-caso-master/"
+        },
+        {
+          "nome": "40graus",
+          "url": "https://40graus.com.br/caso-master-pgr-ampliacao-relatorios-ministros-stf/"
+        },
+        {
+          "nome": "Termômetro da Política",
+          "url": "https://www.termometrodapolitica.com.br/politica/noticia/2026/12/01/pgr-solicita-a-policia-federal-ampliacao-de-relatorios-sobre-vinculos-entre-ministros-do-stf-e-o-caso-master/"
+        },
+        {
+          "nome": "Gazeta do Povo (Fachin)",
+          "url": "https://www.gazetadopovo.com.br/republica/fachin-diz-que-plenario-do-stf-definira-relatoria-do-caso-master-ainda-neste-ano/"
+        },
+        {
+          "nome": "Jornal de Brasília (Folhapress)",
+          "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/fachin-diz-que-plenario-do-stf-definira-futuro-da-relatoria-do-master-e-preve-decisao-ainda-este-ano/"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/30/fachin-plenario-stf-decide-relatoria-caso-master"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-02/politica-1.jpg",
+        "legenda": "Ilustração gerada por IA: relatórios lacrados sobre uma mesa.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    },
+    {
+      "secao": "Planalto",
+      "titulo": "Primeira Turma do STF forma maioria de 4 a 0 para manter passaporte cancelado e proibição de viagem de Flávio Bolsonaro",
+      "linhaFina": "O relator, Alexandre de Moraes, disse que a saída do senador do país descumpriu uma ordem judicial, e a PGR também viu reforço na necessidade das medidas. Flávio é investigado por suspeita de lavagem de dinheiro e organização criminosa.",
+      "resumo": "A Primeira Turma do STF formou maioria de quatro votos a zero para manter as medidas contra o senador Flávio Bolsonaro. Seguem valendo o passaporte cancelado e a proibição de deixar o país. O relator, Alexandre de Moraes, diz que a saída dele do Brasil descumpriu uma ordem judicial.",
+      "texto": [
+        "A Primeira Turma do Supremo Tribunal Federal (STF) formou maioria de quatro votos a zero para rejeitar o recurso do senador Flávio Bolsonaro (PL-RJ) e manter as medidas cautelares impostas a ele, segundo o Diário do Nordeste e a CNN Brasil. O julgamento ocorre no plenário virtual da Turma.",
+        "Continuam em vigor o cancelamento do passaporte brasileiro, que, segundo a CNN, inclui os diplomáticos, a proibição de deixar o país e a proibição de manter contato com o advogado Willer Tomaz, de acordo com o Diário do Nordeste. O voto do relator, Alexandre de Moraes, foi seguido por Cristiano Zanin, Cármen Lúcia e Flávio Dino.",
+        "Moraes apontou que a saída do parlamentar do país descumpriu uma ordem judicial, o que reforçaria a necessidade das medidas, segundo o Diário do Nordeste. A Procuradoria-Geral da República (PGR) também considerou que o descumprimento de determinações judiciais reforça a necessidade das cautelares. Para o analista Teo Cury, ouvido pela CNN, a decisão colegiada representa um respaldo à decisão que Moraes tomou logo depois do segundo turno.",
+        "As medidas foram determinadas em outubro, depois de um pedido da Polícia Federal (PF). Flávio é investigado por suspeita de lavagem de dinheiro e organização criminosa. Segundo a PF, ele teria acesso a uma conta da Alcazar Holding, empresa ligada a Willer Tomaz, que também é investigado por exploração do mercado de apostas, conforme o Diário do Nordeste. O texto informa ainda que o senador foi candidato à Presidência neste ano.",
+        "A defesa recorreu, e o recurso foi rejeitado. Os veículos consultados não detalham os argumentos apresentados nem trazem uma manifestação de Flávio Bolsonaro sobre o resultado."
+      ],
+      "fontes": [
+        {
+          "nome": "Diário do Nordeste",
+          "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/stf-forma-maioria-para-manutencao-de-medidas-cautelares-contra-flavio-bolsonaro-1.3809277"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/analise-stf-respalda-decisao-de-moraes-de-cancelar-passaportes-de-flavio/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-02/politica-2.jpg",
+        "legenda": "Ilustração gerada por IA sobre a proibição de viajar.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "mundo": [
+    {
+      "secao": "Espanha",
+      "titulo": "Warren Buffett, o “Oráculo de Omaha”, morre aos 96 anos, anuncia a Berkshire Hathaway",
+      "linhaFina": "A empresa não informou a causa da morte. O investidor deixou o comando executivo, com Greg Abel assumindo em janeiro, e a presidência do conselho em setembro. A fortuna era estimada em US$ 160 bilhões.",
+      "resumo": "O investidor americano Warren Buffett morreu nesta terça-feira, aos 96 anos, segundo a Berkshire Hathaway. A empresa não informou a causa. Ele comandou a Berkshire por mais de seis décadas e transformou uma fábrica têxtil em um conglomerado de cerca de 1 trilhão de dólares.",
+      "texto": [
+        "O investidor americano Warren Buffett morreu nesta terça-feira (1º), aos 96 anos, segundo comunicado da Berkshire Hathaway, divulgado pela Business Wire e reproduzido por CNBC, Fortune e Exame. A empresa informou que ele, presidente emérito do conselho, morreu em paz. Os veículos consultados dizem que a Berkshire não revelou a causa nem o local da morte.",
+        "Howard Buffett, filho de Warren e presidente do conselho, assinou o comunicado em nome da família, que perdeu um pai, avô e bisavô. O atual presidente-executivo, Greg Abel, anexou uma homenagem. Segundo a CNBC, Abel disse que a história registrará Warren como o maior investidor de todos os tempos.",
+        "Buffett começou a comprar ações da então fabricante têxtil Berkshire Hathaway em 1962 e assumiu o controle em 1965, de acordo com a Exame. A empresa virou um conglomerado com negócios em seguros, ferrovias e energia, avaliado em cerca de 1 trilhão de dólares. A CNBC e a Exame registram que ele obteve retorno anual composto de quase 20% em seis décadas, aproximadamente o dobro do S&P 500.",
+        "A sucessão foi feita em etapas. Abel assumiu como presidente-executivo em janeiro de 2026, e Buffett deixou a presidência do conselho em 18 de setembro, quando virou presidente emérito e passou o posto a Howard, segundo a Al Jazeera e a Forbes Brasil.",
+        "A fortuna de Buffett era estimada em cerca de 160 bilhões de dólares, segundo CNBC e Exame. Em 2010, ele criou com Bill e Melinda Gates o Giving Pledge, que incentiva grandes fortunas a doar a maior parte do patrimônio, e declarou que doaria mais de 99% do que tinha. A Exame informa que, em novembro, ele anunciou a transferência de ações da Berkshire a quatro fundações ligadas à família.",
+        "A Berkshire e a família vão homenagear Buffett na próxima assembleia anual da empresa, segundo o comunicado. Os textos consultados não trazem a reação das ações da Berkshire à notícia, divulgada na noite de terça."
+      ],
+      "fontes": [
+        {
+          "nome": "Business Wire (comunicado da Berkshire Hathaway)",
+          "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
+        },
+        {
+          "nome": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/invest/mercados/oraculo-de-omaha-warren-buffett-morre-aos-96-anos/"
+        },
+        {
+          "nome": "Fortune",
+          "url": "https://fortune.com/2026/12/01/warren-buffett-dead-obituary/"
+        },
+        {
+          "nome": "Mixvale",
+          "url": "https://www.mixvale.com.br/2026/12/01/warren-buffett-morre-aos-96-anos-confirma-berkshire-hathaway/"
+        },
+        {
+          "nome": "Al Jazeera (saída da presidência do conselho)",
+          "url": "https://www.aljazeera.com/economy/2026/9/18/warren-buffett-steps-down-as-berkshire-hathaway-chairman"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-02/mundo-1.jpg",
+        "legenda": "Ilustração gerada por IA, sem relação com um local real.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "cultura": [],
+  "paraEntender": {
+    "titulo": "Como se escolhe um ministro do Supremo",
+    "itens": [
+      "Quem indica. O presidente da República escolhe o nome. Quem aprova é o Senado, que precisa de pelo menos 41 votos, a maioria absoluta da Casa, segundo o InfoMoney.",
+      "Sabatina e votação. Antes do plenário, o indicado passa pela sabatina no Senado, como ocorreu com Jorge Messias.",
+      "Mandato. O Supremo tem 11 ministros com cargo vitalício. A aposentadoria é compulsória aos 75 anos, de acordo com o InfoMoney.",
+      "A vaga de hoje. Luís Roberto Barroso anunciou a aposentadoria antecipada em 9 de outubro de 2025, segundo o JOTA e o Congresso em Foco.",
+      "O que já aconteceu. Lula indicou o advogado-geral da União, Jorge Messias, e o Senado o rejeitou em abril de 2026. Segundo a Folha, não havia rejeição assim desde o século 19.",
+      "Quem está no páreo. Segundo a Folha, o presidente do Senado, Davi Alcolumbre, sinalizou que só Luís Felipe Salomão, presidente do STJ, e Ney Bello, desembargador do TRF-1, teriam votos.",
+      "O que falta. Não há data para a indicação, que pode ficar para 2027, segundo o InfoMoney. Nos textos consultados não há declaração pública de Lula ou do Planalto."
+    ]
+  },
+  "breves": [
+    {
+      "texto": "Moro. A ministra Cármen Lúcia, do STF, intimou o senador Sergio Moro (PL) a depor em 15 de dezembro, por videoconferência, na ação penal em que ele responde por suposta calúnia contra Gilmar Mendes. O interrogatório está marcado para as 12h, depois de seis testemunhas da defesa, segundo o Metrópoles.",
+      "fonte": {
+        "nome": "Metrópoles",
+        "url": "https://www.metropoles.com/colunas/grande-angular/carmen-lucia-intima-moro-para-depor-em-acao-por-calunia-contra-gilmar"
+      }
+    },
+    {
+      "texto": "Segurança. A PEC da Segurança Pública, aprovada pelo Senado em 3 de novembro por 75 votos a 0, ainda aguarda a promulgação pelo Congresso Nacional, segundo a Agência Gov e o Brasil de Fato.",
+      "fonte": {
+        "nome": "Agência Gov",
+        "url": "https://agenciagov.ebc.com.br/noticias/202611/pec-da-seguranca-publica-e-aprovada-por-unanimidade-no-senado-federal"
+      }
+    },
+    {
+      "texto": "Trabalho. Em 16 de dezembro, a jornada máxima cai de 44 para 42 horas semanais, com dois dias de descanso remunerado. As 40 horas passam a valer em 16 de dezembro de 2027, segundo a Gazeta SP e a Solides.",
+      "fonte": {
+        "nome": "Gazeta SP",
+        "url": "https://www.gazetasp.com.br/cotidiano/empresas-que-nao-fizerem-acordo-ate-dezembro-terao-de-adotar-jornada-de-40-horas-semanais/"
+      }
+    }
+  ],
+  "editorial": {
+    "secao": "Editorial",
+    "linhaFina": "Opinião",
+    "resumo": "A PF só olhou o que o Supremo deixou, e agora a PGR diz que não basta. Citação em celular não é acusação, mas relatório incompleto não livra ninguém, nem protege quem foi citado. A análise inteira interessa a todos.",
+    "titulo": "Citado não é culpado, mas relatório pela metade não ajuda ninguém",
+    "texto": [
+      "A PGR pediu que a Polícia Federal refaça com mais profundidade os relatórios sobre quatro ministros do Supremo citados no celular de Daniel Vorcaro. O motivo, segundo a Procuradoria, é que a PF trabalhou sob restrições. A Nevasca não acusa ninguém. Ser citado numa conversa não é crime, e o relatório sobre André Mendonça, o único público, diz que não houve comunicação direta com o banqueiro.",
+      "É justamente por isso que a análise completa interessa a todos. Se não há nada, a PF mostra o contexto inteiro e o ministro sai limpo, com prova na mão. Se há algo, o país precisa saber. Um relatório pela metade deixa o citado sob suspeita sem direito de se defender e deixa o cidadão sem resposta. Provérbios 18.17 diz que quem fala primeiro parece ter razão até que o outro chega e examina. Examinar é o trabalho que falta.",
+      "Há ainda uma questão de princípio. A Polícia Federal elaborou os relatórios sobre integrantes do tribunal dentro das diretrizes fixadas pelo próprio presidente do tribunal. Pode ter sido a decisão mais prudente, e Fachin tem direito de explicá-la. Mas o brasileiro comum, que tem o celular vasculhado sem pedir licença, enxerga a diferença de tratamento e não precisa de curso de Direito para isso.",
+      "O plenário deve decidir ainda este ano quem relata o caso. Que a decisão seja tomada à vista de todos, com os votos justificados e sem acerto de bastidor. O tribunal que julga todo mundo só pede respeito se aceitar ser examinado do mesmo jeito."
+    ]
+  }
+}

@@ -172,6 +172,8 @@ def pagina(template, pid, titulo, desc, img, artigo, rotulo, data):
               "publisher": {"@type": "Organization", "name": "A Nevasca", "url": BASE}}
     if autoria:
         schema["author"] = {"@type": "Person", "name": autoria}
+        if pid.startswith("coluna-"):
+            schema["author"]["image"] = f"{BASE}/img/autor/doido-neves.jpg"
     jsonld = json.dumps(schema, ensure_ascii=False).replace("<", "\\u003c")
     meta = f"""<title>{e(titulo)} — A Nevasca</title>
 <meta name="description" content="{e(resumo(desc))}">
@@ -188,9 +190,15 @@ def pagina(template, pid, titulo, desc, img, artigo, rotulo, data):
     html_pagina = html_pagina.replace("<head>", '<head>\n<base href="/">', 1)
     html_pagina = html_pagina.replace("<body>", f'<body data-artigo="{e(pid)}">', 1)
     linha_fina = f'<p class="fina">{e(deck)}</p>' if deck else ""
+    texto_assinatura = f'<p class="assinatura">{e(autoria or "Da redação")} · {e(data)}</p>'
+    if pid.startswith("coluna-"):
+        assinatura = (f'<div class="autor"><img src="/img/autor/doido-neves-rosto.jpg" alt="Doido Neves" '
+                      f'width="56" height="56">{texto_assinatura}</div>')
+    else:
+        assinatura = texto_assinatura
     conteudo = (f'<article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p>'
                 f'<p class="kicker">{e(rotulo)}</p><h1>{e(titulo)}</h1>{linha_fina}'
-                f'<p class="assinatura">{e(autoria or "Da redação")} · {e(data)}</p>'
+                f'{assinatura}'
                 f'{figura(artigo.get("imagem"))}<div class="corpo">{corpo(artigo)}</div></article>')
     return substituir_conteudo(html_pagina, conteudo)
 
