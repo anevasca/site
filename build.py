@@ -192,7 +192,7 @@ def pagina(template, pid, titulo, desc, img, artigo, rotulo, data):
     linha_fina = f'<p class="fina">{e(deck)}</p>' if deck else ""
     texto_assinatura = f'<p class="assinatura">{e(autoria or "Da redação")} · {e(data)}</p>'
     if pid.startswith("coluna-"):
-        assinatura = (f'<div class="autor"><img src="/img/autor/doido-neves.jpg" alt="Doido Neves" '
+        assinatura = (f'<div class="autor"><img src="/img/autor/doido-neves-rosto.jpg" alt="Doido Neves" '
                       f'width="56" height="56">{texto_assinatura}</div>')
     else:
         assinatura = texto_assinatura
