@@ -70,6 +70,11 @@
   .manchete .texto p{margin:0 0 12px;break-inside:avoid-column}
   .manchete .texto p:first-child::first-letter{font-family:var(--titulo);float:left;font-size:58px;line-height:.85;padding:6px 8px 0 0;font-weight:900}
   .assinatura{font-family:var(--sans);font-size:12px;color:var(--cinza);margin:0 0 14px;text-transform:uppercase;letter-spacing:.06em}
+  .autor{display:flex;align-items:center;gap:12px;margin:0 0 14px}
+  .autor img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid var(--linha);flex:none}
+  .autor .assinatura,.autor .por{margin:0}
+  .chamada-coluna .autor{margin:6px 0 0}
+  .chamada-coluna .autor img{width:44px;height:44px}
 
   .fontes{font-family:var(--sans);font-size:12px;color:var(--cinza);margin-top:8px}
   .fontes a{color:var(--azul);text-decoration:underline;text-underline-offset:2px}
@@ -581,7 +586,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     getColunas().then(function(l){
       if(!l.length) return;
       var c = l[0], el = document.getElementById("chamada-coluna"); if(!el) return;
-      el.innerHTML = '<div class="chamada-coluna"><p class="kicker azul">'+NOME_COLUNA+'</p><h3><a href="#coluna-'+esc(c.id)+'">'+esc(c.titulo)+'</a></h3><p class="por">Por '+AUTOR+' · '+dataBR(c.data)+'</p></div>';
+      el.innerHTML = '<div class="chamada-coluna"><p class="kicker azul">'+NOME_COLUNA+'</p><h3><a href="#coluna-'+esc(c.id)+'">'+esc(c.titulo)+'</a></h3><div class="autor"><img src="img/autor/doido-neves.jpg" alt="Doido Neves" loading="lazy"><p class="por">Por '+AUTOR+' · '+dataBR(c.data)+'</p></div></div>';
     });
   }
 
@@ -809,7 +814,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     var id = "coluna-" + c.id;
     var h = '<article class="artigo-pag coluna-pag"><p class="migalha"><a href="#hoje">Capa</a> › <a href="#opiniao">Opinião</a> › '+NOME_COLUNA+'</p>'+
       '<div class="selo azul"><span>Coluna</span><em>'+NOME_COLUNA+'</em></div><h1>'+esc(c.titulo)+'</h1>'+(c.linhaFina?'<p class="fina">'+esc(c.linhaFina)+'</p>':'')+
-      '<p class="assinatura">Por <strong>'+AUTOR+'</strong> · '+dataBR(c.data)+'</p><div class="corpo">'+ps(c.texto)+'</div>'+
+      '<div class="autor"><img src="img/autor/doido-neves.jpg" alt="Doido Neves" width="56" height="56" loading="lazy"><p class="assinatura">Por <strong>'+AUTOR+'</strong> · '+dataBR(c.data)+'</p></div><div class="corpo">'+ps(c.texto)+'</div>'+
       '<p class="nota">Textos assinados expressam a opinião de quem assina. '+NOME_COLUNA+' · '+EPIGRAFE+'</p>'+share(id, c.titulo+" — "+AUTOR)+comente(id)+'</article>';
     h += '<section class="secao mais-edicao"><h3>Outras colunas</h3><div id="outras-col"></div></section>';
     document.getElementById("conteudo").innerHTML = h;
