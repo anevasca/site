@@ -51,7 +51,7 @@
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* indicadores */
-  .indicadores{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--linha)}
+  .indicadores{display:grid;grid-template-columns:repeat(var(--n,4),1fr);border-bottom:1px solid var(--linha)}
   .ind{padding:12px 16px;border-right:1px solid var(--linha);font-family:var(--sans)}
   .ind:last-child{border-right:0}
   .ind .r{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--cinza);font-weight:600}
@@ -103,6 +103,25 @@
   .grade4 article{padding:0 18px;border-right:1px solid var(--linha)}
   .grade4 article:first-child{padding-left:0}
   .grade4 article:last-child{border-right:0;padding-right:0}
+  .grade4.n1{grid-template-columns:1fr}
+  .grade4.n1 article{display:grid;grid-template-columns:minmax(240px,1fr) 1.7fr;column-gap:28px;align-items:start;padding:0}
+  .grade4.n1 article>a:first-child{grid-row:1 / span 3}
+  .grade4.n1 .thumb{margin:0}
+  .grade4.n1 h4{font-size:30px;line-height:1.12}
+  .grade4.n1 p:not(.kicker){font-size:17px}
+  .grade4.n2{grid-template-columns:1fr 1fr}
+  .grade4.n2 article{padding:0 26px}
+  .grade4.n2 h4{font-size:25px;line-height:1.15}
+  .grade4.n2 p:not(.kicker){font-size:16.5px}
+  .grade4.n3{grid-template-columns:repeat(3,1fr)}
+  .grade4.n2 .thumb,.grade4.n3 .thumb{aspect-ratio:16/10;object-fit:cover}
+  .grade4.n1 .thumb{aspect-ratio:4/3;object-fit:cover}
+  .grade4.n3 article{padding:0 20px}
+  .grade4.n3 h4{font-size:23px}
+  @media (max-width:640px){ .grade4.n1 article{display:block} .grade4.n1 h4{font-size:24px} }
+  @media (max-width:980px){ .grade4.n3{grid-template-columns:1fr 1fr} }
+  @media (max-width:640px){ .grade4.n2,.grade4.n3{grid-template-columns:1fr} }
+  @media (max-width:640px){ .indicadores>:last-child:nth-child(odd){grid-column:1 / -1} }
   .grade4 h4{font-family:var(--titulo);font-size:21px;line-height:1.2;margin:0 0 8px;font-weight:700}
   .grade4 p{margin:0;font-size:15.5px;color:#2b2b2b}
 
@@ -520,7 +539,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   }
   function indicadores(ed){
     if(!ed.indicadores || !ed.indicadores.length) return "";
-    return '<section class="indicadores" aria-label="Indicadores">' + ed.indicadores.map(function(i){
+    return '<section class="indicadores" style="--n:'+Math.min(ed.indicadores.length,4)+'" aria-label="Indicadores">' + ed.indicadores.map(function(i){
       return '<div class="ind"><div class="r">'+esc(i.rotulo)+'</div><div class="v">'+esc(i.valor)+'</div><div class="n">'+esc(i.nota)+'</div></div>';
     }).join("") + '</section>';
   }
@@ -550,15 +569,19 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     topo(ed); nav(ed, "capa");
     var A = artigos(ed), byId = {}; A.forEach(function(a){ byId[a.id] = a; });
     var pre = "ed-"+ed.data+"-", m = ed.manchete, e = ed.editorial;
+    var novo = ed.data >= "2026-12-02", nPar = ed.data === "2026-11-26" ? 5 : (novo ? 2 : 3);
     var h = aviso(ed) + '<div id="urgente"></div>' + indicadores(ed);
     if(ed.data === "2026-11-26") h += '<aside class="chamada-especial"><p class="kicker">Especial · Por Junior Neves</p><h2><a href="especial-acao-de-gracas.html">Dia de Ação de Graças: onde vive, o que come e por que agradece</a></h2><p>Das mesas dos Estados Unidos a uma igreja em Tupã, uma reportagem sobre as origens da celebração e suas raízes na fé cristã.</p></aside>';
     h += '<section class="capa">';
     h += '<div class="col">' + (ed.destaques||[]).map(function(x, i){
       var id = pre + "destaque-" + (i+1);
       return '<article class="destaque">'+(x.imagem&&x.imagem.arquivo?'<a href="#'+id+'"><img class="thumb" src="'+esc(x.imagem.arquivo)+'" alt="'+esc(x.imagem.legenda)+'" loading="lazy"></a>':'')+'<p class="kicker azul">'+esc(x.secao)+'</p><h2><a href="#'+id+'">'+esc(x.titulo)+'</a></h2><p>'+esc(x.resumo)+'</p>'+grafico(x.grafico, true)+fontes(x.fontes)+'</article>';
-    }).join("") + '<a class="mais-secao" href="'+linkSecao(ed,"economia")+'">Mais em Economia →</a></div>';
+    }).join("") + (novo && ed.mundo && ed.mundo.length ? (function(x){
+      var id = pre + "mundo-1";
+      return '<article class="destaque">'+(x.imagem&&x.imagem.arquivo?'<a href="#'+id+'"><img class="thumb" src="'+esc(x.imagem.arquivo)+'" alt="'+esc(x.imagem.legenda)+'" loading="lazy"></a>':'')+'<p class="kicker azul">Mundo</p><h2><a href="#'+id+'">'+esc(x.titulo)+'</a></h2><p>'+esc(x.resumo)+'</p></article>';
+    })(ed.mundo[0]) : '') + '<a class="mais-secao" href="'+linkSecao(ed,"economia")+'">Mais em Economia →</a></div>';
     h += '<div class="col centro"><article class="manchete"><p class="kicker">'+esc(m.secao)+'</p><h1><a href="#'+pre+'manchete">'+esc(m.titulo)+'</a></h1><p class="fina">'+esc(m.linhaFina)+'</p><p class="assinatura">Da redação · '+esc(ed.dataExtenso)+'</p>'+(m.imagem&&m.imagem.arquivo?'<figure class="foto"><a href="#'+pre+'manchete"><img src="'+esc(m.imagem.arquivo)+'" alt="'+esc(m.imagem.legenda||m.titulo)+'"></a><figcaption>'+esc(m.imagem.legenda||"")+creditoFoto(m.imagem)+'</figcaption></figure>':'')+'<div class="texto">'+
-         ps(m.texto.slice(0,ed.data === "2026-11-26" ? 5 : 3)) + '</div>' + grafico(m.grafico) + (m.texto.length>3?'<p class="leia"><a href="#'+pre+'manchete">Leia a matéria completa →</a></p>':'') + fontes(m.fontes) + share(pre+"manchete", m.titulo) + '</article></div>';
+         ps(m.texto.slice(0,nPar)) + '</div>' + grafico(m.grafico) + (m.texto.length>nPar?'<p class="leia"><a href="#'+pre+'manchete">Leia a matéria completa →</a></p>':'') + fontes(m.fontes) + share(pre+"manchete", m.titulo) + '</article></div>';
     var resumoEd = e.texto[0];
     h += '<div class="col"><aside class="editorial"><div class="selo"><span>Editorial</span><em>Opinião do jornal</em></div><h2><a href="#'+pre+'editorial">'+esc(e.titulo)+'</a></h2><p>'+esc(resumoEd)+'</p>'+
          '<a class="leia" href="#'+pre+'editorial">Ler o editorial completo →</a></aside><div id="destaque-coluna"></div></div>';
@@ -566,19 +589,20 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     h += '<div id="podcast-capa"></div>';
     h += '<div id="ultimas-capa"></div>';
     if(ed.politica && ed.politica.length){
-      h += '<section class="secao"><h3><a href="'+linkSecao(ed,"politica")+'">Brasília →</a> <small>Congresso, STF e partidos</small></h3><div class="grade4">' + ed.politica.map(function(a, i){
+      h += '<section class="secao"><h3><a href="'+linkSecao(ed,"politica")+'">Brasília →</a> <small>Congresso, STF e partidos</small></h3><div class="grade4 n'+Math.min(ed.politica.length,4)+'">' + ed.politica.map(function(a, i){
         var id = pre + "politica-" + (i+1);
         return '<article>'+chamadaFoto(a.imagem,id)+'<p class="kicker">'+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
       }).join("") + '</div></section>';
     }
-    if(ed.mundo && ed.mundo.length){
-      h += '<section class="secao"><h3><a href="'+linkSecao(ed,"mundo")+'">Mundo →</a> <small>O que mexe com o Ocidente</small></h3><div class="grade4">' + ed.mundo.map(function(a, i){
-        var id = pre + "mundo-" + (i+1);
+    var mundoOff = novo ? 1 : 0, mundoRest = (ed.mundo || []).slice(mundoOff);
+    if(mundoRest.length){
+      h += '<section class="secao"><h3><a href="'+linkSecao(ed,"mundo")+'">Mundo →</a> <small>O que mexe com o Ocidente</small></h3><div class="grade4 n'+Math.min(mundoRest.length,4)+'">' + mundoRest.map(function(a, i){
+        var id = pre + "mundo-" + (i+1+mundoOff);
         return '<article>'+chamadaFoto(a.imagem,id)+'<p class="kicker azul">'+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
       }).join("") + '</div></section>';
     }
     if(ed.cultura && ed.cultura.length){
-      h += '<section class="secao"><h3><a href="'+linkSecao(ed,"cultura")+'">Cultura &amp; Games →</a> <small>Games, filmes, séries, música e livros</small></h3><div class="grade4">' + ed.cultura.map(function(a, i){
+      h += '<section class="secao"><h3><a href="'+linkSecao(ed,"cultura")+'">Cultura &amp; Games →</a> <small>Games, filmes, séries, música e livros</small></h3><div class="grade4 n'+Math.min(ed.cultura.length,4)+'">' + ed.cultura.map(function(a, i){
         var id = pre + "cultura-" + (i+1);
         return '<article>'+(a.imagem&&a.imagem.arquivo?'<a href="#'+id+'"><img class="thumb" src="'+esc(a.imagem.arquivo)+'" alt="" loading="lazy"></a>':'')+'<p class="kicker azul">'+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
       }).join("") + '</div></section>';
