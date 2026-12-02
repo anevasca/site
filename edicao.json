@@ -1,18 +1,18 @@
 {
-  "data": "2026-12-01",
-  "dataExtenso": "Terça-feira, 1º de dezembro de 2026",
-  "numero": 14,
-  "atualizadoEm": "30/11/2026, 19h30 (Brasília)",
+  "data": "2026-12-02",
+  "dataExtenso": "Quarta-feira, 2 de dezembro de 2026",
+  "numero": 15,
+  "atualizadoEm": "01/12/2026, 23h59 (Brasília)",
   "indicadores": [
     {
       "rotulo": "Dólar",
-      "valor": "R$ 5,57",
-      "nota": "Fechamento de segunda, 30/11; Money Times e InfoMoney"
+      "valor": "R$ 5,59",
+      "nota": "Fechamento de terça, 01/12; Rádio Pampa e Agora Litoral"
     },
     {
       "rotulo": "Ibovespa",
-      "valor": "cerca de 177,9 mil pts",
-      "nota": "Fim da tarde de segunda, 30/11 (fechamento exato a conferir); InfoMoney"
+      "valor": "174.631 pts",
+      "nota": "Fechamento de terça, 01/12; queda de 2,08%; Metro News"
     },
     {
       "rotulo": "IPCA 2026 (Focus)",
@@ -22,421 +22,268 @@
   ],
   "manchete": {
     "secao": "Política",
-    "titulo": "Valdemar quer remarcar encontro com Lula e propõe indulto presidencial no lugar da anistia; “ficar preso não é fácil”",
-    "linhaFina": "O presidente do PL diz que o cancelamento não fechou o diálogo, que o partido continua na oposição e que Bolsonaro autorizou a conversa. Edinho Silva, presidente do PT, nega que a anistia estivesse em pauta.",
-    "resumo": "O presidente do PL, Valdemar Costa Neto, disse nesta segunda-feira que quer remarcar a reunião com o presidente Lula, cancelada por ele no domingo. Agora defende um indulto presidencial em vez de anistia. O PL, segundo ele, segue na oposição. Edinho Silva, presidente do PT, nega que a anistia fosse tema do encontro.",
+    "titulo": "Lula adia a indicação de Salomão ao STF depois de racha entre ministros; Alcolumbre restringe a escolha a dois nomes",
+    "linhaFina": "O presidente estava perto de fechar o nome do presidente do STJ, mas recuou depois da reação de ministros do Supremo e de aliados. Segundo a Folha, o presidente do Senado só vê votos para Salomão e para o desembargador Ney Bello.",
+    "resumo": "O presidente Lula adiou a indicação do presidente do STJ, Luís Felipe Salomão, para a vaga de Barroso no Supremo. Ministros da Corte divergem sobre o nome. Segundo a Folha, o presidente do Senado, Davi Alcolumbre, sinalizou que só Salomão e o desembargador Ney Bello teriam votos para ser aprovados.",
     "texto": [
-      "O presidente nacional do PL, Valdemar Costa Neto, afirmou nesta segunda-feira (30) que pretende remarcar a reunião com o presidente Lula, que ele mesmo cancelou no domingo (29), e que quer discutir um indulto presidencial para os condenados pela tentativa de golpe de Estado, entre eles Jair Bolsonaro. A declaração foi dada em entrevista ao Estúdio i, da GloboNews, segundo o SBT News, a Revista Oeste e o blog de Andréia Sadi, no g1.",
-      "O encontro estava marcado para esta terça-feira (1º), às 16h, no Palácio do Planalto. Foi desfeito depois de um desentendimento público com o presidente do PT, Edinho Silva, sobre o objetivo da conversa. Valdemar diz que levaria o tema da anistia. Edinho nega que a anistia estivesse em pauta e afirma que a intenção era aproximar parte da bancada do PL do governo federal, de acordo com o SBT News e o Mixvale.",
-      "É nesse ponto que o presidente do PL muda o nome do pedido. Diante da resistência do PT, passou a defender o indulto presidencial como alternativa à anistia, para libertar militares, mulheres e outros presos, segundo o SBT News. Valdemar disse ter o maior interesse em conversar com Lula porque “ficar preso não é fácil”. O próprio Valdemar ficou preso de 2013 a 2014, após a condenação no mensalão, e foi beneficiado por um indulto da então presidente Dilma Rousseff, lembra o mesmo veículo.",
-      "Segundo Valdemar, Bolsonaro autorizou a reunião por meio de um de seus advogados, e Michelle Bolsonaro confirmou o aval. O último contato direto dele com Lula foi em 2021, quando o PL discutia a filiação do ex-presidente, conforme o Diário Carioca e o SBT News. Valdemar afirmou manter boa relação com o petista e disse acreditar que Lula sente mais saudade dele do que o contrário.",
-      "O cancelamento do domingo ocorreu, segundo o SBT News, depois de críticas internas nos dois lados. Edinho Silva disse que Valdemar “arrumaria 30 votos” com Lula; Valdemar reagiu afirmando que não sabia como faria isso. O NC News registra que o presidente do PL disse ter ficado surpreso com as declarações do presidente do PT. Sobre as manifestações contrárias à reunião nas redes, Valdemar disse que as ignora, conforme o SBT News.",
-      "Sobre a posição do partido, Valdemar repetiu que o PL continua na oposição, ainda que possa apoiar propostas de interesse do país, segundo a Revista Oeste e o SpaceMoney. Ao mesmo tempo, admitiu que uma minoria de deputados pode buscar aproximação com o governo para levar recursos às suas bases, mas negou que exista um movimento organizado na bancada, de acordo com o SBT News. Também negou ter prometido a Edinho os votos de 30 deputados.",
-      "Valdemar elogiou ainda a escolha de Luiz Carlos Trabuco para o Ministério da Fazenda, segundo a Revista Oeste e o Mixvale. Nos textos consultados não há resposta do Planalto ao pedido de indulto nem data nova para a reunião.",
-      "Pela Constituição, a anistia é votada pelo Congresso e o indulto é decreto do presidente da República. Na prática, a troca de palavra leva a decisão do plenário para a caneta de Lula, que até agora não se manifestou sobre o assunto."
+      "O presidente Luiz Inácio Lula da Silva (PT) adiou a escolha do presidente do Superior Tribunal de Justiça (STJ), Luís Felipe Salomão, para a vaga aberta no Supremo Tribunal Federal (STF) com a aposentadoria de Luís Roberto Barroso, segundo a Folha de S.Paulo, reproduzida pelo Correio Braziliense, pelo Estado de Minas e pelo Jornal de Brasília. Lula estava prestes a fechar o nome, e a decisão foi suspensa na noite de segunda-feira (30), depois que ministros da Corte e aliados do governo reagiram à possibilidade.",
+      "Salomão tem o apoio do ministro Alexandre de Moraes e do presidente do Senado, Davi Alcolumbre (União Brasil-AP). De acordo com a Folha, nenhum ministro do STF vetou o nome dele, o que ampliou o favoritismo. O preferido de Flávio Dino e de Gilmar Mendes é o desembargador federal Ney Bello, do Tribunal Regional Federal da 1ª Região (TRF-1). Um esforço para encontrar um nome de consenso entre a cúpula do Senado e ministros do Supremo não teve sucesso, segundo o mesmo jornal.",
+      "Na coluna de Mônica Bergamo, também na Folha, segundo o InfoMoney, Alcolumbre sinalizou a Lula que apenas Salomão e Bello teriam condições de obter a aprovação dos senadores. A indicação exige pelo menos 41 votos, a maioria absoluta do Senado. Segundo a avaliação citada pela Folha, Bello poderia enfrentar resistência por ser próximo de Dino, autor de decisões duras sobre emendas parlamentares, e por ter relação ruim com Kassio Nunes Marques, influente entre senadores de oposição. Alcolumbre também excluiu o nome de Rodrigo Mudrovitsch, presidente da Corte Interamericana de Direitos Humanos e próximo de Gilmar.",
+      "A Folha informa que pesou, para o adiamento, o argumento de que indicar Salomão colidiria com a proposta de reforma do Judiciário. Aliados também alertaram que nomear alguém sem o aval prévio do Senado poderia levar a nova derrota, como a de Jorge Messias, rejeitado pelos senadores em abril, o que não acontecia desde o século 19. À medida que Salomão crescia, outros aliados se mobilizaram pela nomeação de uma mulher, com apoio da primeira-dama, Janja. Pelo relato de aliados, Lula também avalia priorizar a composição com o Congresso e indicar um homem. Segundo o InfoMoney, o presidente disse a interlocutores na segunda-feira que prefere Salomão, mas a preferência ainda não é uma decisão.",
+      "O Globo, em texto republicado pelo Terra Brasil Notícias, informa que auxiliares próximos de Lula passaram a chamar de “consórcio” a atuação coordenada de Alcolumbre, Moraes e Cristiano Zanin para convencê-lo a indicar Salomão. O jornal afirma que Gilmar Mendes não foi consultado antes das conversas, o que teria causado indignação no decano. Ainda segundo O Globo, Moraes já havia defendido Salomão em 2023, nas vagas de Ricardo Lewandowski e de Rosa Weber, e Lula escolheu Zanin e Dino.",
+      "A vaga está aberta desde a aposentadoria antecipada de Barroso, anunciada em 9 de outubro de 2025. O InfoMoney diz que não há data definida para a indicação, que pode ficar para 2027, e lembra que o Congresso é renovado em fevereiro, com uma composição que o texto descreve como mais favorável à oposição. O Supremo tem 11 ministros, e o nome indicado precisa passar pela sabatina e pelo plenário do Senado.",
+      "Nos textos consultados não há declaração pública de Lula nem do Planalto sobre o adiamento. A reportagem da Folha também não informa a posição de Zanin ou de Luiz Fux sobre os nomes em disputa."
     ],
     "fontes": [
       {
-        "nome": "Revista Oeste",
-        "url": "https://revistaoeste.com/politica/valdemar-quer-remarcar-reuniao-com-lula-e-elogia-escolha-de-trabuco/"
+        "nome": "Jornal de Brasília (Folhapress)",
+        "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/disputa-por-vaga-no-stf-provoca-racha-entre-ministros-da-corte-e-pressiona-lula/"
       },
       {
-        "nome": "SBT News",
-        "url": "https://sbtnews.sbt.com.br/noticia/politica/valdemar-diz-querer-remarcar-reuniao-cancelada-com-lula"
+        "nome": "Correio Braziliense",
+        "url": "https://www.correiobraziliense.com.br/politica/2026/12/7547288-vaga-no-stf-nomes-sugeridos-a-lula-dividem-ministros-da-corte.html"
       },
       {
-        "nome": "SpaceMoney (blog de Andréia Sadi, g1)",
-        "url": "https://www.spacemoney.com.br/politica/valdemar-lula-reuniao-remarcada"
+        "nome": "InfoMoney",
+        "url": "https://www.infomoney.com.br/politica/alcolumbre-restringe-opcoes-de-lula-para-vaga-no-stf-a-dois-nomes-diz-jornal/"
       },
       {
-        "nome": "Diário Carioca",
-        "url": "https://www.diariocarioca.com/2026/11/30/politica/valdemar-quer-remarcar-reuniao-com-lula/"
+        "nome": "Terra Brasil Notícias (O Globo)",
+        "url": "https://terrabrasilnoticias.com/2026/12/disputa-pela-vaga-de-barroso-expoe-articulacao-secreta-entre-ministros-do-stf-e-senado/"
       },
       {
-        "nome": "Mixvale",
-        "url": "https://www.mixvale.com.br/2026/11/30/valdemar-costa-neto-quer-remarcar-encontro-com-lula-e-elogia-luiz-carlos-trabuco-na-fazenda-e-alckmin"
+        "nome": "Congresso em Foco",
+        "url": "https://www.congressoemfoco.com.br/noticia/112820/aposentadoria-de-barroso-abre-nova-vaga-para-indicacao-de-lula"
       }
     ],
     "imagem": {
-      "arquivo": "img/ed-2026-12-01/manchete.jpg",
-      "legenda": "Valdemar Costa Neto, presidente do PL, recebe uma réplica do Monumento às Bandeiras em sessão solene da Alesp, em fevereiro de 2026, em foto de arquivo",
-      "credito": "Agência Alesp",
-      "origem": "https://www.al.sp.gov.br/noticia/album/?id=509725",
-      "licenca": "https://creativecommons.org/licenses/by/4.0/",
-      "rotuloLicenca": "CC BY 4.0"
+      "arquivo": "img/ed-2026-12-02/manchete.jpg",
+      "legenda": "Ilustração gerada por IA: poltrona vazia em plenário de tribunal.",
+      "credito": "Imagem gerada por IA (ChatGPT)"
     }
   },
   "destaques": [
     {
       "secao": "Economia",
-      "titulo": "Dólar sobe cerca de 1% e fecha a R$ 5,57 depois de cinco quedas seguidas; Ibovespa avança para perto de 178 mil pontos",
-      "linhaFina": "A moeda americana voltou a subir em dia de fechamento da PTAX do mês. A Bolsa teve alta confortável, mas as ações da Petrobras caíram depois de um corte de recomendação do JPMorgan.",
-      "resumo": "O dólar subiu quase 1% nesta segunda-feira e fechou a R$ 5,57, depois de cinco quedas seguidas. O Ibovespa avançou para perto de 178 mil pontos. As ações da Petrobras caíram, depois de o banco americano JPMorgan cortar a recomendação para a empresa.",
+      "titulo": "Ibovespa cai 2,08%, para 174.631 pontos, e dólar sobe 0,33%, a R$ 5,59, no primeiro pregão de dezembro",
+      "linhaFina": "A Bolsa devolveu parte da alta de segunda-feira depois do primeiro discurso de Luiz Carlos Trabuco, indicado para a Fazenda, e de dados de emprego fortes nos Estados Unidos. O dólar acompanhou a moeda americana no exterior.",
+      "resumo": "O Ibovespa caiu 2,08% nesta terça-feira e fechou aos 174.631 pontos. O dólar subiu 0,33% e terminou a R$ 5,59. Segundo os veículos consultados, pesaram o discurso de Trabuco e dados de emprego dos Estados Unidos.",
       "texto": [
-        "O dólar comercial fechou a segunda-feira (30) em alta de cerca de 1%, cotado a R$ 5,568, e interrompeu uma sequência de cinco quedas seguidas, segundo o Money Times e o InfoMoney. O Money Times registra alta de 0,95%; o InfoMoney, de 0,97%. A diferença é de arredondamento entre as casas.",
-        "O movimento veio em dia de fechamento da PTAX do mês, a taxa de câmbio de referência calculada pelo Banco Central. O Money Times descreve a alta como um reposicionamento do mercado depois das quedas da semana passada, que tiveram como pano de fundo a boa repercussão da escolha de Luiz Carlos Trabuco para o Ministério da Fazenda, e diz que a moeda acompanhou o dólar global.",
-        "Na Bolsa, o Ibovespa subiu para perto de 177,9 mil pontos no fim da tarde, segundo o InfoMoney, contra 176.573 pontos na sexta-feira, o que dá uma alta em torno de 0,7%. Por volta das 11h20, a Folha de Campo Grande registrava 177.688 pontos, alta de 0,63%. O fechamento oficial do dia deve ser conferido na B3. As ações da Vale subiram, os grandes bancos ficaram mistos e os juros futuros recuaram.",
-        "As ações da Petrobras caíram. O JPMorgan reduziu a recomendação para a estatal, com uma “relação risco-retorno menos convincente”, segundo o InfoMoney. A empresa não se manifestou nas matérias consultadas.",
-        "Na sexta-feira (27), o dólar havia fechado a R$ 5,51 e o Ibovespa, a 176.573 pontos, conforme a edição de ontem desta Nevasca, com base em Suno e Metrópoles. A alta desta segunda recompõe parte do recuo da semana passada, segundo o Money Times.",
-        "O Boletim Focus, divulgado de manhã, elevou a projeção do dólar para o fim de 2026, de R$ 5,55 para R$ 5,60, segundo a Folha de Campo Grande. O dólar fechou o dia abaixo desse valor."
+        "O Ibovespa, principal índice da B3, fechou a terça-feira (1º) em queda de 2,08%, aos 174.631 pontos, perto da mínima do dia, segundo o Agora Litoral, o Metro News e a Rádio Pampa. O volume financeiro foi de R$ 31,69 bilhões, de acordo com o Metro News. Na segunda-feira, a Bolsa havia subido em meio à queda dos juros futuros.",
+        "O dólar comercial avançou 0,33% e encerrou o dia cotado a R$ 5,5865, segundo a Rádio Pampa e O Repórter. Na máxima, chegou a R$ 5,591, e a mínima foi de R$ 5,539. A Rádio Pampa atribui a alta ao avanço do índice global do dólar, que mede a moeda americana contra uma cesta de divisas.",
+        "O Agora Litoral diz que o mercado reagiu aos pronunciamentos de Luiz Carlos Trabuco, indicado para o Ministério da Fazenda, durante evento da Febraban. A TV Sim Brasil informa que o discurso foi visto como protocolar pelo mercado. O que pesou mais, segundo essa emissora, foram os dados de emprego dos Estados Unidos: o relatório Jolts mostrou 7,739 milhões de vagas abertas em outubro, acima do esperado, e reforçou a aposta em juros mais altos do Fed, o banco central americano.",
+        "A Rádio Pampa afirma que a queda do Ibovespa foi puxada por ações de bancos e de empresas ligadas ao mercado doméstico, e que o movimento também refletiu a realização de lucros depois do bom desempenho de novembro. Nos textos consultados não há comentário do Ministério da Fazenda sobre o dia no mercado.",
+        "Na segunda-feira (30), segundo a edição de ontem desta Nevasca, o dólar havia fechado a R$ 5,57, depois de cinco quedas seguidas. Com a alta desta terça, a moeda ficou a pouco mais de um centavo de R$ 5,60, a projeção do Boletim Focus para o fim de 2026."
       ],
       "fontes": [
         {
-          "nome": "Money Times",
-          "url": "https://www.moneytimes.com.br/tempo-real-30-11-2026-davs/"
+          "nome": "Agora Litoral",
+          "url": "https://agoralitoral.com.br/2026/12/01/dolar-sobe-033-e-fecha-a-r-5587-ibovespa-cai-208/"
         },
         {
-          "nome": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-30112026/"
+          "nome": "Rádio Pampa",
+          "url": "https://www.radiopampa.com.br/dolar-sobe-e-fecha-a-r-558-bolsa-cai-mais-de-2/"
         },
         {
-          "nome": "Folha de Campo Grande",
-          "url": "https://folhacg.com.br/mercado-financeiro/ibovespa-avanca-aos-177-mil-pontos-e-dolar-sobe/"
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/01/dolar-sobe-5-59-ibovespa-cai-2-dados-eua"
+        },
+        {
+          "nome": "Metro News",
+          "url": "https://metronews.com.br/dolar-sobe-e-encerra-dia-acima-de-r-558-enquanto-ibovespa-recua/"
+        },
+        {
+          "nome": "O Repórter",
+          "url": "https://oreporter.com/economia/dolar-sobe-ibovespa-cai-2-08-por-cento-1-dezembro-2026"
         }
       ],
       "imagem": {
-        "arquivo": "img/ed-2026-12-01/destaque-1.jpg",
-        "legenda": "Cédulas de 100 reais no bolso de uma calça jeans, em foto de arquivo",
-        "credito": "Rafa Neddermeyer/Agência Brasil",
-        "origem": "https://agenciabrasil.ebc.com.br/foto/2026-07/dinheiro-moeda-real-1783695571-2"
-      }
-    },
-    {
-      "secao": "Economia",
-      "titulo": "Focus eleva a inflação de 2027 pela sétima semana, a 5,19%, e corta o crescimento de 2027 para 0,90%",
-      "linhaFina": "Para 2026, a previsão do IPCA subiu a 5,17%, acima do teto da meta. A Selic de fim de ano segue em 13,75%. O Caged de outubro, segundo o InfoMoney, ficou bem abaixo do esperado.",
-      "resumo": "O mercado financeiro elevou de novo a previsão de inflação, para 5,17% em 2026 e 5,19% em 2027, segundo o Boletim Focus do Banco Central. Também cortou o crescimento de 2027 para 0,90% e manteve a Selic de fim de ano em 13,75%.",
-      "texto": [
-        "O Boletim Focus desta segunda-feira (30), do Banco Central, mostrou nova alta nas expectativas de inflação. A projeção para o IPCA de 2026 passou de 5,15% para 5,17%, a segunda alta seguida. Para 2027, subiu de 5,12% para 5,19%, a sétima elevação consecutiva, segundo o Istoé Dinheiro, o Itatiaia e a Agência Brasil.",
-        "Os dois números estão acima do teto da meta. O objetivo central é de 3%, com tolerância de 1,5 ponto percentual para mais ou para menos, o que limita o teto em 4,5%, lembram o JB e o Itatiaia.",
-        "No crescimento, o mercado reduziu a projeção do PIB de 2027 de 1,00% para 0,90%, o sétimo corte seguido, segundo o Paraíba Business. Para 2026, a expectativa ficou em 1,70%. A Selic projetada para o fim do ano permaneceu em 13,75% ao ano, sem mudança, de acordo com a Agência Brasil. A projeção do dólar para o fim de 2026 subiu de R$ 5,55 para R$ 5,60.",
-        "O Focus é uma mediana das previsões: metade das instituições consultadas prevê mais, metade prevê menos que o número divulgado. Em 2027, a inflação esperada subiu 0,07 ponto percentual em apenas uma semana, de 5,12% para 5,19%.",
-        "O Focus reúne respostas de instituições financeiras coletadas até sexta-feira (27), segundo o Melhor Investimento, ou seja, antes do pregão desta segunda. Não incorpora, portanto, a reação do mercado de hoje.",
-        "No mesmo dia, o Novo Caged mostrou a abertura de 3.271 vagas formais de trabalho em outubro, resultado “bem abaixo do esperado”, segundo o InfoMoney. A matéria consultada não traz a expectativa dos analistas nem a comparação com outubro do ano passado."
-      ],
-      "fontes": [
-        {
-          "nome": "Istoé Dinheiro",
-          "url": "https://istoedinheiro.com.br/boletim-focus-30-11-2026-inflacao-selic-pib-dolar"
-        },
-        {
-          "nome": "Itatiaia",
-          "url": "https://www.itatiaia.com.br/economia/boletim-focus-mercado-eleva-projecoes-de-inflacao-para-2026-e-2027/"
-        },
-        {
-          "nome": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-11/boletim-focus-mercado-eleva-previsao-de-inflacao-para-517-em-2026"
-        },
-        {
-          "nome": "Paraíba Business",
-          "url": "https://paraibabusiness.com.br/focus-eleva-inflacao-de-2026-a-517-e-reduz-pib-de-2027-a-090/"
-        },
-        {
-          "nome": "JB",
-          "url": "https://www.jb.com.br/economia/2026/11/1061698-boletim-focus-eleva-projecao-da-inflacao-e-do-dolar-para-2026.html"
-        },
-        {
-          "nome": "InfoMoney (Caged)",
-          "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-30112026/"
-        }
-      ],
-      "imagem": {
-        "arquivo": "img/ed-2026-12-01/destaque-2.jpg",
-        "legenda": "Fachada do edifício-sede do Banco Central do Brasil, em Brasília, em foto de arquivo",
-        "credito": "Leonardo Sá/Agência Senado",
-        "origem": "https://commons.wikimedia.org/wiki/File:Imagens_de_Bras%C3%ADlia_Banco_Central_do_Brasil_(52781202542).jpg",
-        "licenca": "https://creativecommons.org/licenses/by/2.0/",
-        "rotuloLicenca": "CC BY 2.0"
-      }
-    },
-    {
-      "secao": "Economia",
-      "titulo": "Dívida bruta chega a 83,7% do PIB em outubro, o maior nível desde março de 2021",
-      "linhaFina": "São R$ 11,3 trilhões. Em 2026, a dívida já subiu 5,1 pontos percentuais em relação ao PIB. Os juros foram o principal peso do mês, segundo o Banco Central.",
-      "resumo": "A dívida bruta do governo geral chegou a 83,7% do PIB em outubro, o equivalente a R$ 11,3 trilhões. É o maior nível desde março de 2021. Em 2026, a dívida já subiu 5,1 pontos percentuais em relação ao PIB.",
-      "texto": [
-        "A Dívida Bruta do Governo Geral chegou a 83,7% do Produto Interno Bruto em outubro, o equivalente a R$ 11,3 trilhões, segundo as Estatísticas Fiscais divulgadas pelo Banco Central nesta segunda-feira (30). O número reúne a dívida do governo federal, do INSS e dos governos estaduais e municipais, de acordo com a 18horas e o Portal AZ.",
-        "É o maior patamar desde março de 2021, quando o país ainda sentia os efeitos da pandemia, segundo o TMC e o Atlas Público. Em relação a setembro, quando estava em 82,95% do PIB, a alta foi de cerca de 0,8 ponto percentual. Há um ano, em outubro de 2025, a dívida estava em 78,3%.",
-        "O Banco Central atribui a alta do mês principalmente aos juros nominais apropriados, que pesaram 0,9 ponto percentual, e à desvalorização cambial, que contribuiu com 0,2 ponto, segundo o Portal AZ e a 18horas. No acumulado de 2026, a dívida já cresceu 5,1 pontos percentuais do PIB.",
-        "Desde o fim de 2022, quando a dívida bruta equivalia a 71,7% do PIB, o indicador avançou 12 pontos percentuais, segundo o TMC. O Atlas Público afirma que o nível de outubro é o maior em 67 meses.",
-        "O custo dos juros aparece também na conta de 12 meses: segundo a Rede98, os juros somaram R$ 1,216 trilhão, o equivalente a 9,03% do PIB, contra R$ 987,2 bilhões um ano antes. O TMC aponta o custo de carregamento da dívida como a principal pressão do mês.",
-        "O texto da Folhapress, publicado pelo jornal O Tempo, diz que a comparação com o PIB serve para medir se a dívida do governo é sustentável e que a trajetória da dívida bruta é um dos focos de preocupação do mercado financeiro."
-      ],
-      "fontes": [
-        {
-          "nome": "O Tempo (Folhapress)",
-          "url": "https://www.otempo.com.br/economia/2026/11/30/divida-bruta-do-pais-sobe-para-o-nivel-mais-alto-em-cinco-anos-e-chega-a-83-7-do-pib"
-        },
-        {
-          "nome": "Portal AZ",
-          "url": "https://www.portalaz.com.br/noticia/economia/100231/divida-bruta-do-brasil-chega-a-837-do-pib-em-outubro-aponta-banco-central/"
-        },
-        {
-          "nome": "TMC",
-          "url": "https://tmc.com.br/economia/divida-publica-bruta-83-pib-outubro-juros-banco-central/"
-        },
-        {
-          "nome": "Atlas Público",
-          "url": "https://atlaspublico.com.br/bcb/noticias/divida-bruta-sobe-a-83-7pct-do-pib-em-outubro-maior-nivel-105999"
-        },
-        {
-          "nome": "18horas",
-          "url": "https://18horas.com.br/brasil/divida-bruta-do-governo-geral-avanca-para-837-do-pib-em-outubro-aponta-banco-central/"
-        },
-        {
-          "nome": "Rede98",
-          "url": "https://rede98.com.br/noticias/economia/divida-publica-brasileira-sobe-para-837-do-pib-e-chega-a-r-113-trilhoes/"
-        }
-      ],
-      "imagem": {
-        "arquivo": "img/ed-2026-12-01/destaque-3.jpg",
-        "legenda": "Fachada do Ministério da Fazenda com o letreiro do órgão, na Esplanada dos Ministérios, em Brasília, em foto de arquivo",
-        "credito": "Rafa Neddermeyer/Agência Brasil",
-        "origem": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-05/governo-bloqueia-r-221-bi-do-orcamento-de-2026"
+        "arquivo": "img/ed-2026-12-02/destaque-1.jpg",
+        "legenda": "Ilustração gerada por IA sobre a alta do dólar e a queda da bolsa.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
       }
     }
   ],
   "politica": [
     {
       "secao": "Planalto",
-      "titulo": "Senado adia a votação do fim da quarentena de 36 meses em agências reguladoras, depois de cancelar as sessões de terça pela morte de Eunício Oliveira",
-      "linhaFina": "Cento e duas entidades, entre elas a CNI e a CBIC, pedem a rejeição. A relatora, Eliziane Gama, propõe trocar o prazo pelo desligamento da função partidária até a posse.",
-      "resumo": "O Senado adiou a votação do projeto que acaba com a quarentena de 36 meses para indicados a agências reguladoras. As sessões de terça foram canceladas pela morte de Eunício Oliveira. Os trabalhos devem voltar na quarta-feira.",
+      "titulo": "PGR pede que a PF amplie os relatórios sobre quatro ministros do STF citados no celular de Vorcaro",
+      "linhaFina": "Para a Procuradoria, as restrições impostas ao trabalho da Polícia Federal impediram uma análise mais ampla. Na segunda-feira, Fachin disse que o plenário decide ainda este ano quem relata o caso Master.",
+      "resumo": "A Procuradoria-Geral da República pediu ao presidente do STF, Edson Fachin, que a Polícia Federal amplie os relatórios sobre quatro ministros citados no celular de Daniel Vorcaro. São Toffoli, Nunes Marques, Moraes e Mendonça. Fachin disse que o plenário decide ainda este ano quem relata o caso.",
       "texto": [
-        "Correção (1º/12, 9h50): a versão anterior desta matéria informava que o Senado poderia votar o projeto nesta terça-feira (1º). A informação estava errada: o Senado cancelou, ainda na segunda-feira (30), as sessões de segunda e de terça em razão da morte do ex-presidente da Casa Eunício Oliveira, e a votação foi adiada. O episódio do podcast de hoje repete a informação anterior.",
-        "O Senado cancelou as sessões do plenário e das comissões de segunda (30) e de terça (1º) em razão da morte de Eunício Oliveira, aos 74 anos, e deve retomar os trabalhos na quarta-feira (2), segundo o Metro 1 e o Repórter Diário. Com isso, o projeto saiu da pauta de terça. O presidente do Senado, Davi Alcolumbre, manteve a sessão de quarta, mas não transferiu para ela as pautas suspensas, e pode incluí-las como extrapauta, segundo o Brasil em Folhas.",
-        "O Projeto de Lei 2.896/2022, que flexibiliza as regras para a indicação de dirigentes de agências reguladoras federais, tinha votação prevista no Senado para terça-feira (1º). O texto substitutivo da relatora, a senadora Eliziane Gama (PSD-MA), elimina a quarentena de 36 meses hoje exigida de quem atuou em estruturas decisórias de partidos políticos ou na organização de campanhas eleitorais, segundo o jornal O Tempo, a Telesíntese e a Gazeta do Povo.",
-        "A urgência foi aprovada na quarta-feira (25), com votos contrários dos senadores Hamilton Mourão (Republicanos-RS) e Rogério Marinho (PL-RN), de acordo com o Brasil em Folhas. O presidente do Senado, Davi Alcolumbre, havia anunciado a votação para terça-feira (1º), segundo a Tribuna do Sertão.",
-        "O parecer de Eliziane Gama propõe trocar a quarentena por outra exigência: os indicados precisam estar desligados das funções partidárias ou de campanha quando tomarem posse. O substitutivo mantém as exigências de qualificação técnica e experiência profissional, além da aprovação dos nomes pelo Senado, segundo a Gazeta do Povo. A relatora também retirou do texto as mudanças para as estatais e manteve a Lei das Estatais como está, inclusive os 36 meses.",
-        "O projeto veio da Câmara, que aprovou em 2022 uma redução do prazo para 30 dias tanto para estatais quanto para agências, segundo o Brasil em Folhas. Se o Senado alterar o texto, ele volta à Câmara.",
-        "Um manifesto divulgado na quinta-feira (26) por 102 entidades pede ao Senado que rejeite o projeto ou, ao menos, retire a urgência e envie o texto às comissões. Assinam o documento a Confederação Nacional da Indústria (CNI), a Câmara Brasileira da Indústria da Construção (CBIC), a Firjan e associações como a Abear, das empresas aéreas. As entidades alertam para o risco de interferência política nas agências.",
-        "As mudanças atingiriam, segundo o Portal VV8, agências como Aneel, ANP, Anatel, ANM, ANTT, Antaq, Anac, ANA, Anvisa, ANS e Ancine. A Gazeta do Povo afirma que o texto abre caminho para o loteamento político desses órgãos; a relatora propõe trocar o prazo pelo desligamento das funções partidárias até a posse."
+        "A Procuradoria-Geral da República (PGR) pediu nesta terça-feira (1º) ao presidente do Supremo Tribunal Federal (STF), Edson Fachin, que determine à Polícia Federal (PF) a complementação dos relatórios sobre as menções a quatro ministros da Corte no celular de Daniel Vorcaro, ex-dono do Banco Master, segundo a Revista Oeste, a Gazeta do Povo e O Antagonista.",
+        "A manifestação abrange quatro petições que correm sob sigilo no STF e dizem respeito a Dias Toffoli, Kassio Nunes Marques, Alexandre de Moraes e André Mendonça, de acordo com a Oeste e a Rede 98. Na avaliação da PGR, as restrições impostas à PF durante a elaboração dos relatórios impediram uma análise mais abrangente do material apreendido, segundo a Oeste. O ND Mais registra que áudios, imagens e documentos ficaram fora dos relatórios.",
+        "O Antagonista diz que a PGR descreve o trabalho da PF como “preliminar e descritivo” e pede o cruzamento de informações. A Gazeta do Povo acrescenta que a própria PF afirmou que os relatórios apenas exemplificaram algumas das pesquisas feitas. No relatório sobre Mendonça, o único disponível para consulta pública, a PF diz não ter identificado registros de comunicação direta entre o ex-banqueiro e o relator do caso. De acordo com o portal 40graus, desde outubro a PF estava autorizada apenas a identificar as menções e a contextualizar as conversas, sob diretrizes fixadas por Fachin, segundo o Termômetro da Política.",
+        "Na segunda-feira (30), em Fortaleza, Fachin afirmou que o plenário do Supremo deve decidir ainda em 2026 se o caso volta ao relator original, Mendonça, ou se terá outro encaminhamento, segundo a Gazeta do Povo e a Folhapress. Os processos foram para a Presidência da Corte em 12 de setembro, depois que Moraes apontou supostos indícios de improbidade administrativa, abuso de autoridade e crime de responsabilidade na condução de Mendonça, de acordo com a Gazeta. Em 29 de outubro, Fachin devolveu a Mendonça as investigações sobre descontos ilegais do INSS e manteve o caso Master na Presidência por até 90 dias.",
+        "A defesa de Vorcaro contestou a presença de Fachin no caso em 12 e 16 de novembro e pediu que o decano, Gilmar Mendes, assumisse a relatoria, segundo a TV Sim Brasil. O julgamento sobre a abertura de investigação contra Moraes está suspenso por um pedido de vista de Flávio Dino, e o STF entra em recesso em 20 de dezembro, conforme a Gazeta do Povo.",
+        "Os relatórios tratam de menções aos ministros nas conversas de Vorcaro. Nos textos consultados não há resposta dos ministros citados nem de Fachin ao pedido da PGR."
       ],
       "fontes": [
         {
-          "nome": "O Tempo",
-          "url": "https://www.otempo.com.br/politica/congresso/2026/11/27/mais-de-100-entidades-pressionam-senado-contra-flexibilizacao-de-regras-para-agencias-reguladoras"
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/no-ponto/master-pgr-pede-ampliacao-de-relatorios-da-pf-que-citam-4-ministros-do-stf/"
         },
         {
           "nome": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/senado-pode-abrir-caminho-loteamento-politico-agencias-reguladoras/"
+          "url": "https://www.gazetadopovo.com.br/republica/pgr-quer-que-pf-aprofunde-relatorios-sobre-ministros-citados-no-caso-master/"
         },
         {
-          "nome": "Telesíntese",
-          "url": "https://telesintese.com.br/senado-acelera-projeto-que-acaba-com-quarentena-politica-para-diretores-da-anatel/"
+          "nome": "O Antagonista",
+          "url": "https://oantagonista.com.br/brasil/caso-master-pgr-pede-complementacao-de-relatorios-da-pf-sobre-ministros-do-stf/"
         },
         {
-          "nome": "Tribuna do Sertão",
-          "url": "https://www.tribunadosertao.com.br/politica/2026/11/25/1030382-senado-acelera-projeto-sobre-nomeacoes-e-relatora-propoe-manter-regras-das-estatais"
+          "nome": "ND Mais",
+          "url": "https://ndmais.com.br/justica/pgr-aponta-lacunas-relatorios-ministros-stf-caso-master/"
         },
         {
-          "nome": "Brasil em Folhas",
-          "url": "https://brasilemfolhas.com.br/2026/11/entidades-pedem-que-senado-rejeite-flexibilizacao-em-agencias-reguladoras/"
+          "nome": "40graus",
+          "url": "https://40graus.com.br/caso-master-pgr-ampliacao-relatorios-ministros-stf/"
         },
         {
-          "nome": "Metro 1",
-          "url": "https://www.metro1.com.br/noticias/politica/192177,morte-de-eunicio-oliveira-suspende-sessoes-do-senado-e-adia-votacoes"
+          "nome": "Termômetro da Política",
+          "url": "https://www.termometrodapolitica.com.br/politica/noticia/2026/12/01/pgr-solicita-a-policia-federal-ampliacao-de-relatorios-sobre-vinculos-entre-ministros-do-stf-e-o-caso-master/"
         },
         {
-          "nome": "Brasil em Folhas (cancelamento)",
-          "url": "https://brasilemfolhas.com.br/2026/11/senado-cancela-votacoes-apos-morte-de-eunicio-oliveira/"
+          "nome": "Gazeta do Povo (Fachin)",
+          "url": "https://www.gazetadopovo.com.br/republica/fachin-diz-que-plenario-do-stf-definira-relatoria-do-caso-master-ainda-neste-ano/"
         },
         {
-          "nome": "Gazeta do Povo (cancelamento)",
-          "url": "https://www.gazetadopovo.com.br/republica/congresso-cancela-votacoes-importantes-morte-eunicio-oliveira/"
+          "nome": "Jornal de Brasília (Folhapress)",
+          "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/fachin-diz-que-plenario-do-stf-definira-futuro-da-relatoria-do-master-e-preve-decisao-ainda-este-ano/"
         },
         {
-          "nome": "Repórter Diário",
-          "url": "https://www.reporterdiario.com.br/noticia/3936964/luto-por-eunicio-oliveira-faz-senado-cancelar-atividades/"
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/30/fachin-plenario-stf-decide-relatoria-caso-master"
         }
       ],
       "imagem": {
-        "arquivo": "img/ed-2026-12-01/politica-1.jpg",
-        "legenda": "Vista do plenário do Senado Federal, em Brasília, em foto de arquivo",
-        "credito": "Marcos Oliveira/Agência Senado",
-        "origem": "https://commons.wikimedia.org/wiki/File:PlenarioSenadoFederal.jpg",
-        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rotuloLicenca": "CC BY-SA 4.0"
+        "arquivo": "img/ed-2026-12-02/politica-1.jpg",
+        "legenda": "Ilustração gerada por IA: relatórios lacrados sobre uma mesa.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
       }
     },
     {
       "secao": "Planalto",
-      "titulo": "TCU fixa os coeficientes do FPM de 2027; prefeituras têm 30 dias para contestar",
-      "linhaFina": "A Decisão Normativa 223 foi publicada nesta segunda. O interior fica com 86,4% do fundo, as capitais com 10% e a reserva com 3,6%. Municípios que perderam população seguem protegidos por regra de transição.",
-      "resumo": "O Tribunal de Contas da União publicou nesta segunda-feira os coeficientes do Fundo de Participação dos Municípios para 2027. As prefeituras têm 30 dias para contestar os cálculos. Os índices valem a partir de 1º de janeiro.",
+      "titulo": "Primeira Turma do STF forma maioria de 4 a 0 para manter passaporte cancelado e proibição de viagem de Flávio Bolsonaro",
+      "linhaFina": "O relator, Alexandre de Moraes, disse que a saída do senador do país descumpriu uma ordem judicial, e a PGR também viu reforço na necessidade das medidas. Flávio é investigado por suspeita de lavagem de dinheiro e organização criminosa.",
+      "resumo": "A Primeira Turma do STF formou maioria de quatro votos a zero para manter as medidas contra o senador Flávio Bolsonaro. Seguem valendo o passaporte cancelado e a proibição de deixar o país. O relator, Alexandre de Moraes, diz que a saída dele do Brasil descumpriu uma ordem judicial.",
       "texto": [
-        "O Tribunal de Contas da União publicou nesta segunda-feira (30), no Diário Oficial da União, a Decisão Normativa nº 223, que fixa os coeficientes individuais do Fundo de Participação dos Municípios (FPM) para 2027. Os índices passam a valer em 1º de janeiro de 2027, e os municípios têm 30 dias, contados da publicação, para contestar os cálculos, segundo o Atlas Público e a Tribuna PR.",
-        "A decisão foi aprovada na sessão do plenário de quarta-feira (25), sob a relatoria do ministro Benjamin Zymler, e assinada no mesmo dia pelo presidente do TCU, Vital do Rêgo, de acordo com o Estado Político e o Francês News. Ela abrange os 5.570 municípios do país.",
-        "A divisão segue a regra de sempre: 86,4% do fundo vai para os municípios do interior, 10% para as capitais e 3,6% para os da reserva, que são cidades que não são capitais e têm 142,6 mil habitantes ou mais, segundo a Tribuna PR. O FPM é formado por 25,5% da arrecadação do Imposto de Renda e por 25,5% da do IPI. O coeficiente de cada cidade depende da população e da renda per capita do estado.",
-        "Municípios que perderam habitantes continuam, em parte, protegidos por uma regra de transição. Em 2027, a redução aplicada a eles chega a 40% da diferença entre o coeficiente antigo e o atual, conforme a Lei Complementar 198/2023, segundo o Francês News. Em Alagoas, 28 dos 101 municípios do interior estão nessa regra. Em Pernambuco, são 30.",
-        "No Mato Grosso, 19 prefeituras começam 2027 com proteção menor contra a queda nos repasses, segundo o Fatos de MT. Quem discordar dos números pode protocolar contestação nas secretarias do TCU nos estados ou na sede, em Brasília, de acordo com o Libertas e o Fatos de MT."
+        "A Primeira Turma do Supremo Tribunal Federal (STF) formou maioria de quatro votos a zero para rejeitar o recurso do senador Flávio Bolsonaro (PL-RJ) e manter as medidas cautelares impostas a ele, segundo o Diário do Nordeste e a CNN Brasil. O julgamento ocorre no plenário virtual da Turma.",
+        "Continuam em vigor o cancelamento do passaporte brasileiro, que, segundo a CNN, inclui os diplomáticos, a proibição de deixar o país e a proibição de manter contato com o advogado Willer Tomaz, de acordo com o Diário do Nordeste. O voto do relator, Alexandre de Moraes, foi seguido por Cristiano Zanin, Cármen Lúcia e Flávio Dino.",
+        "Moraes apontou que a saída do parlamentar do país descumpriu uma ordem judicial, o que reforçaria a necessidade das medidas, segundo o Diário do Nordeste. A Procuradoria-Geral da República (PGR) também considerou que o descumprimento de determinações judiciais reforça a necessidade das cautelares. Para o analista Teo Cury, ouvido pela CNN, a decisão colegiada representa um respaldo à decisão que Moraes tomou logo depois do segundo turno.",
+        "As medidas foram determinadas em outubro, depois de um pedido da Polícia Federal (PF). Flávio é investigado por suspeita de lavagem de dinheiro e organização criminosa. Segundo a PF, ele teria acesso a uma conta da Alcazar Holding, empresa ligada a Willer Tomaz, que também é investigado por exploração do mercado de apostas, conforme o Diário do Nordeste. O texto informa ainda que o senador foi candidato à Presidência neste ano.",
+        "A defesa recorreu, e o recurso foi rejeitado. Os veículos consultados não detalham os argumentos apresentados nem trazem uma manifestação de Flávio Bolsonaro sobre o resultado."
       ],
       "fontes": [
         {
-          "nome": "Atlas Público",
-          "url": "https://atlaspublico.com.br/noticias/tcu-aprova-coeficientes-do-fpm-de-2027-e-abre-prazo-de-30-106116"
+          "nome": "Diário do Nordeste",
+          "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/stf-forma-maioria-para-manutencao-de-medidas-cautelares-contra-flavio-bolsonaro-1.3809277"
         },
         {
-          "nome": "Tribuna PR",
-          "url": "https://www.tribunapr.com.br/noticias/economia/tcu-define-distribuicao-do-fpm-para-2027-com-864-ao-interior/"
-        },
-        {
-          "nome": "Estado Político",
-          "url": "https://www.estadopolitico.com.br/fpm-2027-veja-quanto-cabera-a-cada-um-dos-62-municipios-do-amazonas/"
-        },
-        {
-          "nome": "Francês News",
-          "url": "https://francesnews.com.br/post/2026/11/30/47798-28-municipios-de-alagoas-seguem-em-transicao-do-fpm-e-terao-novo-corte-gradual-em-2027"
-        },
-        {
-          "nome": "Libertas",
-          "url": "https://libertas-mg.com.br/tcu-estabelece-cotas-do-fundo-de-participacao-dos-municipios-para-2027/"
-        },
-        {
-          "nome": "Fatos de MT",
-          "url": "https://www.fatosdematogrosso.com.br/geral/dezenove-prefeituras-de-mt-terao-participacao-menor-nos-repasses-do-fpm-em-2027/19596"
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/analise-stf-respalda-decisao-de-moraes-de-cancelar-passaportes-de-flavio/"
         }
       ],
       "imagem": {
-        "arquivo": "img/ed-2026-12-01/politica-2.jpg",
-        "legenda": "Fachada da sede do Tribunal de Contas da União, em Brasília, em foto de arquivo",
-        "credito": "Leopoldo Silva/Agência Senado",
-        "origem": "https://commons.wikimedia.org/wiki/File:Fachada_Tribunal_de_Contas_da_Uni%C3%A3o_-_TCU_(40014115302).jpg",
-        "licenca": "https://creativecommons.org/licenses/by/2.0/",
-        "rotuloLicenca": "CC BY 2.0"
+        "arquivo": "img/ed-2026-12-02/politica-2.jpg",
+        "legenda": "Ilustração gerada por IA sobre a proibição de viajar.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
       }
     }
   ],
   "mundo": [
     {
       "secao": "Espanha",
-      "titulo": "Sánchez deixa a liderança do PSOE e não vai assumir a cadeira de deputado, um dia depois da derrota na eleição da Espanha",
-      "linhaFina": "O PSOE caiu de 121 para 116 cadeiras. Uma gestora comanda o partido até um congresso extraordinário, previsto para maio de 2027. Sánchez segue como primeiro-ministro em funções.",
-      "resumo": "O primeiro-ministro espanhol, Pedro Sánchez, anunciou nesta segunda-feira que deixa o comando do Partido Socialista, o PSOE, um dia depois das eleições. O partido ficou com 116 cadeiras. Uma gestora vai conduzir a legenda até um congresso extraordinário.",
+      "titulo": "Warren Buffett, o “Oráculo de Omaha”, morre aos 96 anos, anuncia a Berkshire Hathaway",
+      "linhaFina": "A empresa não informou a causa da morte. O investidor deixou o comando executivo, com Greg Abel assumindo em janeiro, e a presidência do conselho em setembro. A fortuna era estimada em US$ 160 bilhões.",
+      "resumo": "O investidor americano Warren Buffett morreu nesta terça-feira, aos 96 anos, segundo a Berkshire Hathaway. A empresa não informou a causa. Ele comandou a Berkshire por mais de seis décadas e transformou uma fábrica têxtil em um conglomerado de cerca de 1 trilhão de dólares.",
       "texto": [
-        "O primeiro-ministro da Espanha em funções, Pedro Sánchez, anunciou nesta segunda-feira (30), na reunião da direção do PSOE, que deixa a secretaria-geral do partido, um dia depois das eleições gerais de domingo (29). Também confirmou que não vai assumir a cadeira de deputado, segundo o Infobae e o El Esquiú. “Desde hoje sou mais um militante”, disse, de acordo com o Infobae.",
-        "O PSOE terminou a eleição com 116 deputados, cinco a menos que em 2023, quando elegeu 121, segundo o El Diario de Madrid e o Telecinco. Manchetes do Infobae sobre a apuração indicam que o Partido Popular ganhou a eleição e que, somado ao Vox, teria maioria absoluta, e que o rei abrirá a rodada de consultas para a formação do governo.",
-        "O partido passa a ser conduzido por uma comissão gestora até um congresso extraordinário. O El Diario de Madrid e o El Esquiú falam em uma transição até maio de 2027. O Telecinco informa que dirigentes socialistas olham para Patxi López para presidir a gestora.",
-        "Sánchez continua à frente do governo em funções enquanto o novo Executivo não é formado. As reações já começaram. O ex-primeiro-ministro Felipe González considerou a decisão “lógica” e “coerente” depois do resultado, e ministros do governo em funções elogiaram Sánchez nas redes sociais, segundo o Telecinco.",
-        "Resta saber quem herda o partido: o Infobae fala em um PSOE “sem sucessor claro”. A Nevasca não encontrou, nas fontes consultadas, o resultado final detalhado do PP e do Vox nem a data do congresso, e a matéria do Infobae é marcada como em atualização."
+        "O investidor americano Warren Buffett morreu nesta terça-feira (1º), aos 96 anos, segundo comunicado da Berkshire Hathaway, divulgado pela Business Wire e reproduzido por CNBC, Fortune e Exame. A empresa informou que ele, presidente emérito do conselho, morreu em paz. Os veículos consultados dizem que a Berkshire não revelou a causa nem o local da morte.",
+        "Howard Buffett, filho de Warren e presidente do conselho, assinou o comunicado em nome da família, que perdeu um pai, avô e bisavô. O atual presidente-executivo, Greg Abel, anexou uma homenagem. Segundo a CNBC, Abel disse que a história registrará Warren como o maior investidor de todos os tempos.",
+        "Buffett começou a comprar ações da então fabricante têxtil Berkshire Hathaway em 1962 e assumiu o controle em 1965, de acordo com a Exame. A empresa virou um conglomerado com negócios em seguros, ferrovias e energia, avaliado em cerca de 1 trilhão de dólares. A CNBC e a Exame registram que ele obteve retorno anual composto de quase 20% em seis décadas, aproximadamente o dobro do S&P 500.",
+        "A sucessão foi feita em etapas. Abel assumiu como presidente-executivo em janeiro de 2026, e Buffett deixou a presidência do conselho em 18 de setembro, quando virou presidente emérito e passou o posto a Howard, segundo a Al Jazeera e a Forbes Brasil.",
+        "A fortuna de Buffett era estimada em cerca de 160 bilhões de dólares, segundo CNBC e Exame. Em 2010, ele criou com Bill e Melinda Gates o Giving Pledge, que incentiva grandes fortunas a doar a maior parte do patrimônio, e declarou que doaria mais de 99% do que tinha. A Exame informa que, em novembro, ele anunciou a transferência de ações da Berkshire a quatro fundações ligadas à família.",
+        "A Berkshire e a família vão homenagear Buffett na próxima assembleia anual da empresa, segundo o comunicado. Os textos consultados não trazem a reação das ações da Berkshire à notícia, divulgada na noite de terça."
       ],
       "fontes": [
         {
-          "nome": "Infobae",
-          "url": "https://www.infobae.com/espana/2026/11/30/pedro-sanchez-dimite-deja-su-cargo-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29n/"
+          "nome": "Business Wire (comunicado da Berkshire Hathaway)",
+          "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
         },
         {
-          "nome": "El Diario de Madrid",
-          "url": "https://www.eldiariodemadrid.es/politica/pedro-sanchez-deja-secretaria-general-psoe-elecciones-29n-2026/20261130114529148364.html"
+          "nome": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
         },
         {
-          "nome": "El Esquiú",
-          "url": "https://www.elesquiu.com/internacionales/2026/11/30/pedro-sanchez-renuncia-al-psoe-y-a-su-banca-tras-la-derrota-electoral-605320.html"
+          "nome": "Exame",
+          "url": "https://exame.com/invest/mercados/oraculo-de-omaha-warren-buffett-morre-aos-96-anos/"
         },
         {
-          "nome": "Telecinco",
-          "url": "https://telecinco.es/noticias/espana/20261130/ultima-hora-analisis-elecciones-generales-espana-2026_18_020848842.html"
+          "nome": "Fortune",
+          "url": "https://fortune.com/2026/12/01/warren-buffett-dead-obituary/"
+        },
+        {
+          "nome": "Mixvale",
+          "url": "https://www.mixvale.com.br/2026/12/01/warren-buffett-morre-aos-96-anos-confirma-berkshire-hathaway/"
+        },
+        {
+          "nome": "Al Jazeera (saída da presidência do conselho)",
+          "url": "https://www.aljazeera.com/economy/2026/9/18/warren-buffett-steps-down-as-berkshire-hathaway-chairman"
         }
       ],
       "imagem": {
-        "arquivo": "img/ed-2026-12-01/mundo-1.jpg",
-        "legenda": "Pedro Sánchez preside a reunião do Conselho de Ministros da Espanha de 7 de janeiro de 2025, em Madri, em foto de arquivo",
-        "credito": "Pool Moncloa/Borja Puig de la Bellacasa",
-        "origem": "https://commons.wikimedia.org/wiki/File:Primer_Consejo_de_Ministros_de_2025.jpg",
-        "licenca": "https://www.lamoncloa.gob.es/Paginas/es_AvisoLegal.aspx",
-        "rotuloLicenca": "Reprodução autorizada com indicação da fonte e da data"
-      }
-    },
-    {
-      "secao": "Espanha",
-      "titulo": "YPF, Eni e XRG assinam a decisão final de investimento do Argentina LNG, de US$ 50,75 bilhões, o maior projeto privado da história argentina",
-      "linhaFina": "O acordo foi assinado em Buenos Aires com a presença do presidente Javier Milei. O projeto prevê produzir e exportar gás natural liquefeito da formação de Vaca Muerta.",
-      "resumo": "A petroleira argentina YPF e as sócias Eni, da Itália, e XRG, dos Emirados Árabes, assinaram nesta segunda-feira a decisão final de investimento do projeto Argentina LNG. São 50,75 bilhões de dólares para exportar gás liquefeito de Vaca Muerta.",
-      "texto": [
-        "A petroleira estatal argentina YPF e as sócias Eni, da Itália, e XRG, braço de gás da estatal ADNOC, dos Emirados Árabes, assinaram nesta segunda-feira (30) a decisão final de investimento do projeto Argentina LNG, segundo o Infobae e a agência EFE. O valor previsto é de US$ 50,75 bilhões, o que faz dele o maior investimento privado da história argentina, segundo o Infobae.",
-        "A cerimônia foi no Palácio Libertad, em Buenos Aires, e contou com mais de 500 convidados e delegações internacionais, segundo o El Sol. Estavam no palco o presidente e CEO da YPF, Horacio Marín, o CEO da Eni, Claudio Descalzi, e Mohamed Al Aryani, presidente da divisão internacional de gás da XRG. O presidente Javier Milei falou na assinatura e arredondou o valor para 51 bilhões, em discurso publicado pela Casa Rosada.",
-        "Na tribuna, Milei classificou o investimento como “la inversión más grande de la historia argentina”, segundo a Casa Rosada. Também estavam na cerimônia a presidente da Eni, Giuseppina Di Foggia, e o diretor de operações da empresa, Guido Brusco, de acordo com o El Sol.",
-        "O projeto prevê produzir e exportar gás natural liquefeito (GNL) de Vaca Muerta, a formação de hidrocarbonetos do sul do país, segundo a EFE. Marín, visivelmente emocionado, chamou o dia de “bisagra” para a Argentina, segundo o Examedia, que informa que a meta é fazer do país o sexto maior exportador de GNL do mundo.",
-        "A assinatura marca o início da fase de execução, e não da operação, segundo o Alerta Digital. O Examedia diz que foram quase dois anos de trabalho e um contrato de 3.200 páginas. As matérias consultadas não trazem cronograma de produção nem críticas ao acordo."
-      ],
-      "fontes": [
-        {
-          "nome": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/11/30/argentina-lng-se-firmo-el-historico-acuerdo-que-permitira-concretar-la-mayor-inversion-privada-de-la-historia-del-pais/"
-        },
-        {
-          "nome": "EFE (via Yahoo Notícias)",
-          "url": "https://es-us.noticias.yahoo.com/ypf-eni-compa%C3%B1%C3%ADa-emirat%C3%AD-firman-160929480.html"
-        },
-        {
-          "nome": "Casa Rosada",
-          "url": "https://www.casarosada.gob.ar/slider-principal/51448-discurso-del-presidente-javier-milei-en-la-firma-del-acuerdo-entre-ypf-eni-y-xrg-para-el-desarrollo-del-megaproyecto-de-inversion-argentina-lng-en-el-palacio-libertad"
-        },
-        {
-          "nome": "El Sol",
-          "url": "https://www.elsol.com.ar/el-pais/se-firmo-el-acuerdo-por-us50-mil-millones-para-el-megaproyecto-argentina-lng/"
-        },
-        {
-          "nome": "Examedia",
-          "url": "https://www.examedia.com.ar/portada/post/88334044"
-        }
-      ],
-      "imagem": {
-        "arquivo": "img/ed-2026-12-01/mundo-2.jpg",
-        "legenda": "Javier Milei discursa na Conferência de Ação Política Conservadora (CPAC) de 2025, em Maryland, nos Estados Unidos, em foto de arquivo",
-        "credito": "Gage Skidmore",
-        "origem": "https://commons.wikimedia.org/wiki/File:Javier_Milei_(54360813463).jpg",
-        "licenca": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "rotuloLicenca": "CC BY-SA 2.0"
+        "arquivo": "img/ed-2026-12-02/mundo-1.jpg",
+        "legenda": "Ilustração gerada por IA, sem relação com um local real.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
       }
     }
   ],
   "cultura": [],
   "paraEntender": {
-    "titulo": "Anistia, indulto e graça: quem decide cada um",
+    "titulo": "Como se escolhe um ministro do Supremo",
     "itens": [
-      "Anistia. É uma lei votada pelo Congresso Nacional que perdoa crimes de um grupo de pessoas. Depois de aprovada, vai à sanção ou ao veto do presidente da República.",
-      "Indulto. É um decreto do presidente da República, previsto no artigo 84 da Constituição, que perdoa a pena de um grupo de condenados. Costuma ser assinado no fim do ano.",
-      "Graça. É o indulto individual, concedido a uma pessoa em particular.",
-      "Comutação. Reduz a pena, sem apagá-la.",
-      "O que Valdemar propõe. Segundo o SBT News, um indulto presidencial no lugar da anistia, para libertar militares, mulheres e outros presos. Na prática, a decisão sai do Congresso e vai para o presidente.",
-      "O que diz Edinho Silva. Para o presidente do PT, a anistia não estava em pauta; a intenção, segundo ele, era aproximar parte da bancada do PL do governo, de acordo com o SBT News.",
-      "O que falta. Nos textos consultados não há resposta do Planalto ao pedido de indulto nem data nova para a reunião."
+      "Quem indica. O presidente da República escolhe o nome. Quem aprova é o Senado, que precisa de pelo menos 41 votos, a maioria absoluta da Casa, segundo o InfoMoney.",
+      "Sabatina e votação. Antes do plenário, o indicado passa pela sabatina no Senado, como ocorreu com Jorge Messias.",
+      "Mandato. O Supremo tem 11 ministros com cargo vitalício. A aposentadoria é compulsória aos 75 anos, de acordo com o InfoMoney.",
+      "A vaga de hoje. Luís Roberto Barroso anunciou a aposentadoria antecipada em 9 de outubro de 2025, segundo o JOTA e o Congresso em Foco.",
+      "O que já aconteceu. Lula indicou o advogado-geral da União, Jorge Messias, e o Senado o rejeitou em abril de 2026. Segundo a Folha, não havia rejeição assim desde o século 19.",
+      "Quem está no páreo. Segundo a Folha, o presidente do Senado, Davi Alcolumbre, sinalizou que só Luís Felipe Salomão, presidente do STJ, e Ney Bello, desembargador do TRF-1, teriam votos.",
+      "O que falta. Não há data para a indicação, que pode ficar para 2027, segundo o InfoMoney. Nos textos consultados não há declaração pública de Lula ou do Planalto."
     ]
   },
   "breves": [
     {
-      "texto": "Israel. Gadi Eisenkot, encarregado de formar o próximo governo, tem até 6 de dezembro, com possível prorrogação até 20 de dezembro. Se falhar, Benjamin Netanyahu volta a ter a chance de tentar, segundo o IBTimes.",
+      "texto": "Moro. A ministra Cármen Lúcia, do STF, intimou o senador Sergio Moro (PL) a depor em 15 de dezembro, por videoconferência, na ação penal em que ele responde por suposta calúnia contra Gilmar Mendes. O interrogatório está marcado para as 12h, depois de seis testemunhas da defesa, segundo o Metrópoles.",
       "fonte": {
-        "nome": "IBTimes",
-        "url": "https://www.ibtimes.co.uk/netanyahu-iran-warning-eisenkot-unity-government-1832534"
+        "nome": "Metrópoles",
+        "url": "https://www.metropoles.com/colunas/grande-angular/carmen-lucia-intima-moro-para-depor-em-acao-por-calunia-contra-gilmar"
       }
     },
     {
-      "texto": "Mato Grosso. Dezenove prefeituras começam 2027 com proteção menor contra a queda do FPM, segundo o Fatos de MT, porque o corte no ganho garantido pela regra de transição sobe para 40%.",
+      "texto": "Segurança. A PEC da Segurança Pública, aprovada pelo Senado em 3 de novembro por 75 votos a 0, ainda aguarda a promulgação pelo Congresso Nacional, segundo a Agência Gov e o Brasil de Fato.",
       "fonte": {
-        "nome": "Fatos de MT",
-        "url": "https://www.fatosdematogrosso.com.br/geral/dezenove-prefeituras-de-mt-terao-participacao-menor-nos-repasses-do-fpm-em-2027/19596"
+        "nome": "Agência Gov",
+        "url": "https://agenciagov.ebc.com.br/noticias/202611/pec-da-seguranca-publica-e-aprovada-por-unanimidade-no-senado-federal"
       }
     },
     {
-      "texto": "Espanha. Manchetes do Infobae sobre a apuração das eleições de domingo indicam que o rei abrirá consultas e que o líder do PP, Alberto Núñez Feijóo, poderia ser empossado presidente do Governo no fim de janeiro.",
+      "texto": "Trabalho. Em 16 de dezembro, a jornada máxima cai de 44 para 42 horas semanais, com dois dias de descanso remunerado. As 40 horas passam a valer em 16 de dezembro de 2027, segundo a Gazeta SP e a Solides.",
       "fonte": {
-        "nome": "Infobae",
-        "url": "https://www.infobae.com/espana/2026/11/30/pedro-sanchez-dimite-deja-su-cargo-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29n/"
+        "nome": "Gazeta SP",
+        "url": "https://www.gazetasp.com.br/cotidiano/empresas-que-nao-fizerem-acordo-ate-dezembro-terao-de-adotar-jornada-de-40-horas-semanais/"
       }
     }
   ],
   "editorial": {
     "secao": "Editorial",
     "linhaFina": "Opinião",
-    "resumo": "Valdemar Costa Neto trocou a anistia pelo indulto e quer remarcar a conversa com Lula. Para a Nevasca, Bolsonaro é preso político, condenado em julgamento viciado. O indulto não é confissão de culpa. É a saída mais prática e pacífica, já que anular o processo é quase impossível.",
-    "titulo": "Indulto é caminho, não confissão de culpa",
+    "resumo": "A PF só olhou o que o Supremo deixou, e agora a PGR diz que não basta. Citação em celular não é acusação, mas relatório incompleto não livra ninguém, nem protege quem foi citado. A análise inteira interessa a todos.",
+    "titulo": "Citado não é culpado, mas relatório pela metade não ajuda ninguém",
     "texto": [
-      "O pedido de Valdemar Costa Neto não custa nada e rende de qualquer jeito. Se Lula aceitar o indulto, o presidente do PL entrega à sua base o que ela quer. Se recusar, Valdemar poderá dizer que tentou soltar Bolsonaro e que quem não quis foi o PT. A Nevasca não afirma que seja esse o plano. Afirma que é esse o efeito: a reunião que ele mesmo cancelou no domingo voltou na segunda como pedido de indulto, antes de ter data, lista ou resposta.",
-      "Os conservadores conhecem esse caminho. O fundador do Novo, João Amoêdo, acabou fora do partido que criou depois que a ala conservadora cobrou coerência e assumiu o comando. Quem fala em nome de uma causa sem procuração da base paga com a confiança dela. Valdemar tenta agora reconstruí-la como arauto de Bolsonaro, mas a base vai lembrar que ele ficou preso no mensalão e foi beneficiado por um indulto de Dilma Rousseff. Conhece o instrumento por dentro, e é por isso que precisa explicá-lo melhor.",
-      "Para esta Nevasca, o caso de Bolsonaro nunca foi de clemência. É de justiça. Entendemos que ele é preso político, condenado em julgamento viciado e inconstitucional, como a maioria dos presos do 8 de janeiro, que nem deveriam estar onde estão. A Escritura é dura com isso: quem justifica o perverso e quem condena o justo são igualmente abomináveis ao Senhor (Provérbios 17.15). O magistrado de Romanos 13 é terror para as más obras, não para as boas (13.3-4). E Calvino ensinava, nas Institutas (IV.20), que o governante existe para proteger os inocentes e conter os culpados, e não o contrário.",
-      "Por isso o indulto não pode ser vendido como favor. Pedir clemência é aceitar a condenação, e a Nevasca não a aceita. Mas anular o processo é, na prática, quase impossível, e o indulto é a ferramenta que está na mão do presidente para resolver o caso de forma mais rápida e pacífica. Aceitar o caminho não é aceitar a sentença. Justamente por isso a conversa com Lula tem de ser às claras: que Valdemar diga quem entra e com que critério, e que Lula responda. Se for só palco, quem paga é quem está preso."
+      "A PGR pediu que a Polícia Federal refaça com mais profundidade os relatórios sobre quatro ministros do Supremo citados no celular de Daniel Vorcaro. O motivo, segundo a Procuradoria, é que a PF trabalhou sob restrições. A Nevasca não acusa ninguém. Ser citado numa conversa não é crime, e o relatório sobre André Mendonça, o único público, diz que não houve comunicação direta com o banqueiro.",
+      "É justamente por isso que a análise completa interessa a todos. Se não há nada, a PF mostra o contexto inteiro e o ministro sai limpo, com prova na mão. Se há algo, o país precisa saber. Um relatório pela metade deixa o citado sob suspeita sem direito de se defender e deixa o cidadão sem resposta. Provérbios 18.17 diz que quem fala primeiro parece ter razão até que o outro chega e examina. Examinar é o trabalho que falta.",
+      "Há ainda uma questão de princípio. A Polícia Federal elaborou os relatórios sobre integrantes do tribunal dentro das diretrizes fixadas pelo próprio presidente do tribunal. Pode ter sido a decisão mais prudente, e Fachin tem direito de explicá-la. Mas o brasileiro comum, que tem o celular vasculhado sem pedir licença, enxerga a diferença de tratamento e não precisa de curso de Direito para isso.",
+      "O plenário deve decidir ainda este ano quem relata o caso. Que a decisão seja tomada à vista de todos, com os votos justificados e sem acerto de bastidor. O tribunal que julga todo mundo só pede respeito se aceitar ser examinado do mesmo jeito."
     ]
   }
 }
