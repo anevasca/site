@@ -1,0 +1,195 @@
+[
+ {
+  "quem": "maressa",
+  "n": 1,
+  "texto": "Oi, eu sou Maressa Neves.",
+  "secao": "Abertura"
+ },
+ {
+  "quem": "junior",
+  "n": 1,
+  "texto": "E eu sou Junior Neves.",
+  "antes": "Maressa: Oi, eu sou Maressa Neves."
+ },
+ {
+  "quem": "maressa",
+  "n": 2,
+  "texto": "Hoje é quinta-feira, 3 de dezembro, e está no ar A Nevasca em 10 Minutos. Lula só vai indicar o novo ministro do Supremo em 2027, diz Alcolumbre. A Polícia Federal indicia Daniel Vorcaro e mais 13 pessoas. O PIB cai 0,4%, a primeira queda desde 2021. A ex-primeira-dama do Paraguai é presa. E morre o ator Michael Caine. No fim, o editorial, com o Neves.",
+  "antes": "Junior: E eu sou Junior Neves."
+ },
+ {
+  "quem": "maressa",
+  "n": 3,
+  "texto": "O presidente do Senado, Davi Alcolumbre, disse nesta quarta-feira que o presidente Lula só vai indicar o novo ministro do Supremo em 2027. Ele falou depois de se reunir com Lula. A vaga está aberta desde outubro de 2025, quando Luís Roberto Barroso se aposentou.",
+  "secao": "Supremo"
+ },
+ {
+  "quem": "junior",
+  "n": 2,
+  "texto": "Alcolumbre contou que a sugestão de adiar foi dele. O recesso do Congresso começa em 23 de dezembro, e o tempo, segundo ele, é curto. A pauta de fim de ano está tomada pelo Orçamento de 2027 e pela PEC do ajuste fiscal. Ele disse que Lula aceitou e entendeu.",
+  "antes": "Maressa: O presidente do Senado, Davi Alcolumbre, disse nesta quarta-feira que o presidente Lula só vai indicar o novo ministro do Supremo em 2027. Ele falou depois de se reunir com Lula. A vaga está aberta desde outubro de 2025, quando Luís Roberto Barroso se aposentou."
+ },
+ {
+  "quem": "maressa",
+  "n": 4,
+  "texto": "Nos textos consultados não há declaração do presidente nem do Planalto. A única versão do que foi combinado é a de Alcolumbre. E ela contraria o que o governo dizia em maio, quando o ministro Wellington Dias chamou de maluquice deixar a vaga para o ano seguinte, segundo a Revista Oeste.",
+  "antes": "Junior: Alcolumbre contou que a sugestão de adiar foi dele. O recesso do Congresso começa em 23 de dezembro, e o tempo, segundo ele, é curto. A pauta de fim de ano está tomada pelo Orçamento de 2027 e pela PEC do ajuste fiscal. Ele disse que Lula aceitou e entendeu."
+ },
+ {
+  "quem": "junior",
+  "n": 3,
+  "texto": "O Senado rejeitou Jorge Messias em abril, por 42 votos a 34. Os veículos divergem sobre o nome que Alcolumbre prefere: O Tempo diz que ele sugeriu Luís Felipe Salomão, e a GPS Brasília afirma que ele ainda defende Rodrigo Pacheco. O Tempo registra que a vacância já causou empates na Primeira Turma.",
+  "antes": "Maressa: Nos textos consultados não há declaração do presidente nem do Planalto. A única versão do que foi combinado é a de Alcolumbre. E ela contraria o que o governo dizia em maio, quando o ministro Wellington Dias chamou de maluquice deixar a vaga para o ano seguinte, segundo a Revista Oeste."
+ },
+ {
+  "quem": "maressa",
+  "n": 5,
+  "texto": "E a pressão por uma mulher negra no Supremo cresce. Ao encerrar um encontro de juízes negros, o presidente da Corte, Edson Fachin, disse que há magistradas negras à altura do tribunal, segundo O Tempo. A Corte teve só 3 ministras em 135 anos, e a única em atividade é Cármen Lúcia.",
+  "antes": "Junior: O Senado rejeitou Jorge Messias em abril, por 42 votos a 34. Os veículos divergem sobre o nome que Alcolumbre prefere: O Tempo diz que ele sugeriu Luís Felipe Salomão, e a GPS Brasília afirma que ele ainda defende Rodrigo Pacheco. O Tempo registra que a vacância já causou empates na Primeira Turma."
+ },
+ {
+  "quem": "junior",
+  "n": 4,
+  "texto": "Alcolumbre negou ter dito que o Senado não aprovaria uma mulher. Chamou o relato de falso e disse que não faria distinção de gênero. Segundo a GPS Brasília e o Diário de S.Paulo, o Planalto não tomou decisão oficial.",
+  "antes": "Maressa: E a pressão por uma mulher negra no Supremo cresce. Ao encerrar um encontro de juízes negros, o presidente da Corte, Edson Fachin, disse que há magistradas negras à altura do tribunal, segundo O Tempo. A Corte teve só 3 ministras em 135 anos, e a única em atividade é Cármen Lúcia."
+ },
+ {
+  "quem": "maressa",
+  "n": 6,
+  "texto": "Na segunda-feira, a Polícia Federal indiciou o ex-banqueiro Daniel Vorcaro e outras 13 pessoas no inquérito sobre A Turma, grupo suspeito de monitorar alvos, obter informações sigilosas e intimidar desafetos, segundo a CNN Brasil. O relatório, de 430 páginas, foi enviado ao Supremo sob sigilo.",
+  "secao": "Caso Master",
+  "antes": "Junior: Alcolumbre negou ter dito que o Senado não aprovaria uma mulher. Chamou o relato de falso e disse que não faria distinção de gênero. Segundo a GPS Brasília e o Diário de S.Paulo, o Planalto não tomou decisão oficial."
+ },
+ {
+  "quem": "junior",
+  "n": 5,
+  "texto": "Entre os indiciados estão o pai, Henrique Vorcaro, e o cunhado, Fabiano Zettel. Os 3 estão presos, segundo a Gazeta do Povo. A lista tem ainda 5 policiais federais, 2 da ativa e 3 aposentados.",
+  "antes": "Maressa: Na segunda-feira, a Polícia Federal indiciou o ex-banqueiro Daniel Vorcaro e outras 13 pessoas no inquérito sobre A Turma, grupo suspeito de monitorar alvos, obter informações sigilosas e intimidar desafetos, segundo a CNN Brasil. O relatório, de 430 páginas, foi enviado ao Supremo sob sigilo."
+ },
+ {
+  "quem": "maressa",
+  "n": 7,
+  "texto": "A lista não chega a políticos nem a ministros. A Gazeta do Povo diz que, embora as investigações tenham alcançado autoridades em fases anteriores, este indiciamento se restringe ao entorno de Vorcaro e a policiais.",
+  "antes": "Junior: Entre os indiciados estão o pai, Henrique Vorcaro, e o cunhado, Fabiano Zettel. Os 3 estão presos, segundo a Gazeta do Povo. A lista tem ainda 5 policiais federais, 2 da ativa e 3 aposentados."
+ },
+ {
+  "quem": "junior",
+  "n": 6,
+  "texto": "A defesa de Vorcaro disse estar inconformada e afirmou que a PF criou uma história fantasiosa para sustentar a prisão. Os advogados também criticaram a divulgação de trechos do relatório, que corre sob sigilo.",
+  "antes": "Maressa: A lista não chega a políticos nem a ministros. A Gazeta do Povo diz que, embora as investigações tenham alcançado autoridades em fases anteriores, este indiciamento se restringe ao entorno de Vorcaro e a policiais."
+ },
+ {
+  "quem": "junior",
+  "n": 7,
+  "texto": "Na economia, o PIB brasileiro caiu 0,4% no terceiro trimestre, segundo o IBGE. É a primeira queda desde 2021, e o mercado esperava recuo de 0,3%. A sequência de 20 trimestres de alta chegou ao fim.",
+  "secao": "Economia"
+ },
+ {
+  "quem": "maressa",
+  "n": 8,
+  "texto": "Os serviços caíram 0,4%, e o comércio, 1,3%. A indústria cresceu 1%, e a agropecuária, 0,6%. O consumo das famílias recuou 0,1%, e os investimentos, 0,7%. Na comparação com o ano passado, o PIB ainda subiu 1,1%.",
+  "antes": "Junior: Na economia, o PIB brasileiro caiu 0,4% no terceiro trimestre, segundo o IBGE. É a primeira queda desde 2021, e o mercado esperava recuo de 0,3%. A sequência de 20 trimestres de alta chegou ao fim."
+ },
+ {
+  "quem": "junior",
+  "n": 8,
+  "texto": "A Gazeta do Povo aponta os juros altos. A Selic caiu de 15% para 13,75% desde março, mas o Banco Central parou em novembro, e as dívidas consumiram um recorde de 29% da renda das famílias em setembro.",
+  "antes": "Maressa: Os serviços caíram 0,4%, e o comércio, 1,3%. A indústria cresceu 1%, e a agropecuária, 0,6%. O consumo das famílias recuou 0,1%, e os investimentos, 0,7%. Na comparação com o ano passado, o PIB ainda subiu 1,1%."
+ },
+ {
+  "quem": "maressa",
+  "n": 9,
+  "texto": "No mercado, o Ibovespa caiu 1,15% e fechou aos 172.625 pontos, o segundo dia seguido de queda. O dólar ficou estável, a R$ 5,59.",
+  "antes": "Junior: A Gazeta do Povo aponta os juros altos. A Selic caiu de 15% para 13,75% desde março, mas o Banco Central parou em novembro, e as dívidas consumiram um recorde de 29% da renda das famílias em setembro."
+ },
+ {
+  "quem": "maressa",
+  "n": 10,
+  "texto": "No Paraguai, a ex-primeira-dama Leticia Ocampos foi presa na terça-feira, em Assunção, por suspeita de enriquecimento ilícito e lavagem de dinheiro. Ela é mulher do ex-presidente Santiago Peña, que está em prisão preventiva depois do impeachment.",
+  "secao": "Mundo"
+ },
+ {
+  "quem": "junior",
+  "n": 9,
+  "texto": "O mandado cita 7 pagamentos em dinheiro, que somam US$ 350 mil, ligados a uma casa de veraneio do casal. Na quarta, o Ministério Público a denunciou formalmente, e os promotores pediram que ela cumpra a prisão em casa, segundo a Reuters.",
+  "antes": "Maressa: No Paraguai, a ex-primeira-dama Leticia Ocampos foi presa na terça-feira, em Assunção, por suspeita de enriquecimento ilícito e lavagem de dinheiro. Ela é mulher do ex-presidente Santiago Peña, que está em prisão preventiva depois do impeachment."
+ },
+ {
+  "quem": "maressa",
+  "n": 11,
+  "texto": "O advogado dela disse que Ocampos não tem salário e que não poderia explicar a origem dos pagamentos. As fontes que consultamos não informam quando a Justiça decide sobre a prisão em casa.",
+  "antes": "Junior: O mandado cita 7 pagamentos em dinheiro, que somam US$ 350 mil, ligados a uma casa de veraneio do casal. Na quarta, o Ministério Público a denunciou formalmente, e os promotores pediram que ela cumpra a prisão em casa, segundo a Reuters."
+ },
+ {
+  "quem": "junior",
+  "n": 10,
+  "texto": "Na Espanha, o Tribunal Supremo começou a analisar na terça-feira os recursos contra a absolvição de Daniel Alves, acusado de agressão sexual em uma boate de Barcelona. O Ministério Público e a acusação particular querem derrubar a decisão de 2025.",
+  "antes": "Maressa: O advogado dela disse que Ocampos não tem salário e que não poderia explicar a origem dos pagamentos. As fontes que consultamos não informam quando a Justiça decide sobre a prisão em casa."
+ },
+ {
+  "quem": "maressa",
+  "n": 12,
+  "texto": "O Supremo espanhol tem limites legais para reexaminar provas, e não há data para a decisão. A Band lembra que absolvição por falta de provas não significa que o relato da denunciante seja falso.",
+  "antes": "Junior: Na Espanha, o Tribunal Supremo começou a analisar na terça-feira os recursos contra a absolvição de Daniel Alves, acusado de agressão sexual em uma boate de Barcelona. O Ministério Público e a acusação particular querem derrubar a decisão de 2025."
+ },
+ {
+  "quem": "maressa",
+  "n": 13,
+  "texto": "Morreu o ator britânico Michael Caine, aos 93 anos, em Londres. A família disse que ele partiu em paz, em casa, ao lado da esposa, dos filhos e dos netos. A causa não foi divulgada.",
+  "secao": "Cultura"
+ },
+ {
+  "quem": "junior",
+  "n": 11,
+  "texto": "Caine ganhou 2 Oscars de coadjuvante, por Hannah e Suas Irmãs e por Regras da Vida. Para uma geração mais nova, foi o Alfred, o mordomo de Bruce Wayne, nos filmes de Batman, e trabalhou com Christopher Nolan em A Origem, Interestelar e Tenet.",
+  "antes": "Maressa: Morreu o ator britânico Michael Caine, aos 93 anos, em Londres. A família disse que ele partiu em paz, em casa, ao lado da esposa, dos filhos e dos netos. A causa não foi divulgada."
+ },
+ {
+  "quem": "maressa",
+  "n": 14,
+  "texto": "Ele estava aposentado desde outubro de 2023. Segundo a CNN Brasil, Pádua Moreira, a voz do ator no Brasil, morreu 2 dias antes.",
+  "antes": "Junior: Caine ganhou 2 Oscars de coadjuvante, por Hannah e Suas Irmãs e por Regras da Vida. Para uma geração mais nova, foi o Alfred, o mordomo de Bruce Wayne, nos filmes de Batman, e trabalhou com Christopher Nolan em A Origem, Interestelar e Tenet."
+ },
+ {
+  "quem": "junior",
+  "n": 12,
+  "texto": "Nos games, Xenoblade Chronicles 3, em edição para o Switch 2, chega nesta quinta-feira. E o The Game Awards será na quinta-feira da semana que vem, às 21h30, em Brasília. GTA 6 lidera com 8 indicações, incluindo Jogo do Ano.",
+  "secao": "Games",
+  "antes": "Maressa: Ele estava aposentado desde outubro de 2023. Segundo a CNN Brasil, Pádua Moreira, a voz do ator no Brasil, morreu 2 dias antes."
+ },
+ {
+  "quem": "maressa",
+  "n": 15,
+  "texto": "No editorial de hoje, Uma cadeira vazia por falta de calendário. Com o Neves.",
+  "secao": "Editorial",
+  "antes": "Junior: Nos games, Xenoblade Chronicles 3, em edição para o Switch 2, chega nesta quinta-feira. E o The Game Awards será na quinta-feira da semana que vem, às 21h30, em Brasília. GTA 6 lidera com 8 indicações, incluindo Jogo do Ano."
+ },
+ {
+  "quem": "junior",
+  "n": 13,
+  "texto": "Em maio, o ministro Wellington Dias chamou de maluquice a ideia de deixar a vaga do Supremo para 2027. Em dezembro, o governo aceitou exatamente isso. O presidente do Senado diz que não há tempo para uma sabatina antes do recesso, e Lula, segundo ele, concordou. Ninguém no Planalto explicou publicamente a mudança de posição.",
+  "antes": "Maressa: No editorial de hoje, Uma cadeira vazia por falta de calendário. Com o Neves."
+ },
+ {
+  "quem": "junior",
+  "n": 14,
+  "texto": "Há um custo concreto: a vacância causou empates em julgamentos da Primeira Turma. Um tribunal que decide sobre eleição, orçamento e prisão não deveria funcionar com uma cadeira vazia por conveniência de calendário."
+ },
+ {
+  "quem": "junior",
+  "n": 15,
+  "texto": "O argumento do tempo curto é verdadeiro e incompleto. O Senado achou espaço em novembro para votar o ajuste fiscal e achará em dezembro para o Orçamento. Prioridade é escolha, e a escolha foi não priorizar o Supremo."
+ },
+ {
+  "quem": "junior",
+  "n": 16,
+  "texto": "O país não precisa de pressa, precisa de critério. Que Lula e o Senado digam em público quais são os requisitos, quem está em consideração e por que a vaga pode esperar."
+ },
+ {
+  "quem": "maressa",
+  "n": 16,
+  "texto": "Eu sou Maressa Neves, e este foi A Nevasca em 10 Minutos. As matérias completas, com todas as fontes, estão em anevasca.com.br. Obrigada pela companhia e até amanhã!",
+  "secao": "Encerramento",
+  "antes": "Junior: O país não precisa de pressa, precisa de critério. Que Lula e o Senado digam em público quais são os requisitos, quem está em consideração e por que a vaga pode esperar."
+ }
+]

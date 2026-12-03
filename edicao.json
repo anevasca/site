@@ -1,18 +1,23 @@
 {
-  "data": "2026-12-02",
-  "dataExtenso": "Quarta-feira, 2 de dezembro de 2026",
-  "numero": 15,
-  "atualizadoEm": "01/12/2026, 23h59 (Brasília)",
+  "data": "2026-12-03",
+  "dataExtenso": "Quinta-feira, 3 de dezembro de 2026",
+  "numero": 16,
+  "atualizadoEm": "02/12/2026, 22h00 (Brasília)",
   "indicadores": [
     {
       "rotulo": "Dólar",
       "valor": "R$ 5,59",
-      "nota": "Fechamento de terça, 01/12; Rádio Pampa e Agora Litoral"
+      "nota": "Fechamento de quarta, 02/12; alta de 0,01%; Money Times e O Repórter"
     },
     {
       "rotulo": "Ibovespa",
-      "valor": "174.631 pts",
-      "nota": "Fechamento de terça, 01/12; queda de 2,08%; Metro News"
+      "valor": "172.625 pts",
+      "nota": "Fechamento de quarta, 02/12; queda de 1,15%; Money Times e O Repórter"
+    },
+    {
+      "rotulo": "PIB 3º tri",
+      "valor": "-0,4%",
+      "nota": "Divulgado em 02/12 pelo IBGE; primeira queda desde 2021; Gazeta do Povo e Tribuna PR"
     },
     {
       "rotulo": "IPCA 2026 (Focus)",
@@ -22,84 +27,112 @@
   ],
   "manchete": {
     "secao": "Política",
-    "titulo": "Lula adia a indicação de Salomão ao STF depois de racha entre ministros; Alcolumbre restringe a escolha a dois nomes",
-    "linhaFina": "O presidente estava perto de fechar o nome do presidente do STJ, mas recuou depois da reação de ministros do Supremo e de aliados. Segundo a Folha, o presidente do Senado só vê votos para Salomão e para o desembargador Ney Bello.",
-    "resumo": "O presidente Lula adiou a indicação do presidente do STJ, Luís Felipe Salomão, para a vaga de Barroso no Supremo. Ministros da Corte divergem sobre o nome. Segundo a Folha, o presidente do Senado, Davi Alcolumbre, sinalizou que só Salomão e o desembargador Ney Bello teriam votos para ser aprovados.",
+    "titulo": "Lula só indicará o novo ministro do STF em 2027, diz Alcolumbre; vaga de Barroso fica aberta por mais de um ano",
+    "linhaFina": "O presidente do Senado afirmou que sugeriu o adiamento porque falta tempo até o recesso, e que Lula aceitou. A decisão deixa o Supremo com 10 ministros e empurra para o ano que vem a disputa entre Salomão, Pacheco e uma indicação feminina.",
+    "resumo": "O presidente do Senado, Davi Alcolumbre, disse nesta quarta-feira que Lula só indicará o novo ministro do STF em 2027. Segundo ele, o prazo até o recesso é curto e o presidente aceitou o adiamento. Nos textos consultados não há declaração do Planalto.",
     "texto": [
-      "O presidente Luiz Inácio Lula da Silva (PT) adiou a escolha do presidente do Superior Tribunal de Justiça (STJ), Luís Felipe Salomão, para a vaga aberta no Supremo Tribunal Federal (STF) com a aposentadoria de Luís Roberto Barroso, segundo a Folha de S.Paulo, reproduzida pelo Correio Braziliense, pelo Estado de Minas e pelo Jornal de Brasília. Lula estava prestes a fechar o nome, e a decisão foi suspensa na noite de segunda-feira (30), depois que ministros da Corte e aliados do governo reagiram à possibilidade.",
-      "Salomão tem o apoio do ministro Alexandre de Moraes e do presidente do Senado, Davi Alcolumbre (União Brasil-AP). De acordo com a Folha, nenhum ministro do STF vetou o nome dele, o que ampliou o favoritismo. O preferido de Flávio Dino e de Gilmar Mendes é o desembargador federal Ney Bello, do Tribunal Regional Federal da 1ª Região (TRF-1). Um esforço para encontrar um nome de consenso entre a cúpula do Senado e ministros do Supremo não teve sucesso, segundo o mesmo jornal.",
-      "Na coluna de Mônica Bergamo, também na Folha, segundo o InfoMoney, Alcolumbre sinalizou a Lula que apenas Salomão e Bello teriam condições de obter a aprovação dos senadores. A indicação exige pelo menos 41 votos, a maioria absoluta do Senado. Segundo a avaliação citada pela Folha, Bello poderia enfrentar resistência por ser próximo de Dino, autor de decisões duras sobre emendas parlamentares, e por ter relação ruim com Kassio Nunes Marques, influente entre senadores de oposição. Alcolumbre também excluiu o nome de Rodrigo Mudrovitsch, presidente da Corte Interamericana de Direitos Humanos e próximo de Gilmar.",
-      "A Folha informa que pesou, para o adiamento, o argumento de que indicar Salomão colidiria com a proposta de reforma do Judiciário. Aliados também alertaram que nomear alguém sem o aval prévio do Senado poderia levar a nova derrota, como a de Jorge Messias, rejeitado pelos senadores em abril, o que não acontecia desde o século 19. À medida que Salomão crescia, outros aliados se mobilizaram pela nomeação de uma mulher, com apoio da primeira-dama, Janja. Pelo relato de aliados, Lula também avalia priorizar a composição com o Congresso e indicar um homem. Segundo o InfoMoney, o presidente disse a interlocutores na segunda-feira que prefere Salomão, mas a preferência ainda não é uma decisão.",
-      "O Globo, em texto republicado pelo Terra Brasil Notícias, informa que auxiliares próximos de Lula passaram a chamar de “consórcio” a atuação coordenada de Alcolumbre, Moraes e Cristiano Zanin para convencê-lo a indicar Salomão. O jornal afirma que Gilmar Mendes não foi consultado antes das conversas, o que teria causado indignação no decano. Ainda segundo O Globo, Moraes já havia defendido Salomão em 2023, nas vagas de Ricardo Lewandowski e de Rosa Weber, e Lula escolheu Zanin e Dino.",
-      "A vaga está aberta desde a aposentadoria antecipada de Barroso, anunciada em 9 de outubro de 2025. O InfoMoney diz que não há data definida para a indicação, que pode ficar para 2027, e lembra que o Congresso é renovado em fevereiro, com uma composição que o texto descreve como mais favorável à oposição. O Supremo tem 11 ministros, e o nome indicado precisa passar pela sabatina e pelo plenário do Senado.",
-      "Nos textos consultados não há declaração pública de Lula nem do Planalto sobre o adiamento. A reportagem da Folha também não informa a posição de Zanin ou de Luiz Fux sobre os nomes em disputa."
+      "O presidente do Senado, Davi Alcolumbre (União Brasil-AP), anunciou nesta quarta-feira (2) que a indicação do novo ministro do Supremo Tribunal Federal (STF) ficará para 2027, depois de se reunir com o presidente Luiz Inácio Lula da Silva (PT), segundo O Hoje, o Diário de S.Paulo e a Gazeta Brasil. A vaga está aberta desde outubro de 2025, quando Luís Roberto Barroso se aposentou. Com isso, a Corte continua com dez ministros por pelo menos mais dois meses.",
+      "Alcolumbre disse a jornalistas que foi dele a sugestão de adiar. Pelas contas do senador, o recesso parlamentar começa em 23 de dezembro, e o tempo até lá é curto, de acordo com O Tempo. Ele afirmou que Lula “aceitou e entendeu”, e que o entendimento é de que a autoridade ficará para o próximo ano. O Diário de S.Paulo registra outro argumento do senador: a indicação exige sessão presencial na Comissão de Constituição e Justiça (CCJ) e no plenário, e a pauta de fim de ano está tomada pelo Orçamento de 2027 e pela PEC do ajuste fiscal. O indicado precisa de pelo menos 41 votos para ser aprovado.",
+      "O Tempo informa que Lula comunicou a decisão a interlocutores, segundo a colunista Bela Megale, do O Globo, e que o jornal confirmou a informação em Brasília. Nos textos consultados não há declaração pública do presidente nem do Palácio do Planalto. A única versão do que foi combinado é a de Alcolumbre.",
+      "A decisão contraria o que o governo dizia em maio. Na época, segundo a Revista Oeste, o ministro Wellington Dias afirmou que deixar a cadeira para 2027 seria “maluquice”, e Lula chegou a dizer que mandaria Jorge Messias de novo. O Senado rejeitou o advogado-geral da União em abril, por 42 votos a 34, derrota que O Tempo e a Gazeta do Povo descrevem como inédita nos tempos recentes. O Hoje lembra que uma norma interna da Casa impede a votação do mesmo nome duas vezes no mesmo ano legislativo, o que só permitiria uma nova análise de Messias em 2027.",
+      "Os veículos divergem sobre qual nome Alcolumbre prefere. O Tempo diz que ele sugeriu o presidente do Superior Tribunal de Justiça (STJ), Luís Felipe Salomão, e que defendia antes o ministro do Tribunal de Contas da União (TCU) Rodrigo Pacheco. A GPS Brasília afirma que ele ainda sustenta Pacheco, a quem Lula resiste, e cita também o desembargador Ney Bello. O Diário de S.Paulo registra a pressão de movimentos sociais e parlamentares por uma mulher negra, com a ex-ministra do Tribunal Superior Eleitoral (TSE) Edilene Lôbo entre os nomes mais lembrados.",
+      "O adiamento tem custo prático. O Tempo registra que a vacância já causou empates em julgamentos da Primeira Turma. A bancada do PL no Senado crescerá em 2027, de acordo com O Tempo e a Gazeta do Povo, que divergem sobre o tamanho: 28 ou 29 senadores. Quem aprovar ou rejeitar o próximo nome será, portanto, um Senado diferente do atual.",
+      "Alcolumbre também negou ter dito que o Senado não aprovaria uma mulher. Chamou a informação de falsa e disse que não faria distinção de gênero ao avaliar um indicado, segundo a GPS Brasília e o Diário de S.Paulo. Não há data para a indicação, e nenhum dos textos consultados traz o nome definitivo."
     ],
     "fontes": [
       {
-        "nome": "Jornal de Brasília (Folhapress)",
-        "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/disputa-por-vaga-no-stf-provoca-racha-entre-ministros-da-corte-e-pressiona-lula/"
+        "nome": "O Tempo",
+        "url": "https://www.otempo.com.br/politica/governo/2026/12/2/lula-adia-indicacao-de-substituto-de-barroso-no-stf-para-2027"
       },
       {
-        "nome": "Correio Braziliense",
-        "url": "https://www.correiobraziliense.com.br/politica/2026/12/7547288-vaga-no-stf-nomes-sugeridos-a-lula-dividem-ministros-da-corte.html"
+        "nome": "Diário de S.Paulo",
+        "url": "https://spdiario.com.br/noticias/politica/lula-e-alcolumbre-acertam-adiamento-de-escolha-para-o-stf-ate-2027.html"
       },
       {
-        "nome": "InfoMoney",
-        "url": "https://www.infomoney.com.br/politica/alcolumbre-restringe-opcoes-de-lula-para-vaga-no-stf-a-dois-nomes-diz-jornal/"
+        "nome": "GPS Brasília",
+        "url": "https://gpsbrasilia.com.br/alcolumbre-lula-senado-nao-votara-indicacao-stf/"
       },
       {
-        "nome": "Terra Brasil Notícias (O Globo)",
-        "url": "https://terrabrasilnoticias.com/2026/12/disputa-pela-vaga-de-barroso-expoe-articulacao-secreta-entre-ministros-do-stf-e-senado/"
+        "nome": "O Hoje",
+        "url": "https://ohoje.com/2026/12/02/alcolumbre-diz-que-lula-so-indicara-nome-para-o-stf-em-2027/"
       },
       {
-        "nome": "Congresso em Foco",
-        "url": "https://www.congressoemfoco.com.br/noticia/112820/aposentadoria-de-barroso-abre-nova-vaga-para-indicacao-de-lula"
+        "nome": "Gazeta Brasil",
+        "url": "https://gazetabrasil.com.br/politica/2026/12/02/alcolumbre-anuncia-que-indicacao-para-vaga-no-stf-fica-para-2027-apos-conversa-com-lula/"
+      },
+      {
+        "nome": "Revista Oeste (Wellington Dias)",
+        "url": "https://www.revistaoeste.com/politica/lula-nao-vai-deixar-vaga-no-stf-para-o-proximo-presidente-diz-ministro/"
+      },
+      {
+        "nome": "Gazeta do Povo (rejeição de Messias)",
+        "url": "https://www.gazetadopovo.com.br/republica/quem-podera-indicar-quatro-novos-ministros-e-redesenhar-o-stf/"
+      },
+      {
+        "nome": "O Hoje (norma do Senado)",
+        "url": "https://ohoje.com/2026/11/22/alcolumbre-mantem-pressao-por-pacheco-no-stf-e-aguarda-reuniao-com-lula/"
       }
     ],
     "imagem": {
-      "arquivo": "img/ed-2026-12-02/manchete.jpg",
-      "legenda": "Ilustração gerada por IA: poltrona vazia em plenário de tribunal.",
-      "credito": "Imagem gerada por IA (ChatGPT)"
+      "arquivo": "img/2026-12-03-manchete.jpg",
+      "legenda": "Davi Alcolumbre, presidente do Senado, fala à imprensa, em foto de arquivo de 7 de outubro de 2025",
+      "credito": "Jonas Pereira/Agência Senado",
+      "origem": "https://www.flickr.com/photos/agenciasenado/54839749780/",
+      "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rotuloLicenca": "CC BY-SA 4.0"
     }
   },
   "destaques": [
     {
       "secao": "Economia",
-      "titulo": "Ibovespa cai 2,08%, para 174.631 pontos, e dólar sobe 0,33%, a R$ 5,59, no primeiro pregão de dezembro",
-      "linhaFina": "A Bolsa devolveu parte da alta de segunda-feira depois do primeiro discurso de Luiz Carlos Trabuco, indicado para a Fazenda, e de dados de emprego fortes nos Estados Unidos. O dólar acompanhou a moeda americana no exterior.",
-      "resumo": "O Ibovespa caiu 2,08% nesta terça-feira e fechou aos 174.631 pontos. O dólar subiu 0,33% e terminou a R$ 5,59. Segundo os veículos consultados, pesaram o discurso de Trabuco e dados de emprego dos Estados Unidos.",
+      "titulo": "PIB cai 0,4% no terceiro trimestre e registra a primeira queda desde 2021; Ibovespa recua 1,15%",
+      "linhaFina": "O resultado, puxado por serviços e comércio, ficou abaixo da expectativa do mercado e encerrou 20 trimestres seguidos de alta. A Bolsa caiu pelo segundo dia, e o dólar fechou estável, a R$ 5,59.",
+      "resumo": "O PIB brasileiro recuou 0,4% no terceiro trimestre, segundo o IBGE, a primeira queda desde 2021. O mercado esperava recuo de 0,3%. O Ibovespa caiu 1,15%, aos 172.625 pontos, e o dólar fechou estável, a R$ 5,59.",
       "texto": [
-        "O Ibovespa, principal índice da B3, fechou a terça-feira (1º) em queda de 2,08%, aos 174.631 pontos, perto da mínima do dia, segundo o Agora Litoral, o Metro News e a Rádio Pampa. O volume financeiro foi de R$ 31,69 bilhões, de acordo com o Metro News. Na segunda-feira, a Bolsa havia subido em meio à queda dos juros futuros.",
-        "O dólar comercial avançou 0,33% e encerrou o dia cotado a R$ 5,5865, segundo a Rádio Pampa e O Repórter. Na máxima, chegou a R$ 5,591, e a mínima foi de R$ 5,539. A Rádio Pampa atribui a alta ao avanço do índice global do dólar, que mede a moeda americana contra uma cesta de divisas.",
-        "O Agora Litoral diz que o mercado reagiu aos pronunciamentos de Luiz Carlos Trabuco, indicado para o Ministério da Fazenda, durante evento da Febraban. A TV Sim Brasil informa que o discurso foi visto como protocolar pelo mercado. O que pesou mais, segundo essa emissora, foram os dados de emprego dos Estados Unidos: o relatório Jolts mostrou 7,739 milhões de vagas abertas em outubro, acima do esperado, e reforçou a aposta em juros mais altos do Fed, o banco central americano.",
-        "A Rádio Pampa afirma que a queda do Ibovespa foi puxada por ações de bancos e de empresas ligadas ao mercado doméstico, e que o movimento também refletiu a realização de lucros depois do bom desempenho de novembro. Nos textos consultados não há comentário do Ministério da Fazenda sobre o dia no mercado.",
-        "Na segunda-feira (30), segundo a edição de ontem desta Nevasca, o dólar havia fechado a R$ 5,57, depois de cinco quedas seguidas. Com a alta desta terça, a moeda ficou a pouco mais de um centavo de R$ 5,60, a projeção do Boletim Focus para o fim de 2026."
+        "O Produto Interno Bruto (PIB) do Brasil recuou 0,4% no terceiro trimestre de 2026 em relação ao segundo, na série com ajuste sazonal, informou o Instituto Brasileiro de Geografia e Estatística (IBGE) nesta quarta-feira (2). É a primeira queda desde o segundo trimestre de 2021, quando o indicador havia recuado 0,7%, e interrompe uma sequência de 20 trimestres de crescimento, segundo a Primeira Hora e o Diário do Centro do Mundo. A Gazeta do Povo diz que o mercado projetava recuo de 0,3%.",
+        "Os serviços, que respondem por cerca de 70% do valor adicionado, caíram 0,4%, a primeira queda trimestral do setor desde o segundo trimestre de 2020, segundo a Gazeta do Povo. O comércio, com recuo de 1,3%, foi o maior peso negativo. A indústria cresceu 1,0%, com avanços em eletricidade e gás, indústrias extrativas e construção, enquanto a transformação caiu 0,2%. A agropecuária subiu 0,6% no trimestre e 6,5% na comparação anual, de acordo com a Gazeta do Povo e o Portal do Agronegócio.",
+        "Pela ótica da demanda, o consumo das famílias recuou 0,1% e os investimentos, medidos pela Formação Bruta de Capital Fixo, caíram 0,7%, segundo o Mixvale. O consumo do governo subiu 0,3%. Na comparação com o terceiro trimestre de 2025, o PIB ainda cresceu 1,1%. No acumulado em quatro trimestres, a alta é de 2%, a menor desde o início de 2021, segundo a Tribuna PR e a Gazeta do Povo.",
+        "A Gazeta do Povo atribui parte do resultado aos juros altos. A taxa Selic caiu de 15% para 13,75% em cinco cortes desde março, e o Banco Central parou em novembro. A taxa média do crédito livre para pessoas físicas foi de 62,6% ao ano em outubro, e o pagamento de dívidas consumiu um recorde de 29% da renda das famílias em setembro, de acordo com o Banco Central citado pelo jornal. Um técnico do IBGE, Ricardo Moraes, disse que comércio e transporte de carga dependem de bens, e não de serviços como aluguel e saúde.",
+        "No mercado, o Ibovespa fechou em queda de 1,15%, aos 172.625 pontos, de acordo com o Money Times e O Repórter. É o segundo pregão seguido no vermelho, depois da queda de 2,08% na terça-feira (1º). O dólar comercial terminou estável, com alta de 0,01%, a R$ 5,5873. Alguns portais publicaram variações um pouco diferentes para a Bolsa, entre 0,89% e 1,15%, e esta edição usa a que dois veículos confirmaram.",
+        "As prévias já indicavam fraqueza. O IBC-Br, indicador do Banco Central, mostrou queda de 0,9% no trimestre, e o Monitor do PIB da Fundação Getulio Vargas (FGV), de 0,2%, mas os dois usam metodologia diferente da do IBGE. Nos textos consultados não há comentário do Ministério da Fazenda sobre o resultado."
       ],
       "fontes": [
         {
-          "nome": "Agora Litoral",
-          "url": "https://agoralitoral.com.br/2026/12/01/dolar-sobe-033-e-fecha-a-r-5587-ibovespa-cai-208/"
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/economia/queda-pib-brasil-terceiro-trimestre-motivos/"
         },
         {
-          "nome": "Rádio Pampa",
-          "url": "https://www.radiopampa.com.br/dolar-sobe-e-fecha-a-r-558-bolsa-cai-mais-de-2/"
+          "nome": "Tribuna PR",
+          "url": "https://www.tribunapr.com.br/noticias/economia/pib-brasileiro-recua-04-e-registra-primeira-queda-desde-2021/"
         },
         {
-          "nome": "TV Sim Brasil",
-          "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/01/dolar-sobe-5-59-ibovespa-cai-2-dados-eua"
+          "nome": "Diário do Centro do Mundo",
+          "url": "https://www.diariodocentrodomundo.com.br/pib-cai-04-no-terceiro-trimestre-primeira-queda-desde-2021"
         },
         {
-          "nome": "Metro News",
-          "url": "https://metronews.com.br/dolar-sobe-e-encerra-dia-acima-de-r-558-enquanto-ibovespa-recua/"
+          "nome": "Primeira Hora",
+          "url": "https://primeirahora.com.br/pib-do-brasil-cai-04-no-3o-trimestre-no-primeiro-recuo-desde-2021/"
+        },
+        {
+          "nome": "Portal do Agronegócio",
+          "url": "https://www.portaldoagronegocio.com.br/economia/brasil/noticias/pib-do-brasil-cai-0-4-no-3o-trimestre-de-2026-e-agropecuaria-cresce-6-5-na-comparacao-anual"
+        },
+        {
+          "nome": "Mixvale",
+          "url": "https://www.mixvale.com.br/2026/12/02/pib-recua-04-no-3o-trimestre-e-fica-abaixo-da-expectativa-de-mercado/"
+        },
+        {
+          "nome": "Money Times",
+          "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-acompanha-pib-e-adp-nesta-quarta-feira-2-rens/"
         },
         {
           "nome": "O Repórter",
-          "url": "https://oreporter.com/economia/dolar-sobe-ibovespa-cai-2-08-por-cento-1-dezembro-2026"
+          "url": "https://oreporter.com/materia/dolar-fecha-estavel-ibovespa-cai-115-apos-queda-pib-dezembro-2026"
         }
       ],
       "imagem": {
-        "arquivo": "img/ed-2026-12-02/destaque-1.jpg",
-        "legenda": "Ilustração gerada por IA sobre a alta do dólar e a queda da bolsa.",
+        "arquivo": "img/2026-12-03-destaque-1.jpg",
+        "legenda": "Ilustração gerada por IA: degraus de blocos com o último tombado, representando a queda do PIB.",
         "credito": "Imagem gerada por IA (ChatGPT)"
       }
     }
@@ -107,186 +140,272 @@
   "politica": [
     {
       "secao": "STF",
-      "titulo": "PGR pede que a PF amplie os relatórios sobre quatro ministros do STF citados no celular de Vorcaro",
-      "linhaFina": "Para a Procuradoria, as restrições impostas ao trabalho da Polícia Federal impediram uma análise mais ampla. Na segunda-feira, Fachin disse que o plenário decide ainda este ano quem relata o caso Master.",
-      "resumo": "A Procuradoria-Geral da República pediu ao presidente do STF, Edson Fachin, que a Polícia Federal amplie os relatórios sobre quatro ministros citados no celular de Daniel Vorcaro. São Toffoli, Nunes Marques, Moraes e Mendonça. Fachin disse que o plenário decide ainda este ano quem relata o caso.",
+      "titulo": "Pressão por uma mulher negra no STF cresce, e Alcolumbre nega que o Senado vetaria uma indicação feminina",
+      "linhaFina": "O presidente do Supremo, Edson Fachin, disse que há magistradas negras à altura da Corte. Hoje só Cármen Lúcia é ministra, e o tribunal teve apenas três mulheres em 135 anos.",
+      "resumo": "Movimentos sociais e parlamentares pedem que Lula indique uma mulher negra ao STF. Fachin disse que há magistradas negras à altura, e Alcolumbre negou que o Senado vetaria uma mulher. A indicação ficou para 2027.",
       "texto": [
-        "A Procuradoria-Geral da República (PGR) pediu nesta terça-feira (1º) ao presidente do Supremo Tribunal Federal (STF), Edson Fachin, que determine à Polícia Federal (PF) a complementação dos relatórios sobre as menções a quatro ministros da Corte no celular de Daniel Vorcaro, ex-dono do Banco Master, segundo a Revista Oeste, a Gazeta do Povo e O Antagonista.",
-        "A manifestação abrange quatro petições que correm sob sigilo no STF e dizem respeito a Dias Toffoli, Kassio Nunes Marques, Alexandre de Moraes e André Mendonça, de acordo com a Oeste e a Rede 98. Na avaliação da PGR, as restrições impostas à PF durante a elaboração dos relatórios impediram uma análise mais abrangente do material apreendido, segundo a Oeste. O ND Mais registra que áudios, imagens e documentos ficaram fora dos relatórios.",
-        "O Antagonista diz que a PGR descreve o trabalho da PF como “preliminar e descritivo” e pede o cruzamento de informações. A Gazeta do Povo acrescenta que a própria PF afirmou que os relatórios apenas exemplificaram algumas das pesquisas feitas. No relatório sobre Mendonça, o único disponível para consulta pública, a PF diz não ter identificado registros de comunicação direta entre o ex-banqueiro e o relator do caso. De acordo com o portal 40graus, desde outubro a PF estava autorizada apenas a identificar as menções e a contextualizar as conversas, sob diretrizes fixadas por Fachin, segundo o Termômetro da Política.",
-        "Na segunda-feira (30), em Fortaleza, Fachin afirmou que o plenário do Supremo deve decidir ainda em 2026 se o caso volta ao relator original, Mendonça, ou se terá outro encaminhamento, segundo a Gazeta do Povo e a Folhapress. Os processos foram para a Presidência da Corte em 12 de setembro, depois que Moraes apontou supostos indícios de improbidade administrativa, abuso de autoridade e crime de responsabilidade na condução de Mendonça, de acordo com a Gazeta. Em 29 de outubro, Fachin devolveu a Mendonça as investigações sobre descontos ilegais do INSS e manteve o caso Master na Presidência por até 90 dias.",
-        "A defesa de Vorcaro contestou a presença de Fachin no caso em 12 e 16 de novembro e pediu que o decano, Gilmar Mendes, assumisse a relatoria, segundo a TV Sim Brasil. O julgamento sobre a abertura de investigação contra Moraes está suspenso por um pedido de vista de Flávio Dino, e o STF entra em recesso em 20 de dezembro, conforme a Gazeta do Povo.",
-        "Os relatórios tratam de menções aos ministros nas conversas de Vorcaro. Nos textos consultados não há resposta dos ministros citados nem de Fachin ao pedido da PGR.",
-        "Correção: a etiqueta de seção desta matéria dizia “Planalto”. O correto é “STF”. O texto não foi alterado."
+        "A pressão para que o presidente Lula indique uma mulher negra ao Supremo Tribunal Federal (STF) ganhou fôlego na quarta-feira (2), no dia em que o presidente do Senado, Davi Alcolumbre, anunciou que a escolha ficará para 2027. Segundo o Diário de S.Paulo, movimentos sociais e parlamentares defendem um nome feminino, e a ex-ministra do Tribunal Superior Eleitoral (TSE) Edilene Lôbo está entre os mais citados.",
+        "O presidente do STF, Edson Fachin, deu um recado público. Ao encerrar o 9º Encontro Nacional de Juízas e Juízes Negros, afirmou que há magistradas negras à altura da Suprema Corte, segundo O Tempo. O jornal lembra que o tribunal teve apenas três ministras em 135 anos, que a única em atividade é Cármen Lúcia e que nenhuma das três é negra.",
+        "Alcolumbre foi alvo de um relato segundo o qual o Senado não aprovaria uma mulher. Ele classificou a informação como falsa, disse que a presidência da Casa não vetaria uma mulher e que não distinguiria candidatos por gênero, segundo a GPS Brasília e o Diário de S.Paulo. A GPS Brasília registra que ele chamou a publicação de absurda.",
+        "A GPS Brasília afirma que há pressão dentro do governo e entre apoiadores por uma indicação feminina, mas que o Planalto não tomou decisão oficial. Entre os nomes que circularam, segundo o jornal, estão Salomão, o desembargador Ney Bello e juristas mulheres sem identificação. O Tempo acrescenta que Rodrigo Pacheco era visto como o único nome politicamente viável até a ascensão de Salomão.",
+        "A indicação precisa de 41 votos no Senado. Nos textos consultados não há posição de Lula sobre o recorte de gênero e raça, e nenhum veículo informa quando ele pretende anunciar o nome."
       ],
       "fontes": [
         {
-          "nome": "Revista Oeste",
-          "url": "https://revistaoeste.com/no-ponto/master-pgr-pede-ampliacao-de-relatorios-da-pf-que-citam-4-ministros-do-stf/"
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/governo/2026/12/2/lula-adia-indicacao-de-substituto-de-barroso-no-stf-para-2027"
         },
         {
-          "nome": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/pgr-quer-que-pf-aprofunde-relatorios-sobre-ministros-citados-no-caso-master/"
+          "nome": "Diário de S.Paulo",
+          "url": "https://spdiario.com.br/noticias/politica/lula-e-alcolumbre-acertam-adiamento-de-escolha-para-o-stf-ate-2027.html"
         },
         {
-          "nome": "O Antagonista",
-          "url": "https://oantagonista.com.br/brasil/caso-master-pgr-pede-complementacao-de-relatorios-da-pf-sobre-ministros-do-stf/"
-        },
-        {
-          "nome": "ND Mais",
-          "url": "https://ndmais.com.br/justica/pgr-aponta-lacunas-relatorios-ministros-stf-caso-master/"
-        },
-        {
-          "nome": "40graus",
-          "url": "https://40graus.com.br/caso-master-pgr-ampliacao-relatorios-ministros-stf/"
-        },
-        {
-          "nome": "Termômetro da Política",
-          "url": "https://www.termometrodapolitica.com.br/politica/noticia/2026/12/01/pgr-solicita-a-policia-federal-ampliacao-de-relatorios-sobre-vinculos-entre-ministros-do-stf-e-o-caso-master/"
-        },
-        {
-          "nome": "Gazeta do Povo (Fachin)",
-          "url": "https://www.gazetadopovo.com.br/republica/fachin-diz-que-plenario-do-stf-definira-relatoria-do-caso-master-ainda-neste-ano/"
-        },
-        {
-          "nome": "Jornal de Brasília (Folhapress)",
-          "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/fachin-diz-que-plenario-do-stf-definira-futuro-da-relatoria-do-master-e-preve-decisao-ainda-este-ano/"
-        },
-        {
-          "nome": "TV Sim Brasil",
-          "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/30/fachin-plenario-stf-decide-relatoria-caso-master"
+          "nome": "GPS Brasília",
+          "url": "https://gpsbrasilia.com.br/alcolumbre-lula-senado-nao-votara-indicacao-stf/"
         }
       ],
       "imagem": {
-        "arquivo": "img/ed-2026-12-02/politica-1.jpg",
-        "legenda": "Ilustração gerada por IA: relatórios lacrados sobre uma mesa.",
-        "credito": "Imagem gerada por IA (ChatGPT)"
+        "arquivo": "img/2026-12-03-politica-1.jpg",
+        "legenda": "Cármen Lúcia, única ministra em atividade no STF, durante sessão da Corte, em foto de arquivo de 25 de fevereiro de 2026",
+        "credito": "Rosinei Coutinho/STF",
+        "origem": "https://www.flickr.com/photos/supremotribunalfederal/55115900859/",
+        "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rotuloLicenca": "Domínio público"
       }
     },
     {
-      "secao": "STF",
-      "titulo": "Primeira Turma do STF forma maioria de 4 a 0 para manter passaporte cancelado e proibição de viagem de Flávio Bolsonaro",
-      "linhaFina": "O relator, Alexandre de Moraes, disse que a saída do senador do país descumpriu uma ordem judicial, e a PGR também viu reforço na necessidade das medidas. Flávio é investigado por suspeita de lavagem de dinheiro e organização criminosa.",
-      "resumo": "A Primeira Turma do STF formou maioria de quatro votos a zero para manter as medidas contra o senador Flávio Bolsonaro. Seguem valendo o passaporte cancelado e a proibição de deixar o país. O relator, Alexandre de Moraes, diz que a saída dele do Brasil descumpriu uma ordem judicial.",
+      "secao": "Caso Master",
+      "titulo": "PF indicia Daniel Vorcaro e outras 13 pessoas, entre elas o pai e o cunhado, no inquérito sobre “A Turma”",
+      "linhaFina": "O relatório de 430 páginas foi enviado sob sigilo ao STF e inclui cinco policiais federais. A lista não alcança políticos nem ministros. A defesa de Vorcaro contesta.",
+      "resumo": "A Polícia Federal indiciou o ex-banqueiro Daniel Vorcaro e outras 13 pessoas na segunda-feira (30), no inquérito sobre o grupo “A Turma”. O pai, Henrique, e o cunhado, Fabiano Zettel, estão na lista. A defesa de Vorcaro contesta.",
       "texto": [
-        "A Primeira Turma do Supremo Tribunal Federal (STF) formou maioria de quatro votos a zero para rejeitar o recurso do senador Flávio Bolsonaro (PL-RJ) e manter as medidas cautelares impostas a ele, segundo o Diário do Nordeste e a CNN Brasil. O julgamento ocorre no plenário virtual da Turma.",
-        "Continuam em vigor o cancelamento do passaporte brasileiro, que, segundo a CNN, inclui os diplomáticos, a proibição de deixar o país e a proibição de manter contato com o advogado Willer Tomaz, de acordo com o Diário do Nordeste. O voto do relator, Alexandre de Moraes, foi seguido por Cristiano Zanin, Cármen Lúcia e Flávio Dino.",
-        "Moraes apontou que a saída do parlamentar do país descumpriu uma ordem judicial, o que reforçaria a necessidade das medidas, segundo o Diário do Nordeste. A Procuradoria-Geral da República (PGR) também considerou que o descumprimento de determinações judiciais reforça a necessidade das cautelares. Para o analista Teo Cury, ouvido pela CNN, a decisão colegiada representa um respaldo à decisão que Moraes tomou logo depois do segundo turno.",
-        "As medidas foram determinadas em outubro, depois de um pedido da Polícia Federal (PF). Flávio é investigado por suspeita de lavagem de dinheiro e organização criminosa. Segundo a PF, ele teria acesso a uma conta da Alcazar Holding, empresa ligada a Willer Tomaz, que também é investigado por exploração do mercado de apostas, conforme o Diário do Nordeste. O texto informa ainda que o senador foi candidato à Presidência neste ano.",
-        "A defesa recorreu, e o recurso foi rejeitado. Os veículos consultados não detalham os argumentos apresentados nem trazem uma manifestação de Flávio Bolsonaro sobre o resultado.",
-        "Correção: a etiqueta de seção desta matéria dizia “Planalto”. O correto é “STF”. O texto não foi alterado."
+        "A Polícia Federal (PF) indiciou o ex-controlador do Banco Master, Daniel Vorcaro, e outras 13 pessoas na segunda-feira (30), no inquérito sobre “A Turma”, grupo suspeito de monitorar alvos, obter informações sigilosas e intimidar desafetos, segundo a CNN Brasil. O relatório final, de 430 páginas, foi enviado ao Supremo Tribunal Federal (STF) sob sigilo.",
+        "A lista não chega a políticos nem a ministros. Segundo a Gazeta do Povo, embora as investigações tenham alcançado autoridades em fases anteriores, este segundo indiciamento formal de Vorcaro se restringe ao entorno dele e a policiais.",
+        "Entre os indiciados estão o pai, Henrique Vorcaro, e o cunhado, Fabiano Zettel. Os três estão presos, segundo a Gazeta do Povo. A PF diz que Henrique fazia solicitações e ajudava a financiar o grupo, e que Zettel operacionalizava os repasses, segundo o SpaceMoney. A lista inclui também cinco policiais federais, dois da ativa e três aposentados.",
+        "Segundo a CNN Brasil, a organização se dividia em dois núcleos. A Gazeta do Povo descreve “A Turma” como a estrutura de vigilância e intimidação, e “Os Meninos” como o braço tecnológico.",
+        "A PF imputa aos 14 indiciados o crime de organização criminosa, com agravantes pelo emprego de arma de fogo, segundo o SP Diário.",
+        "Do outro lado, a defesa de Vorcaro disse estar inconformada, alegou falta de provas e afirmou que a PF criou uma “história fantasiosa” para sustentar a prisão preventiva dele, segundo a CNN Brasil. Os advogados também criticaram a divulgação de trechos do relatório, que corre sob sigilo, segundo o Diário de Pernambuco. As defesas de Henrique, de Zettel e dos policiais não aparecem nas fontes consultadas."
       ],
       "fontes": [
         {
-          "nome": "Diário do Nordeste",
-          "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/stf-forma-maioria-para-manutencao-de-medidas-cautelares-contra-flavio-bolsonaro-1.3809277"
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/policia-federal-apresenta-novo-indiciamento-contra-daniel-vorcaro-e-nucleo-familiar/"
+        },
+        {
+          "nome": "Gazeta do Povo (análise)",
+          "url": "https://www.gazetadopovo.com.br/republica/novo-indiciamento-de-vorcaro-aponta-para-tentativa-de-poupar-ministros-e-autoridades/"
         },
         {
           "nome": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/analise-stf-respalda-decisao-de-moraes-de-cancelar-passaportes-de-flavio/"
+          "url": "https://www.cnnbrasil.com.br/politica/apos-indiciamento-defesa-de-vorcaro-se-diz-inconformada-e-critica-pf/"
+        },
+        {
+          "nome": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11730456-defesa-de-vorcaro-contesta-indiciamento-e-acusa-pf-de-criar-narrativa-fantasiosa.html"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/politica/pf-indicia-vorcaro-grupo-turma"
+        },
+        {
+          "nome": "SP Diário",
+          "url": "https://spdiario.com.br/noticias/politica/pf-indicia-daniel-vorcaro-pai-e-cunhado-em-inquerito-sobre-a-turma.html"
         }
       ],
       "imagem": {
-        "arquivo": "img/ed-2026-12-02/politica-2.jpg",
-        "legenda": "Ilustração gerada por IA sobre a proibição de viajar.",
+        "arquivo": "img/2026-12-03-politica-2.jpg",
+        "legenda": "Ilustração gerada por IA: pasta lacrada e crachás virados para baixo, representando o relatório sigiloso da PF.",
         "credito": "Imagem gerada por IA (ChatGPT)"
       }
     }
   ],
   "mundo": [
     {
-      "secao": "EUA",
-      "titulo": "Warren Buffett, o “Oráculo de Omaha”, morre aos 96 anos, anuncia a Berkshire Hathaway",
-      "linhaFina": "A empresa não informou a causa da morte. O investidor deixou o comando executivo, com Greg Abel assumindo em janeiro, e a presidência do conselho em setembro. A fortuna era estimada em US$ 160 bilhões.",
-      "resumo": "O investidor americano Warren Buffett morreu nesta terça-feira, aos 96 anos, segundo a Berkshire Hathaway. A empresa não informou a causa. Ele comandou a Berkshire por mais de seis décadas e transformou uma fábrica têxtil em um conglomerado de cerca de 1 trilhão de dólares.",
+      "secao": "Paraguai",
+      "titulo": "Ex-primeira-dama do Paraguai, Leticia Ocampos, é presa por suspeita de lavagem de dinheiro no caso Ueno Bank",
+      "linhaFina": "O mandado cita sete pagamentos em dinheiro que somam US$ 350 mil, ligados a uma casa de veraneio. O marido, o ex-presidente Santiago Peña, já está em prisão preventiva.",
+      "resumo": "A ex-primeira-dama do Paraguai, Leticia Ocampos, foi presa na terça-feira (1º), em Assunção, por suspeita de enriquecimento ilícito e lavagem de dinheiro. O Ministério Público a denunciou na quarta. O marido, Santiago Peña, está em prisão preventiva.",
       "texto": [
-        "O investidor americano Warren Buffett morreu nesta terça-feira (1º), aos 96 anos, segundo comunicado da Berkshire Hathaway, divulgado pela Business Wire e reproduzido por CNBC, Fortune e Exame. A empresa informou que ele, presidente emérito do conselho, morreu em paz. Os veículos consultados dizem que a Berkshire não revelou a causa nem o local da morte.",
-        "Howard Buffett, filho de Warren e presidente do conselho, assinou o comunicado em nome da família, que perdeu um pai, avô e bisavô. O atual presidente-executivo, Greg Abel, anexou uma homenagem. Segundo a CNBC, Abel disse que a história registrará Warren como o maior investidor de todos os tempos.",
-        "Buffett começou a comprar ações da então fabricante têxtil Berkshire Hathaway em 1962 e assumiu o controle em 1965, de acordo com a Exame. A empresa virou um conglomerado com negócios em seguros, ferrovias e energia, avaliado em cerca de 1 trilhão de dólares. A CNBC e a Exame registram que ele obteve retorno anual composto de quase 20% em seis décadas, aproximadamente o dobro do S&P 500.",
-        "A sucessão foi feita em etapas. Abel assumiu como presidente-executivo em janeiro de 2026, e Buffett deixou a presidência do conselho em 18 de setembro, quando virou presidente emérito e passou o posto a Howard, segundo a Al Jazeera e a Forbes Brasil.",
-        "A fortuna de Buffett era estimada em cerca de 160 bilhões de dólares, segundo CNBC e Exame. Em 2010, ele criou com Bill e Melinda Gates o Giving Pledge, que incentiva grandes fortunas a doar a maior parte do patrimônio, e declarou que doaria mais de 99% do que tinha. A Exame informa que, em novembro, ele anunciou a transferência de ações da Berkshire a quatro fundações ligadas à família.",
-        "A Berkshire e a família vão homenagear Buffett na próxima assembleia anual da empresa, segundo o comunicado. Os textos consultados não trazem a reação das ações da Berkshire à notícia, divulgada na noite de terça.",
-        "Correção: a etiqueta de seção desta matéria dizia “Espanha”. O correto é “EUA”. O texto não foi alterado."
+        "A ex-primeira-dama do Paraguai, Leticia Ocampos Villate, foi presa na terça-feira (1º), em sua casa em Assunção, por suspeita de enriquecimento ilícito e lavagem de dinheiro, segundo o Mixvale e a Hora do Povo. A ordem partiu do Ministério Público, que investiga o colapso do Ueno Bank. Ocampos é mulher do ex-presidente Santiago Peña, que cumpre prisão preventiva depois de ser afastado do cargo por impeachment.",
+        "Na quarta-feira (2), o Ministério Público a denunciou formalmente. O promotor Christian Benítez a acusa de enriquecimento ilícito, como cúmplice, e de lavagem de dinheiro, como coautora, segundo a CartaCapital. Segundo a Reuters, os promotores pediram que ela cumpra a prisão em casa. As fontes consultadas não informam quando a Justiça decide.",
+        "O mandado de prisão cita sete pagamentos em dinheiro, que somam US$ 350 mil, a uma empresa responsável pelo projeto de uma casa de veraneio do casal em San Bernardino, entre 2024 e 2026, segundo a Hora do Povo. Pela Reuters, a acusação diz que os valores foram escondidos em notas de venda a crédito que não combinam com a renda presidencial declarada.",
+        "A Metrópoles informa que a ex-primeira-dama também aparece em apurações sobre inconsistências patrimoniais e sobre pagamentos da construção da residência da família. Durante a operação, promotores fizeram buscas na casa, e o celular dela foi apreendido, segundo o Mixvale.",
+        "Do outro lado, o advogado Ricardo Preda disse na quarta que Ocampos não tem salário e que ele não poderia explicar a origem dos pagamentos, segundo a Reuters. A defesa ainda não apresentou, nas fontes consultadas, uma versão para os valores apontados pelo Ministério Público.",
+        "A prisão de Ocampos é mais um capítulo de uma crise que derrubou o marido em poucos dias. O Senado aprovou o impeachment de Peña em 6 de novembro, e a Justiça decretou a prisão preventiva dele no dia seguinte, segundo a Revista Oeste. Em 16 de novembro, foi determinada a transferência dele para uma prisão militar, segundo o Midiamax."
       ],
       "fontes": [
         {
-          "nome": "Business Wire (comunicado da Berkshire Hathaway)",
-          "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/mundo/justica-prisao-de-leticia-ocampos-ex-primeira-dama-do-paraguai"
         },
         {
-          "nome": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
-        },
-        {
-          "nome": "Exame",
-          "url": "https://exame.com/invest/mercados/oraculo-de-omaha-warren-buffett-morre-aos-96-anos/"
-        },
-        {
-          "nome": "Fortune",
-          "url": "https://fortune.com/2026/12/01/warren-buffett-dead-obituary/"
+          "nome": "CartaCapital",
+          "url": "https://cartacapital.com.br/mundo/mp-do-paraguai-indicia-ex-primeira-dama-por-enriquecimento-ilicito-e-lavagem-de-dinheiro"
         },
         {
           "nome": "Mixvale",
-          "url": "https://www.mixvale.com.br/2026/12/01/warren-buffett-morre-aos-96-anos-confirma-berkshire-hathaway/"
+          "url": "https://www.mixvale.com.br/2026/12/02/ex-primeira-dama-do-paraguai-leticia-ocampos-e-presa-em-assuncao/"
         },
         {
-          "nome": "Al Jazeera (saída da presidência do conselho)",
-          "url": "https://www.aljazeera.com/economy/2026/9/18/warren-buffett-steps-down-as-berkshire-hathaway-chairman"
+          "nome": "Hora do Povo",
+          "url": "https://horadopovo.com.br/ex-primeira-dama-do-paraguai-e-presa-por-suspeita-de-lavagem-de-dinheiro/"
+        },
+        {
+          "nome": "Reuters, via Global Banking & Finance",
+          "url": "https://www.globalbankingandfinance.com/paraguay-ex-first-lady-charged-illicit-enrichment-money/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/mundo/justica-decreta-prisao-preventiva-de-ex-presidente-do-paraguai/"
+        },
+        {
+          "nome": "Midiamax",
+          "url": "https://midiamax.com.br/mundo/2026/paraguai-justica-define-transferencia-pena-prisao-militar-apos-denuncias-privilegio/"
         }
       ],
       "imagem": {
-        "arquivo": "img/ed-2026-12-02/mundo-1.jpg",
-        "legenda": "Ilustração gerada por IA, sem relação com um local real.",
+        "arquivo": "img/2026-12-03-mundo-1.jpg",
+        "legenda": "Ilustração gerada por IA: notas fiscais, chaves e maquete de casa de veraneio.",
         "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    },
+    {
+      "secao": "Espanha",
+      "titulo": "Supremo da Espanha começa a julgar os recursos contra a absolvição de Daniel Alves",
+      "linhaFina": "O Ministério Público e a acusação particular querem derrubar a decisão de março de 2025, que anulou a condenação a 4 anos e 6 meses. As fontes não informam quando a corte decide.",
+      "resumo": "O Tribunal Supremo da Espanha começou na terça-feira (1º) a analisar os recursos contra a absolvição de Daniel Alves, acusado de agressão sexual em uma boate de Barcelona. O Ministério Público e a acusação particular pedem que a decisão seja derrubada.",
+      "texto": [
+        "O Tribunal Supremo da Espanha começou na terça-feira (1º) a analisar os recursos do Ministério Público e da acusação particular contra a absolvição do ex-lateral Daniel Alves, acusado de agressão sexual contra uma jovem em uma boate de Barcelona, segundo o Mixvale e a LFTV.",
+        "O que a corte pode fazer é limitado. Segundo o Mixvale, o Tribunal Supremo tem limites legais para reexaminar as provas do processo. As fontes consultadas não informam quando haverá decisão.",
+        "O recurso do Ministério Público sustenta que a decisão que absolveu o jogador violou o direito à tutela judicial efetiva, isto é, o direito fundamental de obter do Estado uma resposta da Justiça, segundo o Diário de Pernambuco. Para a CNN Brasil, o argumento é de que faltou uma resposta judicial justa.",
+        "Alves foi preso preventivamente em janeiro de 2023 e sentenciado em fevereiro de 2024, segundo a CNN Brasil. Ficou preso por cerca de 14 meses, segundo a LFTV. A condenação foi de quatro anos e seis meses de prisão por estupro, segundo o Soccerway.",
+        "Em março de 2025, o Tribunal Superior de Justiça da Catalunha anulou a sentença por unanimidade. A corte viu insuficiência de provas e descreveu o depoimento da denunciante como pouco confiável, segundo a Band e o Soccerway.",
+        "A Band lembra que a absolvição por falta de provas não significa que o relato da denunciante seja falso. A defesa de Alves pediu a absolvição durante o julgamento, segundo o Soccerway, e as fontes consultadas não trazem manifestação nova dos advogados."
+      ],
+      "fontes": [
+        {
+          "nome": "Mixvale",
+          "url": "https://www.mixvale.com.br/2026/12/01/tribunal-supremo-da-espanha-analisa-recurso-contra-absolvicao-de-daniel-alves-em-barcelona/"
+        },
+        {
+          "nome": "LFTV",
+          "url": "https://lftv.com.br/2026/12/01/daniel-alves-pode-ter-absolvicao-anulada-apos-justica-da-espanha-voltar-a-analisar-caso-de-agressao-sexual/"
+        },
+        {
+          "nome": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/11/11730173-suprema-corte-da-espanha-analisara-recurso-contra-absolvicao-de-daniel-alves-em-dezembro.html"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/daniel-alves-suprema-corte-espanhola-analisa-recurso-em-dezembro/"
+        },
+        {
+          "nome": "Band",
+          "url": "https://www.band.com.br/esportes/mp-da-espanha-vai-recorrer-de-decisao-que-absolveu-daniel-alves-em-caso-de-estupro"
+        },
+        {
+          "nome": "Soccerway",
+          "url": "https://br.soccerway.com/noticias/recursos-contra-liberdade-condicional-de-daniel-alves-sao-rejeitados/8QbkfWJt"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-03-mundo-2.jpg",
+        "legenda": "Daniel Alves durante o amistoso entre Escócia e Brasil, em Londres, em 27 de março de 2011, em foto de arquivo",
+        "credito": "Ronnie Macdonald",
+        "origem": "https://commons.wikimedia.org/wiki/File:Dani_Alves_-_Scotland_v_Brazil_-_March_2011.jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
       }
     }
   ],
-  "cultura": [],
+  "cultura": [
+    {
+      "secao": "Cinema",
+      "titulo": "Michael Caine, vencedor de dois Oscars e o Alfred de “Batman”, morre aos 93 anos em Londres",
+      "linhaFina": "A família disse que ele morreu pacificamente, em casa, ao lado da esposa, dos filhos e dos netos. A causa não foi divulgada. Ele estava aposentado desde 2023.",
+      "resumo": "O ator britânico Michael Caine morreu na terça-feira (1º), aos 93 anos, em Londres, segundo comunicado da família. Ele ganhou dois Oscars de coadjuvante e viveu o mordomo Alfred nos filmes de “Batman”. A causa da morte não foi divulgada.",
+      "texto": [
+        "O ator britânico Sir Michael Caine morreu na terça-feira (1º), aos 93 anos, em Londres, segundo comunicado da família enviado à revista Deadline e à CNN. Ele morreu em casa, de forma pacífica, ao lado da esposa, dos filhos e dos netos. A causa da morte não foi divulgada, segundo o Terra.",
+        "Na nota, a família disse que ele partiu “como ele teria desejado: em casa”, segundo o Terra. Caine estava aposentado desde outubro de 2023, quando anunciou, aos 90 anos, que deixava a atuação, no mesmo mês em que seu último filme foi lançado, segundo a CNN Brasil.",
+        "Nascido Maurice Joseph Micklewhite, em 14 de março de 1933, em Rotherhithe, bairro de Londres, ele era filho de um cozinheiro e de uma faxineira, segundo o Terra. Cresceu em um ambiente humilde, com as dificuldades agravadas pelos bombardeios da Segunda Guerra Mundial. Deixou a escola aos 16 anos e cumpriu serviço militar obrigatório, inclusive na área de ocupação britânica de Berlim Ocidental.",
+        "A carreira passou dos filmes de guerra e dos thrillers de espionagem dos anos 1960 às comédias dos anos 1980 e aos grandes sucessos do século 21, segundo o Terra. Caine ganhou dois Oscars de Melhor Ator Coadjuvante, por “Hannah e Suas Irmãs”, de 1987, e por “Regras da Vida”, de 1999, e teve outras quatro indicações a Melhor Ator.",
+        "Para uma geração mais nova, ele foi Alfred Pennyworth, o mordomo de Bruce Wayne, nos filmes de “Batman”, segundo a CNN Brasil. O Terra lembra que ele também trabalhou com o diretor Christopher Nolan em “O Grande Truque”, “A Origem”, “Interestelar”, “Dunkirk” e “Tenet”.",
+        "Caine deixa a esposa, Shakira Baksh, com quem era casado desde 1973, além de filhas e netos, segundo o Terra. A CNN Brasil registra ainda que Pádua Moreira, a voz do ator no Brasil, morreu dois dias antes dele."
+      ],
+      "fontes": [
+        {
+          "nome": "Terra",
+          "url": "https://www.terra.com.br/diversao/gente/michael-caine-morre-aos-93-anos-ator-deixou-legado-marcante-no-cinema,37ec358c1f0e46676ecea529058cfd26805ohsb4.html"
+        },
+        {
+          "nome": "Terra (perfil)",
+          "url": "https://www.terra.com.br/diversao/morre-michael-caine-o-cockney-que-virou-icone-do-cinema-britanico-e-internacional,623c1be8383b6d28f8fb65b96c37567exfuxj6d8.html"
+        },
+        {
+          "nome": "Terra (luto)",
+          "url": "https://www.terra.com.br/diversao/gente/luto-famoso-ator-morre-aos-93-anos-cercado-pela-familia,cf2fdbe84c2f34c73f4264d2bfd018a9vctwvqyp.html"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/pop/cinema/morre-o-ator-michael-caine-ganhador-de-dois-oscars-diz-site/"
+        },
+        {
+          "nome": "CNN Brasil (quem foi)",
+          "url": "https://www.cnnbrasil.com.br/pop/cinema/alfred-guerra-e-oscars-quem-foi-o-ator-britanico-michael-caine/"
+        },
+        {
+          "nome": "Jornal Económico",
+          "url": "https://jornaleconomico.sapo.pt/noticias/ator-britanico-michael-caine-morre-aos-93-anos-em-londres/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-03-cultura-1.jpg",
+        "legenda": "Michael Caine no Festival Internacional de Cinema de Viena, em 26 de outubro de 2012, em foto de arquivo",
+        "credito": "Manfred Werner/Tsui",
+        "origem": "https://commons.wikimedia.org/wiki/File:Michael_Caine_-_Viennale_2012_g.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "rotuloLicenca": "CC BY-SA 3.0"
+      }
+    }
+  ],
   "paraEntender": {
-    "titulo": "Como se escolhe um ministro do Supremo",
+    "titulo": "Como ler o PIB do terceiro trimestre",
     "itens": [
-      "Quem indica. O presidente da República escolhe o nome. Quem aprova é o Senado, que precisa de pelo menos 41 votos, a maioria absoluta da Casa, segundo o InfoMoney.",
-      "Sabatina e votação. Antes do plenário, o indicado passa pela sabatina no Senado, como ocorreu com Jorge Messias.",
-      "Mandato. O Supremo tem 11 ministros com cargo vitalício. A aposentadoria é compulsória aos 75 anos, de acordo com o InfoMoney.",
-      "A vaga de hoje. Luís Roberto Barroso anunciou a aposentadoria antecipada em 9 de outubro de 2025, segundo o JOTA e o Congresso em Foco.",
-      "O que já aconteceu. Lula indicou o advogado-geral da União, Jorge Messias, e o Senado o rejeitou em abril de 2026. Segundo a Folha, não havia rejeição assim desde o século 19.",
-      "Quem está no páreo. Segundo a Folha, o presidente do Senado, Davi Alcolumbre, sinalizou que só Luís Felipe Salomão, presidente do STJ, e Ney Bello, desembargador do TRF-1, teriam votos.",
-      "O que falta. Não há data para a indicação, que pode ficar para 2027, segundo o InfoMoney. Nos textos consultados não há declaração pública de Lula ou do Planalto."
+      "O que é. O PIB mede a produção de bens e serviços do país, e o IBGE o divulga a cada trimestre nas Contas Nacionais Trimestrais, segundo o Portal do Agronegócio.",
+      "Duas comparações. A queda de 0,4% é contra o segundo trimestre, com ajuste sazonal. Contra o terceiro trimestre de 2025, o PIB ainda subiu 1,1%, segundo o Portal do Agronegócio.",
+      "O que puxou para baixo. Os serviços caíram 0,4%, e o comércio, com recuo de 1,3%, foi o maior peso negativo, segundo a Gazeta do Povo.",
+      "O que subiu. A indústria cresceu 1,0% e a agropecuária, 0,6%, segundo a Gazeta do Povo.",
+      "Consumo e investimento. O consumo das famílias caiu 0,1% e a Formação Bruta de Capital Fixo, que mede os investimentos, caiu 0,7%, segundo o Mixvale.",
+      "Os juros. A Selic caiu de 15% para 13,75% em cinco cortes desde março, e o Banco Central parou em novembro, segundo a Gazeta do Povo.",
+      "As prévias. O IBC-Br, do Banco Central, apontou queda de 0,9% no trimestre, e o Monitor do PIB da FGV, de 0,2%. Os dois usam metodologia diferente da do IBGE."
     ]
   },
   "breves": [
     {
-      "texto": "Moro. A ministra Cármen Lúcia, do STF, intimou o senador Sergio Moro (PL) a depor em 15 de dezembro, por videoconferência, na ação penal em que ele responde por suposta calúnia contra Gilmar Mendes. O interrogatório está marcado para as 12h, depois de seis testemunhas da defesa, segundo o Metrópoles.",
+      "texto": "Games. Xenoblade Chronicles 3: Nintendo Switch 2 Edition chega nesta quinta-feira (3), segundo o Critical Hits e o Gamevicio.",
       "fonte": {
-        "nome": "Metrópoles",
-        "url": "https://www.metropoles.com/colunas/grande-angular/carmen-lucia-intima-moro-para-depor-em-acao-por-calunia-contra-gilmar"
+        "nome": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/8-lancamentos-de-dezembro-de-2026-para-pc-e-consoles"
       }
     },
     {
-      "texto": "Segurança. A PEC da Segurança Pública, aprovada pelo Senado em 3 de novembro por 75 votos a 0, ainda aguarda a promulgação pelo Congresso Nacional, segundo a Agência Gov e o Brasil de Fato.",
+      "texto": "Games. A cerimônia do The Game Awards 2026 será na quinta-feira da semana que vem (10), às 21h30 de Brasília. GTA 6 lidera com oito indicações, incluindo Jogo do Ano, segundo o Canaltech e a Rolling Stone Brasil.",
       "fonte": {
-        "nome": "Agência Gov",
-        "url": "https://agenciagov.ebc.com.br/noticias/202611/pec-da-seguranca-publica-e-aprovada-por-unanimidade-no-senado-federal"
-      }
-    },
-    {
-      "texto": "Trabalho. Em 16 de dezembro, a jornada máxima cai de 44 para 42 horas semanais, com dois dias de descanso remunerado. As 40 horas passam a valer em 16 de dezembro de 2027, segundo a Gazeta SP e a Solides.",
-      "fonte": {
-        "nome": "Gazeta SP",
-        "url": "https://www.gazetasp.com.br/cotidiano/empresas-que-nao-fizerem-acordo-ate-dezembro-terao-de-adotar-jornada-de-40-horas-semanais/"
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/games/the-game-awards-2026-gta-6-e-zelda-disputam-o-goty-veja-os-indicados/"
       }
     }
   ],
   "editorial": {
     "secao": "Editorial",
     "linhaFina": "Opinião",
-    "resumo": "A PF só olhou o que o Supremo deixou, e agora a PGR diz que não basta. Citação em celular não é acusação, mas relatório incompleto não livra ninguém, nem protege quem foi citado. A análise inteira interessa a todos.",
-    "titulo": "Citado não é culpado, mas relatório pela metade não ajuda ninguém",
+    "resumo": "Uma cadeira do Supremo ficará vazia por mais de um ano porque o calendário do Senado não comporta uma sabatina. O custo já apareceu em empates na Primeira Turma. Quem escolhe o juiz deveria explicar por que isso pode esperar.",
+    "titulo": "Uma cadeira vazia por falta de calendário",
     "texto": [
-      "A PGR pediu que a Polícia Federal refaça com mais profundidade os relatórios sobre quatro ministros do Supremo citados no celular de Daniel Vorcaro. O motivo, segundo a Procuradoria, é que a PF trabalhou sob restrições. A Nevasca não acusa ninguém. Ser citado numa conversa não é crime, e o relatório sobre André Mendonça, o único público, diz que não houve comunicação direta com o banqueiro.",
-      "É justamente por isso que a análise completa interessa a todos. Se não há nada, a PF mostra o contexto inteiro e o ministro sai limpo, com prova na mão. Se há algo, o país precisa saber. Um relatório pela metade deixa o citado sob suspeita sem direito de se defender e deixa o cidadão sem resposta. Provérbios 18.17 diz que quem fala primeiro parece ter razão até que o outro chega e examina. Examinar é o trabalho que falta.",
-      "Há ainda uma questão de princípio. A Polícia Federal elaborou os relatórios sobre integrantes do tribunal dentro das diretrizes fixadas pelo próprio presidente do tribunal. Pode ter sido a decisão mais prudente, e Fachin tem direito de explicá-la. Mas o brasileiro comum, que tem o celular vasculhado sem pedir licença, enxerga a diferença de tratamento e não precisa de curso de Direito para isso.",
-      "O plenário deve decidir ainda este ano quem relata o caso. Que a decisão seja tomada à vista de todos, com os votos justificados e sem acerto de bastidor. O tribunal que julga todo mundo só pede respeito se aceitar ser examinado do mesmo jeito."
+      "Em maio, o ministro Wellington Dias chamou de “maluquice” a ideia de deixar a vaga do Supremo para 2027. Em dezembro, o governo aceitou exatamente isso. O presidente do Senado diz que não há tempo para uma sabatina antes do recesso, e Lula, segundo ele, concordou. Ninguém no Planalto explicou publicamente a mudança de posição.",
+      "Há um custo concreto, e ele já foi registrado: a vacância causou empates em julgamentos da Primeira Turma. Um tribunal que decide sobre eleição, orçamento e prisão não deveria funcionar com uma cadeira vazia por conveniência de calendário. Dois meses a mais significam mais processos decididos por maioria apertada ou sem desempate.",
+      "O argumento do tempo curto é verdadeiro e incompleto. O Senado achou espaço em novembro para votar o ajuste fiscal e achará em dezembro para o Orçamento. Prioridade é escolha, e a escolha foi não priorizar o Supremo. Também pesa o fato de que, a partir de fevereiro, a bancada do PL cresce, e o governo perde força para aprovar um nome. Quem lê o adiamento só como falta de calendário ignora a conta política.",
+      "O país não precisa de pressa, precisa de critério. Que Lula e o Senado digam em público quais são os requisitos, quem está em consideração e por que a vaga pode esperar. Escolher um ministro de tribunal que julga todo mundo exige transparência, e dispensar o debate por falta de tempo não ajuda ninguém."
     ]
   }
 }
