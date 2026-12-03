@@ -1,0 +1,41 @@
+[
+  {
+    "hora": "12h45",
+    "secao": "Caso Master",
+    "titulo": "Vorcaro contratou os filhos do presidente do STJ para atuar em processos do Master, informa o UOL",
+    "linhaFina": "Mensagens da PF citam proposta de R$ 12 milhões em honorários, sem confirmação de contrato. O escritório diz que a relação foi só comercial.",
+    "resumo": "O ex-banqueiro Daniel Vorcaro contratou os filhos do presidente do STJ, Luís Felipe Salomão, para atuar em processos do Banco Master e da família dele no tribunal, segundo o UOL. O escritório dos filhos confirma que atuou em quatro ações e diz que a relação foi só comercial. A defesa de Vorcaro não reconhece as mensagens.",
+    "texto": [
+      "O ex-banqueiro Daniel Vorcaro, dono do Banco Master, contratou os advogados Rodrigo Salomão e Luís Felipe Salomão Filho, filhos do presidente do Superior Tribunal de Justiça (STJ), ministro Luís Felipe Salomão, para atuar em processos de interesse do banco e da família dele no próprio tribunal. A informação foi revelada pelo UOL e confirmada pela Gazeta do Povo e pelo O Tempo. O que não está confirmado é o valor do contrato: as mensagens apreendidas pela Polícia Federal falam em R$ 12 milhões, e as reportagens dizem não haver confirmação de que o acordo foi fechado nesses termos.",
+      "O caso mais pesado é o da Companhia Agro Industrial de Goiana (Caig), que pede indenização por prejuízos causados pelo congelamento de preços do setor sucroalcooleiro nos anos 1980. Segundo a Gazeta do Povo, o Master comprou das usinas o direito de receber parte desses valores, numa disputa de mais de R$ 1 bilhão em precatórios. Os filhos de Salomão entraram na defesa em 19 de junho de 2023, ainda na Justiça Federal. A ação chegou ao STJ em abril de 2024 e segue em análise.",
+      "Mensagens do celular de Vorcaro, apreendidas pela PF, mostram que em 1º de fevereiro de 2024 Luís Felipe Salomão Filho enviou ao banqueiro uma proposta para atuar em causas de usinas, com honorários de R$ 12 milhões em caso de vitória. Em 18 de março de 2025, segundo o Diário do Centro do Mundo, Rodrigo Salomão escreveu a Vorcaro que tinha conseguido tirar um processo da pauta virtual e que o julgamento provavelmente ficaria para o ano seguinte. O Tempo observa que a mensagem não explica como isso aconteceu, e o texto não traz resposta do STJ sobre o episódio.",
+      "O segundo caso é uma disputa imobiliária. Os filhos de Salomão defendem a SPE Cesto Incorporadora, empresa do pai e da irmã de Vorcaro, em ação no STJ. O Estacionamento Santa Bárbara cobra cerca de R$ 30 milhões, em valores corrigidos, pela venda de três terrenos em Belo Horizonte, feita em 2013. Essa é a alegação da autora da ação, e não um fato apurado pela reportagem.",
+      "O escritório Salomão Advogados confirmou ao O Tempo que atuou para o Master em quatro processos na Justiça Federal e disse que a relação com Vorcaro foi exclusivamente comercial. Informou ter recebido R$ 766.904,66 líquidos por serviços prestados entre março de 2024 e novembro de 2025. À Gazeta do Povo, o escritório disse ter prestado os serviços dentro das normas legais e éticas da profissão. A defesa de Vorcaro afirmou que não reconhece o conteúdo das mensagens e não comentou. O ministro Salomão, por meio da assessoria, disse ao O Tempo que os casos dizem respeito aos filhos e que não cabe a ele comentá-los. A Gazeta do Povo registrou que ele e o STJ não se manifestaram.",
+      "As reportagens lembram que contratar parentes de magistrados não é ilegal, mas pode levantar questionamentos sobre conflito de interesses. Em 2023, o STF derrubou a regra que impedia juízes de julgar processos de clientes de escritórios de parentes, sem afastar as demais hipóteses de impedimento. Salomão, que preside o STJ desde agosto de 2026, é apontado pela Gazeta do Povo como possível indicado de Lula ao Supremo. A indicação para a vaga de Barroso, segundo Alcolumbre, ficou para 2027."
+    ],
+    "fontes": [
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/vorcaro-contratou-filhos-presidente-stj-defender-interesses-master/"
+      },
+      {
+        "nome": "O Tempo",
+        "url": "https://www.otempo.com.br/politica/judiciario/2026/12/2/filhos-de-luis-felipe-salomao-atuaram-em-causas-bilionarias-de-vorcaro-no-stj"
+      },
+      {
+        "nome": "Diário do Centro do Mundo",
+        "url": "https://www.diariodocentrodomundo.com.br/filhos-presidente-stj-processos-master-familia-vorcaro"
+      }
+    ],
+    "urgente": false,
+    "grafico": null,
+    "imagem": {
+      "arquivo": "img/2026-12-03-ultimas-1.jpg",
+      "legenda": "Luís Felipe Salomão durante a posse na presidência do STJ, em Brasília, em 19 de agosto de 2026, em foto de arquivo",
+      "credito": "Emerson Leal/STJ",
+      "origem": "https://www.stj.jus.br/sites/portalp/Comunicacao/Fotos",
+      "licenca": "https://creativecommons.org/licenses/by-nd/2.0/",
+      "rotuloLicenca": "CC BY-ND"
+    }
+  }
+]
