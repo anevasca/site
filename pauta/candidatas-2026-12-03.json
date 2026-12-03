@@ -1,0 +1,1056 @@
+{
+  "gerado_em": "2026-12-03T08:13:38.469487-03:00",
+  "janela_horas": 20,
+  "avisos": [
+    "Revista Oeste: XML não bem formado em https://revistaoeste.com/feed/, tentando modo tolerante (unbound prefix: line 151, column 67)",
+    "Paulo Figueiredo Show: https://realpfigueiredo.substack.com/feed: HTTP Error 403: Forbidden",
+    "Agência Câmara de Notícias: https://www2.camara.leg.br/agencia-app/agenciaCamaraRSS: HTTP Error 404: Not Found",
+    "Agência Câmara de Notícias: https://www2.camara.leg.br/agencia-app/agenciaCamaraRSS/POLITICA: HTTP Error 404: Not Found",
+    "Agência Câmara de Notícias: https://www2.camara.leg.br/agencia-app/agenciaCamaraRSS/ECONOMIA: HTTP Error 404: Not Found",
+    "Agência Senado: XML não bem formado em https://www12.senado.leg.br/noticias/ultimas/RSS, tentando modo tolerante (mismatched tag: line 184, column 2)",
+    "Agência Senado: https://www12.senado.leg.br/noticias/ultimas/RSS: respondeu, mas sem itens reconhecíveis",
+    "Agência IBGE de Notícias: https://agenciadenoticias.ibge.gov.br/agencia-rss: HTTP Error 503: Service Unavailable"
+  ],
+  "candidatas": [
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Ministério Público de São Paulo apura gastos milionários com decoração natalina",
+      "link": "https://www.gazetadopovo.com.br/sao-paulo/ministerio-publico-de-sao-paulo-apura-gastos-milionarios-com-decoracao-natalina/",
+      "resumo": "O MP-SP investiga gastos de R$ 19,7 milhões no Natal em São Paulo após críticas sobre a qualidade dos enfeites. Saiba os detalhes do inquérito e dos contratos.",
+      "publicado_em": "2026-12-02T15:15:28+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Voto de juiz indicado por Lula contra Argentina em corte internacional cria nova saia-justa com Milei",
+      "link": "https://www.gazetadopovo.com.br/mundo/voto-juiz-indicado-lula-contra-argentina-corte-internacional-cria-nova-saia-justa-milei/",
+      "resumo": "Imprensa argentina e entorno de Milei estão repercutindo decisão de juiz indicado por Lula de votar contra Argentina no caso Malvinas no TIDM",
+      "publicado_em": "2026-12-02T15:25:37+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Supermercados do Paraná devem fechar às 19h aos domingos com nova escala 5×2",
+      "link": "https://www.gazetadopovo.com.br/parana/supermercados-parana-horario-domingo-escala-5-2/",
+      "resumo": "Supermercados do Paraná podem abrir das 9h às 19h aos domingos a partir de 20 de dezembro por causa da escala 5x2. Saiba na Gazeta do Povo.",
+      "publicado_em": "2026-12-02T15:26:46+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "PT propõe ajuste fiscal de R$ 1 tri em cima de emendas, militares e supersalários",
+      "link": "https://www.gazetadopovo.com.br/economia/pt-propoe-ajuste-fiscal-1-tri-emendas-militares-supersalarios/",
+      "resumo": "Pedro Uczai pretende apresentar pacote com medidas para reduzir despesas e aumentar impostos. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-12-02T15:27:41+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Nicarágua lidera déficit de moradias na América Central, aponta ONU",
+      "link": "https://www.gazetadopovo.com.br/mundo/nicaragua-lidera-deficit-de-moradias-na-america-central-aponta-onu/",
+      "resumo": "Déficit habitacional na Nicarágua cresceu durante a ditadura de Daniel Ortega; levantamento também revela superlotação e precariedade.",
+      "publicado_em": "2026-12-02T15:54:36+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Conservadores falam em “ataque aos EUA” após nome de John Wayne ser retirado de aeroporto",
+      "link": "https://www.gazetadopovo.com.br/mundo/conservadores-falam-ataque-eua-apos-nome-john-wayne-ser-retirado-aeroporto/",
+      "resumo": "Autoridades de condado nos EUA decidiram remover nome de John Wayne de aeroporto devido a comentários que o ator fez sobre negros e indígenas",
+      "publicado_em": "2026-12-02T15:57:02+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Papa Leão XIV alerta ganhadores do Nobel sobre risco da inteligência artificial",
+      "link": "https://www.gazetadopovo.com.br/mundo/papa-leao-xiv-alerta-ganhadores-do-nobel-sobre-risco-da-inteligencia-artificial/",
+      "resumo": "Papa Leão XIV se reuniu com mais de 20 laureados do Nobel em Roma e alertou sobre os desafios da inteligência artificial para a paz mundial e a dignidade humana.",
+      "publicado_em": "2026-12-02T16:07:13+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Moraes manda devolver passaportes da filha e de ex-mulher de Oswaldo Eustáquio",
+      "link": "https://www.gazetadopovo.com.br/republica/moraes-manda-devolver-passaportes-da-filha-e-de-oswaldo-eustaquio/",
+      "resumo": "Moraes ordenou a devolução de passaportes e derrubou restrições de viagens da filha e da ex-mulher de Oswaldo Eustáquio.",
+      "publicado_em": "2026-12-02T16:21:44+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "IA na investigação criminal pode revelar conexões entre crimes e acelerar processos",
+      "link": "https://www.gazetadopovo.com.br/parana/inteligencia-artificial-investigacao-criminal-pode-conectar-crimes/",
+      "resumo": "Inteligência artificial na investigação criminal pode cruzar dados e revelar conexões entre crimes e investigações. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-12-02T16:28:13+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Durigan promete dividir poder com Trabuco até a troca na Fazenda",
+      "link": "https://www.gazetadopovo.com.br/republica/durigan-promete-dividir-poder-com-trabuco-ate-a-troca-na-fazenda/",
+      "resumo": "Atual ocupante da pasta destacou a PEC do ajuste fiscal e disse que quer votação até o fim do ano. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-12-02T16:42:09+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "PGR pede nova investigação sobre mensagens de Vorcaro envolvendo ministros do STF",
+      "link": "https://www.gazetadopovo.com.br/republica/pgr-pede-nova-investigacao-sobre-mensagens-de-vorcaro-envolvendo-ministros-do-stf/",
+      "resumo": "Este episódio do Podcast 15 Minutos analisa o pedido da PGR para que a Polícia Federal complemente os relatórios no Caso Master",
+      "publicado_em": "2026-12-02T16:50:48+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Quem ousará dizer a verdade sobre as causas da queda no PIB?",
+      "link": "https://www.gazetadopovo.com.br/vozes/ricardo-gomes/causas-queda-pib/",
+      "resumo": "Analistas culparão a taxa de juros pela queda do PIB, em vez de confrontar o governo federal, expor seus fracassos e suas políticas que estão arruinando o país.",
+      "publicado_em": "2026-12-02T16:53:41+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Governo do Paraná concentra gastos em reconstrução após desastres naturais",
+      "link": "https://www.gazetadopovo.com.br/parana/governo-do-parana-concentra-gastos-em-reconstrucao-apos-desastres-naturais/",
+      "resumo": "Em 2026, 86,2% do fundo de calamidades do Paraná foi usado para reconstrução. Especialistas alertam para a necessidade de mais investimentos em prevenção.",
+      "publicado_em": "2026-12-02T16:59:58+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Ataques russos matam 17 pessoas em diferentes regiões da Ucrânia; Zelensky exige sanções",
+      "link": "https://www.gazetadopovo.com.br/mundo/ataques-russos-matam-17-pessoas-em-diferentes-regioes-da-ucrania-zelensky-exige-sancoes/",
+      "resumo": "Ataques russos atingiram Kiev, Kharkiv e outras regiões, destruíram estruturas de transporte e energia e deixaram dezenas de feridos.",
+      "publicado_em": "2026-12-02T17:01:40+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Mulheres da Bíblia que prepararam o sim de Maria serão foco do Advento no Vaticano",
+      "link": "https://www.gazetadopovo.com.br/mundo/mulheres-da-biblia-que-prepararam-o-sim-de-maria-serao-foco-do-advento-no-vaticano/",
+      "resumo": "Papa Leão XIV participará de meditações do Advento no Vaticano focadas nas mulheres bíblicas que prepararam o caminho para o sim de Maria a Deus.",
+      "publicado_em": "2026-12-02T17:07:07+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Se o racismo é estrutural, quem é o racista?",
+      "link": "https://www.gazetadopovo.com.br/vozes/francisco-razzo/racismo-estrutural-silvio-almeida-culpa-responsabilidade/",
+      "resumo": "A tese do racismo estrutural é coerente, concorde com ela ou não, mas cobra caro: se tudo corre pelas minhas costas, do que exatamente posso ser acusado?",
+      "publicado_em": "2026-12-02T17:14:42+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Dosimetria deve deixar 70% dos envolvidos no 8 de Janeiro de fora, diz estudo",
+      "link": "https://www.gazetadopovo.com.br/vida-e-cidadania/dosimetria-deve-deixar-70-dos-envolvidos-no-8-de-janeiro-de-fora-diz-estudo/",
+      "resumo": "Lei que altera cálculo de penas e progressão de regime está suspensa até julgamento pelo Supremo. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-12-02T17:22:46+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Educadoras alertam sobre os riscos de Grand Theft Auto VI para jovens",
+      "link": "https://www.gazetadopovo.com.br/mundo/educadoras-alertam-sobre-os-riscos-de-grand-theft-auto-vi-para-jovens/",
+      "resumo": "Educadoras alertam sobre o conteúdo violento e sexual de Grand Theft Auto VI e os riscos da manipulação comportamental em jovens jogadores.",
+      "publicado_em": "2026-12-02T17:37:43+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Dino cobra governo Lula a explicar regras para fim da escala 6×1",
+      "link": "https://www.gazetadopovo.com.br/economia/dino-cobra-governo-lula-explicar-regras-fim-escala-6x1/",
+      "resumo": "Ministro cobra justificativas para decreto e portaria que regulamentam a jornada 5x2 e questiona regras para setores. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-12-02T17:48:08+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Até ultrassom no boi para ver o marmoreio: a carne não-commodity das cooperativas",
+      "link": "https://www.gazetadopovo.com.br/economia-cooperativa/ate-ultrassom-no-boi-para-ver-o-marmoreio-a-carne-nao-commodity-das-cooperativas/",
+      "resumo": "Do ultrassom no confinamento à gôndola do supermercado: cooperativas apostam na carne premium para fugir das oscilações do boi commodity.",
+      "publicado_em": "2026-12-02T17:53:17+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "O que as crianças perdem quando passam tempo demais diante das telas",
+      "link": "https://www.gazetadopovo.com.br/familia/o-que-as-criancas-perdem-quando-passam-tempo-demais-diante-das-telas/",
+      "resumo": "Especialistas explicam os riscos das telas e a importância de uma infância com mais brincadeiras e menos estímulos digitais.",
+      "publicado_em": "2026-12-02T18:04:54+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Trump autoriza Síria a receber ajuda militar dos Estados Unidos",
+      "link": "https://www.gazetadopovo.com.br/mundo/trump-autoriza-siria-a-receber-ajuda-militar-dos-estados-unidos/",
+      "resumo": "Decisão de Trump abre caminho para cooperação entre Washington e Damasco e ocorre em meio à revisão das restrições militares impostas à Síria.",
+      "publicado_em": "2026-12-02T18:07:56+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Convênio Tarcísio-Lula para a segurança tem duas novas bases ativas e prisões em série",
+      "link": "https://www.gazetadopovo.com.br/sao-paulo/convenio-tarcisio-lula-seguranca-ficco/",
+      "resumo": "Convênio Tarcísio-Lula para a segurança tem duas novas bases ativas e prisões em série. Saiba mais sobre a força-tarefa na Gazeta do Povo.",
+      "publicado_em": "2026-12-02T18:11:39+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Juiz manda PF investigar Pavanato por dizer que Zumbi “não foi um herói”",
+      "link": "https://www.gazetadopovo.com.br/vida-e-cidadania/juiz-manda-pf-investigar-pavanato-por-dizer-que-zumbi-nao-foi-um-heroi/",
+      "resumo": "Vídeo questiona critérios do movimento negro para dar protagonismo a Zumbi dos Palmares. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-12-02T18:21:44+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "CEO da Start Growth mostra como startups podem ampliar vendas com previsibilidade no Conexão Hangar",
+      "link": "https://www.gazetadopovo.com.br/vozes/parana-sa/conexao-hangar-2026-startups-sao-jose-dos-pinhais/",
+      "resumo": "Com apresentações de startups e rodada de negócios, o fórum de inovação ocorrerá nesta quinta-feira no PR",
+      "publicado_em": "2026-12-02T18:23:19+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Novas rotas do litoral do Paraná aumentam movimento na BR-277",
+      "link": "https://www.gazetadopovo.com.br/parana/ponte-guaratuba-rota-litoral-movimento-br-277/",
+      "resumo": "Com novas rotas, retorno do litoral do Paraná pela BR-277 cresceu 24,4% no feriado da Consciência Negra. Saiba na Gazeta do Povo.",
+      "publicado_em": "2026-12-02T18:31:55+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "ALTMA leva “Oscar” do marketing e vendas com case de moradia universitária",
+      "link": "https://www.gazetadopovo.com.br/vozes/parana-sa/moradia-universitaria-top-de-marketing-advb-pr/",
+      "resumo": "Com mote “Hive: a primeira casa fora de casa”, incorporadora é a vencedora do Top de Marketing ADVB-PR 2026 na categoria Construção e Mercado Imobiliário",
+      "publicado_em": "2026-12-02T18:33:00+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Valdemar Costa Neto articula reaproximação do PL com o governo federal",
+      "link": "https://www.gazetadopovo.com.br/republica/valdemar-costa-neto-articula-reaproximacao-do-pl-com-o-governo-federal/",
+      "resumo": "Valdemar Costa Neto testa a volta do PL ao Centrão e busca diálogo com governo Lula enquanto família Bolsonaro perde protagonismo no dia a dia do partido.",
+      "publicado_em": "2026-12-02T18:36:28+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Aliados de Lula comandam comissão que vai definir “imposto do pecado” no Brasil",
+      "link": "https://www.gazetadopovo.com.br/economia/congresso-instala-comissao-imposto-do-pecado-comando-aliados-lula/",
+      "resumo": "Eliziane Gama e Reginaldo Lopes assumem o comando da comissão que analisará a nova tributação sobre bebidas, cigarros e outros produtos. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-12-02T18:39:59+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Estrelas do Natal: nozes, avelã, amêndoa, pistache e castanhas unem sabor e valor nutricional",
+      "link": "https://www.gazetadopovo.com.br/familia/estrelas-do-natal-nozes-avela-amendoa-pistache-e-castanhas-unem-sabor-e-valor-nutricional/",
+      "resumo": "Entenda os benefícios nutricionais das oleaginosas, a importância do selênio e o papel da produção brasileira nesse mercado.",
+      "publicado_em": "2026-12-02T18:54:38+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Estudo Setorial aponta impacto do tarifaço dos EUA nas exportações e empregos do setor florestal paranaense",
+      "link": "https://www.gazetadopovo.com.br/vozes/parana-sa/setor-florestal-parana-tarifaco/",
+      "resumo": "No ano em que o Pinus completa 120 anos no Brasil, levantamento da APRE Florestas mostra que o Paraná alcançou R$ 6,88 bilhões em Valor Bruto da Produção da Silvicultura, mas perdeu 8,8% nas exportações florestais e cerca de 3 mil empregos",
+      "publicado_em": "2026-12-02T19:04:46+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Conselho processa casal de arquitetos por opiniões sobre arquitetura modernista",
+      "link": "https://www.gazetadopovo.com.br/vozes/paulo-briguet/conselho-processa-casal-de-arquitetos-por-opinioes-sobre-arquitetura-modernista/",
+      "resumo": "Canal Briguet Sem Medo: Acesse a comunidade no Telegram e receba conteúdos exclusivos.",
+      "publicado_em": "2026-12-02T19:07:30+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Consumidores fazem faxina digital para organizar finanças antes de 2027",
+      "link": "https://www.gazetadopovo.com.br/familia/consumidores-fazem-faxina-digital-para-organizar-financas-antes-de-2027/",
+      "resumo": "Prepare suas finanças para 2027. Saiba como organizar boletos e comprovantes, quais documentos guardar por 5 anos e como usar pastas digitais com segurança.",
+      "publicado_em": "2026-12-02T19:11:56+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Colômbia delimita território no Caribe em meio à disputa com a Nicarágua",
+      "link": "https://www.gazetadopovo.com.br/mundo/colombia-delimita-territorio-no-caribe-em-meio-a-disputa-com-a-nicaragua/",
+      "resumo": "A Colômbia reforçou presença militar no Caribe após estabelecer 174 pontos de referência em região. Leia na Gazeta do Povo",
+      "publicado_em": "2026-12-02T19:17:50+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Gazeta Agora: Justiça manda pagar R$ 1,5 mi a Lula com venda do imóvel",
+      "link": "https://www.gazetadopovo.com.br/gazeta-agora/gazeta-agora-justica-manda-pagar-r-15-mi-a-lula-com-venda-do-imovel/",
+      "resumo": "A edição desta quarta-feira (2) destaca, entre outros assuntos, que Lula consegue penhora de R$ 1,5 milhão da venda do tríplex do Guarujá.",
+      "publicado_em": "2026-12-02T19:22:58+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Bolsonaro passará mais uma semana internado para tratar pneumonia",
+      "link": "https://www.gazetadopovo.com.br/republica/bolsonaro-mais-uma-semana-internado-tratar-pneumonia/",
+      "resumo": "Tratamento com antibióticos precisou ser prolongado por causa da lenta recuperação de Bolsonaro. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-12-02T19:24:54+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "PF desarticula esquema de invasões a bancos que pode ter desviado R$ 3 milhões",
+      "link": "https://www.gazetadopovo.com.br/brasil/pf-esquema-invasoes-bancos-pode-ter-desviado-3-milhoes/",
+      "resumo": "Suspeitos teriam usado ferramenta de inteligência artificial para invadir sistemas e realizar fraudes financeiras. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-12-02T19:27:31+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Havan anuncia 8 lojas no Paraguai com investimento de R$ 1,3 bilhão",
+      "link": "https://www.gazetadopovo.com.br/brasil/havan-anuncia-lojas-paraguai/",
+      "resumo": "Havan anuncia até oito megalojas no Paraguai, com investimento de cerca de R$ 1,3 bilhão e 2 mil empregos previstos. Leia na Gazeta do Povo",
+      "publicado_em": "2026-12-02T19:30:21+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "TJPR mantém multa de mais de R$ 500 mil a família que não vacinou filhos contra Covid",
+      "link": "https://www.gazetadopovo.com.br/vida-e-cidadania/tjpr-mantem-multa-de-mais-de-r-500-mil-a-familia-que-nao-vacinou-filhos-contra-covid/",
+      "resumo": "Pediatra que acompanha as crianças contraindicou a aplicação do imunizante, mas tribunal rejeitou; família segue com bloqueios judiciais.",
+      "publicado_em": "2026-12-02T19:32:33+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "O que aconteceu com a cidade natal do papa Leão XIV?",
+      "link": "https://www.gazetadopovo.com.br/ideias/o-que-aconteceu-com-a-cidade-natal-do-papa-leao-xiv/",
+      "resumo": "Novo documentário mostra as mudanças em Dolton, que já foi um subúrbio próspero de Chicago.",
+      "publicado_em": "2026-12-02T19:45:24+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "O maior importador agrícola do mundo compra pouco do maior fornecedor que existe",
+      "link": "https://www.gazetadopovo.com.br/vozes/antonio-cabrera/o-maior-importador-agricola-do-mundo-compra-pouco-do-maior-fornecedor-que-existe/",
+      "resumo": "Há uma porta de mais de US$ 200 bilhões bem na nossa frente. Ela estar fechada já é grave. O Brasil parecer conformado em ficar do lado de fora dela é pior ainda.",
+      "publicado_em": "2026-12-02T20:00:20+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Sánchez nega envolvimento em suposta tentativa de obstruir investigações contra aliados",
+      "link": "https://www.gazetadopovo.com.br/mundo/sanchez-nega-envolvimento-em-suposta-tentativa-de-obstruir-investigacoes-contra-aliados/",
+      "resumo": "Sánchez contesta relatório policial que aponta sua possível participação em grupo suspeito de tentar proteger aliados políticos.",
+      "publicado_em": "2026-12-02T20:00:34+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Lula adia indicação ao STF para 2027 após reunião com Alcolumbre",
+      "link": "https://www.gazetadopovo.com.br/republica/lula-adia-indicacao-stf-2027-apos-reuniao-alcolumbre/",
+      "resumo": "Presidente atendeu a pedido por conta do pouco tempo e quantidade de propostas que precisam ser votadas pelo Congresso antes do recesso. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-12-02T20:03:00+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Cidade cristã da Cisjordânia mantém Natal após ataque incendiário a igreja",
+      "link": "https://www.gazetadopovo.com.br/mundo/cidade-crista-da-cisjordania-mantem-natal-apos-ataque-incendiario-a-igreja/",
+      "resumo": "A cidade palestina de Taybeh segue com celebrações de Natal apesar do incêndio na Igreja Católica Melquita Grega de São Jorge causado por colonos israelenses.",
+      "publicado_em": "2026-12-02T20:07:11+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Luibi completa 30 anos e anuncia lançamento do Casa Moá",
+      "link": "https://www.gazetadopovo.com.br/vozes/parana-sa/luibi-30-anos-casa-moa-centro-civico/",
+      "resumo": "Construtora e incorporadora notória pela boa engenharia e desenvolvimento de empreendimentos próprios apresenta residencial no Centro Cívico",
+      "publicado_em": "2026-12-02T20:17:52+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "A mulher (e patriota) mais condecorada do Brasil e sua lição à enfermagem",
+      "link": "https://www.gazetadopovo.com.br/vozes/danilo-de-almeida-martins/a-mulher-e-patriota-mais-condecorada-do-brasil-e-sua-licao-a-enfermagem/",
+      "resumo": "O exemplo da Major Elza, com todas as suas virtudes, vem sendo substituído, para as novas gerações de enfermeiras, por líderes pusilânimes que, escondidos atrás de suas escrivaninhas, longe do contato humano e relacional com seus pacientes, prescrevem atitudes covardes e vis a uma tão nobre e notáve",
+      "publicado_em": "2026-12-02T20:27:42+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Inteligência artificial cruza dados para agilizar solução de crimes no Paraná",
+      "link": "https://www.gazetadopovo.com.br/parana/inteligencia-artificial-cruza-dados-para-agilizar-solucao-de-crimes-no-parana/",
+      "resumo": "Entenda como a inteligência artificial na investigação criminal está ajudando a polícia do Paraná a cruzar dados e identificar redes de criminosos com rapidez.",
+      "publicado_em": "2026-12-02T20:28:42+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Crise bancária como a do Paraguai é improvável, mas dívida pública ameaça economia brasileira",
+      "link": "https://www.gazetadopovo.com.br/economia/crise-bancaria-paraguai-ueno-bank-divida-publica-brasil/",
+      "resumo": "Crise bancária como a do Paraguai, com o Ueno Bank, é improvável no Brasil, onde a ameaça é outra: os efeitos da deterioração fiscal.",
+      "publicado_em": "2026-12-02T20:30:00+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "EUA confirmam que China realizou teste de arma espacial",
+      "link": "https://www.gazetadopovo.com.br/mundo/eua-confirmam-que-china-realizou-teste-de-arma-espacial/",
+      "resumo": "Pentágono confirma teste de arma espacial pela China e alerta para ameaças à segurança nacional dos EUA em meio à disputa militar em órbita.",
+      "publicado_em": "2026-12-02T20:44:37+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Sinal de alerta: o que explica a primeira queda do PIB desde a pandemia",
+      "link": "https://www.gazetadopovo.com.br/economia/queda-pib-brasil-terceiro-trimestre-motivos/",
+      "resumo": "Recuo de 0,4% no PIB no terceiro trimestre foi o primeiro desde 2021 e maior do que o esperada pelo mercado financeiro, que -0,3%",
+      "publicado_em": "2026-12-02T20:45:00+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "As raízes soviéticas do antissionismo (I)",
+      "link": "https://www.gazetadopovo.com.br/vozes/gustavo-maultasch/as-raizes-sovieticas-do-antissionismo-i/",
+      "resumo": "Quando se verifica o antissemitismo comunista promovido pela União Soviética, vê-se que a questão é antiga. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-12-02T20:47:03+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Comissão da Câmara adia votação da PEC que reduz maioridade penal",
+      "link": "https://www.gazetadopovo.com.br/republica/comissao-da-camara-adia-votacao-da-pec-que-reduz-maioridade-penal/",
+      "resumo": "Relatório de Mendonça Filho propõe redução da maioridade penal para 16 anos em qualquer crime. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-12-02T20:50:25+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Congresso dos EUA aprova projeto que amplia acesso a documentos sigilosos do caso Epstein",
+      "link": "https://www.gazetadopovo.com.br/mundo/congresso-dos-eua-aprova-projeto-que-amplia-acesso-a-documentos-sigilosos-do-caso-epstein/",
+      "resumo": "Congresso dos EUA aprova projeto que permite a vítimas e autoridades recorrerem à Justiça para obter novos documentos do caso Epstein.",
+      "publicado_em": "2026-12-02T21:05:29+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Vaticano aprova nova tradução da Bíblia em inglês para uso nas missas",
+      "link": "https://www.gazetadopovo.com.br/mundo/vaticano-aprova-nova-traducao-da-biblia-em-ingles-para-uso-nas-missas/",
+      "resumo": "Santa Sé aprova tradução da Bíblia desenvolvida pelos bispos católicos dos EUA, que será usada pela primeira vez em 50 anos tanto para leitura pessoal quanto nas missas.",
+      "publicado_em": "2026-12-02T21:07:13+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Moraes rejeita pedido do PSOL para julgamento presencial sobre dosimetria",
+      "link": "https://www.gazetadopovo.com.br/republica/moraes-rejeita-pedido-do-psol-para-julgamento-presencial-sobre-dosimetria/",
+      "resumo": "Moraes rejeita pedido do PSOL-Rede e mantém julgamento da Lei da Dosimetria no plenário virtual. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-12-02T21:26:31+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Ofensiva de Bukele contra gangues permite ao Haiti reabrir seu principal hospital",
+      "link": "https://www.gazetadopovo.com.br/mundo/ofensiva-de-bukele-contra-gangues-permite-ao-haiti-reabrir-seu-principal-hospital/",
+      "resumo": "Principal hospital público do Haiti retoma atividades após avanços da ofensiva contra gangues que conta com apoio de militares de Bukele.",
+      "publicado_em": "2026-12-02T21:32:47+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Embaixada de Israel no Brasil e federação israelita condenam ataques a igrejas na Cisjordânia",
+      "link": "https://www.gazetadopovo.com.br/mundo/embaixada-de-israel-no-brasil-e-federacao-israelita-condenam-ataques-a-igrejas-na-cisjordania/",
+      "resumo": "Em nota, representação diplomática afirma que ataques contrariam os valores de Israel e anuncia R$ 1,72 milhão para restaurar igreja danificada por tentativa de incêndio.",
+      "publicado_em": "2026-12-02T21:47:46+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "As tecnologias de ponta usadas pelas cooperativas para produzir carne premium",
+      "link": "https://www.gazetadopovo.com.br/economia-cooperativa/cooperativas-do-parana-utilizam-tecnologia-de-ponta-para-produzir-carne-premium/",
+      "resumo": "Descubra como cooperativas usam ultrassom e inteligência artificial na produção de carne premium para garantir maciez e alta remuneração aos produtores.",
+      "publicado_em": "2026-12-02T21:54:37+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Novela sem fim: Triplex de Lula tem novo capítulo",
+      "link": "https://www.gazetadopovo.com.br/ultima-analise/novela-sem-fim-triplex-de-lula-tem-novo-capitulo/",
+      "resumo": "No programa Última Análise desta quarta-feira (02), os comentaristas falam a respeito de novo capítulo de triplex de Lula.",
+      "publicado_em": "2026-12-02T21:57:02+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Especialistas defendem redução do uso de tecnologia na infância",
+      "link": "https://www.gazetadopovo.com.br/familia/especialistas-defendem-reducao-do-uso-de-tecnologia-na-infancia/",
+      "resumo": "Entenda como o excesso de telas afeta o cérebro infantil e por que especialistas defendem uma infância com mais brincadeiras reais e menos estímulos digitais.",
+      "publicado_em": "2026-12-02T22:05:50+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Governos de Tarcísio e Lula expandem força-tarefa contra o crime em São Paulo",
+      "link": "https://www.gazetadopovo.com.br/sao-paulo/governos-de-tarcisio-e-lula-expandem-forca-tarefa-contra-o-crime-em-sao-paulo/",
+      "resumo": "Veja como o convênio entre Tarcísio e Lula expandiu a Ficco em São Paulo, resultando em prisões do PCC e bloqueio de R$ 45 milhões do crime organizado.",
+      "publicado_em": "2026-12-02T22:12:43+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "El Salvador inicia julgamento coletivo de 563 membros de gangues por homicídios e rebelião",
+      "link": "https://www.gazetadopovo.com.br/mundo/el-salvador-inicia-julgamento-coletivo-de-563-membros-de-gangues-por-homicidios-e-rebeliao/",
+      "resumo": "No julgamento, a Procuradoria atribui aos membros das gangues 14.497 acusações e pede prisão perpétua para os principais líderes.",
+      "publicado_em": "2026-12-02T22:26:47+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Sob Macron, França registra maior número de pessoas vivendo na pobreza em 20 anos",
+      "link": "https://www.gazetadopovo.com.br/mundo/sob-macron-franca-registra-maior-numero-de-pessoas-vivendo-na-pobreza-em-20-anos/",
+      "resumo": "França registra 5,6 milhões de pessoas vivendo na pobreza, maior número em duas décadas, apesar das promessas de Macron.",
+      "publicado_em": "2026-12-02T22:31:16+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Oleaginosas brasileiras reforçam ceia de Natal com benefícios para a saúde",
+      "link": "https://www.gazetadopovo.com.br/familia/oleaginosas-brasileiras-reforcam-ceia-de-natal-com-beneficios-para-a-saude/",
+      "resumo": "Descubra os benefícios das oleaginosas para o coração e o cérebro, e conheça o crescimento da produção de castanhas e nozes no Brasil em 2026.",
+      "publicado_em": "2026-12-02T22:55:54+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Senado adia votação de projeto que facilita nomeações políticas em agências reguladoras",
+      "link": "https://www.gazetadopovo.com.br/republica/senado-adia-votacao-de-projeto-que-facilita-nomeacoes-politicas-em-agencias-reguladoras/",
+      "resumo": "Oposição alerta para risco de aparelhamento das agências, enquanto governistas defenderam o fim de restrições a indicações políticas.",
+      "publicado_em": "2026-12-02T23:21:27+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "O que está em jogo no julgamento da Suprema Corte dos EUA sobre o direito de possuir rifles AR-15",
+      "link": "https://www.gazetadopovo.com.br/mundo/o-que-esta-em-jogo-no-julgamento-da-suprema-corte-dos-eua-sobre-o-direito-de-possuir-rifles-ar-15/",
+      "resumo": "Suprema Corte dos EUA discute se a Constituição permite que estados proíbam a posse de rifles AR-15, um dos modelos mais populares do país.",
+      "publicado_em": "2026-12-02T23:38:40+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Primeira fala de Trabuco após nomeação não é suficiente para dissipar temores",
+      "link": "https://www.gazetadopovo.com.br/opiniao/editoriais/luiz-carlos-trabuco-primeiro-discurso-febraban/",
+      "resumo": "Discurso de Luiz Carlos Trabuco na Febraban não contemplou nem mesmo as expectativas mais moderadas a respeito da futura política econômica de Lula 4.",
+      "publicado_em": "2026-12-02T23:47:34+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Como a família Buarque de Hollanda virou a elite que Chico vive criticando",
+      "link": "https://www.gazetadopovo.com.br/ideias/como-a-familia-buarque-de-hollanda-virou-a-elite-que-chico-vive-criticando/",
+      "resumo": "Apesar da militância política de Chico Buarque, o cantor vive uma vida de elite em todos os sentidos.",
+      "publicado_em": "2026-12-02T23:47:50+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Arquitetos sofrem perseguição do CAU por criticar arquitetura moderna",
+      "link": "https://www.gazetadopovo.com.br/vida-e-cidadania/arquitetos-sofrem-perseguicao-do-cau-por-criticar-arquitetura-moderna/",
+      "resumo": "Um casal de arquitetos está respondendo a um processo ético-disciplinar junto ao CAU/RS por postagens criticando a arquitetura moderna.",
+      "publicado_em": "2026-12-02T23:50:16+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Lula terá que adotar medidas impopulares para pacificar o país e diminuir pressões",
+      "link": "https://www.gazetadopovo.com.br/republica/lula-tera-que-adotar-medidas-impopulares-para-pacificar-o-pais-e-diminuir-pressoes/",
+      "resumo": "Presidente Lula faz acenos para o mercado e para rivais políticos, mas analistas duvidam de sua capacidade de assumir papel de pacificador.",
+      "publicado_em": "2026-12-03T00:00:04+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Após onda azul nas Américas, vitória na Espanha abre caminho para direita varrer esquerda na Europa",
+      "link": "https://www.gazetadopovo.com.br/mundo/apos-onda-azul-americas-vitoria-espanha-abre-caminho-direita-varrer-esquerda-europa/",
+      "resumo": "Vitória na Espanha parece prenunciar onda de vitórias da direita na Europa, após série de eleições nas Américas. Leia na Gazeta do Povo",
+      "publicado_em": "2026-12-03T00:01:29+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Míriam Leitão está lançando um livro novo. Entenda como isso não é bom",
+      "link": "https://www.gazetadopovo.com.br/vozes/polzonoff/miriam-leitao-livro/",
+      "resumo": "A imortal Míriam Leitão está lançando \"A Dança de Elisa\", uma distopia feminista. Ou seja, mais do mesmo. Leia na Gazeta do Povo",
+      "publicado_em": "2026-12-03T00:02:00+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "PGR sabia de falhas em relatórios sobre ministros do STF, cedeu à pressão e tenta ganhar tempo",
+      "link": "https://www.gazetadopovo.com.br/republica/pgr-sabia-de-falhas-em-relatorios-sobre-ministros-do-stf-cedeu-a-pressao-e-tenta-ganhar-tempo/",
+      "resumo": "Só agora PGR quer que STF determine novos levantamentos sobre relações de ministros com Vorcaro no Caso Master.",
+      "publicado_em": "2026-12-03T00:10:08+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Quem defende a mulher que não tem nome?",
+      "link": "https://www.gazetadopovo.com.br/vozes/anne-dias/quem-defende-a-mulher-que-nao-tem-nome/",
+      "resumo": "O Talibã já tirou das afegãs a escola, o trabalho, a rua e a voz. Faltava confiscar a última propriedade privada que um ser humano carrega: a própria identidade. Agora o mundo sabe o que está acontecendo. Resta saber se alguém vai fazer alguma coisa.",
+      "publicado_em": "2026-12-03T00:32:59+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Deterioração das contas públicas oferece risco maior que crise bancária no Brasil",
+      "link": "https://www.gazetadopovo.com.br/economia/deterioracao-das-contas-publicas-oferece-risco-maior-que-crise-bancaria-no-brasil/",
+      "resumo": "Entenda por que uma crise bancária é improvável no Brasil e como a alta da dívida pública ameaça gerar estagflação em 2027. Veja análise sobre o Ueno Bank.",
+      "publicado_em": "2026-12-03T00:37:32+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Economia brasileira encolhe no terceiro trimestre e interrompe ciclo de alta",
+      "link": "https://www.gazetadopovo.com.br/economia/economia-brasileira-encolhe-no-terceiro-trimestre-e-interrompe-ciclo-de-alta/",
+      "resumo": "Entenda por que a economia do Brasil encolheu 0,4% no 3º trimestre de 2026. Saiba como os juros e o endividamento causaram a primeira queda do PIB desde 2021.",
+      "publicado_em": "2026-12-03T00:50:03+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Senado aprova projeto que proíbe alterações na Bíblia",
+      "link": "https://www.gazetadopovo.com.br/vida-e-cidadania/senado-aprova-projeto-que-proibe-alteracoes-na-biblia/",
+      "resumo": "Projeto de lei que proíbe qualquer alteração na Bíblia Sagrada segue para sanção presidencial. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-12-03T00:58:38+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Anos depois, Bolsonaro ainda sofre os efeitos da facada de Adélio Bispo",
+      "link": "https://www.gazetadopovo.com.br/vozes/alexandre-garcia/jair-bolsonaro-internacao-facada/",
+      "resumo": "Alexandre Garcia comenta internação de Jair Bolsonaro, criação do Ministério da Segurança Pública, votação da maioridade penal e investigação sobre caneta emagrecedora.",
+      "publicado_em": "2026-12-03T01:08:02+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Lula envia ao Congresso projeto para barrar empresas ligadas a facções em contratos públicos",
+      "link": "https://www.gazetadopovo.com.br/republica/lula-envia-congresso-projeto-barrar-empresas-de-faccoes-em-contratos-publicos/",
+      "resumo": "Alckmin, futuro ministro da Segurança Pública, afirmou que a maneira mais eficiente de combater uma facção \"é cortar o fluxo do dinheiro\".",
+      "publicado_em": "2026-12-03T01:58:11+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "titulo": "Ataques russos deixam 24 mortos e mais de 90 feridos na Ucrânia",
+      "link": "https://revistaoeste.com/mundo/ataques-russos-deixam-24-mortos-e-mais-de-90-feridos-na-ucrania/",
+      "resumo": "Ao menos 24 pessoas morreram e mais de 90 ficaram feridas em ataques russos contra a Ucrânia nesta quarta-feira, 2. Os bombardeios atingiram 14 regiões do país, incluindo a capital, Kiev. Os números foram divulgados pelo ministro do Interior ucraniano, Ivan Vyhivskyi, segundo a agência estatal Ukrin",
+      "publicado_em": "2026-12-03T02:28:43+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "titulo": "Brasileirão chega ao fim com rebaixamentos de Botafogo e Internacional",
+      "link": "https://revistaoeste.com/brasil/brasileirao-chega-ao-fim-com-rebaixamentos-de-botafogo-e-internacional/",
+      "resumo": "A última rodada do Campeonato Brasileiro de 2026, disputada nesta quarta-feira, 2, confirmou o rebaixamento de Botafogo e Internacional para a Série B. Com dez partidas simultâneas e cinco equipes ameaçadas pela queda, a definição dos dois últimos rebaixados dependeu de uma combinação de resultados.",
+      "publicado_em": "2026-12-03T03:01:00+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "titulo": "Vereador e policiais são presos por ligação com milícia no RJ",
+      "link": "https://revistaoeste.com/politica/vereador-e-policiais-sao-presos-por-ligacao-com-milicia-no-rj/",
+      "resumo": "O Ministério Público do Rio de Janeiro (MPRJ) prendeu nesta quarta-feira, 2, o vereador Vagner Mateus dos Santos, conhecido como Vaguinho Neguinho (PRD), de Nova Iguaçu, na Baixada Fluminense, durante a Operação Reinado Unificado.&nbsp; O parlamentar é suspeito de atuar como braço político de uma mi",
+      "publicado_em": "2026-12-03T03:02:35+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "PGR defende fim de inquérito sobre suposta interferência de Bolsonaro na PF",
+      "link": "https://www.gazetadopovo.com.br/republica/pgr-defende-fim-de-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf/",
+      "resumo": "Inquérito foi aberto após Moro deixar o Ministério da Justiça e acusar Bolsonaro de tentar interferir na Polícia Federal.",
+      "publicado_em": "2026-12-03T03:06:00+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Cristão condenado à morte por blasfêmia tem sentença mantida pela Suprema Corte",
+      "link": "https://www.gazetadopovo.com.br/mundo/cristao-condenado-a-morte-por-blasfemia-tem-sentenca-mantida-pela-suprema-corte/",
+      "resumo": "Suprema Corte do Paquistão mantém pela primeira vez sentença de morte por blasfêmia contra cristão preso desde 2014. Decisão é considerada inédita por grupos de direitos humanos.",
+      "publicado_em": "2026-12-03T03:06:51+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Senado posterga decisão sobre regras que facilitam indicações em agências",
+      "link": "https://www.gazetadopovo.com.br/republica/senado-posterga-decisao-sobre-regras-que-facilitam-indicacoes-em-agencias/",
+      "resumo": "Senado discute redução de quarentena para indicados políticos em agências reguladoras. Entenda os impasses sobre o projeto e os riscos de aparelhamento.",
+      "publicado_em": "2026-12-03T03:22:17+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "PGE recomenda aprovação com ressalvas das contas da campanha de Lula",
+      "link": "https://www.gazetadopovo.com.br/republica/pge-recomenda-aprovacao-com-ressalvas-das-contas-da-campanha-de-lula/",
+      "resumo": "PGE defende aprovação com ressalvas das contas de campanha de Lula e Alckmin, mas pede devolução de R$ 394,8 mil aos cofres públicos.",
+      "publicado_em": "2026-12-03T03:32:42+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Michelangelo escondeu autorretrato secreto no Juízo Final após queda de andaime",
+      "link": "https://www.gazetadopovo.com.br/mundo/michelangelo-escondeu-autorretrato-secreto-no-juizo-final-apos-queda-de-andaime/",
+      "resumo": "Limpeza recente dos afrescos da Capela Sistina revela autorretrato oculto de Michelangelo pintado após acidente que quase o matou durante execução do Juízo Final.",
+      "publicado_em": "2026-12-03T03:36:40+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Suprema Corte dos EUA avalia se estados podem proibir o rifle AR-15",
+      "link": "https://www.gazetadopovo.com.br/mundo/suprema-corte-dos-eua-avalia-se-estados-podem-proibir-o-rifle-ar-15/",
+      "resumo": "Saiba o que a Suprema Corte dos EUA decidiu na audiência sobre a proibição de rifles AR-15 e os impactos no direito à posse de armas no país.",
+      "publicado_em": "2026-12-03T03:39:32+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Conselho de arquitetura processa casal por críticas contra estilo moderno",
+      "link": "https://www.gazetadopovo.com.br/vida-e-cidadania/conselho-de-arquitetura-processa-casal-por-criticas-contra-estilo-moderno/",
+      "resumo": "Entenda por que o CAU processa arquitetos que criticam o estilo moderno nas redes sociais e os riscos de punição e censura na profissão.",
+      "publicado_em": "2026-12-03T03:51:10+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Lula escolhe banqueiro para a Fazenda e sinaliza guinada ao mercado",
+      "link": "https://www.gazetadopovo.com.br/republica/lula-escolhe-banqueiro-para-a-fazenda-e-sinaliza-guinada-ao-mercado/",
+      "resumo": "Com a nomeação de Trabuco, Lula sinaliza ajuste fiscal e busca pacificar relação com o mercado e oposição. Entenda os desafios econômicos e políticos.",
+      "publicado_em": "2026-12-03T04:00:55+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Direita avança na Europa e consolida domínio político no continente",
+      "link": "https://www.gazetadopovo.com.br/mundo/direita-avanca-na-europa-e-consolida-dominio-politico-no-continente/",
+      "resumo": "A vitória conservadora na Espanha sinaliza o avanço da direita na Europa. Veja como França, Alemanha e Itália lideram a onda azul e nacionalista no continente.",
+      "publicado_em": "2026-12-03T04:02:01+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Cardeal propõe 5 mudanças para padres implementarem sinodalidade na Igreja",
+      "link": "https://www.gazetadopovo.com.br/mundo/cardeal-propoe-5-mudancas-para-padres-implementarem-sinodalidade-na-igreja/",
+      "resumo": "Arcebispo de Turim delineia cinco aspectos-chave da corresponsabilidade diferenciada dos padres durante Encontro Nacional de Padres em Madri, incluindo combate à inveja entre sacerdotes e confiança nos leigos.",
+      "publicado_em": "2026-12-03T04:06:40+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Paulo Gonet solicita aprofundamento de perícias da PF sobre ministros do STF",
+      "link": "https://www.gazetadopovo.com.br/republica/paulo-gonet-solicita-aprofundamento-de-pericias-da-pf-sobre-ministros-do-stf/",
+      "resumo": "Paulo Gonet pede que PF aprofunde relatórios sobre ministros do STF no Caso Master após críticas de seletividade. Entenda os impactos para 2027.",
+      "publicado_em": "2026-12-03T04:11:07+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Restauração na Capela Sistina revela autorretrato inédito de Michelangelo",
+      "link": "https://www.gazetadopovo.com.br/mundo/restauracao-na-capela-sistina-revela-autorretrato-inedito-de-michelangelo/",
+      "resumo": "Limpeza nos afrescos da Capela Sistina revela autorretrato de Michelangelo e pincéis especiais criados pelo artista para pintar o Juízo Final.",
+      "publicado_em": "2026-12-03T07:37:30+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Justiça determina penhora de R$ 1,5 milhão da venda do tríplex do Guarujá",
+      "link": "https://www.gazetadopovo.com.br/cafe-com-a-gazeta/justica-determina-penhora-de-r-15-milhao-da-venda-do-triplex-do-guaruja/",
+      "resumo": "O Café com a Gazeta do Povo vai ao ar das 07h às 10h, no canal da Gazeta do Povo no Youtube.",
+      "publicado_em": "2026-12-03T07:50:55+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "titulo": "A aposta no STF para a próxima indicação de Lula ao tribunal",
+      "link": "https://revistaoeste.com/no-ponto/jorge-messias-e-a-aposta-no-stf-para-a-proxima-indicacao-de-lula-ao-tribunal/",
+      "resumo": "O advogado-geral da União (AGU), Jorge Messias, ainda não saiu das conversas de bastidores do Supremo Tribunal Federal (STF). Com as negociações para o preenchimento da vaga suspensas, o nome dele voltou a ser mencionado nas discussões sobre a escolha que o presidente Lula deverá fazer em 2027. Conf",
+      "publicado_em": "2026-12-03T08:00:00+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Cardeal Repole apresenta diretrizes para renovar o papel dos padres na Igreja",
+      "link": "https://www.gazetadopovo.com.br/mundo/cardeal-repole-apresenta-diretrizes-para-renovar-o-papel-dos-padres-na-igreja/",
+      "resumo": "Conheça as 5 propostas do cardeal Roberto Repole para a sinodalidade na Igreja e a nova relação entre padres, diáconos e leigos na gestão paroquial.",
+      "publicado_em": "2026-12-03T08:09:14+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "titulo": "Frente fria e chuvas intensas atingem o país nesta quinta-feira",
+      "link": "https://revistaoeste.com/brasil/frente-fria-e-chuvas-intensas-atingem-o-pais-nesta-quinta-feira/",
+      "resumo": "Uma frente fria atua nesta quinta-feira, 3, sobre o Sudeste e o Centro-Oeste. No período da manhã, o tempo permanece fechado, com chuvas pontuais. No começo da tarde, porém, com a elevação das temperaturas, o cenário muda, e as precipitações ganham força no leste de São Paulo e no Rio de Janeiro. O ",
+      "publicado_em": "2026-12-03T09:00:00+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Lula terá de adotar medidas impopulares. PGR sabia de falhas em relatório do STF",
+      "link": "https://www.gazetadopovo.com.br/opiniao/bom-dia/lula-tera-de-adotar-medidas-impopulares-pgr-sabia-de-falhas-em-relatorio-do-stf/",
+      "resumo": "Lula terá de adotar medidas impopulares. PGR sabia de falhas em relatório do STF. Leia mais na Gazeta do Povo",
+      "publicado_em": "2026-12-03T09:00:00+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Radicalismo ideológico e meio ambiente não combinam: a necessária revitalização da Praça Osório",
+      "link": "https://www.gazetadopovo.com.br/opiniao/artigos/radicalismo-ideologico-meio-ambiente-revitalizacao-praca-osorio/",
+      "resumo": "A Praça Osório não precisa ser transformada em símbolo de uma disputa ideológica. Precisa voltar a ser uma praça. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-12-03T09:00:00+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "titulo": "Jornal da Oeste, Primeira Edição: assista ao noticiário de 3/12/2026",
+      "link": "https://revistaoeste.com/videos/jornal-da-oeste-primeira-edicao/jornal-da-oeste-primeira-edicao-assista-ao-noticiario-de-3-12-2026/",
+      "resumo": "O Jornal da Oeste, Primeira Edição integra a grade de programação audiovisual da Revista Oeste e vai ao ar de segunda a sexta-feira, a partir das 7h. O programa conta com a apresentação de Daniel Vidal e traz as principais notícias do Brasil e do mundo. Assista: https://www.youtube.com/watch?v=Gth5G",
+      "publicado_em": "2026-12-03T10:00:00+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "A inteligência artificial está chegando aos tribunais – estamos preparados para lidar com ela?",
+      "link": "https://www.gazetadopovo.com.br/opiniao/artigos/inteligencia-artificial-tribunais-estamos-preparados/",
+      "resumo": "A inteligência artificial não elimina os vieses humanos, apenas altera a forma como eles se manifestam. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-12-03T10:00:00+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "STF valida regras do governo Bolsonaro que reduzem burocracia para empresas",
+      "link": "https://www.gazetadopovo.com.br/republica/stf-valida-regras-do-governo-bolsonaro-que-reduzem-burocracia-para-empresas/",
+      "resumo": "Zanin recebeu apoio de quatro ministros ao defender que lei não afeta licenciamento ambiental. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-12-03T10:14:45+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "titulo": "Psol vai fazer ‘todo o esforço necessário’ para manter Erika Hilton",
+      "link": "https://revistaoeste.com/politica/psol-vai-fazer-todo-o-esforco-necessario-para-manter-erika-hilton/",
+      "resumo": "A presidente nacional do Psol, Paula Coradi, quer evitar uma debandada de parlamentares do partido com a saída do ministro da Secretaria-Geral da Presidência, Guilherme Boulos, rumo ao PT. Na terça-feira 1º, Boulos se reuniu com a bancada petista na Câmara dos Deputados e comunicou que vai se filiar",
+      "publicado_em": "2026-12-03T10:17:00+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "titulo": "Justiça determina penhora de até R$ 1,5 mi da OAS para espólio de Marisa Letícia",
+      "link": "https://revistaoeste.com/politica/justica-determina-penhora-de-ate-r-15-mi-da-oas-para-espolio-de-marisa-leticia/",
+      "resumo": "A 34ª Vara Cível de São Paulo determinou, em 18 de novembro, a penhora de até R$ 1,53 milhão do Grupo Metha , antiga OAS Empreendimentos. O valor se destina ao espólio de Marisa Letícia, que morreu em 2017. O presidente Luiz Inácio Lula da Silva é o inventariante. Em 2005, Marisa comprou o apartamen",
+      "publicado_em": "2026-12-03T10:18:22+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "titulo": "Ex-deputado é achado morto em Mato Grosso",
+      "link": "https://revistaoeste.com/politica/ex-deputado-e-achado-morto-em-mato-grosso/",
+      "resumo": "O ex-deputado estadual e apresentador de televisão Jajah Neves, de 43 anos, foi achado morto na tarde desta quarta-feira, 2, na própria casa, em Várzea Grande, na Região Metropolitana de Cuiabá, no Mato Grosso. O Corpo de Bombeiros foi chamado ao endereço por uma suposta denúncia de incêndio, mas nã",
+      "publicado_em": "2026-12-03T10:37:37+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "Governo Trump pressiona Brasil antes de audiência sobre novas tarifas: “Prejudica competividade dos EUA”",
+      "link": "https://www.gazetadopovo.com.br/mundo/governo-trump-pressiona-brasil-antes-audiencia-sobre-novas-tarifas/",
+      "resumo": "Órgão da gestão Trump divulgou comunicado para reiterar argumentos sobre proposta anunciada em novembro de “ajustes” no tarifaço ao Brasil",
+      "publicado_em": "2026-12-03T10:51:09+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "A mentira como método de governo e a crise moral do Brasil",
+      "link": "https://www.gazetadopovo.com.br/vozes/franklin-ferreira/mentira-governo-crise-moral/",
+      "resumo": "A mentira deixou de ser apenas um desvio de caráter individual para se tornar, em muitos ambientes, um instrumento de poder, uma prática socialmente tolerada e, não raro, uma estratégia de governo.",
+      "publicado_em": "2026-12-03T11:00:00+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "titulo": "O caso Marcel van Hattem e a Constituição brasileira: Judiciário não pode calar a voz do parlamentar",
+      "link": "https://www.gazetadopovo.com.br/opiniao/artigos/o-caso-marcel-van-hattem-e-a-constituicao-brasileira-judiciario-nao-pode-calar-a-voz-do-parlamentar/",
+      "resumo": "O então deputado, hoje senador, Marcel van Hattem foi eleito pelo povo, e todo o poder emana do povo. Leia na Gazeta do Povo.",
+      "publicado_em": "2026-12-03T11:00:00+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "titulo": "Relatório da PF que liga aliado de Alcolumbre a ex-presidente do INSS está parado há 15 meses",
+      "link": "https://revistaoeste.com/politica/relatorio-da-pf-que-liga-aliado-de-alcolumbre-a-ex-presidente-do-inss-esta-parado-ha-15-meses/",
+      "resumo": "Um relatório da Polícia Federal (PF) sobre o celular do ex-presidente do Instituto Nacional do Seguro Social (INSS) Alessandro Stefanutto está parado há um ano e três meses e nunca chegou ao Supremo Tribunal Federal (STF). A informação é da colunista Malu Gaspar, do jornal O Globo . Segundo ela, o m",
+      "publicado_em": "2026-12-03T11:01:10+00:00"
+    },
+    {
+      "fonte": "Banco Central do Brasil (notícias)",
+      "prioridade": 2,
+      "titulo": "Fórum Pix projeta avanços para 2027",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21337/noticia",
+      "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Banco Central do Brasil (notícias)",
+      "prioridade": 2,
+      "titulo": "Bancos centrais de países de língua portuguesa criam rede permanente de cooperação",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21328/noticia",
+      "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Banco Central do Brasil (notícias)",
+      "prioridade": 2,
+      "titulo": "Aprender Valor amplia conteúdo e passa a oferecer educação previdenciária nas escolas",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21327/noticia",
+      "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Banco Central do Brasil (notícias)",
+      "prioridade": 2,
+      "titulo": "Pix celebra 6 anos como motor de inclusão e eficiência financeira em todo o Brasil",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21320/noticia",
+      "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Banco Central do Brasil (notícias)",
+      "prioridade": 2,
+      "titulo": "Novas regras reforçam segurança e ampliam uso do Open Finance por clientes pessoas jurídicas",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21313/noticia",
+      "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Banco Central do Brasil (notícias)",
+      "prioridade": 2,
+      "titulo": "BC reforça proteção ao consumidor com novas regras para oferta e contratação de crédito",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21310/noticia",
+      "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Banco Central do Brasil (notícias)",
+      "prioridade": 2,
+      "titulo": "Consulta propõe mais transparência e priorização do interesse do cliente na distribuição de produtos de captação",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21308/noticia",
+      "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Banco Central do Brasil (notícias)",
+      "prioridade": 2,
+      "titulo": "Inscrições para três vagas do Programa de Estágio de Pós-Graduação em Pesquisa (PEPP) são prorrogadas até 13 de novembro",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21307/noticia",
+      "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Banco Central do Brasil (notícias)",
+      "prioridade": 2,
+      "titulo": "BC passa a divulgar mensalmente indicadores de reajustes salariais negociados",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21280/noticia",
+      "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Banco Central do Brasil (notícias)",
+      "prioridade": 2,
+      "titulo": "BC moderniza apresentação de dados sobre atuação no mercado de câmbio",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21279/noticia",
+      "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "titulo": "RJ: vereador e policiais são presos por envolvimento com milícia",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rj-vereador-e-policiais-sao-presos-por-envolvimento-com-milicia",
+      "resumo": "O Grupo de Atuação Especial de Combate ao Crime Organizado do Ministério Público do Estado do Rio de Janeiro (Gaeco) denunciou à Justiça 25 pessoas acusadas de integrar uma milícia em Nova Iguaçu, na Baixada Fluminense. Entre os denunciados estão um vereador do município, quatro policiais militares,",
+      "publicado_em": "2026-12-02T20:45:00-03:00"
+    },
+    {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "titulo": "Novo parecer do PL das big techs limita alcance de fiscalização",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/novo-parecer-do-pl-das-big-techs-limita-alcance-de-fiscalizacao",
+      "resumo": "Uma nova versão do Projeto de Lei (PL) 4675/2025, conhecido como PL dos Mercados Digitais, foi apresentada nesta quarta-feira (2) pelo relator da matéria na Câmara dos Deputados, Aliel Machado (PV-PR). O texto pode ser votado ainda essa semana, como prometido pelo presidente da Casa, Hugo Motta (Rep",
+      "publicado_em": "2026-12-02T21:12:00-03:00"
+    },
+    {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "titulo": "Brasil e França anunciam parceria contra tráfico de pessoas",
+      "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brasil-e-franca-anunciam-parceria-contra-trafico-de-pessoas",
+      "resumo": "Os governos do Brasil e da França lançaram oficialmente nesta quarta-feira (2) parceria para combate ao tráfico internacional de pessoas. O projeto foi lançado durante o Encontro Nacional da Rede de Enfrentamento ao Tráfico de Pessoas, em Brasília. O projeto tem como objetivo fortalecer e aprimorar ",
+      "publicado_em": "2026-12-02T21:31:00-03:00"
+    },
+    {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "titulo": "Saque-aniversário FGTS 2027: veja calendário completo e valores",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saque-aniversario-fgts-2027-veja-calendario-completo-e-valores",
+      "resumo": "A Caixa Econômica Federal divulgou o calendário do saque-aniversário do FGTS 2027. Os trabalhadores que aderiram à modalidade já podem consultar as datas de liberação do dinheiro e se programar para retirar parte do saldo disponível no Fundo de Garantia do Tempo de Serviço. O saque-aniversário permi",
+      "publicado_em": "2026-12-02T21:43:00-03:00"
+    },
+    {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "titulo": "PEC da reparação é prioridade da bancada negra em 2027",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pec-da-reparacao-e-prioridade-da-bancada-negra-em-2027",
+      "resumo": "A bancada negra na Câmara dos Deputados deve priorizar no próximo ano a articulação em torno da aprovação da Proposta de Emenda Constitucional 27/2024 , conhecida como PEC da Reparação. A declaração é da deputada Dandara Tonantzin (PT-MG), coordenadora da Frente Parlamentar Mista Antirracismo. A PEC",
+      "publicado_em": "2026-12-02T21:56:00-03:00"
+    },
+    {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "titulo": "Maior vencedora, Rebeca Andrade é penta no Prêmio Brasil Olímpico",
+      "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/maior-vencedora-rebeca-andrade-e-penta-no-premio-brasil-olimpico",
+      "resumo": "A edição 2026 do Prêmio Brasil Olímpico consagrou Rebeca Andrade e Lucas Pinheiro Braathen como ganhadores dos troféus de melhores atletas do ano no país feminino e masculino, respectivamente . A cerimônia ocorreu na noite desta quarta-feira (2), na Cidade das Artes, no Rio de Janeiro. Rebeca se tor",
+      "publicado_em": "2026-12-02T22:09:00-03:00"
+    },
+    {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "titulo": "Brasileirão: Inter é rebaixado e Botafogo cai pela quarta vez",
+      "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/inter-e-rebaixado-e-botafogo-cai-pela-4-vez",
+      "resumo": "A última rodada do Campeonato Brasileiro decretou o rebaixamento de Botafogo e Internacional à Série B. O Glorioso foi derrotado pelo Santos na Vila Belmiro, por 4 a 0, em duelo transmitido ao vivo pela Rádio Nacional, e acabou ultrapassado pelo Grêmio, que superou o Mirassol na Arena por 1 a 0. Já ",
+      "publicado_em": "2026-12-03T00:24:00-03:00"
+    },
+    {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "titulo": "Defesa Civil do Rio monitora municípios atingidos por temporal",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-monitora-municipios-atingidos-por-temporal",
+      "resumo": "A Secretaria de Defesa Civil do Rio de Janeiro e o Centro Estadual de Monitoramento e Alertas de Desastres Naturais (Cemaden-RJ) monitoram as condições meteorológicas em todo o estado, acompanhando a situação dos municípios afetados pelas fortes chuvas dessa quarta-feira (2). Foram enviados alertas ",
+      "publicado_em": "2026-12-03T06:45:00-03:00"
+    },
+    {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "titulo": "Mega-Sena sorteia prêmio de R$ 96 milhões nesta quinta-feira",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-sorteia-premio-de-r-96-milhoes-nesta-quinta-feira",
+      "resumo": "A Mega-Sena sorteia nesta quinta-feira (3) prêmio estimado em R$ 96 milhões. As seis dezenas do concurso 3.094 serão sorteadas a partir das 21h (horário de Brasília) no Espaço da Sorte, em São Paulo. As apostas podem ser feitas até às 20h (horário de Brasília) em casas lotéricas credenciadas pela Ca",
+      "publicado_em": "2026-12-03T07:02:00-03:00"
+    },
+    {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "titulo": "Armadilha identifica 30 mil ataques hackers a “falsa” Itaipu em 24h",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/armadilha-identifica-30-mil-ataques-hackers-falsa-itaipu-em-24h",
+      "resumo": "Em um intervalo de 24 horas, hackers tentaram cerca de 30 mil ataques virtuais a um sistema que eles acreditavam ser da Usina Hidrelétrica de Itaipu, a maior do país, em Foz do Iguaçu, cidade paranaense na fronteira com o Paraguai e a Argentina. Rolf Massao explica que as IAs que atacam os sistemas ",
+      "publicado_em": "2026-12-03T07:28:00-03:00"
+    }
+  ]
+}
