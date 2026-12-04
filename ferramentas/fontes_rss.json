@@ -56,139 +56,125 @@
     "url": "https://jovempan.com.br/feed",
     "prioridade": 1,
     "secao": "política e Brasil",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "Poder360",
     "url": "https://www.poder360.com.br/feed/",
     "prioridade": 1,
     "secao": "política e economia",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "Revista Crusoé",
     "url": "https://crusoe.com.br/feed/",
     "prioridade": 1,
     "secao": "política",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "CNN Brasil",
     "url": "https://www.cnnbrasil.com.br/feed/",
     "prioridade": 2,
     "secao": "geral",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "Gazeta do Povo (República)",
     "url": "https://www.gazetadopovo.com.br/feed/rss/republica.xml",
     "prioridade": 1,
     "secao": "política",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "Gazeta do Povo (Economia)",
     "url": "https://www.gazetadopovo.com.br/feed/rss/economia.xml",
     "prioridade": 1,
     "secao": "economia",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "Gazeta do Povo (Mundo)",
     "url": "https://www.gazetadopovo.com.br/feed/rss/mundo.xml",
     "prioridade": 1,
     "secao": "mundo",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "BBC News Brasil",
     "url": "https://feeds.bbci.co.uk/portuguese/rss.xml",
     "prioridade": 2,
     "secao": "mundo",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "DW Brasil",
     "url": "https://rss.dw.com/rdf/rss-br-all",
     "prioridade": 2,
     "secao": "mundo",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "InfoMoney",
     "url": "https://www.infomoney.com.br/feed/",
     "prioridade": 2,
     "secao": "economia",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "Agência Brasil (Política)",
     "url": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml",
     "prioridade": 2,
     "secao": "política",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "Agência Brasil (Economia)",
     "url": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
     "prioridade": 2,
     "secao": "economia",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "Agência Brasil (Internacional)",
     "url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
     "prioridade": 2,
     "secao": "mundo",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "Agência Brasil (Cultura)",
     "url": "https://agenciabrasil.ebc.com.br/rss/cultura/feed.xml",
     "prioridade": 2,
     "secao": "cultura",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "Gazeta do Povo (Cultura)",
     "url": "https://www.gazetadopovo.com.br/feed/rss/cultura.xml",
     "prioridade": 2,
     "secao": "cultura",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "IGN Brasil",
     "url": "https://br.ign.com/feed.xml",
     "prioridade": 2,
     "secao": "games",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "Tecmundo",
     "url": "https://rss.tecmundo.com.br/feed",
     "prioridade": 2,
     "secao": "games e tecnologia",
-    "observacao": "NOVA: a testar no Actions."
-  },
-  {
-    "nome": "Jovem Nerd",
-    "url": "https://jovemnerd.com.br/feed/",
-    "prioridade": 3,
-    "secao": "cultura e games",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "Supremo Tribunal Federal",
     "url": "https://noticias.stf.jus.br/feed/",
     "prioridade": 2,
     "secao": "STF",
-    "observacao": "NOVA: a testar no Actions."
-  },
-  {
-    "nome": "Tribunal Superior Eleitoral",
-    "url": "https://www.tse.jus.br/comunicacao/noticias/rss",
-    "prioridade": 3,
-    "secao": "TSE",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   }
 ]
