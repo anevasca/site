@@ -194,6 +194,18 @@ def pagina(template, pid, titulo, desc, img, artigo, rotulo, data):
 <link rel="canonical" href="{url}">
 <script type="application/ld+json">{jsonld}</script>"""
     html_pagina = CARD_HEAD.sub(lambda _: meta, template, count=1)
+    onesignal = ('\n<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>\n'
+                 '<script>\n'
+                 '  window.OneSignalDeferred = window.OneSignalDeferred || [];\n'
+                 '  OneSignalDeferred.push(async function(OneSignal) {\n'
+                 '    await OneSignal.init({\n'
+                 '      appId: "c974da5a-5696-4663-8c14-ebee37f06c22",\n'
+                 '      notifyButton: { enable: false },\n'
+                 '      allowLocalhostAsSecureOrigin: false,\n'
+                 '    });\n'
+                 '  });\n'
+                 '</script>')
+    html_pagina = html_pagina.replace("</head>", onesignal + "\n</head>", 1)
     html_pagina = html_pagina.replace("<head>", '<head>\n<base href="/">', 1)
     html_pagina = html_pagina.replace("<body>", f'<body data-artigo="{e(pid)}">', 1)
     linha_fina = f'<p class="fina">{e(deck)}</p>' if deck else ""

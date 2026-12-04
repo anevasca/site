@@ -106,3 +106,25 @@ jobs:
           path: _site
       - id: deploy
         uses: actions/deploy-pages@v4
+      - name: Dispara notificação push (OneSignal)
+        if: success()
+        env:
+          ONESIGNAL_APP_ID: ${{ secrets.ONESIGNAL_APP_ID }}
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+        run: |
+          TITULO=$(python3 -c "import json; e=json.load(open('edicao.json')); print(e.get('chamada_capa') or e.get('titulo') or 'Nova edição no ar')" 2>/dev/null || echo "Nova edição no ar")
+          DATA=$(python3 -c "import json; print(json.load(open('edicao.json')).get('data',''))" 2>/dev/null || echo "")
+          CORPO="A edição de $DATA está no ar. Leia agora."
+          curl -s -o /dev/null -w "%{http_code}" \
+            --request POST \
+            --url https://api.onesignal.com/notifications \
+            --header "Authorization: Key $ONESIGNAL_API_KEY" \
+            --header "Content-Type: application/json" \
+            --data "{
+              \"app_id\": \"$ONESIGNAL_APP_ID\",
+              \"included_segments\": [\"All\"],
+              \"headings\": {\"en\": \"A Nevasca\", \"pt\": \"A Nevasca\"},
+              \"contents\": {\"en\": \"$CORPO\", \"pt\": \"$CORPO\"},
+              \"name\": \"$TITULO\",
+              \"url\": \"https://anevasca.com.br\"
+            }" && echo " — notificação enviada" || echo "Notificação falhou; o deploy segue."
