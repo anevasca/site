@@ -29,7 +29,7 @@ for arq in sorted(glob.glob(f"{site}/audio/pod-*.mp3"), reverse=True)[:120]:
     d = datetime.date.fromisoformat(data)
     ed = edicao(data) or {}
     man = (ed.get("manchete") or {}).get("titulo", "")
-    outros = [x["titulo"] for k in ("politica", "destaques", "mundo", "cultura") for x in ed.get(k, [])][:5]
+    outros = [x["titulo"] for k in ("politica", "destaques", "mundo", "negocios", "tecnologia", "cultura", "marketing", "moda", "filosofia") for x in ed.get(k, [])][:5]
     desc = (f"Manchete: {man}. " if man else "") + ("Também: " + "; ".join(outros) + ". " if outros else "") + \
            f"Matérias completas, com fontes: {BASE}/#ed-{data}" + \
            (" Este episódio usou vozes sintéticas, geradas por computador." if data <= "2026-11-23" else "")

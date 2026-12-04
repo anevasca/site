@@ -29,6 +29,7 @@ Regras que só avisam (não travam):
      {"nome": ..., "url": ...}).
 """
 
+import datetime
 import json
 import subprocess
 import sys
@@ -129,7 +130,23 @@ def validar_edicao_json():
         validar_materia(ed["editorial"], "edicao.json · editorial", checar_fontes=False)
 
     titulos = []
-    for secao in ["destaques", "politica", "mundo", "cultura"]:
+    # Colunas novas (a partir da edição de 05/12/2026): pelo menos 1 matéria em cada uma, todo dia.
+    # Teologia & Filosofia sai só às sextas (a partir de 11/12/2026).
+    novas = ["tecnologia", "negocios", "marketing", "moda", "filosofia"]
+    data_ed = str(ed.get("data", ""))
+    if data_ed >= "2026-12-05":
+        for k in ["tecnologia", "negocios", "marketing", "moda"]:
+            if not ed.get(k):
+                erro(f"edicao.json: a coluna '{k}' precisa de pelo menos 1 matéria")
+        try:
+            sexta = datetime.date.fromisoformat(data_ed).weekday() == 4
+        except ValueError:
+            sexta = False
+        if data_ed >= "2026-12-11" and sexta and not ed.get("filosofia"):
+            erro("edicao.json: toda sexta precisa de pelo menos 1 matéria em 'filosofia' (Teologia & Filosofia)")
+        if not sexta and ed.get("filosofia"):
+            erro("edicao.json: 'filosofia' (Teologia & Filosofia) só sai às sextas")
+    for secao in ["destaques", "politica", "mundo", "cultura"] + novas:
         for item in ed.get(secao, []) or []:
             validar_materia(item, f"edicao.json · {secao}")
             titulos.append(item.get("titulo", "").strip().lower())

@@ -28,6 +28,10 @@ def resumo(t, n=200):
     return t if len(t) <= n else t[: n - 1].rsplit(" ", 1)[0] + "…"
 
 
+NOVAS_SECOES = [("tecnologia", "Tecnologia"), ("negocios", "Negócios"), ("marketing", "Marketing & Publicidade"),
+                ("moda", "Moda"), ("filosofia", "Teologia & Filosofia")]
+
+
 def artigos(ed):
     """Gera (pid, titulo, descricao, imagem, rotulo do cartão) de cada matéria da edição."""
     pre = f"ed-{ed['data']}-"
@@ -42,6 +46,9 @@ def artigos(ed):
         yield f"{pre}mundo-{i}", a["titulo"], a["resumo"], img(a), "Mundo · " + a.get("secao", ""), a
     for i, a in enumerate(ed.get("cultura", []), 1):
         yield f"{pre}cultura-{i}", a["titulo"], a["resumo"], img(a), "Cultura & Games · " + a.get("secao", ""), a
+    for k, nome in NOVAS_SECOES:
+        for i, a in enumerate(ed.get(k, []), 1):
+            yield f"{pre}{k}-{i}", a["titulo"], a["resumo"], img(a), f"{nome} · " + a.get("secao", ""), a
     yield pre + "editorial", "Editorial: " + ed_["titulo"], ed_["texto"][0], None, "Editorial", ed_
 
 
@@ -265,7 +272,7 @@ WEBSITE_SCHEMA = json.dumps({
 def capa_estatica(ed):
     items = list(artigos(ed))
     esquerda = []
-    grupos = {"Política": [], "Mundo": [], "Cultura & Games": []}
+    grupos = {"Política": [], "Mundo": [], "Cultura & Games": [], **{n: [] for _, n in NOVAS_SECOES}}
     editorial = ""
     centro = ""
     for pid, titulo, desc, _, rotulo, artigo in items:
@@ -282,7 +289,8 @@ def capa_estatica(ed):
             esquerda.append(f'<article class="destaque"><p class="kicker azul">{e(artigo.get("secao"))}</p>'
                             f'<h2>{link}</h2><p>{e(desc)}</p></article>')
         else:
-            grupo = "Política" if "-politica-" in pid else "Mundo" if "-mundo-" in pid else "Cultura & Games"
+            grupo = next((n for k, n in NOVAS_SECOES if f"-{k}-" in pid), None) or (
+                "Política" if "-politica-" in pid else "Mundo" if "-mundo-" in pid else "Cultura & Games")
             grupos[grupo].append(f'<article><p class="kicker azul">{e(artigo.get("secao"))}</p>'
                                  f'<h4>{link}</h4><p>{e(desc)}</p></article>')
     grades = "".join(f'<section class="secao"><h3>{e(nome)}</h3><div class="grade4">{"".join(cards)}</div></section>'
