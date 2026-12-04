@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-04T14:15:57.882634-03:00",
+  "gerado_em": "2026-12-04T14:38:18.550942-03:00",
   "janela_horas": 30,
   "avisos": [
-    "Revista Oeste: XML não bem formado em https://revistaoeste.com/feed/, tentando modo tolerante (unbound prefix: line 68, column 67)",
+    "Revista Oeste: XML não bem formado em https://revistaoeste.com/feed/, tentando modo tolerante (unbound prefix: line 105, column 67)",
     "Paulo Figueiredo Show: https://realpfigueiredo.substack.com/feed: HTTP Error 403: Forbidden",
     "Agência Câmara de Notícias: https://www2.camara.leg.br/agencia-app/agenciaCamaraRSS: HTTP Error 404: Not Found",
     "Agência Câmara de Notícias: https://www2.camara.leg.br/agencia-app/agenciaCamaraRSS/POLITICA: HTTP Error 404: Not Found",
@@ -10,19 +10,11 @@
     "Agência Senado: XML não bem formado em https://www12.senado.leg.br/noticias/ultimas/RSS, tentando modo tolerante (mismatched tag: line 184, column 2)",
     "Agência Senado: https://www12.senado.leg.br/noticias/ultimas/RSS: respondeu, mas sem itens reconhecíveis",
     "Agência IBGE de Notícias: https://agenciadenoticias.ibge.gov.br/agencia-rss: HTTP Error 503: Service Unavailable",
-    "Omelete (Games): https://www.omelete.com.br/games/rss: HTTP Error 404: Not Found",
-    "Voxel: XML não bem formado em https://www.tecmundo.com.br/voxel/feed, tentando modo tolerante (no element found: line 1, column 0)",
-    "Voxel: https://www.tecmundo.com.br/voxel/feed: respondeu, mas sem itens reconhecíveis",
-    "Omelete (Cinema): https://www.omelete.com.br/filmes/rss: HTTP Error 404: Not Found",
-    "AdoroCinema: https://www.adorocinema.com/rss/noticias.xml: HTTP Error 404: Not Found",
-    "Papo de Cinema: https://www.papodecinema.com.br/feed/: respondeu, mas sem itens reconhecíveis",
-    "Cinema em Cena: https://www.cinemaemcena.com.br/rss/noticias.xml: HTTP Error 403: Forbidden",
-    "Valor Econômico: https://valor.globo.com/rss/: HTTP Error 404: Not Found",
-    "Pequenas Empresas & Grandes Negócios: https://revistapegn.globo.com/feed/: HTTP Error 404: Not Found",
-    "Harvard Business Review: https://hbr.org/feed: HTTP Error 404: Not Found",
-    "Mundo do Marketing: https://mundodomarketing.com.br/feed: HTTP Error 404: Not Found",
-    "Ad Age: https://adage.com/rss.xml: HTTP Error 403: Forbidden",
-    "Exame (Marketing): https://exame.com/marketing/feed/: HTTP Error 404: Not Found"
+    "Vogue Brasil: XML não bem formado em https://vogue.globo.com/rss/vogue/, tentando modo tolerante (not well-formed (invalid token): line 1, column 0)",
+    "Vogue Brasil: https://vogue.globo.com/rss/vogue/: respondeu, mas sem itens reconhecíveis",
+    "Elle Brasil: XML não bem formado em https://elle.com.br/feed, tentando modo tolerante (not well-formed (invalid token): line 406, column 63)",
+    "FashionNetwork Brasil: https://br.fashionnetwork.com/rss/news.xml: HTTP Error 403: Forbidden",
+    "Business of Fashion: https://www.businessoffashion.com/arc/outboundfeeds/rss/: HTTP Error 403: Forbidden"
   ],
   "candidatas": [
     {
@@ -119,6 +111,51 @@
       "fonte": "Exame",
       "prioridade": 1,
       "secao": "negocios",
+      "titulo": "Cientistas identificam proteína pouco estudada que pode explicar o avanço do Alzheimer",
+      "link": "https://exame.com/ciencia/cientistas-identificam-proteina-pouco-estudada-que-pode-explicar-o-avanco-do-alzheimer/",
+      "resumo": "A descoberta aponta para uma possível relação entre a meprina-β e o acúmulo de beta-amiloide, uma das principais características da doença neurodegenerativa",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Exame",
+      "prioridade": 1,
+      "secao": "negocios",
+      "titulo": "Anvisa manda apreender versão falsificada de spray corporal do Enaldinho",
+      "link": "https://exame.com/ciencia/anvisa-manda-apreender-versao-falsificada-de-spray-corporal-do-enaldinho/",
+      "resumo": "Produto era anunciado na Shopee sem regularização sanitária. A medida preserva a versão original, fabricada pela Cosmetec",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Exame",
+      "prioridade": 1,
+      "secao": "negocios",
+      "titulo": "F1: por que George Russell recusou ajuda de Antonelli no GP do Catar?",
+      "link": "https://exame.com/esporte/f1-por-que-george-russell-recusou-ajuda-de-antonelli-no-gp-do-catar/",
+      "resumo": "Companheiro da Mercedes se ofereceu para devolver a liderança ao inglês; dupla chega à última etapa da F1 em situações diferentes no campeonato",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Exame",
+      "prioridade": 1,
+      "secao": "negocios",
+      "titulo": "MBA em IA vale a pena? Para quem é e quando não compensa",
+      "link": "https://exame.com/blog-saint-paul/mba-em-ia-vale-a-pena-para-quem-e-e-quando-nao-compensa/",
+      "resumo": "Veja em quais situações o investimento compensa, quando há alternativas melhores e como calcular o retorno antes da matrícula",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Exame",
+      "prioridade": 1,
+      "secao": "negocios",
+      "titulo": "Por que os idosos não devem ser magros? Estudo diz que sobrepeso pode elevar a longevidade",
+      "link": "https://exame.com/ciencia/por-que-os-idosos-nao-devem-ser-magros-estudo-diz-que-sobrepeso-pode-elevar-a-longevidade/",
+      "resumo": "Pesquisa acompanhou cerca de 6,9 mil idosos nos Estados Unidos por 14 anos e identificou maior risco de morte entre pessoas com baixo peso ou cintura mais larga",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Exame",
+      "prioridade": 1,
+      "secao": "negocios",
       "titulo": "Walter Salles mostra o Sócrates que entendeu o Brasil em nova série documental",
       "link": "https://exame.com/casual/socrates-brasileiro-walter-salles-serie-globoplay-democracia-corinthiana/",
       "resumo": "À Casual EXAME, o diretor de Ainda Estou Aqui conta por que reabriu a montagem do documentário, que estreia nesta sexta-feira, 4, depois de um vídeo do prefeito de Nova York",
@@ -164,7 +201,7 @@
       "fonte": "Exame",
       "prioridade": 1,
       "secao": "negocios",
-      "titulo": "Moraes e Toffoli votam favoravelmente à Lei da Dosimetria, que pode beneficiar Bolsonaro",
+      "titulo": "Moraes, Toffoli e Gilmar votam para validar Lei da Dosimetria, que beneficiaria Bolsonaro",
       "link": "https://exame.com/brasil/moraes-e-toffoli-votam-favoravelmente-a-lei-da-dosimetria-que-pode-beneficiar-bolsonaro/",
       "resumo": "A lei deve beneficiar Jair Bolsonaro, tanto para reduzir sua pena quanto para facilitar as condições de progressão de regime",
       "publicado_em": null
@@ -294,87 +331,6 @@
       "link": "https://exame.com/inteligencia-artificial/criptografia-pos-quantica-whatsapp-bancos/",
       "resumo": "Governos e empresas aceleram a adoção de criptografia pós-quântica para proteger dados que precisam permanecer sigilosos por anos e sistemas que podem levar décadas para ser substituídos.",
       "publicado_em": null
-    },
-    {
-      "fonte": "Exame",
-      "prioridade": 1,
-      "secao": "negocios",
-      "titulo": "A reforma tributária vai aumentar sua conta de luz?",
-      "link": "https://exame.com/esg/reforma-tributaria-conta-de-luz/",
-      "resumo": "A projeção de alta das tarifas em 2026 não mede o efeito da reforma; contratos e créditos fiscais vão definir o que chega à fatura",
-      "publicado_em": null
-    },
-    {
-      "fonte": "Exame",
-      "prioridade": 1,
-      "secao": "negocios",
-      "titulo": "IA como terapeuta de crianças? 76% dos pais não se sentem confortáveis",
-      "link": "https://exame.com/ciencia/ia-como-terapeuta-de-criancas-76-dos-pais-nao-se-sentem-confortaveis/",
-      "resumo": "Pesquisa de Harvard identificou as principais preocupações das famílias sobre o uso de chatbots na saúde mental infantil",
-      "publicado_em": null
-    },
-    {
-      "fonte": "Exame",
-      "prioridade": 1,
-      "secao": "negocios",
-      "titulo": "Operações miram lavagem de R$ 2,2 bi ligada ao CV em São Paulo",
-      "link": "https://exame.com/brasil/operacoes-miram-lavagem-de-r-22-bi-ligada-ao-cv-em-sao-paulo/",
-      "resumo": "Ações do Ministério Público e das polícias Civil e Militar cumprem 25 mandados de prisão e 59 de busca e apreensão em São Paulo e no Mato Grosso do Sul",
-      "publicado_em": null
-    },
-    {
-      "fonte": "Exame",
-      "prioridade": 1,
-      "secao": "negocios",
-      "titulo": "Câncer de pele: mutirão gratuito neste sábado, 5, examina pintas e manchas em mais de 100 postos",
-      "link": "https://exame.com/ciencia/cancer-de-pele-mutirao-gratuito-neste-sabado-5-examina-pintas-e-manchas-em-mais-de-100-postos/",
-      "resumo": "Iniciativa da SBD no Dezembro Laranja reúne 2 mil dermatologistas voluntários; basta levar um documento de identidade",
-      "publicado_em": null
-    },
-    {
-      "fonte": "Exame",
-      "prioridade": 1,
-      "secao": "negocios",
-      "titulo": "Gigantes asiáticas do e-commerce marcam presença na CCXP de olho no público geek",
-      "link": "https://exame.com/marketing/gigantes-asiaticas-do-e-commerce-marcam-presenca-na-ccxp-de-olho-no-publico-geek/",
-      "resumo": "Shein e Shopee apostam em experiências presenciais, produtos licenciados e ativações para aproximar suas plataformas de um mercado que movimenta bilhões de reais no Brasil",
-      "publicado_em": null
-    },
-    {
-      "fonte": "Gazeta do Povo",
-      "prioridade": 1,
-      "secao": null,
-      "titulo": "Senado aprova Estatuto do Aprendiz com alteração de Tereza Cristina que reduz multas",
-      "link": "https://www.gazetadopovo.com.br/republica/senado-aprova-estatuto-do-aprendiz-com-alteracao-de-tereza-cristina-que-reduz-multas/",
-      "resumo": "Senadora também conseguiu aprovar exclusões na base de cálculo para a cota de aprendizagem. Leia na Gazeta do Povo.",
-      "publicado_em": "2026-12-03T11:21:04+00:00"
-    },
-    {
-      "fonte": "Gazeta do Povo",
-      "prioridade": 1,
-      "secao": null,
-      "titulo": "ONG pede que TPI emita mandados de prisão contra Trump e Rubio",
-      "link": "https://www.gazetadopovo.com.br/mundo/ong-pede-tpi-emita-mandados-prisao-trump-rubio/",
-      "resumo": "ONG pediu ao TPI investigações contra Trump e Rubio pela guerra de Israel em Gaza e por ofensiva para desmantelar o tribunal",
-      "publicado_em": "2026-12-03T11:23:49+00:00"
-    },
-    {
-      "fonte": "Tecnoblog",
-      "prioridade": 1,
-      "secao": "tecnologia",
-      "titulo": "Multi-CDN: como distribuir vídeos por mais de uma rede",
-      "link": "https://tecnoblog.net/publieditoriais/multi-cdn-como-distribuir-videos-por-mais-de-uma-rede/",
-      "resumo": "Estratégia combina diferentes redes de distribuição para lidar com picos de audiência e oscilações de desempenho. Simba CDN pode complementar a sua infraestrutura de streaming. Multi-CDN: como distribuir vídeos por mais de uma rede",
-      "publicado_em": "2026-12-03T11:30:00+00:00"
-    },
-    {
-      "fonte": "Adweek",
-      "prioridade": 1,
-      "secao": "marketing e publicidade",
-      "titulo": "Why ‘Know Me, Show Me’ Is Thorne’s Brand Rule ft. Mary Beech",
-      "link": "https://www.adweek.com/brand-marketing/why-know-me-show-me-is-thornes-brand-rule-ft-mary-beech/",
-      "resumo": "Stop spending good effort on mediocre things.",
-      "publicado_em": "2026-12-03T11:30:00+00:00"
     },
     {
       "fonte": "Eurogamer",
@@ -1682,15 +1638,6 @@
       "publicado_em": "2026-12-03T20:42:33+00:00"
     },
     {
-      "fonte": "NeoFeed",
-      "prioridade": 1,
-      "secao": "negocios",
-      "titulo": "O ex-CEO da Medley que entrou na guerra das canetas emagrecedoras",
-      "link": "https://neofeed.com.br/negocios/o-ex-ceo-da-medley-que-entrou-na-guerra-das-canetas-emagrecedoras/",
-      "resumo": "O economista Jairo Yamamoto era gerente da área de investimentos do Banco do Brasil, em Brasília, quando, em 1991, mudou completamente o rumo de sua trajetória profissional. Naquela época, quando tinha 30 anos, recebeu o convite do empresário Alexandre Negrão para ingressar na farmacêutica Medley, u",
-      "publicado_em": "2026-12-03T20:44:10+00:00"
-    },
-    {
       "fonte": "Canaltech",
       "prioridade": 1,
       "secao": "tecnologia",
@@ -2600,15 +2547,6 @@
       "publicado_em": "2026-12-04T09:19:24+00:00"
     },
     {
-      "fonte": "VGC",
-      "prioridade": 1,
-      "secao": "games",
-      "titulo": "Classic PS1 shooter Alien Trilogy is getting a remaster by Nightdive Studios",
-      "link": "https://www.videogameschronicle.com/news/classic-ps1-shooter-alien-trilogy-is-getting-a-remaster-by-nightdive-studios/",
-      "resumo": "It's the game's first official re-release in 30 years",
-      "publicado_em": "2026-12-04T09:45:13+00:00"
-    },
-    {
       "fonte": "Canaltech",
       "prioridade": 1,
       "secao": "tecnologia",
@@ -2670,15 +2608,6 @@
       "link": "https://www.gazetadopovo.com.br/republica/fachin-prorroga-inquerito-sobre-influenciadores-de-vorcaro/",
       "resumo": "Investigadores ainda analisarão pendrive entregue espontaneamente e não descartam novos desdobramentos. Leia na Gazeta do Povo.",
       "publicado_em": "2026-12-04T10:24:02+00:00"
-    },
-    {
-      "fonte": "VGC",
-      "prioridade": 1,
-      "secao": "games",
-      "titulo": "Dispatch season 2 is in development, AdHoc Studio has confirmed",
-      "link": "https://www.videogameschronicle.com/news/dispatch-season-2-is-in-development-adhoc-studio-has-confirmed/",
-      "resumo": "\"Season 2 is possible because of you\", the studio told its players",
-      "publicado_em": "2026-12-04T10:29:17+00:00"
     },
     {
       "fonte": "Canaltech",
@@ -2747,18 +2676,18 @@
       "fonte": "Gazeta do Povo",
       "prioridade": 1,
       "secao": null,
-      "titulo": "“Dai a César o que é de César”: controvérsias sobre o imposto do pecado",
-      "link": "https://www.gazetadopovo.com.br/opiniao/artigos/dai-a-cesar-o-que-e-de-cesar-controversias-sobre-o-imposto-do-pecado/",
-      "resumo": "O imposto seletivo nasceu com uma visão paternalista, que duvida que a população seja capaz de fazer boas escolhas. Leia na Gazeta do Povo.",
+      "titulo": "José Guilherme Merquior: paixão pela razão",
+      "link": "https://www.gazetadopovo.com.br/vozes/jose-pio-martins/jose-guilherme-merquior-liberalismo/",
+      "resumo": "José Guilherme Merquior defendia o liberalismo econômico, sem descuidar da questão social.",
       "publicado_em": "2026-12-04T11:00:00+00:00"
     },
     {
       "fonte": "Gazeta do Povo",
       "prioridade": 1,
       "secao": null,
-      "titulo": "José Guilherme Merquior: paixão pela razão",
-      "link": "https://www.gazetadopovo.com.br/vozes/jose-pio-martins/jose-guilherme-merquior-liberalismo/",
-      "resumo": "José Guilherme Merquior defendia o liberalismo econômico, sem descuidar da questão social.",
+      "titulo": "“Dai a César o que é de César”: controvérsias sobre o imposto do pecado",
+      "link": "https://www.gazetadopovo.com.br/opiniao/artigos/dai-a-cesar-o-que-e-de-cesar-controversias-sobre-o-imposto-do-pecado/",
+      "resumo": "O imposto seletivo nasceu com uma visão paternalista, que duvida que a população seja capaz de fazer boas escolhas. Leia na Gazeta do Povo.",
       "publicado_em": "2026-12-04T11:00:00+00:00"
     },
     {
@@ -3458,7 +3387,7 @@
       "fonte": "Jovem Pan",
       "prioridade": 1,
       "secao": "política e Brasil",
-      "titulo": "Moraes e Toffoli votam a favor da Lei da Dosimetria, e STF tem placar de 2 a 0",
+      "titulo": "Com votos de Moraes, Gilmar e Toffoli, STF tem 3 a 0 para manter a Lei da Dosimetria",
       "link": "https://jovempan.com.br/politica/moraes-vota-a-favor-da-lei-da-dosimetria-e-stf-tem-placar-de-1-a-0/",
       "resumo": "Em um voto de 155 páginas, o relator afastou os questionamentos sobre a tramitação da matéria no Congresso",
       "publicado_em": "2026-12-04T14:14:34+00:00"
@@ -3617,15 +3546,6 @@
       "publicado_em": "2026-12-04T14:43:45+00:00"
     },
     {
-      "fonte": "Deadline",
-      "prioridade": 1,
-      "secao": "cinema",
-      "titulo": "‘La Bola Negra’: Will The Festival Smash Help Spain Regain Its Oscar Mojo?",
-      "link": "https://deadline.com/2026/12/international-oscar-contenders-la-bola-negra-spain-1237235388/",
-      "resumo": "Last year was a boom time for the Academy Awards’ International competitors, with a slew of films that broke out of the subtitled ghetto and spread into other categories. Top of the list was Joachim Trier’s Sentimental Value, which, aside from winning the first ever Best International Feature Film a",
-      "publicado_em": "2026-12-04T14:45:00+00:00"
-    },
-    {
       "fonte": "VGC",
       "prioridade": 1,
       "secao": "games",
@@ -3669,15 +3589,6 @@
       "link": "https://www.meioemensagem.com.br/comunicacao/campanhas-da-semana-o-poder-das-boas-historias",
       "resumo": "*Atualizada às 13h11 O Boticário decidiu apostar na nostalgia para sua campanha de Natal. Criado pela AlmapBBDO, o filme “Memórias”, que leva o conceito “Deixe o amor criar novas memórias”, acompanha a história de Olívia, uma menina de nove anos que, ao ouvir os familiares relembrarem os natais pass",
       "publicado_em": "2026-12-04T14:58:33+00:00"
-    },
-    {
-      "fonte": "Revista Oeste",
-      "prioridade": 1,
-      "secao": null,
-      "titulo": "Esporte sem Firula: assista ao programa de 4/12/2026",
-      "link": "https://revistaoeste.com/videos/esporte-sem-firula/esporte-sem-firula-assista-ao-programa-de-4-12-2026/",
-      "resumo": "O Esporte sem Firula vai ao ar de segunda a sexta-feira, das 12h às 14h. Com apresentação de Milton Neves e Mário Monteiro, mais conhecido como Alemão, o programa conta com os comentários de Alex Müller, Letícia Beppler, Alfredo Loebeling e Gilberto Rodriguez (Portuga). Informação, opinião e debate ",
-      "publicado_em": "2026-12-04T15:00:00+00:00"
     },
     {
       "fonte": "Flow Games",
@@ -3761,15 +3672,6 @@
       "publicado_em": "2026-12-04T15:13:10+00:00"
     },
     {
-      "fonte": "Revista Oeste",
-      "prioridade": 1,
-      "secao": null,
-      "titulo": "Mulher de TH Joias é alvo de operação contra lavagem de dinheiro",
-      "link": "https://revistaoeste.com/brasil/mulher-de-th-joias-e-alvo-de-operacao-contra-lavagem-de-dinheiro/",
-      "resumo": "A Polícia Civil do Rio de Janeiro deflagrou nesta sexta-feira, 4, a Operação Véu de Ouro. A ação tem como um dos alvos Jéssica de Oliveira Lima, mulher do ex-deputado estadual Thiego Raimundo dos Santos Silva, conhecido como TH Joias e preso em setembro do ano passado. Segundo a investigação, Jéssic",
-      "publicado_em": "2026-12-04T15:15:21+00:00"
-    },
-    {
       "fonte": "Gazeta do Povo",
       "prioridade": 1,
       "secao": null,
@@ -3786,15 +3688,6 @@
       "link": "https://canaltech.com.br/apps/whatsapp-reforca-protecao-contra-mensagens-indesejadas-no-ios/",
       "resumo": "WhatsApp reforça proteção contra mensagens indesejadas no iOS O WhatsApp testa uma melhoria na chave usada para nomes de usu&aacute;rios no iOS. De acordo com o WABetaInfo, o mensageiro experimenta trocar um c&oacute;digo num&eacute;rico com quatro d&iacute;gitos por um c&oacute;digo alfanum&eacute;",
       "publicado_em": "2026-12-04T15:16:01+00:00"
-    },
-    {
-      "fonte": "Revista Oeste",
-      "prioridade": 1,
-      "secao": null,
-      "titulo": "A decepção do presidente do STJ com Gilmar",
-      "link": "https://revistaoeste.com/no-ponto/a-decepcao-de-luis-felipe-salomao-com-gilmar/",
-      "resumo": "O presidente do Superior Tribunal de Justiça (STJ), Luis Felipe Salomão, ficou desapontado ao tomar conhecimento das articulações do decano Gilmar Mendes em favor da indicação do desembargador federal Ney Bello ao Supremo Tribunal Federal. Conforme apurou Oeste , Salomão tem manifestado seu incômodo",
-      "publicado_em": "2026-12-04T15:16:09+00:00"
     },
     {
       "fonte": "Tecnoblog",
@@ -3905,15 +3798,6 @@
       "publicado_em": "2026-12-04T15:46:19+00:00"
     },
     {
-      "fonte": "Deadline",
-      "prioridade": 1,
-      "secao": "cinema",
-      "titulo": "TV Academy Tweaks Emmy Rules For Variety Category (Again) & Guest Performer, Raises Caps, Sets 2027 Calendar (Sans Ceremonies)",
-      "link": "https://deadline.com/2026/12/emmy-rules-changes-variety-guest-performer-2027-calendar-1237240601/",
-      "resumo": "The TV Academy has released its rule changes for the 2027 Emmy Awards, and the Variety Category is once again being tinkered with. No, it is not being split into Talk and Scripted Series, and that possibility has now all but disappeared. Under the new guidelines, the Talk and Scripted tracks within ",
-      "publicado_em": "2026-12-04T15:47:38+00:00"
-    },
-    {
       "fonte": "Eurogamer",
       "prioridade": 1,
       "secao": "games",
@@ -3932,15 +3816,6 @@
       "publicado_em": "2026-12-04T15:55:05+00:00"
     },
     {
-      "fonte": "Deadline",
-      "prioridade": 1,
-      "secao": "cinema",
-      "titulo": "Ron Perlman Says Orange County Officials Should “Grow A Pair” In Response To John Wayne Airport Name Change",
-      "link": "https://deadline.com/2026/12/ron-perlman-orange-county-john-wayne-1237240650/",
-      "resumo": "Ron Perlman shared his opinion on Orange County’s decision to rename its airport during a TV interview with Piers Morgan. Orange County&#8217;s Board of Supervisors voted on Tuesday to switch the name from John Wayne Airport to Orange County Airport. The airport has been named for the legendary acto",
-      "publicado_em": "2026-12-04T15:56:28+00:00"
-    },
-    {
       "fonte": "Canaltech",
       "prioridade": 1,
       "secao": "tecnologia",
@@ -3957,24 +3832,6 @@
       "link": "https://www.ign.com/articles/sean-murray-working-on-light-no-fire-every-day",
       "resumo": "Sean Murray says that Light No Fire is still happening, and it's the \"most ambitious\" game Hello Games has ever done.",
       "publicado_em": "2026-12-04T15:58:15+00:00"
-    },
-    {
-      "fonte": "The Hollywood Reporter",
-      "prioridade": 1,
-      "secao": "cinema",
-      "titulo": "Soho House, But for Tweens",
-      "link": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/tween-club-baton-baton-los-angeles-1236766398/",
-      "resumo": "A soon-to-open private club in Sherman Oaks sets its sights on the city’s most elitist adolescents.",
-      "publicado_em": "2026-12-04T16:00:00+00:00"
-    },
-    {
-      "fonte": "The Hollywood Reporter",
-      "prioridade": 1,
-      "secao": "cinema",
-      "titulo": "Lily Collins to Star as Audrey Hepburn in Gia Coppola’s ‘Golightly’",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/audrey-hepburn-lily-collins-gia-coppolas-golightly-1236769458/",
-      "resumo": "‘Ocean’s 8’ scripter Olivia Milch will pen the 'Breakfast at Tiffany's' making of adaptation based on an initial screenplay by Alena Smith.",
-      "publicado_em": "2026-12-04T16:00:00+00:00"
     },
     {
       "fonte": "Deadline",
@@ -4040,15 +3897,6 @@
       "publicado_em": "2026-12-04T16:05:00+00:00"
     },
     {
-      "fonte": "Variety",
-      "prioridade": 1,
-      "secao": "cinema",
-      "titulo": "‘Practical Magical 2’ Sets HBO Max Streaming Release Date",
-      "link": "https://variety.com/2026/film/news/practical-magic-2-streaming-release-date-hbo-max-1236872740/",
-      "resumo": "“Practical Magic 2” will cast a spell on HBO Max and begin streaming on Dec. 11 after earning $68 million at the domestic box office and $105 million worldwide. Sandra Bullock and Nicole Kidman&#8217;s sequel to the 1998 original movie hit theaters on Sept. 11. Directed by Susanne Bier, the film pic",
-      "publicado_em": "2026-12-04T16:05:31+00:00"
-    },
-    {
       "fonte": "IGN (internacional)",
       "prioridade": 1,
       "secao": "games",
@@ -4112,15 +3960,6 @@
       "publicado_em": "2026-12-04T16:10:10+00:00"
     },
     {
-      "fonte": "Poder360",
-      "prioridade": 1,
-      "secao": "política e economia",
-      "titulo": "Lula critica salvaguardas e diz que Europa disfarça baixa competitividade",
-      "link": "https://www.poder360.com.br/poder-governo/lula-critica-salvaguardas-e-diz-que-europa-disfarca-baixa-competitividade/",
-      "resumo": "Em Montevidéu, presidente critica restrições da UE e pede vigilância; Bruxelas decide sobre frango e mel em dezembro",
-      "publicado_em": "2026-12-04T16:12:21+00:00"
-    },
-    {
       "fonte": "Canaltech",
       "prioridade": 1,
       "secao": "tecnologia",
@@ -4130,49 +3969,31 @@
       "publicado_em": "2026-12-04T16:13:00+00:00"
     },
     {
-      "fonte": "The Hollywood Reporter",
+      "fonte": "WWD",
       "prioridade": 1,
-      "secao": "cinema",
-      "titulo": "How Bob Iger Pulled Off the Biggest Deal of His Career: “There Was Some Pretty Weird Sh*t Going on There”",
-      "link": "https://www.hollywoodreporter.com/business/business-news/bob-iger-rupert-murdoch-excerpt-house-of-mouse-1236769506/",
-      "resumo": "The “Shakespearean” negotiations — and Murdoch sibling infighting — behind Disney’s 2019 acquisition of 21st Century Fox. “It was very, very important to him to be seen as the guy who turned around Disney.”",
-      "publicado_em": "2026-12-04T16:14:22+00:00"
+      "secao": "moda",
+      "titulo": "Armani Group Promotes Nicola Ferrari to CEO Greater China and APAC",
+      "link": "https://wwd.com/business-news/human-resources/armani-group-promotes-nicola-ferrari-ceo-greater-china-apac-1239480244/",
+      "resumo": "The promotion is part of a new organizational structure in the region that sees Alessandro Macrì become chief commercial officer and Anna Dale become general manager SEA and Australia.",
+      "publicado_em": "2026-12-04T16:16:23+00:00"
     },
     {
-      "fonte": "Variety",
+      "fonte": "WWD",
       "prioridade": 1,
-      "secao": "cinema",
-      "titulo": "The Best Movies of 2026",
-      "link": "https://variety.com/lists/best-movies-of-2026/",
-      "resumo": "Contrary to what the title of one of the year’s most talked-about releases (and — spoiler alert — one selection on this list) would have you believe, you can’t see everything. The sheer explosion of movies in theatres, on streaming outlets and the far-flung reaches of the international festival circ",
-      "publicado_em": "2026-12-04T16:15:00+00:00"
+      "secao": "moda",
+      "titulo": "Emma Watson Makes Rare Public Appearance in Honey Blond Hair to Honor ‘Harry Potter’ Director",
+      "link": "https://wwd.com/pop-culture/celebrity-news/emma-watson-public-appearance-blond-harry-potter-director-1239480130/",
+      "resumo": "The 36-year-old actress introduced Chris Columbus at his Hollywood Walk of Fame ceremony on Thursday.",
+      "publicado_em": "2026-12-04T16:17:29+00:00"
     },
     {
-      "fonte": "Variety",
+      "fonte": "WWD",
       "prioridade": 1,
-      "secao": "cinema",
-      "titulo": "‘Angry Birds’ Sets New Games, Platform Expansions Ahead of Third Film Debut (Gaming News Roundup)",
-      "link": "https://variety.com/2026/gaming/news/gaming-news-roundup-november-30-1236962075/",
-      "resumo": "The Angry Birds franchise is expanding to new experiences across mobile, Fortnite, NEX Playground, Roblox and Imagine Island. The expansion comes ahead of the release of “The Angry Birds Movie 3,” which hits theaters Dec. 23. Angry Birds: Egg Wars launches in Fortnite on Dec. 16. Rovio and Team Unit",
-      "publicado_em": "2026-12-04T16:16:00+00:00"
-    },
-    {
-      "fonte": "The Hollywood Reporter",
-      "prioridade": 1,
-      "secao": "cinema",
-      "titulo": "Celebrity Hair Stylist Chris Appleton Signs With CAA (Exclusive)",
-      "link": "https://www.hollywoodreporter.com/business/business-news/celebrity-hair-stylist-chris-appleton-caa-1236769508/",
-      "resumo": "The A-list styling guru is best known for his glass hair looks for Kim Kardashian, Jennifer Lopez and Dua Lipa and will make his acting debut in the upcoming 'Baywatch' reboot.",
-      "publicado_em": "2026-12-04T16:17:48+00:00"
-    },
-    {
-      "fonte": "The Hollywood Reporter",
-      "prioridade": 1,
-      "secao": "cinema",
-      "titulo": "DistroKid Seeks to Dismiss Universal Music Lawsuit As Battle Over AI Slop Songs Heats Up (Exclusive)",
-      "link": "https://www.hollywoodreporter.com/music/music-industry-news/distrokid-seeks-to-dismiss-umg-ai-lawsuit-1236768978/",
-      "resumo": "Two months after UMG sued on claims that DistroKid releases mass amounts of AI slop, the company said UMG \"is flat-out wrong in asserting that DistroKid lacks sufficient filtration or guardrails\" against AI.",
-      "publicado_em": "2026-12-04T16:20:39+00:00"
+      "secao": "moda",
+      "titulo": "Lily-Rose Depp Continues Her Chanel Showcase in Rome",
+      "link": "https://wwd.com/pop-culture/celebrity-news/lily-rose-depp-chanel-cruise-dress-werwulf-rome-photo-call-1239480124/",
+      "resumo": "The actress wore a look from the French luxury fashion house's cruise 2027 collection at the \"Werwulf\" Rome photo call.",
+      "publicado_em": "2026-12-04T16:20:37+00:00"
     },
     {
       "fonte": "NeoFeed",
@@ -4220,15 +4041,6 @@
       "publicado_em": "2026-12-04T16:30:00+00:00"
     },
     {
-      "fonte": "The Hollywood Reporter",
-      "prioridade": 1,
-      "secao": "cinema",
-      "titulo": "Florence Pugh Says Fans Have Wanted Her to Play a Lesbian Since ‘The Falling’",
-      "link": "https://www.hollywoodreporter.com/tv/tv-features/florence-pugh-interview-east-of-eden-queer-role-cornell-1236766683/",
-      "resumo": "The ‘East of Eden’ actress talks attachment to ‘Cassandra at the Wedding,’ her trio of 2026 blockbusters and her Cornell posts being blocked by Instagram.",
-      "publicado_em": "2026-12-04T16:30:00+00:00"
-    },
-    {
       "fonte": "Deadline",
       "prioridade": 1,
       "secao": "cinema",
@@ -4245,6 +4057,15 @@
       "link": "https://www.poder360.com.br/poder-governo/ao-vivo-lula-recebe-o-premio-pepe-mujica-para-integracao-e-democracia/",
       "resumo": "A cerimônia de entrega do prêmio está prevista para as 14h30; depois, o presidente embarca de volta para São Paulo",
       "publicado_em": "2026-12-04T16:30:03+00:00"
+    },
+    {
+      "fonte": "WWD",
+      "prioridade": 1,
+      "secao": "moda",
+      "titulo": "Inside ViBi Venezia’s New Store in Rome",
+      "link": "https://wwd.com/footwear-news/shoe-industry-news/italian-footwear-brand-vibi-venezia-store-rome-william-white-collab-1239480249/",
+      "resumo": "The Italian niche brand is accelerating its retail rollout — just in time for the holiday season and the launch of a new collaboration with American brand William White.",
+      "publicado_em": "2026-12-04T16:30:35+00:00"
     },
     {
       "fonte": "Gazeta do Povo",
@@ -4319,6 +4140,24 @@
       "publicado_em": "2026-12-04T16:38:28+00:00"
     },
     {
+      "fonte": "WWD",
+      "prioridade": 1,
+      "secao": "moda",
+      "titulo": "Authentic Brands Negotiating $1B Deal to Acquire True Religion",
+      "link": "https://wwd.com/business-news/mergers-acquisitions/authentic-brands-group-purchase-true-religion-michael-buckley-1239480618/",
+      "resumo": "The brand management firm is reportedly in exclusive negotiations to acquire the brand, with a deal possible in January.",
+      "publicado_em": "2026-12-04T16:38:31+00:00"
+    },
+    {
+      "fonte": "WWD",
+      "prioridade": 1,
+      "secao": "moda",
+      "titulo": "Velardi Returns With Men’s Collection Rooted in Modern Classics",
+      "link": "https://wwd.com/menswear-news/mens-designer-luxury/velardi-mens-collection-modern-classics-bombas-1239480345/",
+      "resumo": "The award-winning designer has been working for other brands since shuttering his label in 2013.",
+      "publicado_em": "2026-12-04T16:41:24+00:00"
+    },
+    {
       "fonte": "The Hollywood Reporter",
       "prioridade": 1,
       "secao": "cinema",
@@ -4364,10 +4203,19 @@
       "publicado_em": "2026-12-04T16:52:02+00:00"
     },
     {
+      "fonte": "GameSpot",
+      "prioridade": 1,
+      "secao": "games",
+      "titulo": "Marvel’s Wolverine’s New Permadeath Mode Is A Particularly Cruel Joke",
+      "link": "https://www.gamespot.com/articles/marvel-wolverine-new-permadeath-mode-is-a-particularly-cruel-joke/",
+      "resumo": "A new update is out for Marvel's Wolverine , and it brings sizable changes to Insomniac's take on the not-so-merry mutant. Overall, players can expect a new suit, Nightmare Trials, combat updates, quality-of-life improvements, and--ironically for a game about an almost-unkillable mutant--a new perma",
+      "publicado_em": "2026-12-04T16:54:34+00:00"
+    },
+    {
       "fonte": "Variety",
       "prioridade": 1,
       "secao": "cinema",
-      "titulo": "Critics Choice Awards 2027 Nominations: (Updating Live)",
+      "titulo": "Critics Choice Awards 2027 Nominations: ‘The Odyssey’ Breaks All-Time Record With 19 Nods; ‘East of Eden’ and ‘The Diplomat’ Lead TV",
       "link": "https://variety.com/2026/film/awards/critics-choice-awards-2027-nominations-full-list-1236965818/",
       "resumo": "The critics are weighing in. Nominations for the 32nd annual Critics Choice Awards will be announced today at noon ET/9 a.m. PT. The presentation will stream live on E!, USA Network, CriticsChoice.com, E! Online and the social channels of the Critics Choice Association and E! With 10 best picture sl",
       "publicado_em": "2026-12-04T16:55:24+00:00"
@@ -4394,18 +4242,18 @@
       "fonte": "Variety",
       "prioridade": 1,
       "secao": "cinema",
-      "titulo": "‘Child of the Rouge’ Acquired by Mubi Ahead of Bill Nighy-Hosted London Screening With Director Taz F. Stark",
-      "link": "https://variety.com/2026/biz/news/child-of-the-rouge-taz-f-stark-directorial-debut-1236963496/",
-      "resumo": "Taz F. Stark wrote a film, assembled an entire cast and crew and made it to his first day on set as a director. A little weary and filled with first-day jitters, he turned to his script supervisor and asked, “Now what?” That’s when the script supervisor responded: “Say, action!” This was just the st",
+      "titulo": "‘Legend of Zelda’ Star Bo Bragason Joins Nick Robinson in Apple Rom-Com ‘In the Olympic Village’",
+      "link": "https://variety.com/2026/film/news/legend-of-zelda-bo-bragason-apple-in-the-olympic-village-1236965757/",
+      "resumo": "Bo Bragason is set for a lead role in the film &#8220;In the Olympic Village&#8221; that is currently in the works at Apple. It was previously reported that Nick Robinson would also star in the rom-com, which will be directed by Marc Webb. Michael H. Weber and Scott Neustadter are writing from a scr",
       "publicado_em": "2026-12-04T17:00:00+00:00"
     },
     {
       "fonte": "Variety",
       "prioridade": 1,
       "secao": "cinema",
-      "titulo": "‘Legend of Zelda’ Star Bo Bragason Joins Nick Robinson in Apple Rom-Com ‘In the Olympic Village’",
-      "link": "https://variety.com/2026/film/news/legend-of-zelda-bo-bragason-apple-in-the-olympic-village-1236965757/",
-      "resumo": "Bo Bragason is set for a lead role in the film &#8220;In the Olympic Village&#8221; that is currently in the works at Apple. It was previously reported that Nick Robinson would also star in the rom-com, which will be directed by Marc Webb. Michael H. Weber and Scott Neustadter are writing from a scr",
+      "titulo": "‘Child of the Rouge’ Acquired by Mubi Ahead of Bill Nighy-Hosted London Screening With Director Taz F. Stark",
+      "link": "https://variety.com/2026/biz/news/child-of-the-rouge-taz-f-stark-directorial-debut-1236963496/",
+      "resumo": "Taz F. Stark wrote a film, assembled an entire cast and crew and made it to his first day on set as a director. A little weary and filled with first-day jitters, he turned to his script supervisor and asked, “Now what?” That’s when the script supervisor responded: “Say, action!” This was just the st",
       "publicado_em": "2026-12-04T17:00:00+00:00"
     },
     {
@@ -4430,19 +4278,37 @@
       "fonte": "Deadline",
       "prioridade": 1,
       "secao": "cinema",
-      "titulo": "Dark Sky Films Acquires U.S. Distribution Rights To Venezuela’s Oscar Entry ‘Death Has No Master’ Starring Asia Argento",
-      "link": "https://deadline.com/2026/12/dark-sky-films-death-has-no-master-jorge-thielen-armand-1237240603/",
-      "resumo": "EXCLUSIVE: Dark Sky Films has picked up U.S. distribution rights to Venezuelan filmmaker Jorge Thielen Armand’s feature Death Has No Master, starring Asia Argento, Dogreika Tovar and Jorge Thielen Hedderich. The film debuted in the Directors’ Fortnight competition at the Cannes Film Festival before ",
+      "titulo": "Bo Bragason Joins Nick Robinson in Apple Rom-Com ‘In The Olympic Village’",
+      "link": "https://deadline.com/2026/12/bo-bragason-joins-in-the-olympic-village-apple-1237240632/",
+      "resumo": "Bo Bragason, the actress from Prime Video&#8217;s Sterling Point who will play the title role in Sony and Nintendo’s The Legend of Zelda, has landed a starring role opposite Nick Robinson in In the Olympic Village, Apple&#8217;s new romantic comedy from director Marc Webb, based on the short story o",
       "publicado_em": "2026-12-04T17:00:00+00:00"
     },
     {
       "fonte": "Deadline",
       "prioridade": 1,
       "secao": "cinema",
-      "titulo": "Bo Bragason Joins Nick Robinson in Apple Rom-Com ‘In The Olympic Village’",
-      "link": "https://deadline.com/2026/12/bo-bragason-joins-in-the-olympic-village-apple-1237240632/",
-      "resumo": "Bo Bragason, the actress from Prime Video&#8217;s Sterling Point who will play the title role in Sony and Nintendo’s The Legend of Zelda, has landed a starring role opposite Nick Robinson in In the Olympic Village, Apple&#8217;s new romantic comedy from director Marc Webb, based on the short story o",
+      "titulo": "Dark Sky Films Acquires U.S. Distribution Rights To Venezuela’s Oscar Entry ‘Death Has No Master’ Starring Asia Argento",
+      "link": "https://deadline.com/2026/12/dark-sky-films-death-has-no-master-jorge-thielen-armand-1237240603/",
+      "resumo": "EXCLUSIVE: Dark Sky Films has picked up U.S. distribution rights to Venezuelan filmmaker Jorge Thielen Armand’s feature Death Has No Master, starring Asia Argento, Dogreika Tovar and Jorge Thielen Hedderich. The film debuted in the Directors’ Fortnight competition at the Cannes Film Festival before ",
       "publicado_em": "2026-12-04T17:00:00+00:00"
+    },
+    {
+      "fonte": "WWD",
+      "prioridade": 1,
+      "secao": "moda",
+      "titulo": "Q3 2026 Earnings: Denim Fit Updates and Marketing Campaigns Drive Growth",
+      "link": "https://wwd.com/sourcing-journal/sj-denim/american-eagle-womens-denim-calvin-klein-q3-earnings-1239479559/",
+      "resumo": "Denim takeaways from recent earnings calls.",
+      "publicado_em": "2026-12-04T17:00:00+00:00"
+    },
+    {
+      "fonte": "VGC",
+      "prioridade": 1,
+      "secao": "games",
+      "titulo": "Grand Theft Auto 6 complete walkthrough hub",
+      "link": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
+      "resumo": "Everything you need to know to complete GTA 6",
+      "publicado_em": "2026-12-04T17:00:06+00:00"
     },
     {
       "fonte": "Revista Oeste",
@@ -4450,7 +4316,7 @@
       "secao": null,
       "titulo": "FGC afasta presidente por mensagens com Vorcaro",
       "link": "https://revistaoeste.com/politica/fgc-afasta-presidente-por-mensagens-com-vorcaro/",
-      "resumo": "O conselho de administração do Fundo Garantidor de Créditos (FGC) afastou o diretor-presidente da entidade, Daniel Lima, e abriu uma investigação interna. A decisão veio depois de a revista Piauí revelar mensagens informais trocadas entre Lima e Daniel Vorcaro, dono do Banco Master. Segundo a report",
+      "resumo": "O Conselho de Administração do Fundo Garantidor de Créditos (FGC) afastou o diretor-presidente da entidade, Daniel Lima, e abriu uma investigação interna. A decisão veio depois de a revista Piauí revelar mensagens informais trocadas entre Lima e Daniel Vorcaro, dono do Banco Master. Segundo a report",
       "publicado_em": "2026-12-04T17:00:12+00:00"
     },
     {
@@ -4490,22 +4356,31 @@
       "publicado_em": "2026-12-04T17:04:54+00:00"
     },
     {
-      "fonte": "Gazeta do Povo (Mundo)",
+      "fonte": "Gazeta do Povo",
       "prioridade": 1,
-      "secao": "mundo",
+      "secao": null,
       "titulo": "Padre malaui é encontrado morto em frente a igreja na África do Sul",
       "link": "https://www.gazetadopovo.com.br/mundo/padre-malaui-e-encontrado-morto-em-frente-a-igreja-na-africa-do-sul/",
       "resumo": "Padre David Dalitso Gowelo foi encontrado morto do lado de fora da Igreja de São José em KwaMahlungulu após um suposto ataque. As circunstâncias da morte permanecem obscuras.",
       "publicado_em": "2026-12-04T17:07:10+00:00"
     },
     {
-      "fonte": "Gazeta do Povo (Mundo)",
+      "fonte": "Gazeta do Povo",
       "prioridade": 1,
-      "secao": "mundo",
+      "secao": null,
       "titulo": "Avião sobrevoa Havana e lança panfletos contra o regime comunista de Cuba",
       "link": "https://www.gazetadopovo.com.br/mundo/aviao-sobrevoa-havana-e-lanca-panfletos-contra-o-regime-comunista-de-cuba/",
       "resumo": "Os anfletos lançados sobre Cuba cobram eleições livres, liberdade política e o fim da repressão do regime de Miguel Díaz-Canel.",
       "publicado_em": "2026-12-04T17:07:12+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "secao": null,
+      "titulo": "Roger Moreira, do Ultraje a Rigor, denuncia patrulhamento ideológico no meio artístico",
+      "link": "https://www.gazetadopovo.com.br/vozes/entrelinhas/roger-moreira-do-ultraje-a-rigor-denuncia-patrulhamento-ideologico-no-meio-artistico/",
+      "resumo": "O vocalista do Ultraje a Rigor afirma que o patrulhamento ideológico no meio artístico influenciou seu posicionamento político.",
+      "publicado_em": "2026-12-04T17:07:33+00:00"
     },
     {
       "fonte": "Canaltech",
@@ -4558,7 +4433,7 @@
       "secao": "cinema",
       "titulo": "Chris Hemsworth Charged by Crazed Fan on ‘Avengers: Doomsday’ Red Carpet: “Whoa, Whoa!”",
       "link": "https://www.hollywoodreporter.com/movies/movie-news/chris-hemsworth-avengers-doomsday-red-carpet-attack-1236769552/",
-      "resumo": "Watch as Hemsworth deftly handles a dramatic incident while promoting the Marvel film.",
+      "resumo": "Watch as Hemsworth deftly handles a dramatic incident when a serial gatecrasher lunged at the actor while promoting the Marvel film.",
       "publicado_em": "2026-12-04T17:12:18+00:00"
     },
     {
@@ -4580,13 +4455,220 @@
       "publicado_em": "2026-12-04T17:13:20+00:00"
     },
     {
+      "fonte": "Tecnoblog",
+      "prioridade": 1,
+      "secao": "tecnologia",
+      "titulo": "Lembra das conexões FireWire? Elas estão sendo “largadas” pelo Windows",
+      "link": "https://tecnoblog.net/noticias/lembra-das-conexoes-firewire-elas-estao-sendo-largadas-pelo-windows/",
+      "resumo": "A Microsoft incluiu o conjunto de drivers FireWire (IEEE 1394) na lista de recursos obsoletos do Windows. Lembra das conexões FireWire? Elas estão sendo &#8220;largadas&#8221; pelo Windows",
+      "publicado_em": "2026-12-04T17:13:36+00:00"
+    },
+    {
       "fonte": "Poder360",
       "prioridade": 1,
       "secao": "política e economia",
-      "titulo": "2ª fase do leilão de baterias contrata 1 GW e terá aportes de R$ 5 bi",
-      "link": "https://www.poder360.com.br/poder-energia/2a-fase-do-leilao-de-baterias-contrata-1-gw-e-tera-aportes-de-r-5-bi/",
+      "titulo": "2ª fase do leilão de baterias contrata 824 MW e terá aportes de R$ 5,5 bi",
+      "link": "https://www.poder360.com.br/poder-energia/2a-fase-do-leilao-de-baterias-contrata-824-mw-e-tera-aportes-de-r-5-bi/",
       "resumo": "Disputa sem exigência de conteúdo nacional repete alta concorrência da 1ª etapa e termina com deságio de 53,3%",
       "publicado_em": "2026-12-04T17:13:59+00:00"
+    },
+    {
+      "fonte": "WWD",
+      "prioridade": 1,
+      "secao": "moda",
+      "titulo": "Globe-Trotter Reimagines Centenary Carry-on Signature for Delano Miami Beach",
+      "link": "https://wwd.com/home-design/interior-design/globe-trotter-delano-miami-beach-centenary-carry-on-1239472916/",
+      "resumo": "On a mission to capture the zeitgeist of wellness, experience and community, the revived Delano Miami Beach has unveiled a collaboration inspired by the property’s new white-on-white design aesthetic.",
+      "publicado_em": "2026-12-04T17:17:51+00:00"
+    },
+    {
+      "fonte": "The Hollywood Reporter",
+      "prioridade": 1,
+      "secao": "cinema",
+      "titulo": "ESPN Shakes Up C-Suite as Super Bowl Looms",
+      "link": "https://www.hollywoodreporter.com/business/business-news/espn-shakes-up-c-suite-burke-magnus-rosalynt-durant-role-1236769567/",
+      "resumo": "Burke Magnus will oversee all programming, sports rights and league relationships, while Rosalyn Durant will work to bring ESPN to other parts of Disney, as well as the company's AI efforts.",
+      "publicado_em": "2026-12-04T17:18:32+00:00"
+    },
+    {
+      "fonte": "The Hollywood Reporter",
+      "prioridade": 1,
+      "secao": "cinema",
+      "titulo": "Emmys Tweak Guest Acting Rules, Add Specific Language Around Generative AI to Doc/Nonfiction Categories and Set 2027 Dates",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/2027-emmy-rule-changes-guest-acting-generative-ai-docs-1236769551/",
+      "resumo": "The TV Academy has also further unified the variety series category and adjusted the maximum number of entrants for reality programming categories.",
+      "publicado_em": "2026-12-04T17:20:35+00:00"
+    },
+    {
+      "fonte": "The Hollywood Reporter",
+      "prioridade": 1,
+      "secao": "cinema",
+      "titulo": "2027 Critics Choice Nominations Revealed: ‘The Odyssey’ Leads Film Nods With 19",
+      "link": "https://www.hollywoodreporter.com/news/general-news/2027-critics-choice-nominations-nominees-list-1236769582/",
+      "resumo": "The awards show, hosted by Janelle James, is set for Jan. 3.",
+      "publicado_em": "2026-12-04T17:22:54+00:00"
+    },
+    {
+      "fonte": "Poder360",
+      "prioridade": 1,
+      "secao": "política e economia",
+      "titulo": "STF tem 3 X 0 para validar lei da dosimetria",
+      "link": "https://www.poder360.com.br/poder-justica/stf-tem-3-x-0-para-validar-lei-da-dosimetria/",
+      "resumo": "Dias Toffoli e Gilmar Mendes acompanharam o relator Alexandre de Moraes; regras podem beneficiar Jair Bolsonaro",
+      "publicado_em": "2026-12-04T17:23:43+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "secao": null,
+      "titulo": "Trump questiona vitória de Lula sobre Flávio: “Não foi uma eleição justa”",
+      "link": "https://www.gazetadopovo.com.br/mundo/trump-questiona-vitoria-lula-sobre-flavio-nao-foi-uma-eleicao-justa/",
+      "resumo": "Trump voltou a criticar a eleição no Brasil, ao alegar que “não foi justa”, mas afirmou que se dá bem com Lula",
+      "publicado_em": "2026-12-04T17:24:53+00:00"
+    },
+    {
+      "fonte": "The Hollywood Reporter",
+      "prioridade": 1,
+      "secao": "cinema",
+      "titulo": "DIRECTV Now Lets You Bundle Netflix, HBO Max and Apple TV for Less",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/directv-netflix-hbo-max-apple-tv-streaming-package-promo-1236768875/",
+      "resumo": "Thanks to a new offering from DIRECTV, customers can bundle three of the most popular streaming services on the market and, in doing so, save up to 20 percent vs. the price of purchasing the services individually.",
+      "publicado_em": "2026-12-04T17:25:52+00:00"
+    },
+    {
+      "fonte": "Deadline",
+      "prioridade": 1,
+      "secao": "cinema",
+      "titulo": "Judge To Allow Kennedy Center To Close As Part Of Renovation Plan, But Urges Congressional Supervision",
+      "link": "https://deadline.com/2026/12/kennedy-center-closure-trump-1237240747/",
+      "resumo": "A federal judge will allow the Kennedy Center to close as part of a two-year renovation plan, but the complex still cannot designate the arts institution for Donald Trump. U.S. District Judge Christopher Cooper wrote in an opinion released on Friday that deciding &#8220;to close for two years of ren",
+      "publicado_em": "2026-12-04T17:26:48+00:00"
+    },
+    {
+      "fonte": "The Hollywood Reporter",
+      "prioridade": 1,
+      "secao": "cinema",
+      "titulo": "Miami Art Week: A Slimmed Down Fair Still Draws A-List Crowd, Including Leonardo DiCaprio and Brad Pitt",
+      "link": "https://www.hollywoodreporter.com/lifestyle/arts/miami-art-week-2026-leo-dicaprio-brad-pitt-1236768981/",
+      "resumo": "With fewer venues and exhibitors this year, Art Basel and satellite events sought to dazzle collectors with theatrics and branded collabs. Judging by opening-day sales, though, the blue-chip market remains healthy.",
+      "publicado_em": "2026-12-04T17:27:09+00:00"
+    },
+    {
+      "fonte": "VGC",
+      "prioridade": 1,
+      "secao": "games",
+      "titulo": "GTA 6 Full Sahara Driver secret mission walkthrough",
+      "link": "https://www.videogameschronicle.com/guide/gta-6-sahara-driver-secret-mission-walkthrough/",
+      "resumo": "How to become a Sahara Delivery Driver in Grand Theft Auto 6",
+      "publicado_em": "2026-12-04T17:27:10+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "secao": null,
+      "titulo": "Douglas Ruas anuncia três novos nomes para o governo do Rio de Janeiro",
+      "link": "https://revistaoeste.com/politica/douglas-ruas-anuncia-tres-novos-nomes-para-o-governo-do-rio-de-janeiro/",
+      "resumo": "Nesta sexta-feira, 4, o governador eleito do Rio de Janeiro, Douglas Ruas, anunciou três nomes que integrarão o primeiro escalão do governo do Estado a partir de janeiro. As indicações são para as secretarias de Saúde, Ciência e Tecnologia e Defesa Civil. Os novos nomes foram apresentados na sede da",
+      "publicado_em": "2026-12-04T17:27:48+00:00"
+    },
+    {
+      "fonte": "Deadline",
+      "prioridade": 1,
+      "secao": "cinema",
+      "titulo": "‘The Odyssey’ Earns Record Breaking 19 Nominations To Lead Critic Choice Awards; ‘East Of Eden’ And ‘The Diplomat’ Lead TV List",
+      "link": "https://deadline.com/2026/12/the-odyssey-earns-record-breaking-19-nominations-to-lead-critic-choice-awards-east-of-eden-and-the-diplomat-lead-tv-list-1237240768/",
+      "resumo": "Nominations for the 32nd Annual Critics Choice Awards saw a record breaking achievement for Christopher Nolan&#8217;s epic, The Odyssey which received 19 nominations, breaking Barbie&#8217;s score of 18 and dominating this morning&#8217;s list. Dune: Part Three and La Bola Negra trailed with 11 each",
+      "publicado_em": "2026-12-04T17:28:38+00:00"
+    },
+    {
+      "fonte": "NeoFeed",
+      "prioridade": 1,
+      "secao": "negocios",
+      "titulo": "BC, BRB e, agora, FGC: o efeito dominó das relações de Daniel Vorcaro no sistema financeiro",
+      "link": "https://neofeed.com.br/negocios/bc-brb-e-agora-fgc-o-efeito-domino-das-relacoes-de-daniel-vorcaro-no-sistema-financeiro/",
+      "resumo": "O afastamento de Daniel Lima da presidência do Fundo Garantidor de Créditos (FGC), anunciado na sexta-feira, 4 de dezembro, amplia o alcance dos questionamentos sobre a rede de relacionamentos construída por Daniel Vorcaro, controlador do Banco Master. A proximidade do banqueiro com pessoas em posiç",
+      "publicado_em": "2026-12-04T17:29:59+00:00"
+    },
+    {
+      "fonte": "Variety",
+      "prioridade": 1,
+      "secao": "cinema",
+      "titulo": "How Ella Langley Came to Be America’s Choice, With the History-Making ‘Choosin’ Texas’ and Three Other Smashes in One Calendar Year",
+      "link": "https://variety.com/2026/music/news/ella-langley-multiple-hits-how-it-happened-choosin-texas-1236965424/",
+      "resumo": "America has made some very unexpected choices in 2026 — take the midterms. Or, on the lighter side, take the nation collectively casting its vote for what ought to replace Mariah Carey’s “All I Want for Christmas Is You” as the record holder for the most weeks at No. 1 on the Billboard Hot 100. [&#8",
+      "publicado_em": "2026-12-04T17:30:00+00:00"
+    },
+    {
+      "fonte": "Variety",
+      "prioridade": 1,
+      "secao": "cinema",
+      "titulo": "Why Denis Villeneuve and Zendaya Could Finally Break Through at the Oscars With ‘Dune: Part Three’",
+      "link": "https://variety.com/2026/film/awards/denis-villenueve-zendaya-dune-3-oscars-chances-1236965157/",
+      "resumo": "Paint the world of Arrakis in Oscar gold. The “Dune” movies have 15 Oscar nominations and eight wins between them. None of those nominations went to an actor. None went to Denis Villeneuve, who has never been nominated for directing either film. Is this the year that changes? By the time “The Lord o",
+      "publicado_em": "2026-12-04T17:30:00+00:00"
+    },
+    {
+      "fonte": "The Hollywood Reporter",
+      "prioridade": 1,
+      "secao": "cinema",
+      "titulo": "Jessica Rothe Sells Horror Pitch ‘The Woman in the Barn’ to Blumhouse Atomic (Exclusive)",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/jessica-rothe-the-woman-in-the-barn-blumhouse-atomic-fowler-1236769539/",
+      "resumo": "'Heart Eyes 2' scribe Darcy Fowler is set to write the feature with Rothe, who is eyeing the project as a potential starring vehicle.",
+      "publicado_em": "2026-12-04T17:30:00+00:00"
+    },
+    {
+      "fonte": "Deadline",
+      "prioridade": 1,
+      "secao": "cinema",
+      "titulo": "Murray Bartlett Latest To Join Netflix’s ‘Trigger Point’",
+      "link": "https://deadline.com/2026/12/trigger-point-netflix-series-cast-murray-bartlett-1237240111/",
+      "resumo": "EXCLUSIVE: Murray Bartlett, the Emmy winner from the likes of The White Lotus and The Last of Us, has joined Joel Edgerton in Trigger Point, Netflix&#8217;s new action drama series from Harrison Query and A24. He follows Chiwetel Ejiofor, whose casting we announced yesterday. Trigger Point follows a",
+      "publicado_em": "2026-12-04T17:30:00+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "secao": null,
+      "titulo": "Zanin vota contra ação do PSD que pede 2º turno no Rio de Janeiro",
+      "link": "https://revistaoeste.com/politica/zanin-segundo-turno-no-rio-de-janeiro/",
+      "resumo": "O ministro Cristiano Zanin, do Supremo Tribunal Federal (STF), votou nesta sexta-feira, 4, para extinguir a ação do PSD que busca a realização do segundo turno das eleições para o governo do Rio de Janeiro, entre Douglas Ruas (PL) e Eduardo Paes (PSD). Relator do processo, Zanin considerou que o PSD",
+      "publicado_em": "2026-12-04T17:31:17+00:00"
+    },
+    {
+      "fonte": "WWD",
+      "prioridade": 1,
+      "secao": "moda",
+      "titulo": "Delivery Is Becoming a Sales Driver for Dollar General",
+      "link": "https://wwd.com/sourcing-journal/logistics/dollar-general-delivery-fuel-costs-apparel-sales-instacart-doordash-q3-1239480680/",
+      "resumo": "The discount retailer estimates that approximately 75 percent of its total delivery sales were incremental in its third quarter.",
+      "publicado_em": "2026-12-04T17:33:45+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "secao": null,
+      "titulo": "Milei assume Mercosul e cobra negociação pelas Malvinas",
+      "link": "https://revistaoeste.com/mundo/milei-assume-mercosul-e-cobra-negociacao-pelas-malvinas/",
+      "resumo": "O presidente da Argentina, Javier Milei, assumiu nesta sexta-feira, 4, a presidência temporária do Mercosul e usou o discurso na cúpula em Montevidéu, no Uruguai, para cobrar do Reino Unido a retomada das negociações sobre as Ilhas Malvinas. Ele classificou o tema como uma \"causa sagrada\" e política",
+      "publicado_em": "2026-12-04T17:35:25+00:00"
+    },
+    {
+      "fonte": "WWD",
+      "prioridade": 1,
+      "secao": "moda",
+      "titulo": "Famous Footwear to Close 50 Underperforming Stores by Year-End",
+      "link": "https://wwd.com/footwear-news/shoe-industry-news/famous-footwear-stores-closures-2026-1239480716/",
+      "resumo": "This comes as net sales at the retailer decreased 3.3 percent in the third quarter to $405.1 million",
+      "publicado_em": "2026-12-04T17:37:40+00:00"
+    },
+    {
+      "fonte": "Variety",
+      "prioridade": 1,
+      "secao": "cinema",
+      "titulo": "Shawn Levy on Breaking ‘Star Wars’ ‘Rules’ With ‘Starfighter’ and How Ryan Gosling’s On-Set Improv Shaped His ‘Audacious’ Character",
+      "link": "https://variety.com/2026/film/news/shawn-levy-ryan-gosling-improvisation-star-wars-starfighter-1236965848/",
+      "resumo": "Shawn Levy has been spending a lot of time online since the first teaser for “Star Wars: Starfighter” dropped, poring over fan theories and reaction videos to his upcoming Ryan Gosling-led entry in the franchise. “The internet is super fucking smart, and I love it, actually,” Levy told Variety on Th",
+      "publicado_em": "2026-12-04T17:37:41+00:00"
     },
     {
       "fonte": "Banco Central do Brasil (notícias)",
@@ -5309,40 +5391,49 @@
       "publicado_em": "2026-12-03T10:48:00-03:00"
     },
     {
-      "fonte": "BBC News Brasil",
+      "fonte": "Glamour Brasil",
       "prioridade": 2,
-      "secao": "mundo",
-      "titulo": "7 lições de Warren Buffett, que começou a investir aos 11 e se aposentou com US$ 144 bi",
-      "link": "https://www.bbc.com/portuguese/articles/c6y4977n4g3lo?at_medium=RSS&at_campaign=rss",
-      "resumo": "Buffett desenvolveu sua própria forma de administrar os negócios, concentrando-se em investimentos de longo prazo e evitando a compra e venda rápida de ações.",
-      "publicado_em": "2026-12-03T11:18:32+00:00"
+      "secao": "moda",
+      "titulo": "Provamos mais de 50 panetones para o Natal de 2026; confira o ranking da Glamour",
+      "link": "https://glamour.globo.com/lifestyle/gastronomia/noticia/2026/12/provamos-mais-de-50-panetones-para-o-natal-de-2026-confira-o-ranking-da-glamour.ghtml",
+      "resumo": "Todo ano, a degustação de Natal é um dos momentos mais esperados pela equipe da Glamour. E dá para entender por quê. Desta vez, encaramos a difícil missão de provar 53 panetones, dos clássicos com frutas cristalizadas aos recheados com pistache, brigadeiro e doce de leite. Tudo isso com a ajuda das ",
+      "publicado_em": "2026-12-03T11:09:03-03:00"
     },
     {
-      "fonte": "Rock Paper Shotgun",
+      "fonte": "Glamour Brasil",
       "prioridade": 2,
-      "secao": "games",
-      "titulo": "Concern over GTA 6 bonuses reportedly factored into Rockstar staff voting against union recognition, as did scepticism over the IWGB's abilities and messaging",
-      "link": "https://www.rockpapershotgun.com/concern-over-gta-6-bonuses-reportedly-factored-into-rockstar-staff-voting-against-union-recognition-as-did-scepticism-over-the-iwgbs-abilities-and-messaging",
-      "resumo": "A vote last month over union recognition among UK staff at GTA 6 studio Rockstar resulted in 1,163 of the 1600 or so workers polled voting against. A new report from Bloomberg has shed some light on the factors which influenced only around 25% of those workers voting in favour of formally recognised",
-      "publicado_em": "2026-12-03T11:27:30+00:00"
+      "secao": "moda",
+      "titulo": "Quais vinhos servir no Natal? Veja opções para combinar com a ceia",
+      "link": "https://glamour.globo.com/shopping/noticia/2026/12/quais-vinhos-servir-no-natal-veja-opcoes-para-combinar-com-a-ceia.ghtml",
+      "resumo": "No Natal brasileiro, a mesa costuma reunir receitas de diferentes estilos: peru, tender, bacalhau, farofa, saladas e, claro, sobremesas que disputam espaço depois da ceia. Com as temperaturas altas de dezembro, escolher o vinho também passa por pensar em bebidas mais refrescantes, sem deixar os tint",
+      "publicado_em": "2026-12-03T11:09:15-03:00"
     },
     {
-      "fonte": "Wired",
+      "fonte": "Glamour Brasil",
       "prioridade": 2,
-      "secao": "tecnologia",
-      "titulo": "17 Best White Elephant Gifts, Plus a Prank Box to Put Them In (2026)",
-      "link": "https://www.wired.com/gallery/best-white-elephant-gifts-2026/",
-      "resumo": "Bring the gift everyone will want to win at this year’s holiday party, from a cute jacket for a beer can to magnets they’ll wish they could eat.",
-      "publicado_em": "2026-12-03T11:34:00+00:00"
+      "secao": "moda",
+      "titulo": "Jão divide momentos de vulnerabilidade e luto em documentário sem deixar de preservar a privacidade",
+      "link": "https://glamour.globo.com/entretenimento/filmes-e-series/noticia/2026/12/jao-divide-momentos-de-vulnerabilidade-e-luto-em-documentario-sem-deixar-de-preservar-a-privacidade.ghtml",
+      "resumo": "Quando Jão anunciou sua pausa na carreira por tempo indeterminado após reunir uma multidão de fãs em show no Lollapalooza Brasil 2025, a decisão pegou muitas pessoas de surpresa. Por que sumir dos holofotes em seu auge? A indústria da música, especialmente a pop, está acostumada com o ritmo desenfre",
+      "publicado_em": "2026-12-03T11:09:26-03:00"
     },
     {
-      "fonte": "IGN Brasil",
+      "fonte": "Glamour Brasil",
       "prioridade": 2,
-      "secao": "games",
-      "titulo": "Rockstar Games considerou a possibilidade de incluir terceiro protagonista em GTA 6, e fãs aparentemente descobriram referências a isso",
-      "link": "https://br.ign.com/grand-theft-auto-vi/158166/rockstar-games-considerou-a-possibilidade-de-incluir-terceiro-protagonista-em-gta-6-e-fas-aparenteme",
-      "resumo": "“Começamos a pensar em ter três protagonistas novamente, que vivessem vidas interligadas, mas separadas”",
-      "publicado_em": "2026-12-03T11:35:11+00:00"
+      "secao": "moda",
+      "titulo": "Elle Fanning anuncia noivado com Gus Wenner: 'Para sempre'",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/elle-fanning-anuncia-noivado-com-gus-wenner-para-sempre.ghtml",
+      "resumo": "Elle Fanning usou as redes sociais nesta quarta-feira (2) para compartilhar uma novidade com os fãs. A atriz de \"Jogos Vorazes: Amanhecer na Colheita\" está noiva do executivo Gus Wenner,. Nas redes sociais, ela publicou registros exibindo o anel de noivado e dos dois juntinhos enquanto ela segura um",
+      "publicado_em": "2026-12-03T11:21:12-03:00"
+    },
+    {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Kelly Piquet e Max Verstappen anunciam espera do segundo filho: 'A caminho'",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/kelly-piquet-e-max-verstappen-anunciam-espera-do-segundo-filho-a-caminho.ghtml",
+      "resumo": "A família de Kelly Piquet e Max Verstappen aumentou! Nesta quinta-feira (3), o casal anunciou que está esperando o segundo filho juntos em suas redes sociais. \"Mesmo lugar, dois anos depois, e outro pequenino a caminho\", escreveu o piloto de Fórmula 1 ao publicar um registro ao lado da esposa e da h",
+      "publicado_em": "2026-12-03T11:39:38-03:00"
     },
     {
       "fonte": "Agência Brasil (Economia)",
@@ -5507,6 +5598,15 @@
       "publicado_em": "2026-12-03T13:00:00+00:00"
     },
     {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Maisa posa com personal durante treino: 'Começar o dia com gás'",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/maisa-posa-com-personal-durante-treino-comecar-o-dia-com-gas.ghtml",
+      "resumo": "Maisa começou o dia com foco total! Nesta quinta-feira (3), a atriz compartilhou nas redes sociais registros de uma manhã de exercícios físicos. \"Treino metabólico para matar e começar o dia com gás\", escreveu ao surgir em cliques com Chico Salgado, preparador físico e personal conhecido por acompan",
+      "publicado_em": "2026-12-03T13:01:53-03:00"
+    },
+    {
       "fonte": "Agência Brasil (Política)",
       "prioridade": 2,
       "secao": "política",
@@ -5642,6 +5742,15 @@
       "publicado_em": "2026-12-03T13:50:00-03:00"
     },
     {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Juliette completa 37 anos e ganha surpresa com café da manhã especial",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/juliette-completa-37-anos-e-ganha-surpresa-com-cafe-da-manha-especial.ghtml",
+      "resumo": "Juliette está assoprando as velinhas! Nesta quinta-feira (3), a influenciadora completa 37 anos e começou o dia sendo surpreendida pela família. Em vídeo publicado nas redes sociais, ela mostrou a mesa de café da manhã preparada para a ocasião. Reunidos ao redor do bolo, os familiares cantaram parab",
+      "publicado_em": "2026-12-03T13:50:04-03:00"
+    },
+    {
       "fonte": "Nintendo Life",
       "prioridade": 2,
       "secao": "games",
@@ -5750,6 +5859,15 @@
       "publicado_em": "2026-12-03T14:30:14+00:00"
     },
     {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Carol Peixinho passa por cirurgia para tratar desvio de septo: 'Em fase de recuperação'",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/carol-peixinho-passa-por-cirurgia-para-tratar-desvio-de-septo.ghtml",
+      "resumo": "Carol Peixinho usou as redes sociais nesta quinta-feira (3) para dividir com os seguidores que precisou passar por uma cirurgia para tratar o desvio de septo. O procedimento é realizado para ajustar a estrutura que divide as duas narinas, quando sua alteração dificulta a passagem de ar e provoca sin",
+      "publicado_em": "2026-12-03T14:32:42-03:00"
+    },
+    {
       "fonte": "GameBlast",
       "prioridade": 2,
       "secao": "games",
@@ -5777,6 +5895,15 @@
       "publicado_em": "2026-12-03T14:41:00+00:00"
     },
     {
+      "fonte": "Harper's Bazaar Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Fernanda Ralston lança livro sobre a transformação do conceito de luxo",
+      "link": "https://harpersbazaar.uol.com.br/cultura/fernanda-ralston-lanca-livro-sobre-a-transformacao-do-conceito-de-luxo/",
+      "resumo": "A empresária brasileira Fernanda Ralston lança &#8220;Life as Creation: The Luxury of an Intentional Life&#8221;, livro em que discute as mudanças no conceito de luxo e sua relação com criatividade, conhecimento e escolhas individuais. Disponível em versões impressa e Kindle na Amazon, a publicação ",
+      "publicado_em": "2026-12-03T14:42:50+00:00"
+    },
+    {
       "fonte": "Nintendo Life",
       "prioridade": 2,
       "secao": "games",
@@ -5784,6 +5911,15 @@
       "link": "https://www.nintendolife.com/news/2026/12/japanese-charts-switch-2-makes-a-comeback-but-zelda-cant-reclaim-the-top-spot",
       "resumo": "GT Slay. Famitsu has given us our latest look at the Japanese gaming charts, and what do you know, Rockstar is still dominating the software side of things. Surprising absolutely nobody, Grand Theft Auto 6 is still at the top of the chart, pulling in an additional ~48,000 on top of last week's 200,0",
       "publicado_em": "2026-12-03T14:45:00+00:00"
+    },
+    {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Astros de 'Off Campus' que engataram romance na vida real posam juntos em ensaio de Natal",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/astros-de-off-campus-que-engataram-romance-na-vida-real-posam-juntos-em-ensaio-de-natal.ghtml",
+      "resumo": "Os fãs de \"Off Campus: Amores Improváveis\" ficaram eufóricos nesta quinta-feira (3) com a campanha natalina de uma marca de moda estrelada por Mika Abdalla e Josh Heuston. Os dois atores, que integram o elenco da série de sucesso lançada em maio, engataram em um romance fora das telinhas. Além do en",
+      "publicado_em": "2026-12-03T14:45:52-03:00"
     },
     {
       "fonte": "Ars Technica",
@@ -5912,6 +6048,15 @@
       "publicado_em": "2026-12-03T15:35:00+00:00"
     },
     {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Fãs de 'Friends' poderão arrematar vestido de noiva usado por Monica Geller na série",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/fas-de-friends-poderao-arrematar-vestido-de-noiva-usado-por-monica-geller-na-serie.ghtml",
+      "resumo": "Imagine ter na sua coleção um item que fez parte de um dos casamentos mais marcantes da televisão? O vestido de noiva usado por Monica Geller, personagem de Courteney Cox em \"Friends\", no casamento com Chandler Bing, vivido por Matthew Perry, será colocado em leilão em Londres, e poderá ser adquirid",
+      "publicado_em": "2026-12-03T15:39:46-03:00"
+    },
+    {
       "fonte": "Tecmundo",
       "prioridade": 2,
       "secao": "games e tecnologia",
@@ -5964,6 +6109,15 @@
       "link": "https://gameinformer.com/preview/2026/12/03/thief-returns-as-a-turn-based-stealth-rogue-game",
       "resumo": "Platform: PC Publisher: Big Fan Games Developer: Waves All Day Thief is a franchise that likes to retreat into the shadows for years at a time, but has managed a few comebacks. Thief games typically follow master thief Garrett, who always manages to get himself caught up in conspiracies that require",
       "publicado_em": "2026-12-03T16:00:00-06:00"
+    },
+    {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Kaique Cerveny posta declaração no aniversário de 37 anos de Juliette: 'Meu amor'",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/kaique-cerveny-posta-declaracao-no-aniversario-de-37-anos-de-juliette.ghtml",
+      "resumo": "Kaique Cerveny usou as redes sociais nesta quinta-feira (3) para homenagear a esposa, Juliette, que completa 37 anos. O atleta publicou um vídeo com uma seleção de momentos vividos ao lado da cantora e aproveitou a ocasião para fazer uma declaração apaixonada. Os dois se casaram em setembro deste an",
+      "publicado_em": "2026-12-03T16:03:29-03:00"
     },
     {
       "fonte": "Tecmundo",
@@ -6119,6 +6273,15 @@
       "publicado_em": "2026-12-03T17:19:00+00:00"
     },
     {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Grávida, Amanda Araújo mostra filho com Richarlison curtindo dia de praia em Alagoas",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/gravida-amanda-lima-mostra-filho-com-richarlison-curtindo-dia-de-praia.ghtml",
+      "resumo": "À espera de seu segundo filho com o jogador Richarlison, a influenciadora Amanda Araújo compartilhou um vídeo do primogênito do casal, Richarlison Júnior, de 1 ano e 5 meses, na praia nesta quinta-feira (3). O registro foi feito em Maragogi, no litoral de Alagoas. Na gravação publicada nos Stories d",
+      "publicado_em": "2026-12-03T17:22:33-03:00"
+    },
+    {
       "fonte": "IGN Brasil",
       "prioridade": 2,
       "secao": "games",
@@ -6171,6 +6334,15 @@
       "link": "https://kotaku.com/new-call-of-duty-mw4-map-thats-just-a-hallway-dubbed-peak-brainrot-2001003303",
       "resumo": "In Hallway map, spawn camp you",
       "publicado_em": "2026-12-03T17:30:19+00:00"
+    },
+    {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "De biquíni, Paolla Oliveira compartilha ensaio em praia do Rio de Janeiro",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/de-biquini-paolla-oliveira-surge-correndo-na-orla-do-rio-de-janeiro.ghtml",
+      "resumo": "Paolla Oliveira compartilhou nesta quinta-feira (3) um ensaio de fotos feito na praia, no Rio de Janeiro. Nos registros publicados no Instagram, a atriz aparece correndo, posando em pé e sentada na areia da orla. Para a produção, ela usou um top de biquíni preto de alças finas com franzidos no busto",
+      "publicado_em": "2026-12-03T17:35:28-03:00"
     },
     {
       "fonte": "Wired",
@@ -6243,6 +6415,15 @@
       "link": "https://kotaku.com/one-of-gta-6s-best-and-creepiest-side-quests-is-easy-to-miss-2001003290",
       "resumo": "Just because Jason kills people doesn’t mean he can’t judge others",
       "publicado_em": "2026-12-03T18:00:28+00:00"
+    },
+    {
+      "fonte": "Elle Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "TIG, alto-verão 2027",
+      "link": "https://elle.com.br/desfiles/tig-alto-verao-2027",
+      "resumo": "",
+      "publicado_em": "2026-12-03T18:00:36+00:00"
     },
     {
       "fonte": "Forbes Brasil",
@@ -6362,6 +6543,15 @@
       "publicado_em": "2026-12-03T18:45:00+00:00"
     },
     {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Mulheres no Afeganistão: o que você precisa saber sobre a situação atual no País",
+      "link": "https://glamour.globo.com/lifestyle/politica-direitos/noticia/2026/12/mulheres-no-afeganistao-o-que-voce-precisa-saber-sobre-a-situacao-atual-no-pais.ghtml",
+      "resumo": "Em 2021, o Talibã voltou ao poder no Afeganistão. Cinco anos depois, o Pís é o único do mundo em que meninas e mulheres são proibidas de frequentar tanto o ensino secundário quanto o superior. Para quem chega ao fim do ensino primário, isso significa ter os estudos interrompidos ainda na adolescênci",
+      "publicado_em": "2026-12-03T18:45:48-03:00"
+    },
+    {
       "fonte": "Digiday",
       "prioridade": 2,
       "secao": "marketing e publicidade",
@@ -6378,6 +6568,15 @@
       "link": "https://startups.com.br/negocios/ma/next-fit-e-adquirida-pela-abc-fitness-de-software-para-academias/",
       "resumo": "Next Fit | Imagem: Reprodução Startup de Criciúma (SC) era investida de fundos como DOMO, Cloud9 e Parceiro Ventures; última rodada foi uma Série A de R$ 50M O post Next Fit é adquirida pela ABC Fitness, de software para academias apareceu primeiro em Startups .",
       "publicado_em": "2026-12-03T18:48:41+00:00"
+    },
+    {
+      "fonte": "Elle Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Moda, música e mulher protagonista: por que só se fala em GTA 6?",
+      "link": "https://elle.com.br/lifestyle/por-que-so-se-fala-em-gta-6",
+      "resumo": "",
+      "publicado_em": "2026-12-03T18:56:25+00:00"
     },
     {
       "fonte": "Tecmundo",
@@ -6461,6 +6660,15 @@
       "publicado_em": "2026-12-03T19:17:46+00:00"
     },
     {
+      "fonte": "Harper's Bazaar Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Marina Ruy Barbosa estrela campanha de Natal da Intimissimi",
+      "link": "https://harpersbazaar.uol.com.br/moda/marina-ruy-barbosa-estrela-campanha-de-natal-da-intimissimi/",
+      "resumo": "Já pensou no que vai vestir por baixo do look de Natal? A Intimissimi tem algumas sugestões. Para sua campanha, a marca italiana de lingerie e homewear, escalou Marina Ruy Barbosa, sua embaixadora no Brasil, para apresentar uma seleção de peças que prometem acompanhar as festividades de dezembro. Ba",
+      "publicado_em": "2026-12-03T19:20:53+00:00"
+    },
+    {
       "fonte": "Agência Brasil (Política)",
       "prioridade": 2,
       "secao": "política",
@@ -6522,6 +6730,15 @@
       "link": "https://www.bbc.com/portuguese/articles/cr20vzq5e55do?at_medium=RSS&at_campaign=rss",
       "resumo": "Com ingressos a cerca de R$ 70 por partida, preços da Copa do Mundo da Fifa de Futebol Feminino de 2027 vêm recebendo elogios, mas isso pode ter um revés.",
       "publicado_em": "2026-12-03T19:34:41+00:00"
+    },
+    {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Kim Kardashian mostra decoração natalina milionária em sua mansão; veja",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/kim-kardashian-mostra-decoracao-natalina-milionaria-em-sua-mansao.ghtml",
+      "resumo": "Kim Kardashian compartilhou nesta quinta-feira (3) um vídeo mostrando a decoração de Natal de sua mansão em Calabasas, na Califórnia. Na gravação publicada no Instagram ao som de uma música natalina ao fundo, a empresária exibe ao menos três árvores de grande porte espalhadas pelos ambientes interno",
+      "publicado_em": "2026-12-03T19:35:28-03:00"
     },
     {
       "fonte": "Forbes Brasil",
@@ -6614,6 +6831,15 @@
       "publicado_em": "2026-12-03T19:56:00-03:00"
     },
     {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "12 Stunning Photos Of A Young Julianne Moore",
+      "link": "https://www.vogue.com/slideshow/photos-of-young-julianne-moore",
+      "resumo": "As Hollywood legend Julianne Moore celebrates her 66th birthday, we revisit the best throwback shots from her earliest years in the business.",
+      "publicado_em": "2026-12-03T20:00:00+00:00"
+    },
+    {
       "fonte": "Ars Technica",
       "prioridade": 2,
       "secao": "tecnologia",
@@ -6650,6 +6876,15 @@
       "publicado_em": "2026-12-03T20:09:20+00:00"
     },
     {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "De collab com Lela Brandão a vestido de casamento da Juliette, Rebeca Nepomuceno fala sobre sucesso por trás de marcas",
+      "link": "https://glamour.globo.com/moda/noticia/2026/12/de-collab-com-lela-brandao-a-vestido-de-casamento-da-juliette-rebeca-nepomuceno-fala-sobre-sucesso-por-tras-de-marcas.ghtml",
+      "resumo": "Segundo a numerologia, 2026 foi ano 1, tempo de recomeços e colheita. Elementos-chave que também definem a trajetória de Rebeca Nepomuceno à frente de sua marca homônima, voltada para noivas, e da linha de festa Bohemia de Rebeca. Ao dividir o sucesso do que considera o melhor ano de sua carreira co",
+      "publicado_em": "2026-12-03T20:13:41-03:00"
+    },
+    {
       "fonte": "Forbes Brasil",
       "prioridade": 2,
       "secao": "negocios",
@@ -6666,6 +6901,15 @@
       "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-confira-formas-de-prolongar-a-bateria-do-seu-dualsense-nas-jogatinas/",
       "resumo": "",
       "publicado_em": "2026-12-03T20:15:00+00:00"
+    },
+    {
+      "fonte": "Harper's Bazaar Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "André Lima e André Gonçalves lançam Andrés, projeto de bolsas artesanais",
+      "link": "https://harpersbazaar.uol.com.br/moda/andre-lima-e-andre-goncalves-lancam-andres-projeto-de-bolsas-artesanais/",
+      "resumo": "O que acontece quando um construtor de roupas e um construtor de imagens se encontram? No caso do estilista André Lima e do stylist André Gonçalves, a resposta está em Andrés, projeto colaborativo que estreia com uma coleção de bolsas que extrapolam a função convencional do acessório. Além do nome, ",
+      "publicado_em": "2026-12-03T20:19:33+00:00"
     },
     {
       "fonte": "Startups.com.br",
@@ -6767,6 +7011,24 @@
       "publicado_em": "2026-12-03T20:50:15+00:00"
     },
     {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Solteira, ex-BBB Giovanna Lima exibe corpo musculoso e barriga negativa",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/solteira-ex-bbb-giovanna-lima-exibe-corpo-musculoso-e-barriga-negativa.ghtml",
+      "resumo": "Giovanna Lima compartilhou nesta quinta-feira (3) uma selfie no espelho antes de iniciar sua rotina de exercícios físicos. No registro publicado nos Stories do Instagram, a ex-BBB aparece exibindo o abdômen definido e os braços musculosos. Para o treino, ela escolheu um top esportivo preto da Nike e",
+      "publicado_em": "2026-12-03T20:57:17-03:00"
+    },
+    {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Required Reading: 6 Books That Inspired Casey McQuiston’s Follow-Up to ‘Red, White & Royal Blue’",
+      "link": "https://www.vogue.com/article/required-reading-casey-mcquiston",
+      "resumo": "'Red, White & Royal Blue: The Private Correspondence' is out Tuesday, December 1 from Macmillan Publishers.",
+      "publicado_em": "2026-12-03T21:00:00+00:00"
+    },
+    {
       "fonte": "Kotaku",
       "prioridade": 2,
       "secao": "games",
@@ -6776,6 +7038,24 @@
       "publicado_em": "2026-12-03T21:00:41+00:00"
     },
     {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "12 Best Caffeine Eye Creams of 2025 for Dark Circles and Puffiness",
+      "link": "https://www.vogue.com/article/caffeine-eye-cream",
+      "resumo": "The best caffeine eye creams use the active to constrict blood flow and reduce fluid to smooth the undereyes. Shop editor- and dermatologist-approved picks now.",
+      "publicado_em": "2026-12-03T21:07:56+00:00"
+    },
+    {
+      "fonte": "Harper's Bazaar Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Chanel em Roma: um matrimônio all’italiana assinado por Matthieu Blazy",
+      "link": "https://harpersbazaar.uol.com.br/moda/chanel-em-roma-um-matrimonio-allitaliana-assinado-por-matthieu-blazy/",
+      "resumo": "A relação da Chanel com Roma começou em 1920, quando Gabrielle Chanel visitou a cidade pela primeira vez. Quatro décadas depois, ela vestiu Romy Schneider em “Boccaccio 70”, de Visconti. Em 2015, Karl Lagerfeld voltou a Roma pelo cinema. Mais de um século depois, eu esperava que Matthieu Blazy volta",
+      "publicado_em": "2026-12-03T21:09:03+00:00"
+    },
+    {
       "fonte": "Tecmundo",
       "prioridade": 2,
       "secao": "games e tecnologia",
@@ -6783,15 +7063,6 @@
       "link": "https://www.estadao.com.br/tecmundo/produto-e-review/app-store-awards-2026-apple-revela-os-melhores-aplicativos-e-jogos-do-ano/",
       "resumo": "",
       "publicado_em": "2026-12-03T21:10:00+00:00"
-    },
-    {
-      "fonte": "PC Gamer",
-      "prioridade": 2,
-      "secao": "games",
-      "titulo": "Tactical roguelite Shadowstone is 'more like chess rather than a card game'",
-      "link": "https://www.pcgamer.com/games/roguelike/tactical-roguelite-shadowstone-is-more-like-chess-rather-than-a-card-game/",
-      "resumo": "Chess where you can set the whole board on fire.",
-      "publicado_em": "2026-12-03T21:10:22+00:00"
     },
     {
       "fonte": "Nintendo Life",
@@ -6810,15 +7081,6 @@
       "link": "https://www.indiewire.com/criticism/movies/ray-gunn-review-brad-bird-retro-detective-sam-rockwell-1235220330/",
       "resumo": "The \"Iron Giant\" and \"Incredibles\" filmmaker and legendary animator has been kicking around his jetpack-powered noir-meets-\"Blade Runner\" feature for decades. The result is immersive, but too sprawling.",
       "publicado_em": "2026-12-03T21:15:00+00:00"
-    },
-    {
-      "fonte": "PC Gamer",
-      "prioridade": 2,
-      "secao": "games",
-      "titulo": "The original Guild Wars is getting its first expansion in nearly 20 years, including a new story, a new region, and a roguelike-inspired game mode",
-      "link": "https://www.pcgamer.com/games/mmo/the-original-guild-wars-is-getting-its-first-expansion-in-nearly-20-years-including-a-new-story-a-new-region-and-a-roguelike-inspired-game-mode/",
-      "resumo": "I'm going back to 2005 and I'm not returning until the world's normal again.",
-      "publicado_em": "2026-12-03T21:15:25+00:00"
     },
     {
       "fonte": "BBC News Brasil",
@@ -6983,6 +7245,15 @@
       "publicado_em": "2026-12-03T21:33:53+00:00"
     },
     {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Flor Gil aparece ao lado da mãe, Bela, e anuncia viagem em família: 'Meus tios, meus primos'",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/flor-gil-aparece-ao-lado-da-mae-bela-e-celebra-viagem-em-familia-meus-tios-meus-primos.ghtml",
+      "resumo": "Flor Gil surgiu no Instagram na tarde desta quinta-feira (03) dentro de um avião, ao lado da mãe, Bela Gil. Nos Stories, a sobrinha da falecida Preta Gil revela que a família irá realizar uma viagem para comemorar o aniversário de 80 anos de Odete Gomes, babá da família que sentou ao lado de Bela. \"",
+      "publicado_em": "2026-12-03T21:34:01-03:00"
+    },
+    {
       "fonte": "PC Gamer",
       "prioridade": 2,
       "secao": "games",
@@ -7017,6 +7288,24 @@
       "link": "https://www.pcgamer.com/games/fps/take-on-horrifying-undead-monsters-with-musket-and-saber-in-napoleonic-extraction-rpg-hunger-out-now-in-early-access/",
       "resumo": "It’s like Arc Raiders but with more melee combat, build-crafting, and big, silly hats.",
       "publicado_em": "2026-12-03T21:36:11+00:00"
+    },
+    {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Hamish Bowles Remembers Carolyne Roehm",
+      "link": "https://www.vogue.com/article/hamish-bowles-remembers-carolyne-roehm",
+      "resumo": "Author and designer Carolyne Roehm passed away at 75 in Connecticut.",
+      "publicado_em": "2026-12-03T21:38:03+00:00"
+    },
+    {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "“The Extraordinary in the Ordinary”: 9 Dishes Defining Irish Food Today",
+      "link": "https://www.vogue.com/article/dishes-defining-irish-food-today",
+      "resumo": "From a Carlow croissant made with homegrown wheat to oyster ice cream on Ireland’s west coast, a generation of chefs and bakers is finding new opportunities in the island’s produce and culinary memories.",
+      "publicado_em": "2026-12-03T21:38:20+00:00"
     },
     {
       "fonte": "Ars Technica",
@@ -7134,6 +7423,15 @@
       "link": "https://www.pcgamer.com/games/roguelike/roguelike-shoot-em-up-maximum-thunderness-looks-like-a-playable-saturday-morning-cartoon-and-its-out-in-january/",
       "resumo": "Take control of one of three heroes as you battle an alien menace.",
       "publicado_em": "2026-12-03T21:49:59+00:00"
+    },
+    {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Sabrina Sato exibe barrigão de 9 meses na academia: 'Mamãe voltou a treinar'",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/na-reta-final-da-gravidez-sabrina-sato-exibe-barrigao-na-academia-mamae-voltou-a-treinar.ghtml",
+      "resumo": "Sabrina Sato compartilhou nesta quinta-feira (3) uma selfie no espelho da academia mostrando o barrigão na reta final da gravidez. Aos 9 meses de gestação, a apresentadora retomou a rotina de exercícios acompanhada do personal trainer Nathan Krichinak. Para o treino, ela vestiu um conjunto fitness c",
+      "publicado_em": "2026-12-03T21:50:37-03:00"
     },
     {
       "fonte": "Gematsu",
@@ -7314,6 +7612,15 @@
       "link": "https://www.indiewire.com/features/interviews/glenn-close-los-javis-la-bola-negra-courage-1235232836/",
       "resumo": "IndieWire Honors: The recent honorary Oscar winner tells the story of how she met her \"La Bola Negra\" directors Los Javis, and why she accepted a role in a language she doesn't speak.",
       "publicado_em": "2026-12-03T22:15:00+00:00"
+    },
+    {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Ralph Lauren and Kacey Musgraves Ring In the Holiday Season on the West Coast",
+      "link": "https://www.vogue.com/slideshow/ralph-lauren-holiday-market-experience-los-angeles-2026",
+      "resumo": "Returning to Los Angeles for its second year, the Ralph Lauren Holiday Experience brought the magic of the season to life with country star Kacey Musgraves.",
+      "publicado_em": "2026-12-03T22:15:05+00:00"
     },
     {
       "fonte": "Gematsu",
@@ -7730,6 +8037,15 @@
       "publicado_em": "2026-12-04T03:00:00+00:00"
     },
     {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Horóscopo do dia: a previsão para os signos de hoje, sexta (04/12/2026)",
+      "link": "https://glamour.globo.com/bem-estar/horoscopo/horoscopo-do-dia/noticia/2026/12/horoscopo-do-dia-a-previsao-para-os-signos-de-hoje-sexta-04-12-2026.ghtml",
+      "resumo": "Bom momento para ouvir e negociar diferenças nas relações com paciência. Nesta sexta-feira (4), há espaço para menos cobranças e mais afeto. Aceite o novo roteiro nas relações e reorganize o que for preciso. Confira as previsões abaixo e descubra as energias que estão em movimento. Para uma interpre",
+      "publicado_em": "2026-12-04T03:01:00-03:00"
+    },
+    {
       "fonte": "Nintendo Life",
       "prioridade": 2,
       "secao": "games",
@@ -7811,6 +8127,15 @@
       "publicado_em": "2026-12-04T05:24:23+00:00"
     },
     {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "“You Can Feel the Buzz”: How Dublin Is Prepping for Dior",
+      "link": "https://www.vogue.com/article/you-can-feel-the-buzz-how-dublin-is-prepping-for-dior",
+      "resumo": "Vogue Business caught up with students, hoteliers, shopkeepers and more as they prepared for Dior’s Dublin Fall show.",
+      "publicado_em": "2026-12-04T05:30:00+00:00"
+    },
+    {
       "fonte": "Gematsu",
       "prioridade": 2,
       "secao": "games",
@@ -7823,36 +8148,9 @@
       "fonte": "Wired",
       "prioridade": 2,
       "secao": "tecnologia",
-      "titulo": "Disney Plus Discount Codes: 52% Off December 2026",
-      "link": "https://www.wired.com/story/disney-plus-discounts/",
-      "resumo": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
-      "publicado_em": "2026-12-04T06:00:00+00:00"
-    },
-    {
-      "fonte": "Wired",
-      "prioridade": 2,
-      "secao": "tecnologia",
       "titulo": "Surfshark Promo Codes: 87% Off | December 2026",
       "link": "https://www.wired.com/story/surfshark-coupon/",
       "resumo": "Save up to 87% with a Surfshark coupon code, 3 months of VPN free today, and more from WIRED.",
-      "publicado_em": "2026-12-04T06:00:00+00:00"
-    },
-    {
-      "fonte": "Wired",
-      "prioridade": 2,
-      "secao": "tecnologia",
-      "titulo": "Hoka Coupon Codes: 30% Off in December 2026",
-      "link": "https://www.wired.com/story/hoka-coupon-code/",
-      "resumo": "Unlock free expedited shipping or 10% off with today’s Hoka discount codes, plus save up to 30% with the best discounts for December 2026.",
-      "publicado_em": "2026-12-04T06:00:00+00:00"
-    },
-    {
-      "fonte": "Wired",
-      "prioridade": 2,
-      "secao": "tecnologia",
-      "titulo": "Lenovo Coupon Codes: 15% Off in December 2026",
-      "link": "https://www.wired.com/story/lenovo-coupon-code/",
-      "resumo": "Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.",
       "publicado_em": "2026-12-04T06:00:00+00:00"
     },
     {
@@ -7868,18 +8166,27 @@
       "fonte": "Wired",
       "prioridade": 2,
       "secao": "tecnologia",
-      "titulo": "Adidas Promo Code | 60% Off | December 2026",
-      "link": "https://www.wired.com/story/adidas-promo-code/",
-      "resumo": "Save 15% or 30% with Adidas promo codes, plus explore Adidas deals for 40% off trendy sneakers.",
+      "titulo": "Hoka Coupon Codes: 30% Off in December 2026",
+      "link": "https://www.wired.com/story/hoka-coupon-code/",
+      "resumo": "Unlock free expedited shipping or 10% off with today’s Hoka discount codes, plus save up to 30% with the best discounts for December 2026.",
       "publicado_em": "2026-12-04T06:00:00+00:00"
     },
     {
       "fonte": "Wired",
       "prioridade": 2,
       "secao": "tecnologia",
-      "titulo": "Alo Discount Code: 20% Off December 2026",
-      "link": "https://www.wired.com/story/alo-yoga-discount-code/",
-      "resumo": "Refresh your workout wardrobe. Save on buttery-soft leggings, chic streetwear, and activewear essentials with verified Alo Yoga discount codes, free shipping, and loyalty program perks.",
+      "titulo": "Disney Plus Discount Codes: 52% Off December 2026",
+      "link": "https://www.wired.com/story/disney-plus-discounts/",
+      "resumo": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
+      "publicado_em": "2026-12-04T06:00:00+00:00"
+    },
+    {
+      "fonte": "Wired",
+      "prioridade": 2,
+      "secao": "tecnologia",
+      "titulo": "Lenovo Coupon Codes: 15% Off in December 2026",
+      "link": "https://www.wired.com/story/lenovo-coupon-code/",
+      "resumo": "Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.",
       "publicado_em": "2026-12-04T06:00:00+00:00"
     },
     {
@@ -7895,9 +8202,27 @@
       "fonte": "Wired",
       "prioridade": 2,
       "secao": "tecnologia",
+      "titulo": "Adidas Promo Code | 60% Off | December 2026",
+      "link": "https://www.wired.com/story/adidas-promo-code/",
+      "resumo": "Save 15% or 30% with Adidas promo codes, plus explore Adidas deals for 40% off trendy sneakers.",
+      "publicado_em": "2026-12-04T06:00:00+00:00"
+    },
+    {
+      "fonte": "Wired",
+      "prioridade": 2,
+      "secao": "tecnologia",
       "titulo": "30% VistaPrint Coupon & Promo Codes | December 2026",
       "link": "https://www.wired.com/story/vistaprint-coupon-code/",
       "resumo": "From personalized gifts to business essentials, WIRED can help you save with our selection of VistaPrint promo codes.",
+      "publicado_em": "2026-12-04T06:00:00+00:00"
+    },
+    {
+      "fonte": "Wired",
+      "prioridade": 2,
+      "secao": "tecnologia",
+      "titulo": "Alo Discount Code: 20% Off December 2026",
+      "link": "https://www.wired.com/story/alo-yoga-discount-code/",
+      "resumo": "Refresh your workout wardrobe. Save on buttery-soft leggings, chic streetwear, and activewear essentials with verified Alo Yoga discount codes, free shipping, and loyalty program perks.",
       "publicado_em": "2026-12-04T06:00:00+00:00"
     },
     {
@@ -8045,9 +8370,9 @@
       "publicado_em": "2026-12-04T08:00:00+00:00"
     },
     {
-      "fonte": "Agência Brasil",
+      "fonte": "Agência Brasil (Economia)",
       "prioridade": 2,
-      "secao": null,
+      "secao": "economia",
       "titulo": "Cibercrime provoca perdas de até R$ 57,8 bilhões no PIB brasileiro",
       "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro",
       "resumo": "O mau uso da tecnologia provoca prejuízo considerável na economia real. Os crimes digitais provocaram perdas de até R$ 57,8 bilhões à economia brasileira em 12 meses, considerando os prejuízos sofridos por empresas e consumidores. A conclusão consta da segunda edição do estudo Cibercrime no Brasil: ",
@@ -8099,6 +8424,15 @@
       "publicado_em": "2026-12-04T08:30:00+00:00"
     },
     {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Amal Clooney Is Going Back to Big Law—What Will She Wear?",
+      "link": "https://www.vogue.com/article/amal-clooney-is-going-back-to-big-law-what-will-she-wear-2026-12-4",
+      "resumo": "From her collection of vintage skirt suits to a penchant for a statement stiletto, Amal Clooney has long made the case for a more characterful corporate wardrobe.",
+      "publicado_em": "2026-12-04T08:30:43+00:00"
+    },
+    {
       "fonte": "BBC News Brasil",
       "prioridade": 2,
       "secao": "mundo",
@@ -8106,6 +8440,15 @@
       "link": "https://www.bbc.com/portuguese/articles/ck879lqpyrgpo?at_medium=RSS&at_campaign=rss",
       "resumo": "Medida ampliou instrumentos para sanções e rastreamento financeiro, mas especialistas dizem que ainda não há evidências de enfraquecimento operacional das facções.",
       "publicado_em": "2026-12-04T08:45:24+00:00"
+    },
+    {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Jennifer Aniston’s Unlikely Road Trip Essential? This LED Face Mask",
+      "link": "https://www.vogue.com/article/jennifer-aniston-unlikely-road-trip-essential-this-led-face-mask",
+      "resumo": "Quite literally taking her skincare regime on the road, Jennifer Aniston has tapped into the multiple benefits of red light therapy.",
+      "publicado_em": "2026-12-04T08:47:24+00:00"
     },
     {
       "fonte": "Agência Brasil",
@@ -8135,6 +8478,15 @@
       "publicado_em": "2026-12-04T09:00:26+00:00"
     },
     {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Jennifer Lopez’s Triple French Tips Are the Perfect Party Manicure",
+      "link": "https://www.vogue.com/article/jennifer-lopez-triple-french-tips-perfect-party-manicure",
+      "resumo": "Courtesy of manicurist Tom Bachik, Jennifer Lopez’s triple French manicure is ushering in party season without being too flashy.",
+      "publicado_em": "2026-12-04T09:11:20+00:00"
+    },
+    {
       "fonte": "Agência Brasil",
       "prioridade": 2,
       "secao": null,
@@ -8142,6 +8494,15 @@
       "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/em-meio-queimadas-saude-entrega-fabrica-de-oxigenio-em-manaus",
       "resumo": "O Ministério da Saúde entregou nesta quinta-feira (3), em Manaus, a fábrica de oxigênio medicinal Gases da Amazônia, que amplia em 80% a oferta do insumo em relação à demanda média atual do estado. Dados do ministério indicam que, atualmente, o Amazonas consome cerca de 20 mil metros cúbicos (m³) de",
       "publicado_em": "2026-12-04T09:16:00-03:00"
+    },
+    {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "“Like Traveling Into Another Dimension”: Artist Marcel Dzama Brings the Moon to Miami Art Week",
+      "link": "https://www.vogue.com/article/who-loves-the-moon-marcel-dzama-event-miami-art-week",
+      "resumo": "Inside an abandoned 1940s movie theater, the artist’s surrealist installations—complete with an Amy Sedaris–voiced puppet show—were unveiled with a star-studded celebration featuring St. Vincent, Willow Smith, and the Miami City Ballet.",
+      "publicado_em": "2026-12-04T09:30:00+00:00"
     },
     {
       "fonte": "Game Informer",
@@ -8207,6 +8568,15 @@
       "publicado_em": "2026-12-04T10:00:29+00:00"
     },
     {
+      "fonte": "Elle Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Presente de amigo secreto: 20 ideias para surpreender sem gastar muito",
+      "link": "https://elle.com.br/lookbook/presente-de-amigo-secreto-20-ideias-2026",
+      "resumo": "",
+      "publicado_em": "2026-12-04T10:00:37+00:00"
+    },
+    {
       "fonte": "Agência Brasil",
       "prioridade": 2,
       "secao": null,
@@ -8243,6 +8613,15 @@
       "publicado_em": "2026-12-04T10:15:00+00:00"
     },
     {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Why We Should All Be Entertaining More Like the Georgians",
+      "link": "https://www.vogue.com/article/georgia-cookbook-benjamin-kemper-deviled-eggs-recipe",
+      "resumo": "In a new cookbook, Benjamin Kemper and Meriko Gubeladze explore the history, resilience, and exuberance of Georgian food—and share a holiday-ready spin on the deviled egg.",
+      "publicado_em": "2026-12-04T10:20:40+00:00"
+    },
+    {
       "fonte": "Push Square",
       "prioridade": 2,
       "secao": "games",
@@ -8261,6 +8640,33 @@
       "publicado_em": "2026-12-04T10:30:00+00:00"
     },
     {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "The Vogue Business Beauty Trend Tracker",
+      "link": "https://www.vogue.com/article/the-vogue-business-beauty-tracker",
+      "resumo": "Vogue Business brings you weekly exclusive data from Spate tracking historic growth across brands, trends and ingredients. Stay tuned as we spotlight a different beauty category each week.",
+      "publicado_em": "2026-12-04T10:30:00+00:00"
+    },
+    {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "From Trend-Chasing to Culture-Making: Beauty and Wellness’s New Era",
+      "link": "https://www.vogue.com/article/from-trend-chasing-to-culture-making-beauty-and-wellnesss-new-era",
+      "resumo": "At the Vogue Business Global Summit New York, we unpacked the present and future of beauty and wellness with Nicola Formichetti, Patrick Ta, Simon Huck, and Amazon Beauty’s Wendy Franks.",
+      "publicado_em": "2026-12-04T10:30:00+00:00"
+    },
+    {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "The 5 Beauty Trends That Will Define 2027",
+      "link": "https://www.vogue.com/article/the-5-beauty-trends-that-will-define-2027",
+      "resumo": "The next big beauty obsession might be a chilli lip gloss, an AI-generated skincare routine, or a juice that promises to give your skin a boost.",
+      "publicado_em": "2026-12-04T10:30:00+00:00"
+    },
+    {
       "fonte": "Rock Paper Shotgun",
       "prioridade": 2,
       "secao": "games",
@@ -8268,6 +8674,33 @@
       "link": "https://www.rockpapershotgun.com/gaggles-of-geralts-can-grapple-in-a-pvp-arena-thanks-to-the-witcher-3-multiplayer-mods-latest-update-which-also-syncs-quests-for-co-op-parties",
       "resumo": "The Witcher 3 online multiplayer mod , which first emerged in January and was soon home to towers of stacked Gerries from the River, is finishing out the year strong. Its latest update not only offers the chance to batter your fellow Geralts in arena battles and 1v1 duels, but syncs up quests and fi",
       "publicado_em": "2026-12-04T10:34:20+00:00"
+    },
+    {
+      "fonte": "Elle Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Quer atualizar o visual? 5 inspirações para adotar a blusa assimétrica com renda",
+      "link": "https://elle.com.br/moda/5-inspiracoes-blusa-assimetrica-com-renda",
+      "resumo": "",
+      "publicado_em": "2026-12-04T10:37:48+00:00"
+    },
+    {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "The Most Famous Royal Tiaras and Their History",
+      "link": "https://www.vogue.com/slideshow/the-most-famous-royal-tiaras-and-their-history",
+      "resumo": "A selection of the most famous royal tiaras that have been worn by royals across three centuries, from Kate Middleton’s Cartier Halo tiara, which she wore on the occasion of her wedding to Prince William, to the Diamond band worn by the Duchess of Sussex to wed Prince Harry.",
+      "publicado_em": "2026-12-04T10:43:38+00:00"
+    },
+    {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "As Dior Descends on Dublin, Meet Trinity College’s Most Stylish Students",
+      "link": "https://www.vogue.com/slideshow/trinity-college-dublin-stylish-students-dior",
+      "resumo": "In celebration of Dior’s pre-fall 2027 show today at Dublin’s Trinity College, Vogue sent photographer Linda Brownlee to seek out the most stylish students on campus.",
+      "publicado_em": "2026-12-04T10:46:56+00:00"
     },
     {
       "fonte": "Agência Brasil",
@@ -8333,6 +8766,24 @@
       "publicado_em": "2026-12-04T11:00:00+00:00"
     },
     {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "20+ Affordable Handbags to Shop Styles Under $500",
+      "link": "https://www.vogue.com/article/best-affordable-handbags",
+      "resumo": "Finding affordable handbags doesn’t have to be hard. Shop Vogue’s list of on-trend chocolate brown bags, suede totes, and more under-$500 staples.",
+      "publicado_em": "2026-12-04T11:00:00+00:00"
+    },
+    {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "How to Style Spring’s Hottest Sneaker Trends",
+      "link": "https://www.vogue.com/article/how-to-style-spring-sneaker-trends",
+      "resumo": "From sleek plimsolls to worn-in retro runners, here’s how to style spring’s trending sneaker pairs for right now.",
+      "publicado_em": "2026-12-04T11:00:00+00:00"
+    },
+    {
       "fonte": "Kotaku",
       "prioridade": 2,
       "secao": "games",
@@ -8387,6 +8838,24 @@
       "publicado_em": "2026-12-04T11:09:02+00:00"
     },
     {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "O que fazer no fim de semana? Glamour indica Primavera Sound em São Paulo, \"Minotauro\" nos cinemas e mais",
+      "link": "https://glamour.globo.com/entretenimento/noticia/2026/12/o-que-fazer-no-fim-de-semana-glamour-indica-primavera-sound-em-sao-paulo-minotauro-nos-cinemas-e-mais.ghtml",
+      "resumo": "O primeiro fim de semana de dezembro promete movimentar a agenda cultural, especialmente em São Paulo, que recebe mais uma edição do Primavera Sound, com shows de Gorillaz, The Strokes e outras atrações nacionais e internacionais. Nos cinemas, os destaques são \"Minotauro\", escolhido para representar",
+      "publicado_em": "2026-12-04T11:11:58-03:00"
+    },
+    {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Presentes de Natal para quem ama viajar",
+      "link": "https://glamour.globo.com/shopping/noticia/2026/12/presentes-de-natal-para-quem-ama-viajar.ghtml",
+      "resumo": "O melhor presente para quem ama viajar talvez não seja uma passagem, mas algo que faça a próxima aventura ainda melhor. Pode ser um acessório que salva espaço na mala, um gadget para registrar aquela paisagem inesquecível ou um objeto que transforme as memórias de viagem em algo que possa ser guarda",
+      "publicado_em": "2026-12-04T11:12:06-03:00"
+    },
+    {
       "fonte": "Push Square",
       "prioridade": 2,
       "secao": "games",
@@ -8430,6 +8899,15 @@
       "link": "https://www.pcgamer.com/software/security/google-microsoft-anthropic-and-openai-join-the-nsa-in-push-for-even-more-advanced-encryption-as-soon-as-possible/",
       "resumo": "'We're all trying to find the guy who did this,' the AI companies say in perfect unison.",
       "publicado_em": "2026-12-04T11:26:44+00:00"
+    },
+    {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Klara Castanho cai no choro com cena emocionante de Cauê Campos em 'Por Você'",
+      "link": "https://glamour.globo.com/entretenimento/novela/noticia/2026/12/klara-castanho-cai-no-choro-com-cena-emocionante-de-caue-campos-em-por-voce.ghtml",
+      "resumo": "Cauê Campos compartilhou com os seguidores como foi a reação de sua namorada, Klara Castanho, ao assistir a uma cena emocionante de seu personagem, Peixe, no capítulo de \"Por Você\", exibido nesta quinta-feira (3). Nos stories, o ator gravou ele e a amada na sala de casa, acompanhando a novela. No re",
+      "publicado_em": "2026-12-04T11:29:45-03:00"
     },
     {
       "fonte": "Kotaku",
@@ -8477,6 +8955,15 @@
       "publicado_em": "2026-12-04T11:53:33+00:00"
     },
     {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Grávida, Sabrina Sato faz contagem regressiva para nascimento do filho: 'Esse mês o Rio chega'",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/gravida-sabrina-sato-faz-contagem-regressiva-para-nascimento-do-filho-esse-mes-o-rio-chega.ghtml",
+      "resumo": "Sabrina Sato está na contagem regressiva para a chegada do segundo filho, Rio, prevista para este mês. À espera do bebê, fruto do casamento com Nicolas Prattes, nesta sexta-feira (4), a apresentadora compartilhou com os seguidores como tem vivido os últimos dias da gestação ao publicar uma foto ao l",
+      "publicado_em": "2026-12-04T11:55:23-03:00"
+    },
+    {
       "fonte": "Tecmundo",
       "prioridade": 2,
       "secao": "games e tecnologia",
@@ -8520,6 +9007,15 @@
       "link": "https://www.rockpapershotgun.com/deltarune-chapter-5-delivers-a-final-goofy-misadventure-before-its-endgame-and-its-well-worth-the-jaunt",
       "resumo": "Christmas is a time of togetherness. For tightening bonds with your peculiar mates, enjoying the good times even as darkness dawns, and for teaming up to fight a sentient flower given stupid, sexy human form. The game behind today&rsquo;s door knows a little something about all three. It's Deltarune",
       "publicado_em": "2026-12-04T12:00:30+00:00"
+    },
+    {
+      "fonte": "Elle Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Trem de luxo para Machu Picchu faz uma viagem pelos sabores do Peru",
+      "link": "https://elle.com.br/lifestyle/trem-de-luxo-para-machu-picchu",
+      "resumo": "",
+      "publicado_em": "2026-12-04T12:00:33+00:00"
     },
     {
       "fonte": "Kotaku",
@@ -8612,6 +9108,15 @@
       "publicado_em": "2026-12-04T12:43:16+00:00"
     },
     {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Thais Carla faz mistério sobre resultado de cirurgias plásticas: 'Estou recatada do lar'",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/thais-carla-faz-misterio-sobre-resultado-de-cirurgias-plasticas-estou-recatada-do-lar.ghtml",
+      "resumo": "Após passar por uma cirurgia reparadora para retirar o excesso de pele e colocar próteses de silicone nos seios, há 14 dias, Thais Carla usou as redes sociais nesta sexta-feira (4) para atualizar os seguidores sobre seu pós-operatório. A influenciadora iniciou uma nova etapa do processo de emagrecim",
+      "publicado_em": "2026-12-04T12:47:45-03:00"
+    },
+    {
       "fonte": "IGN Brasil",
       "prioridade": 2,
       "secao": "games",
@@ -8630,6 +9135,15 @@
       "publicado_em": "2026-12-04T12:53:18+00:00"
     },
     {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "With ‘Power of Love,’ Alvin Ailey Brings Luther Vandross’s Music to Vivid, Moving Life",
+      "link": "https://www.vogue.com/article/power-of-love-alvin-ailey",
+      "resumo": "With the new ballet “Power of Love”—a tribute to Luther Vandross produced by Alvin Ailey American Dance Theater—choreographer Jamar Roberts and designer Andre Landeros Michel have been tasked with giving the late R&B singer’s cherished discography a new visual vocabulary.",
+      "publicado_em": "2026-12-04T12:55:14+00:00"
+    },
+    {
       "fonte": "Tecmundo",
       "prioridade": 2,
       "secao": "games e tecnologia",
@@ -8637,6 +9151,24 @@
       "link": "https://www.estadao.com.br/tecmundo/produto-e-review/conheca-o-not-boring-camera-eleito-o-melhor-app-para-iphone-de-2026/",
       "resumo": "",
       "publicado_em": "2026-12-04T13:00:00+00:00"
+    },
+    {
+      "fonte": "Elle Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Courchevel faz 80 anos: os programas imperdíveis para além das pistas de esqui",
+      "link": "https://elle.com.br/lifestyle/courchevel",
+      "resumo": "",
+      "publicado_em": "2026-12-04T13:00:22+00:00"
+    },
+    {
+      "fonte": "Elle Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Dioriginals: o legado da Dior em 13 perfumes",
+      "link": "https://elle.com.br/beleza/13-perfumes-dioriginals",
+      "resumo": "",
+      "publicado_em": "2026-12-04T13:00:23+00:00"
     },
     {
       "fonte": "IGN Brasil",
@@ -8675,6 +9207,15 @@
       "publicado_em": "2026-12-04T13:00:57+00:00"
     },
     {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Franciny Ehlke derrete ao mostrar momento de chamego com a filha e celebra 1º mesversário",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/franciny-ehlke-derrete-ao-mostrar-momento-de-chamego-com-a-filha-e-celebra-1o-mesversario.ghtml",
+      "resumo": "Nesta sexta-feira (4), Franciny Ehlke derreteu os seguidores ao compartilhar um momento cheio de afeto ao lado da filha, Zara, fruto do seu casamento com o empresário Tony Maleh. A influenciadora também celebrou a chegada do primeiro mesversário da bebê, que chegou ao mundo em novembro. \"Vovó tirou ",
+      "publicado_em": "2026-12-04T13:03:18-03:00"
+    },
+    {
       "fonte": "Gematsu",
       "prioridade": 2,
       "secao": "games",
@@ -8684,31 +9225,22 @@
       "publicado_em": "2026-12-04T13:17:52+00:00"
     },
     {
-      "fonte": "CNN Brasil",
+      "fonte": "Harper's Bazaar Brasil",
       "prioridade": 2,
-      "secao": "geral",
-      "titulo": "Corpo é encontrado após incêndio em supermercado de Belo Horizonte",
-      "link": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/policia-encontra-corpo-apos-incendio-em-supermercado-de-belo-horizonte/",
-      "resumo": "Cerca de mil pessoas precisaram evacuar o Hospital das Clínicas e 14 foram encaminhadas ao hospital após inalar fumaça; fogo teria começado numa academia da Smart Fit e se espalhado pelo estabelecimento",
-      "publicado_em": "2026-12-04T13:24:56+00:00"
+      "secao": "moda",
+      "titulo": "O que Anitta aprendeu ao conquistar o mundo",
+      "link": "https://harpersbazaar.uol.com.br/estilo-de-vida/o-que-anitta-aprendeu-ao-conquistar-o-mundo/",
+      "resumo": "Houve um tempo em que Anitta se preocupava com o que os grandes formadores de opinIão pensariam a respeito de suas escolhas – em especial, as de moda. Hoje, depois de sentar na primeira fila de grandes marcas internacionais, a cantora está mais interessada em exercitar o próprio gosto. “Eu me sinto ",
+      "publicado_em": "2026-12-04T13:18:27+00:00"
     },
     {
-      "fonte": "CNN Brasil",
+      "fonte": "Vogue (internacional)",
       "prioridade": 2,
-      "secao": "geral",
-      "titulo": "Brasil impõe sobretaxa de até US$ 530 por tonelada ao aço chinês",
-      "link": "https://www.cnnbrasil.com.br/infra/brasil-impoe-sobretaxa-de-ate-us-530-por-tonelada-ao-aco-chines/",
-      "resumo": "Medida atende a pedido de Gerdau, Usiminas e ArcelorMittal após investigação apontar prática de dumping e prejuízos à competitividade da siderurgia nacional",
-      "publicado_em": "2026-12-04T13:25:18+00:00"
-    },
-    {
-      "fonte": "CNN Brasil",
-      "prioridade": 2,
-      "secao": "geral",
-      "titulo": "Quem é agente da Abin demitido por manter canal no YouTube durante licença",
-      "link": "https://www.cnnbrasil.com.br/politica/quem-e-agente-da-abin-demitido-por-manter-canal-no-youtube-durante-licenca/",
-      "resumo": "Demissão foi assinada pela ministra-chefe da Casa Civil, Miriam Belchior, e publicada na quinta-feira (3); Glauber Cortes Mendonça tem mais de três milhões de inscritos na plataforma",
-      "publicado_em": "2026-12-04T13:25:48+00:00"
+      "secao": "moda",
+      "titulo": "Challenge Accepted! 12 Vogue Editors Curate Winter’s Top Trends Under $300",
+      "link": "https://www.vogue.com/article/under-300-affordable-fashion-trend-challenge",
+      "resumo": "From sumptuous shearling to nostalgic knits and tuxedo dressing, shop the season’s most-wanted pieces under $300.",
+      "publicado_em": "2026-12-04T13:21:09+00:00"
     },
     {
       "fonte": "CNN Brasil",
@@ -8792,6 +9324,15 @@
       "publicado_em": "2026-12-04T13:36:45+00:00"
     },
     {
+      "fonte": "Agência Brasil",
+      "prioridade": 2,
+      "secao": null,
+      "titulo": "Comitê Gestor da Internet no Brasil: regular redes sociais é \"urgente\"",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/comite-gestor-da-internet-no-brasil-regular-redes-sociais-e-urgente",
+      "resumo": "O Comitê Gestor da Internet no Brasil (CGI.Br) defende a regulamentação \"geral e robusta\" das plataformas de redes sociais como forma de garantir a proteção dos direitos dos cidadãos e promover ambiente digital seguro e confiável, além de favorecer a liberdade de expressão e o ambiente de inovações,",
+      "publicado_em": "2026-12-04T13:40:00-03:00"
+    },
+    {
       "fonte": "CNN Brasil",
       "prioridade": 2,
       "secao": "geral",
@@ -8799,6 +9340,15 @@
       "link": "https://www.cnnbrasil.com.br/internacional/cupula-do-mercosul-comeca-sob-tensao-entre-brasil-e-argentina/",
       "resumo": "Encontro em Montevidéu debate a continuidade da Tarifa Externa Comum e regras para negociações comerciais",
       "publicado_em": "2026-12-04T13:41:24+00:00"
+    },
+    {
+      "fonte": "Harper's Bazaar Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "O fantástico Natal de Jean-Charles de Castelbajac para a Galeries Lafayette",
+      "link": "https://harpersbazaar.uol.com.br/bazaar-kids/o-fantastico-natal-de-jean-charles-de-castelbajac-para-a-galeries-lafayette/",
+      "resumo": "Por Flavia Karina + Fotos Arnaldo Ferreira E se o Natal fosse um grande livro de histórias, onde anjos ganham asas coloridas, personagens saem das páginas da imaginação e até os ursinhos de pelúcia se transformam em ícones da moda? É a partir desse universo que Jean-Charles de Castelbajac convida cr",
+      "publicado_em": "2026-12-04T13:43:40+00:00"
     },
     {
       "fonte": "CNN Brasil",
@@ -8817,6 +9367,15 @@
       "link": "https://www.cnnbrasil.com.br/infra/governo-flexibiliza-regras-do-fim-da-escala-6x1-para-mineracao/",
       "resumo": "Portaria permite que trabalhadores de minas em locais remotos acumulem folgas e prevê compensação de jornadas em operações subterrâneas",
       "publicado_em": "2026-12-04T13:57:28+00:00"
+    },
+    {
+      "fonte": "Elle Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Collab inédita: Yas Takada e Cami Dal cocriam coleção com a Youcom",
+      "link": "https://elle.com.br/moda/collab-inedita-yas-takada-e-cami-dal-cocriam-colecao-com-a-youcom",
+      "resumo": "",
+      "publicado_em": "2026-12-04T13:59:43+00:00"
     },
     {
       "fonte": "Nintendo Life",
@@ -8988,6 +9547,15 @@
       "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/esquema-utilizado-por-pcc-e-cv-teria-lavado-r-270-milhoes-entenda/",
       "resumo": "Segundo investigação, esquema funcionava como plataforma profissional de lavagem de dinheiro do narcotráfico ligada às duas maiores facções do país, com empresas de fachada para lavagem de dinheiro e fraudes bancárias",
       "publicado_em": "2026-12-04T14:32:41+00:00"
+    },
+    {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "The New Moon in Sagittarius Is Coming—Here’s What It Means for Every Star Sign",
+      "link": "https://www.vogue.com/article/new-moon-in-sagittarius-december-2026-horoscope-astrology-every-star-sign",
+      "resumo": "The last New Moon of fall—a Sagittarius micromoon arriving on December 8—calls for bold vision and a fresh perspective. Read your horoscope here.",
+      "publicado_em": "2026-12-04T14:37:49+00:00"
     },
     {
       "fonte": "CNN Brasil",
@@ -9209,15 +9777,6 @@
       "fonte": "Polygon",
       "prioridade": 2,
       "secao": "games",
-      "titulo": "One of Gaming's Best Trilogies Officially Ends Next Year",
-      "link": "https://www.polygon.com/the-talos-principle-3-release-date/",
-      "resumo": "The Talos Principle 3 will launch next spring, bringing Croteam's acclaimed puzzle series to a close.",
-      "publicado_em": "2026-12-04T15:03:17+00:00"
-    },
-    {
-      "fonte": "Polygon",
-      "prioridade": 2,
-      "secao": "games",
       "titulo": "The 10 Greatest Marvel Video Games In History",
       "link": "https://www.polygon.com/best-marvel-games/",
       "resumo": "The best Marvel games of all time run the gamut across genres. Here are the best Marvel video games of all time.",
@@ -9431,6 +9990,15 @@
       "publicado_em": "2026-12-04T15:49:42+00:00"
     },
     {
+      "fonte": "Harper's Bazaar Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Vinícola Thera celebra o Ano-Novo em meio à Serra Catarinense",
+      "link": "https://harpersbazaar.uol.com.br/escape/vinicola-thera-celebra-o-ano-novo-em-meio-a-serra-catarinense/",
+      "resumo": "Para quem pretende fugir das praias e dos destinos mais movimentados neste fim de ano, a Serra Catarinense oferece uma boa alternativa. Em Bom Retiro, próximo a Urubici, a Vinícola Thera prepara uma programação especial para receber 2027 em meio a montanhas, araucárias centenárias e vinhedos. Instal",
+      "publicado_em": "2026-12-04T15:50:20+00:00"
+    },
+    {
       "fonte": "CNN Brasil",
       "prioridade": 2,
       "secao": "geral",
@@ -9456,6 +10024,15 @@
       "link": "https://olhardigital.com.br/2026/12/04/pro/trump-defende-ceo-da-nvidia-e-pede-fim-de-audiencias-no-congresso/",
       "resumo": "Donald Trump diz não ter visto nada criminoso no depoimento de Jensen Huang ao Senado e pede fim das audiências contra o CEO da Nvidia O post Trump defende CEO da Nvidia e pede fim de audiências no Congresso apareceu primeiro em Olhar Digital .",
       "publicado_em": "2026-12-04T15:56:15+00:00"
+    },
+    {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Cintia Dicker mostra penteado da filha para o dia do 'cabelo maluco' na escola",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/cintia-dicker-mostra-penteado-da-filha-para-o-dia-do-cabelo-maluco-na-escola.ghtml",
+      "resumo": "Cintia Dicker encantou os seguidores nesta sexta-feira (4) ao compartilhar o visual escolhido pela filha, Aurora, de 3 anos, para o tradicional \"Dia do Cabelo Maluco\" na escola. A atividade, que costuma mobilizar crianças e famílias, convida os alunos a criarem produções divertidas e inusitadas. Nos",
+      "publicado_em": "2026-12-04T15:57:42-03:00"
     },
     {
       "fonte": "BBC News Brasil",
@@ -9566,6 +10143,24 @@
       "publicado_em": "2026-12-04T16:00:46+00:00"
     },
     {
+      "fonte": "Elle Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Da máscara ao protetor térmico: 14 produtos de cabelo que não podem faltar no verão",
+      "link": "https://elle.com.br/beleza/produtos-de-cabelo-para-o-verao",
+      "resumo": "",
+      "publicado_em": "2026-12-04T16:02:28+00:00"
+    },
+    {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Glamour Entrevista: Ebony e Verena Figueiredo falam sobre moda, pertencimento e vulnerabilidade",
+      "link": "https://glamour.globo.com/lifestyle/noticia/2026/12/glamour-entrevista-ebony-e-verena-figueiredo-falam-sobre-moda-pertencimento-e-vulnerabilidade.ghtml",
+      "resumo": "Diretamente dos bastidores do Prêmio Geração Glamour 2026, Ebony e Verena Figueiredo são as convidadas de uma edição especial do Glamour Entrevista. Comandada por Valentina Bandeira, a conversa reúne duas mulheres que inspiram por suas trajetórias e perspectivas sobre o mundo, em um bate-papo que pa",
+      "publicado_em": "2026-12-04T16:05:28-03:00"
+    },
+    {
       "fonte": "Olhar Digital",
       "prioridade": 2,
       "secao": "tecnologia",
@@ -9647,13 +10242,13 @@
       "publicado_em": "2026-12-04T16:20:24+00:00"
     },
     {
-      "fonte": "InfoMoney",
+      "fonte": "Elle Brasil",
       "prioridade": 2,
-      "secao": "economia",
-      "titulo": "Moraes diz que eventuais decretos de anistia sobre 8 de Janeiro são inconstitucionais",
-      "link": "https://www.infomoney.com.br/politica/moraes-diz-que-eventuais-decretos-de-anistia-sobre-8-de-janeiro-sao-inconstitucionais/",
-      "resumo": "Ministro estabelece limites à atuação do Congresso e da Presidência da República e considera incompatível com a Constituição até mesmo a concessão de perdão parcial aos envolvidos na tentativa de golpe The post Moraes diz que eventuais decretos de anistia sobre 8 de Janeiro são inconstitucionais app",
-      "publicado_em": "2026-12-04T16:24:07+00:00"
+      "secao": "moda",
+      "titulo": "&#8220;Fernanda&#8221;, &#8220;Jão&#8221;, &#8220;Verity&#8221; e outras estreias do streaming em dezembro",
+      "link": "https://elle.com.br/cultura/streaming-em-dezembro-2026",
+      "resumo": "",
+      "publicado_em": "2026-12-04T16:24:09+00:00"
     },
     {
       "fonte": "Olhar Digital",
@@ -9710,19 +10305,19 @@
       "publicado_em": "2026-12-04T16:30:04+00:00"
     },
     {
-      "fonte": "InfoMoney",
+      "fonte": "Glamour Brasil",
       "prioridade": 2,
-      "secao": "economia",
-      "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe com dados de emprego dos EUA",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-04122026/",
-      "resumo": "Bolsas dos EUA operam de forma mista The post Ibovespa Hoje Ao Vivo: Bolsa sobe com dados de emprego dos EUA appeared first on InfoMoney .",
-      "publicado_em": "2026-12-04T16:36:34+00:00"
+      "secao": "moda",
+      "titulo": "Atriz 'sósia' de Margot Robbie é presa sob suspeita de dirigir embriagada em Los Angeles",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/sosia-de-margot-robie-jaime-pressly-e-presa-por-dirigir-embriagada-em-los-angeles.ghtml",
+      "resumo": "Jaime Pressly, de 49 anos, atriz conhecida por sua semelhança física com Margot Robbie, foi presa sob suspeita de dirigir sob influência de álcool em Los Angeles, nos Estados Unidos, nesta quinta-feira (3). A informação foi confirmada pelo Departamento de Polícia de Los Angeles à People. A artista f",
+      "publicado_em": "2026-12-04T16:36:34-03:00"
     },
     {
       "fonte": "IndieWire",
       "prioridade": 2,
       "secao": "cinema",
-      "titulo": "The GenAI Tool Used in ‘Everytime’ Doesn’t Impact the Film — but It’s Creating a Crisis for Composers",
+      "titulo": "A New Podcast Explores the Growing Crisis of AI Music in Movies",
       "link": "https://www.indiewire.com/features/craft/light-box-podcast-suno-ai-music-1235228494/",
       "resumo": "Mark Henry Phillips, creator of the \"Light Box\" podcast, tells IndieWire how AI is impacting composers now that services like Suno have struck studio deals.",
       "publicado_em": "2026-12-04T16:36:55+00:00"
@@ -9872,15 +10467,6 @@
       "publicado_em": "2026-12-04T16:50:59+00:00"
     },
     {
-      "fonte": "CNN Brasil",
-      "prioridade": 2,
-      "secao": "geral",
-      "titulo": "Segundo leilão de baterias contrata quase 3 GW e movimenta R$ 20,4 bi",
-      "link": "https://www.cnnbrasil.com.br/infra/segundo-leilao-de-baterias-contrata-quase-3-gw-e-movimenta-r-204-bi/",
-      "resumo": "Disputa não exigiu conteúdo nacional dos equipamentos; deságio médio chegou a 53,50%, e receita fixa anual contratada somou R$ 2,61 bilhões",
-      "publicado_em": "2026-12-04T16:51:36+00:00"
-    },
-    {
       "fonte": "Polygon",
       "prioridade": 2,
       "secao": "games",
@@ -9906,6 +10492,24 @@
       "link": "https://www.cnnbrasil.com.br/politica/com-kassab-ministro-psd-ampliara-atuacao-com-prefeituras-com-2028-no-radar/",
       "resumo": "Estratégia em São Paulo, com secretaria de Governo, trouxe recorde para o partido em 2024",
       "publicado_em": "2026-12-04T16:54:08+00:00"
+    },
+    {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Os lançamentos de beleza e bem-estar do mês novembro para você conhecer",
+      "link": "https://glamour.globo.com/beleza/noticia/2026/12/os-lancamentos-de-beleza-e-bem-estar-do-mes-novembro-para-voce-conhecer.ghtml",
+      "resumo": "Atualizações de fórmulas, devices tecnológicos, acessórios de luxo, novas marcas de wellness, famílias olfativas ganhando uma nova interpretação... Mensalmente, novidades de beleza invadem os sites e prateleiras. Diante de tantas inovações, às vezes fica difícil entender o que vale a pena investir e",
+      "publicado_em": "2026-12-04T16:54:58-03:00"
+    },
+    {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Ludmilla exibe coxas musculosas em foto pós-academia: 'Tá pago'",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/ludmilla-exibe-coxas-musculosas-em-foto-pos-academia-ta-pago.ghtml",
+      "resumo": "Ludmilla compartilhou nesta sexta-feira (4) uma selfie no espelho após finalizar sua rotina de treinos na academia. No registro publicado nos Stories do Instagram, a cantora aparece descalça e evidencia as coxas musculosas. Para a atividade física, ela apostou em um conjunto monocromático em tom de ",
+      "publicado_em": "2026-12-04T16:55:52-03:00"
     },
     {
       "fonte": "CNN Brasil",
@@ -9980,6 +10584,15 @@
       "publicado_em": "2026-12-04T17:00:00+00:00"
     },
     {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Viva La Lisa! Inside Lisa’s Custom Everything Styling for her 12 Day Vegas Residency",
+      "link": "https://www.vogue.com/article/styling-the-tour-lisa",
+      "resumo": "Lisa gives us an inside look at her styling for her Las Vegas residency.",
+      "publicado_em": "2026-12-04T17:00:00+00:00"
+    },
+    {
       "fonte": "Kotaku",
       "prioridade": 2,
       "secao": "games",
@@ -9996,6 +10609,15 @@
       "link": "https://www.polygon.com/yellowjackets-season-4-episode-3-ending-explained/",
       "resumo": "Yellowjackets season 4 episode 3 ends with a deadly attack in the wilderness. Here’s what happened and how the cliffhanger echoes Lost’s pilot.",
       "publicado_em": "2026-12-04T17:01:19+00:00"
+    },
+    {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Critics Choice Awards 2026: confira a lista de indicados ao prêmio",
+      "link": "https://glamour.globo.com/entretenimento/filmes-e-series/noticia/2026/12/critics-choice-awards-2026-confira-a-lista-de-indicados-ao-premio.ghtml",
+      "resumo": "Nesta sexta-feira (4), foram revelados os indicados à 32ª edição do Critics Choice Awards, premiação anual do mundo do entretenimento organizada pela associação de críticos, para homenagear as realizações no cinema e na televisão. No total, são 43 categorias divididas entre filmes, séries e programa",
+      "publicado_em": "2026-12-04T17:01:50-03:00"
     },
     {
       "fonte": "CNN Brasil",
@@ -10068,6 +10690,186 @@
       "link": "https://www.polygon.com/gta-6-new-album-vice-city-dreaming/",
       "resumo": "Grand Theft Auto 6 is getting a new album based on tracks from CircoLoco Records.",
       "publicado_em": "2026-12-04T17:13:24+00:00"
+    },
+    {
+      "fonte": "CNN Brasil",
+      "prioridade": 2,
+      "secao": "geral",
+      "titulo": "Dosimetria: Especialista explica impactos a Bolsonaro e outros condenados",
+      "link": "https://www.cnnbrasil.com.br/politica/dosimetria-especialista-explica-impactos-a-bolsonaro-e-outros-condenados/",
+      "resumo": "Em entrevista ao Live CNN, Ilana Martins Luz detalha as três regras da lei que podem reduzir penas dos condenados pelos atos de 8 de janeiro",
+      "publicado_em": "2026-12-04T17:14:16+00:00"
+    },
+    {
+      "fonte": "Tecmundo",
+      "prioridade": 2,
+      "secao": "games e tecnologia",
+      "titulo": "Resident Evil Requiem ganha prêmio e Capcom confirma que DLC do jogo segue ‘sem problemas’",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/resident-evil-requiem-ganha-premio-e-capcom-confirma-que-dlc-do-jogo-segue-sem-problemas/",
+      "resumo": "",
+      "publicado_em": "2026-12-04T17:15:00+00:00"
+    },
+    {
+      "fonte": "CNN Brasil",
+      "prioridade": 2,
+      "secao": "geral",
+      "titulo": "Entenda como operações na Suíça podem levar à cobrança de R$ 18 bi da Vale",
+      "link": "https://www.cnnbrasil.com.br/infra/entenda-como-operacoes-na-suica-podem-levar-a-cobranca-de-r-18-bi-da-vale/",
+      "resumo": "Auditoria da ANM identificou recolhimentos a menor de royalties sobre exportações de minério de ferro intermediadas por uma empresa do grupo na Suíça; mineradora ainda pode recorrer",
+      "publicado_em": "2026-12-04T17:15:12+00:00"
+    },
+    {
+      "fonte": "Glamour Brasil",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Sabrina Carpenter, Cailee Spaeny, Greta Lee e mais famosos compõem a Fila A de desfile da Dior",
+      "link": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/sabrina-carpenter-cailee-spaeny-greta-lee-e-mais-famosos-compoem-a-fila-a-de-desfile-da-dior.ghtml",
+      "resumo": "Sabrina Carpenter, Drew Starkey, Greta Lee, Cailee Spaeny e Josh O'Connor se reuniram na primeira fila do desfile da Dior nesta sexta-feira (4), em Dublin, na Irlanda. Os artistas acompanharam a apresentação sentados lado a lado nos bancos de madeira da histórica biblioteca do Trinity College. Na im",
+      "publicado_em": "2026-12-04T17:16:01-03:00"
+    },
+    {
+      "fonte": "BBC News Brasil",
+      "prioridade": 2,
+      "secao": "mundo",
+      "titulo": "Como desenvolvimento da IA ameaça segurança da internet — e até que ponto devemos realmente nos preocupar?",
+      "link": "https://www.bbc.com/portuguese/articles/cm7021n84pyko?at_medium=RSS&at_campaign=rss",
+      "resumo": "O governo dos Estados Unidos publicou um alerta para que as empresas atualizem suas medidas de cibersegurança, em resposta aos avanços cada vez mais rápidos da tecnologia.",
+      "publicado_em": "2026-12-04T17:16:33+00:00"
+    },
+    {
+      "fonte": "CNN Brasil",
+      "prioridade": 2,
+      "secao": "geral",
+      "titulo": "Fórum Econômico Mundial: IA deve criar mais empregos do que substituir",
+      "link": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/forum-economico-mundial-ia-deve-criar-mais-empregos-do-que-substituir/",
+      "resumo": "Estudo aponta a eliminação de 18 milhões de funções, enquanto outras 19 milhões serão criadas",
+      "publicado_em": "2026-12-04T17:17:12+00:00"
+    },
+    {
+      "fonte": "PC Gamer",
+      "prioridade": 2,
+      "secao": "games",
+      "titulo": "This game about terraforming Mars in Windows 98 pleases my lizard brain like nothing else",
+      "link": "https://www.pcgamer.com/games/sim/this-game-about-terraforming-mars-in-windows-98-pleases-my-lizard-brain-like-nothing-else/",
+      "resumo": "Earth's done. We need a new planet to click.",
+      "publicado_em": "2026-12-04T17:22:08+00:00"
+    },
+    {
+      "fonte": "InfoMoney",
+      "prioridade": 2,
+      "secao": "economia",
+      "titulo": "Desafio para a Previdência: pirâmide etária do Brasil assume forma de barril",
+      "link": "https://www.infomoney.com.br/economia/desafio-para-a-previdencia-piramide-etaria-do-brasil-assume-forma-de-barril/",
+      "resumo": "Segundo o levantamento, pessoas de 60+ anos passaram de 12,3% para 16,6% entre 2015 e 2025, uma alta de 35,0%; o índice de envelhecimento atingiu 85,0% The post Desafio para a Previdência: pirâmide etária do Brasil assume forma de barril appeared first on InfoMoney .",
+      "publicado_em": "2026-12-04T17:22:24+00:00"
+    },
+    {
+      "fonte": "CNN Brasil",
+      "prioridade": 2,
+      "secao": "geral",
+      "titulo": "Vale pode parcelar em cinco anos cobrança bilionária de royalties",
+      "link": "https://www.cnnbrasil.com.br/infra/vale-pode-parcelar-em-cinco-anos-cobranca-bilionaria-de-royalties/",
+      "resumo": "À CNN, ANM confirmou que mineradora já pode solicitar o parcelamento dos R$ 18 bilhões cobrados; adesão exige reconhecimento da dívida e desistência da contestação administrativa",
+      "publicado_em": "2026-12-04T17:22:25+00:00"
+    },
+    {
+      "fonte": "IGN Brasil",
+      "prioridade": 2,
+      "secao": "games",
+      "titulo": "Robert Downey Jr. detalha sua experiência e preparação para viver Doutor Destino em Vingadores",
+      "link": "https://br.ign.com/avengers-doomsday/158234/robert-downey-jr-detalha-sua-experiencia-e-preparacao-para-viver-doutor-destino-em-vingadores",
+      "resumo": "O ator contou também sobre Doomstadt e os sets do filme Durante a coletiva de imprensa de Vingadores: Doutor Destino , nesta sexta-feira (4), Robert Downey Jr falou mais sobre sua experiência com o Victor Von Doom e como foi sua preparação para interpretar um dos maiores vilões da Marvel. <img alt=\"",
+      "publicado_em": "2026-12-04T17:24:44+00:00"
+    },
+    {
+      "fonte": "Polygon",
+      "prioridade": 2,
+      "secao": "games",
+      "titulo": "The Batman Part 2 Star All but Confirms His Mystery Role",
+      "link": "https://www.polygon.com/batman-part-2-sebastian-stan-victor-zsasz/",
+      "resumo": "Batman Part 2 actor Sebastian Stan continues to tease his role as Victor Zsasz without actually admitting it",
+      "publicado_em": "2026-12-04T17:28:28+00:00"
+    },
+    {
+      "fonte": "PC Gamer",
+      "prioridade": 2,
+      "secao": "games",
+      "titulo": "TriggerKey is an odd yet original way to make your mechanical keyboard faster",
+      "link": "https://www.pcgamer.com/hardware/gaming-keyboards/triggerkey-is-an-odd-yet-original-way-to-make-your-mechanical-keyboard-faster/",
+      "resumo": "Adjustable actuation on a mechanical keyboard...",
+      "publicado_em": "2026-12-04T17:29:48+00:00"
+    },
+    {
+      "fonte": "InfoMoney",
+      "prioridade": 2,
+      "secao": "economia",
+      "titulo": "Analistas elegem 10 fundos imobiliários para investir até o fim do ano; veja lista",
+      "link": "https://www.infomoney.com.br/onde-investir/analistas-elegem-10-fundos-imobiliarios-para-investir-ate-o-fim-do-ano-veja-lista/",
+      "resumo": "Volatilidade das carteiras disparou em novembro, mas especialistas veem oportunidades em fundos de papel e em lajes corporativas e galpões logísticos The post Analistas elegem 10 fundos imobiliários para investir até o fim do ano; veja lista appeared first on InfoMoney .",
+      "publicado_em": "2026-12-04T17:30:30+00:00"
+    },
+    {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Christian Dior Pre-Fall 2027",
+      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/christian-dior",
+      "resumo": "",
+      "publicado_em": "2026-12-04T17:37:23+00:00"
+    },
+    {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Ulla Johnson Pre-Fall 2027",
+      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/ulla-johnson",
+      "resumo": "",
+      "publicado_em": "2026-12-04T17:37:23+00:00"
+    },
+    {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Partow Pre-Fall 2027",
+      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/nellie-partow",
+      "resumo": "",
+      "publicado_em": "2026-12-04T17:37:23+00:00"
+    },
+    {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "A.L.C. Pre-Fall 2027",
+      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/a-l-c",
+      "resumo": "",
+      "publicado_em": "2026-12-04T17:37:23+00:00"
+    },
+    {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Roberto Cavalli Pre-Fall 2027",
+      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/roberto-cavalli",
+      "resumo": "",
+      "publicado_em": "2026-12-04T17:37:23+00:00"
+    },
+    {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "Dolce & Gabbana Pre-Fall 2027",
+      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/dolce-gabbana",
+      "resumo": "",
+      "publicado_em": "2026-12-04T17:37:23+00:00"
+    },
+    {
+      "fonte": "Vogue (internacional)",
+      "prioridade": 2,
+      "secao": "moda",
+      "titulo": "LaPointe Pre-Fall 2027",
+      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/sally-lapointe",
+      "resumo": "",
+      "publicado_em": "2026-12-04T17:37:23+00:00"
     },
     {
       "fonte": "Marketing Dive",
@@ -10160,6 +10962,33 @@
       "publicado_em": "2026-12-03T12:55:20+00:00"
     },
     {
+      "fonte": "Fashionista",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "L.A. Hot Spot Two of a Kind Is Taking a More Natural Approach to Brow Services",
+      "link": "https://fashionista.com/2026/12/jordan-feise-two-of-a-kind-brows-interview",
+      "resumo": "Founder Jordan Feise shares the philosophy behind the popular brow studio, from its approach to shaping and styling to the treatments and products her team swears by.",
+      "publicado_em": "2026-12-03T13:00:00+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "The Side-Part Bob Is the Youthful Way to Change Up Your Hair This Winter: 5 Looks to Bookmark",
+      "link": "https://www.elle.com/beauty/hair/a74518807/side-part-bob-hairstyles/",
+      "resumo": "From razor-cut styles to nostalgic side-swept fringes.",
+      "publicado_em": "2026-12-03T13:00:00+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "Princess Diana’s Revenge Dress Is Headed to Auction",
+      "link": "https://www.elle.com/fashion/a74492880/princess-diana-revenge-dress-auction-2026/",
+      "resumo": "Would you bid on one of the most iconic dresses of all time?",
+      "publicado_em": "2026-12-03T13:21:10+00:00"
+    },
+    {
       "fonte": "Eurogamer Brasil",
       "prioridade": 3,
       "secao": "games",
@@ -10178,6 +11007,33 @@
       "publicado_em": "2026-12-03T13:30:00+00:00"
     },
     {
+      "fonte": "Fashionista",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "What Fashion People Are Gifting This Year",
+      "link": "https://fashionista.com/2026/12/shop-fashion-expers-gift-guide-2026",
+      "resumo": "Tanya Taylor, Julia Berolzheimer, Caroline Maguire and more share their holiday picks.",
+      "publicado_em": "2026-12-03T13:30:00+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "‘I Was Really Scared of the Janeites’: Dolly Alderton Talks About Adapting <i><em>Pride and Prejudice for Netflix</em></i>",
+      "link": "https://www.elle.com/culture/movies-tv/a74593673/dolly-alderton-adapting-pride-and-prejudice-netflix/",
+      "resumo": "Alderton and Curtis Sittenfeld compare notes on reimagining the Jane Austen classic.",
+      "publicado_em": "2026-12-03T14:00:00+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "Office Holiday Party Outfits That Strike the Perfect Festive-Professional Balance",
+      "link": "https://www.elle.com/fashion/shopping/a74589239/office-holiday-party-outfit-ideas/",
+      "resumo": "No last-minute wardrobe stress—just chic, work-appropriate holiday dressing.",
+      "publicado_em": "2026-12-03T15:00:00+00:00"
+    },
+    {
       "fonte": "Eurogamer Brasil",
       "prioridade": 3,
       "secao": "games",
@@ -10187,6 +11043,15 @@
       "publicado_em": "2026-12-03T15:02:10+00:00"
     },
     {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "<em>The Morning Show</em> Season 5: Everything We Know So Far",
+      "link": "https://www.elle.com/culture/movies-tv/a66138821/the-morning-show-season-5-news-cast-release-date-spoilers/",
+      "resumo": "",
+      "publicado_em": "2026-12-03T15:14:14+00:00"
+    },
+    {
       "fonte": "Eurogamer Brasil",
       "prioridade": 3,
       "secao": "games",
@@ -10194,6 +11059,15 @@
       "link": "https://www.eurogamer.pt/microsoft-reduz-carregamento-e-stutter-em-74-jogos",
       "resumo": "A aplica&ccedil;&atilde;o Xbox no PC j&aacute; faz 74 jogos carregarem mais depressa gra&ccedil;as &agrave; tecnologia Advanced Shader Delivery (ASD). A lista foi partilhada pela Microsoft no blogue oficial para programadores . Ler mais",
       "publicado_em": "2026-12-03T15:31:50+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "Zendaya Reveals When She Fell for Tom Holland—and It Wasn’t During His ‘Umbrella’ Performance",
+      "link": "https://www.elle.com/culture/celebrities/a74600737/zendaya-tom-holland-falling-in-love-story-relationship-quotes/",
+      "resumo": "",
+      "publicado_em": "2026-12-03T15:43:44+00:00"
     },
     {
       "fonte": "Eurogamer Brasil",
@@ -10230,6 +11104,33 @@
       "link": "https://www.showmetech.com.br/chat-ia-em-portugues/",
       "resumo": "Veja como usar um chat de IA gratuito em português para escrever mensagens, resumir textos, estudar para o Enem e organizar o dia a dia. O post Chat IA: o que dá para fazer no dia a dia sem pagar nada apareceu primeiro em Showmetech .",
       "publicado_em": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "fonte": "Fashionista",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "Must Read: Zendaya Covers Vogue, How Fashion Is Tapping Into Doomsday Prep",
+      "link": "https://fashionista.com/2026/12/zendaya-vogue-winter-2027-cover",
+      "resumo": "Plus, swimwear brand Summersalt closes.",
+      "publicado_em": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "The $46 Zara Perfume That’s Replacing My Signature Santal Perfume",
+      "link": "https://www.elle.com/beauty/makeup-skin-care/a74523013/zara-santal-halo-perfume-review/",
+      "resumo": "I’ve worn woody santal perfumes for years, but this affordable Zara find has completely won me over.",
+      "publicado_em": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "Tilda Swinton on Italian Cinema, Fashion, and Her Warsaw Exhibition",
+      "link": "https://www.elle.com/culture/celebrities/a74601468/tilda-swinton-chanel-interview-rome-2026/",
+      "resumo": "We caught up with the actress at Chanel’s 2027 Métiers d'Art show in Rome.",
+      "publicado_em": "2026-12-03T17:30:38+00:00"
     },
     {
       "fonte": "Adrenaline",
@@ -10295,6 +11196,15 @@
       "publicado_em": "2026-12-03T18:00:00+00:00"
     },
     {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "The Best Celebrity Style Moments of the Week—and How to Re-Create Them",
+      "link": "https://www.elle.com/fashion/shopping/a74602420/best-celebrity-outfits-december-2026/",
+      "resumo": "Your one-stop shop for style inspiration.",
+      "publicado_em": "2026-12-03T18:03:48+00:00"
+    },
+    {
       "fonte": "Adrenaline",
       "prioridade": 3,
       "secao": "games",
@@ -10313,6 +11223,15 @@
       "publicado_em": "2026-12-03T18:28:20+00:00"
     },
     {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "The Launch: December’s Must-Know Fashion News",
+      "link": "https://www.elle.com/fashion/a74578401/best-fashion-launches-december-2026/",
+      "resumo": "",
+      "publicado_em": "2026-12-03T18:42:00+00:00"
+    },
+    {
       "fonte": "Adrenaline",
       "prioridade": 3,
       "secao": "games",
@@ -10320,6 +11239,24 @@
       "link": "https://www.adrenaline.com.br/games/methodical-games-e-o-novo-estudio-da-activision-responsavel-por-halo/",
       "resumo": "O futuro de Halo vai ser comandado por veteranos que trabalharam em Call of Duty, Apex Legends e Fortnite",
       "publicado_em": "2026-12-03T18:44:33+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "From Milky Shimmer to Frosty French, These White Nail Designs Are Perfect for Your Next Mani",
+      "link": "https://www.elle.com/beauty/makeup-skin-care/a74577879/white-nail-designs-ideas/",
+      "resumo": "A fresh batch of pearly, frosty, and artful designs for your next salon visit.",
+      "publicado_em": "2026-12-03T19:00:00+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "The Dune: Part Three Premiere Was a Master Class in Otherworldly Beauty",
+      "link": "https://www.elle.com/beauty/a74589322/dune-part-3-premiere-looks-photos-2026/",
+      "resumo": "The cast brought futuristic glam, sculptural hair, and ethereal skin to Arrakis.",
+      "publicado_em": "2026-12-03T19:17:23+00:00"
     },
     {
       "fonte": "Adrenaline",
@@ -10340,6 +11277,15 @@
       "publicado_em": "2026-12-03T19:29:02+00:00"
     },
     {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "The Biggest Celebrity Sightings at Art Basel Miami Beach 2026",
+      "link": "https://www.elle.com/elleextra/events/a74603167/art-basel-miami-beach-2026-celebrity-photos/",
+      "resumo": "See who’s stepping out for this year’s parties.",
+      "publicado_em": "2026-12-03T19:43:31+00:00"
+    },
+    {
       "fonte": "Adrenaline",
       "prioridade": 3,
       "secao": "games",
@@ -10356,6 +11302,24 @@
       "link": "https://www.adrenaline.com.br/games/the-witcher-4-vai-ganhar-novidades-no-the-game-awards-2026/",
       "resumo": "A presença de The Witcher 4 no evento foi confirmada pelo anfitrião Geoff Keighley",
       "publicado_em": "2026-12-03T20:06:37+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "The Best Fashion and Design Moments at Art Basel Miami Beach",
+      "link": "https://www.elle.com/culture/art-design/a74601064/art-basel-miami-beach-best-moments-2026/",
+      "resumo": "From artists like Alex Katz and Marcel Dzama and designers including Fendi, Omega, and Armani.",
+      "publicado_em": "2026-12-03T20:10:59+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "<i><em>The Hunting Wives</em></i> Season 3: What We Know So Far",
+      "link": "https://www.elle.com/culture/movies-tv/a74148593/the-hunting-wives-season-3-news-cast-plot/",
+      "resumo": "",
+      "publicado_em": "2026-12-03T20:26:21+00:00"
     },
     {
       "fonte": "Adrenaline",
@@ -10376,6 +11340,15 @@
       "publicado_em": "2026-12-03T20:38:58+00:00"
     },
     {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "The Best Claw Clips That Make Lazy Updos Look Runway-Ready",
+      "link": "https://www.elle.com/beauty/hair/g65831725/best-claw-clips-for-hair/",
+      "resumo": "A quick styling hack for all hair types.",
+      "publicado_em": "2026-12-03T20:39:00+00:00"
+    },
+    {
       "fonte": "Adrenaline",
       "prioridade": 3,
       "secao": "games",
@@ -10383,6 +11356,24 @@
       "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-15-neste-fim-de-ano/",
       "resumo": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Fim de Ano na PS Store, válida até 22 de dezembro",
       "publicado_em": "2026-12-03T21:18:03+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "Why Elle Fanning’s Asscher-Cut Diamond Engagement Ring Is So Unique, According to Jewelers",
+      "link": "https://www.elle.com/culture/celebrities/a74603557/elle-fanning-asscher-cut-diamond-engagement-ring-details-explained/",
+      "resumo": "",
+      "publicado_em": "2026-12-03T21:28:07+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "Selena Gomez’s ‘Smoky Lavender Chrome’ Nails Are the Holiday Manicure Inspiration of Our Dreams",
+      "link": "https://www.elle.com/beauty/makeup-skin-care/a74604092/selena-gomez-smoky-lavender-chrome-nails/",
+      "resumo": "Your next party look just got an upgrade.",
+      "publicado_em": "2026-12-03T21:32:07+00:00"
     },
     {
       "fonte": "Adrenaline",
@@ -10394,6 +11385,15 @@
       "publicado_em": "2026-12-03T21:40:44+00:00"
     },
     {
+      "fonte": "Fashionista",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "Alta Moda Is Hiring An Executive Assistant In Beverly Hills, CA",
+      "link": "https://fashionista.com/2026/12/alta-moda-is-hiring-an-executive-assistant-in-beverly-hills-ca",
+      "resumo": "This is an exciting opportunity for someone looking to gain exposure to the world of fashion, luxury, entertainment and communications in a fun, creative, dynamic and fast-paced environment.",
+      "publicado_em": "2026-12-03T23:03:09+00:00"
+    },
+    {
       "fonte": "Adrenaline",
       "prioridade": 3,
       "secao": "games",
@@ -10401,6 +11401,15 @@
       "link": "https://www.adrenaline.com.br/games/pc-games/nvidia-geforce-now-recebe-29-jogos-em-dezembro-veja-lista/",
       "resumo": "Confira a lista completa de jogos chegando ao catálogo do serviço na nuvem GeForce Now da NVIDIA em setembro",
       "publicado_em": "2026-12-03T23:11:10+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "How EJAE Got Ready to Perform Her ‘Love Letter to New York’ at <i><em>Christmas in Rockefeller Center</em></i>",
+      "link": "https://www.elle.com/fashion/celebrity-style/a74604560/ejae-getting-ready-diary-christmas-in-rockefeller-center/",
+      "resumo": "",
+      "publicado_em": "2026-12-03T23:26:37+00:00"
     },
     {
       "fonte": "Eurogamer Brasil",
@@ -10428,6 +11437,15 @@
       "link": "https://www.adrenaline.com.br/games/xbox/xbox-libera-8-jogos-para-jogar-de-graca-neste-fim-de-semana-veja-lista-2/",
       "resumo": "Assinantes XBOX Game Pass Essential, Premium e Ultimate podem aproveitar esses jogos grátis para jogar durante os próximos dias",
       "publicado_em": "2026-12-03T23:54:10+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "Taylor Swift Just Debuted the ‘Daisy Bloom’ Manicure",
+      "link": "https://www.elle.com/beauty/makeup-skin-care/a74603005/taylor-swift-daisy-bloom-manicure/",
+      "resumo": "Florals? For winter? Groundbreaking.",
+      "publicado_em": "2026-12-03T23:56:46+00:00"
     },
     {
       "fonte": "Adrenaline",
@@ -10466,6 +11484,15 @@
       "publicado_em": "2026-12-04T02:14:10+00:00"
     },
     {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "Taylor Swift Was Spotted With Dakota Johnson and Alana Haim at Travis Kelce’s Chiefs-Rams Game",
+      "link": "https://www.elle.com/culture/celebrities/a74594375/taylor-swift-travis-kelce-dakota-johnson-chiefs-rams-game-video/",
+      "resumo": "",
+      "publicado_em": "2026-12-04T02:36:30+00:00"
+    },
+    {
       "fonte": "Adrenaline",
       "prioridade": 3,
       "secao": "games",
@@ -10473,6 +11500,15 @@
       "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-ubisoft-em-oferta-na-nuuvem-ate-90-de-desconto-cupom/",
       "resumo": "Os interessados podem aproveitar as ofertas da Nuuvem e adquirir seus jogos preferidos da lista por tempo limitado",
       "publicado_em": "2026-12-04T03:07:08+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "Pisces Daily Horoscope",
+      "link": "https://www.elle.com/horoscopes/daily/a108/pisces-daily-horoscope/",
+      "resumo": "(February 19 - March 20)",
+      "publicado_em": "2026-12-04T07:00:10+00:00"
     },
     {
       "fonte": "Marketing Dive",
@@ -10601,6 +11637,42 @@
       "publicado_em": "2026-12-04T12:56:10+00:00"
     },
     {
+      "fonte": "Fashionista",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "An Amazon Shopping Exec on This Year's Biggest Holiday Buying Trends",
+      "link": "https://fashionista.com/2026/12/amanda-doerr-amazon-interview",
+      "resumo": "VP of Core Shopping Amanda Doerr also shared wisdom from her e-commerce career and insights about how small brands can position themselves for success on The Fashionista Network.",
+      "publicado_em": "2026-12-04T13:00:00+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "The Soft Winter Hair Trends Experts Say Will Dominate the Season",
+      "link": "https://www.elle.com/beauty/hair/a74523123/soft-hairstyle-trends-winter/",
+      "resumo": "From the midi fringe to the nostalgic bob.",
+      "publicado_em": "2026-12-04T13:00:00+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "Why Y2K Glam Fashion Will Never Die",
+      "link": "https://www.elle.com/fashion/trend-reports/a74587766/y2k-glam-fashion-trend-2027/",
+      "resumo": "2004 has never looked as good as it does now.",
+      "publicado_em": "2026-12-04T13:13:11+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "These Aqua Splash Finds Bring Pantone’s 2027 Color of the Year Into Your Closet, Vanity, and Home",
+      "link": "https://www.elle.com/fashion/a74601924/aqua-splash-pantone-color-2027-fashion-beauty/",
+      "resumo": "The nostalgic blue-green works beautifully everywhere.",
+      "publicado_em": "2026-12-04T13:17:13+00:00"
+    },
+    {
       "fonte": "Adrenaline",
       "prioridade": 3,
       "secao": "games",
@@ -10608,6 +11680,15 @@
       "link": "https://www.adrenaline.com.br/games/alien-trilogy-vai-ser-revivido-em-sistemas-modernos-pela-nightdive/",
       "resumo": "Alien Trilogy Definitive Edition promete manter o gameplay da versão original e diversas melhorias visuais",
       "publicado_em": "2026-12-04T13:22:58+00:00"
+    },
+    {
+      "fonte": "Fashionista",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "Weekly Drop Watch: Rixo x Monos, Staud x Eddie Eddie, Augustinus Bader x Moncler Grenoble and More",
+      "link": "https://fashionista.com/2026/12/best-fashion-beauty-launches-collaborations-december-4",
+      "resumo": "Shop the best of this week’s fashion and beauty launches.",
+      "publicado_em": "2026-12-04T13:30:00+00:00"
     },
     {
       "fonte": "Adrenaline",
@@ -10700,6 +11781,15 @@
       "publicado_em": "2026-12-04T15:45:50+00:00"
     },
     {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "Kylie Jenner Kept a Low Profile at Timothée Chalamet’s <i><em>Dune: Part Three</em></i> Premiere—Then They Kissed at the After-Party",
+      "link": "https://www.elle.com/culture/celebrities/a74579922/kylie-jenner-timothee-chalamet-photos-dune-part-three-la-premiere-party/",
+      "resumo": "",
+      "publicado_em": "2026-12-04T15:58:11+00:00"
+    },
+    {
       "fonte": "Adrenaline",
       "prioridade": 3,
       "secao": "games",
@@ -10707,6 +11797,24 @@
       "link": "https://www.adrenaline.com.br/games/estudio-independente-do-criador-de-pubg-entra-com-pedido-de-falencia/",
       "resumo": "Segundo registros oficiais, o estúdio fundado pelo criador de PUBG em 2019 não existe mais",
       "publicado_em": "2026-12-04T15:58:47+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "6 Fragrances Built for Sharing",
+      "link": "https://www.elle.com/beauty/a74456097/gender-neutral-fragrances-ulta/",
+      "resumo": "These Ulta Beauty picks are scents anyone can wear.",
+      "publicado_em": "2026-12-04T16:00:00+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "The Best Beauty Gifts to Shop During Sephora’s December Sales",
+      "link": "https://www.elle.com/beauty/a74478786/the-best-beauty-gifts-to-shop-during-sephoras-december-sales/",
+      "resumo": "Fill your cart with fragrance samplers, viral hair treatments, and more present-worthy picks.",
+      "publicado_em": "2026-12-04T16:00:00+00:00"
     },
     {
       "fonte": "Adrenaline",
@@ -10745,6 +11853,24 @@
       "publicado_em": "2026-12-04T16:22:00+00:00"
     },
     {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "<i><em>Glee</em></i> Is Getting a Reboot Series 11 Years Later: Everything We Know So Far",
+      "link": "https://www.elle.com/culture/movies-tv/a74205079/glee-reboot-news-date-cast/",
+      "resumo": "",
+      "publicado_em": "2026-12-04T16:26:45+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "<em>Off Campus</em> Season 2: What We Know",
+      "link": "https://www.elle.com/culture/movies-tv/a71283454/off-campus-season-2-news-cast-date/",
+      "resumo": "",
+      "publicado_em": "2026-12-04T16:29:27+00:00"
+    },
+    {
       "fonte": "Adrenaline",
       "prioridade": 3,
       "secao": "games",
@@ -10770,6 +11896,51 @@
       "link": "https://www.showmetech.com.br/vantagens-do-monitor-gamer-tcl-27p1ad/",
       "resumo": "O monitor de 27 polegadas combina painel Fast IPS Full HD, opção de 300 Hz com overclock e recursos para jogos competitivos. Veja o preço no Brasil. O post TCL 27P1AD: veja as vantagens do monitor gamer de 280 Hz apareceu primeiro em Showmetech .",
       "publicado_em": "2026-12-04T16:47:56+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "Lily Collins Will Play Audrey Hepburn in <i><em>Golightly</em></i>, a Movie About <i><em>Breakfast at Tiffany’s</em></i>: Here’s What We Know",
+      "link": "https://www.elle.com/culture/movies-tv/a70465899/lily-collins-breakfast-at-tiffanys-movie-news-cast-details/",
+      "resumo": "",
+      "publicado_em": "2026-12-04T16:49:42+00:00"
+    },
+    {
+      "fonte": "Fashionista",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "Must Read: Luxury Brands Turn To Film To Win Over Gen Z, Diffusion Lines Stage a Comeback",
+      "link": "https://fashionista.com/2026/12/luxury-brands-turn-to-film-to-win-gen-z",
+      "resumo": "Plus, Vinted eyes €16 billion valuation.",
+      "publicado_em": "2026-12-04T17:00:00+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "‘Ferritin Face’ Is Trending, But This Is How Iron Deficiency Is Affecting Hair Loss",
+      "link": "https://www.elle.com/beauty/makeup-skin-care/a74523292/iron-ferritin-deficiency-hair-loss-explained/",
+      "resumo": "Experts separate the fact from fiction.",
+      "publicado_em": "2026-12-04T17:00:00+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "What Meghan Markle and Prince Harry’s U.K. Police Protection Denial Means for Their Plans",
+      "link": "https://www.elle.com/culture/celebrities/a74613724/meghan-markle-prince-harry-uk-police-protection/",
+      "resumo": "",
+      "publicado_em": "2026-12-04T17:22:53+00:00"
+    },
+    {
+      "fonte": "Elle (internacional)",
+      "prioridade": 3,
+      "secao": "moda",
+      "titulo": "Meet the Cast and Characters of <i><em>La Bola Negra</em></i>",
+      "link": "https://www.elle.com/culture/movies-tv/a74606368/la-bola-negra-cast-characters-explained/",
+      "resumo": "",
+      "publicado_em": "2026-12-04T17:30:31+00:00"
     }
   ]
 }
