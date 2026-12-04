@@ -71,7 +71,7 @@ jobs:
             echo "Nada novo do build.py para commitar."
           else
             git commit -m "Gera páginas, sitemap e capa estática (build.py) [skip ci]"
-            git push
+            git pull --rebase && git push
           fi
       - run: pip install edge-tts
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
