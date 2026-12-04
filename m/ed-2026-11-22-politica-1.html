@@ -50,6 +50,11 @@
   nav.secoes a{padding:2px 0}
   nav.secoes a.opiniao{color:var(--acento)}
 
+  /* anúncios */
+  .anuncio{text-align:center;padding:14px 0 10px;border-bottom:1px solid var(--linha)}
+  .anuncio::before{content:"Publicidade";display:block;font-family:var(--sans);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--cinza);margin-bottom:6px}
+  .anuncio ins{display:block;margin:0 auto}
+
   /* indicadores */
   .indicadores{display:grid;grid-template-columns:repeat(var(--n,4),1fr);border-bottom:1px solid var(--linha)}
   .ind{padding:12px 16px;border-right:1px solid var(--linha);font-family:var(--sans)}
@@ -626,12 +631,14 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
         return '<article>'+chamadaFoto(a.imagem,id)+'<p class="kicker">'+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
       }).join("") + '</div></section>';
     }
+    h += '<div class="wrap"><div class="anuncio" id="anuncio-1"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2999691612248366" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true"></ins></div></div>';
     var mundoOff = novo ? 1 : 0, mundoRest = (ed.mundo || []).slice(mundoOff);
     if(mundoRest.length){
       h += '<section class="secao"><h3><a href="'+linkSecao(ed,"mundo")+'">Mundo →</a> <small>O que mexe com o Ocidente</small></h3><div class="grade4 n'+Math.min(mundoRest.length,4)+'">' + mundoRest.map(function(a, i){
         var id = pre + "mundo-" + (i+1+mundoOff);
         return '<article>'+chamadaFoto(a.imagem,id)+'<p class="kicker azul">'+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
       }).join("") + '</div></section>';
+      h += '<div class="wrap"><div class="anuncio" id="anuncio-2"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2999691612248366" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true"></ins></div></div>';
     }
     if(ed.cultura && ed.cultura.length){
       h += '<section class="secao"><h3><a href="'+linkSecao(ed,"cultura")+'">Cultura &amp; Games →</a> <small>Games, filmes, séries, música e livros</small></h3><div class="grade4 n'+Math.min(ed.cultura.length,4)+'">' + ed.cultura.map(function(a, i){
@@ -648,8 +655,12 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     });
     h += contextoHTML(ed);
     if(ed.data !== "2026-11-26" && ed.data <= "2026-11-28" && ed.pdf !== false) h += '<div class="baixar-pdf"><a href="pdf/'+ed.data+'.pdf" download>⬇ Baixar a edição impressa (PDF com 8 páginas para imprimir, dobrar e grampear)</a></div>';
+    h += '<div class="wrap"><div class="anuncio" id="anuncio-3"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2999691612248366" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true"></ins></div></div>';
     h += '<div class="ver-arquivo"><a href="#arquivo">Ver todas as edições anteriores →</a></div>';
     document.getElementById("conteudo").innerHTML = h;
+    // inicializa os spots manuais do AdSense após inserção no DOM
+    (window.adsbygoogle = window.adsbygoogle || []);
+    document.querySelectorAll("#anuncio-1 ins, #anuncio-2 ins, #anuncio-3 ins").forEach(function(){ adsbygoogle.push({}); });
     podcastCapa(ed);
     getUltimas(ed.data).then(function(lista){
       if(!lista.length) return;
