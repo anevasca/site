@@ -306,12 +306,22 @@ def capa_estatica(ed):
                 "Política" if "-politica-" in pid else "Mundo" if "-mundo-" in pid else "Cultura & Games")
             grupos[grupo].append(f'<article><p class="kicker azul">{e(artigo.get("secao"))}</p>'
                                  f'<h4>{link}</h4><p>{e(desc)}</p></article>')
-    grades = "".join(f'<section class="secao"><h3>{e(nome)}</h3><div class="grade4">{"".join(cards)}</div></section>'
-                     for nome, cards in grupos.items() if cards)
+    _ANUNCIO = ('<div class="wrap"><div class="anuncio">'
+                '<ins class="adsbygoogle" style="display:block"'
+                ' data-ad-client="ca-pub-2999691612248366"'
+                ' data-ad-slot="" data-ad-format="auto"'
+                ' data-full-width-responsive="true"></ins></div></div>')
+    grades_list = [f'<section class="secao"><h3>{e(nome)}</h3><div class="grade4">{"".join(cards)}</div></section>'
+                   for nome, cards in grupos.items() if cards]
+    # insere spots discretos: após Política (pos 0) e após Mundo (pos 1)
+    for pos in reversed([1, 2]):
+        if len(grades_list) >= pos:
+            grades_list.insert(pos, _ANUNCIO)
+    grades = "".join(grades_list)
     ultimas = ultimas_estatico(ed["data"])
     return (f'<section class="capa"><div class="col">{"".join(esquerda)}</div>'
             f'<div class="col centro">{centro}</div><div class="col">{editorial}</div></section>'
-            f'{ultimas}{grades}')
+            f'{ultimas}{grades}{_ANUNCIO}')
 
 
 LISTA_ARQUIVO = re.compile(r'(<div id="lista-arquivo">).*?(</div>)', re.S)
