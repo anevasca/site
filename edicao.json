@@ -1,18 +1,18 @@
 {
-  "data": "2026-12-03",
-  "dataExtenso": "Quinta-feira, 3 de dezembro de 2026",
-  "numero": 16,
-  "atualizadoEm": "02/12/2026, 22h00 (Brasília)",
+  "data": "2026-12-04",
+  "dataExtenso": "Sexta-feira, 4 de dezembro de 2026",
+  "numero": 17,
+  "atualizadoEm": "03/12/2026, 23h00 (Brasília)",
   "indicadores": [
     {
       "rotulo": "Dólar",
-      "valor": "R$ 5,59",
-      "nota": "Fechamento de quarta, 02/12; alta de 0,01%; Money Times e O Repórter"
+      "valor": "R$ 5,69",
+      "nota": "Fechamento de quinta, 03/12; alta de 1,77%; Money Times e Bora Investir"
     },
     {
       "rotulo": "Ibovespa",
-      "valor": "172.625 pts",
-      "nota": "Fechamento de quarta, 02/12; queda de 1,15%; Money Times e O Repórter"
+      "valor": "170.703 pts",
+      "nota": "Fechamento de quinta, 03/12; queda de 1,11%; Money Times e Bora Investir"
     },
     {
       "rotulo": "PIB 3º tri",
@@ -26,386 +26,614 @@
     }
   ],
   "manchete": {
-    "secao": "Política",
-    "titulo": "Lula só indicará o novo ministro do STF em 2027, diz Alcolumbre; vaga de Barroso fica aberta por mais de um ano",
-    "linhaFina": "O presidente do Senado afirmou que sugeriu o adiamento porque falta tempo até o recesso, e que Lula aceitou. A decisão deixa o Supremo com 10 ministros e empurra para o ano que vem a disputa entre Salomão, Pacheco e uma indicação feminina.",
-    "resumo": "O presidente do Senado, Davi Alcolumbre, disse nesta quarta-feira que Lula só indicará o novo ministro do STF em 2027. Segundo ele, o prazo até o recesso é curto e o presidente aceitou o adiamento. Nos textos consultados não há declaração do Planalto.",
+    "secao": "Economia",
+    "titulo": "Dólar sobe 1,77% e fecha a R$ 5,69; Ibovespa cai 1,11% na terceira queda seguida, com dúvida sobre o ajuste fiscal",
+    "linhaFina": "O mercado ainda espera o texto da segunda etapa do pacote, e a bolsa já perdeu 4,28% em dezembro. Lula decidiu na manhã de quinta não mexer nos pisos de saúde e educação.",
+    "resumo": "O dólar fechou a R$ 5,69 nesta quinta-feira, com alta de 1,77%. O Ibovespa caiu 1,11%, para 170.703 pontos, na terceira queda seguida. O mercado espera os detalhes da segunda etapa do ajuste fiscal.",
     "texto": [
-      "O presidente do Senado, Davi Alcolumbre (União Brasil-AP), anunciou nesta quarta-feira (2) que a indicação do novo ministro do Supremo Tribunal Federal (STF) ficará para 2027, depois de se reunir com o presidente Luiz Inácio Lula da Silva (PT), segundo O Hoje, o Diário de S.Paulo e a Gazeta Brasil. A vaga está aberta desde outubro de 2025, quando Luís Roberto Barroso se aposentou. Com isso, a Corte continua com dez ministros por pelo menos mais dois meses.",
-      "Alcolumbre disse a jornalistas que foi dele a sugestão de adiar. Pelas contas do senador, o recesso parlamentar começa em 23 de dezembro, e o tempo até lá é curto, de acordo com O Tempo. Ele afirmou que Lula “aceitou e entendeu”, e que o entendimento é de que a autoridade ficará para o próximo ano. O Diário de S.Paulo registra outro argumento do senador: a indicação exige sessão presencial na Comissão de Constituição e Justiça (CCJ) e no plenário, e a pauta de fim de ano está tomada pelo Orçamento de 2027 e pela PEC do ajuste fiscal. O indicado precisa de pelo menos 41 votos para ser aprovado.",
-      "O Tempo informa que Lula comunicou a decisão a interlocutores, segundo a colunista Bela Megale, do O Globo, e que o jornal confirmou a informação em Brasília. Nos textos consultados não há declaração pública do presidente nem do Palácio do Planalto. A única versão do que foi combinado é a de Alcolumbre.",
-      "A decisão contraria o que o governo dizia em maio. Na época, segundo a Revista Oeste, o ministro Wellington Dias afirmou que deixar a cadeira para 2027 seria “maluquice”, e Lula chegou a dizer que mandaria Jorge Messias de novo. O Senado rejeitou o advogado-geral da União em abril, por 42 votos a 34, derrota que O Tempo e a Gazeta do Povo descrevem como inédita nos tempos recentes. O Hoje lembra que uma norma interna da Casa impede a votação do mesmo nome duas vezes no mesmo ano legislativo, o que só permitiria uma nova análise de Messias em 2027.",
-      "Os veículos divergem sobre qual nome Alcolumbre prefere. O Tempo diz que ele sugeriu o presidente do Superior Tribunal de Justiça (STJ), Luís Felipe Salomão, e que defendia antes o ministro do Tribunal de Contas da União (TCU) Rodrigo Pacheco. A GPS Brasília afirma que ele ainda sustenta Pacheco, a quem Lula resiste, e cita também o desembargador Ney Bello. O Diário de S.Paulo registra a pressão de movimentos sociais e parlamentares por uma mulher negra, com a ex-ministra do Tribunal Superior Eleitoral (TSE) Edilene Lôbo entre os nomes mais lembrados.",
-      "O adiamento tem custo prático. O Tempo registra que a vacância já causou empates em julgamentos da Primeira Turma. A bancada do PL no Senado crescerá em 2027, de acordo com O Tempo e a Gazeta do Povo, que divergem sobre o tamanho: 28 ou 29 senadores. Quem aprovar ou rejeitar o próximo nome será, portanto, um Senado diferente do atual.",
-      "Alcolumbre também negou ter dito que o Senado não aprovaria uma mulher. Chamou a informação de falsa e disse que não faria distinção de gênero ao avaliar um indicado, segundo a GPS Brasília e o Diário de S.Paulo. Não há data para a indicação, e nenhum dos textos consultados traz o nome definitivo."
+      "O dólar comercial subiu 1,77% nesta quinta-feira (3) e fechou a R$ 5,6864, na máxima do dia, enquanto o Ibovespa caiu 1,11%, para 170.703 pontos, na terceira queda seguida, segundo o Campo Grande News, o Money Times e o Bora Investir, da B3. A ADVFN soma uma perda de 4,28% da bolsa em dezembro.",
+      "O que o mercado ainda não tem é o texto do ajuste. Segundo a ADVFN, o ministro do Planejamento, Bruno Moretti, disse que a expectativa era concluir nesta quinta a proposta de emenda à Constituição (PEC) da segunda etapa do pacote fiscal. O Money Times escreve que os investidores aguardam essa etapa enquanto o presidente Lula se reúne com o futuro ministro da Fazenda, Luiz Carlos Trabuco, e com os presidentes do Congresso.",
+      "A reunião foi na manhã desta quinta, no Palácio da Alvorada, com ministros, o presidente do Banco Central, Gabriel Galípolo, o presidente da Câmara, Hugo Motta, e o do Senado, Davi Alcolumbre, segundo O Hoje e a Revista Fórum. Nela, Lula barrou qualquer mudança nos pisos constitucionais de saúde e educação, tema tratado em outra matéria desta edição. O Bora Investir registra que Trabuco participará de todas as decisões da equipe econômica até o fim do ano, segundo o atual ministro, Dario Durigan.",
+      "A dúvida central, de acordo com o Melhor Investimento, é quanto do ajuste, estimado em cerca de R$ 70 bilhões, vai de fato melhorar as contas públicas. O Jornal GGN descreve o pacote como R$ 50 bilhões em cortes e R$ 20 bilhões em aumento de receitas. Esses números são estimativas publicadas pela imprensa, e o governo ainda não enviou o texto ao Congresso.",
+      "O cenário externo também pesou. O Campo Grande News e O Rebate citam a expectativa de juros elevados nos Estados Unidos e o fortalecimento da moeda americana no exterior, e O Rebate informa que o petróleo recuou. A ADVFN destaca que Vale e Suzano subiram no dia. A bolsa oscilou entre 169.998 pontos na mínima e 173.117 na máxima, de acordo com o Bora Investir.",
+      "Não é a primeira vez que um pacote mexe com o câmbio. Em 12 de novembro, um dia depois de o governo anunciar a etapa anterior, com impacto de R$ 50 bilhões a R$ 60 bilhões em 2027, o dólar subiu 1,63%, a R$ 5,65, segundo o Money Times. Nenhum dos textos consultados atribui a alta de quinta a um único motivo."
     ],
     "fontes": [
       {
-        "nome": "O Tempo",
-        "url": "https://www.otempo.com.br/politica/governo/2026/12/2/lula-adia-indicacao-de-substituto-de-barroso-no-stf-para-2027"
+        "nome": "Money Times",
+        "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-3-12-26-lils-davs/"
       },
       {
-        "nome": "Diário de S.Paulo",
-        "url": "https://spdiario.com.br/noticias/politica/lula-e-alcolumbre-acertam-adiamento-de-escolha-para-o-stf-ate-2027.html"
+        "nome": "Bora Investir (B3)",
+        "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-111-com-industria-e-fiscal-brasileiro-no-radar-dolar-vai-r-568/"
       },
       {
-        "nome": "GPS Brasília",
-        "url": "https://gpsbrasilia.com.br/alcolumbre-lula-senado-nao-votara-indicacao-stf/"
+        "nome": "ADVFN",
+        "url": "https://br.advfn.com/jornal/2026/12/mercados-brasil-fechamento-b3-ibovespa-hoje-qui"
       },
       {
-        "nome": "O Hoje",
-        "url": "https://ohoje.com/2026/12/02/alcolumbre-diz-que-lula-so-indicara-nome-para-o-stf-em-2027/"
+        "nome": "Campo Grande News",
+        "url": "https://www.campograndenews.com.br/economia/dolar-dispara-a-r-5-69-e-bolsa-perde-171-mil-pontos-com-temor-fiscal"
       },
       {
-        "nome": "Gazeta Brasil",
-        "url": "https://gazetabrasil.com.br/politica/2026/12/02/alcolumbre-anuncia-que-indicacao-para-vaga-no-stf-fica-para-2027-apos-conversa-com-lula/"
+        "nome": "O Rebate",
+        "url": "https://orebate.com.br/economia/dolar-sobe-177-e-bolsa-brasileira-cai-em-meio-a-duvidas-fiscais"
       },
       {
-        "nome": "Revista Oeste (Wellington Dias)",
-        "url": "https://www.revistaoeste.com/politica/lula-nao-vai-deixar-vaga-no-stf-para-o-proximo-presidente-diz-ministro/"
+        "nome": "Melhor Investimento",
+        "url": "https://melhorinvestimento.net/noticias/ibovespa-hoje"
       },
       {
-        "nome": "Gazeta do Povo (rejeição de Messias)",
-        "url": "https://www.gazetadopovo.com.br/republica/quem-podera-indicar-quatro-novos-ministros-e-redesenhar-o-stf/"
-      },
-      {
-        "nome": "O Hoje (norma do Senado)",
-        "url": "https://ohoje.com/2026/11/22/alcolumbre-mantem-pressao-por-pacheco-no-stf-e-aguarda-reuniao-com-lula/"
+        "nome": "Jornal GGN",
+        "url": "https://jornalggn.com.br/economia/governo-lula-pacote-fiscal-ajuste-70-bilhoes/"
       }
     ],
     "imagem": {
-      "arquivo": "img/2026-12-03-manchete.jpg",
-      "legenda": "Davi Alcolumbre, presidente do Senado, fala à imprensa, em foto de arquivo de 7 de outubro de 2025",
-      "credito": "Jonas Pereira/Agência Senado",
-      "origem": "https://www.flickr.com/photos/agenciasenado/54839749780/",
-      "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "rotuloLicenca": "CC BY-SA 4.0"
+      "arquivo": "img/2026-12-04-manchete.jpg",
+      "legenda": "Ilustração gerada por IA: mesa de operações com telas em queda e notas de dólar.",
+      "credito": "Imagem gerada por IA (ChatGPT)"
     }
   },
   "destaques": [
     {
       "secao": "Economia",
-      "titulo": "PIB cai 0,4% no terceiro trimestre e registra a primeira queda desde 2021; Ibovespa recua 1,15%",
-      "linhaFina": "O resultado, puxado por serviços e comércio, ficou abaixo da expectativa do mercado e encerrou 20 trimestres seguidos de alta. A Bolsa caiu pelo segundo dia, e o dólar fechou estável, a R$ 5,59.",
-      "resumo": "O PIB brasileiro recuou 0,4% no terceiro trimestre, segundo o IBGE, a primeira queda desde 2021. O mercado esperava recuo de 0,3%. O Ibovespa caiu 1,15%, aos 172.625 pontos, e o dólar fechou estável, a R$ 5,59.",
+      "titulo": "Lula barra mudança nos pisos de saúde e educação na PEC do ajuste fiscal; o corte de 30% nas emendas segue no plano",
+      "linhaFina": "A Fazenda queria limitar o reajuste dos pisos se a dívida subisse em relação ao PIB, e o Planejamento era contra. Segundo O Hoje, a mudança economizaria R$ 3,5 bilhões em quatro anos.",
+      "resumo": "Lula decidiu na manhã de quinta não incluir mudanças nos pisos de saúde e educação na PEC do ajuste fiscal. A Fazenda defendia a medida, e o Planejamento se opunha. O governo mantém o plano de cortar 30% das emendas.",
       "texto": [
-        "O Produto Interno Bruto (PIB) do Brasil recuou 0,4% no terceiro trimestre de 2026 em relação ao segundo, na série com ajuste sazonal, informou o Instituto Brasileiro de Geografia e Estatística (IBGE) nesta quarta-feira (2). É a primeira queda desde o segundo trimestre de 2021, quando o indicador havia recuado 0,7%, e interrompe uma sequência de 20 trimestres de crescimento, segundo a Primeira Hora e o Diário do Centro do Mundo. A Gazeta do Povo diz que o mercado projetava recuo de 0,3%.",
-        "Os serviços, que respondem por cerca de 70% do valor adicionado, caíram 0,4%, a primeira queda trimestral do setor desde o segundo trimestre de 2020, segundo a Gazeta do Povo. O comércio, com recuo de 1,3%, foi o maior peso negativo. A indústria cresceu 1,0%, com avanços em eletricidade e gás, indústrias extrativas e construção, enquanto a transformação caiu 0,2%. A agropecuária subiu 0,6% no trimestre e 6,5% na comparação anual, de acordo com a Gazeta do Povo e o Portal do Agronegócio.",
-        "Pela ótica da demanda, o consumo das famílias recuou 0,1% e os investimentos, medidos pela Formação Bruta de Capital Fixo, caíram 0,7%, segundo o Mixvale. O consumo do governo subiu 0,3%. Na comparação com o terceiro trimestre de 2025, o PIB ainda cresceu 1,1%. No acumulado em quatro trimestres, a alta é de 2%, a menor desde o início de 2021, segundo a Tribuna PR e a Gazeta do Povo.",
-        "A Gazeta do Povo atribui parte do resultado aos juros altos. A taxa Selic caiu de 15% para 13,75% em cinco cortes desde março, e o Banco Central parou em novembro. A taxa média do crédito livre para pessoas físicas foi de 62,6% ao ano em outubro, e o pagamento de dívidas consumiu um recorde de 29% da renda das famílias em setembro, de acordo com o Banco Central citado pelo jornal. Um técnico do IBGE, Ricardo Moraes, disse que comércio e transporte de carga dependem de bens, e não de serviços como aluguel e saúde.",
-        "No mercado, o Ibovespa fechou em queda de 1,15%, aos 172.625 pontos, de acordo com o Money Times e O Repórter. É o segundo pregão seguido no vermelho, depois da queda de 2,08% na terça-feira (1º). O dólar comercial terminou estável, com alta de 0,01%, a R$ 5,5873. Alguns portais publicaram variações um pouco diferentes para a Bolsa, entre 0,89% e 1,15%, e esta edição usa a que dois veículos confirmaram.",
-        "As prévias já indicavam fraqueza. O IBC-Br, indicador do Banco Central, mostrou queda de 0,9% no trimestre, e o Monitor do PIB da Fundação Getulio Vargas (FGV), de 0,2%, mas os dois usam metodologia diferente da do IBGE. Nos textos consultados não há comentário do Ministério da Fazenda sobre o resultado."
+        "O presidente Luiz Inácio Lula da Silva (PT) barrou a inclusão de mudanças nos pisos constitucionais de saúde e educação na proposta de emenda à Constituição (PEC) do ajuste fiscal, segundo O Hoje, a Revista Fórum e o Plantão Brasil. A decisão saiu de uma reunião na manhã desta quinta-feira (3), no Palácio da Alvorada, com ministros, o presidente do Banco Central, Gabriel Galípolo, e os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União Brasil-AP).",
+        "Ainda não há texto final. Segundo O Hoje, a mudança deve ficar fora da PEC enviada ao Congresso, mas a reportagem não informa a data do envio. A Rádio Liberdade escreve que o novo pacote deve ser formado por uma PEC e um projeto de lei.",
+        "A divergência era dentro da equipe econômica. O Ministério da Fazenda, comandado por Dario Durigan, defendia um limite menor para o crescimento dos gastos e a mesma restrição sobre os pisos, que deixariam de crescer caso a dívida pública aumentasse em relação ao Produto Interno Bruto (PIB), segundo O Hoje. O Ministério do Planejamento, de Bruno Moretti, era contra e argumentava que o plano aprovado pelo Senado em novembro já limita a execução de despesas a partir de 2027. O ICL Notícias registra que interlocutores da Fazenda negam essa investida.",
+        "Os números ajudam a entender a decisão. Pelas contas publicadas por O Hoje, mexer nos pisos economizaria cerca de R$ 3,5 bilhões em quatro anos, valor considerado pequeno diante do custo político com partidos aliados. Já o corte linear de 30% nas emendas individuais, de bancada e de comissão renderia cerca de R$ 17 bilhões, sobre os R$ 57 bilhões previstos para 2027. O plano Moretti bloquearia ao menos R$ 12,8 bilhões em 2027.",
+        "Outras medidas seguem em estudo, de acordo com O Hoje: limites a compensações tributárias, teto para deduções do Imposto de Renda, alíquota maior de CSLL para instituições financeiras, menos benefícios para a Zona Franca de Manaus, metas para gastos com Previdência e BPC e a volta da compensação de dívidas com precatórios. A Fazenda voltou a defender o fim da isenção de Imposto de Renda sobre LCAs e LCIs, mas fontes do governo acham que o Congresso não tem votos para aprovar isso.",
+        "O Jornal GGN estima o pacote em R$ 70 bilhões, com R$ 50 bilhões em cortes e R$ 20 bilhões em receitas. Quem decide o que entra no texto final é o governo, e quem aprova é o Congresso: uma PEC exige votos de três quintos dos parlamentares, em dois turnos, em cada Casa."
+      ],
+      "fontes": [
+        {
+          "nome": "O Hoje",
+          "url": "https://ohoje.com/2026/12/03/lula-barra-mudancas-nos-pisos-da-saude-e-educacao-em-pec-fiscal/"
+        },
+        {
+          "nome": "Revista Fórum",
+          "url": "https://revistaforum.com.br/politica/lula-pisos-saude-educacao-pacote-fiscal/"
+        },
+        {
+          "nome": "Plantão Brasil",
+          "url": "https://www.plantaobrasil.net/noticias/166981-lula-barra-corte-em-pisos-da-saude-e-educacao-no-novo-pacote-fiscal"
+        },
+        {
+          "nome": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/economia/lula-barra-mudanca-em-pisos-de-saude/"
+        },
+        {
+          "nome": "Rádio Liberdade",
+          "url": "https://www.rdliberdade.com.br/lula-barrou-mudancas-nos-pisos-de-saude-e-educacao-em-pacote-fiscal/"
+        },
+        {
+          "nome": "Jornal GGN",
+          "url": "https://jornalggn.com.br/economia/governo-lula-pacote-fiscal-ajuste-70-bilhoes/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-04-destaque-1.jpg",
+        "legenda": "Lula durante a assinatura do decreto que regulamenta o Estatuto da Segurança Privada, no Palácio do Planalto, em 9 de junho de 2026, em foto de arquivo",
+        "credito": "Ricardo Stuckert/PR",
+        "origem": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/seguranca/audio/2026-06/lula-assina-decreto-que-regulamenta-estatuto-da-seguranca-privada"
+      }
+    },
+    {
+      "secao": "Economia",
+      "titulo": "Havan anuncia até oito megalojas no Paraguai, com investimento de US$ 250 milhões e 2 mil empregos previstos",
+      "linhaFina": "É a primeira expansão da rede de Luciano Hang fora do Brasil. Não há data de abertura, e as fontes divergem sobre a área total das lojas.",
+      "resumo": "A Havan anunciou até oito megalojas no Paraguai, com investimento de cerca de US$ 250 milhões, perto de R$ 1,3 bilhão. Será a primeira operação da rede fora do Brasil. As datas de abertura ainda não foram definidas.",
+      "texto": [
+        "A Havan anunciou na quarta-feira (2) que vai abrir até oito megalojas no Paraguai, com investimento de cerca de US$ 250 milhões, perto de R$ 1,3 bilhão, segundo a Gazeta do Povo, a Exame e a Revista Oeste. Será o primeiro movimento da rede de Luciano Hang fora do Brasil. Falta saber quando: o dinheiro será aplicado em etapas, e nenhuma fonte informa data de inauguração.",
+        "O plano foi apresentado no Palácio de Governo, em Assunção, ao presidente paraguaio, Pedro Alliana, em reunião com o presidente-executivo da Havan, Edson Diegoli, e com o empresário Andrés Gwynn, sócio local da varejista, segundo a Gazeta do Povo e a Exame. A Revista Oeste acrescenta que o vice-presidente, Antonio Barrios, participou do encontro.",
+        "Os 2 mil empregos são uma estimativa de Gwynn, e não uma declaração oficial da Havan, segundo a Gazeta do Povo. O governo paraguaio citou como locais San Lorenzo, Limpio e a Ruta PY01, antigo Acesso Sul, de acordo com a mesma reportagem. Para Barrios, as lojas ficariam em capitais departamentais ou no Departamento Central, que cobre boa parte da região metropolitana de Assunção, segundo a Exame.",
+        "As contas de área não fecham. Cada megaloja teria cerca de 30 mil metros quadrados, e a Gazeta do Povo, a Exame e a Tribuna PR somam cerca de 80 mil metros quadrados de área de vendas. Oito lojas desse tamanho dariam cerca de 240 mil, e os textos não explicam a diferença. Uma coluna de Rodrigo Constantino, na Gazeta do Povo, fala em seis a oito lojas e lembra que se trata de um anúncio, não de um investimento já realizado.",
+        "A Havan pretende levar parte do modelo brasileiro, com financiamento sem juros e cartão de crédito próprio, segundo a Gazeta do Povo e a Exame. A rede nasceu em Brusque, em Santa Catarina, e faz 40 anos em 2026. A Exame projeta para este ano faturamento de R$ 22 bilhões, 203 lojas e 25 mil funcionários, depois de R$ 18,5 bilhões em 2025.",
+        "Luciano Hang disse que tudo depende de encontrar os terrenos certos, segundo a coluna da Gazeta do Povo, e que a empresa segue investindo no Brasil. A Gazeta e a Exame registram que o Uruguai também está em avaliação, mas nenhum projeto foi anunciado."
       ],
       "fontes": [
         {
           "nome": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/economia/queda-pib-brasil-terceiro-trimestre-motivos/"
+          "url": "https://www.gazetadopovo.com.br/brasil/havan-anuncia-lojas-paraguai/"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/negocios/havan-de-luciano-hang-vai-investir-r-13-bilhao-para-abrir-ate-8-megalojas-no-paraguai/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/economia/havan-vai-investir-r-13-bilhao-no-paraguai/"
         },
         {
           "nome": "Tribuna PR",
-          "url": "https://www.tribunapr.com.br/noticias/economia/pib-brasileiro-recua-04-e-registra-primeira-queda-desde-2021/"
+          "url": "https://www.tribunapr.com.br/noticias/havan-escolhe-paraguai-para-abrir-primeiras-megalojas-fora-brasil/"
         },
         {
-          "nome": "Diário do Centro do Mundo",
-          "url": "https://www.diariodocentrodomundo.com.br/pib-cai-04-no-terceiro-trimestre-primeira-queda-desde-2021"
-        },
-        {
-          "nome": "Primeira Hora",
-          "url": "https://primeirahora.com.br/pib-do-brasil-cai-04-no-3o-trimestre-no-primeiro-recuo-desde-2021/"
-        },
-        {
-          "nome": "Portal do Agronegócio",
-          "url": "https://www.portaldoagronegocio.com.br/economia/brasil/noticias/pib-do-brasil-cai-0-4-no-3o-trimestre-de-2026-e-agropecuaria-cresce-6-5-na-comparacao-anual"
-        },
-        {
-          "nome": "Mixvale",
-          "url": "https://www.mixvale.com.br/2026/12/02/pib-recua-04-no-3o-trimestre-e-fica-abaixo-da-expectativa-de-mercado/"
-        },
-        {
-          "nome": "Money Times",
-          "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-acompanha-pib-e-adp-nesta-quarta-feira-2-rens/"
-        },
-        {
-          "nome": "O Repórter",
-          "url": "https://oreporter.com/materia/dolar-fecha-estavel-ibovespa-cai-115-apos-queda-pib-dezembro-2026"
+          "nome": "Gazeta do Povo (coluna de Rodrigo Constantino)",
+          "url": "https://www.gazetadopovo.com.br/rodrigo-constantino/havan-no-paraguai-e-recebida-pelo-presidente-do-pais-aqui-e-alvo-do-mp-por-estatua/"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-03-destaque-1.jpg",
-        "legenda": "Ilustração gerada por IA: degraus de blocos com o último tombado, representando a queda do PIB.",
+        "arquivo": "img/2026-12-04-destaque-2.jpg",
+        "legenda": "Ilustração gerada por IA: obra de um galpão comercial, com a bandeira do Paraguai ao fundo. Não mostra lojas ou terrenos reais.",
         "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    },
+    {
+      "secao": "Economia",
+      "titulo": "Câmara aprova por 311 votos a 160 o projeto que dá ao Cade poder sobre as big techs; texto vai ao Senado",
+      "linhaFina": "O plenário rejeitou os destaques da oposição. O Senado ainda não marcou data para votar, e qualquer mudança faz o texto voltar à Câmara.",
+      "resumo": "A Câmara aprovou na quinta-feira (3) o projeto que regula a concorrência das big techs, por 311 votos a 160. O texto cria uma superintendência dentro do Cade e segue para o Senado, sem data para votação.",
+      "texto": [
+        "A Câmara dos Deputados aprovou na quinta-feira (3) o projeto que regula a concorrência das grandes empresas de tecnologia, por 311 votos a 160 e 2 abstenções, segundo O Tempo, a TV Sim Brasil e o Mixvale. O texto, enviado pelo governo Lula em 2025, segue para o Senado, que não tem data para votar, de acordo com a TV Sim Brasil. Se os senadores mudarem o texto, ele volta à Câmara antes de ir à sanção, segundo o Antihype.",
+        "O projeto cria uma Superintendência de Mercados Digitais dentro do Conselho Administrativo de Defesa Econômica (Cade). Quem decide é o tribunal do Cade. O presidente da República indica o chefe da superintendência, e o Senado precisa aprovar o nome, segundo o Antihype. O Tempo cita como exemplos de regras que o Cade poderá impor a liberação de aplicativos fora da loja oficial e o fim do favorecimento de produtos da própria plataforma nos resultados de busca.",
+        "Entram na mira empresas com faturamento de pelo menos R$ 50 bilhões no mundo ou R$ 5 bilhões no Brasil, segundo o Congresso em Foco e o Antihype. Os critérios de enquadramento mudaram de uma versão para outra: a de 23 de novembro pedia quatro de seis, segundo o Congresso em Foco, e o Antihype informa que o texto aprovado exige os seis ao mesmo tempo. Ser designada não cria obrigações por si só, e o Cade precisaria abrir outro processo para definir cada dever, segundo o Antihype.",
+        "A liberdade de expressão foi o centro da disputa. Um dispositivo impede que o Cade imponha obrigações que a violem, incluindo moderação de conteúdo, e o projeto não traz regras sobre o que é publicado, segundo o Congresso em Foco. Mesmo assim, as bancadas do PL, do Novo e do Missão acusaram o governo de usar a defesa da concorrência como “porta dos fundos” para controlar as redes, segundo o Mixvale.",
+        "O plenário rejeitou os destaques da oposição, segundo o Antihype. Entre eles estavam limitar a designação a empresas já condenadas pelo Cade, dar ao Congresso a palavra final sobre cada designação e restringir o Cade às obrigações listadas em lei. O relator, Aliel Machado (PV-PR), disse esperar tramitação rápida no Senado, segundo o Diário do Centro do Mundo.",
+        "O Ministério da Fazenda projeta ganhos anuais de R$ 15,3 bilhões a R$ 50,6 bilhões para consumidores e empresas, segundo o Antihype, que observa que a conta parte de uma queda de preços hipotética. Os textos consultados não trazem a resposta das big techs à aprovação."
+      ],
+      "fontes": [
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/12/3/camara-aprova-texto-base-do-pl-das-big-techs-e-amplia-poder-do-cade-sobre-plataformas"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/03/camara-aprova-pl-big-techs-amplia-poderes-cade"
+        },
+        {
+          "nome": "Mixvale",
+          "url": "https://www.mixvale.com.br/2026/12/03/camara-aprova-pl-das-big-techs-com-311-votos-a-favor-e-160-contra/"
+        },
+        {
+          "nome": "Antihype",
+          "url": "https://antihype.com.br/c/negocios/pl-big-techs-aprovado-camara-311-votos-senado/"
+        },
+        {
+          "nome": "Diário do Centro do Mundo",
+          "url": "https://www.diariodocentrodomundo.com.br/por-311-a-160-camara-aprova-projeto-que-regula-a-concorrencia-entre-big-techs"
+        },
+        {
+          "nome": "Congresso em Foco (versão de 23/11)",
+          "url": "https://www.congressoemfoco.com.br/noticia/131821/pl-das-big-techs-relator-faz-concessoes-para-destravar-votacao"
+        },
+        {
+          "nome": "O Antagonista",
+          "url": "https://oantagonista.com.br/brasil/camara-aprova-pl-das-big-techs-e-amplia-poderes-do-cade-sobre-plataformas-digitais/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-04-destaque-3.jpg",
+        "legenda": "O deputado Aliel Machado fala ao microfone na Câmara dos Deputados, em foto de arquivo",
+        "credito": "Bruno Spada/Câmara dos Deputados",
+        "origem": "https://www.camara.leg.br/noticias/1028696-comissao-aprova-alteracao-no-nome-do-dia-do-idoso"
       }
     }
   ],
   "politica": [
     {
       "secao": "STF",
-      "titulo": "Pressão por uma mulher negra no STF cresce, e Alcolumbre nega que o Senado vetaria uma indicação feminina",
-      "linhaFina": "O presidente do Supremo, Edson Fachin, disse que há magistradas negras à altura da Corte. Hoje só Cármen Lúcia é ministra, e o tribunal teve apenas três mulheres em 135 anos.",
-      "resumo": "Movimentos sociais e parlamentares pedem que Lula indique uma mulher negra ao STF. Fachin disse que há magistradas negras à altura, e Alcolumbre negou que o Senado vetaria uma mulher. A indicação ficou para 2027.",
+      "titulo": "Dino dá cinco dias para o governo explicar o decreto e a portaria do fim da escala 6x1; as regras não são suspensas",
+      "linhaFina": "A transição para a escala 5x2 começa em 16 de dezembro. O ministro quer o plenário do STF julgando as ações antes dessa data, segundo a CNN Brasil.",
+      "resumo": "O ministro Flávio Dino, do STF, deu cinco dias para Lula e o ministro do Trabalho explicarem a base legal do decreto e da portaria sobre o fim da escala 6x1. A decisão não suspende as regras, e a transição começa em 16 de dezembro.",
       "texto": [
-        "A pressão para que o presidente Lula indique uma mulher negra ao Supremo Tribunal Federal (STF) ganhou fôlego na quarta-feira (2), no dia em que o presidente do Senado, Davi Alcolumbre, anunciou que a escolha ficará para 2027. Segundo o Diário de S.Paulo, movimentos sociais e parlamentares defendem um nome feminino, e a ex-ministra do Tribunal Superior Eleitoral (TSE) Edilene Lôbo está entre os mais citados.",
-        "O presidente do STF, Edson Fachin, deu um recado público. Ao encerrar o 9º Encontro Nacional de Juízas e Juízes Negros, afirmou que há magistradas negras à altura da Suprema Corte, segundo O Tempo. O jornal lembra que o tribunal teve apenas três ministras em 135 anos, que a única em atividade é Cármen Lúcia e que nenhuma das três é negra.",
-        "Alcolumbre foi alvo de um relato segundo o qual o Senado não aprovaria uma mulher. Ele classificou a informação como falsa, disse que a presidência da Casa não vetaria uma mulher e que não distinguiria candidatos por gênero, segundo a GPS Brasília e o Diário de S.Paulo. A GPS Brasília registra que ele chamou a publicação de absurda.",
-        "A GPS Brasília afirma que há pressão dentro do governo e entre apoiadores por uma indicação feminina, mas que o Planalto não tomou decisão oficial. Entre os nomes que circularam, segundo o jornal, estão Salomão, o desembargador Ney Bello e juristas mulheres sem identificação. O Tempo acrescenta que Rodrigo Pacheco era visto como o único nome politicamente viável até a ascensão de Salomão.",
-        "A indicação precisa de 41 votos no Senado. Nos textos consultados não há posição de Lula sobre o recorte de gênero e raça, e nenhum veículo informa quando ele pretende anunciar o nome."
+        "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), deu na quarta-feira (2) o prazo de cinco dias para que o presidente Lula e o ministro do Trabalho, Luiz Marinho, expliquem a base constitucional e legal do decreto e da portaria que regulamentam o fim da escala 6x1, segundo o Correio Braziliense, a CNN Brasil e o Diário de Pernambuco. A determinação não suspende as regras nem muda o calendário, de acordo com o Sem Pauta News. A transição para a escala 5x2 começa em 16 de dezembro.",
+        "As normas são o Decreto 13.173/2026 e a Portaria 2.041, segundo o Plantão Brasil, publicados em novembro. A CNN Brasil informa que o governo terá de apontar os dispositivos da Constituição e das leis que sustentam cada regra.",
+        "O ministro também pediu dados. O Ministério do Trabalho deve informar quantas convenções, acordos coletivos e termos aditivos foram fechados nos últimos 30 dias, com atenção aos que adotam a escala 5x2, segundo o Ceará Agora e a CNN Brasil. Dino quer saber ainda se o governo planeja novas portarias sobre jornada e quais setores têm particularidades que as regras gerais não cobrem, e quais desses pontos seguem em discussão dentro do governo.",
+        "A decisão saiu de uma ação da Confederação Nacional da Indústria (CNI), apresentada no fim de novembro, que sustenta que o governo foi além de seus poderes ao fixar por decreto regras que deveriam vir de lei federal, segundo a CNN Brasil. A mesma entidade tem outra ação contra a própria emenda constitucional que acabou com a escala 6x1, e Dino é relator da ADI 8.052, de acordo com O Povo.",
+        "O ministro dispensou novas manifestações da Advocacia-Geral da União (AGU) e da Procuradoria-Geral da República (PGR) no processo novo, porque os dois órgãos já tinham sido chamados nas ações anteriores, segundo a CNN Brasil. O Sim Notícias escreve que a intenção é evitar repetição de etapas e acelerar a tramitação de quatro processos. A CNN Brasil informa que a ideia é que o plenário julgue as ações em conjunto, de preferência antes da transição.",
+        "Uma liminar anterior manteve o cronograma e flexibilizou regras, como a distribuição das folgas, segundo a CNN Brasil. A AGU pediu que ela seja anulada, por entender que perdeu o objeto depois do decreto e da portaria, e a PGR ainda não respondeu. Os textos consultados não trazem manifestação do governo sobre o prazo de cinco dias."
       ],
       "fontes": [
         {
-          "nome": "O Tempo",
-          "url": "https://www.otempo.com.br/politica/governo/2026/12/2/lula-adia-indicacao-de-substituto-de-barroso-no-stf-para-2027"
+          "nome": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7547969-dino-da-cinco-dias-para-governo-lula-justificar-regras-do-fim-da-escala-6x1.html"
         },
         {
-          "nome": "Diário de S.Paulo",
-          "url": "https://spdiario.com.br/noticias/politica/lula-e-alcolumbre-acertam-adiamento-de-escolha-para-o-stf-ate-2027.html"
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/dino-da-5-dias-para-governo-explicar-atos-que-regulamentaram-o-fim-da-6x1/"
         },
         {
-          "nome": "GPS Brasília",
-          "url": "https://gpsbrasilia.com.br/alcolumbre-lula-senado-nao-votara-indicacao-stf/"
+          "nome": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11730549-dino-da-cinco-dias-para-governo-lula-justificar-regras-do-fim-da-escala-6x1.html"
+        },
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/12/02/fim-da-6x1dino-da-5-dias-para-governo-explicar-decreto.html"
+        },
+        {
+          "nome": "Plantão Brasil",
+          "url": "https://www.plantaobrasil.net/noticias/166732-dino-exige-que-governo-detalhe-regras-para-o-fim-da-escala-6x1-antes-de-transicao"
+        },
+        {
+          "nome": "Sem Pauta News",
+          "url": "https://sempauta.com.br/noticia/54092/escala-6x1-dino-da-cinco-dias-para-governo-explicar-regras-de-decreto-de-lula.html"
+        },
+        {
+          "nome": "Ceará Agora",
+          "url": "https://cearaagora.com.br/dino-da-cinco-dias-para-lula-explicar-regulamentacao-do-fim-da-escala-6x1"
+        },
+        {
+          "nome": "Sim Notícias (CNN Brasil)",
+          "url": "https://simnoticias.com.br/cnn-brasil/dino-da-5-dias-para-governo-explicar-atos-que-regulamentaram-o-fim-da-6x1/"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-03-politica-1.jpg",
-        "legenda": "Cármen Lúcia, única ministra em atividade no STF, durante sessão da Corte, em foto de arquivo de 25 de fevereiro de 2026",
-        "credito": "Rosinei Coutinho/STF",
-        "origem": "https://www.flickr.com/photos/supremotribunalfederal/55115900859/",
-        "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "rotuloLicenca": "Domínio público"
+        "arquivo": "img/2026-12-04-politica-2.jpg",
+        "legenda": "Sessão da Primeira Turma do STF durante a presidência do ministro Flávio Dino, em foto de arquivo",
+        "credito": "Alejandro Zambrana/STF",
+        "origem": "https://noticias.stf.jus.br/postsnoticias/ministro-flavio-dino-participa-de-ultima-sessao-na-presidencia-da-1a-turma/"
       }
     },
     {
       "secao": "Caso Master",
-      "titulo": "PF indicia Daniel Vorcaro e outras 13 pessoas, entre elas o pai e o cunhado, no inquérito sobre “A Turma”",
-      "linhaFina": "O relatório de 430 páginas foi enviado sob sigilo ao STF e inclui cinco policiais federais. A lista não alcança políticos nem ministros. A defesa de Vorcaro contesta.",
-      "resumo": "A Polícia Federal indiciou o ex-banqueiro Daniel Vorcaro e outras 13 pessoas na segunda-feira (30), no inquérito sobre o grupo “A Turma”. O pai, Henrique, e o cunhado, Fabiano Zettel, estão na lista. A defesa de Vorcaro contesta.",
+      "titulo": "Gonet pede que a PF complemente relatórios sobre Moraes, Toffoli, Kassio e Mendonça no caso Master",
+      "linhaFina": "O procurador-geral diz que os documentos deixaram de fora áudios, imagens e dados de outros aparelhos. A PF afirma que seguiu a ordem de Fachin, que era só listar as menções.",
+      "resumo": "O procurador-geral Paulo Gonet pediu ao presidente do STF, Edson Fachin, que a Polícia Federal complemente os relatórios sobre ministros do Supremo citados nas mensagens de Daniel Vorcaro. A PF diz que cumpriu o que lhe foi determinado.",
       "texto": [
-        "A Polícia Federal (PF) indiciou o ex-controlador do Banco Master, Daniel Vorcaro, e outras 13 pessoas na segunda-feira (30), no inquérito sobre “A Turma”, grupo suspeito de monitorar alvos, obter informações sigilosas e intimidar desafetos, segundo a CNN Brasil. O relatório final, de 430 páginas, foi enviado ao Supremo Tribunal Federal (STF) sob sigilo.",
-        "A lista não chega a políticos nem a ministros. Segundo a Gazeta do Povo, embora as investigações tenham alcançado autoridades em fases anteriores, este segundo indiciamento formal de Vorcaro se restringe ao entorno dele e a policiais.",
-        "Entre os indiciados estão o pai, Henrique Vorcaro, e o cunhado, Fabiano Zettel. Os três estão presos, segundo a Gazeta do Povo. A PF diz que Henrique fazia solicitações e ajudava a financiar o grupo, e que Zettel operacionalizava os repasses, segundo o SpaceMoney. A lista inclui também cinco policiais federais, dois da ativa e três aposentados.",
-        "Segundo a CNN Brasil, a organização se dividia em dois núcleos. A Gazeta do Povo descreve “A Turma” como a estrutura de vigilância e intimidação, e “Os Meninos” como o braço tecnológico.",
-        "A PF imputa aos 14 indiciados o crime de organização criminosa, com agravantes pelo emprego de arma de fogo, segundo o SP Diário.",
-        "Do outro lado, a defesa de Vorcaro disse estar inconformada, alegou falta de provas e afirmou que a PF criou uma “história fantasiosa” para sustentar a prisão preventiva dele, segundo a CNN Brasil. Os advogados também criticaram a divulgação de trechos do relatório, que corre sob sigilo, segundo o Diário de Pernambuco. As defesas de Henrique, de Zettel e dos policiais não aparecem nas fontes consultadas."
+        "O procurador-geral da República, Paulo Gonet, pediu ao presidente do Supremo Tribunal Federal (STF), Edson Fachin, que a Polícia Federal (PF) complemente os relatórios sobre as menções a ministros da Corte nas investigações do Banco Master, em parecer enviado na terça-feira (1º), segundo a Band e o Diário de Pernambuco. Gonet quer que a PF esclareça o contexto, o alcance e o significado das conversas.",
+        "Segundo o parecer, o material não incluiu de forma abrangente áudios, imagens, documentos, dados de outros aparelhos apreendidos nem eventuais achados em outras investigações, de acordo com o Mais Goiás. O Diário de Pernambuco informa que os relatórios citam Alexandre de Moraes e Dias Toffoli, já mencionados em levantamentos anteriores, e agora também Kassio Nunes Marques e André Mendonça.",
+        "Os relatórios foram feitos sob orientação de Fachin, que determinou incluir as menções aos ministros sem aprofundamento, interpretação, cruzamento de dados ou hipóteses de crime, segundo o Mais Goiás. O Diário de Pernambuco acrescenta que a PF recebeu a ordem em 13 de novembro, com cinco dias de prazo, e que a versão final usou buscas por palavras-chave.",
+        "A PF sustenta que seguiu a determinação de reunir as referências, e não de investigar os ministros, segundo o Diário de Pernambuco, que também registra o reconhecimento de que o levantamento não foi exaustivo. A cúpula da corporação mandou refazer versões iniciais, que poderiam sugerir uma investigação contra ministros sem autorização judicial, e dois delegados que coordenavam apurações do caso foram afastados de funções de chefia.",
+        "O pedido chega depois de um episódio de setembro. Na ocasião, Gonet pediu a anulação de outro relatório da PF, sobre Moraes e Vorcaro, produzido a pedido de Mendonça, segundo a BBC News Brasil e o SBT News. O nome do próprio Gonet aparece nas mensagens, segundo a Gazeta do Povo, e a PGR é quem decide se pede abertura de investigação. A Gazeta do Povo avalia, em texto de análise, que a PGR tenta ganhar tempo.",
+        "O Diário de Pernambuco não traz manifestação de Fachin nem dos ministros citados sobre o pedido de Gonet. A decisão sobre a complementação cabe ao presidente do Supremo."
       ],
       "fontes": [
         {
+          "nome": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11730442-gonet-pede-a-fachin-que-pf-amplie-relatorio-sobre-relacao-de-ministros-do-stf-com-banco-master.html"
+        },
+        {
+          "nome": "Mais Goiás",
+          "url": "https://www.maisgoias.com.br/brasil/justica/gonet-pede-a-pf-complemento-de-relatorios-sobre-ministros-e-master/"
+        },
+        {
+          "nome": "Band",
+          "url": "https://www.band.com.br/politica/pgr-pede-que-pf-complemente-relatorios-sobre-ligacao-de-ministros-com-vorcaro"
+        },
+        {
           "nome": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/policia-federal-apresenta-novo-indiciamento-contra-daniel-vorcaro-e-nucleo-familiar/"
+          "url": "https://www.gazetadopovo.com.br/republica/paulo-gonet-solicita-aprofundamento-de-pericias-da-pf-sobre-ministros-do-stf/"
         },
         {
           "nome": "Gazeta do Povo (análise)",
-          "url": "https://www.gazetadopovo.com.br/republica/novo-indiciamento-de-vorcaro-aponta-para-tentativa-de-poupar-ministros-e-autoridades/"
+          "url": "https://www.gazetadopovo.com.br/republica/pgr-sabia-de-falhas-em-relatorios-sobre-ministros-do-stf-cedeu-a-pressao-e-tenta-ganhar-tempo/"
         },
         {
-          "nome": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/apos-indiciamento-defesa-de-vorcaro-se-diz-inconformada-e-critica-pf/"
+          "nome": "Gazeta do Povo (Mendonça e Gonet)",
+          "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/gonet-acusa-mendonca-do-que-sempre-tolerou-em-moraes/"
         },
         {
-          "nome": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11730456-defesa-de-vorcaro-contesta-indiciamento-e-acusa-pf-de-criar-narrativa-fantasiosa.html"
-        },
-        {
-          "nome": "SpaceMoney",
-          "url": "https://www.spacemoney.com.br/politica/pf-indicia-vorcaro-grupo-turma"
-        },
-        {
-          "nome": "SP Diário",
-          "url": "https://spdiario.com.br/noticias/politica/pf-indicia-daniel-vorcaro-pai-e-cunhado-em-inquerito-sobre-a-turma.html"
+          "nome": "Itatiaia",
+          "url": "https://www.itatiaia.com.br/politica/pgr-analisa-relatorios-da-pf-sobre-ministros-do-stf-no-caso-master/"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-03-politica-2.jpg",
-        "legenda": "Ilustração gerada por IA: pasta lacrada e crachás virados para baixo, representando o relatório sigiloso da PF.",
-        "credito": "Imagem gerada por IA (ChatGPT)"
+        "arquivo": "img/2026-12-04-politica-3.jpg",
+        "legenda": "Paulo Gonet deixa o Senado após reunião com Davi Alcolumbre, em 18 de março de 2025, em foto de arquivo",
+        "credito": "Lula Marques/Agência Brasil",
+        "origem": "https://agenciabrasil.ebc.com.br/justica/noticia/2025-11/stf-elogia-reconducao-de-gonet-para-comandar-pgr"
+      }
+    },
+    {
+      "secao": "Senado",
+      "titulo": "Senado adia votação do projeto que acaba com a quarentena de políticos para dirigir agências reguladoras",
+      "linhaFina": "A lei exige hoje três anos de espera. Os senadores negociam um prazo intermediário, e 102 entidades pedem que a regra seja mantida.",
+      "resumo": "O Senado adiou na quarta-feira (2) a votação do projeto que acaba com a quarentena de três anos para políticos assumirem diretorias de agências reguladoras. Falta acordo sobre o prazo de afastamento, e o governo quer indicar nomes ainda neste ano.",
+      "texto": [
+        "O Senado adiou na quarta-feira (2) a votação do Projeto de Lei 2.896/2022, que facilita a indicação de políticos para diretorias de agências reguladoras federais, por falta de acordo sobre o período de afastamento exigido dos indicados, segundo o Paulo Figueiredo Show. O Povo informa que a votação havia começado na tarde do mesmo dia. Os textos consultados não trazem placar.",
+        "Hoje a lei exige uma quarentena de pelo menos três anos, segundo O Povo. O texto que a Câmara aprovou previa 30 dias para ministros, parlamentares e dirigentes de partidos. O substitutivo da relatora, Eliziane Gama (PSD-MA), elimina a quarentena nas agências e exige apenas o desligamento “até a data da posse”, e mantém os três anos para estatais como Petrobras e Banco do Brasil, segundo O Povo e o Brasil em Folhas.",
+        "O governo apoia a proposta e a oposição a rejeita, dizendo que o projeto tenta acomodar nas agências aliados derrotados nas eleições, segundo O Povo. O governo quer enviar nomes ainda neste ano, segundo a Agência iNFRA, e há 18 cadeiras vagas nas diretorias de 12 agências, de acordo com um levantamento da consultoria Prospectiva citado pela Teletime.",
+        "Os relatos sobre o que se negociou divergem. Segundo o Diário do Poder, a oposição concordou em reduzir a quarentena de 36 meses para 90 dias e passou a discutir a proibição de nomear familiares de políticos. O Paulo Figueiredo Show escreve que o adiamento dá tempo para negociar um prazo intermediário, sem citar número.",
+        "Na quinta-feira (26), 102 entidades de vários setores assinaram um manifesto para manter os 36 meses, que veem como proteção da independência técnica das agências, segundo o Paulo Figueiredo Show. Se o Senado aprovar o substitutivo, o projeto volta à Câmara. A urgência foi aprovada em 25 de novembro, segundo a Teletime."
+      ],
+      "fontes": [
+        {
+          "nome": "Paulo Figueiredo Show",
+          "url": "https://paulofigueiredoshow.com/senado-adia-analise-do-fim-da-quarentena-para-indicados-a-agencias-reguladoras/"
+        },
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/12/02/senado-inicia-votacao-de-projeto-que-acaba-com-quarentena-para-diretorias-de-agencias.html"
+        },
+        {
+          "nome": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/ttc-brasil/senado-deve-alterar-lei-para-assalto-final-as-agencias-reguladoras"
+        },
+        {
+          "nome": "Brasil em Folhas",
+          "url": "https://brasilemfolhas.com.br/2026/12/senado-vota-fim-de-quarentena-para-cargos-em-agencias-reguladoras/"
+        },
+        {
+          "nome": "Teletime",
+          "url": "https://teletime.com.br/26/11/2026/pl-candidatos-agencias/"
+        },
+        {
+          "nome": "Agência iNFRA",
+          "url": "https://agenciainfra.com/blog/?p=50999"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-04-politica-4.jpg",
+        "legenda": "A senadora Eliziane Gama faz pronunciamento no plenário do Senado, em foto de arquivo",
+        "credito": "Ton Molina/Agência Senado",
+        "origem": "https://www12.senado.leg.br/noticias/materias/2026/11/18/eliziane-defende-ajuste-fiscal-e-preservacao-de-programas-sociais"
       }
     }
   ],
   "mundo": [
     {
-      "secao": "Paraguai",
-      "titulo": "Ex-primeira-dama do Paraguai, Leticia Ocampos, é presa por suspeita de lavagem de dinheiro no caso Ueno Bank",
-      "linhaFina": "O mandado cita sete pagamentos em dinheiro que somam US$ 350 mil, ligados a uma casa de veraneio. O marido, o ex-presidente Santiago Peña, já está em prisão preventiva.",
-      "resumo": "A ex-primeira-dama do Paraguai, Leticia Ocampos, foi presa na terça-feira (1º), em Assunção, por suspeita de enriquecimento ilícito e lavagem de dinheiro. O Ministério Público a denunciou na quarta. O marido, Santiago Peña, está em prisão preventiva.",
+      "secao": "Ucrânia",
+      "titulo": "Ataques russos atingem 14 regiões da Ucrânia; balanço de mortos vai de 17 a 24, e Zelensky cobra sanções",
+      "linhaFina": "A Revista Oeste cita 24 mortos e mais de 90 feridos, números do ministro do Interior ucraniano. A Gazeta do Povo fala em 17 mortos e dezenas de feridos.",
+      "resumo": "Ataques russos atingiram Kiev, Kharkiv e outras regiões da Ucrânia na quarta-feira. Os balanços divergem: 24 mortos, segundo a Oeste, e 17, segundo a Gazeta do Povo. O presidente Volodymyr Zelensky pediu sanções à Rússia.",
       "texto": [
-        "A ex-primeira-dama do Paraguai, Leticia Ocampos Villate, foi presa na terça-feira (1º), em sua casa em Assunção, por suspeita de enriquecimento ilícito e lavagem de dinheiro, segundo o Mixvale e a Hora do Povo. A ordem partiu do Ministério Público, que investiga o colapso do Ueno Bank. Ocampos é mulher do ex-presidente Santiago Peña, que cumpre prisão preventiva depois de ser afastado do cargo por impeachment.",
-        "Na quarta-feira (2), o Ministério Público a denunciou formalmente. O promotor Christian Benítez a acusa de enriquecimento ilícito, como cúmplice, e de lavagem de dinheiro, como coautora, segundo a CartaCapital. Segundo a Reuters, os promotores pediram que ela cumpra a prisão em casa. As fontes consultadas não informam quando a Justiça decide.",
-        "O mandado de prisão cita sete pagamentos em dinheiro, que somam US$ 350 mil, a uma empresa responsável pelo projeto de uma casa de veraneio do casal em San Bernardino, entre 2024 e 2026, segundo a Hora do Povo. Pela Reuters, a acusação diz que os valores foram escondidos em notas de venda a crédito que não combinam com a renda presidencial declarada.",
-        "A Metrópoles informa que a ex-primeira-dama também aparece em apurações sobre inconsistências patrimoniais e sobre pagamentos da construção da residência da família. Durante a operação, promotores fizeram buscas na casa, e o celular dela foi apreendido, segundo o Mixvale.",
-        "Do outro lado, o advogado Ricardo Preda disse na quarta que Ocampos não tem salário e que ele não poderia explicar a origem dos pagamentos, segundo a Reuters. A defesa ainda não apresentou, nas fontes consultadas, uma versão para os valores apontados pelo Ministério Público.",
-        "A prisão de Ocampos é mais um capítulo de uma crise que derrubou o marido em poucos dias. O Senado aprovou o impeachment de Peña em 6 de novembro, e a Justiça decretou a prisão preventiva dele no dia seguinte, segundo a Revista Oeste. Em 16 de novembro, foi determinada a transferência dele para uma prisão militar, segundo o Midiamax."
+        "Ataques russos contra a Ucrânia na quarta-feira (2) atingiram 14 regiões do país, incluindo a capital, Kiev, e deixaram ao menos 24 mortos e mais de 90 feridos, segundo a Revista Oeste. Os números foram divulgados pelo ministro do Interior ucraniano, Ivan Vyhivskyi, de acordo com a agência estatal Ukrinform, citada pela revista.",
+        "A Gazeta do Povo publicou um balanço menor: 17 mortos em diferentes regiões, com ataques a Kiev e a Kharkiv, danos a estruturas de transporte e de energia e dezenas de feridos. Os dois veículos descrevem o mesmo dia de bombardeios, e os textos consultados não explicam a diferença. Balanços de ataques desse tipo costumam subir ao longo do dia, à medida que as equipes de resgate retiram vítimas dos escombros, e o menor número pode ser de uma atualização anterior.",
+        "O presidente ucraniano, Volodymyr Zelensky, pediu mais sanções contra a Rússia, segundo a Gazeta do Povo. A cobrança aparece em outros momentos da guerra, que dura mais de quatro anos e segue sem acordo de paz, de acordo com a AFP, publicada pelo O Povo em julho.",
+        "A Oeste não informa quais regiões tiveram mais vítimas, e a Gazeta do Povo não detalha o número de feridos. O governo russo não aparece com declaração nos textos consultados."
       ],
       "fontes": [
         {
-          "nome": "Metrópoles",
-          "url": "https://www.metropoles.com/mundo/justica-prisao-de-leticia-ocampos-ex-primeira-dama-do-paraguai"
-        },
-        {
-          "nome": "CartaCapital",
-          "url": "https://cartacapital.com.br/mundo/mp-do-paraguai-indicia-ex-primeira-dama-por-enriquecimento-ilicito-e-lavagem-de-dinheiro"
-        },
-        {
-          "nome": "Mixvale",
-          "url": "https://www.mixvale.com.br/2026/12/02/ex-primeira-dama-do-paraguai-leticia-ocampos-e-presa-em-assuncao/"
-        },
-        {
-          "nome": "Hora do Povo",
-          "url": "https://horadopovo.com.br/ex-primeira-dama-do-paraguai-e-presa-por-suspeita-de-lavagem-de-dinheiro/"
-        },
-        {
-          "nome": "Reuters, via Global Banking & Finance",
-          "url": "https://www.globalbankingandfinance.com/paraguay-ex-first-lady-charged-illicit-enrichment-money/"
-        },
-        {
           "nome": "Revista Oeste",
-          "url": "https://revistaoeste.com/mundo/justica-decreta-prisao-preventiva-de-ex-presidente-do-paraguai/"
+          "url": "https://revistaoeste.com/mundo/ataques-russos-deixam-24-mortos-e-mais-de-90-feridos-na-ucrania/"
         },
         {
-          "nome": "Midiamax",
-          "url": "https://midiamax.com.br/mundo/2026/paraguai-justica-define-transferencia-pena-prisao-militar-apos-denuncias-privilegio/"
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/mundo/ataques-russos-matam-17-pessoas-em-diferentes-regioes-da-ucrania-zelensky-exige-sancoes/"
+        },
+        {
+          "nome": "O Povo (AFP)",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/07/24/amp/ao-menos-21-mortos-em-ataques-de-longo-alcance-na-russia-e-na-ucrania.html"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-03-mundo-1.jpg",
-        "legenda": "Ilustração gerada por IA: notas fiscais, chaves e maquete de casa de veraneio.",
+        "arquivo": "img/2026-12-04-mundo-1.jpg",
+        "legenda": "Ilustração gerada por IA: rua de cidade ucraniana com prédios danificados. Não mostra um local real.",
         "credito": "Imagem gerada por IA (ChatGPT)"
       }
     },
     {
-      "secao": "Espanha",
-      "titulo": "Supremo da Espanha começa a julgar os recursos contra a absolvição de Daniel Alves",
-      "linhaFina": "O Ministério Público e a acusação particular querem derrubar a decisão de março de 2025, que anulou a condenação a 4 anos e 6 meses. As fontes não informam quando a corte decide.",
-      "resumo": "O Tribunal Supremo da Espanha começou na terça-feira (1º) a analisar os recursos contra a absolvição de Daniel Alves, acusado de agressão sexual em uma boate de Barcelona. O Ministério Público e a acusação particular pedem que a decisão seja derrubada.",
+      "secao": "Estados Unidos",
+      "titulo": "Suprema Corte dos EUA analisa se estados e condados podem proibir o rifle AR-15; decisão deve sair até junho",
+      "linhaFina": "O tribunal tinha audiência marcada para quarta-feira sobre leis de Connecticut e do condado de Cook, em Illinois. Os desafiantes estimam 40 milhões de rifles desse tipo em mãos de americanos.",
+      "resumo": "A Suprema Corte dos Estados Unidos analisa se as proibições ao AR-15 em Connecticut e no condado de Cook violam a Segunda Emenda. A audiência estava marcada para quarta-feira, e a decisão é esperada até o fim de junho.",
       "texto": [
-        "O Tribunal Supremo da Espanha começou na terça-feira (1º) a analisar os recursos do Ministério Público e da acusação particular contra a absolvição do ex-lateral Daniel Alves, acusado de agressão sexual contra uma jovem em uma boate de Barcelona, segundo o Mixvale e a LFTV.",
-        "O que a corte pode fazer é limitado. Segundo o Mixvale, o Tribunal Supremo tem limites legais para reexaminar as provas do processo. As fontes consultadas não informam quando haverá decisão.",
-        "O recurso do Ministério Público sustenta que a decisão que absolveu o jogador violou o direito à tutela judicial efetiva, isto é, o direito fundamental de obter do Estado uma resposta da Justiça, segundo o Diário de Pernambuco. Para a CNN Brasil, o argumento é de que faltou uma resposta judicial justa.",
-        "Alves foi preso preventivamente em janeiro de 2023 e sentenciado em fevereiro de 2024, segundo a CNN Brasil. Ficou preso por cerca de 14 meses, segundo a LFTV. A condenação foi de quatro anos e seis meses de prisão por estupro, segundo o Soccerway.",
-        "Em março de 2025, o Tribunal Superior de Justiça da Catalunha anulou a sentença por unanimidade. A corte viu insuficiência de provas e descreveu o depoimento da denunciante como pouco confiável, segundo a Band e o Soccerway.",
-        "A Band lembra que a absolvição por falta de provas não significa que o relato da denunciante seja falso. A defesa de Alves pediu a absolvição durante o julgamento, segundo o Soccerway, e as fontes consultadas não trazem manifestação nova dos advogados."
+        "A Suprema Corte dos Estados Unidos analisa se as proibições ao rifle AR-15 e a armas semelhantes em Connecticut e no condado de Cook, em Illinois, violam a Segunda Emenda da Constituição, segundo a Gazeta do Povo, a Associated Press e o SCOTUSblog. A audiência de argumentos orais estava marcada para quarta-feira (2), e a decisão é esperada até o fim de junho. Os textos consultados não trazem o relato do que os ministros disseram na sessão.",
+        "A pergunta que o tribunal precisa responder, de acordo com o Chicago Sun-Times, é se a Segunda e a 14ª Emendas garantem o direito de possuir rifles semiautomáticos da plataforma AR-15 e similares. O condado de Cook proíbe esse tipo de arma desde 1993, e a lei lista mais de 100 rifles pelo nome, segundo a Bloomberg Law. Connecticut aprovou a sua depois do massacre da escola Sandy Hook, em 2012, em que um atirador com um rifle desse estilo matou 20 crianças e 6 adultos, segundo o SCOTUSblog.",
+        "Os desafiantes dizem que as armas são tão comuns que não podem ser proibidas. Uma pesquisa de 2026 citada por eles estima que os americanos tenham cerca de 40 milhões de rifles do tipo AR-15, segundo a Associated Press. O governo de Donald Trump apoia os defensores do direito às armas. Do outro lado, o condado de Cook afirma que, quando uma nova arma se mostra uma ameaça inaceitável à vida humana, os legisladores devem poder agir, e Connecticut e Cook sustentam que os rifles são perigosos o bastante para serem regulados.",
+        "O Chicago Sun-Times escreve que vários ministros já sinalizaram oposição a esse tipo de proibição, o que deu confiança aos defensores das armas antes da sessão. A decisão pode afetar leis parecidas em cerca de uma dúzia de estados, segundo a Associated Press. O WBEZ informa que os ministros só decidiriam depois da audiência se o condado de Cook continuaria no processo, mas que, mesmo sem ele, o tribunal poderia derrubar na prática proibições em todo o país."
       ],
       "fontes": [
         {
-          "nome": "Mixvale",
-          "url": "https://www.mixvale.com.br/2026/12/01/tribunal-supremo-da-espanha-analisa-recurso-contra-absolvicao-de-daniel-alves-em-barcelona/"
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/mundo/suprema-corte-dos-eua-avalia-se-estados-podem-proibir-o-rifle-ar-15/"
         },
         {
-          "nome": "LFTV",
-          "url": "https://lftv.com.br/2026/12/01/daniel-alves-pode-ter-absolvicao-anulada-apos-justica-da-espanha-voltar-a-analisar-caso-de-agressao-sexual/"
+          "nome": "Associated Press (Fox 13)",
+          "url": "https://www.fox13news.com/news/supreme-court-assault-weapons-violate-second-amendment"
         },
         {
-          "nome": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/11/11730173-suprema-corte-da-espanha-analisara-recurso-contra-absolvicao-de-daniel-alves-em-dezembro.html"
+          "nome": "SCOTUSblog",
+          "url": "https://www.scotusblog.com/2026/11/court-to-hear-major-gun-rights-case-on-whether-ar-15s-and-similar-semiautomatic-rifles-can-be-ba/"
         },
         {
-          "nome": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/daniel-alves-suprema-corte-espanhola-analisa-recurso-em-dezembro/"
+          "nome": "Chicago Sun-Times",
+          "url": "https://chicago.suntimes.com/us-supreme-court/2026/12/01/supreme-court-set-to-hear-landmark-challenge-to-cook-county-assault-weapons-ban"
         },
         {
-          "nome": "Band",
-          "url": "https://www.band.com.br/esportes/mp-da-espanha-vai-recorrer-de-decisao-que-absolveu-daniel-alves-em-caso-de-estupro"
+          "nome": "WBEZ",
+          "url": "https://www.wbez.org/nation-world/2026/12/01/supreme-court-set-to-hear-landmark-challenge-to-cook-county-assault-weapons-ban"
         },
         {
-          "nome": "Soccerway",
-          "url": "https://br.soccerway.com/noticias/recursos-contra-liberdade-condicional-de-daniel-alves-sao-rejeitados/8QbkfWJt"
+          "nome": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/us-law-week/supreme-court-will-consider-right-to-own-assault-weapons"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-03-mundo-2.jpg",
-        "legenda": "Daniel Alves durante o amistoso entre Escócia e Brasil, em Londres, em 27 de março de 2011, em foto de arquivo",
-        "credito": "Ronnie Macdonald",
-        "origem": "https://commons.wikimedia.org/wiki/File:Dani_Alves_-_Scotland_v_Brazil_-_March_2011.jpg",
-        "licenca": "https://creativecommons.org/licenses/by/2.0/",
-        "rotuloLicenca": "CC BY 2.0"
+        "arquivo": "img/2026-12-04-mundo-2.jpg",
+        "legenda": "Fachada oeste da Suprema Corte dos Estados Unidos, em Washington, em foto de arquivo",
+        "credito": "UpstateNYer/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:USSupremeCourtWestFacade.JPG",
+        "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "rotuloLicenca": "CC BY-SA 3.0"
+      }
+    },
+    {
+      "secao": "El Salvador",
+      "titulo": "El Salvador julga em massa mais de 560 supostos líderes do Barrio 18; a promotoria pede prisão perpétua",
+      "linhaFina": "Os réus respondem por quase 15 mil crimes. Organizações de direitos humanos criticam as sessões fechadas e dizem que o modelo limita a defesa.",
+      "resumo": "Um tribunal de El Salvador começou na terça-feira (1º) o julgamento coletivo de 563 supostos líderes da gangue Barrio 18, ou 564, segundo a agência. A promotoria pede prisão perpétua, e não há sentença.",
+      "texto": [
+        "Um tribunal de El Salvador começou na terça-feira (1º) o julgamento coletivo de supostos líderes da gangue Barrio 18, e a promotoria pede prisão perpétua, segundo a agência EFE, publicada pela Emisoras Unidas. O número de réus muda conforme a fonte: são 563 para a EFE e para o Arab News, e 564 para a Reuters, publicada pelo SBT News. Os textos só cobrem a abertura, e a sentença não foi anunciada.",
+        "Os réus respondem por mais de 14.400 crimes, segundo a EFE, ou por quase 15 mil, segundo a Reuters. Entre as acusações estão homicídio, extorsão, tráfico de armas e de pessoas, pertencimento a organização terrorista e rebelião, segundo a EFE. O promotor Max Muñoz disse que os atos classificados como terroristas minaram o Estado democrático, base da acusação de rebelião.",
+        "O julgamento corre no Tribunal Quinto contra o Crime Organizado de San Salvador, em um pavilhão da megaprisão de segurança máxima Cecot, segundo a EFE. Cerca de 474 réus estão presos e outros 90 são julgados à revelia, segundo Muñoz, citado pela Reuters. O Arab News descreve os acusados acorrentados pelas mãos e pelos pés.",
+        "É o segundo julgamento em massa do modelo criado pelas reformas penais de julho de 2023, segundo a EFE e o El Heraldo. O primeiro reuniu mais de 400 supostos líderes da MS-13 e, segundo a AP, publicada pela ABC News, teve as alegações finais em 15 de julho, com pedido de penas máximas. Os textos consultados não registram a sentença desse caso.",
+        "A prisão perpétua é possível por uma reforma constitucional aprovada em abril, segundo a Reuters. O presidente Nayib Bukele governa sob regime de exceção desde 2022, renovado várias vezes, e os homicídios oficiais caíram no período, de acordo com a mesma agência. Organizações de direitos humanos dizem que os julgamentos em massa limitam o acesso a advogados, que as sessões fechadas reduzem a fiscalização das provas e que há mortes em prisões superlotadas. Os textos consultados não trazem a resposta do governo a essas críticas."
+      ],
+      "fontes": [
+        {
+          "nome": "SBT News (Reuters)",
+          "url": "https://sbtnews.sbt.com.br/noticia/mundo/el-salvador-julga-564-supostos-lideres-da-gangue-barrio-18"
+        },
+        {
+          "nome": "Emisoras Unidas (EFE)",
+          "url": "https://emisorasunidas.com/internacionales/2026/12/01/el-salvador-juicio-masivo-contra-563-pandilleros/"
+        },
+        {
+          "nome": "Arab News",
+          "url": "https://www.arabnews.com/world/mass-trial-of-alleged-gang-members-starts-in-el-salvador-3014822"
+        },
+        {
+          "nome": "El Heraldo (Honduras)",
+          "url": "https://www.elheraldo.hn/mundo/comienza-el-salvador-juicio-masivo-contra-563-pandilleros-homicidios-rebelion-EJ32805908"
+        },
+        {
+          "nome": "ABC News (AP)",
+          "url": "https://abcnews.com/International/wireStory/mass-trial-ms-13-gang-members-el-salvador-134793962"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-04-mundo-3.jpg",
+        "legenda": "Ilustração gerada por IA: corredor de prisão de segurança máxima. Não é a prisão Cecot.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
       }
     }
   ],
   "cultura": [
     {
-      "secao": "Cinema",
-      "titulo": "Michael Caine, vencedor de dois Oscars e o Alfred de “Batman”, morre aos 93 anos em Londres",
-      "linhaFina": "A família disse que ele morreu pacificamente, em casa, ao lado da esposa, dos filhos e dos netos. A causa não foi divulgada. Ele estava aposentado desde 2023.",
-      "resumo": "O ator britânico Michael Caine morreu na terça-feira (1º), aos 93 anos, em Londres, segundo comunicado da família. Ele ganhou dois Oscars de coadjuvante e viveu o mordomo Alfred nos filmes de “Batman”. A causa da morte não foi divulgada.",
+      "secao": "Arte",
+      "titulo": "Limpeza do Juízo Final aponta um segundo autorretrato de Michelangelo e uma técnica de pincel de várias pontas",
+      "linhaFina": "O restaurador-chefe dos Museus do Vaticano propõe que o artista pintou como quem esculpe. O segundo rosto estaria na cena da ressurreição, a última parte pintada.",
+      "resumo": "Uma limpeza do Juízo Final, na Capela Sistina, removeu uma película de sal que cobria o afresco. Segundo especialistas ouvidos pela AP, a obra mostra um possível segundo autorretrato de Michelangelo e sinais de uma técnica nova.",
       "texto": [
-        "O ator britânico Sir Michael Caine morreu na terça-feira (1º), aos 93 anos, em Londres, segundo comunicado da família enviado à revista Deadline e à CNN. Ele morreu em casa, de forma pacífica, ao lado da esposa, dos filhos e dos netos. A causa da morte não foi divulgada, segundo o Terra.",
-        "Na nota, a família disse que ele partiu “como ele teria desejado: em casa”, segundo o Terra. Caine estava aposentado desde outubro de 2023, quando anunciou, aos 90 anos, que deixava a atuação, no mesmo mês em que seu último filme foi lançado, segundo a CNN Brasil.",
-        "Nascido Maurice Joseph Micklewhite, em 14 de março de 1933, em Rotherhithe, bairro de Londres, ele era filho de um cozinheiro e de uma faxineira, segundo o Terra. Cresceu em um ambiente humilde, com as dificuldades agravadas pelos bombardeios da Segunda Guerra Mundial. Deixou a escola aos 16 anos e cumpriu serviço militar obrigatório, inclusive na área de ocupação britânica de Berlim Ocidental.",
-        "A carreira passou dos filmes de guerra e dos thrillers de espionagem dos anos 1960 às comédias dos anos 1980 e aos grandes sucessos do século 21, segundo o Terra. Caine ganhou dois Oscars de Melhor Ator Coadjuvante, por “Hannah e Suas Irmãs”, de 1987, e por “Regras da Vida”, de 1999, e teve outras quatro indicações a Melhor Ator.",
-        "Para uma geração mais nova, ele foi Alfred Pennyworth, o mordomo de Bruce Wayne, nos filmes de “Batman”, segundo a CNN Brasil. O Terra lembra que ele também trabalhou com o diretor Christopher Nolan em “O Grande Truque”, “A Origem”, “Interestelar”, “Dunkirk” e “Tenet”.",
-        "Caine deixa a esposa, Shakira Baksh, com quem era casado desde 1973, além de filhas e netos, segundo o Terra. A CNN Brasil registra ainda que Pádua Moreira, a voz do ator no Brasil, morreu dois dias antes dele."
+        "Uma limpeza do afresco O Juízo Final, de Michelangelo, na Capela Sistina, removeu uma película branca de sal que cobria a pintura e trouxe duas novidades: sinais de uma técnica de pintura e um possível segundo autorretrato do artista, segundo a AP, publicada pelo La Nación, e a ACI Prensa. As duas são hipóteses de especialistas, e os textos consultados não apresentam prova definitiva de nenhuma.",
+        "A película se formou pela reação entre a umidade do suor dos visitantes e o carbonato de cálcio das paredes, segundo a AP. A limpeza especial durou um mês e foi feita no início do ano. A diretora dos Museus do Vaticano, Barbara Jatta, comparou a intervenção ao tratamento de uma catarata, segundo o Portal IN, que informa que a camada cobria os 180 metros quadrados do afresco. O Vaticano evita a palavra restauro porque a obra não está danificada, segundo a Neofeed.",
+        "Paolo Violini, restaurador-chefe dos Museus do Vaticano, propõe que Michelangelo usou um pincel de várias pontas para criar linhas paralelas cruzadas, com efeito tridimensional parecido com o da escultura, segundo a AP. Violini acredita que o artista fabricou o pincel, inspirado nos cinzéis de várias pontas usados na escultura. Nenhum pincel original sobreviveu, e Violini achou versões modernas à venda na internet. A técnica pode ter sido usada também no teto da Sistina, e a Capela Paulina poderia ser investigada.",
+        "O autorretrato mais conhecido está na pele esfolada de São Bartolomeu, à direita de Cristo. Segundo o curador Fabrizio Biferali, um segundo estaria no canto inferior esquerdo, na cena da ressurreição, a última parte pintada, em 1541, quando Michelangelo tinha 65 anos. Para Biferali, a limpeza confirmou a hipótese da historiadora Bernadine Barnes, segundo a AP. A ACI Prensa lembra que o artista caiu do andaime nos primeiros meses de 1541.",
+        "Nem todo especialista vê o segundo rosto do mesmo modo. William Wallace, da Universidade de Washington em St. Louis, considerou o autorretrato da ressurreição mais convincente que o de São Bartolomeu, porque nessa fase Michelangelo pensava na morte o tempo todo, segundo a AP. Wallace também achou convincente a hipótese do pincel.",
+        "O afresco foi encomendado em 1533 pelo papa Clemente VII e concluído em 1541, e Michelangelo morreu em 1564, segundo a AP. A restauração anterior foi de 1990 a 1994. O trabalho recente foi documentado em um livro dos Museus do Vaticano, Michelangelo 2026: The Extraordinary Conservation of the Last Judgment, segundo a Smithsonian Magazine."
       ],
       "fontes": [
         {
-          "nome": "Terra",
-          "url": "https://www.terra.com.br/diversao/gente/michael-caine-morre-aos-93-anos-ator-deixou-legado-marcante-no-cinema,37ec358c1f0e46676ecea529058cfd26805ohsb4.html"
+          "nome": "La Nación (AP)",
+          "url": "https://www.lanacion.com.ar/usa/recent-cleaning-of-michelangelos-the-last-judgement-reveals-new-technique-and-self-portrait-nid01122026/"
         },
         {
-          "nome": "Terra (perfil)",
-          "url": "https://www.terra.com.br/diversao/morre-michael-caine-o-cockney-que-virou-icone-do-cinema-britanico-e-internacional,623c1be8383b6d28f8fb65b96c37567exfuxj6d8.html"
+          "nome": "ACI Prensa (EWTN)",
+          "url": "https://www.ewtnnews.com/es/vaticano/miguel-angel-resucitado-sixtina-caida"
         },
         {
-          "nome": "Terra (luto)",
-          "url": "https://www.terra.com.br/diversao/gente/luto-famoso-ator-morre-aos-93-anos-cercado-pela-familia,cf2fdbe84c2f34c73f4264d2bfd018a9vctwvqyp.html"
+          "nome": "Neofeed",
+          "url": "https://neofeed.com.br/finde/obra-prima-de-michelangelo-renasce-com-agua-e-papel-vegetal-japones-na-capela-sistina/"
         },
         {
-          "nome": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/pop/cinema/morre-o-ator-michael-caine-ganhador-de-dois-oscars-diz-site/"
+          "nome": "Portal IN",
+          "url": "https://www.portalin.com.br/notas/capela-sistina-restaura-juizo-final-e-revela-impacto-silencioso-de-visitantes-na-obra-de-michelangelo/"
         },
         {
-          "nome": "CNN Brasil (quem foi)",
-          "url": "https://www.cnnbrasil.com.br/pop/cinema/alfred-guerra-e-oscars-quem-foi-o-ator-britanico-michael-caine/"
-        },
-        {
-          "nome": "Jornal Económico",
-          "url": "https://jornaleconomico.sapo.pt/noticias/ator-britanico-michael-caine-morre-aos-93-anos-em-londres/"
+          "nome": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/smart-news/michelangelo-used-these-custom-multi-headed-brushes-while-painting-the-last-judgment-to-replicate-his-intricate-sculpting-techniques-180989816/"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-03-cultura-1.jpg",
-        "legenda": "Michael Caine no Festival Internacional de Cinema de Viena, em 26 de outubro de 2012, em foto de arquivo",
-        "credito": "Manfred Werner/Tsui",
-        "origem": "https://commons.wikimedia.org/wiki/File:Michael_Caine_-_Viennale_2012_g.jpg",
-        "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "rotuloLicenca": "CC BY-SA 3.0"
+        "arquivo": "img/2026-12-04-cultura-1.jpg",
+        "legenda": "Ilustração gerada por IA: restauradora trabalha em um afresco abstrato. Não reproduz o Juízo Final.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    },
+    {
+      "secao": "Games",
+      "titulo": "Rayman Legends Retold e Dragon Quest Monsters abrem dezembro nos games; The Game Awards é dia 10",
+      "linhaFina": "O mês é mais leve depois de GTA VI, segundo o Olhar Digital. Seis jogos disputam o prêmio de Jogo do Ano.",
+      "resumo": "Rayman Legends Retold, Dragon Quest Monsters e Thief Remastered saem em 3 de dezembro, e Monster Hunter Wilds chega ao Switch 2 no dia 4. O The Game Awards é no dia 10, às 21h30, e Path of Exile 2 sai no dia 11.",
+      "texto": [
+        "Dezembro começa com Rayman Legends Retold, Dragon Quest Monsters: The Withered World e Thief: The Dark Project Remastered, todos com lançamento marcado para 3 de dezembro, segundo a Game Over Drive. Monster Hunter Wilds chega ao Switch 2 no dia seguinte, de acordo com a Game Over Drive e o Adrenaline.",
+        "Rayman Legends Retold é uma nova versão de Rayman Legends e sai para PC, PlayStation 5, Xbox Series X e S e Switch 2, segundo a Critical Hits. Uma demonstração gratuita já está disponível, e quem comprar a edição Digital Deluxe joga desde 1º de dezembro, de acordo com a Gamevicio.",
+        "O calendário é mais leve que o de novembro, mês do lançamento de GTA VI, segundo o Olhar Digital. A Game Over Drive acrescenta que, depois da última expansão de Nioh 3, no dia 17, as publishers não registram nenhum lançamento grande até o fim do ano.",
+        "Na segunda semana, Attack on Titan 3 chega em 10 de dezembro para PC, PS5, Xbox Series X e S e Switch 2, e Path of Exile 2 tem lançamento completo no dia 11, para PC, PS5 e Xbox Series X, segundo a Critical Hits. A Gamevicio informa que o jogo deixa o acesso antecipado e passa a ser gratuito.",
+        "No dia 10, às 21h30 no horário de Brasília, acontece o The Game Awards, em Los Angeles, com transmissão pelo YouTube, pela Twitch e, pela primeira vez, pelo Disney+, segundo a Rolling Stone e o Diário de Pernambuco. Disputam o prêmio de Jogo do Ano 007 First Light, Control Resonant, Grand Theft Auto VI, Phantom Blade Zero, Resident Evil Requiem e The Legend of Zelda: Ocarina of Time, segundo o Adrenaline. O voto é misto, com 90% do júri e 10% do público, de acordo com O Povo.",
+        "As datas podem mudar por decisão das desenvolvedoras e distribuidoras, segundo o Olhar Digital. Em alguns casos, as lojas brasileiras indicam datas diferentes das anunciadas no exterior, como Xenoblade Chronicles 3: Nintendo Switch 2 Edition, que o anúncio internacional marca para 10 de dezembro e as lojas, para o dia 9, segundo a Gamevicio."
+      ],
+      "fontes": [
+        {
+          "nome": "Game Over Drive",
+          "url": "https://gameoverdrive.com.br/lancamentos-jogos-dezembro-2026/"
+        },
+        {
+          "nome": "Adrenaline",
+          "url": "https://www.adrenaline.com.br/games/lancamentos-da-semana-rayman-monster-hunter-wilds-e-mais/"
+        },
+        {
+          "nome": "Critical Hits",
+          "url": "https://criticalhits.com.br/games/8-lancamentos-de-dezembro-de-2026-para-pc-e-consoles"
+        },
+        {
+          "nome": "Gamevicio",
+          "url": "https://www.gamevicio.com/?p=480247"
+        },
+        {
+          "nome": "Olhar Digital",
+          "url": "https://olhardigital.com.br/2026/11/30/games-e-consoles/lancamentos-jogos-dezembro-2026-calendario/"
+        },
+        {
+          "nome": "Rolling Stone",
+          "url": "https://rollingstone.com.br/?p=329331"
+        },
+        {
+          "nome": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/tecnologia/2026/11/11729369-the-game-awards-gta-6-lidera-indicacoes-mesmo-antes-do-lancamento-veja-lista-completa.html"
+        },
+        {
+          "nome": "Adrenaline (The Game Awards)",
+          "url": "https://www.adrenaline.com.br/games/the-game-awards-2026-indicados-categorias/"
+        },
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/vidaearte/2026/11/17/the-game-awards-2026-confira-a-lista-completa-de-indicados.html"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-04-cultura-2.jpg",
+        "legenda": "Ilustração gerada por IA: controle de videogame diante de uma cidade litorânea à noite.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
       }
     }
   ],
   "paraEntender": {
-    "titulo": "Como ler o PIB do terceiro trimestre",
+    "titulo": "Como ler o novo ajuste fiscal",
     "itens": [
-      "O que é. O PIB mede a produção de bens e serviços do país, e o IBGE o divulga a cada trimestre nas Contas Nacionais Trimestrais, segundo o Portal do Agronegócio.",
-      "Duas comparações. A queda de 0,4% é contra o segundo trimestre, com ajuste sazonal. Contra o terceiro trimestre de 2025, o PIB ainda subiu 1,1%, segundo o Portal do Agronegócio.",
-      "O que puxou para baixo. Os serviços caíram 0,4%, e o comércio, com recuo de 1,3%, foi o maior peso negativo, segundo a Gazeta do Povo.",
-      "O que subiu. A indústria cresceu 1,0% e a agropecuária, 0,6%, segundo a Gazeta do Povo.",
-      "Consumo e investimento. O consumo das famílias caiu 0,1% e a Formação Bruta de Capital Fixo, que mede os investimentos, caiu 0,7%, segundo o Mixvale.",
-      "Os juros. A Selic caiu de 15% para 13,75% em cinco cortes desde março, e o Banco Central parou em novembro, segundo a Gazeta do Povo.",
-      "As prévias. O IBC-Br, do Banco Central, apontou queda de 0,9% no trimestre, e o Monitor do PIB da FGV, de 0,2%. Os dois usam metodologia diferente da do IBGE."
+      "O que é uma PEC. É uma proposta de emenda à Constituição. Para ser aprovada, precisa de três quintos dos votos, em dois turnos, na Câmara e no Senado.",
+      "Pisos de saúde e educação. São valores mínimos de gasto que a Constituição obriga a cumprir. A Fazenda queria limitar o reajuste deles se a dívida subisse em relação ao PIB, e Lula barrou, segundo O Hoje.",
+      "Emendas parlamentares. O plano é cortar 30% das emendas individuais, de bancada e de comissão. A economia seria de cerca de R$ 17 bilhões, sobre R$ 57 bilhões previstos para 2027, segundo O Hoje.",
+      "Plano Moretti. Aprovado pelo Senado em novembro, prevê bloquear ao menos R$ 12,8 bilhões em 2027, segundo O Hoje.",
+      "Arcabouço fiscal. A regra atual permite que os gastos cresçam de 0,6% a 2,5% acima da inflação, segundo O Hoje.",
+      "Por que o mercado reage. A dúvida, segundo o Melhor Investimento, é quanto do ajuste de cerca de R$ 70 bilhões vai de fato melhorar as contas. Enquanto não houver texto, o câmbio e a bolsa se movem com a notícia do dia."
     ]
   },
   "breves": [
     {
-      "texto": "Games. Xenoblade Chronicles 3: Nintendo Switch 2 Edition chega nesta quinta-feira (3), segundo o Critical Hits e o Gamevicio.",
+      "texto": "Esporte. Botafogo e Internacional foram rebaixados para a Série B na última rodada do Brasileirão, na quarta-feira (2). O Botafogo perdeu por 4 a 0 para o Santos, na Vila Belmiro, e foi ultrapassado pelo Grêmio, que venceu o Mirassol por 1 a 0, segundo a Agência Brasil e a Revista Oeste.",
       "fonte": {
-        "nome": "Critical Hits",
-        "url": "https://criticalhits.com.br/games/8-lancamentos-de-dezembro-de-2026-para-pc-e-consoles"
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/inter-e-rebaixado-e-botafogo-cai-pela-4-vez"
       }
     },
     {
-      "texto": "Games. A cerimônia do The Game Awards 2026 será na quinta-feira da semana que vem (10), às 21h30 de Brasília. GTA 6 lidera com oito indicações, incluindo Jogo do Ano, segundo o Canaltech e a Rolling Stone Brasil.",
+      "texto": "Esporte. Rebeca Andrade ganhou o quinto Prêmio Brasil Olímpico e se tornou a maior vencedora da premiação, segundo a Agência Brasil.",
       "fonte": {
-        "nome": "Canaltech",
-        "url": "https://canaltech.com.br/games/the-game-awards-2026-gta-6-e-zelda-disputam-o-goty-veja-os-indicados/"
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/maior-vencedora-rebeca-andrade-e-penta-no-premio-brasil-olimpico"
+      }
+    },
+    {
+      "texto": "Segurança. Um vereador e policiais foram presos no Rio de Janeiro por ligação com milícia, segundo a Agência Brasil e a Revista Oeste.",
+      "fonte": {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rj-vereador-e-policiais-sao-presos-por-envolvimento-com-milicia"
+      }
+    },
+    {
+      "texto": "Tempo. A Defesa Civil do Rio monitora municípios atingidos por temporal, segundo a Agência Brasil, e uma frente fria traz chuvas intensas ao país nesta quinta-feira (3), segundo a Revista Oeste.",
+      "fonte": {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-monitora-municipios-atingidos-por-temporal"
       }
     }
   ],
   "editorial": {
     "secao": "Editorial",
     "linhaFina": "Opinião",
-    "resumo": "Uma cadeira do Supremo ficará vazia por mais de um ano porque o calendário do Senado não comporta uma sabatina. O custo já apareceu em empates na Primeira Turma. Quem escolhe o juiz deveria explicar por que isso pode esperar.",
-    "titulo": "Uma cadeira vazia por falta de calendário",
+    "resumo": "O governo decidiu na quinta o que não vai cortar, e o dólar subiu no mesmo dia. Um ajuste de R$ 70 bilhões só convence quando o texto existe, com números, prazos e votos.",
+    "titulo": "Um ajuste que ainda não tem texto",
     "texto": [
-      "Em maio, o ministro Wellington Dias chamou de “maluquice” a ideia de deixar a vaga do Supremo para 2027. Em dezembro, o governo aceitou exatamente isso. O presidente do Senado diz que não há tempo para uma sabatina antes do recesso, e Lula, segundo ele, concordou. Ninguém no Planalto explicou publicamente a mudança de posição.",
-      "Há um custo concreto, e ele já foi registrado: a vacância causou empates em julgamentos da Primeira Turma. Um tribunal que decide sobre eleição, orçamento e prisão não deveria funcionar com uma cadeira vazia por conveniência de calendário. Dois meses a mais significam mais processos decididos por maioria apertada ou sem desempate.",
-      "O argumento do tempo curto é verdadeiro e incompleto. O Senado achou espaço em novembro para votar o ajuste fiscal e achará em dezembro para o Orçamento. Prioridade é escolha, e a escolha foi não priorizar o Supremo. Também pesa o fato de que, a partir de fevereiro, a bancada do PL cresce, e o governo perde força para aprovar um nome. Quem lê o adiamento só como falta de calendário ignora a conta política.",
-      "O país não precisa de pressa, precisa de critério. Que Lula e o Senado digam em público quais são os requisitos, quem está em consideração e por que a vaga pode esperar. Escolher um ministro de tribunal que julga todo mundo exige transparência, e dispensar o debate por falta de tempo não ajuda ninguém."
+      "Na manhã de quinta-feira, no Alvorada, o presidente decidiu o que ficaria fora do ajuste fiscal. À tarde, o dólar subiu 1,77% e a bolsa caiu pelo terceiro dia. Nenhuma fonte afirma que uma coisa causou a outra, e seria desonesto dizer que sim. O que se pode dizer é que o mercado reage a incerteza, e a incerteza é o que o governo entregou.",
+      "O pacote de R$ 70 bilhões, com R$ 50 bilhões em cortes e R$ 20 bilhões em receitas, segundo o Jornal GGN, é um número de imprensa. O texto da PEC não foi enviado. A decisão de preservar os pisos de saúde e educação é defensável, e a mudança economizaria só R$ 3,5 bilhões em quatro anos, de acordo com O Hoje. Mas quem retira uma medida do pacote precisa mostrar o que entra no lugar.",
+      "O que entra no lugar, até aqui, é o corte de 30% nas emendas, cerca de R$ 17 bilhões. É uma medida que depende de quem recebe as emendas, e os presidentes das duas Casas estavam na sala. Negociar com o Congresso é o trabalho do governo. Mas um corte que só vale se os parlamentares votarem contra o próprio orçamento não pode ser contado como economia certa.",
+      "Em 12 de novembro, um dia depois de anunciar a etapa anterior, o governo viu o dólar subir 1,63%. Agora há um novo ministro a caminho da Fazenda, Luiz Carlos Trabuco, e a promessa de que ele participará das decisões até o fim do ano. A confiança de quem financia a dívida não vem de reuniões. Vem de um texto com números, prazos e o nome de quem paga."
     ]
   }
 }
