@@ -194,7 +194,8 @@ def pagina(template, pid, titulo, desc, img, artigo, rotulo, data):
 <link rel="canonical" href="{url}">
 <script type="application/ld+json">{jsonld}</script>"""
     html_pagina = CARD_HEAD.sub(lambda _: meta, template, count=1)
-    onesignal = ('\n<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>\n'
+    onesignal = ('\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2999691612248366" crossorigin="anonymous"></script>\n'
+                 '<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>\n'
                  '<script>\n'
                  '  window.OneSignalDeferred = window.OneSignalDeferred || [];\n'
                  '  OneSignalDeferred.push(async function(OneSignal) {\n'
