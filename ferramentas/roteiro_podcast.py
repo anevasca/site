@@ -48,7 +48,7 @@ def roteiro(ed, colunas):
     quando = f"{DIAS[d.weekday()]}, {d.day} de {MESES[d.month - 1]}"
     M, J, R = "MARESSA", "JUNIOR", []
     m = ed.get("manchete") or {}
-    outras = ed.get("politica", []) + ed.get("destaques", []) + ed.get("mundo", []) + ed.get("cultura", [])
+    outras = sum((ed.get(k, []) for k in ("politica", "destaques", "mundo", "negocios", "tecnologia", "cultura", "marketing", "moda", "filosofia")), [])
     R.append((M, f"Bom dia. Hoje é {quando}. Este é o Nevasca em 10 minutos, o resumo do dia do jornal A Nevasca. Eu sou Maressa Neves."))
     R.append((J, "E eu sou Junior Neves. Os destaques desta edição."))
     for i, t in enumerate([m.get("titulo")] + [x["titulo"] for x in outras[:4]]):
@@ -57,7 +57,10 @@ def roteiro(ed, colunas):
               pontua(m.get("resumo") or m.get("linhaFina") or (m.get("texto") or [""])[0])))
     vez = 1
     for abertura, itens in (("Em Brasília.", ed.get("politica")), ("Na economia.", ed.get("destaques")),
-                            ("No mundo.", ed.get("mundo")), ("Cultura e games.", ed.get("cultura"))):
+                            ("No mundo.", ed.get("mundo")), ("Em negócios.", ed.get("negocios")),
+                            ("Em tecnologia.", ed.get("tecnologia")), ("Cultura e games.", ed.get("cultura")),
+                            ("Em marketing e publicidade.", ed.get("marketing")), ("Na moda.", ed.get("moda")),
+                            ("Em teologia e filosofia.", ed.get("filosofia"))):
         for j, a in enumerate(itens or []):
             quem = M if vez % 2 else J
             vez += 1
