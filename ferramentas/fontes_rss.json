@@ -50,5 +50,446 @@
     "url": "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/noticias?ano={ano}",
     "prioridade": 2,
     "observacao": "Confirmado ao vivo em 27/11/2026 (rodando no Actions). O \"{ano}\" vira o ano de hoje sozinho (ver coletar_pauta.py)."
+  },
+  {
+    "nome": "Jovem Pan",
+    "url": "https://jovempan.com.br/feed",
+    "prioridade": 1,
+    "secao": "política e Brasil",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Poder360",
+    "url": "https://www.poder360.com.br/feed/",
+    "prioridade": 1,
+    "secao": "política e economia",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Revista Crusoé",
+    "url": "https://crusoe.com.br/feed/",
+    "prioridade": 1,
+    "secao": "política",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "CNN Brasil",
+    "url": "https://www.cnnbrasil.com.br/feed/",
+    "prioridade": 2,
+    "secao": "geral",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Gazeta do Povo (República)",
+    "url": "https://www.gazetadopovo.com.br/feed/rss/republica.xml",
+    "prioridade": 1,
+    "secao": "política",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Gazeta do Povo (Economia)",
+    "url": "https://www.gazetadopovo.com.br/feed/rss/economia.xml",
+    "prioridade": 1,
+    "secao": "economia",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Gazeta do Povo (Mundo)",
+    "url": "https://www.gazetadopovo.com.br/feed/rss/mundo.xml",
+    "prioridade": 1,
+    "secao": "mundo",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "BBC News Brasil",
+    "url": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+    "prioridade": 2,
+    "secao": "mundo",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "DW Brasil",
+    "url": "https://rss.dw.com/rdf/rss-br-all",
+    "prioridade": 2,
+    "secao": "mundo",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "InfoMoney",
+    "url": "https://www.infomoney.com.br/feed/",
+    "prioridade": 2,
+    "secao": "economia",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Agência Brasil (Política)",
+    "url": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml",
+    "prioridade": 2,
+    "secao": "política",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Agência Brasil (Economia)",
+    "url": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
+    "prioridade": 2,
+    "secao": "economia",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Agência Brasil (Internacional)",
+    "url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
+    "prioridade": 2,
+    "secao": "mundo",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Agência Brasil (Cultura)",
+    "url": "https://agenciabrasil.ebc.com.br/rss/cultura/feed.xml",
+    "prioridade": 2,
+    "secao": "cultura",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Gazeta do Povo (Cultura)",
+    "url": "https://www.gazetadopovo.com.br/feed/rss/cultura.xml",
+    "prioridade": 2,
+    "secao": "cultura",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "IGN Brasil",
+    "url": "https://br.ign.com/feed.xml",
+    "prioridade": 2,
+    "secao": "games",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Tecmundo",
+    "url": "https://rss.tecmundo.com.br/feed",
+    "prioridade": 2,
+    "secao": "games e tecnologia",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Supremo Tribunal Federal",
+    "url": "https://noticias.stf.jus.br/feed/",
+    "prioridade": 2,
+    "secao": "STF",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Flow Games",
+    "url": "https://flowgames.gg/feed/",
+    "prioridade": 1,
+    "secao": "games",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "IGN (internacional)",
+    "url": "https://feeds.feedburner.com/ign/games-all",
+    "prioridade": 1,
+    "secao": "games",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "GameSpot",
+    "url": "https://www.gamespot.com/feeds/news/",
+    "prioridade": 1,
+    "secao": "games",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Eurogamer",
+    "url": "https://www.eurogamer.net/feed",
+    "prioridade": 1,
+    "secao": "games",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Kotaku",
+    "url": "https://kotaku.com/rss",
+    "prioridade": 2,
+    "secao": "games",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Polygon",
+    "url": "https://www.polygon.com/rss/index.xml",
+    "prioridade": 2,
+    "secao": "games",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "PC Gamer",
+    "url": "https://www.pcgamer.com/rss/",
+    "prioridade": 2,
+    "secao": "games",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/feed",
+    "prioridade": 2,
+    "secao": "games",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "VGC",
+    "url": "https://www.videogameschronicle.com/feed/",
+    "prioridade": 1,
+    "secao": "games",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Game Informer",
+    "url": "https://gameinformer.com/rss.xml",
+    "prioridade": 2,
+    "secao": "games",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Gematsu",
+    "url": "https://www.gematsu.com/feed",
+    "prioridade": 2,
+    "secao": "games",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Nintendo Life",
+    "url": "https://www.nintendolife.com/feeds/latest",
+    "prioridade": 2,
+    "secao": "games",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Push Square",
+    "url": "https://www.pushsquare.com/feeds/latest",
+    "prioridade": 2,
+    "secao": "games",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "GameBlast",
+    "url": "https://www.gameblast.com.br/feeds/posts/default?alt=rss",
+    "prioridade": 2,
+    "secao": "games",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Adrenaline",
+    "url": "https://adrenaline.com.br/feed/",
+    "prioridade": 3,
+    "secao": "games",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Eurogamer Brasil",
+    "url": "https://www.eurogamer.pt/feed",
+    "prioridade": 3,
+    "secao": "games",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Variety",
+    "url": "https://variety.com/feed/",
+    "prioridade": 1,
+    "secao": "cinema",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "The Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/feed/",
+    "prioridade": 1,
+    "secao": "cinema",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Deadline",
+    "url": "https://deadline.com/feed/",
+    "prioridade": 1,
+    "secao": "cinema",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "IndieWire",
+    "url": "https://www.indiewire.com/feed/",
+    "prioridade": 2,
+    "secao": "cinema",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Canaltech",
+    "url": "https://canaltech.com.br/rss/",
+    "prioridade": 1,
+    "secao": "tecnologia",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Tecnoblog",
+    "url": "https://tecnoblog.net/feed/",
+    "prioridade": 1,
+    "secao": "tecnologia",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Olhar Digital",
+    "url": "https://olhardigital.com.br/feed/",
+    "prioridade": 2,
+    "secao": "tecnologia",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Showmetech",
+    "url": "https://www.showmetech.com.br/feed/",
+    "prioridade": 3,
+    "secao": "tecnologia",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "TechCrunch",
+    "url": "https://techcrunch.com/feed/",
+    "prioridade": 1,
+    "secao": "tecnologia",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "The Verge",
+    "url": "https://www.theverge.com/rss/index.xml",
+    "prioridade": 1,
+    "secao": "tecnologia",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Ars Technica",
+    "url": "https://feeds.arstechnica.com/arstechnica/index",
+    "prioridade": 2,
+    "secao": "tecnologia",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Wired",
+    "url": "https://www.wired.com/feed/rss",
+    "prioridade": 2,
+    "secao": "tecnologia",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Exame",
+    "url": "https://exame.com/feed/",
+    "prioridade": 1,
+    "secao": "negocios",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "NeoFeed",
+    "url": "https://neofeed.com.br/feed/",
+    "prioridade": 1,
+    "secao": "negocios",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Startups.com.br",
+    "url": "https://startups.com.br/feed/",
+    "prioridade": 2,
+    "secao": "negocios",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Forbes Brasil",
+    "url": "https://forbes.com.br/feed/",
+    "prioridade": 2,
+    "secao": "negocios",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Brazil Journal",
+    "url": "https://braziljournal.com/feed/",
+    "prioridade": 2,
+    "secao": "negocios",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Meio & Mensagem",
+    "url": "https://www.meioemensagem.com.br/feed",
+    "prioridade": 1,
+    "secao": "marketing e publicidade",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Propmark",
+    "url": "https://propmark.com.br/feed/",
+    "prioridade": 1,
+    "secao": "marketing e publicidade",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Adweek",
+    "url": "https://www.adweek.com/feed/",
+    "prioridade": 1,
+    "secao": "marketing e publicidade",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Digiday",
+    "url": "https://digiday.com/feed/",
+    "prioridade": 2,
+    "secao": "marketing e publicidade",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Marketing Dive",
+    "url": "https://www.marketingdive.com/feeds/news/",
+    "prioridade": 3,
+    "secao": "marketing e publicidade",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Elle Brasil",
+    "url": "https://elle.com.br/feed",
+    "prioridade": 2,
+    "secao": "moda",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Harper's Bazaar Brasil",
+    "url": "https://harpersbazaar.uol.com.br/feed/",
+    "prioridade": 2,
+    "secao": "moda",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Glamour Brasil",
+    "url": "https://revistaglamour.globo.com/rss/glamour/",
+    "prioridade": 2,
+    "secao": "moda",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "WWD",
+    "url": "https://wwd.com/feed/",
+    "prioridade": 1,
+    "secao": "moda",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Vogue (internacional)",
+    "url": "https://www.vogue.com/feed/rss",
+    "prioridade": 2,
+    "secao": "moda",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Fashionista",
+    "url": "https://fashionista.com/.rss/full/",
+    "prioridade": 3,
+    "secao": "moda",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
+  },
+  {
+    "nome": "Elle (internacional)",
+    "url": "https://www.elle.com/rss/all.xml/",
+    "prioridade": 3,
+    "secao": "moda",
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   }
 ]

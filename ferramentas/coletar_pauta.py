@@ -13,7 +13,7 @@ com código 1) se NENHUMA fonte respondeu.
 Uso:
     python3 ferramentas/coletar_pauta.py [--horas 20] [--data AAAA-MM-DD]
 
---horas: só guarda itens publicados nas últimas N horas (padrão: 20,
+--horas: só guarda itens publicados nas últimas N horas (padrão: 30,
          pensado para cobrir desde a rotina do dia anterior). Item sem
          data reconhecida entra mesmo assim, marcado como tal.
 --data:  nome do arquivo de saída; padrão é a data de hoje em
@@ -154,7 +154,7 @@ def coletar_fonte(fonte, avisos, agora):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--horas", type=int, default=20)
+    ap.add_argument("--horas", type=int, default=30)
     ap.add_argument("--data", type=str, default=None)
     args = ap.parse_args()
 
@@ -181,6 +181,7 @@ def main():
             candidatas.append({
                 "fonte": fonte["nome"],
                 "prioridade": fonte.get("prioridade", 9),
+                "secao": fonte.get("secao"),
                 "titulo": item["titulo"],
                 "link": item.get("link"),
                 "resumo": item.get("resumo") or "",
