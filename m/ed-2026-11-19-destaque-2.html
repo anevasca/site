@@ -348,6 +348,29 @@ window.goatcounter={path:function(){return location.pathname+location.hash},no_o
 window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(location.hash))return;if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:location.pathname+location.hash})});
 </script>
 <script data-goatcounter="https://anevasca.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "c974da5a-5696-4663-8c14-ebee37f06c22",
+      notifyButton: { enable: false },
+      allowLocalhostAsSecureOrigin: false,
+    });
+  });
+</script>
+
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "c974da5a-5696-4663-8c14-ebee37f06c22",
+      notifyButton: { enable: false },
+      allowLocalhostAsSecureOrigin: false,
+    });
+  });
+</script>
 </head>
 <body data-artigo="ed-2026-11-19-destaque-2">
 <div class="wrap">
