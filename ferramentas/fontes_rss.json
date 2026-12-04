@@ -444,73 +444,52 @@
     "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
-    "nome": "Vogue Brasil",
-    "url": "https://vogue.globo.com/rss/vogue/",
-    "prioridade": 1,
-    "secao": "moda",
-    "observacao": "NOVA: a testar no Actions."
-  },
-  {
     "nome": "Elle Brasil",
     "url": "https://elle.com.br/feed",
     "prioridade": 2,
     "secao": "moda",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "Harper's Bazaar Brasil",
     "url": "https://harpersbazaar.uol.com.br/feed/",
     "prioridade": 2,
     "secao": "moda",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "Glamour Brasil",
     "url": "https://revistaglamour.globo.com/rss/glamour/",
     "prioridade": 2,
     "secao": "moda",
-    "observacao": "NOVA: a testar no Actions."
-  },
-  {
-    "nome": "FashionNetwork Brasil",
-    "url": "https://br.fashionnetwork.com/rss/news.xml",
-    "prioridade": 2,
-    "secao": "moda",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "WWD",
     "url": "https://wwd.com/feed/",
     "prioridade": 1,
     "secao": "moda",
-    "observacao": "NOVA: a testar no Actions."
-  },
-  {
-    "nome": "Business of Fashion",
-    "url": "https://www.businessoffashion.com/arc/outboundfeeds/rss/",
-    "prioridade": 1,
-    "secao": "moda",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "Vogue (internacional)",
     "url": "https://www.vogue.com/feed/rss",
     "prioridade": 2,
     "secao": "moda",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "Fashionista",
     "url": "https://fashionista.com/.rss/full/",
     "prioridade": 3,
     "secao": "moda",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
     "nome": "Elle (internacional)",
     "url": "https://www.elle.com/rss/all.xml/",
     "prioridade": 3,
     "secao": "moda",
-    "observacao": "NOVA: a testar no Actions."
+    "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   }
 ]
