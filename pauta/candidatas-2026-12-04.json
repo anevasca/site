@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-04T14:38:18.550942-03:00",
+  "gerado_em": "2026-12-04T14:51:44.254120-03:00",
   "janela_horas": 30,
   "avisos": [
-    "Revista Oeste: XML não bem formado em https://revistaoeste.com/feed/, tentando modo tolerante (unbound prefix: line 105, column 67)",
+    "Revista Oeste: XML não bem formado em https://revistaoeste.com/feed/, tentando modo tolerante (unbound prefix: line 76, column 67)",
     "Paulo Figueiredo Show: https://realpfigueiredo.substack.com/feed: HTTP Error 403: Forbidden",
     "Agência Câmara de Notícias: https://www2.camara.leg.br/agencia-app/agenciaCamaraRSS: HTTP Error 404: Not Found",
     "Agência Câmara de Notícias: https://www2.camara.leg.br/agencia-app/agenciaCamaraRSS/POLITICA: HTTP Error 404: Not Found",
@@ -10,11 +10,7 @@
     "Agência Senado: XML não bem formado em https://www12.senado.leg.br/noticias/ultimas/RSS, tentando modo tolerante (mismatched tag: line 184, column 2)",
     "Agência Senado: https://www12.senado.leg.br/noticias/ultimas/RSS: respondeu, mas sem itens reconhecíveis",
     "Agência IBGE de Notícias: https://agenciadenoticias.ibge.gov.br/agencia-rss: HTTP Error 503: Service Unavailable",
-    "Vogue Brasil: XML não bem formado em https://vogue.globo.com/rss/vogue/, tentando modo tolerante (not well-formed (invalid token): line 1, column 0)",
-    "Vogue Brasil: https://vogue.globo.com/rss/vogue/: respondeu, mas sem itens reconhecíveis",
-    "Elle Brasil: XML não bem formado em https://elle.com.br/feed, tentando modo tolerante (not well-formed (invalid token): line 406, column 63)",
-    "FashionNetwork Brasil: https://br.fashionnetwork.com/rss/news.xml: HTTP Error 403: Forbidden",
-    "Business of Fashion: https://www.businessoffashion.com/arc/outboundfeeds/rss/: HTTP Error 403: Forbidden"
+    "Elle Brasil: XML não bem formado em https://elle.com.br/feed, tentando modo tolerante (not well-formed (invalid token): line 406, column 63)"
   ],
   "candidatas": [
     {
@@ -105,6 +101,42 @@
       "titulo": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
       "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
       "resumo": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Exame",
+      "prioridade": 1,
+      "secao": "negocios",
+      "titulo": "De servidor público a CEO: ele trocou governo pelo impacto e hoje comanda empresa com 6 Impact Hubs",
+      "link": "https://exame.com/carreira/de-servidor-publico-a-ceo-ele-trocou-governo-pelo-impacto-e-hoje-comanda-empresa-com-6-impact-hubs/",
+      "resumo": "Rodrigo Gaspar, ex-co-CEO do Sistema B Brasil, conta como um conselho fiscal exigente o levou a estudar finanças estratégicas e por que agora aposta no impacto no Centro-Oeste, Norte e Nordeste",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Exame",
+      "prioridade": 1,
+      "secao": "negocios",
+      "titulo": "Primavera Sound SP: veja line-up, local, como chegar e o que levar",
+      "link": "https://exame.com/pop/primavera-sound-sp-veja-line-up-local-como-chegar-e-o-que-levar/",
+      "resumo": "FKA twigs, Lily Allen e Arca também se apresentam em Interlagos. Veja os horários por palco e as regras para levar água e comida",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Exame",
+      "prioridade": 1,
+      "secao": "negocios",
+      "titulo": "LinkedIn aperta o cerco contra posts de IA, mas textos automáticos continuam em alta na rede",
+      "link": "https://exame.com/inteligencia-artificial/linkedin-aperta-o-cerco-contra-posts-de-ia-mas-textos-automaticos-continuam-em-alta-na-rede/",
+      "resumo": "Levantamento indica que cerca de 45% das publicações analisadas têm texto gerado total ou parcialmente por IA, apesar das medidas da rede social",
+      "publicado_em": null
+    },
+    {
+      "fonte": "Exame",
+      "prioridade": 1,
+      "secao": "negocios",
+      "titulo": "Vídeo de corrida termina com 14 atletas presos e multa milionária no Chile; entenda o caso",
+      "link": "https://exame.com/esporte/video-de-corrida-termina-com-14-atletas-presos-e-multa-milionaria-no-chile-entenda-o-caso/",
+      "resumo": "Grupo francês invadiu sítio arqueológico no Atacama para gravar campanha de marca esportiva; Justiça determinou pagamento de multa e expulsão do país por três anos",
       "publicado_em": null
     },
     {
@@ -295,51 +327,6 @@
       "link": "https://exame.com/marketing/stella-artois-amplia-presenca-no-tenis-com-patrocinio-ao-sao-paulo-super-match/",
       "resumo": "Marca da Ambev leva bar e experiências ao evento para reforçar associação com torneios internacionais e o segmento premium",
       "publicado_em": null
-    },
-    {
-      "fonte": "Exame",
-      "prioridade": 1,
-      "secao": "negocios",
-      "titulo": "GP de Abu Dhabi de Fórmula 1: veja horário e onde assistir à classificação ao vivo",
-      "link": "https://exame.com/esporte/gp-de-abu-dhabi-de-formula-1-veja-horario-e-onde-assistir-a-classificacao-ao-vivo/",
-      "resumo": "Fórmula 1 encerra a temporada de 2026 no Circuito de Yas Marina, em Abu Dhabi, neste fim de semana; a classificação acontece na manhã de sábado",
-      "publicado_em": null
-    },
-    {
-      "fonte": "Exame",
-      "prioridade": 1,
-      "secao": "negocios",
-      "titulo": "Por que os EUA querem trocar os cadeados digitais da internet",
-      "link": "https://exame.com/tecnologia/por-que-os-eua-querem-trocar-os-cadeados-digitais-da-internet/",
-      "resumo": "Avanços da IA levaram autoridades americanas a acelerar a adoção de novos padrões de criptografia. O governo não vê uma ameaça generalizada imediata.",
-      "publicado_em": null
-    },
-    {
-      "fonte": "Exame",
-      "prioridade": 1,
-      "secao": "negocios",
-      "titulo": "5 bares de São Paulo para assistir a Palmeiras e Grêmio",
-      "link": "https://exame.com/pop/5-bares-de-sao-paulo-para-assistir-a-palmeiras-e-gremio/",
-      "resumo": "Bares da Vila Madalena e do Centro montam telões e cardápios especiais para a primeira decisão do torneio em jogo único, no domingo, 6, às 16h",
-      "publicado_em": null
-    },
-    {
-      "fonte": "Exame",
-      "prioridade": 1,
-      "secao": "negocios",
-      "titulo": "Do WhatsApp aos bancos, por que a internet tem pressa para trocar sua criptografia",
-      "link": "https://exame.com/inteligencia-artificial/criptografia-pos-quantica-whatsapp-bancos/",
-      "resumo": "Governos e empresas aceleram a adoção de criptografia pós-quântica para proteger dados que precisam permanecer sigilosos por anos e sistemas que podem levar décadas para ser substituídos.",
-      "publicado_em": null
-    },
-    {
-      "fonte": "Eurogamer",
-      "prioridade": 1,
-      "secao": "games",
-      "titulo": "Rockstar employees reportedly \"spooked\" by fears their GTA 6 bonuses could be impacted by voting to recognise union",
-      "link": "https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb",
-      "resumo": "A new investigation into the failed vote for union recognition at Rockstar Games has discovered that staff were \"spooked\" from supporting the union by suggestions their Grand Theft Auto 6 -related bonuses would be in jeopardy if they did. Read more",
-      "publicado_em": "2026-12-03T11:47:00+00:00"
     },
     {
       "fonte": "Eurogamer",
@@ -889,15 +876,6 @@
       "link": "https://tecnoblog.net/noticias/mercado-de-tablets-piratas-cresceu-50-no-brasil-diz-abinee/",
       "resumo": "Entidade estima que 300 mil aparelhos foram vendidos fora do mercado oficial em 2026. No setor de smartphones, mercado irregular recuou de 15% para 13%. Mercado de tablets piratas cresceu 50% no Brasil, diz Abinee",
       "publicado_em": "2026-12-03T16:43:08+00:00"
-    },
-    {
-      "fonte": "Canaltech",
-      "prioridade": 1,
-      "secao": "tecnologia",
-      "titulo": "Jogo do Homem de Ferro reaparece com trailer e gameplay 'inovadora' de voo",
-      "link": "https://canaltech.com.br/games/jogo-do-homem-de-ferro-reaparece-com-trailer-e-gameplay-inovadora-de-voo/",
-      "resumo": "Jogo do Homem de Ferro reaparece com trailer e gameplay &apos;inovadora&apos; de voo A Electronic Arts lan&ccedil;ou nesta quinta-feira (3) o primeiro trailer de Marvel's Iron Man, jogo do Homem de Ferro que chega para PC, PlayStation 5 e XBOX Series em 2027. Al&eacute;m disso, a EA anunciou um even",
-      "publicado_em": "2026-12-03T16:47:24+00:00"
     },
     {
       "fonte": "Canaltech",
@@ -2442,18 +2420,18 @@
       "fonte": "Gazeta do Povo",
       "prioridade": 1,
       "secao": null,
-      "titulo": "Fachin cobra PF sobre STF e Vorcaro. Quatro atos de Fachin que favorecem abusos",
-      "link": "https://www.gazetadopovo.com.br/opiniao/bom-dia/fachin-cobra-pf-sobre-stf-e-vorcaro-quatro-atos-de-fachin-que-favorecem-abusos/",
-      "resumo": "Fachin cobra PF sobre STF e Vorcaro. Quatro atos de Fachin que favorecem abusos. Leia mais na Gazeta do Povo",
+      "titulo": "Além de jovens que leem bem, como formar uma sociedade que queira ler?",
+      "link": "https://www.gazetadopovo.com.br/opiniao/artigos/alem-de-jovens-que-leem-bem-como-formar-uma-sociedade-que-queira-ler/",
+      "resumo": "Proficiência é indispensável, mas uma cultura leitora depende também de curiosidade, repertório, prazer e autonomia. Leia na Gazeta do Povo.",
       "publicado_em": "2026-12-04T09:00:00+00:00"
     },
     {
       "fonte": "Gazeta do Povo",
       "prioridade": 1,
       "secao": null,
-      "titulo": "Além de jovens que leem bem, como formar uma sociedade que queira ler?",
-      "link": "https://www.gazetadopovo.com.br/opiniao/artigos/alem-de-jovens-que-leem-bem-como-formar-uma-sociedade-que-queira-ler/",
-      "resumo": "Proficiência é indispensável, mas uma cultura leitora depende também de curiosidade, repertório, prazer e autonomia. Leia na Gazeta do Povo.",
+      "titulo": "Fachin cobra PF sobre STF e Vorcaro. Quatro atos de Fachin que favorecem abusos",
+      "link": "https://www.gazetadopovo.com.br/opiniao/bom-dia/fachin-cobra-pf-sobre-stf-e-vorcaro-quatro-atos-de-fachin-que-favorecem-abusos/",
+      "resumo": "Fachin cobra PF sobre STF e Vorcaro. Quatro atos de Fachin que favorecem abusos. Leia mais na Gazeta do Povo",
       "publicado_em": "2026-12-04T09:00:00+00:00"
     },
     {
@@ -2676,18 +2654,18 @@
       "fonte": "Gazeta do Povo",
       "prioridade": 1,
       "secao": null,
-      "titulo": "José Guilherme Merquior: paixão pela razão",
-      "link": "https://www.gazetadopovo.com.br/vozes/jose-pio-martins/jose-guilherme-merquior-liberalismo/",
-      "resumo": "José Guilherme Merquior defendia o liberalismo econômico, sem descuidar da questão social.",
+      "titulo": "“Dai a César o que é de César”: controvérsias sobre o imposto do pecado",
+      "link": "https://www.gazetadopovo.com.br/opiniao/artigos/dai-a-cesar-o-que-e-de-cesar-controversias-sobre-o-imposto-do-pecado/",
+      "resumo": "O imposto seletivo nasceu com uma visão paternalista, que duvida que a população seja capaz de fazer boas escolhas. Leia na Gazeta do Povo.",
       "publicado_em": "2026-12-04T11:00:00+00:00"
     },
     {
       "fonte": "Gazeta do Povo",
       "prioridade": 1,
       "secao": null,
-      "titulo": "“Dai a César o que é de César”: controvérsias sobre o imposto do pecado",
-      "link": "https://www.gazetadopovo.com.br/opiniao/artigos/dai-a-cesar-o-que-e-de-cesar-controversias-sobre-o-imposto-do-pecado/",
-      "resumo": "O imposto seletivo nasceu com uma visão paternalista, que duvida que a população seja capaz de fazer boas escolhas. Leia na Gazeta do Povo.",
+      "titulo": "José Guilherme Merquior: paixão pela razão",
+      "link": "https://www.gazetadopovo.com.br/vozes/jose-pio-martins/jose-guilherme-merquior-liberalismo/",
+      "resumo": "José Guilherme Merquior defendia o liberalismo econômico, sem descuidar da questão social.",
       "publicado_em": "2026-12-04T11:00:00+00:00"
     },
     {
@@ -3366,15 +3344,6 @@
       "publicado_em": "2026-12-04T14:12:54+00:00"
     },
     {
-      "fonte": "Jovem Pan",
-      "prioridade": 1,
-      "secao": "política e Brasil",
-      "titulo": "Após proibir bets, governo Lula mantém autorização para patrocínios na Copa do Mundo Feminina",
-      "link": "https://jovempan.com.br/esportes/apos-proibir-bets-governo-lula-mantem-autorizacao-para-patrocinios-na-copa-do-mundo-feminina/",
-      "resumo": "Medida provisória assinada pelo presidente em setembro revogou dispositivo que permitia a exploração de apostas durante o Mundial de 2027, mas preservou artigo que autoriza a exposição das marcas",
-      "publicado_em": "2026-12-04T14:13:43+00:00"
-    },
-    {
       "fonte": "TechCrunch",
       "prioridade": 1,
       "secao": "tecnologia",
@@ -3753,15 +3722,6 @@
       "publicado_em": "2026-12-04T15:36:59+00:00"
     },
     {
-      "fonte": "Revista Oeste",
-      "prioridade": 1,
-      "secao": null,
-      "titulo": "Toffoli segue Moraes, e STF tem 2 votos para validar Lei da Dosimetria",
-      "link": "https://revistaoeste.com/politica/toffoli-segue-moraes-e-stf-tem-2-votos-para-validar-lei-da-dosimetria/",
-      "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), votou nesta sexta-feira, 4, pela validade da Lei da Dosimetria. Ele acompanhou integralmente o relator, Alexandre de Moraes. Com isso, o placar está em 2 a 0 pela constitucionalidade da norma, que reduz penas dos condenados pelos atos de 8 ",
-      "publicado_em": "2026-12-04T15:38:21+00:00"
-    },
-    {
       "fonte": "Tecnoblog",
       "prioridade": 1,
       "secao": "tecnologia",
@@ -3834,15 +3794,6 @@
       "publicado_em": "2026-12-04T15:58:15+00:00"
     },
     {
-      "fonte": "Deadline",
-      "prioridade": 1,
-      "secao": "cinema",
-      "titulo": "Gia Coppola To Direct Lily Collins In ‘Golightly’ Film About Making Of ‘Breakfast At Tiffany’s’",
-      "link": "https://deadline.com/2026/12/gia-coppola-directing-audrey-hepburn-movie-golightly-1237240627/",
-      "resumo": "The Last Showgirl&#8216;s Gia Coppola has come aboard to direct Lilly Collins in Golightly, the new film from Imagine Entertainment and Case Study Films on Audrey Hepburn and the making of her 1961 romantic comedy classic Breakfast at Tiffany&#8216;s. Golightly is based on Sam Wasson&#8217;s book Fi",
-      "publicado_em": "2026-12-04T16:00:00+00:00"
-    },
-    {
       "fonte": "Canaltech",
       "prioridade": 1,
       "secao": "tecnologia",
@@ -3868,33 +3819,6 @@
       "link": "https://flowgames.gg/novo-divinity-faz-baldurs-gate-3-parece-linear-larian/",
       "resumo": "Ao que tudo indica, a liberdade do novo Divinity vai alcançar níveis insanos, de acordo com a Larian",
       "publicado_em": "2026-12-04T16:00:27+00:00"
-    },
-    {
-      "fonte": "Revista Oeste",
-      "prioridade": 1,
-      "secao": null,
-      "titulo": "Lula critica acordos unilaterais e ameaça rever regras do Mercosul",
-      "link": "https://revistaoeste.com/politica/lula-critica-acordos-unilaterais-e-ameaca-rever-regras-do-mercosul/",
-      "resumo": "O presidente Luiz Inácio Lula da Silva (PT) criticou nesta sexta-feira, 4, os países do Mercosul que buscam acordos comerciais individuais fora do bloco. Durante a cúpula do Mercosul em Montevidéu, no Uruguai, o petista afirmou que as negociações unilaterais violam o espírito do tratado. Ele promete",
-      "publicado_em": "2026-12-04T16:00:53+00:00"
-    },
-    {
-      "fonte": "Deadline",
-      "prioridade": 1,
-      "secao": "cinema",
-      "titulo": "‘Violent Night 2’ Scares Up $950K Previews; ‘Hunger Games’ To Win Weekend With $20M+ – Box Office",
-      "link": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/",
-      "resumo": "The delta following Thanksgiving at the B.O. and the explosion of Avengers: Doomsday and Dune: Part Three will be a dry one, and we&#8217;ll have to rely on carryovers, genre films and specialty titles to get us through; the hope being a $10M billion end of. year of which there is still around $700M",
-      "publicado_em": "2026-12-04T16:01:00+00:00"
-    },
-    {
-      "fonte": "Deadline",
-      "prioridade": 1,
-      "secao": "cinema",
-      "titulo": "Adewale Akinnuoye-Agbaje & Troy Kotsur Join Patrick Schwarzenegger & Leslie Grace In ‘The Journeyman’, Filming Underway",
-      "link": "https://deadline.com/2026/12/adewale-akinnuoye-agbaje-troy-kotsur-join-journeyman-1237240546/",
-      "resumo": "EXCLUSIVE: Adewale Akinnuoye-Agbaje (Euphoria) and Oscar winner Troy Kotsur (CODA) have joined Patrick Schwarzenegger and Leslie Grace in crime-thriller The Journeyman, which is now underway in San Juan, Puerto Rico. The White Lotus actor Schwarzenegger stars as Marcus, a down-on-his-luck tennis pro",
-      "publicado_em": "2026-12-04T16:05:00+00:00"
     },
     {
       "fonte": "IGN (internacional)",
@@ -3969,33 +3893,6 @@
       "publicado_em": "2026-12-04T16:13:00+00:00"
     },
     {
-      "fonte": "WWD",
-      "prioridade": 1,
-      "secao": "moda",
-      "titulo": "Armani Group Promotes Nicola Ferrari to CEO Greater China and APAC",
-      "link": "https://wwd.com/business-news/human-resources/armani-group-promotes-nicola-ferrari-ceo-greater-china-apac-1239480244/",
-      "resumo": "The promotion is part of a new organizational structure in the region that sees Alessandro Macrì become chief commercial officer and Anna Dale become general manager SEA and Australia.",
-      "publicado_em": "2026-12-04T16:16:23+00:00"
-    },
-    {
-      "fonte": "WWD",
-      "prioridade": 1,
-      "secao": "moda",
-      "titulo": "Emma Watson Makes Rare Public Appearance in Honey Blond Hair to Honor ‘Harry Potter’ Director",
-      "link": "https://wwd.com/pop-culture/celebrity-news/emma-watson-public-appearance-blond-harry-potter-director-1239480130/",
-      "resumo": "The 36-year-old actress introduced Chris Columbus at his Hollywood Walk of Fame ceremony on Thursday.",
-      "publicado_em": "2026-12-04T16:17:29+00:00"
-    },
-    {
-      "fonte": "WWD",
-      "prioridade": 1,
-      "secao": "moda",
-      "titulo": "Lily-Rose Depp Continues Her Chanel Showcase in Rome",
-      "link": "https://wwd.com/pop-culture/celebrity-news/lily-rose-depp-chanel-cruise-dress-werwulf-rome-photo-call-1239480124/",
-      "resumo": "The actress wore a look from the French luxury fashion house's cruise 2027 collection at the \"Werwulf\" Rome photo call.",
-      "publicado_em": "2026-12-04T16:20:37+00:00"
-    },
-    {
       "fonte": "NeoFeed",
       "prioridade": 1,
       "secao": "negocios",
@@ -4046,7 +3943,7 @@
       "secao": "cinema",
       "titulo": "HBO’s ‘The Chain’ Casts Tom Sturridge & Théodore Pellerin",
       "link": "https://deadline.com/2026/12/the-chain-tv-series-hbo-tom-sturridge-theodore-pellerin-1237240261/",
-      "resumo": "EXCLUSIVE: HBO has cast two new roles in The Chain, its limited series from Damon Lindelof and Media Res, based on the New York Times bestseller by Adrian McKinty, closing deals with Tom Sturridge (The Man I Love) and César Award winner Théodore Pellerin (Nino). The roles in question are being kept ",
+      "resumo": "EXCLUSIVE: HBO has cast two new roles in The Chain, its limited series from Damon Lindelof and Media Res, based on the New York Times bestseller by Adrian McKinty, closing deals with multiple Tony Award nominee Tom Sturridge (The Man I Love) and César Award winner Théodore Pellerin (Nino). The roles",
       "publicado_em": "2026-12-04T16:30:00+00:00"
     },
     {
@@ -4217,7 +4114,7 @@
       "secao": "cinema",
       "titulo": "Critics Choice Awards 2027 Nominations: ‘The Odyssey’ Breaks All-Time Record With 19 Nods; ‘East of Eden’ and ‘The Diplomat’ Lead TV",
       "link": "https://variety.com/2026/film/awards/critics-choice-awards-2027-nominations-full-list-1236965818/",
-      "resumo": "The critics are weighing in. Nominations for the 32nd annual Critics Choice Awards will be announced today at noon ET/9 a.m. PT. The presentation will stream live on E!, USA Network, CriticsChoice.com, E! Online and the social channels of the Critics Choice Association and E! With 10 best picture sl",
+      "resumo": "The critics are weighing in. Christopher Nolan’s “The Odyssey” leads the film nominations for the 32nd Critics Choice Awards with 19, the most for any movie in the group’s history. It breaks the record of 18 set by “Barbie” three years ago. “Dune: Part Three” and “La Bola Negra” follow with 11 each,",
       "publicado_em": "2026-12-04T16:55:24+00:00"
     },
     {
@@ -4635,6 +4532,15 @@
       "publicado_em": "2026-12-04T17:31:17+00:00"
     },
     {
+      "fonte": "Tecnoblog",
+      "prioridade": 1,
+      "secao": "tecnologia",
+      "titulo": "Sony vai vender PlayStation 5 recondicionado nos EUA",
+      "link": "https://tecnoblog.net/noticias/sony-vai-vender-playstation-5-recondicionado-nos-eua/",
+      "resumo": "Cada pacote custa US$ 100 a menos que a versão nova na loja oficial. Envios devem começar em 18 de dezembro. Sony vai vender PlayStation 5 recondicionado nos EUA",
+      "publicado_em": "2026-12-04T17:32:45+00:00"
+    },
+    {
       "fonte": "WWD",
       "prioridade": 1,
       "secao": "moda",
@@ -4669,6 +4575,123 @@
       "link": "https://variety.com/2026/film/news/shawn-levy-ryan-gosling-improvisation-star-wars-starfighter-1236965848/",
       "resumo": "Shawn Levy has been spending a lot of time online since the first teaser for “Star Wars: Starfighter” dropped, poring over fan theories and reaction videos to his upcoming Ryan Gosling-led entry in the franchise. “The internet is super fucking smart, and I love it, actually,” Levy told Variety on Th",
       "publicado_em": "2026-12-04T17:37:41+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "secao": null,
+      "titulo": "Congressistas republicanos tentam barrar envio de pílulas abortivas entre estados",
+      "link": "https://www.gazetadopovo.com.br/mundo/congressistas-republicanos-tentam-barrar-envio-de-pilulas-abortivas-entre-estados/",
+      "resumo": "Congressistas pedem que Suprema Corte dos EUA barre o envio de pílulas abortivas por telemedicina para estados onde o procedimento é ilegal.",
+      "publicado_em": "2026-12-04T17:37:53+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "secao": null,
+      "titulo": "Trump afirma que eleição brasileira foi ‘injusta’",
+      "link": "https://revistaoeste.com/mundo/trump-afirma-que-eleicao-brasileira-foi-injusta/",
+      "resumo": "O presidente dos Estados Unidos , Donald Trump, voltou a questionar a eleição presidencial brasileira. Nesta sexta-feira, 4, em resposta à jornalista Raquel Krähenbühl, da TV Globo, o republicano afirmou que considerou o pleito injusto, mas disse que mantém uma boa relação com o presidente Luiz Inác",
+      "publicado_em": "2026-12-04T17:39:52+00:00"
+    },
+    {
+      "fonte": "WWD",
+      "prioridade": 1,
+      "secao": "moda",
+      "titulo": "How Genesco’s 4.0 Journeys Store Concept Continues to Fuel the Business",
+      "link": "https://wwd.com/footwear-news/shoe-industry-news/journeys-concept-store-footprint-market-share-genesco-teen-1239479871/",
+      "resumo": "The 4.0 Journeys concept store, with its larger footprint, has the opportunity to capture a market 6 to 7 times more than the banner's current share.",
+      "publicado_em": "2026-12-04T17:41:53+00:00"
+    },
+    {
+      "fonte": "WWD",
+      "prioridade": 1,
+      "secao": "moda",
+      "titulo": "Denim PV Looks Ahead and Rebrands Its Format for the Next Editions",
+      "link": "https://wwd.com/fashion-news/denim/denim-premiere-vision-trends-economic-outlook-1239480470/",
+      "resumo": "Moving forward, the fair will transition to a single annual event encompassing the entire denim value chain, from fiber to finished product, while also engaging consumers.",
+      "publicado_em": "2026-12-04T17:42:15+00:00"
+    },
+    {
+      "fonte": "Jovem Pan",
+      "prioridade": 1,
+      "secao": "política e Brasil",
+      "titulo": "Calor de volta? Sem chuva? Veja a previsão do tempo para SP no fim de semana",
+      "link": "https://jovempan.com.br/brasil/calor-de-volta-sem-chuva-veja-a-previsao-do-tempo-para-sp-no-fim-de-semana/",
+      "resumo": "Capital paulista pode registrar fortes chuvas e sol entre nuvens no sábado (5) e no domingo (6)",
+      "publicado_em": "2026-12-04T17:42:54+00:00"
+    },
+    {
+      "fonte": "Canaltech",
+      "prioridade": 1,
+      "secao": "tecnologia",
+      "titulo": "Justin Bieber cria marca de áudio e aposta na volta dos fones com fio",
+      "link": "https://canaltech.com.br/fone-de-ouvido/justin-bieber-cria-marca-de-audio-e-aposta-na-volta-dos-fones-com-fio/",
+      "resumo": "Justin Bieber cria marca de áudio e aposta na volta dos fones com fio O cantor Justin Bieber est&aacute; entrando no mercado de &aacute;udio com a&nbsp; Skylrk Audio , marca que aposta em uma tend&ecirc;ncia curiosa: a volta dos fones de ouvido com fio. O primeiro cat&aacute;logo da empresa inclui m",
+      "publicado_em": "2026-12-04T17:43:10+00:00"
+    },
+    {
+      "fonte": "Deadline",
+      "prioridade": 1,
+      "secao": "cinema",
+      "titulo": "Zack Snyder Eyes Production Start For ‘300’ Prequel Series With Netflix",
+      "link": "https://deadline.com/2026/12/300-prequel-series-zack-snyder-netflix-1237240767/",
+      "resumo": "EXCLUSIVE: This…is…Sparta! &#8220;This,&#8221; being the long-awaited 300 prequel series from Zack Snyder, which is moving forward at Netflix, we&#8217;re told, with production expected to begin in the spring. Hailing from Legendary, Warner Bros. TV and Snyder&#8217;s Stone Quarry, the series is set",
+      "publicado_em": "2026-12-04T17:45:00+00:00"
+    },
+    {
+      "fonte": "Revista Oeste",
+      "prioridade": 1,
+      "secao": null,
+      "titulo": "OCDE reduz projeções de crescimento do Brasil para 2026 e 2027",
+      "link": "https://revistaoeste.com/economia/ocde-reduz-projecoes-de-crescimento-do-brasil-para-2026-e-2027/",
+      "resumo": "A Organização para a Cooperação e Desenvolvimento Econômico (OCDE) reduziu de 2% para 1,8% a projeção de crescimento do Produto Interno Bruto (PIB) do Brasil em 2026. Para 2027, a estimativa caiu de 1,8% para 1,6%. A entidade, porém, prevê que o crescimento brasileiro volte a acelerar em 2028. Para ",
+      "publicado_em": "2026-12-04T17:45:31+00:00"
+    },
+    {
+      "fonte": "Gazeta do Povo",
+      "prioridade": 1,
+      "secao": null,
+      "titulo": "Articulação política ganha força e domina escolha de novos ministros do STF",
+      "link": "https://www.gazetadopovo.com.br/vida-e-cidadania/articulacao-politica-ganha-forca-e-domina-escolha-de-novos-ministros-do-stf/",
+      "resumo": "Critérios políticos atropelam saber jurídico na disputa por vagas no STF. Entenda como as indicações impactam a legitimidade da Corte e as leis no Brasil.",
+      "publicado_em": "2026-12-04T17:46:31+00:00"
+    },
+    {
+      "fonte": "WWD",
+      "prioridade": 1,
+      "secao": "moda",
+      "titulo": "Tommy Bahama to Host Blue Jacket Fashion Show Kickoff Event",
+      "link": "https://wwd.com/menswear-news/mens-lifestyle/tommy-bahama-blue-jacket-fashion-show-prostate-cancer-1239480710/",
+      "resumo": "A cocktail party will be held at the brand’s Fifth Avenue store on Wednesday.",
+      "publicado_em": "2026-12-04T17:47:04+00:00"
+    },
+    {
+      "fonte": "Tecnoblog",
+      "prioridade": 1,
+      "secao": "tecnologia",
+      "titulo": "Samsung homologa duas baterias para o Galaxy S27 no Brasil",
+      "link": "https://tecnoblog.net/noticias/samsung-homologa-duas-baterias-para-o-galaxy-s27-no-brasil/",
+      "resumo": "Documentação obtida pelo Tecnoblog indica que Galaxy S27 Pro e Galaxy S27 Ultra receberão baterias maiores. Samsung homologa duas baterias para o Galaxy S27 no Brasil",
+      "publicado_em": "2026-12-04T17:49:23+00:00"
+    },
+    {
+      "fonte": "Deadline",
+      "prioridade": 1,
+      "secao": "cinema",
+      "titulo": "‘Panic Carefully’ Teaser: Julia Roberts Investigates Terrorist Folk Hero In New Sam Esmail Thriller",
+      "link": "https://deadline.com/2026/12/panic-carefully-teaser-trailer-julia-roberts-1237240752/",
+      "resumo": "A violent masked avenger is on the loose in the new teaser trailer for writer/director Sam Esmail&#8217;s Panic Carefully, and even disguised in a leather, Plague-mask-like horse face he seems to bear more than a passing resemblance, in spirit at least, to a certain real-life shooter named Luigi. St",
+      "publicado_em": "2026-12-04T17:50:40+00:00"
+    },
+    {
+      "fonte": "Deadline",
+      "prioridade": 1,
+      "secao": "cinema",
+      "titulo": "In Oscar Contender ‘Everest: The Other Side’ Mountaineer Jim Morrison Achieves The Unimaginable After Enduring Tragedy",
+      "link": "https://deadline.com/2026/12/everest-the-other-side-interview-jim-morrison-elizabeth-chai-vasarhelyi-jimmy-chin-1237240765/",
+      "resumo": "Oscar winners Elizabeth Chai Vasarhelyi and Jimmy Chin have made films about some extraordinary mountaineers and climbers – Alex Honnold in Free Solo; Conrad Anker, Renan Öztürk, and Chin himself in Meru, and in their latest film, Everest: The Other Side, the almost superhuman Jim Morrison. The Osca",
+      "publicado_em": "2026-12-04T17:51:04+00:00"
     },
     {
       "fonte": "Banco Central do Brasil (notícias)",
@@ -4758,6 +4781,15 @@
       "titulo": "BC moderniza apresentação de dados sobre atuação no mercado de câmbio",
       "link": "https://www.bcb.gov.br//detalhenoticia/21279/noticia",
       "resumo": "",
+      "publicado_em": null
+    },
+    {
+      "fonte": "DW Brasil",
+      "prioridade": 2,
+      "secao": "mundo",
+      "titulo": "O gás lacrimogêneo pode ser mais perigoso para as mulheres?",
+      "link": "https://www.dw.com/pt-br/o-gás-lacrimogêneo-pode-ser-mais-perigoso-para-as-mulheres/a-80144429?maca=bra-rss-br-all-1030-rdf",
+      "resumo": "Cólicas, sangramentos e até abortos espontâneos: gás lacrimogêneo pode ter causado danos graves a muitas mulheres em protestos na França, sugerem respostas de questionário.",
       "publicado_em": null
     },
     {
@@ -4875,15 +4907,6 @@
       "titulo": "Suíça tenta resolver mistério de corpo preso no gelo há 70 anos",
       "link": "https://www.dw.com/pt-br/suíça-tenta-resolver-mistério-de-corpo-preso-no-gelo-há-70-anos/a-80138350?maca=bra-rss-br-all-1030-rdf",
       "resumo": "Corpo foi descoberto em agosto por alpinista. Moedas encontradas com corpo indicam que ele teria desaparecido entre 1925 e meados da década de 1950.",
-      "publicado_em": null
-    },
-    {
-      "fonte": "DW Brasil",
-      "prioridade": 2,
-      "secao": "mundo",
-      "titulo": "Japão põe pacifismo em xeque com plano de submarinos nucleares",
-      "link": "https://www.dw.com/pt-br/japão-põe-pacifismo-em-xeque-com-plano-de-submarinos-nucleares/a-80136320?maca=bra-rss-br-all-1030-rdf",
-      "resumo": "Opositores temem que proposta para construir frota nuclear seja passo em direção a desenvolvimento de armas, o que vai contra a Constituição do país, traumatizado pelas bombas atômicas da Segunda Guerra Mundial.",
       "publicado_em": null
     },
     {
@@ -6327,15 +6350,6 @@
       "publicado_em": "2026-12-03T17:30:00+00:00"
     },
     {
-      "fonte": "Kotaku",
-      "prioridade": 2,
-      "secao": "games",
-      "titulo": "New Call Of Duty: MW4 Map That’s Just A Hallway Dubbed ‘Peak Brainrot’",
-      "link": "https://kotaku.com/new-call-of-duty-mw4-map-thats-just-a-hallway-dubbed-peak-brainrot-2001003303",
-      "resumo": "In Hallway map, spawn camp you",
-      "publicado_em": "2026-12-03T17:30:19+00:00"
-    },
-    {
       "fonte": "Glamour Brasil",
       "prioridade": 2,
       "secao": "moda",
@@ -7071,15 +7085,6 @@
       "titulo": "Nightdive's Next Remaster Is The Iconic Xenomorph FPS 'Alien Trilogy'",
       "link": "https://www.nintendolife.com/news/2026/12/nightdives-next-remaster-is-the-iconic-xenomorph-fps-alien-trilogy",
       "resumo": "Anytime, anywhere. Stop your grinnin' and drop your linen, because remaster specialist Nightdive Studios has announced its next project, and it's a doozy . Alien Trilogy: Definitive Edition is a revamped version of an iconic '90s FPS originally released on PS1, Saturn, and MS-DOS. It's one of the mo",
-      "publicado_em": "2026-12-03T21:15:00+00:00"
-    },
-    {
-      "fonte": "IndieWire",
-      "prioridade": 2,
-      "secao": "cinema",
-      "titulo": "‘Ray Gunn’ Review: Brad Bird’s Longtime Passion Project Is a Retro-Futurist Detective Story with a Muddled Message",
-      "link": "https://www.indiewire.com/criticism/movies/ray-gunn-review-brad-bird-retro-detective-sam-rockwell-1235220330/",
-      "resumo": "The \"Iron Giant\" and \"Incredibles\" filmmaker and legendary animator has been kicking around his jetpack-powered noir-meets-\"Blade Runner\" feature for decades. The result is immersive, but too sprawling.",
       "publicado_em": "2026-12-03T21:15:00+00:00"
     },
     {
@@ -8148,18 +8153,18 @@
       "fonte": "Wired",
       "prioridade": 2,
       "secao": "tecnologia",
-      "titulo": "Surfshark Promo Codes: 87% Off | December 2026",
-      "link": "https://www.wired.com/story/surfshark-coupon/",
-      "resumo": "Save up to 87% with a Surfshark coupon code, 3 months of VPN free today, and more from WIRED.",
+      "titulo": "Disney Plus Discount Codes: 52% Off December 2026",
+      "link": "https://www.wired.com/story/disney-plus-discounts/",
+      "resumo": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
       "publicado_em": "2026-12-04T06:00:00+00:00"
     },
     {
       "fonte": "Wired",
       "prioridade": 2,
       "secao": "tecnologia",
-      "titulo": "30% Off Canon Promo Codes | December 2026",
-      "link": "https://www.wired.com/story/canon-promo-code/",
-      "resumo": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
+      "titulo": "Surfshark Promo Codes: 87% Off | December 2026",
+      "link": "https://www.wired.com/story/surfshark-coupon/",
+      "resumo": "Save up to 87% with a Surfshark coupon code, 3 months of VPN free today, and more from WIRED.",
       "publicado_em": "2026-12-04T06:00:00+00:00"
     },
     {
@@ -8175,18 +8180,18 @@
       "fonte": "Wired",
       "prioridade": 2,
       "secao": "tecnologia",
-      "titulo": "Disney Plus Discount Codes: 52% Off December 2026",
-      "link": "https://www.wired.com/story/disney-plus-discounts/",
-      "resumo": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
+      "titulo": "Lenovo Coupon Codes: 15% Off in December 2026",
+      "link": "https://www.wired.com/story/lenovo-coupon-code/",
+      "resumo": "Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.",
       "publicado_em": "2026-12-04T06:00:00+00:00"
     },
     {
       "fonte": "Wired",
       "prioridade": 2,
       "secao": "tecnologia",
-      "titulo": "Lenovo Coupon Codes: 15% Off in December 2026",
-      "link": "https://www.wired.com/story/lenovo-coupon-code/",
-      "resumo": "Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.",
+      "titulo": "30% Off Canon Promo Codes | December 2026",
+      "link": "https://www.wired.com/story/canon-promo-code/",
+      "resumo": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
       "publicado_em": "2026-12-04T06:00:00+00:00"
     },
     {
@@ -9246,33 +9251,6 @@
       "fonte": "CNN Brasil",
       "prioridade": 2,
       "secao": "geral",
-      "titulo": "Banco Central da Índia eleva taxa básica de juros para 6% ao ano",
-      "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-central-da-india-eleva-taxa-basica-de-juros-para-6-ao-ano/",
-      "resumo": "Colegiado também decidiu por manter a orientação de \"aperto calibrado\", que sinaliza a política monetária continuará restritiva",
-      "publicado_em": "2026-12-04T13:27:02+00:00"
-    },
-    {
-      "fonte": "CNN Brasil",
-      "prioridade": 2,
-      "secao": "geral",
-      "titulo": "Libra esterlina caminha para maior perda semanal desde maio de 2026",
-      "link": "https://www.cnnbrasil.com.br/economia/money/mercado/libra-esterlina-caminha-para-maior-perda-semanal-desde-maio-de-2026/",
-      "resumo": "Investidores precificam chance de oitenta por cento para um aumento de vinte e cinco pontos base na próxima reunião do banco central americano",
-      "publicado_em": "2026-12-04T13:27:25+00:00"
-    },
-    {
-      "fonte": "CNN Brasil",
-      "prioridade": 2,
-      "secao": "geral",
-      "titulo": "FMI: Economia da China é resiliente e está sendo impulsionada por consumo",
-      "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fmi-economia-da-china-e-resiliente-e-esta-sendo-impulsionada-por-consumo/",
-      "resumo": "Apesar da avaliação positiva, Georgieva também alertou para a rápida expansão alterou a dinâmica que antes impulsionava sua ascensão, observando que o modelo baseado em exportações está próximo do limite",
-      "publicado_em": "2026-12-04T13:27:33+00:00"
-    },
-    {
-      "fonte": "CNN Brasil",
-      "prioridade": 2,
-      "secao": "geral",
       "titulo": "Bancos na UE devem anunciar fundo de 500 milhões de euros para defesa",
       "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/bancos-na-ue-devem-anunciar-fundo-de-500-milhoes-de-euros-para-defesa/",
       "resumo": "Recursos serão destinados a dois fundos para atrair capital privado focado em infraestrutura militar na Europa",
@@ -9639,6 +9617,15 @@
       "publicado_em": "2026-12-04T14:45:23+00:00"
     },
     {
+      "fonte": "Agência Brasil (Política)",
+      "prioridade": 2,
+      "secao": "política",
+      "titulo": "Lula acusa países do Mercosul de violar acordo e ameaça revisar regras",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras",
+      "resumo": "Na Cúpula do Mercosul nesta sexta-feira (4), em Montevideo, o presidente Luiz Inácio Lula da Silva destacou que uma “linha vermelha está sendo cruzada” ao criticar os membros do bloco que teriam violado as regras da união aduaneira ao negociar acordos comerciais com terceiros de forma individual. O ",
+      "publicado_em": "2026-12-04T14:46:00-03:00"
+    },
+    {
       "fonte": "CNN Brasil",
       "prioridade": 2,
       "secao": "geral",
@@ -9934,15 +9921,6 @@
       "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/cnn-brasil-e-itatiaia-transmitem-strasbourg-x-lorient-saiba-mais/",
       "resumo": "Equipes se enfrentam neste sábado (5) às 16h45 (de Brasília) no Estádio de la Meinau, em Estrasburgo, em jogo da 13ª rodada do Francês",
       "publicado_em": "2026-12-04T15:34:11+00:00"
-    },
-    {
-      "fonte": "Olhar Digital",
-      "prioridade": 2,
-      "secao": "tecnologia",
-      "titulo": "Mais velocidade e espaço: SSDs NVMe Gen4 em promoção na Amazon",
-      "link": "https://olhardigital.com.br/2026/12/04/reviews/mais-velocidade-e-espaco-ssds-nvme-gen4-em-promocao-na-amazon/",
-      "resumo": "Quer deixar o computador mais rápido ou finalmente resolver aquele problema de espaço em disco? Separamos três opções de SSDs NVMe Gen4 que estão em destaque na Amazon agora. Western Digital e Kingston aparecem na lista com modelos M.2 2280 de alta performance — perfeitos tanto para quem quer dar um",
-      "publicado_em": "2026-12-04T15:35:08+00:00"
     },
     {
       "fonte": "CNN Brasil",
@@ -10467,6 +10445,15 @@
       "publicado_em": "2026-12-04T16:50:59+00:00"
     },
     {
+      "fonte": "CNN Brasil",
+      "prioridade": 2,
+      "secao": "geral",
+      "titulo": "Segundo leilão de baterias contrata 824,2 MW e movimenta R$ 5,5 bilhões",
+      "link": "https://www.cnnbrasil.com.br/infra/segundo-leilao-de-baterias-contrata-8242-mw-e-movimenta-r-55-bilhoes/",
+      "resumo": "Disputa não exigiu conteúdo nacional dos equipamentos; deságio médio chegou a 53,28%, e receita fixa anual contratada somou R$ 2,61 bilhões",
+      "publicado_em": "2026-12-04T16:51:36+00:00"
+    },
+    {
       "fonte": "Polygon",
       "prioridade": 2,
       "secao": "games",
@@ -10710,13 +10697,13 @@
       "publicado_em": "2026-12-04T17:15:00+00:00"
     },
     {
-      "fonte": "CNN Brasil",
+      "fonte": "Olhar Digital",
       "prioridade": 2,
-      "secao": "geral",
-      "titulo": "Entenda como operações na Suíça podem levar à cobrança de R$ 18 bi da Vale",
-      "link": "https://www.cnnbrasil.com.br/infra/entenda-como-operacoes-na-suica-podem-levar-a-cobranca-de-r-18-bi-da-vale/",
-      "resumo": "Auditoria da ANM identificou recolhimentos a menor de royalties sobre exportações de minério de ferro intermediadas por uma empresa do grupo na Suíça; mineradora ainda pode recorrer",
-      "publicado_em": "2026-12-04T17:15:12+00:00"
+      "secao": "tecnologia",
+      "titulo": "Hora de equipar sua mesa: tablets e acessórios em promoção na Amazon",
+      "link": "https://olhardigital.com.br/2026/12/04/reviews/hora-de-equipar-sua-mesa-tablets-e-acessorios-em-promocao-na-amazon/",
+      "resumo": "Se você está pensando em comprar um tablet ou complementar o que já tem, a Amazon reúne agora uma seleção interessante de produtos em promoção. São opções que vão do modelo compacto e acessível até um intermediário robusto com conectividade 5G — além de um acessório que transforma qualquer tablet em",
+      "publicado_em": "2026-12-04T17:15:08+00:00"
     },
     {
       "fonte": "Glamour Brasil",
@@ -10764,15 +10751,6 @@
       "publicado_em": "2026-12-04T17:22:24+00:00"
     },
     {
-      "fonte": "CNN Brasil",
-      "prioridade": 2,
-      "secao": "geral",
-      "titulo": "Vale pode parcelar em cinco anos cobrança bilionária de royalties",
-      "link": "https://www.cnnbrasil.com.br/infra/vale-pode-parcelar-em-cinco-anos-cobranca-bilionaria-de-royalties/",
-      "resumo": "À CNN, ANM confirmou que mineradora já pode solicitar o parcelamento dos R$ 18 bilhões cobrados; adesão exige reconhecimento da dívida e desistência da contestação administrativa",
-      "publicado_em": "2026-12-04T17:22:25+00:00"
-    },
-    {
       "fonte": "IGN Brasil",
       "prioridade": 2,
       "secao": "games",
@@ -10809,13 +10787,76 @@
       "publicado_em": "2026-12-04T17:30:30+00:00"
     },
     {
+      "fonte": "Ars Technica",
+      "prioridade": 2,
+      "secao": "tecnologia",
+      "titulo": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+      "resumo": "How a university team mixed people and tech to decide who needs treatment fast.",
+      "publicado_em": "2026-12-04T17:37:42+00:00"
+    },
+    {
+      "fonte": "CNN Brasil",
+      "prioridade": 2,
+      "secao": "geral",
+      "titulo": "Viagens de fim de ano: advogado orienta como se proteger de imprevistos",
+      "link": "https://www.cnnbrasil.com.br/nacional/viagens-de-fim-de-ano-advogado-orienta-como-se-proteger-de-imprevistos/",
+      "resumo": "Advogado Marcelo Capi explica em entrevista ao Live CNN como evitar problemas no período de férias e o que fazer em casos de atraso ou cancelamento de voo",
+      "publicado_em": "2026-12-04T17:40:24+00:00"
+    },
+    {
+      "fonte": "Kotaku",
+      "prioridade": 2,
+      "secao": "games",
+      "titulo": "Wolverine Gets Free Update Adding Permadeath, Boss Rush, And More Ways To Slice Through Foes",
+      "link": "https://kotaku.com/wolverine-free-december-update-permadeath-boss-rush-2001004226",
+      "resumo": "If you were looking for a reason to replay or try it for the first time, there’s a fair bit coming to the game for no extra cost",
+      "publicado_em": "2026-12-04T17:41:49+00:00"
+    },
+    {
+      "fonte": "CNN Brasil",
+      "prioridade": 2,
+      "secao": "geral",
+      "titulo": "Presidente do MDB diz que se encontrará com Lula na próxima semana",
+      "link": "https://www.cnnbrasil.com.br/politica/presidente-do-mdb-diz-que-se-encontrara-com-lula-na-proxima-semana/",
+      "resumo": "Reunião ocorre em meio às negociações do centrão com Lula por cargos no novo governo; Baleia Rossi afirma que os líderes do partido na Câmara e no Senado também devem participar",
+      "publicado_em": "2026-12-04T17:43:34+00:00"
+    },
+    {
+      "fonte": "CNN Brasil",
+      "prioridade": 2,
+      "secao": "geral",
+      "titulo": "China dispara arma de satélite contra míssil em teste inédito, dizem fontes",
+      "link": "https://www.cnnbrasil.com.br/internacional/china-dispara-arma-de-satelite-contra-missil-em-teste-inedito-dizem-fontes/",
+      "resumo": "Forças Armadas tentaram abater o míssil, em uma ação que demonstraria capacidade militar potencialmente transformadora para guerras modernas",
+      "publicado_em": "2026-12-04T17:44:00+00:00"
+    },
+    {
+      "fonte": "IndieWire",
+      "prioridade": 2,
+      "secao": "cinema",
+      "titulo": "‘The Odyssey’ Leads 2027 Critics Choice Awards Nominations with Record-Breaking 19 Nods",
+      "link": "https://www.indiewire.com/awards/results/2027-critics-choice-awards-nominations-1235233131/",
+      "resumo": "Christopher Nolan's \"The Odyssey\" broke the record for Critics Choice Awards nominations, previously set by Greta Gerwig's \"Barbie.\"",
+      "publicado_em": "2026-12-04T17:45:15+00:00"
+    },
+    {
+      "fonte": "CNN Brasil",
+      "prioridade": 2,
+      "secao": "geral",
+      "titulo": "Hawks x Philadelphia 76ers: horário e onde assistir às quartas da NBA Cup",
+      "link": "https://www.cnnbrasil.com.br/esportes/basquete/hawks-x-philadelphia-76ers-horario-e-onde-assistir-as-quartas-da-nba-cup/",
+      "resumo": "Equipes se enfrentam nesta sexta-feira (4), às 21h (de Brasília), em Atlanta",
+      "publicado_em": "2026-12-04T17:45:47+00:00"
+    },
+    {
       "fonte": "Vogue (internacional)",
       "prioridade": 2,
       "secao": "moda",
       "titulo": "Christian Dior Pre-Fall 2027",
       "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/christian-dior",
       "resumo": "",
-      "publicado_em": "2026-12-04T17:37:23+00:00"
+      "publicado_em": "2026-12-04T17:52:28+00:00"
     },
     {
       "fonte": "Vogue (internacional)",
@@ -10824,7 +10865,7 @@
       "titulo": "Ulla Johnson Pre-Fall 2027",
       "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/ulla-johnson",
       "resumo": "",
-      "publicado_em": "2026-12-04T17:37:23+00:00"
+      "publicado_em": "2026-12-04T17:52:28+00:00"
     },
     {
       "fonte": "Vogue (internacional)",
@@ -10833,7 +10874,7 @@
       "titulo": "Partow Pre-Fall 2027",
       "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/nellie-partow",
       "resumo": "",
-      "publicado_em": "2026-12-04T17:37:23+00:00"
+      "publicado_em": "2026-12-04T17:52:28+00:00"
     },
     {
       "fonte": "Vogue (internacional)",
@@ -10842,7 +10883,7 @@
       "titulo": "A.L.C. Pre-Fall 2027",
       "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/a-l-c",
       "resumo": "",
-      "publicado_em": "2026-12-04T17:37:23+00:00"
+      "publicado_em": "2026-12-04T17:52:28+00:00"
     },
     {
       "fonte": "Vogue (internacional)",
@@ -10851,7 +10892,7 @@
       "titulo": "Roberto Cavalli Pre-Fall 2027",
       "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/roberto-cavalli",
       "resumo": "",
-      "publicado_em": "2026-12-04T17:37:23+00:00"
+      "publicado_em": "2026-12-04T17:52:28+00:00"
     },
     {
       "fonte": "Vogue (internacional)",
@@ -10860,7 +10901,7 @@
       "titulo": "Dolce & Gabbana Pre-Fall 2027",
       "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/dolce-gabbana",
       "resumo": "",
-      "publicado_em": "2026-12-04T17:37:23+00:00"
+      "publicado_em": "2026-12-04T17:52:28+00:00"
     },
     {
       "fonte": "Vogue (internacional)",
@@ -10869,7 +10910,7 @@
       "titulo": "LaPointe Pre-Fall 2027",
       "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/sally-lapointe",
       "resumo": "",
-      "publicado_em": "2026-12-04T17:37:23+00:00"
+      "publicado_em": "2026-12-04T17:52:28+00:00"
     },
     {
       "fonte": "Marketing Dive",
@@ -10924,15 +10965,6 @@
       "link": "https://www.marketingdive.com/news/sociable-snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876292/",
       "resumo": "The tool, located in Snapchat Ads Manager, is designed to offer guidance on campaign set-up and streamline ad creation.",
       "publicado_em": "2026-12-03T11:27:00-05:00"
-    },
-    {
-      "fonte": "Eurogamer Brasil",
-      "prioridade": 3,
-      "secao": "games",
-      "titulo": "Sony lança nova atualização para a PS5 na luta contra o jailbreak",
-      "link": "https://www.eurogamer.pt/sony-lanca-nova-atualizacao-para-a-ps5-na-luta-contra-o-jailbreak",
-      "resumo": "A Sony lan&ccedil;ou uma nova atualiza&ccedil;&atilde;o de sistema para a PS5. A vers&atilde;o 26.08-14.40.00 ocupa 1,267 GB e j&aacute; est&aacute; dispon&iacute;vel para download na consola. Ler mais",
-      "publicado_em": "2026-12-03T11:42:10+00:00"
     },
     {
       "fonte": "Eurogamer Brasil",
@@ -11131,15 +11163,6 @@
       "link": "https://www.elle.com/culture/celebrities/a74601468/tilda-swinton-chanel-interview-rome-2026/",
       "resumo": "We caught up with the actress at Chanel’s 2027 Métiers d'Art show in Rome.",
       "publicado_em": "2026-12-03T17:30:38+00:00"
-    },
-    {
-      "fonte": "Adrenaline",
-      "prioridade": 3,
-      "secao": "games",
-      "titulo": "Jogos de PC em oferta por tempo limitado com até 95% de desconto",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-por-tempo-limitado-com-ate-95-de-desconto-5/",
-      "resumo": "Os interessados podem aproveitar as ofertas da GOG por tempo limitado, até que novos jogos entrem em promoção",
-      "publicado_em": "2026-12-03T17:35:01+00:00"
     },
     {
       "fonte": "Adrenaline",
@@ -11941,6 +11964,15 @@
       "link": "https://www.elle.com/culture/movies-tv/a74606368/la-bola-negra-cast-characters-explained/",
       "resumo": "",
       "publicado_em": "2026-12-04T17:30:31+00:00"
+    },
+    {
+      "fonte": "Adrenaline",
+      "prioridade": 3,
+      "secao": "games",
+      "titulo": "Depois da Steam cancelar o Vem Aí, loja de jogos indie promove festival próprio de demos",
+      "link": "https://www.adrenaline.com.br/games/pc-games/depois-da-steam-cancelar-o-vem-ai-loja-de-jogos-indie-promove-festival-proprio-de-demos/",
+      "resumo": "Itch.io inicia inscrições para \"Festival para novos jogos, demos e mais\" logo depois do cancelamento do Steam Vem Aí de fevereiro",
+      "publicado_em": "2026-12-04T17:34:06+00:00"
     }
   ]
 }
