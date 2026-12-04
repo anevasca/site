@@ -302,5 +302,229 @@
     "prioridade": 3,
     "secao": "games",
     "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Omelete (Cinema)",
+    "url": "https://www.omelete.com.br/filmes/rss",
+    "prioridade": 1,
+    "secao": "cinema",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "AdoroCinema",
+    "url": "https://www.adorocinema.com/rss/noticias.xml",
+    "prioridade": 2,
+    "secao": "cinema",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Variety",
+    "url": "https://variety.com/feed/",
+    "prioridade": 1,
+    "secao": "cinema",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "The Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/feed/",
+    "prioridade": 1,
+    "secao": "cinema",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Deadline",
+    "url": "https://deadline.com/feed/",
+    "prioridade": 1,
+    "secao": "cinema",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "IndieWire",
+    "url": "https://www.indiewire.com/feed/",
+    "prioridade": 2,
+    "secao": "cinema",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Papo de Cinema",
+    "url": "https://www.papodecinema.com.br/feed/",
+    "prioridade": 3,
+    "secao": "cinema",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Cinema em Cena",
+    "url": "https://www.cinemaemcena.com.br/rss/noticias.xml",
+    "prioridade": 3,
+    "secao": "cinema",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Canaltech",
+    "url": "https://canaltech.com.br/rss/",
+    "prioridade": 1,
+    "secao": "tecnologia",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Tecnoblog",
+    "url": "https://tecnoblog.net/feed/",
+    "prioridade": 1,
+    "secao": "tecnologia",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Olhar Digital",
+    "url": "https://olhardigital.com.br/feed/",
+    "prioridade": 2,
+    "secao": "tecnologia",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Showmetech",
+    "url": "https://www.showmetech.com.br/feed/",
+    "prioridade": 3,
+    "secao": "tecnologia",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "TechCrunch",
+    "url": "https://techcrunch.com/feed/",
+    "prioridade": 1,
+    "secao": "tecnologia",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "The Verge",
+    "url": "https://www.theverge.com/rss/index.xml",
+    "prioridade": 1,
+    "secao": "tecnologia",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Ars Technica",
+    "url": "https://feeds.arstechnica.com/arstechnica/index",
+    "prioridade": 2,
+    "secao": "tecnologia",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Wired",
+    "url": "https://www.wired.com/feed/rss",
+    "prioridade": 2,
+    "secao": "tecnologia",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Exame",
+    "url": "https://exame.com/feed/",
+    "prioridade": 1,
+    "secao": "negocios",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Valor Econômico",
+    "url": "https://valor.globo.com/rss/",
+    "prioridade": 1,
+    "secao": "negocios",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "NeoFeed",
+    "url": "https://neofeed.com.br/feed/",
+    "prioridade": 1,
+    "secao": "negocios",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Startups.com.br",
+    "url": "https://startups.com.br/feed/",
+    "prioridade": 2,
+    "secao": "negocios",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Pequenas Empresas & Grandes Negócios",
+    "url": "https://revistapegn.globo.com/feed/",
+    "prioridade": 2,
+    "secao": "negocios",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Forbes Brasil",
+    "url": "https://forbes.com.br/feed/",
+    "prioridade": 2,
+    "secao": "negocios",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Brazil Journal",
+    "url": "https://braziljournal.com/feed/",
+    "prioridade": 2,
+    "secao": "negocios",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Harvard Business Review",
+    "url": "https://hbr.org/feed",
+    "prioridade": 3,
+    "secao": "negocios",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Meio & Mensagem",
+    "url": "https://www.meioemensagem.com.br/feed",
+    "prioridade": 1,
+    "secao": "marketing e publicidade",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Propmark",
+    "url": "https://propmark.com.br/feed/",
+    "prioridade": 1,
+    "secao": "marketing e publicidade",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Mundo do Marketing",
+    "url": "https://mundodomarketing.com.br/feed",
+    "prioridade": 2,
+    "secao": "marketing e publicidade",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Adweek",
+    "url": "https://www.adweek.com/feed/",
+    "prioridade": 1,
+    "secao": "marketing e publicidade",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Ad Age",
+    "url": "https://adage.com/rss.xml",
+    "prioridade": 2,
+    "secao": "marketing e publicidade",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Digiday",
+    "url": "https://digiday.com/feed/",
+    "prioridade": 2,
+    "secao": "marketing e publicidade",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Marketing Dive",
+    "url": "https://www.marketingdive.com/feeds/news/",
+    "prioridade": 3,
+    "secao": "marketing e publicidade",
+    "observacao": "NOVA: a testar no Actions."
+  },
+  {
+    "nome": "Exame (Marketing)",
+    "url": "https://exame.com/marketing/feed/",
+    "prioridade": 3,
+    "secao": "marketing e publicidade",
+    "observacao": "NOVA: a testar no Actions."
   }
 ]
