@@ -418,9 +418,15 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     economia:{nome:"Economia", sub:"Juros, contas públicas e o seu bolso"},
     mundo:{nome:"Mundo", sub:"O que mexe com o Ocidente"},
     cultura:{nome:"Cultura & Games", sub:"Games, filmes, séries, música e livros"},
+    tecnologia:{nome:"Tecnologia", sub:"Big techs, inteligência artificial, gadgets e internet"},
+    negocios:{nome:"Negócios", sub:"Empresas, startups, mercado e empreendedorismo"},
+    marketing:{nome:"Marketing & Publicidade", sub:"Campanhas, agências, marcas e comunicação"},
+    moda:{nome:"Moda", sub:"Passarelas, marcas, tendências e indústria"},
+    filosofia:{nome:"Teologia & Filosofia", sub:"Fé e ideias, toda sexta-feira"},
     opiniao:{nome:"Opinião", sub:"A posição editorial de A Nevasca"},
     contexto:{nome:"Contexto", sub:"Para entender o dia e as notas breves"}
   };
+  var NOVAS = ["tecnologia","negocios","marketing","moda","filosofia"];
   var cache = {};
 
   function comente(id){
@@ -514,6 +520,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     (ed.destaques||[]).forEach(function(a,i){ L.push({id:pre+"destaque-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, aba:"economia"}); });
     (ed.mundo||[]).forEach(function(a,i){ L.push({id:pre+"mundo-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, aba:"mundo"}); });
     (ed.cultura||[]).forEach(function(a,i){ L.push({id:pre+"cultura-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, aba:"cultura"}); });
+    NOVAS.forEach(function(k){ (ed[k]||[]).forEach(function(a,i){ L.push({id:pre+k+"-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, aba:k}); }); });
     L.push({id:pre+"editorial", chave:"editorial", secao:"Editorial", titulo:e.titulo, texto:e.texto, resumo:e.resumo, fontes:e.fontes, aba:"opiniao", editorial:true});
     return L;
   }
@@ -528,7 +535,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   }
   function nav(ed, ativa){
     var itens = [["capa","Capa",ed?linkCapa(ed):"#hoje"]];
-    Object.keys(SECOES).forEach(function(k){ if(k==="cultura" && !(ed && ed.cultura && ed.cultura.length)) return; itens.push([k, SECOES[k].nome, ed?linkSecao(ed,k):"#"+k]); });
+    Object.keys(SECOES).forEach(function(k){ if((k==="cultura" || NOVAS.indexOf(k)>=0) && !(ed && ed[k] && ed[k].length)) return; itens.push([k, SECOES[k].nome, ed?linkSecao(ed,k):"#"+k]); });
     itens.push(["arquivo","Arquivo","#arquivo"],["criterios","Critérios","#criterios"],["como-fazemos","Como fazemos","#como-fazemos"]);
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
@@ -607,6 +614,13 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
         return '<article>'+(a.imagem&&a.imagem.arquivo?'<a href="#'+id+'"><img class="thumb" src="'+esc(a.imagem.arquivo)+'" alt="" loading="lazy"></a>':'')+'<p class="kicker azul">'+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
       }).join("") + '</div></section>';
     }
+    NOVAS.forEach(function(k){
+      if(!(ed[k] && ed[k].length)) return;
+      h += '<section class="secao"><h3><a href="'+linkSecao(ed,k)+'">'+esc(SECOES[k].nome).replace("&amp;amp;","&amp;")+' →</a> <small>'+esc(SECOES[k].sub)+'</small></h3><div class="grade4 n'+Math.min(ed[k].length,4)+'">' + ed[k].map(function(a, i){
+        var id = pre + k + "-" + (i+1);
+        return '<article>'+(a.imagem&&a.imagem.arquivo?'<a href="#'+id+'"><img class="thumb" src="'+esc(a.imagem.arquivo)+'" alt="" loading="lazy"></a>':'')+'<p class="kicker azul">'+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
+      }).join("") + '</div></section>';
+    });
     h += contextoHTML(ed);
     if(ed.data !== "2026-11-26" && ed.data <= "2026-11-28" && ed.pdf !== false) h += '<div class="baixar-pdf"><a href="pdf/'+ed.data+'.pdf" download>⬇ Baixar a edição impressa (PDF com 8 páginas para imprimir, dobrar e grampear)</a></div>';
     h += '<div class="ver-arquivo"><a href="#arquivo">Ver todas as edições anteriores →</a></div>';
@@ -951,13 +965,13 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     var quando = DIAS_EXT[dt.getDay()] + ", " + (+d[2]) + " de " + MESES_EXT[+d[1] - 1];
     var M = "MARESSA", J = "JUNIOR", R = [];
     var m = ed.manchete || {};
-    var outras = [].concat(ed.politica || [], ed.destaques || [], ed.mundo || [], ed.cultura || []);
+    var outras = [].concat(ed.politica || [], ed.destaques || [], ed.mundo || [], ed.negocios || [], ed.tecnologia || [], ed.cultura || [], ed.marketing || [], ed.moda || [], ed.filosofia || []);
     R.push([M, "Bom dia. Hoje é " + quando + ". Este é o Nevasca em 10 minutos, o resumo do dia do jornal A Nevasca. Eu sou Maressa Neves."]);
     R.push([J, "E eu sou Junior Neves. Os destaques desta edição."]);
     [m.titulo].concat(outras.slice(0, 4).map(function(x){ return x.titulo; })).forEach(function(t, i){ R.push([i % 2 ? J : M, pontua(t)]); });
     R.push([J, "A manchete. " + pontua(m.titulo) + " " + pontua(m.resumo || m.linhaFina || (m.texto || [])[0])]);
     var vez = 1;
-    [["Em Brasília.", ed.politica], ["Na economia.", ed.destaques], ["No mundo.", ed.mundo], ["Cultura e games.", ed.cultura]].forEach(function(b){
+    [["Em Brasília.", ed.politica], ["Na economia.", ed.destaques], ["No mundo.", ed.mundo], ["Em negócios.", ed.negocios], ["Em tecnologia.", ed.tecnologia], ["Cultura e games.", ed.cultura], ["Em marketing e publicidade.", ed.marketing], ["Na moda.", ed.moda], ["Em teologia e filosofia.", ed.filosofia]].forEach(function(b){
       (b[1] || []).forEach(function(a, j){
         R.push([vez++ % 2 ? M : J, (j === 0 ? b[0] + " " : "") + pontua(a.titulo) + " " + pontua(a.resumo || (a.texto || [""])[0])]);
       });
