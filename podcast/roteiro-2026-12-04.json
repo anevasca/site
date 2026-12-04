@@ -1,0 +1,195 @@
+[
+ {
+  "quem": "maressa",
+  "n": 1,
+  "texto": "Oi, eu sou Maressa Neves.",
+  "secao": "Abertura"
+ },
+ {
+  "quem": "junior",
+  "n": 1,
+  "texto": "E eu sou Junior Neves.",
+  "antes": "Maressa: Oi, eu sou Maressa Neves."
+ },
+ {
+  "quem": "maressa",
+  "n": 2,
+  "texto": "Hoje é sexta-feira, 4 de dezembro, e está no ar A Nevasca em 10 Minutos. O ministro Dino dá 5 dias ao governo para explicar as regras do fim da escala 6x1. O dólar sobe 1,77% e fecha a R$ 5,69. A Câmara aprova o projeto que regula as big techs. E a limpeza do Juízo Final aponta um segundo autorretrato de Michelangelo. No fim, o editorial, com o Neves.",
+  "antes": "Junior: E eu sou Junior Neves."
+ },
+ {
+  "quem": "maressa",
+  "n": 3,
+  "texto": "O ministro Flávio Dino, do Supremo, deu 5 dias para Lula e o ministro do Trabalho, Luiz Marinho, explicarem a base legal do decreto e da portaria que regulamentam o fim da escala 6x1. A decisão não suspende as regras, e a transição para a escala 5x2 começa em 16 de dezembro.",
+  "secao": "Brasília"
+ },
+ {
+  "quem": "junior",
+  "n": 2,
+  "texto": "Dino também quer saber quantas convenções e acordos coletivos foram fechados nos últimos 30 dias, principalmente os que adotam a escala 5x2. O pedido nasceu de uma ação da Confederação Nacional da Indústria, que diz que o governo foi além de seus poderes ao fixar essas regras por decreto.",
+  "antes": "Maressa: O ministro Flávio Dino, do Supremo, deu 5 dias para Lula e o ministro do Trabalho, Luiz Marinho, explicarem a base legal do decreto e da portaria que regulamentam o fim da escala 6x1. A decisão não suspende as regras, e a transição para a escala 5x2 começa em 16 de dezembro."
+ },
+ {
+  "quem": "maressa",
+  "n": 4,
+  "texto": "O procurador-geral, Paulo Gonet, pediu ao presidente do Supremo, Edson Fachin, que a Polícia Federal complemente os relatórios sobre ministros da Corte citados nas mensagens de Daniel Vorcaro, no caso Master. Os relatórios citam Alexandre de Moraes, Dias Toffoli e, agora, também Kassio Nunes Marques e André Mendonça.",
+  "antes": "Junior: Dino também quer saber quantas convenções e acordos coletivos foram fechados nos últimos 30 dias, principalmente os que adotam a escala 5x2. O pedido nasceu de uma ação da Confederação Nacional da Indústria, que diz que o governo foi além de seus poderes ao fixar essas regras por decreto."
+ },
+ {
+  "quem": "junior",
+  "n": 3,
+  "texto": "A PF diz que seguiu a ordem de reunir as referências, e não de investigar os ministros, e reconhece que o levantamento não foi exaustivo. Os textos consultados não trazem manifestação de Fachin nem dos ministros.",
+  "antes": "Maressa: O procurador-geral, Paulo Gonet, pediu ao presidente do Supremo, Edson Fachin, que a Polícia Federal complemente os relatórios sobre ministros da Corte citados nas mensagens de Daniel Vorcaro, no caso Master. Os relatórios citam Alexandre de Moraes, Dias Toffoli e, agora, também Kassio Nunes Marques e André Mendonça."
+ },
+ {
+  "quem": "maressa",
+  "n": 5,
+  "texto": "No Senado, a votação do projeto que acaba com a quarentena de políticos para dirigir agências reguladoras foi adiada na quarta-feira, por falta de acordo sobre o prazo de afastamento. Hoje a lei exige 3 anos.",
+  "antes": "Junior: A PF diz que seguiu a ordem de reunir as referências, e não de investigar os ministros, e reconhece que o levantamento não foi exaustivo. Os textos consultados não trazem manifestação de Fachin nem dos ministros."
+ },
+ {
+  "quem": "junior",
+  "n": 4,
+  "texto": "O governo apoia a proposta, e a oposição rejeita. O governo quer indicar nomes ainda neste ano, e há 18 cadeiras vagas nas diretorias de 12 agências. Segundo o Diário do Poder, a oposição aceitou reduzir o prazo para 90 dias, mas outras fontes não citam número.",
+  "antes": "Maressa: No Senado, a votação do projeto que acaba com a quarentena de políticos para dirigir agências reguladoras foi adiada na quarta-feira, por falta de acordo sobre o prazo de afastamento. Hoje a lei exige 3 anos."
+ },
+ {
+  "quem": "junior",
+  "n": 5,
+  "texto": "Na economia, o dólar fechou a R$ 5,69, com alta de 1,77%. O Ibovespa caiu 1,11%, para 170.703 pontos, na terceira queda seguida. O mercado espera os detalhes da segunda etapa do ajuste fiscal.",
+  "secao": "Economia"
+ },
+ {
+  "quem": "maressa",
+  "n": 6,
+  "texto": "Na quinta-feira de manhã, o presidente Lula decidiu não incluir mudanças nos pisos de saúde e educação na PEC do ajuste fiscal. A Fazenda defendia a medida, e o Planejamento era contra. O corte de 30% nas emendas segue no plano e renderia cerca de R$ 17 bilhões.",
+  "antes": "Junior: Na economia, o dólar fechou a R$ 5,69, com alta de 1,77%. O Ibovespa caiu 1,11%, para 170.703 pontos, na terceira queda seguida. O mercado espera os detalhes da segunda etapa do ajuste fiscal."
+ },
+ {
+  "quem": "junior",
+  "n": 6,
+  "texto": "Mexer nos pisos economizaria cerca de R$ 3,5 bilhões em 4 anos, pelas contas do jornal O Hoje. Ainda não há texto final, e o Jornal GGN estima o pacote em R$ 70 bilhões.",
+  "antes": "Maressa: Na quinta-feira de manhã, o presidente Lula decidiu não incluir mudanças nos pisos de saúde e educação na PEC do ajuste fiscal. A Fazenda defendia a medida, e o Planejamento era contra. O corte de 30% nas emendas segue no plano e renderia cerca de R$ 17 bilhões."
+ },
+ {
+  "quem": "maressa",
+  "n": 7,
+  "texto": "A Havan anunciou até 8 megalojas no Paraguai, com investimento de cerca de US$ 250 milhões, perto de R$ 1,3 bilhão. Será a primeira operação da rede fora do Brasil. Não há data de abertura, e as fontes divergem sobre a área total das lojas.",
+  "antes": "Junior: Mexer nos pisos economizaria cerca de R$ 3,5 bilhões em 4 anos, pelas contas do jornal O Hoje. Ainda não há texto final, e o Jornal GGN estima o pacote em R$ 70 bilhões."
+ },
+ {
+  "quem": "junior",
+  "n": 7,
+  "texto": "Os 2 mil empregos são uma estimativa do sócio local, Andrés Gwynn, e não uma declaração oficial da Havan. Uma coluna da Gazeta do Povo lembra que é um anúncio, e não um investimento já realizado.",
+  "antes": "Maressa: A Havan anunciou até 8 megalojas no Paraguai, com investimento de cerca de US$ 250 milhões, perto de R$ 1,3 bilhão. Será a primeira operação da rede fora do Brasil. Não há data de abertura, e as fontes divergem sobre a área total das lojas."
+ },
+ {
+  "quem": "maressa",
+  "n": 8,
+  "texto": "A Câmara aprovou por 311 votos a 160 o projeto que regula a concorrência das big techs. O texto cria uma superintendência dentro do Cade e segue para o Senado, que ainda não marcou data para votar.",
+  "antes": "Junior: Os 2 mil empregos são uma estimativa do sócio local, Andrés Gwynn, e não uma declaração oficial da Havan. Uma coluna da Gazeta do Povo lembra que é um anúncio, e não um investimento já realizado."
+ },
+ {
+  "quem": "junior",
+  "n": 8,
+  "texto": "Pela proposta, entram na mira empresas com faturamento de pelo menos R$ 50 bilhões no mundo ou R$ 5 bilhões no Brasil. Partidos como PL e Novo acusaram o governo de usar a defesa da concorrência para controlar as redes. O texto diz que o Cade não pode impor obrigações que violem a liberdade de expressão.",
+  "antes": "Maressa: A Câmara aprovou por 311 votos a 160 o projeto que regula a concorrência das big techs. O texto cria uma superintendência dentro do Cade e segue para o Senado, que ainda não marcou data para votar."
+ },
+ {
+  "quem": "maressa",
+  "n": 9,
+  "texto": "Ataques russos atingiram 14 regiões da Ucrânia na quarta-feira, incluindo Kiev e Kharkiv. Os balanços divergem: 24 mortos, segundo a Revista Oeste, e 17, segundo a Gazeta do Povo. O presidente Volodymyr Zelensky pediu mais sanções contra a Rússia.",
+  "secao": "Mundo",
+  "antes": "Junior: Pela proposta, entram na mira empresas com faturamento de pelo menos R$ 50 bilhões no mundo ou R$ 5 bilhões no Brasil. Partidos como PL e Novo acusaram o governo de usar a defesa da concorrência para controlar as redes. O texto diz que o Cade não pode impor obrigações que violem a liberdade de expressão."
+ },
+ {
+  "quem": "junior",
+  "n": 9,
+  "texto": "Nos Estados Unidos, a Suprema Corte analisa se as proibições ao rifle AR-15 em Connecticut e no condado de Cook, em Illinois, violam a Segunda Emenda. A audiência estava marcada para quarta-feira, e a decisão é esperada até o fim de junho.",
+  "antes": "Maressa: Ataques russos atingiram 14 regiões da Ucrânia na quarta-feira, incluindo Kiev e Kharkiv. Os balanços divergem: 24 mortos, segundo a Revista Oeste, e 17, segundo a Gazeta do Povo. O presidente Volodymyr Zelensky pediu mais sanções contra a Rússia."
+ },
+ {
+  "quem": "maressa",
+  "n": 10,
+  "texto": "O governo de Donald Trump apoia os defensores do direito às armas. Já o condado de Cook e Connecticut sustentam que os rifles são perigosos o bastante para serem regulados. A decisão pode afetar leis parecidas em cerca de uma dúzia de estados.",
+  "antes": "Junior: Nos Estados Unidos, a Suprema Corte analisa se as proibições ao rifle AR-15 em Connecticut e no condado de Cook, em Illinois, violam a Segunda Emenda. A audiência estava marcada para quarta-feira, e a decisão é esperada até o fim de junho."
+ },
+ {
+  "quem": "junior",
+  "n": 10,
+  "texto": "Em El Salvador, começou na terça-feira o julgamento coletivo de mais de 560 supostos líderes da gangue Barrio 18. São 563 réus para a EFE e 564 para a Reuters. A promotoria pede prisão perpétua, e não há sentença.",
+  "antes": "Maressa: O governo de Donald Trump apoia os defensores do direito às armas. Já o condado de Cook e Connecticut sustentam que os rifles são perigosos o bastante para serem regulados. A decisão pode afetar leis parecidas em cerca de uma dúzia de estados."
+ },
+ {
+  "quem": "maressa",
+  "n": 11,
+  "texto": "Os réus respondem por mais de 14.400 crimes, entre eles homicídio, extorsão e terrorismo. Organizações de direitos humanos criticam as sessões fechadas e dizem que o modelo limita o acesso a advogados. Os textos consultados não trazem a resposta do governo.",
+  "antes": "Junior: Em El Salvador, começou na terça-feira o julgamento coletivo de mais de 560 supostos líderes da gangue Barrio 18. São 563 réus para a EFE e 564 para a Reuters. A promotoria pede prisão perpétua, e não há sentença."
+ },
+ {
+  "quem": "maressa",
+  "n": 12,
+  "texto": "Uma limpeza do Juízo Final, de Michelangelo, na Capela Sistina, removeu uma película branca de sal que cobria o afresco. Segundo a agência AP, a limpeza trouxe sinais de uma técnica de pintura e um possível segundo autorretrato do artista.",
+  "secao": "Cultura"
+ },
+ {
+  "quem": "junior",
+  "n": 11,
+  "texto": "O restaurador-chefe dos Museus do Vaticano, Paolo Violini, propõe que Michelangelo usou um pincel de várias pontas para criar linhas paralelas cruzadas, com efeito parecido com o da escultura. Nenhum pincel original sobreviveu.",
+  "antes": "Maressa: Uma limpeza do Juízo Final, de Michelangelo, na Capela Sistina, removeu uma película branca de sal que cobria o afresco. Segundo a agência AP, a limpeza trouxe sinais de uma técnica de pintura e um possível segundo autorretrato do artista."
+ },
+ {
+  "quem": "maressa",
+  "n": 13,
+  "texto": "O autorretrato mais conhecido está na pele de São Bartolomeu. O segundo estaria na cena da ressurreição, a última parte pintada, em 1541, segundo o curador Fabrizio Biferali. São hipóteses de especialistas, e os textos não trazem prova definitiva.",
+  "antes": "Junior: O restaurador-chefe dos Museus do Vaticano, Paolo Violini, propõe que Michelangelo usou um pincel de várias pontas para criar linhas paralelas cruzadas, com efeito parecido com o da escultura. Nenhum pincel original sobreviveu."
+ },
+ {
+  "quem": "junior",
+  "n": 12,
+  "texto": "Nos games, Rayman Legends Retold, Dragon Quest Monsters e Thief Remastered saem em 3 de dezembro, e Monster Hunter Wilds chega ao Switch 2 no dia 4. O The Game Awards é na quinta-feira da semana que vem, dia 10, às 21h30, em Brasília, com transmissão pelo Disney+ pela primeira vez. E Path of Exile 2 sai no dia 11.",
+  "secao": "Games",
+  "antes": "Maressa: O autorretrato mais conhecido está na pele de São Bartolomeu. O segundo estaria na cena da ressurreição, a última parte pintada, em 1541, segundo o curador Fabrizio Biferali. São hipóteses de especialistas, e os textos não trazem prova definitiva."
+ },
+ {
+  "quem": "maressa",
+  "n": 14,
+  "texto": "No esporte, Botafogo e Internacional foram rebaixados para a Série B na última rodada do Brasileirão. E Rebeca Andrade ganhou o quinto Prêmio Brasil Olímpico e se tornou a maior vencedora da premiação.",
+  "secao": "Esporte",
+  "antes": "Junior: Nos games, Rayman Legends Retold, Dragon Quest Monsters e Thief Remastered saem em 3 de dezembro, e Monster Hunter Wilds chega ao Switch 2 no dia 4. O The Game Awards é na quinta-feira da semana que vem, dia 10, às 21h30, em Brasília, com transmissão pelo Disney+ pela primeira vez. E Path of Exile 2 sai no dia 11."
+ },
+ {
+  "quem": "maressa",
+  "n": 15,
+  "texto": "No editorial de hoje, Um ajuste que ainda não tem texto. Com o Neves.",
+  "secao": "Editorial"
+ },
+ {
+  "quem": "junior",
+  "n": 13,
+  "texto": "Na manhã de quinta-feira, no Alvorada, o presidente decidiu o que ficaria fora do ajuste fiscal. À tarde, o dólar subiu 1,77% e a bolsa caiu pelo terceiro dia. Nenhuma fonte afirma que uma coisa causou a outra, e seria desonesto dizer que sim. O que se pode dizer é que o mercado reage a incerteza, e a incerteza é o que o governo entregou.",
+  "antes": "Maressa: No editorial de hoje, Um ajuste que ainda não tem texto. Com o Neves."
+ },
+ {
+  "quem": "junior",
+  "n": 14,
+  "texto": "O pacote de R$ 70 bilhões, com R$ 50 bilhões em cortes e R$ 20 bilhões em receitas, é um número de imprensa. O texto da PEC não foi enviado. Preservar os pisos de saúde e educação é defensável, e a mudança economizaria só R$ 3,5 bilhões em 4 anos. Mas quem retira uma medida do pacote precisa mostrar o que entra no lugar."
+ },
+ {
+  "quem": "junior",
+  "n": 15,
+  "texto": "O que entra no lugar, até aqui, é o corte de 30% nas emendas, cerca de R$ 17 bilhões. Mas um corte que só vale se os parlamentares votarem contra o próprio orçamento não pode ser contado como economia certa."
+ },
+ {
+  "quem": "junior",
+  "n": 16,
+  "texto": "Em 12 de novembro, um dia depois de anunciar a etapa anterior, o governo viu o dólar subir 1,63%. Agora há um novo ministro a caminho da Fazenda, Luiz Carlos Trabuco. A confiança de quem financia a dívida não vem de reuniões. Vem de um texto com números, prazos e o nome de quem paga."
+ },
+ {
+  "quem": "maressa",
+  "n": 16,
+  "texto": "Eu sou Maressa Neves, e este foi A Nevasca em 10 Minutos. As matérias completas, com todas as fontes, estão em anevasca.com.br. Obrigada pela companhia e até amanhã!",
+  "secao": "Encerramento",
+  "antes": "Junior: Em 12 de novembro, um dia depois de anunciar a etapa anterior, o governo viu o dólar subir 1,63%. Agora há um novo ministro a caminho da Fazenda, Luiz Carlos Trabuco. A confiança de quem financia a dívida não vem de reuniões. Vem de um texto com números, prazos e o nome de quem paga."
+ }
+]
