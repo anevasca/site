@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Economia · Contas públicas</p><h1>Lula chama o mercado de “bando de yuppie da Faria Lima” na véspera de a Câmara votar seu ajuste</h1><p class="fina">Em live com André Janones, o presidente disse que o sistema financeiro não vai ensiná-lo a governar; o pacote, que economiza de R$ 45 bi a R$ 50 bi em 2027, vai a plenário na segunda (23).</p><p class="assinatura">Da redação · 2026-11-22</p><div class="corpo"><p>O presidente Luiz Inácio Lula da Silva (PT) usou uma transmissão ao vivo no sábado (21), na Granja do Torto, para defender o ajuste fiscal que a Câmara dos Deputados vota na segunda-feira (23) e para atacar o mercado financeiro. “Não é o sistema financeiro que vai me ensinar a dirigir o país”, disse, na live comandada pelo deputado André Janones (Rede-MG). Lula se referiu aos críticos como “esse bando de yuppie da Faria Lima”, que, segundo ele, vive pondo em dúvida a seriedade do governo, informou a Agência Brasil, cujo texto foi reproduzido pelo portal DOL.</p><p>Na mesma transmissão, Lula disse que sem controle do Orçamento não se governa, prometeu que “nesse mandato não haverá aumento de idade” para a aposentadoria e afirmou que o salário mínimo continuará com ganho acima da inflação. Também anunciou a intenção de criar um ministério para a população idosa e defendeu tarifa zero no transporte público aos fins de semana, por meio de uma proposta de emenda à Constituição. O presidente elogiou o ministro do Planejamento, Bruno Moretti, autor do projeto.</p><p>O pacote é o PLP 299/2026, aprovado pelo Senado por 69 votos a 2. O presidente da Câmara, Hugo Motta (Republicanos-PB), marcou sessão extraordinária para a noite de segunda, e o relator, Mauro Benevides Filho (União-CE), manteve o texto sem mudanças de mérito, para que vá direto à sanção, segundo a Gazeta do Povo e a Agência Câmara. Por ser lei complementar, precisa de 257 votos. Motta chama o pacote de “primeiro passo”.</p><p>O tamanho do ajuste encolheu no caminho. A estimativa inicial era de R$ 56,1 bilhões de melhora nas contas em 2027; depois das mudanças no Senado, ficou entre R$ 45,1 bilhões e R$ 50,1 bilhões, segundo o governo. À GloboNews, Moretti admitiu que, se for preciso, o governo fará medidas adicionais, relatou a Gazeta do Povo. Economistas ouvidos pelo jornal lembram que os benefícios ampliados antes da eleição custam cerca de R$ 80 bilhões por ano, mais do que o pacote economiza.</p><p>Na oposição, o líder no Senado, Rogério Marinho (PL-RN), chamou o projeto de pedalada fiscal. Se a Câmara aprovar o texto sem alterações, Lula terá 15 dias úteis para sancioná-lo, e a equipe econômica precisa publicar a revisão de receitas e despesas até terça (24). O Orçamento de 2027 está marcado para ser votado em 17 de dezembro.</p><p class="fontes">Fontes: <a href="https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/o-sistema-financeiro-nao-vai-me-ensinar-dirigir-o-brasil-diz-lula">Agência Brasil</a>, <a href="https://dol.com.br/noticias/brasil/969042/lula-critica-mercado-financeiro-e-defende-ajuste-fiscal">DOL</a>, <a href="https://www.gazetadopovo.com.br/republica/motta-agenda-votacao-ajuste-fiscal-lula-camara-segunda-feira-23/">Gazeta do Povo</a>, <a href="https://www.gazetadopovo.com.br/republica/ministro-admite-novos-cortes-conter-divida-equilibrar-contas-governo/">Gazeta do Povo</a>, <a href="https://www.gazetadopovo.com.br/economia/ajuste-fiscal-de-lula-nao-cobre-nem-os-gastos-que-ele-criou-durante-a-eleicao/">Gazeta do Povo</a>, <a href="https://www.camara.leg.br/noticias/1321186-camara-deve-votar-ajuste-fiscal-proposta-do-governo-pretende-economizar-r-70-bilhoes">Agência Câmara</a>, <a href="https://ndmais.com.br/politica/ajuste-fiscal-governo-votacao-camara/">ND Mais</a></p></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }

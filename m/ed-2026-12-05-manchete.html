@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Manchete · STF</p><h1>STF forma 4 a 0 pela validade da Lei da Dosimetria; julgamento virtual vai até 15 de dezembro</h1><p class="fina">O relator, Alexandre de Moraes, impôs limite à redução de pena de lideranças, e nenhuma redução será automática. Faltam dois votos para a maioria.</p><p class="assinatura">Da redação · 2026-12-05</p><figure class="foto"><img src="/img/2026-12-05-manchete.jpg" alt="Vista da Praça dos Três Poderes a partir do STF, em Brasília, em foto de arquivo"><figcaption>Vista da Praça dos Três Poderes a partir do STF, em Brasília, em foto de arquivo <span>Pedro França/Agência Senado</span></figcaption></figure><div class="corpo"><p>O Supremo Tribunal Federal tem placar de 4 a 0 pela validade da Lei da Dosimetria, que muda o cálculo das penas por crimes contra a democracia e pode reduzir a pena do ex-presidente Jair Bolsonaro e de condenados pelo 8 de janeiro. O relator, Alexandre de Moraes, votou nesta sexta-feira (4), no plenário virtual, e foi acompanhado por Dias Toffoli, Gilmar Mendes e Cristiano Zanin, segundo a Gazeta do Povo, O Tempo e o Transmissão Política.</p><p>Ainda não há maioria. A Constituição exige maioria absoluta, ou seja, seis votos, e o tribunal tem dez ministros por causa da vaga aberta com a aposentadoria de Luís Roberto Barroso, informa O Tempo. Segundo o Transmissão Política, faltam votar Edson Fachin, Cármen Lúcia, Luiz Fux, Kassio Nunes Marques, André Mendonça e Flávio Dino. A sessão vai até as 23h59 de 15 de dezembro, e os ministros podem mudar o voto até lá. Em caso de empate em 5 a 5, as ações que pedem a invalidade da lei são rejeitadas, o que manteria a norma válida, de acordo com O Tempo.</p><p>O voto de Moraes tem 155 páginas, segundo a ACM Notícias. Para o relator, o Congresso não perdoou ninguém: apenas mudou a forma de calcular e cumprir as penas, o que está dentro de seu poder, conforme O Tempo. Ele também rejeitou as críticas sobre a tramitação. O Senado só corrigiu a redação, sem devolver o texto à Câmara, e a forma de votar o veto do presidente Lula é decisão interna do Legislativo. Moraes lembrou ainda que a regra de um sexto para a progressão de regime vigorou de 1984 a 2019 e nunca foi declarada inconstitucional.</p><p>A Lei 15.402/2026 prevê, segundo O Tempo e a ACM Notícias, que crimes cometidos no mesmo contexto não tenham as penas somadas: vale a do crime mais grave, com acréscimo de um sexto até a metade. Antes, o STF somava as punições nas 455 condenações do 8 de janeiro. Quem agiu no meio da multidão, sem financiar nem liderar, pode ter desconto de um terço a dois terços da pena. A lei também permite que condenados por crimes contra a democracia passem a um regime mais brando depois de cumprir um sexto da pena e prevê redução da pena com trabalho ou estudo.</p><p>O relator impôs um limite. Segundo O Tempo, Moraes fixou que são inconstitucionais decretos ou leis que concedam clemência, anistia ou perdão, total ou parcial, aos condenados pelo 8 de janeiro, e citou um voto de Toffoli de 2023, no julgamento que anulou o perdão dado por Bolsonaro ao ex-deputado Daniel Silveira. A Gazeta do Povo registra que o voto prevê desconto menor para lideranças, como Bolsonaro, que foi condenado a 27 anos e 3 meses de prisão. Nenhuma redução é automática: se a lei for mantida, a Justiça recalculará cada pena de acordo com a participação do condenado.</p><p>A lei foi aprovada pelo Congresso em dezembro de 2025, vetada integralmente por Lula em janeiro e promulgada em 8 de maio pelo presidente do Senado, Davi Alcolumbre, depois de o veto ser derrubado em parte, segundo a ACM Notícias. No dia seguinte, Moraes suspendeu a aplicação das novas regras nas execuções penais em curso até o plenário decidir. Quatro ações diretas de inconstitucionalidade questionam a norma: da Associação Brasileira de Imprensa, do PDT e das federações PSOL-Rede e Brasil da Esperança (PT, PCdoB e PV). O julgamento foi marcado a pedido dos presidentes da Câmara, Hugo Motta, e do Senado, Alcolumbre, e na quinta-feira (3) Moraes rejeitou o pedido do PSOL-Rede para que a análise fosse presencial.</p><p class="fontes">Fontes: <a href="https://www.gazetadopovo.com.br/gazeta-agora/gazeta-agora-moraes-valida-lei-da-dosimetria-mas-impoe-trava-a-reducao-de-pena-de-bolsonaro/">Gazeta do Povo</a>, <a href="https://www.otempo.com.br/politica/judiciario/2026/12/4/placar-stf-julgamento-virtual-lei-da-dosimetria">O Tempo</a>, <a href="https://acmnoticias.com.br/stf-valida-lei-da-dosimetria-por-4-a-0-e-bolsonaro-pode-ter-pena-reduzida/">ACM Notícias</a>, <a href="https://www.diariodepernambuco.com.br/brasil/2026/12/11730773-4x0-zanin-acompanha-moraes-pela-constitucionalidade-da-lei-da-dosimetria.html">Diário de Pernambuco</a>, <a href="https://transmissaopolitica.com.br/politica-nacional/2026/12/04/stf-tem-quatro-votos-para-validar-lei-que-pode-reduzir-pena-de-bolsonaro/">Transmissão Política</a>, <a href="https://cliquesimnoticias.com.br/moraes-vota-validar-lei-dosimetria-bolsonaro/">Cliquesim Notícias</a></p></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }

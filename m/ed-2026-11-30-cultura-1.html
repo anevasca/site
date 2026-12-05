@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Cultura &amp; Games · Esporte</p><h1>Palmeiras vence o Estudiantes por 1 a 0 e é tetracampeão da Libertadores</h1><p class="fina">Ramón Sosa, que começou como titular numa escolha de Abel Ferreira, fez o gol aos seis minutos do segundo tempo, em Montevidéu. O clube iguala o Flamengo em número de títulos.</p><p class="assinatura">Da redação · 2026-11-30</p><figure class="foto"><img src="/img/ed-2026-11-30/cultura-1.jpg" alt="Vista aérea do Estádio Centenário, em Montevidéu, em foto de arquivo"><figcaption>Vista aérea do Estádio Centenário, em Montevidéu, em foto de arquivo <span>Marcelo Campi</span></figcaption></figure><div class="corpo"><p>O Palmeiras é tetracampeão da Copa Libertadores. No sábado (28), no Estádio Centenário, em Montevidéu, o time venceu o Estudiantes, da Argentina, por 1 a 0, com gol do paraguaio Ramón Sosa aos seis minutos do segundo tempo, segundo a Gazeta Esportiva e a ISTOÉ.</p><p>No lance, Arthur, que entrou no intervalo no lugar do lesionado Piquerez, cruzou pela esquerda, Jhon Arias desviou de leve e Sosa apareceu livre para finalizar de primeira, segundo o Canal GOAT e a Gazeta Esportiva. Abel Ferreira surpreendeu ao escalar Sosa como titular no lugar de Vitor Roque; sobre a escolha, disse: “Eu escolho aqueles que estão melhores no momento.”</p><p>O Palmeiras dominou o primeiro tempo e acertou a trave aos 44 minutos, em cruzamento de Lucas Evangelista que desviou no zagueiro Marcos Rojo; nos acréscimos, o goleiro Fernando Muslera defendeu uma cabeçada de Murilo. Depois do gol, o Estudiantes pressionou, e o goleiro Carlos Miguel foi decisivo em lances como uma bicicleta de Guido Carrillo e um cruzamento de Tiago Palacios. O árbitro, o venezuelano Jesús Valenzuela, deu oito minutos de acréscimo, e o resultado se manteve. Não houve expulsões, segundo a Gazeta Esportiva e o Canal GOAT.</p><p>Os títulos do clube na competição são de 1999, 2020, 2021 e 2026, segundo o Canal GOAT. Com a conquista, o Palmeiras iguala o Flamengo como o clube brasileiro com mais Libertadores, e o Brasil passa a somar 26 títulos, contra 25 da Argentina, segundo o Canal GOAT e a Gazeta Esportiva. Para Abel Ferreira, é a terceira Libertadores no comando do Palmeiras, depois das de 2020 e 2021.</p><p>O título estende para oito edições seguidas a sequência de campeões brasileiros, iniciada depois do título do River Plate em 2018, segundo o Canal GOAT. O Palmeiras reverte o vice-campeonato do ano passado, diante do Flamengo, e levanta a taça no mesmo estádio da conquista de 2021, segundo a Gazeta Esportiva. O campeão recebe US$ 25 milhões, segundo o Canal GOAT.</p><p>O Estudiantes buscava o quinto título, depois dos de 1968, 1969, 1970 e 2009. A final repetiu a de 1968, vencida pelos argentinos depois de três jogos. O goleiro Muslera, de 40 anos, anunciou a aposentadoria logo após a partida, segundo o Canal GOAT. Antes da bola rolar, houve um minuto de silêncio pelas vítimas do acidente aéreo da Chapecoense, que completou 10 anos neste sábado, segundo a Gazeta Esportiva.</p><p>O Palmeiras volta a campo na quarta-feira (2), às 21h30, contra o Coritiba, no Nubank Parque, pela 38ª rodada do Campeonato Brasileiro, segundo a Gazeta Esportiva.</p><p class="fontes">Fontes: <a href="https://www.gazetaesportiva.com/campeonatos/libertadores-da-america/palmeiras-x-estudiantes-final-libertadores-2026-2/">Gazeta Esportiva</a>, <a href="https://istoe.com.br/palmeiras-estudiantes-tetracampeao-libertadores-2026">ISTOÉ</a>, <a href="https://canalgoat.com.br/noticias/libertadores/palmeiras-vence-o-estudiantes-com-gol-de-ramon-sosa-e-e-tetracampeao-da-libertadores.html">Canal GOAT</a></p></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }

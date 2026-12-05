@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Manchete · Política</p><h1>Lula só indicará o novo ministro do STF em 2027, diz Alcolumbre; vaga de Barroso fica aberta por mais de um ano</h1><p class="fina">O presidente do Senado afirmou que sugeriu o adiamento porque falta tempo até o recesso, e que Lula aceitou. A decisão deixa o Supremo com 10 ministros e empurra para o ano que vem a disputa entre Salomão, Pacheco e uma indicação feminina.</p><p class="assinatura">Da redação · 2026-12-03</p><figure class="foto"><img src="/img/2026-12-03-manchete.jpg" alt="Davi Alcolumbre, presidente do Senado, fala à imprensa, em foto de arquivo de 7 de outubro de 2025"><figcaption>Davi Alcolumbre, presidente do Senado, fala à imprensa, em foto de arquivo de 7 de outubro de 2025 <span>Jonas Pereira/Agência Senado</span></figcaption></figure><div class="corpo"><p>O presidente do Senado, Davi Alcolumbre (União Brasil-AP), anunciou nesta quarta-feira (2) que a indicação do novo ministro do Supremo Tribunal Federal (STF) ficará para 2027, depois de se reunir com o presidente Luiz Inácio Lula da Silva (PT), segundo O Hoje, o Diário de S.Paulo e a Gazeta Brasil. A vaga está aberta desde outubro de 2025, quando Luís Roberto Barroso se aposentou. Com isso, a Corte continua com dez ministros por pelo menos mais dois meses.</p><p>Alcolumbre disse a jornalistas que foi dele a sugestão de adiar. Pelas contas do senador, o recesso parlamentar começa em 23 de dezembro, e o tempo até lá é curto, de acordo com O Tempo. Ele afirmou que Lula “aceitou e entendeu”, e que o entendimento é de que a autoridade ficará para o próximo ano. O Diário de S.Paulo registra outro argumento do senador: a indicação exige sessão presencial na Comissão de Constituição e Justiça (CCJ) e no plenário, e a pauta de fim de ano está tomada pelo Orçamento de 2027 e pela PEC do ajuste fiscal. O indicado precisa de pelo menos 41 votos para ser aprovado.</p><p>O Tempo informa que Lula comunicou a decisão a interlocutores, segundo a colunista Bela Megale, do O Globo, e que o jornal confirmou a informação em Brasília. Nos textos consultados não há declaração pública do presidente nem do Palácio do Planalto. A única versão do que foi combinado é a de Alcolumbre.</p><p>A decisão contraria o que o governo dizia em maio. Na época, segundo a Revista Oeste, o ministro Wellington Dias afirmou que deixar a cadeira para 2027 seria “maluquice”, e Lula chegou a dizer que mandaria Jorge Messias de novo. O Senado rejeitou o advogado-geral da União em abril, por 42 votos a 34, derrota que O Tempo e a Gazeta do Povo descrevem como inédita nos tempos recentes. O Hoje lembra que uma norma interna da Casa impede a votação do mesmo nome duas vezes no mesmo ano legislativo, o que só permitiria uma nova análise de Messias em 2027.</p><p>Os veículos divergem sobre qual nome Alcolumbre prefere. O Tempo diz que ele sugeriu o presidente do Superior Tribunal de Justiça (STJ), Luís Felipe Salomão, e que defendia antes o ministro do Tribunal de Contas da União (TCU) Rodrigo Pacheco. A GPS Brasília afirma que ele ainda sustenta Pacheco, a quem Lula resiste, e cita também o desembargador Ney Bello. O Diário de S.Paulo registra a pressão de movimentos sociais e parlamentares por uma mulher negra, com a ex-ministra do Tribunal Superior Eleitoral (TSE) Edilene Lôbo entre os nomes mais lembrados.</p><p>O adiamento tem custo prático. O Tempo registra que a vacância já causou empates em julgamentos da Primeira Turma. A bancada do PL no Senado crescerá em 2027, de acordo com O Tempo e a Gazeta do Povo, que divergem sobre o tamanho: 28 ou 29 senadores. Quem aprovar ou rejeitar o próximo nome será, portanto, um Senado diferente do atual.</p><p>Alcolumbre também negou ter dito que o Senado não aprovaria uma mulher. Chamou a informação de falsa e disse que não faria distinção de gênero ao avaliar um indicado, segundo a GPS Brasília e o Diário de S.Paulo. Não há data para a indicação, e nenhum dos textos consultados traz o nome definitivo.</p><p class="fontes">Fontes: <a href="https://www.otempo.com.br/politica/governo/2026/12/2/lula-adia-indicacao-de-substituto-de-barroso-no-stf-para-2027">O Tempo</a>, <a href="https://spdiario.com.br/noticias/politica/lula-e-alcolumbre-acertam-adiamento-de-escolha-para-o-stf-ate-2027.html">Diário de S.Paulo</a>, <a href="https://gpsbrasilia.com.br/alcolumbre-lula-senado-nao-votara-indicacao-stf/">GPS Brasília</a>, <a href="https://ohoje.com/2026/12/02/alcolumbre-diz-que-lula-so-indicara-nome-para-o-stf-em-2027/">O Hoje</a>, <a href="https://gazetabrasil.com.br/politica/2026/12/02/alcolumbre-anuncia-que-indicacao-para-vaga-no-stf-fica-para-2027-apos-conversa-com-lula/">Gazeta Brasil</a>, <a href="https://www.revistaoeste.com/politica/lula-nao-vai-deixar-vaga-no-stf-para-o-proximo-presidente-diz-ministro/">Revista Oeste (Wellington Dias)</a>, <a href="https://www.gazetadopovo.com.br/republica/quem-podera-indicar-quatro-novos-ministros-e-redesenhar-o-stf/">Gazeta do Povo (rejeição de Messias)</a>, <a href="https://ohoje.com/2026/11/22/alcolumbre-mantem-pressao-por-pacheco-no-stf-e-aguarda-reuniao-com-lula/">O Hoje (norma do Senado)</a></p></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }

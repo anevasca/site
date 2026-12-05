@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Economia · Economia</p><h1>Trabuco, futuro ministro da Fazenda, diz em artigo que juros altos são o principal obstáculo à competitividade do país</h1><p class="fina">O texto saiu no Estadão e foi escrito antes de ele aceitar o convite de Lula. Cita estudo que estima o Custo Brasil em R$ 3,5 trilhões por ano, 27,5% do PIB de 2025.</p><p class="assinatura">Da redação · 2026-11-30</p><figure class="foto"><img src="/img/ed-2026-11-30/destaque-1.jpg" alt="Luiz Carlos Trabuco fala ao microfone em Brasília, em foto de arquivo"><figcaption>Luiz Carlos Trabuco fala ao microfone em Brasília, em foto de arquivo <span>Edílson Rodrigues/Agência Senado</span></figcaption></figure><div class="corpo"><p>O futuro ministro da Fazenda, Luiz Carlos Trabuco, afirmou em artigo publicado neste domingo (29) pelo Estadão que o custo do capital, ou seja, os juros elevados, é o principal obstáculo à competitividade das empresas brasileiras. Segundo ele, o Brasil mantém há anos uma das taxas de juros mais altas do mundo, e o dinheiro caro inibe investimentos, inovação e empreendedorismo, segundo a Revista Oeste e o Agora Litoral.</p><p>O texto foi escrito antes de Trabuco aceitar, na quinta-feira (26), o convite de Lula para comandar a Fazenda a partir de 2027, segundo a Brasil em Folhas. Ele preside o Conselho de Administração do Bradesco. O artigo apresenta um diagnóstico: não traz medidas concretas nem cronograma e não menciona a Selic nem a dívida pública, segundo a mesma reportagem.</p><p>Trabuco sustenta que enfrentar o custo do capital é a condição central para resolver os demais problemas de produtividade, segundo o Agora Litoral. Entre os outros entraves, cita a logística: falhas no transporte de insumos e na entrega de produtos podem anular os ganhos de uma indústria que modernizou seus processos internos. Para ele, o custo recai sobre o consumidor, por preços mais altos ou menor oferta de produtos.</p><p>O futuro ministro usa um levantamento do Movimento Brasil Competitivo (MBC), com apoio técnico da Monitor Deloitte, que estima o Custo Brasil em R$ 3,5 trilhões por ano, o equivalente a 27,5% do PIB de 2025. Pela primeira vez, a conta inclui juros reais, insegurança e ilegalidade, segundo a Folha de Pernambuco. Por isso, o valor não é comparável ao da medição anterior, de R$ 2,9 trilhões, ou 22,8% do PIB.</p><p>Segundo o estudo, a infraestrutura é o maior gargalo, com R$ 805 bilhões por ano, seguida pelo capital humano (R$ 681 bilhões) e pelo custo de financiar um negócio (R$ 648 bilhões), que inclui R$ 363 bilhões em juros reais. A tributação soma R$ 457 bilhões, o ambiente jurídico e regulatório R$ 451 bilhões, a integração às cadeias globais R$ 227 bilhões e a segurança R$ 192 bilhões. O custo logístico subiu de 12,2% do PIB em 2018 para 15,5% em 2024, enquanto a média dos países da OCDE caiu de 10,1% para 9,8%, segundo a Folha de Pernambuco.</p><p>O levantamento também aponta avanços em escolaridade, digitalização de serviços públicos e abertura de empresas. Trabuco diz que reduzir o Custo Brasil interessa a empresas, trabalhadores e aos três Poderes, que isso exige ações de curto, médio e longo prazo e que as demandas da indústria, da agropecuária, dos transportes e dos serviços não devem ser tratadas isoladamente. Ele prevê que novos avanços serão ainda mais relevantes em 2027 e pede paciência, diálogo e perseverança, segundo o Agora Litoral e a Brasil em Folhas.</p><p>O que o futuro ministro fará a respeito dos juros ainda não foi dito. A taxa básica, a Selic, é decidida pelo Comitê de Política Monetária do Banco Central, e não pelo ministro da Fazenda.</p><p class="fontes">Fontes: <a href="https://revistaoeste.com/economia/trabuco-ve-juros-altos-como-obstaculo-a-competitividade-do-brasil/">Revista Oeste</a>, <a href="https://agoralitoral.com.br/2026/11/29/luiz-carlos-trabuco-aponta-juros-altos-como-barreira-para-o-custo-brasil/">Agora Litoral</a>, <a href="https://brasilemfolhas.com.br/2026/11/trabuco-aponta-juros-altos-como-maior-entrave-a-competitividade-brasileira/">Brasil em Folhas</a>, <a href="https://www.folhape.com.br/economia/juro-alto-crime-e-infraestrutura-precaria-custo-brasil-chega-a-r/524861/">Folha de Pernambuco</a></p></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }

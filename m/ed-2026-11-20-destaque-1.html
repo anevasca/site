@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Economia · Bolso</p><h1>Dólar sobe pela sexta vez seguida e fecha a R$ 5,93; Ibovespa cai 0,69%</h1><p class="fina">Nem a venda de US$ 1 bilhão pelo Banco Central segurou a moeda; com o feriado de hoje, o mercado só reabre na segunda, dia previsto para a votação do ajuste fiscal na Câmara.</p><p class="assinatura">Da redação · 2026-11-20</p><div class="corpo"><p>O dólar à vista fechou a quinta-feira (19) cotado a R$ 5,9344, alta de 1,15% no dia e sexta valorização consecutiva, segundo O Repórter, com base em dados da Reuters. A máxima do pregão foi de R$ 5,9349, praticamente no fechamento. O Ibovespa recuou 0,69%, aos 166.376 pontos, depois de cair 1,34% na quarta-feira.</p><p>A sequência começou na segunda-feira (16), quando a moeda saltou 2,17%, a R$ 5,7777, segundo a Folha de Pernambuco, com conteúdo do Estadão. Na terça (17), subiu 0,09%, a R$ 5,783, de acordo com o Jornal do Brasil e o Jornal do Comércio; na quarta (18), avançou 1,46%, a R$ 5,867, segundo o InfoMoney. Os veículos divergem sobre a referência histórica: O Repórter fala no maior nível desde abril de 2025; o Melhor Investimento, desde janeiro de 2025.</p><p>O Banco Central vendeu US$ 1 bilhão no mercado à vista, com taxa de corte de R$ 5,86, segundo O Repórter. A operação trouxe alívio momentâneo, mas a moeda voltou a subir. Pesaram, segundo o mesmo veículo, a procura por proteção em dólar, a preocupação com o endividamento público e a indefinição sobre a equipe econômica do próximo mandato de Lula.</p><p>O exterior também ajudou a pressionar. Em Nova York, o índice Dow Jones caiu 2,2%, o S&amp;P 500 recuou 2% e o Nasdaq perdeu 2,3%. Pela manhã, o InfoMoney citava a ferramenta CME FedWatch, que atribuía 90% de chance a uma alta de 0,25 ponto percentual nos juros americanos na reunião do Fed de 9 de dezembro. Juros mais altos nos Estados Unidos costumam atrair dólares para lá.</p><p>Nos juros futuros, as taxas fecharam a quarta-feira em alta ao longo de toda a curva: o contrato para janeiro de 2027 terminou em 13,691% e o de janeiro de 2029, em 14,970%, segundo o InfoMoney.</p><p>O que vem agora: com o feriado nacional da Consciência Negra nesta sexta (20), a B3 não abre, informou o Melhor Investimento, e os negócios voltam na segunda-feira (23). É o mesmo dia em que a Câmara deve votar o ajuste fiscal aprovado pelo Senado, teste observado de perto por quem acompanha o câmbio.</p><p class="fontes">Fontes: <a href="https://oreporter.com/economia/dolar-fecha-5-94-sexta-alta-ibovespa-cai">O Repórter</a>, <a href="https://www.folhape.com.br/economia/dolar-sobe-217-e-atinge-maior-nivel-desde-abril-de-2025/524589/">Folha de Pernambuco (Estadão Conteúdo)</a>, <a href="https://www.jb.com.br/economia/2026/11/1061579-dolar-encerra-em-alta-a-rs-5783-com-pressao-fiscal-e-aversao-ao-risco.html">Jornal do Brasil (Agência Estado)</a>, <a href="https://www.jornaldocomercio.com/economia/2026/11/1270913-dolar-tem-leve-alta-e-fecha-a-rs-578-com-fluxo-e-cautela-fiscal.html">Jornal do Comércio</a>, <a href="https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-19112026/">InfoMoney</a>, <a href="https://melhorinvestimento.net/noticias/acoes-da-anthropic-estreia-nasdaq">Melhor Investimento</a></p></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }

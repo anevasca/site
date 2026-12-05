@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Manchete · Política</p><h1>Valdemar quer remarcar encontro com Lula e propõe indulto presidencial no lugar da anistia; “ficar preso não é fácil”</h1><p class="fina">O presidente do PL diz que o cancelamento não fechou o diálogo, que o partido continua na oposição e que Bolsonaro autorizou a conversa. Edinho Silva, presidente do PT, nega que a anistia estivesse em pauta.</p><p class="assinatura">Da redação · 2026-12-01</p><figure class="foto"><img src="/img/ed-2026-12-01/manchete.jpg" alt="Valdemar Costa Neto, presidente do PL, recebe uma réplica do Monumento às Bandeiras em sessão solene da Alesp, em fevereiro de 2026, em foto de arquivo"><figcaption>Valdemar Costa Neto, presidente do PL, recebe uma réplica do Monumento às Bandeiras em sessão solene da Alesp, em fevereiro de 2026, em foto de arquivo <span>Agência Alesp</span></figcaption></figure><div class="corpo"><p>O presidente nacional do PL, Valdemar Costa Neto, afirmou nesta segunda-feira (30) que pretende remarcar a reunião com o presidente Lula, que ele mesmo cancelou no domingo (29), e que quer discutir um indulto presidencial para os condenados pela tentativa de golpe de Estado, entre eles Jair Bolsonaro. A declaração foi dada em entrevista ao Estúdio i, da GloboNews, segundo o SBT News, a Revista Oeste e o blog de Andréia Sadi, no g1.</p><p>O encontro estava marcado para esta terça-feira (1º), às 16h, no Palácio do Planalto. Foi desfeito depois de um desentendimento público com o presidente do PT, Edinho Silva, sobre o objetivo da conversa. Valdemar diz que levaria o tema da anistia. Edinho nega que a anistia estivesse em pauta e afirma que a intenção era aproximar parte da bancada do PL do governo federal, de acordo com o SBT News e o Mixvale.</p><p>É nesse ponto que o presidente do PL muda o nome do pedido. Diante da resistência do PT, passou a defender o indulto presidencial como alternativa à anistia, para libertar militares, mulheres e outros presos, segundo o SBT News. Valdemar disse ter o maior interesse em conversar com Lula porque “ficar preso não é fácil”. O próprio Valdemar ficou preso de 2013 a 2014, após a condenação no mensalão, e foi beneficiado por um indulto da então presidente Dilma Rousseff, lembra o mesmo veículo.</p><p>Segundo Valdemar, Bolsonaro autorizou a reunião por meio de um de seus advogados, e Michelle Bolsonaro confirmou o aval. O último contato direto dele com Lula foi em 2021, quando o PL discutia a filiação do ex-presidente, conforme o Diário Carioca e o SBT News. Valdemar afirmou manter boa relação com o petista e disse acreditar que Lula sente mais saudade dele do que o contrário.</p><p>O cancelamento do domingo ocorreu, segundo o SBT News, depois de críticas internas nos dois lados. Edinho Silva disse que Valdemar “arrumaria 30 votos” com Lula; Valdemar reagiu afirmando que não sabia como faria isso. O NC News registra que o presidente do PL disse ter ficado surpreso com as declarações do presidente do PT. Sobre as manifestações contrárias à reunião nas redes, Valdemar disse que as ignora, conforme o SBT News.</p><p>Sobre a posição do partido, Valdemar repetiu que o PL continua na oposição, ainda que possa apoiar propostas de interesse do país, segundo a Revista Oeste e o SpaceMoney. Ao mesmo tempo, admitiu que uma minoria de deputados pode buscar aproximação com o governo para levar recursos às suas bases, mas negou que exista um movimento organizado na bancada, de acordo com o SBT News. Também negou ter prometido a Edinho os votos de 30 deputados.</p><p>Valdemar elogiou ainda a escolha de Luiz Carlos Trabuco para o Ministério da Fazenda, segundo a Revista Oeste e o Mixvale. Nos textos consultados não há resposta do Planalto ao pedido de indulto nem data nova para a reunião.</p><p>Pela Constituição, a anistia é votada pelo Congresso e o indulto é decreto do presidente da República. Na prática, a troca de palavra leva a decisão do plenário para a caneta de Lula, que até agora não se manifestou sobre o assunto.</p><p class="fontes">Fontes: <a href="https://revistaoeste.com/politica/valdemar-quer-remarcar-reuniao-com-lula-e-elogia-escolha-de-trabuco/">Revista Oeste</a>, <a href="https://sbtnews.sbt.com.br/noticia/politica/valdemar-diz-querer-remarcar-reuniao-cancelada-com-lula">SBT News</a>, <a href="https://www.spacemoney.com.br/politica/valdemar-lula-reuniao-remarcada">SpaceMoney (blog de Andréia Sadi, g1)</a>, <a href="https://www.diariocarioca.com/2026/11/30/politica/valdemar-quer-remarcar-reuniao-com-lula/">Diário Carioca</a>, <a href="https://www.mixvale.com.br/2026/11/30/valdemar-costa-neto-quer-remarcar-encontro-com-lula-e-elogia-luiz-carlos-trabuco-na-fazenda-e-alckmin">Mixvale</a></p></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }

@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Cultura &amp; Games · Games</p><h1>Rayman Legends Retold e Dragon Quest Monsters abrem dezembro nos games; The Game Awards é dia 10</h1><p class="fina">O mês é mais leve depois de GTA VI, segundo o Olhar Digital. Seis jogos disputam o prêmio de Jogo do Ano.</p><p class="assinatura">Da redação · 2026-12-04</p><figure class="foto"><img src="/img/2026-12-04-cultura-2.jpg" alt="Ilustração gerada por IA: controle de videogame diante de uma cidade litorânea à noite."><figcaption>Ilustração gerada por IA: controle de videogame diante de uma cidade litorânea à noite. <span>Imagem gerada por IA (ChatGPT)</span></figcaption></figure><div class="corpo"><p>Dezembro começa com Rayman Legends Retold, Dragon Quest Monsters: The Withered World e Thief: The Dark Project Remastered, todos com lançamento marcado para 3 de dezembro, segundo a Game Over Drive. Monster Hunter Wilds chega ao Switch 2 no dia seguinte, de acordo com a Game Over Drive e o Adrenaline.</p><p>Rayman Legends Retold é uma nova versão de Rayman Legends e sai para PC, PlayStation 5, Xbox Series X e S e Switch 2, segundo a Critical Hits. Uma demonstração gratuita já está disponível, e quem comprar a edição Digital Deluxe joga desde 1º de dezembro, de acordo com a Gamevicio.</p><p>O calendário é mais leve que o de novembro, mês do lançamento de GTA VI, segundo o Olhar Digital. A Game Over Drive acrescenta que, depois da última expansão de Nioh 3, no dia 17, as publishers não registram nenhum lançamento grande até o fim do ano.</p><p>Na segunda semana, Attack on Titan 3 chega em 10 de dezembro para PC, PS5, Xbox Series X e S e Switch 2, e Path of Exile 2 tem lançamento completo no dia 11, para PC, PS5 e Xbox Series X, segundo a Critical Hits. A Gamevicio informa que o jogo deixa o acesso antecipado e passa a ser gratuito.</p><p>No dia 10, às 21h30 no horário de Brasília, acontece o The Game Awards, em Los Angeles, com transmissão pelo YouTube, pela Twitch e, pela primeira vez, pelo Disney+, segundo a Rolling Stone e o Diário de Pernambuco. Disputam o prêmio de Jogo do Ano 007 First Light, Control Resonant, Grand Theft Auto VI, Phantom Blade Zero, Resident Evil Requiem e The Legend of Zelda: Ocarina of Time, segundo o Adrenaline. O voto é misto, com 90% do júri e 10% do público, de acordo com O Povo.</p><p>As datas podem mudar por decisão das desenvolvedoras e distribuidoras, segundo o Olhar Digital. Em alguns casos, as lojas brasileiras indicam datas diferentes das anunciadas no exterior, como Xenoblade Chronicles 3: Nintendo Switch 2 Edition, que o anúncio internacional marca para 10 de dezembro e as lojas, para o dia 9, segundo a Gamevicio.</p><p class="fontes">Fontes: <a href="https://gameoverdrive.com.br/lancamentos-jogos-dezembro-2026/">Game Over Drive</a>, <a href="https://www.adrenaline.com.br/games/lancamentos-da-semana-rayman-monster-hunter-wilds-e-mais/">Adrenaline</a>, <a href="https://criticalhits.com.br/games/8-lancamentos-de-dezembro-de-2026-para-pc-e-consoles">Critical Hits</a>, <a href="https://www.gamevicio.com/?p=480247">Gamevicio</a>, <a href="https://olhardigital.com.br/2026/11/30/games-e-consoles/lancamentos-jogos-dezembro-2026-calendario/">Olhar Digital</a>, <a href="https://rollingstone.com.br/?p=329331">Rolling Stone</a>, <a href="https://www.diariodepernambuco.com.br/tecnologia/2026/11/11729369-the-game-awards-gta-6-lidera-indicacoes-mesmo-antes-do-lancamento-veja-lista-completa.html">Diário de Pernambuco</a>, <a href="https://www.adrenaline.com.br/games/the-game-awards-2026-indicados-categorias/">Adrenaline (The Game Awards)</a>, <a href="https://www.opovo.com.br/vidaearte/2026/11/17/the-game-awards-2026-confira-a-lista-completa-de-indicados.html">O Povo</a></p></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }

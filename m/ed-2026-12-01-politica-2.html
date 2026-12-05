@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Brasília · Planalto</p><h1>TCU fixa os coeficientes do FPM de 2027; prefeituras têm 30 dias para contestar</h1><p class="fina">A Decisão Normativa 223 foi publicada nesta segunda. O interior fica com 86,4% do fundo, as capitais com 10% e a reserva com 3,6%. Municípios que perderam população seguem protegidos por regra de transição.</p><p class="assinatura">Da redação · 2026-12-01</p><figure class="foto"><img src="/img/ed-2026-12-01/politica-2.jpg" alt="Fachada da sede do Tribunal de Contas da União, em Brasília, em foto de arquivo"><figcaption>Fachada da sede do Tribunal de Contas da União, em Brasília, em foto de arquivo <span>Leopoldo Silva/Agência Senado</span></figcaption></figure><div class="corpo"><p>O Tribunal de Contas da União publicou nesta segunda-feira (30), no Diário Oficial da União, a Decisão Normativa nº 223, que fixa os coeficientes individuais do Fundo de Participação dos Municípios (FPM) para 2027. Os índices passam a valer em 1º de janeiro de 2027, e os municípios têm 30 dias, contados da publicação, para contestar os cálculos, segundo o Atlas Público e a Tribuna PR.</p><p>A decisão foi aprovada na sessão do plenário de quarta-feira (25), sob a relatoria do ministro Benjamin Zymler, e assinada no mesmo dia pelo presidente do TCU, Vital do Rêgo, de acordo com o Estado Político e o Francês News. Ela abrange os 5.570 municípios do país.</p><p>A divisão segue a regra de sempre: 86,4% do fundo vai para os municípios do interior, 10% para as capitais e 3,6% para os da reserva, que são cidades que não são capitais e têm 142,6 mil habitantes ou mais, segundo a Tribuna PR. O FPM é formado por 25,5% da arrecadação do Imposto de Renda e por 25,5% da do IPI. O coeficiente de cada cidade depende da população e da renda per capita do estado.</p><p>Municípios que perderam habitantes continuam, em parte, protegidos por uma regra de transição. Em 2027, a redução aplicada a eles chega a 40% da diferença entre o coeficiente antigo e o atual, conforme a Lei Complementar 198/2023, segundo o Francês News. Em Alagoas, 28 dos 101 municípios do interior estão nessa regra. Em Pernambuco, são 30.</p><p>No Mato Grosso, 19 prefeituras começam 2027 com proteção menor contra a queda nos repasses, segundo o Fatos de MT. Quem discordar dos números pode protocolar contestação nas secretarias do TCU nos estados ou na sede, em Brasília, de acordo com o Libertas e o Fatos de MT.</p><p class="fontes">Fontes: <a href="https://atlaspublico.com.br/noticias/tcu-aprova-coeficientes-do-fpm-de-2027-e-abre-prazo-de-30-106116">Atlas Público</a>, <a href="https://www.tribunapr.com.br/noticias/economia/tcu-define-distribuicao-do-fpm-para-2027-com-864-ao-interior/">Tribuna PR</a>, <a href="https://www.estadopolitico.com.br/fpm-2027-veja-quanto-cabera-a-cada-um-dos-62-municipios-do-amazonas/">Estado Político</a>, <a href="https://francesnews.com.br/post/2026/11/30/47798-28-municipios-de-alagoas-seguem-em-transicao-do-fpm-e-terao-novo-corte-gradual-em-2027">Francês News</a>, <a href="https://libertas-mg.com.br/tcu-estabelece-cotas-do-fundo-de-participacao-dos-municipios-para-2027/">Libertas</a>, <a href="https://www.fatosdematogrosso.com.br/geral/dezenove-prefeituras-de-mt-terao-participacao-menor-nos-repasses-do-fpm-em-2027/19596">Fatos de MT</a></p></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }

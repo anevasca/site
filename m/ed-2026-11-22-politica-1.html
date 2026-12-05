@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Brasília · Saúde de Bolsonaro</p><h1>Bolsonaro passa a noite na UTI com o intestino obstruído, e cirurgia continua na mesa</h1><p class="fina">Boletim fala em abdômen agudo obstrutivo, quadro estável e nenhuma previsão de alta; Moraes libera visitas de três filhos e da enteada, sem celular, e padre Kelmon é barrado na porta do hospital.</p><p class="assinatura">Da redação · 2026-11-22</p><figure class="foto"><img src="/img/2026-11-22-politica-1.jpg" alt="O ex-presidente Jair Bolsonaro, em foto de arquivo"><figcaption>O ex-presidente Jair Bolsonaro, em foto de arquivo <span>Agência Brasil</span></figcaption></figure><div class="corpo"><p>O ex-presidente Jair Bolsonaro, de 71 anos, está internado na unidade de terapia intensiva do hospital DF Star, em Brasília, com diagnóstico de abdômen agudo obstrutivo, segundo boletim médico divulgado na tarde de sábado (21). O texto diz que ele está “estável clinicamente, consciente, orientado” e respira sem ajuda de aparelhos, mas não dá previsão de alta. O tratamento, por enquanto, é clínico: hidratação, jejum com suporte nutricional e sonda gástrica. Uma cirurgia não foi descartada, informaram a Gazeta do Povo, O Tempo e O Povo.</p><p>Bolsonaro foi levado ao hospital na sexta-feira (20), depois de sentir fortes dores e distensão abdominal na casa onde cumpre prisão domiciliar humanitária desde março. Ele foi examinado em casa pelo cardiologista Brasil Caiado e seguiu para o DF Star escoltado pela Polícia Militar, segundo a Gazeta do Povo e a Jovem Pan. Na tomografia, de acordo com Caiado, apareceu um comprometimento do intestino delgado com sinais de inflamação, relatou O Tempo. O Antagonista fala em obstrução quase total; a Gazeta, em outra matéria, chama a obstrução de parcial. O boletim de sábado é assinado por cinco médicos: Brasil Caiado e Leandro Echenique, cardiologistas; Claudio Birolini, cirurgião do aparelho digestivo; Antonio Aurélio Fagundes Junior, coordenador da UTI; e Allisson Barcelos Borges, diretor-geral do hospital, segundo O Povo e o portal GCMais.</p><p>Ainda no sábado, o ministro Alexandre de Moraes, do Supremo Tribunal Federal, atendeu a um pedido da defesa e autorizou visitas do senador eleito Carlos Bolsonaro (PL-SC), do deputado federal eleito Jair Renan (PL-SC), da filha caçula, Laura, e da enteada Letícia durante a internação. A decisão proíbe a entrada de celulares, câmeras e qualquer aparelho capaz de gravar imagem ou som, e as visitas seguem os horários do hospital, com aviso à custódia da PM, segundo a Jovem Pan, a Gazeta do Povo e O Povo. A Jovem Pan informou ainda que Moraes permitiu retirar a tornozeleira durante a internação.</p><p>Carlos passou o dia no hospital e foi quem mais deu notícias. No X, contou que a sonda retirou cerca de um litro de resíduos e que, quando passa o efeito dos remédios, voltam o enjoo, a distensão e as dores. “Há esperança de que o quadro se reverta”, escreveu, segundo O Antagonista. Na mesma mensagem, admitiu que “nenhuma hipótese está descartada”. Ele também culpou Moraes pela piora da saúde do pai na prisão, relatou a Gazeta do Povo. A ex-primeira-dama Michelle Bolsonaro, senadora eleita pelo Distrito Federal, estava em Israel e antecipou a volta. Nas redes, pediu orações: “Intercedam por nós. Que Deus nos ajude”, segundo o Correio Braziliense; O Tempo informou que ela voltou ao Brasil na madrugada de sábado.</p><p>Pela manhã, o deputado federal Padre Kelmon (PL-SP) foi barrado na entrada do DF Star quando tentava dar a unção dos enfermos ao ex-presidente. O motivo, segundo a Gazeta do Povo, foi a falta de autorização judicial: a lista liberada por Moraes inclui só familiares. Kelmon disse que vai procurar os advogados de Bolsonaro e pediu orações a católicos, evangélicos e ortodoxos. Não é a primeira vez que o intestino leva Bolsonaro ao centro cirúrgico. Em abril deste ano, ele foi operado por uma suboclusão intestinal, uma obstrução parcial, em mais uma cirurgia para tratar sequelas da facada que levou na campanha de 2018, lembrou O Tempo.</p><p>O próximo passo depende da resposta do intestino ao tratamento clínico nas próximas horas. Se não houver melhora, a equipe pode optar pela cirurgia; se houver, a tendência é manter a sonda e a observação na UTI. Um novo boletim deve sair neste domingo (22). Qualquer mudança nas visitas ou no regime da prisão durante a internação depende de nova decisão de Moraes.</p><p class="fontes">Fontes: <a href="https://www.gazetadopovo.com.br/republica/bolsonaro-uti-quadro-estavel-boletim/">Gazeta do Povo</a>, <a href="https://www.gazetadopovo.com.br/republica/bolsonaro-levado-hospital-apos-quadro-dor-abdominal/">Gazeta do Povo</a>, <a href="https://www.gazetadopovo.com.br/republica/padre-kelmon-e-barrado-em-hospital-ao-tentar-dar-uncao-dos-enfermos-a-bolsonaro/">Gazeta do Povo</a>, <a href="https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/ex-presidente-jair-bolsonaro-esta-internado-em-uti-no-distrito-federal">Agência Brasil</a>, <a href="https://revistaoeste.com/politica/bolsonaro-permanece-uti-quadro-estavel-boletim-medico/">Revista Oeste</a>, <a href="https://www.otempo.com.br/politica/judiciario/2026/11/21/bolsonaro-esta-na-uti-estavel-e-sem-previsao-de-alta-diz-boletim-medico">O Tempo</a>, <a href="https://www.opovo.com.br/noticias/politica/2026/11/21/bolsonaro-e-levado-para-a-uti-com-abdomen-obstruido.html">O Povo</a>, <a href="https://jovempan.com.br/politica/moraes-autoriza-visitas-de-filhos-e-enteada-de-bolsonaro-durante-internacao/">Jovem Pan</a>, <a href="https://oantagonista.com.br/brasil/bolsonaro-esta-lutando-para-que-funcionamento-do-intestino-volte-diz-carlos/">O Antagonista</a>, <a href="https://1news.correiobraziliense.com.br/noticia/909005/noticias/michelle-retorna-ao-brasil-apos-bolsonaro-ser-internado-as-pressas-em-estado-grave-intercedam-por-nos-20112026">Correio Braziliense</a>, <a href="https://gcmais.com.br/noticias/2026/11/21/bolsonaro-tem-obstrucao-intestinal-esta-estavel-e-segue-sem-previsao-de-alta-diz-boletim">GCMais</a></p></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }

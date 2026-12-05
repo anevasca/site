@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Manchete · PF</p><h1>PF refaz relatórios sobre ministros do STF sem o nome dos agentes e sem mensagens de Vorcaro a Moraes, diz O Globo</h1><p class="fina">As versões entregues a Fachin trazem só números de matrícula. A apuração é de O Globo, repercutida por outros veículos. A direção da PF nega omissão e diz que seguiu os limites fixados pelo Supremo; dois delegados que coordenavam a investigação perderam a chefia.</p><p class="assinatura">Da redação · 2026-11-29</p><figure class="foto"><img src="/img/ed-2026-11-29/manchete.jpg" alt="Plenário do Supremo Tribunal Federal, em Brasília, em foto de arquivo."><figcaption>Plenário do Supremo Tribunal Federal, em Brasília, em foto de arquivo. <span>STF/Wikimedia Commons</span></figcaption></figure><div class="corpo"><p>A Polícia Federal refez os relatórios sobre ministros do STF no caso do Banco Master e tirou deles o nome dos policiais que os escreveram. As novas versões também deixam de fora material sobre Alexandre de Moraes e Dias Toffoli, segundo a Gazeta do Povo e O Antagonista, que repercutiram reportagem de O Globo.</p><p>Os relatórios originais foram protocolados em 3 de novembro, com as assinaturas de oito policiais: quatro agentes e quatro delegados, todos identificados pelo nome. As novas versões, entregues ao presidente do STF, Edson Fachin, em 18 de novembro, trazem apenas números de matrícula. &quot;Os novos documentos trazem apenas números de matrícula dos servidores&quot;, resume a Gazeta do Povo.</p><p>A mudança também atingiu o conteúdo. Segundo as reportagens, o texto sobre Moraes não traz as 47 mensagens que o banqueiro Daniel Vorcaro, dono do Master, enviou ao ministro, nem o contrato de R$ 131 milhões entre o banco e o escritório de advocacia da mulher dele, Viviane Barci de Moraes. O de Toffoli não inclui as transações de Vorcaro com familiares do ministro ligadas ao resort Tayayá.</p><p>Segundo O Globo, citado pela Gazeta do Povo e pelo ContraFatos, uma busca pelo nome de Moraes no programa de análise usado pela PF encontra duas minutas do contrato com o escritório de Viviane, e o último registro de edição aponta para um usuário identificado como &quot;Ministro Alexandre de Moraes&quot;. Nada disso consta da nova versão. As reportagens não registram resposta do ministro sobre esse ponto.</p><p>De acordo com O Globo, citado pelos veículos, os textos sobre Moraes e André Mendonça foram escritos por um único agente, que entrou na PF em 2022 e não tinha trabalhado no caso. O relatório sobre Mendonça registra que não foram encontradas conversas dele com Vorcaro, e foi tornado público por Fachin em 20 de novembro, a pedido do próprio ministro, segundo o ContraFatos. Há relatório também sobre Kassio Nunes Marques.</p><p>A ordem para refazer os textos partiu do diretor-geral da PF, Andrei Rodrigues, que rejeitou as primeiras versões. Segundo o Brasil em Folhas e o ContraFatos, ele avaliou que incluir as mensagens, os contratos e o caso Tayayá poderia configurar &quot;ato investigativo não autorizado&quot;, porque Fachin pediu documentos de natureza descritiva. A direção também alegou que esses registros não apareceram nas buscas pelas palavras-chave definidas pelo STF.</p><p>Andrei Rodrigues também destituiu dos cargos de chefia os delegados Daniel Mostardeiro Cola e Wedson Cajé Lopes, que coordenavam a investigação. Segundo o ContraFatos, a cúpula viu como &quot;quebra de confiança&quot; a iniciativa de protocolar os originais no sistema interno da PF sem exame prévio da direção. Ainda segundo o ContraFatos, a coordenação da nova versão ficou com Victor Arruda, chefe da área que cuida de inquéritos nos tribunais superiores, que não assinou os textos. O diretor de Combate ao Crime Organizado e à Corrupção, Dennis Cali, também quis examinar o conteúdo antes do envio ao Supremo, segundo o Brasil em Folhas.</p><p>A PF nega ter omitido informações e afirma que os relatórios respeitaram as determinações de Fachin. Andrei Rodrigues negou crise na corporação e atribuiu as críticas a manifestações isoladas, segundo o ContraFatos. Até a noite de sábado, os veículos consultados não registravam manifestação de Moraes ou de Toffoli. A Revista Oeste também noticiou o caso.</p><p>Fachin encaminhou os relatórios ao procurador-geral da República, Paulo Gonet. Segundo a Gazeta do Povo, depois da reformulação a PF preparou relatórios também sobre Cármen Lúcia, Flávio Dino, Gilmar Mendes, Luiz Fux e o próprio Fachin. Nenhuma das reportagens informa a abertura de inquérito contra ministros nem prazo para uma decisão da PGR.</p><p class="fontes">Fontes: <a href="https://www.gazetadopovo.com.br/republica/pf-muda-relatorios-ministros-stf-esconde-nomes-agentes/">Gazeta do Povo</a>, <a href="https://oantagonista.com.br/brasil/relatorios-da-pf-sobre-ministros-do-stf-omitem-nomes-de-agentes-responsaveis/">O Antagonista</a>, <a href="https://brasilemfolhas.com.br/2026/11/relatorios-da-pf-sobre-ministros-do-stf-omitem-nomes-de-agentes/">Brasil em Folhas — nomes omitidos</a>, <a href="https://brasilemfolhas.com.br/2026/11/pf-refaz-relatorios-sobre-ministros-do-stf-sem-assinaturas-originais/">Brasil em Folhas — relatórios refeitos</a>, <a href="https://www.contrafatos.com.br/relatorios-da-pf-sobre-ministros-do-stf-nao-trazem-nomes-dos-agentes-e-citam-so-matriculas">ContraFatos</a>, <a href="https://revistaoeste.com/politica/novos-relatorios-da-pf-sobre-ministros-do-stf-omitem-nomes-dos-agentes-responsaveis/">Revista Oeste</a></p></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }

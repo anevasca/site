@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Manchete · Câmara</p><h1>Câmara põe o ajuste de Lula no plenário nesta segunda, precisa de 257 votos, e a economia prometida já encolheu no caminho</h1><p class="fina">O relator Mauro Benevides quer o texto do Senado sem nenhuma mudança, para ir direto à sanção; a estimativa do governo caiu de R$ 56,1 bilhões para algo entre R$ 45,1 bi e R$ 50,1 bi em 2027, e a votação pode escorregar para terça.</p><p class="assinatura">Da redação · 2026-11-23</p><figure class="foto"><img src="/img/2026-11-23-manchete.jpg" alt="O presidente da Câmara, Hugo Motta (Republicanos-PB), em pronunciamento"><figcaption>O presidente da Câmara, Hugo Motta (Republicanos-PB), em pronunciamento <span>Câmara dos Deputados</span></figcaption></figure><div class="corpo"><p>O plenário da Câmara dos Deputados abre na noite desta segunda-feira (23) a sessão extraordinária convocada pelo presidente da Casa, Hugo Motta (Republicanos-PB), para analisar o pacote de ajuste fiscal do governo Lula, o PLP 299/2026. Por ser projeto de lei complementar, ele precisa de maioria absoluta: 257 dos 513 deputados. Motta anunciou a sessão pelas redes sociais na quarta (18), logo depois de o Senado concluir a votação, e chamou o pacote de &quot;primeiro passo&quot;, segundo a Gazeta do Povo e o Congresso em Foco.</p><p>O relator na Câmara, Mauro Benevides Filho (União-CE), pretende manter integralmente o texto que veio do Senado, sem novas emendas, informou o ND Mais. A conta é de calendário: se os deputados mexerem no mérito, o projeto volta aos senadores, o que atrasaria a sanção e a votação do Orçamento de 2027, prevista para dezembro. &quot;Vamos aprovar, acho que o mercado está esperando essa aprovação&quot;, disse Benevides na terça (17), segundo a CNN Brasil, citada pelo jornal A Crítica.</p><p>O pacote chega menor do que saiu do Planalto. A primeira estimativa era de R$ 56,1 bilhões de melhora nas contas públicas em 2027. Depois das concessões feitas no Senado, o próprio Executivo passou a falar em algo entre R$ 45,1 bilhões e R$ 50,1 bilhões, segundo a CNN e o ND Mais. O relator no Senado, Eduardo Braga (MDB-AM), trabalha com a faixa de R$ 45,1 bilhões a R$ 56,1 bilhões, relatou o Congresso em Foco.</p><p>O que está em jogo é um conjunto de travas e cortes. O texto reduz de 2,5% para 2% o limite de crescimento real das despesas nos anos em que o governo precisar de medidas extras de contenção, endurece as regras de bloqueio de gastos, revisa benefícios fiscais de empresas, restringe a compensação de créditos tributários entre tributos diferentes e tira da meta fiscal de 2026 até R$ 10,5 bilhões gastos com o subsídio ao diesel, segundo o Congresso em Foco. Benevides afirma que Bolsa Família, BPC e abono salarial não são atingidos.</p><p>No Senado, o caminho teve dois tempos. O texto-base passou em 12 de novembro por 45 votos a 31; no turno suplementar, em 18 de novembro, o placar foi de 69 a 2, com votos contrários de Magno Malta (PL-ES) e Zequinha Marinho (Podemos-PA), segundo a Gazeta do Povo. No meio do caminho, o líder da oposição, Rogério Marinho (PL-RN), fechou com Braga um acordo que dobrou de R$ 1 bilhão para R$ 2 bilhões por ano o piso dos repasses da Lei Kandir aos estados, e uma emenda de Alessandro Vieira (MDB-SE) encurtou o prazo para o Congresso regulamentar o teto dos supersalários.</p><p>As críticas não sumiram. A oposição chama o projeto de &quot;nova pedalada fiscal&quot;, e a Gazeta do Povo aponta que o ajuste se apoia mais em aumento de arrecadação do que em corte de gastos, com mudanças como a limitação do uso de créditos tributários, que especialistas ouvidos pelo jornal comparam a um confisco disfarçado. A Frente Parlamentar da Agropecuária quer discutir na Câmara o efeito sobre o Seguro Rural, segundo A Crítica.</p><p>O clima político também esquentou no fim de semana. Numa live no sábado (21), Lula defendeu o pacote e disse que não é o sistema financeiro que vai ensiná-lo a governar, referindo-se aos críticos como um &quot;bando de yuppie da Faria Lima&quot;, segundo a Agência Brasil. Na mesma transmissão, prometeu não mudar a idade mínima de aposentadoria neste mandato.</p><p>A sessão desta segunda serve, antes de tudo, para abrir a discussão; a votação depende do fim dessa fase. Segundo a Agência Brasil, citada pelo site Ulti, o governo trabalha com a votação até terça (24). Se o texto for aprovado sem mudanças, segue para Lula, que tem 15 dias úteis para sancionar ou vetar, total ou parcialmente; eventuais vetos voltam ao Congresso.</p><p class="fontes">Fontes: <a href="https://www.gazetadopovo.com.br/republica/motta-agenda-votacao-ajuste-fiscal-lula-camara-segunda-feira-23/">Gazeta do Povo</a>, <a href="https://www.congressoemfoco.com.br/noticia/131713/motta-convoca-sessao-extra-para-discutir-ajuste-fiscal-na-segunda">Congresso em Foco</a>, <a href="https://ndmais.com.br/politica/ajuste-fiscal-governo-votacao-camara/">ND Mais</a>, <a href="https://acritica.net/economia/ajuste-fiscal-camara-votacao-segunda-relator-sem-mudancas-lei-kandir-ms/">A Crítica (com CNN Brasil)</a>, <a href="https://www.gazetadopovo.com.br/economia/governo-lula-avanca-com-ajuste-fiscal-baseado-em-aumento-de-impostos/">Gazeta do Povo</a>, <a href="https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/o-sistema-financeiro-nao-vai-me-ensinar-dirigir-o-brasil-diz-lula">Agência Brasil</a>, <a href="https://ulti.com.br/noticias/ajuste-fiscal-camara-votacao-plp-299-2026">Ulti (com Agência Brasil e Agência Câmara)</a></p></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }

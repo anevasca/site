@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Economia · Economia</p><h1>Câmara aprova por 311 votos a 160 o projeto que dá ao Cade poder sobre as big techs; texto vai ao Senado</h1><p class="fina">O plenário rejeitou os destaques da oposição. O Senado ainda não marcou data para votar, e qualquer mudança faz o texto voltar à Câmara.</p><p class="assinatura">Da redação · 2026-12-04</p><figure class="foto"><img src="/img/2026-12-04-destaque-3.jpg" alt="O deputado Aliel Machado fala ao microfone na Câmara dos Deputados, em foto de arquivo"><figcaption>O deputado Aliel Machado fala ao microfone na Câmara dos Deputados, em foto de arquivo <span>Bruno Spada/Câmara dos Deputados</span></figcaption></figure><div class="corpo"><p>A Câmara dos Deputados aprovou na quinta-feira (3) o projeto que regula a concorrência das grandes empresas de tecnologia, por 311 votos a 160 e 2 abstenções, segundo O Tempo, a TV Sim Brasil e o Mixvale. O texto, enviado pelo governo Lula em 2025, segue para o Senado, que não tem data para votar, de acordo com a TV Sim Brasil. Se os senadores mudarem o texto, ele volta à Câmara antes de ir à sanção, segundo o Antihype.</p><p>O projeto cria uma Superintendência de Mercados Digitais dentro do Conselho Administrativo de Defesa Econômica (Cade). Quem decide é o tribunal do Cade. O presidente da República indica o chefe da superintendência, e o Senado precisa aprovar o nome, segundo o Antihype. O Tempo cita como exemplos de regras que o Cade poderá impor a liberação de aplicativos fora da loja oficial e o fim do favorecimento de produtos da própria plataforma nos resultados de busca.</p><p>Entram na mira empresas com faturamento de pelo menos R$ 50 bilhões no mundo ou R$ 5 bilhões no Brasil, segundo o Congresso em Foco e o Antihype. Os critérios de enquadramento mudaram de uma versão para outra: a de 23 de novembro pedia quatro de seis, segundo o Congresso em Foco, e o Antihype informa que o texto aprovado exige os seis ao mesmo tempo. Ser designada não cria obrigações por si só, e o Cade precisaria abrir outro processo para definir cada dever, segundo o Antihype.</p><p>A liberdade de expressão foi o centro da disputa. Um dispositivo impede que o Cade imponha obrigações que a violem, incluindo moderação de conteúdo, e o projeto não traz regras sobre o que é publicado, segundo o Congresso em Foco. Mesmo assim, as bancadas do PL, do Novo e do Missão acusaram o governo de usar a defesa da concorrência como “porta dos fundos” para controlar as redes, segundo o Mixvale.</p><p>O plenário rejeitou os destaques da oposição, segundo o Antihype. Entre eles estavam limitar a designação a empresas já condenadas pelo Cade, dar ao Congresso a palavra final sobre cada designação e restringir o Cade às obrigações listadas em lei. O relator, Aliel Machado (PV-PR), disse esperar tramitação rápida no Senado, segundo o Diário do Centro do Mundo.</p><p>O Ministério da Fazenda projeta ganhos anuais de R$ 15,3 bilhões a R$ 50,6 bilhões para consumidores e empresas, segundo o Antihype, que observa que a conta parte de uma queda de preços hipotética. Os textos consultados não trazem a resposta das big techs à aprovação.</p><p class="fontes">Fontes: <a href="https://www.otempo.com.br/politica/congresso/2026/12/3/camara-aprova-texto-base-do-pl-das-big-techs-e-amplia-poder-do-cade-sobre-plataformas">O Tempo</a>, <a href="https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/03/camara-aprova-pl-big-techs-amplia-poderes-cade">TV Sim Brasil</a>, <a href="https://www.mixvale.com.br/2026/12/03/camara-aprova-pl-das-big-techs-com-311-votos-a-favor-e-160-contra/">Mixvale</a>, <a href="https://antihype.com.br/c/negocios/pl-big-techs-aprovado-camara-311-votos-senado/">Antihype</a>, <a href="https://www.diariodocentrodomundo.com.br/por-311-a-160-camara-aprova-projeto-que-regula-a-concorrencia-entre-big-techs">Diário do Centro do Mundo</a>, <a href="https://www.congressoemfoco.com.br/noticia/131821/pl-das-big-techs-relator-faz-concessoes-para-destravar-votacao">Congresso em Foco (versão de 23/11)</a>, <a href="https://oantagonista.com.br/brasil/camara-aprova-pl-das-big-techs-e-amplia-poderes-do-cade-sobre-plataformas-digitais/">O Antagonista</a></p></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }

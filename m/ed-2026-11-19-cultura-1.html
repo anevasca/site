@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Cultura &amp; Games · Games</p><h1>GTA VI chega hoje com recorde de pré-venda e oito indicações ao The Game Awards</h1><p class="fina">Treze anos depois de GTA V, a Rockstar lança o jogo para PS5 e Xbox Series; no Brasil, a edição padrão custa R$ 449,90 e a classificação é para maiores de 18 anos.</p><p class="assinatura">Da redação · 2026-11-19</p><figure class="foto"><img src="/img/2026-11-19-gta6.jpg" alt="Arte oficial de Grand Theft Auto VI, com os protagonistas Jason e Lucia"><figcaption>Arte oficial de Grand Theft Auto VI, com os protagonistas Jason e Lucia <span>Divulgação/Rockstar Games</span></figcaption></figure><div class="corpo"><p>Grand Theft Auto VI, da Rockstar Games, controlada pela Take-Two, chega nesta quinta-feira (19) ao PlayStation 5 e ao Xbox Series X|S, 13 anos depois de GTA V. Sony e Microsoft confirmaram que é o jogo mais pré-encomendado da história de suas lojas digitais, segundo o Canaltech. No Brasil, a edição padrão custa R$ 449,90 e a Ultimate, R$ 549,90; nos EUA, US$ 80 e US$ 100, de acordo com o Omelete. Não há versão para PC anunciada.</p><p>Os números de venda ainda são estimativas. Pelos cálculos da Sensor Tower, publicados pelo Canaltech na terça (17), a pré-venda digital chegou a quase 15 milhões de cópias e cerca de US$ 1,5 bilhão. Em julho, a consultoria Newzoo projetou faturamento entre US$ 3,25 bilhões e US$ 5,2 bilhões na semana de lançamento, com cenário central de US$ 4,5 bilhões e 51 milhões de cópias, segundo o Ei Nerd. Para comparação, GTA V faturou US$ 1 bilhão em três dias em 2013. O segundo trailer de GTA VI passou de 475 milhões de visualizações em 24 horas, segundo a Take-Two.</p><p>No mercado, a Take-Two manteve a projeção de reservas líquidas de US$ 8 bilhões a US$ 8,2 bilhões para o ano fiscal, e as ações subiram 6,2% no dia do balanço, em 10 de novembro, segundo o Motley Fool. O presidente da empresa, Strauss Zelnick, disse que a pré-venda superou as expectativas, mas evitou declarar vitória antes do lançamento. O jogo lidera as indicações ao The Game Awards 2026, com oito, inclusive Jogo do Ano; títulos lançados até 20 de novembro são elegíveis, e a cerimônia será em 10 de dezembro, em Los Angeles, segundo o Critical Hits e o Omelete.</p><p>O lançamento também mexe com o trabalho. Uma pesquisa da BambooHR com 1.530 trabalhadores americanos, feita entre 9 e 20 de outubro, indica que 18% dos assalariados planejam folgar hoje, com 32% na geração Z e 27% entre os millennials; os pedidos de folga para a data estão cerca de 13% acima de dias equivalentes de anos anteriores. A Logitech criou o “Logi Game Day”, um dia extra de folga para seus cerca de 7 mil funcionários jogarem o que quiserem até novembro de 2027, segundo a Fortune. Ao Estadão, a especialista Maíra Blasi disse que no Brasil o movimento é tímido, e Carlos Silva, da ESPM e da Go Gamers, prevê impulso para streamers e criadores de conteúdo. GTA V aparece entre os jogos mais assistidos na Twitch em 2026, segundo relatório da plataforma.</p><p>No Brasil, há um detalhe para o consumidor: desde março, com a entrada em vigor da Lei 15.211/2025, o ECA Digital, conhecida como Lei Felca, a Rockstar suspendeu a venda de jogos para PC aos brasileiros em sua loja e em seu launcher próprios. A lei exige verificação de idade mais rigorosa e vínculo de contas de menores de 16 anos a um responsável. GTA VI continua à venda pela PlayStation Store e pela Microsoft Store, segundo o Olhar Digital.</p><p>Para pais e responsáveis: o jogo tem classificação indicativa de 18 anos no Brasil, conforme a loja do Xbox citada pela Revista Quero, e recebeu PEGI 18 na Europa e M (17+) nos EUA. Os descritores incluem violência intensa, uso de drogas, nudez e cenas de sexo.</p><p class="fontes">Fontes: <a href="https://canaltech.com.br/games/gta-6-quebra-recorde-de-mais-pre-vendas-em-todos-os-tempos-no-playstation-e-xbox/">Canaltech (recorde)</a>, <a href="https://canaltech.com.br/games/gta-6-ja-vendeu-quase-15-milhoes-de-copias-e-faturou-us-145-bilhao-antes-da-estreia/">Canaltech (Sensor Tower)</a>, <a href="https://www.omelete.com.br/games/gta-6-preco-brasil">Omelete (preço)</a>, <a href="https://www.einerd.com/gta-6-pre-vendas-newzoo-5-bilhoes-semana/">Ei Nerd (Newzoo)</a>, <a href="https://timesbrasil.com.br/empresas-e-negocios/take-two-encerra-ano-fiscal-com-us-672-bilhoes-em-vendas-impulsionadas-por-gta-vi/">Times Brasil</a>, <a href="https://www.fool.com/investing/2026/11/10/why-take-two-stock-s-got-game-today/">Motley Fool</a>, <a href="https://criticalhits.com.br/games/gta-6-lidera-indicacoes-ao-the-game-awards-2026-com-oito-nomeacoes/">Critical Hits (The Game Awards)</a>, <a href="https://www.omelete.com.br/games/gta-6-e-jogo-mais-indicado-no-the-game-awards-2026-confira-lista">Omelete (The Game Awards)</a>, <a href="https://www.bamboohr.com/resources/data-at-work/data-stories/gta-pto">BambooHR</a>, <a href="https://fortune.com/2026/11/10/logitech-gaming-day-off-ahead-of-grand-theft-auto-six-release-ceo-hanneke-faber-boost-productivity/">Fortune (Logitech)</a>, <a href="https://www.estadao.com.br/">Estadão (Economia, 18/11/2026)</a>, <a href="https://www.netinfluencer.com/twitch-reports-8-6b-hours-of-gaming-content-watched-jan-sep-2026/">Net Influencer (Twitch)</a>, <a href="https://olhardigital.com.br/2026/03/18/games-e-consoles/e-o-gta-6-apos-lei-felca-rockstar-suspende-venda-de-jogos-em-sua-loja-propria/">Olhar Digital (Lei Felca)</a>, <a href="https://querobolsa.com.br/revista/gta-6-e-para-criancas-classificacao-indicativa">Revista Quero (classificação)</a>, <a href="https://criticalhits.com.br/games/gta-6-recebe-classificacao-indicativa-para-maiores-de-17-anos-nos-eua/">Critical Hits (ESRB)</a></p></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }

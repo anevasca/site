@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Últimas notícias · Bolsonaro</p><h1>Bolsonaro completa um ano preso dentro de uma UTI, e STF marca para 4 de dezembro o julgamento que pode cortar sua pena</h1><p class="fina">Internado desde sexta com obstrução intestinal, o ex-presidente segue sem previsão de alta; a Lei da Dosimetria, suspensa por Moraes, baixaria a condenação de 27 anos e 3 meses para 20 anos e 8 meses, pela conta do relator na Câmara.</p><p class="assinatura">Da redação · 2026-11-22</p><div class="corpo"><p>O ex-presidente Jair Bolsonaro (PL) completa neste domingo (22) um ano de prisão internado na unidade de terapia intensiva do hospital DF Star, em Brasília. Ele foi levado ao hospital na sexta-feira (20) com obstrução do intestino delgado. Pelo boletim de sábado (21), está clinicamente estável, consciente e respira sem ajuda de aparelhos, mas não tem previsão de alta, segundo a CNN Brasil e a Jovem Pan. O tratamento continua clínico, com sonda gástrica e jejum, e os médicos não descartam nova cirurgia.</p><p>Foi em 22 de novembro de 2025 que a Polícia Federal prendeu Bolsonaro preventivamente, às 6h40, depois de um alerta de violação da tornozeleira eletrônica pouco depois da meia-noite. Três dias mais tarde, a condenação a 27 anos e 3 meses pela trama golpista, decidida pela Primeira Turma do Supremo Tribunal Federal por 4 votos a 1, transitou em julgado, lembram a Jovem Pan e o Correio Braziliense. Desde março, ele cumpre a pena em prisão domiciliar humanitária, prorrogada em julho.</p><p>Não é a primeira vez que o ano de prisão passa pelo hospital: houve cirurgia de hérnia no fim de dezembro de 2025 e uma internação de 14 dias por pneumonia em março. Desta vez, a tornozeleira foi retirada por ordem judicial e será recolocada após a alta, e a Polícia Militar do DF mantém equipes no hospital 24 horas por dia, informou a CNN Brasil. Michelle Bolsonaro, que voltou de Israel às pressas, chegou ao hospital às 21h40 de sábado, segundo O Globo.</p><p>A data que pode mudar a conta da pena já está marcada. O ministro Alexandre de Moraes, relator, pautou para o plenário virtual de 4 a 15 de dezembro as ações contra a Lei da Dosimetria (Lei 15.402/2026), que muda regras de progressão de regime e reduz penas de crimes cometidos em multidão. Moraes suspendeu a aplicação da lei em maio, depois que o Congresso derrubou o veto de Lula. Pelo cálculo do deputado Paulinho da Força (Solidariedade-SP), relator do projeto na Câmara, a pena de Bolsonaro cairia para 20 anos e 8 meses, segundo o Metrópoles.</p><p>A pauta saiu dois dias depois de os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União-AP), cobrarem Moraes pessoalmente, relatou a Agência Brasil. A defesa também tenta uma revisão criminal, relatada por Kassio Nunes Marques; a Procuradoria-Geral da República pediu a rejeição em 12 de novembro, segundo a Jovem Pan. Para a noite deste domingo, às 19h, o senador Flávio Bolsonaro convocou uma vigília pelo pai, informou o Correio Braziliense.</p><p class="fontes">Fontes: <a href="https://jovempan.com.br/politica/um-ano-apos-prisao-bolsonaro-volta-ao-hospital-e-tenta-reduzir-pena-no-stf/">Jovem Pan</a>, <a href="https://www.correiobraziliense.com.br/politica/2026/11/7542298-prisao-preventiva-de-bolsonaro-completa-um-ano-apos-reviravoltas.html">Correio Braziliense</a>, <a href="https://www.cnnbrasil.com.br/politica/bolsonaro-segue-internado-pelo-terceiro-dia-em-uti-e-sem-previsao-de-alta/">CNN Brasil</a>, <a href="https://www.metropoles.com/colunas/manoela-alcantara/moraes-pauta-julgamento-de-acoes-que-questionam-lei-da-dosimetria-no-stf">Metrópoles</a>, <a href="https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/congresso-pede-que-stf-julgue-lei-que-beneficia-condenados-pelo-81">Agência Brasil</a>, <a href="https://www.infomoney.com.br/politica/michelle-visita-bolsonaro-na-uti-medico-nao-descarta-nova-cirurgia/">O Globo (via InfoMoney)</a></p></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }

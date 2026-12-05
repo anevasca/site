@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Manchete · Contas públicas</p><h1>Lula sanciona sem vetos pacote de ajuste fiscal para 2027</h1><p class="fina">Governo estima melhora de R$ 45,1 bilhões a R$ 56,1 bilhões no resultado primário, combinando receita e contenção de despesas.</p><p class="assinatura">Da redação · 2026-11-25</p><div class="corpo"><p>O presidente Luiz Inácio Lula da Silva sancionou sem vetos, nesta terça-feira (24), a lei do ajuste fiscal. A norma foi publicada em edição extra do Diário Oficial da União e dá ao Executivo instrumentos para limitar a execução do Orçamento a partir de 2027. O governo calcula que a combinação de mudanças em arrecadação e despesas pode melhorar o resultado primário do próximo ano entre R$ 45,1 bilhões e R$ 56,1 bilhões.</p><p>A sanção encerra a tramitação do Projeto de Lei Complementar 299 de 2026. A Câmara concluiu a votação na madrugada de terça-feira e manteve a versão que veio do Senado. No plenário da Câmara, o texto-base recebeu 353 votos a favor, 128 contra e cinco abstenções, segundo o Ministério do Planejamento. Com a publicação, a proposta passou a ser a Lei Complementar 239 de 2026.</p><p>O resultado primário mede a diferença entre receitas e despesas antes dos juros da dívida. Segundo a Agência Câmara, a meta de 2027, em valores nominais, equivale a R$ 83,4 bilhões antes dos abatimentos permitidos. As deduções de cerca de R$ 64,7 bilhões levam a referência efetiva a R$ 18,7 bilhões. A faixa de melhora estimada pelo governo mede o impacto do pacote e usa uma base de comparação diferente da meta.</p><p>A partir de 2027, os relatórios bimestrais de receitas e despesas ajudam a decidir se será necessário segurar mais gastos. O Executivo ganha margem para agir em busca da meta fiscal e pode bloquear certas despesas obrigatórias. Para os anos em que se aplicar a restrição adicional, o crescimento real das despesas fica limitado a 2%, diante do teto de 2,5% previsto no arcabouço. Crescimento real é o aumento depois de descontar a inflação.</p><p>A ampliação da base sujeita a bloqueios tem exceções. Segundo o Ministério do Planejamento, ficam protegidas despesas determinadas pela Constituição, o serviço da dívida e gastos de pesquisa, desenvolvimento e inovação financiados pelo fundo federal de ciência e tecnologia. A Lei de Diretrizes Orçamentárias também pode prever ressalvas. O efeito no funcionamento de cada política vai depender de onde os bloqueios incidirem na execução do Orçamento.</p><p>Pelo lado da receita, a lei reduz incentivos tributários abrangidos pela norma e autoriza o Executivo a limitar a compensação cruzada caso adote as medidas adicionais de contenção. Nessa modalidade, o contribuinte usa créditos de um tributo para abater outro. Um ato posterior deverá definir os percentuais. Créditos de PIS/Pasep e Cofins usados para abater a Contribuição Social sobre Bens e Serviços ficam fora dessa limitação.</p><p>Entre as medidas com prazo definido, a lei limita a R$ 2 bilhões a parcela anual dos repasses ligados à Lei Kandir até 2030 e prevê recomposição do saldo de 2028 a 2030. A compensação previdenciária tem limite de R$ 3 bilhões, corrigido pelo crescimento anual do limite de despesas, entre 2027 e 2030. As duas medidas alcançam transferências federais aos governos locais.</p><p>A primeira prova para a nova regra virá durante a execução do Orçamento de 2027. Os relatórios bimestrais mostrarão quanto da arrecadação prevista se realizou e quais despesas precisarão ser contidas. A sanção define os instrumentos disponíveis. O resultado dependerá do que o governo arrecadar, dos gastos que conseguir segurar e das decisões tomadas ao longo do ano.</p><p class="fontes">Fontes: <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm">Lei Complementar 239/2026 · Planalto</a>, <a href="https://www.camara.leg.br/noticias/1322586-lei-do-ajuste-fiscal-e-sancionada-sem-vetos-e-ja-esta-em-vigor">Agência Câmara</a>, <a href="https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-sanciona-ajuste-fiscal-aprovado-no-congresso">Agência Brasil</a>, <a href="https://www12.senado.leg.br/noticias/materias/2026/11/24/lei-do-ajuste-fiscal-e-publicada-e-ja-esta-valendo">Agência Senado</a>, <a href="https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/sancionada-nesta-terca-24-11-a-lei-complementar-no-239-2026-que-promove-ajuste-nas-contas-publicas">Ministério do Planejamento</a>, <a href="https://revistaoeste.com/politica/presidente-lula-sanciona-ajuste-fiscal/">Revista Oeste</a></p></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }

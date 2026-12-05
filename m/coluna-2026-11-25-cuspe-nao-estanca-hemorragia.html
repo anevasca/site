@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">O Doido Sensato · Opinião</p><h1>Cuspe não estanca hemorragia — Doido Neves</h1><p class="fina">A direita saiu das urnas com votações recordistas, mas no plenário não teve votos para travar nem para aprovar nada. Sete deputados do próprio PL ajudaram o governo. E a última aposta, a presidência da Câmara, só vale se ela aprender a votar junto.</p><div class="autor"><img src="/img/autor/doido-neves-rosto.jpg" alt="Doido Neves" width="56" height="56"><p class="assinatura">Doido Neves · 2026-11-25</p></div><div class="corpo"><p>Segunda-feira à noite, quando o Van Hattem subiu à tribuna, a bancada da direita foi para trás dele. Ficaram ali, em pé, mostrando que estavam com ele. Foi bonito e foi merecido: o Van Hattem é perseguido há muito tempo e escolheu falar justamente na hora em que o Brasil inteiro assistia à votação. Mas aquela imagem também diz outra coisa. Era um bloco unido no gesto, numa noite em que não tinha votos para nada.</p><p>O ajuste fiscal do governo passou por 353 a 128. A direita que encheu as urnas em outubro não conseguiu travar o texto nem emplacar as mudanças que propôs. Quem decide na Câmara hoje é o centro, e quando o centro vai com o governo, o governo ganha. Foi essa a frustração da semana: ver o Brasil escorrer entre os dedos, só assistindo.</p><p>Fica então a pergunta que ninguém na direita gosta de fazer. O caminho é baixar o tom para aprovar alguma coisa, ou manter o grito e continuar perdendo? O país está sangrando, e ferida desse tamanho não se limpa com cuspe. Precisa de cirurgia. Só que cirurgia, no Congresso, se faz com maioria, e maioria não se ganha na tribuna.</p><p>O salmista já tinha avisado: &quot;Não confieis em príncipes, nem nos filhos dos homens, em quem não há salvação&quot; (Salmo 146.3, ARA). A tradição reformada dá nome a isso: depravação total. Não existe bancada pura porque não existe homem puro. Mas Calvino nunca concluiu daí que o cristão deve lavar as mãos da política. Nas Institutas, ele chama o ofício de quem governa de vocação santa e honrosa, e Paulo diz que a autoridade é &quot;ministro de Deus para teu bem&quot; (Romanos 13.4). Desconfiar do homem não é desculpa para abandonar o posto. É motivo para ocupá-lo com mais seriedade.</p><p>E seriedade foi o que faltou dentro da própria casa. O PL orientou voto contra, e sete deputados do partido votaram com o governo: Cezinha de Madureira, Detinha, João Carlos Bacelar, Josimar Maranhãozinho, Marcelo Álvaro Antônio, Vinicius Carvalho e Vinicius Gurgel. Três deles foram reeleitos e voltam em fevereiro. O partido tratou o caso como coisa pequena. Não é. Jesus foi simples: &quot;Seja, porém, a tua palavra: Sim, sim; não, não&quot; (Mateus 5.37, ARA). O partido disse não, e sete disseram sim. Quem pede o voto do eleitor conservador e entrega o voto ao governo na hora que conta deve uma explicação, e o PL deve outra: por que segue abrigando quem não segue a orientação justamente nas votações que definem o país?</p><p>O Nikolas Ferreira também sentiu o peso do plenário. Ele reclamou nas redes que ninguém rebateu as propostas que levou à votação. Não houve argumento contra, só orientação de bancada: partido tal, voto não. Pela fala dele, o problema não era o conteúdo, era o nome de quem propunha.</p><p>E onde estava o resto do time? O jornalista Silvio Navarro cobrou no X o Pavanato e os eleitos de votação recorde, que deviam estar nas redes mostrando ao eleitor o que se votava ali. Quase ninguém apareceu. Quem apareceu foi o Chiquini, que nem deputado é: passou o dia publicando e expondo quem votou com o governo. Parabéns a ele. Aos outros, um lembrete: o mandato começa em fevereiro, mas o eleitor já está olhando.</p><p>O Kim Kataguiri, único deputado do Missão, votou contra e disse que o pacote &quot;não teve corte&quot;. Fez a parte dele. Mas a pergunta que fica para o Missão vale para toda a direita: qual é o plano para formar maioria? Votar não e reclamar depois foi o que todos fizeram, e o ajuste passou do mesmo jeito.</p><p>Resta fevereiro. A eleição para a presidência da Câmara virou a última esperança da direita, e é uma esperança com armadilha. Se o PL e os aliados não chegarem com a bancada fechada num nome só, Hugo Motta fica. E com Motta lá, pode até sobrar deputado de direita para contar, mas a pauta continua na mão de quem não pauta nada que incomode o centro. Eclesiastes ensina que &quot;o cordão de três dobras não se rebenta com facilidade&quot; (Eclesiastes 4.12, ARA). A direita brasileira ainda está tentando trançar o primeiro fio.</p><p>Abraham Kuyper, teólogo reformado que chegou a primeiro-ministro da Holanda, dizia que não há um centímetro da existência humana sobre o qual Cristo não declare: é meu. Isso inclui o plenário da Câmara. Por isso, lembre: nenhum partido, nenhuma cadeira e nenhum líder é o salvador que o Brasil espera. Mas isso não nos isenta de lutar pela maioria que falta, porque fé em Deus não dispensa responsabilidade com o próximo.</p></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }

@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Economia · Mercado</p><h1>Ações da Anthropic estreiam na Nasdaq com alta de 17% e fecham a US$ 97,17</h1><p class="fina">O papel abriu 34% acima do preço do IPO, perdeu parte do ganho ao longo do dia e terminou valendo cerca de US$ 1,75 trilhão; na B3, o BDR ANTH34 subiu quase 19%.</p><p class="assinatura">Da redação · 2026-11-20</p><div class="corpo"><p>As ações da Anthropic, dona do assistente Claude, estrearam na quinta-feira (19) na Nasdaq, com o código ANT, e fecharam a US$ 97,17, alta de 17,07% sobre o preço de US$ 83 fixado no IPO, segundo NeoFeed, Olhar Digital e Times Brasil/CNBC. O papel abriu a US$ 111,50, 34% acima do preço da oferta, e chegou a US$ 115,10 na máxima do dia, antes de devolver parte do ganho. A mínima foi de US$ 92,72, segundo o StockTitan.</p><p>No fechamento, a empresa valia entre US$ 1,75 trilhão e US$ 1,77 trilhão em base totalmente diluída, conforme o veículo: Times Brasil/CNBC, Olhar Digital e O Repórter, este com base na Reuters, trazem números ligeiramente diferentes. Foram negociadas mais de 846 milhões de ações no dia, segundo o Times Brasil. Pelo critério das fontes, a oferta, de cerca de US$ 81,3 bilhões, é o maior IPO da história; somada à colocação privada de US$ 26 bilhões, a operação chega a cerca de US$ 107 bilhões.</p><p>A estreia aconteceu num dia ruim para Wall Street e para as ações ligadas à inteligência artificial. Nvidia caiu 3,30%, CoreWeave 6,10% e Nebius 9,39%, segundo o StockTitan. O Olhar Digital cita levantamento do Yahoo Finance segundo o qual, desde 2008, nenhum grande IPO recuou tanto entre o preço de abertura e o de fechamento do primeiro dia; no caso da Anthropic, a queda foi de 12,9%.</p><p>No Brasil, o acesso é pelo BDR ANTH34, em que oito recibos equivalem a uma ação. O papel abriu a R$ 60,28, segundo o Melhor Investimento, chegou a R$ 80,63 e fechou a R$ 71,70, alta de 18,94%, segundo o NeoFeed, único dos veículos lidos a trazer o fechamento. Com o feriado desta sexta, a B3 só volta a negociar o BDR na segunda-feira (23), às 10h.</p><p>Os números da empresa explicam tanto o apetite quanto a cautela. A receita somou US$ 33,24 bilhões nos nove meses até setembro, alta de cerca de 1.200%, segundo Times Brasil e NeoFeed. O prospecto, porém, registra compromissos de quase US$ 900 bilhões em capacidade de computação e prejuízos bilionários. Houve também críticas: o senador americano Mark Warner e a deputada Pramila Jayapal questionaram a empresa, e mais de cem pessoas protestaram diante da sede, em São Francisco, segundo o Olhar Digital.</p><p>Esta matéria é informativa e não constitui recomendação de investimento. A Nevasca registra, por transparência, que é produzida com a ajuda do Claude, assistente da própria Anthropic.</p><p class="fontes">Fontes: <a href="https://neofeed.com.br/negocios/anthropic-passa-no-teste-do-ipo-e-acoes-disparam-na-estreia-na-nasdaq/">NeoFeed</a>, <a href="https://olhardigital.com.br/2026/11/19/pro/anthropic-movimenta-mercado-em-estreia-na-nasdaq-veja-como-foi-o-primeiro-dia">Olhar Digital</a>, <a href="https://timesbrasil.com.br/empresas-e-negocios/anthropic-fecha-primeiro-dia-a-us-9717-por-acao-em-momento-historico-para-a-ia/">Times Brasil/CNBC</a>, <a href="https://www.stocktitan.net/articles/stock-market-today-live-november-19-2026">StockTitan</a>, <a href="https://melhorinvestimento.net/noticias/acoes-da-anthropic-estreia-nasdaq">Melhor Investimento</a>, <a href="https://oreporter.com/economia/dolar-fecha-5-94-sexta-alta-ibovespa-cai">O Repórter</a></p></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }

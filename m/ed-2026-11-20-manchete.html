@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Manchete · STF</p><h1>STF começa hoje a julgar se Van Hattem vira réu por discurso na tribuna; Dino nega sessão presencial</h1><p class="fina">A Primeira Turma analisa até 30/11, no plenário virtual, a denúncia da PGR por calúnia e injúria contra um delegado da PF; a OAB pediu julgamento presencial e o deputado fala em ataque à imunidade parlamentar.</p><p class="assinatura">Da redação · 2026-11-20</p><div class="corpo"><p>A Primeira Turma do Supremo Tribunal Federal começa nesta sexta-feira (20), no plenário virtual, a decidir se recebe a denúncia da Procuradoria-Geral da República contra o deputado federal Marcel van Hattem (Novo-RS), eleito senador pelo Rio Grande do Sul em outubro. A acusação é de calúnia e injúria contra o delegado da Polícia Federal Fábio Alvarez Shor, por um discurso feito na tribuna da Câmara. Os ministros têm até 30 de novembro para votar, salvo pedido de vista, segundo a Gazeta do Povo e a TV Sim Brasil.</p><p>Na quinta-feira (19), o relator, ministro Flávio Dino, rejeitou o pedido da defesa para tirar o caso do ambiente virtual e levá-lo a uma sessão presencial, com sustentação oral dos advogados, de acordo com a Gazeta do Povo e O Antagonista. À noite, o Conselho Federal da OAB acionou Dino pedindo que a Turma decida em sessão física e solicitou entrar no processo como assistente, em defesa das prerrogativas da advocacia, segundo o Brasil 247, com base em informação do Metrópoles.</p><p>Nesta etapa, a Turma não decide se o deputado é culpado: avalia se há elementos mínimos para abrir uma ação penal, explica o Estado de Minas. Se a denúncia for recebida, Van Hattem passa à condição de réu. O próprio deputado afirma que a pena pode chegar a quatro anos de prisão. Os veículos divergem no enquadramento: Gazeta, O Antagonista e Brasil 247 falam em calúnia e injúria; a TV Sim Brasil, em calúnia e difamação.</p><p>O caso tem origem em agosto de 2024. Na tribuna, Van Hattem exibiu uma foto de Shor, afirmou que o delegado produziu relatórios fraudulentos para justificar a prisão de Filipe Martins, ex-assessor internacional de Jair Bolsonaro, e o chamou de “abusador de autoridade”. Dino autorizou a abertura de inquérito em setembro de 2024, a PF indiciou o deputado em novembro daquele ano, segundo o ND Mais, e a PGR apresentou a denúncia em abril de 2026.</p><p>A defesa, conduzida pelo advogado Alexandre Wunderlich, protocolou na quarta-feira (18) o pedido de julgamento presencial com o argumento de que o processo discute os limites da imunidade parlamentar. O artigo 53 da Constituição diz que deputados e senadores são invioláveis, civil e penalmente, por suas opiniões, palavras e votos. Para a PGR, segundo o ND Mais, o deputado ultrapassou esse limite ao usar termos ofensivos contra o delegado.</p><p>Em vídeo, Van Hattem disse que pode “virar réu no STF e ser preso sem direito a defesa” e pediu apoio. Ele contesta a escolha de Dino como relator, lembrando que o ministro comandou o Ministério da Justiça, ao qual a PF é subordinada, e sustenta que excessos na tribuna deveriam ser julgados pelo Conselho de Ética da Câmara, não pela polícia nem pelo STF, segundo O Antagonista e o ND Mais. O Novo classificou o processo como perseguição política. Ao saber da manifestação da OAB, o deputado afirmou que a discussão “ultrapassa o meu caso”.</p><p>Van Hattem disse ter procurado o presidente da Câmara, Hugo Motta (Republicanos-PB), e lideranças da oposição, segundo o ABC+. Até a noite de quinta, nenhum dos veículos consultados registrava manifestação pública de Motta sobre o caso. A TV Sim Brasil informou que Shor, a PGR e o STF não haviam se manifestado até a publicação.</p><p>Há dois elementos de contexto citados pela imprensa. Segundo o ND Mais, Shor foi nomeado em março de 2026 assessor do gabinete do ministro Alexandre de Moraes. A Gazeta do Povo, por sua vez, registra que um juiz federal americano concluiu em agosto de 2026 que um registro migratório usado contra Filipe Martins era falso; essa informação aparece apenas na Gazeta entre os veículos lidos.</p><p>O que acontece agora: os votos começam a ser depositados nesta sexta. Um pedido de destaque de qualquer dos outros ministros da Turma — Alexandre de Moraes, Cármen Lúcia ou Cristiano Zanin — leva o caso ao plenário presencial; um pedido de vista suspende a contagem. Se a maioria receber a denúncia, abre-se a ação penal, com nova fase de provas antes de qualquer julgamento de mérito.</p><p class="fontes">Fontes: <a href="https://www.gazetadopovo.com.br/vida-e-cidadania/caso-van-hattem-testa-terreno-para-radicalizacao-autoritaria-do-stf-contra-parlamentares/">Gazeta do Povo</a>, <a href="https://www.em.com.br/politica/2026/11/7541114-van-hattem-pede-ajuda-posso-pegar-quatro-anos-de-prisao.html">Estado de Minas</a>, <a href="https://oantagonista.com.br/brasil/van-hattem-acusa-dino-de-negar-direito-a-defesa-oral-no-stf/">O Antagonista</a>, <a href="https://ndmais.com.br/politica/marcel-van-hattem-julgamento-pode-virar-reu-stf-acusacoes-delegado-moraes/">ND Mais</a>, <a href="https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/19/van-hattem-pode-virar-reu-no-stf-por-discurso-na-camara">TV Sim Brasil</a>, <a href="https://www.abcmais.com/politica/posso-virar-reu-no-stf-por-um-discurso-na-tribuna-van-hattem-tenta-levar-a-julgamento-presencial-processo-que-discute-imunidade-parlamentar/">ABC+</a>, <a href="https://www.brasil247.com/brasil/oab-pede-julgamento-presencial-de-van-hattem-no-stf/">Brasil 247 (com Metrópoles)</a></p></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }

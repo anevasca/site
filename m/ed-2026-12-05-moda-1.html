@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Moda · Moda</p><h1>Dior apresenta a coleção pre-fall 2027 na Biblioteca Antiga do Trinity College, em Dublin: o primeiro desfile da marca na Irlanda</h1><p class="fina">Jonathan Anderson, irlandês, mostra pela primeira vez no país uma coleção como diretor criativo da Dior. São mais de 60 silhuetas, segundo o Irish Times.</p><p class="assinatura">Da redação · 2026-12-05</p><figure class="foto"><img src="/img/2026-12-05-moda-1.jpg" alt="Long Room da Biblioteca Antiga do Trinity College, em Dublin, em foto de arquivo"><figcaption>Long Room da Biblioteca Antiga do Trinity College, em Dublin, em foto de arquivo <span>David Iliff</span></figcaption></figure><div class="corpo"><p>A Dior apresentou nesta sexta-feira (4) a coleção pre-fall 2027 na Long Room, da Biblioteca Antiga do Trinity College, em Dublin, segundo a WWD e a Vogue. É o primeiro desfile da marca na Irlanda e a primeira vez que o diretor criativo, o irlandês Jonathan Anderson, apresenta uma coleção no país, segundo o Irish Times e a Hypebeast.</p><p>O Irish Times informa que a coleção reúne mais de 60 silhuetas para o outono-inverno 2027. Anderson disse, segundo o jornal, que mostrar a coleção no Trinity College é “um sonho que se realiza” e que começou a carreira em Dublin, o que torna a volta algo muito pessoal. O site Visit Trinity lembra que ele começou na loja Brown Thomas, na cidade, e que, em 2025, foi o primeiro estilista a ser nomeado patrono honorário da Sociedade Filosófica Universitária do Trinity.</p><p>O Irish Examiner registra que Anderson foi nomeado diretor criativo das linhas masculina, feminina e de alta-costura da Dior em 2025, e que um trevo de quatro folhas, motivo recorrente nas peças desde que ele assumiu, ilustrou o anúncio do desfile. O The Industry observa que o desfile em dezembro, num destino fora de Paris, marca uma mudança no formato do pre-fall em relação ao da antecessora, Maria Grazia Chiuri.</p><p>O local também é parte da notícia. A Long Room fica na Biblioteca Antiga, edifício do século 18, segundo o Irish Examiner, que abriga o Livro de Kells; o Trinity foi fundado em 1592, segundo a Tourism Ireland. O The Industry informa que o prédio fica aberto a visitantes até o fim de 2027, quando começam obras de restauração.</p><p>A Elle Brasil, a WWD e a Vogue já publicaram as resenhas da coleção. Esta edição registra o desfile e o local; a análise das peças fica com os críticos de moda.</p><p class="fontes">Fontes: <a href="https://wwd.com/runway/pre-fall-2027/paris/christian-dior/review/">WWD</a>, <a href="https://www.vogue.com/slideshow/jonathan-andersons-homecoming-the-dior-designer-brings-his-pre-fall-2027-show-to-dublin">Vogue</a>, <a href="https://www.irishtimes.com/life-style/fashion/2026/07/22/jonathan-anderson-to-present-dior-show-in-trinity-college/">Irish Times</a>, <a href="https://hypebeast.com/2026/7/dior-jonathan-anderson-stage-pre-fall-2027-show-trinity-college-dublin-ireland">Hypebeast</a>, <a href="https://elle.com.br/desfiles/dior-pre-fall-2027">Elle Brasil</a>, <a href="https://www.irishexaminer.com/lifestyle/fashionandbeauty/arid-41942859.html">Irish Examiner</a>, <a href="https://www.visittrinity.ie/blog/dior-to-host-pre-fall-2027-show-in-trinity-college-dublins-old-library/">Visit Trinity</a>, <a href="https://www.theindustry.fashion/dior-pre-fall-2027-show-trinity-college-dublin/">The Industry</a>, <a href="https://www.tourismireland.com/international/en-us/news-releases/article/trinity-college-dublin-is-in-fashion-as-dior-s-jonathan-anderson-chooses-iconic-dublin-landmark-for-his-runway-show">Tourism Ireland</a></p></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }

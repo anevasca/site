@@ -46,8 +46,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -298,7 +308,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -396,7 +406,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Manchete · Tupã · Ação de Graças</p><h1>Da oração à mesa, a Ação de Graças em Tupã</h1><p class="fina">Igreja Presbiteriana de Tupã celebrou a data com cânticos de gratidão, ofertas e testemunhos. Depois do culto, os fiéis partilharam os pratos que levaram para a confraternização.</p><p class="assinatura">Da redação · 2026-11-27</p><figure class="foto"><img src="/img/ed-2026-11-27/mesa-capa.webp" alt="Participantes se reúnem em torno da mesa após o culto de Ação de Graças na Igreja Presbiteriana de Tupã, na noite de 26 de novembro."><figcaption>Participantes se reúnem em torno da mesa após o culto de Ação de Graças na Igreja Presbiteriana de Tupã, na noite de 26 de novembro.</figcaption></figure><div class="corpo"><p>De camisa clara e gravata, o reverendo Jeferson inclinou uma garrafa para encher um copo. O culto já havia terminado, e o pastor agora servia bebida no salão da Igreja Presbiteriana de Tupã. Na quinta-feira, 26 de novembro, a celebração de Ação de Graças reuniu quase toda a comunidade e continuou, depois da pregação, em torno de uma mesa compartilhada.</p><figure class="foto"><img src="/img/ed-2026-11-27/entrada.webp" alt="Entrada da Igreja Presbiteriana de Tupã na noite do culto de Ação de Graças."><figcaption>Entrada da Igreja Presbiteriana de Tupã na noite do culto de Ação de Graças.</figcaption></figure><figure class="foto"><img src="/img/ed-2026-11-27/culto.webp" alt="Fiéis acompanham o culto de Ação de Graças."><figcaption>Fiéis acompanham o culto de Ação de Graças.</figcaption></figure><h3>Dos testemunhos à pregação</h3><p>Antes da confraternização, a igreja se reuniu no templo para um culto solene. A celebração teve cânticos de gratidão e um momento de ofertas. Depois do louvor, vários membros da congregação deram testemunhos. O reverendo Jeferson mencionou outros relatos e, a partir deles, desenvolveu a mensagem da noite com passagens das Escrituras.</p><figure class="foto"><img src="/img/ed-2026-11-27/testemunho-pulpito.webp" alt="Um dos irmãos fala à congregação ao lado do reverendo Jeferson durante o culto de Ação de Graças."><figcaption>Um dos irmãos fala à congregação ao lado do reverendo Jeferson durante o culto de Ação de Graças.</figcaption></figure><figure class="foto"><img src="/img/ed-2026-11-27/testemunhos-congregacao.webp" alt="Dois irmãos e o reverendo Jeferson diante da congregação, durante os testemunhos do culto de Ação de Graças."><figcaption>Dois irmãos e o reverendo Jeferson diante da congregação, durante os testemunhos do culto de Ação de Graças.</figcaption></figure><p>Em 1 Tessalonicenses 5:18, Paulo escreve “Em tudo, dai graças”. A carta apresenta esse chamado como vontade de Deus em Cristo Jesus. A expressão “em tudo” situa a gratidão na vida cristã em diferentes circunstâncias.</p><p>O Salmo 103, nos versículos 1–2, 8, 13 e 22, relaciona o louvor à memória. O salmista chama a própria alma a bendizer o Senhor e a lembrar-se de seus benefícios. Também descreve a misericórdia divina pela imagem de um pai que se compadece dos filhos. No último versículo citado, o convite ao louvor se estende a todas as obras do Senhor.</p><p>Já o Salmo 116:12–14 pergunta “Que darei ao Senhor por todos os seus benefícios para comigo?” A resposta do salmista é tomar o cálice da salvação, invocar o nome do Senhor e cumprir seus votos diante de todo o povo. Lidos em conjunto, os textos ajudam a entender a gratidão na fé reformada como resposta à graça de Deus. No culto, a dimensão comunitária também apareceu nos testemunhos, quando os membros tiveram espaço para falar diante da congregação.</p><h3>Os pratos trazidos pela comunidade</h3><p>Ao encerrar o culto, o reverendo Jeferson convidou todos a ficar para a confraternização. No salão, as travessas levadas pelos membros da igreja foram dispostas em mesas com toalhas brancas. Entre os salgados, os copos e um vaso de girassóis, uma participante acomodou um bolo com cobertura de chocolate.</p><p>As fotos registram a comunidade reunida dos dois lados do salão, com a mesa posta entre os participantes. Depois dos cânticos, dos testemunhos e da pregação, a noite terminou com os fiéis conversando e repartindo os pratos que haviam trazido.</p><figure class="foto"><img src="/img/ed-2026-11-27/bolo.webp" alt="Uma participante coloca um bolo com cobertura de chocolate na mesa da confraternização."><figcaption>Uma participante coloca um bolo com cobertura de chocolate na mesa da confraternização.</figcaption></figure><figure class="foto"><img src="/img/ed-2026-11-27/pastor.webp" alt="O reverendo Jeferson serve uma bebida após o culto de Ação de Graças."><figcaption>O reverendo Jeferson serve uma bebida após o culto de Ação de Graças.</figcaption></figure></div></article></main>
 
@@ -570,7 +580,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }
