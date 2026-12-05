@@ -1,0 +1,214 @@
+[
+ {
+  "quem": "maressa",
+  "n": 1,
+  "texto": "Oi, eu sou Maressa Neves.",
+  "secao": "Abertura"
+ },
+ {
+  "quem": "junior",
+  "n": 1,
+  "texto": "E eu sou Junior Neves.",
+  "antes": "Maressa: Oi, eu sou Maressa Neves."
+ },
+ {
+  "quem": "maressa",
+  "n": 2,
+  "texto": "Hoje é sábado, 5 de dezembro, e está no ar A Nevasca em 10 Minutos. O Supremo tem 4 votos a 0 pela validade da Lei da Dosimetria. O FGC afasta o presidente depois de 452 mensagens com Daniel Vorcaro. O dólar passa de 5 reais e 70. E a Dior desfila pela primeira vez na Irlanda.",
+  "antes": "Junior: E eu sou Junior Neves."
+ },
+ {
+  "quem": "junior",
+  "n": 2,
+  "texto": "O Supremo Tribunal Federal tem 4 votos a 0 pela validade da Lei da Dosimetria, que muda o cálculo das penas por crimes contra a democracia. O relator, Alexandre de Moraes, votou na sexta-feira, no plenário virtual, e foi seguido por Toffoli, Gilmar Mendes e Zanin.",
+  "secao": "Manchete",
+  "antes": "Maressa: … O dólar passa de 5 reais e 70. E a Dior desfila pela primeira vez na Irlanda."
+ },
+ {
+  "quem": "maressa",
+  "n": 3,
+  "texto": "A lei pode reduzir a pena de Jair Bolsonaro e de condenados pelo 8 de janeiro, mas nenhuma redução é automática. O julgamento virtual vai até 15 de dezembro, e ainda faltam votos.",
+  "antes": "Junior: … O relator, Alexandre de Moraes, votou na sexta-feira, no plenário virtual, e foi seguido por Toffoli, Gilmar Mendes e Zanin."
+ },
+ {
+  "quem": "junior",
+  "n": 3,
+  "texto": "São necessários 6 votos entre os 10 ministros para formar maioria. Ainda faltam votar Fachin, Cármen Lúcia, Fux, Nunes Marques, Mendonça e Dino.",
+  "antes": "Maressa: … O julgamento virtual vai até 15 de dezembro, e ainda faltam votos."
+ },
+ {
+  "quem": "junior",
+  "n": 4,
+  "texto": "O conselho do Fundo Garantidor de Créditos afastou o presidente, Daniel Lima, e abriu uma investigação interna. Ele trocou 452 mensagens e 52 ligações com Daniel Vorcaro, ex-dono do Banco Master. Lima diz estar à disposição para esclarecer.",
+  "secao": "Brasília"
+ },
+ {
+  "quem": "maressa",
+  "n": 4,
+  "texto": "Segundo O Tempo, entre 2023 e a liquidação do Master, em novembro de 2025, foram também 10 encontros privados, em restaurantes e no banco. A revelação é da revista piauí, publicada na quarta-feira.",
+  "antes": "Junior: … Ele trocou 452 mensagens e 52 ligações com Daniel Vorcaro, ex-dono do Banco Master. Lima diz estar à disposição para esclarecer."
+ },
+ {
+  "quem": "maressa",
+  "n": 5,
+  "texto": "A Procuradoria-Geral da República denunciou 20 pessoas por fraude em descontos de aposentados do INSS, entre elas o ex-presidente do instituto, Alessandro Stefanutto, e o deputado Euclydes Pettersen. Segundo a PGR, o esquema movimentou ao menos 736 milhões de reais, entre 2019 e 2025."
+ },
+ {
+  "quem": "junior",
+  "n": 5,
+  "texto": "Desse total, 708 milhões estão ligados à Conafer, confederação de agricultores familiares, e 27 milhões e 900 mil à Associação dos Aposentados do Brasil, segundo a CartaCapital.",
+  "antes": "Maressa: … Segundo a PGR, o esquema movimentou ao menos 736 milhões de reais, entre 2019 e 2025."
+ },
+ {
+  "quem": "junior",
+  "n": 6,
+  "texto": "Em evento no Uruguai, o presidente Lula reagiu à cobrança por uma ministra negra no Supremo e disse que não é preciso ter pressa. Ele afirmou que terá de indicar quatro nomes ao tribunal no próximo mandato."
+ },
+ {
+  "quem": "maressa",
+  "n": 6,
+  "texto": "A vaga de Luís Roberto Barroso segue aberta. As quatro indicações vêm dessa vaga e de três aposentadorias previstas até 2030, as de Fux, Cármen Lúcia e Gilmar Mendes, segundo uma coluna de O Povo.",
+  "antes": "Junior: … Ele afirmou que terá de indicar quatro nomes ao tribunal no próximo mandato."
+ },
+ {
+  "quem": "maressa",
+  "n": 7,
+  "texto": "O dólar fechou acima de 5 reais e 70 na sexta-feira, com alta de cerca de meio por cento no dia e de 3,5% na semana. O Ibovespa caiu 0,25%, para perto de 170 mil e 300 pontos, na quarta queda seguida.",
+  "secao": "Economia"
+ },
+ {
+  "quem": "junior",
+  "n": 7,
+  "texto": "Na semana, o Ibovespa perdeu mais de 3%, segundo o InfoMoney, com preocupação em Nova York com ações de inteligência artificial.",
+  "antes": "Maressa: … O Ibovespa caiu 0,25%, para perto de 170 mil e 300 pontos, na quarta queda seguida."
+ },
+ {
+  "quem": "junior",
+  "n": 8,
+  "texto": "A balança comercial teve superávit de 7 bilhões e 660 milhões de dólares em novembro, 33% a mais que no mesmo mês do ano passado. É o segundo melhor novembro desde 1989, quando a série começou."
+ },
+ {
+  "quem": "maressa",
+  "n": 8,
+  "texto": "A NeoFeed informa que o governo ajusta um novo pacote fiscal de cerca de 80 bilhões de reais, com teto para precatórios e sem mudanças na Previdência. O valor não foi confirmado por outro veículo, e o texto ainda não foi enviado ao Congresso. É um plano, e não uma decisão.",
+  "antes": "Junior: A balança comercial teve superávit de 7 bilhões e 660 milhões de dólares em novembro, 33% a mais que no mesmo mês do ano passado. É o segundo melhor novembro desde 1989, quando a série começou."
+ },
+ {
+  "quem": "junior",
+  "n": 9,
+  "texto": "Na cúpula do Mercosul, em Montevidéu, Lula disse que uma linha vermelha foi cruzada e ameaçou rever regras do bloco. O argentino Javier Milei assumiu a presidência por seis meses e disse que não aceita vetos a acordos que a Argentina decidir fechar.",
+  "secao": "Mundo",
+  "antes": "Maressa: … O valor não foi confirmado por outro veículo, e o texto ainda não foi enviado ao Congresso. É um plano, e não uma decisão."
+ },
+ {
+  "quem": "maressa",
+  "n": 9,
+  "texto": "Cinco funcionários do centro nuclear de Sarov, na Rússia, morreram em um incêndio na noite de quinta-feira. A Rosatom diz que a radiação está normal e que não há ameaça ao meio ambiente.",
+  "antes": "Junior: … O argentino Javier Milei assumiu a presidência por seis meses e disse que não aceita vetos a acordos que a Argentina decidir fechar."
+ },
+ {
+  "quem": "junior",
+  "n": 10,
+  "texto": "A causa informada é a detonação espontânea de um propelente. O fogo ocorreu em área industrial que, segundo a Revista Oeste, não armazenava materiais nucleares.",
+  "antes": "Maressa: … A Rosatom diz que a radiação está normal e que não há ameaça ao meio ambiente."
+ },
+ {
+  "quem": "junior",
+  "n": 11,
+  "texto": "A Organização Meteorológica Mundial diz que o El Niño atual é o mais forte desde o início dos registros modernos, em 1950. FAO e Programa Mundial de Alimentos estimam até 49 milhões de pessoas a mais em insegurança alimentar aguda até o fim de 2027."
+ },
+ {
+  "quem": "maressa",
+  "n": 10,
+  "texto": "O pico deve ocorrer entre dezembro e janeiro. A OMM espera uma anomalia de 3 vírgula 8 graus no Pacífico em janeiro, contra cerca de 3 graus nos eventos anteriores, segundo a ONU News.",
+  "antes": "Junior: … FAO e Programa Mundial de Alimentos estimam até 49 milhões de pessoas a mais em insegurança alimentar aguda até o fim de 2027."
+ },
+ {
+  "quem": "maressa",
+  "n": 11,
+  "texto": "Christine Lagarde foi eleita a próxima presidente do Fórum Econômico Mundial. Ela deixa o Banco Central Europeu em fevereiro, e a posse em março depende de aval do comitê de ética do BCE."
+ },
+ {
+  "quem": "junior",
+  "n": 12,
+  "texto": "Os dois primeiros leilões de baterias para armazenar energia no Brasil contrataram cerca de 3 gigawatts, com investimentos previstos de 20 bilhões e 400 milhões de reais. O Nordeste fica com quase dois terços.",
+  "secao": "Negócios",
+  "antes": "Maressa: … Ela deixa o Banco Central Europeu em fevereiro, e a posse em março depende de aval do comitê de ética do BCE."
+ },
+ {
+  "quem": "maressa",
+  "n": 12,
+  "texto": "O primeiro, na quarta-feira, contratou 2,1 gigawatts em 69 projetos. O segundo, na sexta, contratou 824 megawatts em 24 ofertas, com investimento previsto de 5 bilhões e 500 milhões de reais.",
+  "antes": "Junior: Os dois primeiros leilões de baterias para armazenar energia no Brasil contrataram cerca de 3 gigawatts, com investimentos previstos de 20 bilhões e 400 milhões de reais. O Nordeste fica com quase dois terços."
+ },
+ {
+  "quem": "maressa",
+  "n": 13,
+  "texto": "A Nvidia avisou à SEC, a comissão de valores dos Estados Unidos, que não entregará no prazo o relatório trimestral. A empresa identificou falhas nos controles financeiros, e as ações caíram quase 8% na sexta-feira.",
+  "secao": "Tecnologia"
+ },
+ {
+  "quem": "junior",
+  "n": 13,
+  "texto": "Segundo a Exame, a alta administração deixou de comunicar relacionamentos pessoais, como exigem as regras de conflito de interesse, e as falhas estão ligadas a vínculos do presidente-executivo, Jensen Huang.",
+  "antes": "Maressa: … A empresa identificou falhas nos controles financeiros, e as ações caíram quase 8% na sexta-feira."
+ },
+ {
+  "quem": "junior",
+  "n": 14,
+  "texto": "A Globo pediu ao Cade que investigue a relação entre a Futebol Forte União, a LiveMode, a CazéTV e o YouTube. O Cade já analisa o modelo de venda dos direitos de transmissão do Brasileirão.",
+  "secao": "Marketing e Publicidade"
+ },
+ {
+  "quem": "maressa",
+  "n": 14,
+  "texto": "O The Game Awards terá um show especial com a trilha de GTA 6 na quinta-feira, dia 10, às 21h30, em Brasília. O jogo lidera as indicações, com 8, incluindo Jogo do Ano.",
+  "secao": "Cultura e Games",
+  "antes": "Junior: … O Cade já analisa o modelo de venda dos direitos de transmissão do Brasileirão."
+ },
+ {
+  "quem": "junior",
+  "n": 15,
+  "texto": "Ainda não está claro quem vai tocar. A trilha original, composta pela dupla francesa Justice, chega às plataformas de streaming em 11 de dezembro, com 30 faixas, segundo o site da Rockstar.",
+  "antes": "Maressa: O The Game Awards terá um show especial com a trilha de GTA 6 na quinta-feira, dia 10, às 21h30, em Brasília. O jogo lidera as indicações, com 8, incluindo Jogo do Ano."
+ },
+ {
+  "quem": "junior",
+  "n": 16,
+  "texto": "A Sony mostrou o primeiro trailer de Homem-Aranha: Além do Aranhaverso no CCXP, com o dublador Shameik Moore e os diretores. O filme estreia no verão americano de 2027."
+ },
+ {
+  "quem": "maressa",
+  "n": 15,
+  "texto": "A Dior apresentou a coleção pre-fall 2027 no Trinity College, em Dublin. É o primeiro desfile da marca na Irlanda e a primeira vez que Jonathan Anderson mostra uma coleção no país onde começou a carreira.",
+  "secao": "Moda",
+  "antes": "Junior: A Sony mostrou o primeiro trailer de Homem-Aranha: Além do Aranhaverso no CCXP, com o dublador Shameik Moore e os diretores. O filme estreia no verão americano de 2027."
+ },
+ {
+  "quem": "junior",
+  "n": 17,
+  "texto": "Nos breves, Tite deixa o Botafogo depois de 11 jogos, após o rebaixamento à Série B. E o Inmet emitiu alerta laranja de tempestade para cinco Estados neste sábado.",
+  "secao": "Breves",
+  "antes": "Maressa: … É o primeiro desfile da marca na Irlanda e a primeira vez que Jonathan Anderson mostra uma coleção no país onde começou a carreira."
+ },
+ {
+  "quem": "maressa",
+  "n": 16,
+  "texto": "No editorial de hoje, Quem garante o dinheiro dos outros precisa de distância. Com o Neves.",
+  "secao": "Editorial",
+  "antes": "Junior: … E o Inmet emitiu alerta laranja de tempestade para cinco Estados neste sábado."
+ },
+ {
+  "quem": "junior",
+  "n": 18,
+  "texto": "O FGC afastou o presidente depois de 452 mensagens com Vorcaro. Nada está provado, mas quem garante o dinheiro dos depositantes precisa de distância dos bancos. A apuração tem de ser externa, rápida e pública. O editorial completo está em anevasca.com.br.",
+  "antes": "Maressa: No editorial de hoje, Quem garante o dinheiro dos outros precisa de distância. Com o Neves."
+ },
+ {
+  "quem": "maressa",
+  "n": 17,
+  "texto": "Eu sou Maressa Neves, e este foi A Nevasca em 10 Minutos. As matérias completas, com todas as fontes, estão em anevasca.com.br. Obrigada pela companhia e até amanhã!",
+  "secao": "Encerramento",
+  "antes": "Junior: … A apuração tem de ser externa, rápida e pública. O editorial completo está em anevasca.com.br."
+ }
+]
