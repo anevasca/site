@@ -43,8 +43,18 @@
   .faixa-data{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--linha-forte);padding:7px 0;font-family:var(--sans);font-size:12px;font-weight:600;gap:10px;flex-wrap:wrap}
   .faixa-data span:nth-child(2){font-family:var(--serif);font-style:italic;font-weight:400}
 
-  nav.secoes{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 0;border-bottom:1px solid var(--linha)}
-  nav.secoes a{padding:2px 0}
+  .menu-carrossel{position:relative;border-bottom:1px solid var(--linha)}
+  nav.secoes{display:flex;justify-content:flex-start;gap:26px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;font-family:var(--sans);font-size:13px;font-weight:600;padding:11px 34px;cursor:grab;user-select:none}
+  nav.secoes::-webkit-scrollbar{display:none}
+  nav.secoes.cabe{justify-content:center;cursor:default}
+  nav.secoes.arrastando{cursor:grabbing;scroll-behavior:auto}
+  nav.secoes a{padding:2px 0;white-space:nowrap;flex:0 0 auto}
+  .menu-seta{position:absolute;top:0;bottom:0;width:34px;border:0;padding:0;margin:0;cursor:pointer;font:700 20px/1 var(--sans);color:var(--tinta);background:linear-gradient(to right,var(--papel,#fff) 55%,rgba(255,255,255,0));opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+  .menu-seta.dir{right:0;background:linear-gradient(to left,var(--papel,#fff) 55%,rgba(255,255,255,0))}
+  .menu-seta.esq{left:0}
+  .menu-seta.vis{opacity:1;pointer-events:auto}
+  .menu-seta:hover{color:var(--acento)}
+  @media (prefers-reduced-motion:reduce){nav.secoes{scroll-behavior:auto}}
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
@@ -295,7 +305,7 @@
     .grade4{grid-template-columns:1fr}
     .grade4 article{padding:0 0 16px !important;border-right:0 !important;border-bottom:1px solid var(--linha)}
     .duas,.rodape{grid-template-columns:1fr}
-    nav.secoes{gap:16px;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}
+    nav.secoes{gap:16px}
   }
   .leia{font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;margin:4px 0 10px}.leia a{color:#7a1f1f;text-decoration:none}
   .comente{border-top:1px solid #ccc;margin-top:22px;padding-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.comente p{margin:0;font-style:italic;color:#444}.comente a{background:#111;color:#fff;text-decoration:none;font-family:var(--ui,sans-serif);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
@@ -383,7 +393,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
   </div>
 
-  <nav class="secoes" id="menu"></nav>
+  <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
 
   <main id="conteudo"><section class="capa"><div class="col"><article class="destaque"><p class="kicker azul">Economia</p><h2><a href="/m/ed-2026-12-05-destaque-1.html">Dólar passa de R$ 5,70 e Ibovespa cai pelo quarto pregão seguido; moeda sobe 3,5% na semana</a></h2><p>O dólar fechou acima de R$ 5,70 nesta sexta-feira, com alta de cerca de 0,5% no dia e de 3,5% na semana. O Ibovespa caiu 0,25%, para perto de 170,3 mil pontos, na quarta queda seguida.</p></article><article class="destaque"><p class="kicker azul">Economia</p><h2><a href="/m/ed-2026-12-05-destaque-2.html">Balança comercial tem superávit de US$ 7,66 bilhões em novembro, o segundo maior para o mês desde 1989</a></h2><p>A balança comercial brasileira registrou superávit de US$ 7,66 bilhões em novembro, 33% a mais que no mesmo mês de 2025. É o segundo melhor novembro da série histórica, iniciada em 1989.</p></article><article class="destaque"><p class="kicker azul">Economia</p><h2><a href="/m/ed-2026-12-05-destaque-3.html">Governo prepara novo pacote fiscal de R$ 80 bilhões, com teto para precatórios e sem mudanças na Previdência</a></h2><p>A NeoFeed informa que o governo ajusta os últimos detalhes de um novo pacote fiscal de cerca de R$ 80 bilhões. O texto teria gatilho para isenções e teto para precatórios, e não mexeria na Previdência.</p></article></div><div class="col centro"><article class="manchete"><p class="kicker">STF</p><h1><a href="/m/ed-2026-12-05-manchete.html">STF forma 4 a 0 pela validade da Lei da Dosimetria; julgamento virtual vai até 15 de dezembro</a></h1><p class="fina">O relator, Alexandre de Moraes, impôs limite à redução de pena de lideranças, e nenhuma redução será automática. Faltam dois votos para a maioria.</p><figure class="foto"><img src="/img/2026-12-05-manchete.jpg" alt="Vista da Praça dos Três Poderes a partir do STF, em Brasília, em foto de arquivo"><figcaption>Vista da Praça dos Três Poderes a partir do STF, em Brasília, em foto de arquivo <span>Pedro França/Agência Senado</span></figcaption></figure><div class="texto"><p>O Supremo Tribunal Federal tem placar de 4 a 0 pela validade da Lei da Dosimetria, que muda o cálculo das penas por crimes contra a democracia e pode reduzir a pena do ex-presidente Jair Bolsonaro e de condenados pelo 8 de janeiro. O relator, Alexandre de Moraes, votou nesta sexta-feira (4), no plenário virtual, e foi acompanhado por Dias Toffoli, Gilmar Mendes e Cristiano Zanin, segundo a Gazeta do Povo, O Tempo e o Transmissão Política.</p><p>Ainda não há maioria. A Constituição exige maioria absoluta, ou seja, seis votos, e o tribunal tem dez ministros por causa da vaga aberta com a aposentadoria de Luís Roberto Barroso, informa O Tempo. Segundo o Transmissão Política, faltam votar Edson Fachin, Cármen Lúcia, Luiz Fux, Kassio Nunes Marques, André Mendonça e Flávio Dino. A sessão vai até as 23h59 de 15 de dezembro, e os ministros podem mudar o voto até lá. Em caso de empate em 5 a 5, as ações que pedem a invalidade da lei são rejeitadas, o que manteria a norma válida, de acordo com O Tempo.</p><p>O voto de Moraes tem 155 páginas, segundo a ACM Notícias. Para o relator, o Congresso não perdoou ninguém: apenas mudou a forma de calcular e cumprir as penas, o que está dentro de seu poder, conforme O Tempo. Ele também rejeitou as críticas sobre a tramitação. O Senado só corrigiu a redação, sem devolver o texto à Câmara, e a forma de votar o veto do presidente Lula é decisão interna do Legislativo. Moraes lembrou ainda que a regra de um sexto para a progressão de regime vigorou de 1984 a 2019 e nunca foi declarada inconstitucional.</p></div></article></div><div class="col"><aside class="editorial"><div class="selo"><span>Editorial</span><em>Opinião do jornal</em></div><h2><a href="/m/ed-2026-12-05-editorial.html">Editorial: Quem garante o dinheiro dos outros precisa de distância</a></h2><p>Entre 2023 e a liquidação do Banco Master, em novembro de 2025, o presidente do Fundo Garantidor de Créditos e o banqueiro Daniel Vorcaro trocaram 452 mensagens e 52 ligações, além de encontros, segundo O Tempo. Nesta sexta-feira, o conselho do FGC afastou o dirigente. É a decisão certa, e ela chegou depois de uma reportagem, não antes.</p></aside></div></section><section class="secao"><h3>Política</h3><div class="grade4"><article><p class="kicker azul">Caso Master</p><h4><a href="/m/ed-2026-12-05-politica-1.html">FGC afasta o presidente, Daniel Lima, após 452 mensagens com Daniel Vorcaro; fundo abre investigação interna</a></h4><p>O conselho do Fundo Garantidor de Créditos afastou o presidente, Daniel Lima, e abriu uma investigação interna. Ele trocou 452 mensagens e 52 ligações com Daniel Vorcaro, ex-dono do Banco Master. Lima diz estar à disposição para esclarecer.</p></article><article><p class="kicker azul">INSS</p><h4><a href="/m/ed-2026-12-05-politica-2.html">PGR denuncia ao STF o ex-presidente do INSS e mais 19 por fraude de ao menos R$ 736 milhões em descontos de aposentados</a></h4><p>A Procuradoria-Geral da República denunciou 20 pessoas, entre elas o ex-presidente do INSS Alessandro Stefanutto e o deputado Euclydes Pettersen. Segundo a PGR, o esquema movimentou ao menos R$ 736 milhões entre 2019 e 2025.</p></article><article><p class="kicker azul">STF</p><h4><a href="/m/ed-2026-12-05-politica-3.html">Lula diz que não é preciso ter pressa para indicar uma mulher negra ao STF e que terá quatro indicações no próximo mandato</a></h4><p>Em evento no Uruguai, o presidente Lula reagiu à cobrança por uma ministra negra no Supremo e disse que não é preciso ter pressa. Ele afirmou que terá de indicar quatro nomes ao tribunal no próximo mandato.</p></article></div></section><div class="wrap"><div class="anuncio"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2999691612248366" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true"></ins></div></div><section class="secao"><h3>Mundo</h3><div class="grade4"><article><p class="kicker azul">Mercosul</p><h4><a href="/m/ed-2026-12-05-mundo-1.html">Lula diz que uma “linha vermelha” foi cruzada no Mercosul; Milei assume a presidência do bloco e rejeita vetos a acordos</a></h4><p>Na 69ª cúpula do Mercosul, em Montevidéu, Lula criticou acordos individuais e ameaçou rever regras do bloco. O argentino Javier Milei, que assumiu a presidência por seis meses, disse que não aceita vetos a acordos que a Argentina decidir fechar.</p></article><article><p class="kicker azul">Rússia</p><h4><a href="/m/ed-2026-12-05-mundo-2.html">Incêndio no centro nuclear de Sarov, na Rússia, mata cinco funcionários; autoridades dizem que a radiação está normal</a></h4><p>Cinco funcionários do Centro Nuclear Federal Russo morreram em um incêndio na noite de quinta-feira, 3, em Sarov. Segundo a Rosatom, os níveis de radiação estão normais e não há ameaça ao meio ambiente.</p></article><article><p class="kicker azul">Clima</p><h4><a href="/m/ed-2026-12-05-mundo-3.html">ONU diz que o El Niño atual é o mais forte já registrado e pode levar 49 milhões de pessoas à insegurança alimentar aguda</a></h4><p>A Organização Meteorológica Mundial disse que o El Niño 2026/27 é o mais forte desde o início dos registros modernos, em 1950. FAO e PMA estimam até 49 milhões de pessoas a mais em insegurança alimentar aguda até o fim de 2027.</p></article><article><p class="kicker azul">Economia global</p><h4><a href="/m/ed-2026-12-05-mundo-4.html">Christine Lagarde será a próxima presidente do Fórum Econômico Mundial; ela deixa o BCE em fevereiro</a></h4><p>Christine Lagarde foi eleita a próxima presidente do Fórum Econômico Mundial. Ela deixa a presidência do Banco Central Europeu em fevereiro, e a posse em março depende de aval do comitê de ética do BCE.</p></article></div></section><div class="wrap"><div class="anuncio"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2999691612248366" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true"></ins></div></div><section class="secao"><h3>Cultura &amp; Games</h3><div class="grade4"><article><p class="kicker azul">Games</p><h4><a href="/m/ed-2026-12-05-cultura-1.html">The Game Awards terá show ao vivo com a trilha de GTA VI na quinta-feira, 10; o jogo lidera as indicações com oito</a></h4><p>A organização do The Game Awards anunciou um show especial chamado “The Music of Grand Theft Auto VI”. A cerimônia é na quinta-feira, 10, às 21h30 em Brasília. GTA VI tem oito indicações, incluindo Jogo do Ano.</p></article><article><p class="kicker azul">Cinema</p><h4><a href="/m/ed-2026-12-05-cultura-2.html">“Homem-Aranha: Além do Aranhaverso” ganha primeiro trailer, apresentado no CCXP; estreia é no verão de 2027 nos EUA</a></h4><p>A Sony mostrou o primeiro trailer de “Spider-Man: Beyond the Spider-Verse” no CCXP, no Brasil, com o dublador Shameik Moore e os diretores. O filme de animação estreia no próximo verão americano.</p></article></div></section><section class="secao"><h3>Tecnologia</h3><div class="grade4"><article><p class="kicker azul">Tecnologia</p><h4><a href="/m/ed-2026-12-05-tecnologia-1.html">Nvidia atrasa o relatório trimestral à SEC, admite falhas em controles financeiros ligadas a vínculos pessoais de Jensen Huang e cai quase 8%</a></h4><p>A Nvidia informou à SEC que não entregará no prazo o relatório trimestral 10-Q. A empresa identificou falhas nos controles de suas demonstrações financeiras, e as ações caíram quase 8% na sexta-feira, 4.</p></article></div></section><section class="secao"><h3>Negócios</h3><div class="grade4"><article><p class="kicker azul">Negócios</p><h4><a href="/m/ed-2026-12-05-negocios-1.html">Primeiros leilões de baterias do Brasil contratam cerca de 3 GW e preveem R$ 20,4 bilhões em investimentos; Nordeste fica com quase dois terços</a></h4><p>Os dois primeiros leilões de armazenamento de energia em baterias do país contrataram cerca de 3 gigawatts, com investimentos previstos de R$ 20,4 bilhões. A Bessin, ligada à Enerwatt, foi a maior vencedora.</p></article></div></section><section class="secao"><h3>Marketing &amp; Publicidade</h3><div class="grade4"><article><p class="kicker azul">Marketing e Publicidade</p><h4><a href="/m/ed-2026-12-05-marketing-1.html">Globo pede ao Cade que investigue a relação entre a Futebol Forte União, a LiveMode, a CazéTV e o YouTube</a></h4><p>A Globo enviou um ofício ao Conselho Administrativo de Defesa Econômica pedindo que apure a relação comercial entre a Futebol Forte União e LiveMode, CazéTV e YouTube. O Cade já analisa o modelo de venda dos direitos de transmissão.</p></article></div></section><section class="secao"><h3>Moda</h3><div class="grade4"><article><p class="kicker azul">Moda</p><h4><a href="/m/ed-2026-12-05-moda-1.html">Dior apresenta a coleção pre-fall 2027 na Biblioteca Antiga do Trinity College, em Dublin: o primeiro desfile da marca na Irlanda</a></h4><p>A Dior apresentou nesta sexta-feira, 4, a coleção pre-fall 2027 no Trinity College, em Dublin. É o primeiro desfile da marca na Irlanda e a primeira vez que Jonathan Anderson mostra uma coleção no país onde começou a carreira.</p></article></div></section><div class="wrap"><div class="anuncio"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2999691612248366" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true"></ins></div></div></main>
 
@@ -557,7 +567,56 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
     }).join("");
+    menuAjusta();
   }
+  // Carrossel das abas: setas, passar o mouse na borda, arrastar/deslizar e rolagem até a aba ativa
+  var menuRaf = 0, menuArrasto = null, menuMoveu = false;
+  function menuAjusta(){
+    var m = document.getElementById("menu"); if(!m) return;
+    var cabe = m.scrollWidth <= m.clientWidth + 1;
+    m.classList.toggle("cabe", cabe);
+    var e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+    d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    var at = m.querySelector("a.ativa");
+    if(at && !cabe){
+      var alvo = at.offsetLeft - (m.clientWidth - at.offsetWidth) / 2;
+      m.scrollLeft = Math.max(0, alvo);
+    }
+  }
+  function menuAnda(dir){ var m = document.getElementById("menu"); m.scrollBy({left: dir * m.clientWidth * 0.6, behavior: "smooth"}); }
+  function menuPassa(dir, liga){
+    var m = document.getElementById("menu");
+    cancelAnimationFrame(menuRaf);
+    if(!liga) return;
+    (function passo(){ m.style.scrollBehavior = "auto"; m.scrollLeft += dir * 3; menuRaf = requestAnimationFrame(passo); })();
+  }
+  (function(){
+    var m = document.getElementById("menu"), e = document.getElementById("menu-esq"), d = document.getElementById("menu-dir");
+    if(!m) return;
+    e.addEventListener("click", function(){ menuAnda(-1); });
+    d.addEventListener("click", function(){ menuAnda(1); });
+    [[e,-1],[d,1]].forEach(function(p){
+      p[0].addEventListener("mouseenter", function(){ if(window.matchMedia("(hover:hover)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches) menuPassa(p[1], true); });
+      p[0].addEventListener("mouseleave", function(){ menuPassa(p[1], false); m.style.scrollBehavior = "smooth"; });
+    });
+    m.addEventListener("scroll", function(){ menuAjusta2(); }, {passive:true});
+    function menuAjusta2(){
+      var cabe = m.scrollWidth <= m.clientWidth + 1;
+      e.classList.toggle("vis", !cabe && m.scrollLeft > 4);
+      d.classList.toggle("vis", !cabe && m.scrollLeft < m.scrollWidth - m.clientWidth - 4);
+    }
+    m.addEventListener("mousedown", function(ev){ menuArrasto = {x: ev.clientX, s: m.scrollLeft}; menuMoveu = false; });
+    window.addEventListener("mousemove", function(ev){
+      if(!menuArrasto) return;
+      var dx = ev.clientX - menuArrasto.x;
+      if(Math.abs(dx) > 4){ menuMoveu = true; m.classList.add("arrastando"); }
+      if(menuMoveu) m.scrollLeft = menuArrasto.s - dx;
+    });
+    window.addEventListener("mouseup", function(){ menuArrasto = null; m.classList.remove("arrastando"); });
+    m.addEventListener("click", function(ev){ if(menuMoveu){ ev.preventDefault(); ev.stopPropagation(); menuMoveu = false; } }, true);
+    window.addEventListener("resize", menuAjusta);
+  })();
   function aviso(ed){
     return (hoje && ed.data !== hoje) ? '<div class="aviso-edicao">Você está lendo a edição de <strong>'+esc(ed.dataExtenso)+'</strong>. <a href="#hoje">Ir para a edição de hoje →</a></div>' : "";
   }
