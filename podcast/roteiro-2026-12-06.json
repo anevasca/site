@@ -1,0 +1,230 @@
+[
+ {
+  "quem": "maressa",
+  "n": 1,
+  "texto": "Oi, eu sou Maressa Neves.",
+  "secao": "Abertura"
+ },
+ {
+  "quem": "junior",
+  "n": 1,
+  "texto": "E eu sou Junior Neves.",
+  "antes": "Maressa: Oi, eu sou Maressa Neves."
+ },
+ {
+  "quem": "maressa",
+  "n": 2,
+  "texto": "Hoje é domingo, 6 de dezembro, e está no ar A Nevasca em 10 Minutos. O Supremo já tem 5 votos a 0 a favor da Lei da Dosimetria. O TSE aprovou as contas da campanha do Lula. O governo vai dar até R$ 3 bilhões em crédito para as companhias aéreas. E a Justiça liberou as lives do Discord, só para maiores de 18 anos. No fim, o editorial, com o Neves.",
+  "antes": "Junior: E eu sou Junior Neves."
+ },
+ {
+  "quem": "junior",
+  "n": 2,
+  "texto": "O Supremo já tem 5 votos a 0 a favor da Lei da Dosimetria, a lei que muda a conta das penas de quem atacou a democracia. O quinto voto saiu no sábado, do ministro Nunes Marques. Ele disse que derrubar a lei seria o Judiciário se meter demais numa decisão que é do Congresso.",
+  "secao": "Manchete",
+  "antes": "Maressa: Hoje é domingo, 6 de dezembro, e está no ar A Nevasca em 10 Minutos. O Supremo já tem 5 votos a 0 a favor da Lei da Dosimetria. O TSE aprovou as contas da campanha do Lula. O governo vai dar até R$ 3 bilhões em crédito para as companhias aéreas. E a Justiça liberou as lives do Discord, só para maiores de 18 anos. No fim, o editorial, com o Neves."
+ },
+ {
+  "quem": "maressa",
+  "n": 3,
+  "texto": "Antes dele, já tinham votado a favor o relator, Alexandre de Moraes, e os ministros Dias Toffoli, Gilmar Mendes e Cristiano Zanin. Para a lei valer, são precisos 6 votos, então falta só 1. Ainda não votaram Fachin, Cármen Lúcia, Fux, André Mendonça e Flávio Dino. O julgamento vai até 15 de dezembro.",
+  "antes": "Junior: O Supremo já tem 5 votos a 0 a favor da Lei da Dosimetria, a lei que muda a conta das penas de quem atacou a democracia. O quinto voto saiu no sábado, do ministro Nunes Marques. Ele disse que derrubar a lei seria o Judiciário se meter demais numa decisão que é do Congresso."
+ },
+ {
+  "quem": "junior",
+  "n": 3,
+  "texto": "E o que a lei faz? Quando alguém comete vários crimes no mesmo episódio, as penas deixam de ser somadas. Vale só a do crime mais grave, com um acréscimo. Quem só estava na multidão no 8 de janeiro pode ter a pena reduzida. Mas ninguém ganha desconto automático: a Justiça vai refazer a conta de cada condenado, um por um.",
+  "antes": "Maressa: Antes dele, já tinham votado a favor o relator, Alexandre de Moraes, e os ministros Dias Toffoli, Gilmar Mendes e Cristiano Zanin. Para a lei valer, são precisos 6 votos, então falta só 1. Ainda não votaram Fachin, Cármen Lúcia, Fux, André Mendonça e Flávio Dino. O julgamento vai até 15 de dezembro."
+ },
+ {
+  "quem": "maressa",
+  "n": 4,
+  "texto": "O TSE aprovou, sem ressalvas, as contas da campanha do Lula e do Alckmin. Foram 7 votos a 0, na sexta-feira. A campanha arrecadou R$ 138 milhões. Sem ressalvas quer dizer que o tribunal não achou nenhuma pendência para registrar.",
+  "secao": "Brasília",
+  "antes": "Junior: E o que a lei faz? Quando alguém comete vários crimes no mesmo episódio, as penas deixam de ser somadas. Vale só a do crime mais grave, com um acréscimo. Quem só estava na multidão no 8 de janeiro pode ter a pena reduzida. Mas ninguém ganha desconto automático: a Justiça vai refazer a conta de cada condenado, um por um."
+ },
+ {
+  "quem": "junior",
+  "n": 4,
+  "texto": "A área técnica do TSE queria aprovar com ressalvas e mandar devolver cerca de R$ 1 milhão aos cofres públicos. Os ministros não fizeram nem uma coisa nem outra. Com as contas aprovadas, a diplomação da chapa fica marcada para quinta-feira, dia 10, às 17h, na sede do TSE.",
+  "antes": "Maressa: O TSE aprovou, sem ressalvas, as contas da campanha do Lula e do Alckmin. Foram 7 votos a 0, na sexta-feira. A campanha arrecadou R$ 138 milhões. Sem ressalvas quer dizer que o tribunal não achou nenhuma pendência para registrar."
+ },
+ {
+  "quem": "maressa",
+  "n": 5,
+  "texto": "A cúpula do Mercosul terminou na sexta-feira, em Montevidéu, sem acordo. A briga é sobre se cada país do bloco pode fechar acordo comercial sozinho com outros países. O Lula disse que a linha vermelha está sendo cruzada e acusou sócios do bloco de desrespeitar o tratado.",
+  "antes": "Junior: A área técnica do TSE queria aprovar com ressalvas e mandar devolver cerca de R$ 1 milhão aos cofres públicos. Os ministros não fizeram nem uma coisa nem outra. Com as contas aprovadas, a diplomação da chapa fica marcada para quinta-feira, dia 10, às 17h, na sede do TSE."
+ },
+ {
+  "quem": "junior",
+  "n": 5,
+  "texto": "O presidente da Argentina, Javier Milei, defende que cada país tenha essa liberdade, e agora é ele quem preside o Mercosul pelos próximos 6 meses. O Lula ameaçou rever as regras de origem, que decidem se um produto circula dentro do bloco sem pagar imposto. Não há data para uma nova rodada de conversa.",
+  "antes": "Maressa: A cúpula do Mercosul terminou na sexta-feira, em Montevidéu, sem acordo. A briga é sobre se cada país do bloco pode fechar acordo comercial sozinho com outros países. O Lula disse que a linha vermelha está sendo cruzada e acusou sócios do bloco de desrespeitar o tratado."
+ },
+ {
+  "quem": "junior",
+  "n": 6,
+  "texto": "Na economia, a Confederação Nacional da Indústria pediu ao Lula para adiar o começo da reforma tributária, de janeiro para junho de 2027. A entidade quer que, nos 6 primeiros meses, o fiscal só oriente, sem multar quem errar. A Receita Federal mantém a data original, e o governo ainda não respondeu.",
+  "secao": "Economia"
+ },
+ {
+  "quem": "maressa",
+  "n": 6,
+  "texto": "O governo lançou um pacote de ajuda às companhias aéreas: crédito de até R$ 3 bilhões para as empresas pagarem as contas do dia a dia em 2027. O imposto sobre o aluguel de avião fica em 3% até o fim de 2027. Sem isso, voltaria a 15%. E o pagamento das tarifas de navegação aérea foi adiado.",
+  "antes": "Junior: Na economia, a Confederação Nacional da Indústria pediu ao Lula para adiar o começo da reforma tributária, de janeiro para junho de 2027. A entidade quer que, nos 6 primeiros meses, o fiscal só oriente, sem multar quem errar. A Receita Federal mantém a data original, e o governo ainda não respondeu."
+ },
+ {
+  "quem": "junior",
+  "n": 7,
+  "texto": "O pacote saiu por medida provisória. Ela vale desde que é publicada, mas perde a validade se o Congresso não votar em até 120 dias. As reportagens não dizem se as empresas vão ter que dar algo em troca.",
+  "antes": "Maressa: O governo lançou um pacote de ajuda às companhias aéreas: crédito de até R$ 3 bilhões para as empresas pagarem as contas do dia a dia em 2027. O imposto sobre o aluguel de avião fica em 3% até o fim de 2027. Sem isso, voltaria a 15%. E o pagamento das tarifas de navegação aérea foi adiado."
+ },
+ {
+  "quem": "maressa",
+  "n": 7,
+  "texto": "O Ministério do Trabalho publicou as regras da escala 5x2 para 7 categorias, entre elas jornalistas, telefonistas e operadores de telemarketing. Os 2 dias de descanso valem, mas como compensar as horas depende de acordo entre empresa e sindicato. A primeira etapa começa em 16 de dezembro.",
+  "antes": "Junior: O pacote saiu por medida provisória. Ela vale desde que é publicada, mas perde a validade se o Congresso não votar em até 120 dias. As reportagens não dizem se as empresas vão ter que dar algo em troca."
+ },
+ {
+  "quem": "junior",
+  "n": 8,
+  "texto": "Para quem investe: a partir deste domingo, 5 bolsas dos Estados Unidos passam a negociar ações 23 horas por dia. No horário de Brasília, o pregão da noite começa às 23h e vai até as 6h da manhã. Tem risco: com pouca gente negociando, o preço pode variar mais. A Bolsa de Nova York, a NYSE, fica de fora.",
+  "antes": "Maressa: O Ministério do Trabalho publicou as regras da escala 5x2 para 7 categorias, entre elas jornalistas, telefonistas e operadores de telemarketing. Os 2 dias de descanso valem, mas como compensar as horas depende de acordo entre empresa e sindicato. A primeira etapa começa em 16 de dezembro."
+ },
+ {
+  "quem": "maressa",
+  "n": 8,
+  "texto": "E o IBGE informou que a pobreza no Brasil caiu para 24,8% da população em 2025, o menor número desde 2012, quando a série começou. São 52,8 milhões de pessoas, 3,4 milhões a menos do que em 2024.",
+  "antes": "Junior: Para quem investe: a partir deste domingo, 5 bolsas dos Estados Unidos passam a negociar ações 23 horas por dia. No horário de Brasília, o pregão da noite começa às 23h e vai até as 6h da manhã. Tem risco: com pouca gente negociando, o preço pode variar mais. A Bolsa de Nova York, a NYSE, fica de fora."
+ },
+ {
+  "quem": "junior",
+  "n": 9,
+  "texto": "Nos Estados Unidos, o Exército marcou para o sábado a execução, por fuzilamento, de Nidal Hasan, o ex-major que matou 13 pessoas na base de Fort Hood, em 2009. Até o fechamento da edição, o jornal não encontrou confirmação de que a execução aconteceu.",
+  "secao": "Mundo",
+  "antes": "Maressa: E o IBGE informou que a pobreza no Brasil caiu para 24,8% da população em 2025, o menor número desde 2012, quando a série começou. São 52,8 milhões de pessoas, 3,4 milhões a menos do que em 2024."
+ },
+ {
+  "quem": "maressa",
+  "n": 9,
+  "texto": "Se for cumprida, será a primeira execução de uma condenação da Justiça militar americana em décadas. A defesa pediu à Suprema Corte para suspender. O Departamento de Justiça respondeu que a condenação já passou por ampla revisão.",
+  "antes": "Junior: Nos Estados Unidos, o Exército marcou para o sábado a execução, por fuzilamento, de Nidal Hasan, o ex-major que matou 13 pessoas na base de Fort Hood, em 2009. Até o fechamento da edição, o jornal não encontrou confirmação de que a execução aconteceu."
+ },
+ {
+  "quem": "junior",
+  "n": 10,
+  "texto": "Na Suécia, o Parlamento reelegeu o primeiro-ministro Ulf Kristersson, 78 dias depois da eleição. O governo é minoritário, com 4 partidos. Fica de fora a extrema direita, que apoiava Kristersson desde 2022.",
+  "antes": "Maressa: Se for cumprida, será a primeira execução de uma condenação da Justiça militar americana em décadas. A defesa pediu à Suprema Corte para suspender. O Departamento de Justiça respondeu que a condenação já passou por ampla revisão."
+ },
+ {
+  "quem": "maressa",
+  "n": 10,
+  "texto": "Por isso, para aprovar projetos, ele vai precisar de votos de fora da coalizão. As reportagens não dizem quais partidos vão apoiar cada projeto.",
+  "antes": "Junior: Na Suécia, o Parlamento reelegeu o primeiro-ministro Ulf Kristersson, 78 dias depois da eleição. O governo é minoritário, com 4 partidos. Fica de fora a extrema direita, que apoiava Kristersson desde 2022."
+ },
+ {
+  "quem": "junior",
+  "n": 11,
+  "texto": "França e Reino Unido dizem que é falsa uma suposta conversa entre o presidente francês, Emmanuel Macron, e o primeiro-ministro britânico, Andy Burnham. O texto circulou em canais ligados ao Kremlin e falava em bloquear Kaliningrado e a Crimeia.",
+  "antes": "Maressa: Por isso, para aprovar projetos, ele vai precisar de votos de fora da coalizão. As reportagens não dizem quais partidos vão apoiar cada projeto."
+ },
+ {
+  "quem": "maressa",
+  "n": 11,
+  "texto": "O Ministério do Exterior da França riu do documento: a data no cabeçalho é de 2008. Mesmo assim, a Rússia chamou os embaixadores dos dois países, e o chanceler Serguei Lavrov disse que não negocia com Macron nem com Burnham.",
+  "antes": "Junior: França e Reino Unido dizem que é falsa uma suposta conversa entre o presidente francês, Emmanuel Macron, e o primeiro-ministro britânico, Andy Burnham. O texto circulou em canais ligados ao Kremlin e falava em bloquear Kaliningrado e a Crimeia."
+ },
+ {
+  "quem": "maressa",
+  "n": 12,
+  "texto": "A Justiça Federal do Distrito Federal liberou a volta das lives do Discord no Brasil, só para maiores de 18 anos com idade confirmada. Para menores, a plataforma continua bloqueada. As lives estavam suspensas desde agosto, depois da morte de uma menina de 13 anos em Mato Grosso do Sul.",
+  "secao": "Tecnologia"
+ },
+ {
+  "quem": "junior",
+  "n": 12,
+  "texto": "A multa pode chegar a R$ 1 milhão por transmissão de crime envolvendo menores, e a R$ 10 milhões se houver morte. A Agência de Proteção de Dados disse que as proteções apresentadas ainda eram insuficientes, e a Advocacia-Geral da União pede R$ 500 milhões ao Discord.",
+  "antes": "Maressa: A Justiça Federal do Distrito Federal liberou a volta das lives do Discord no Brasil, só para maiores de 18 anos com idade confirmada. Para menores, a plataforma continua bloqueada. As lives estavam suspensas desde agosto, depois da morte de uma menina de 13 anos em Mato Grosso do Sul."
+ },
+ {
+  "quem": "maressa",
+  "n": 13,
+  "texto": "O Planalto confirmou que o músico Roger Waters, do Pink Floyd, vai fazer show na posse do Lula, em 5 de janeiro. Entidades judaicas criticaram a escolha. Segundo as reportagens, ele não vai cobrar cachê.",
+  "secao": "Cultura",
+  "antes": "Junior: A multa pode chegar a R$ 1 milhão por transmissão de crime envolvendo menores, e a R$ 10 milhões se houver morte. A Agência de Proteção de Dados disse que as proteções apresentadas ainda eram insuficientes, e a Advocacia-Geral da União pede R$ 500 milhões ao Discord."
+ },
+ {
+  "quem": "junior",
+  "n": 13,
+  "texto": "Segundo o Projeto Comprova, Waters apoia o BDS, um movimento de boicote a Israel que muitos judeus veem como antissemitismo. Outros nomes chegaram a circular, como o do Bad Bunny, mas só o Waters foi confirmado pelo Planalto.",
+  "antes": "Maressa: O Planalto confirmou que o músico Roger Waters, do Pink Floyd, vai fazer show na posse do Lula, em 5 de janeiro. Entidades judaicas criticaram a escolha. Segundo as reportagens, ele não vai cobrar cachê."
+ },
+ {
+  "quem": "maressa",
+  "n": 14,
+  "texto": "Nos games, o lançamento de GTA 6 esgotou o PS5 nas grandes lojas dos Estados Unidos. A Sony diz que foi o maior número de consoles novos ligados em um só dia, fora do fim de ano.",
+  "secao": "Games",
+  "antes": "Junior: Segundo o Projeto Comprova, Waters apoia o BDS, um movimento de boicote a Israel que muitos judeus veem como antissemitismo. Outros nomes chegaram a circular, como o do Bad Bunny, mas só o Waters foi confirmado pelo Planalto."
+ },
+ {
+  "quem": "junior",
+  "n": 14,
+  "texto": "Segundo a Sony, o GTA 6 foi o primeiro jogo em 70% desses aparelhos. E o PS5 Pro, que custa US$ 899 na loja oficial, aparece à venda por até US$ 1.300 em anúncios de segunda mão.",
+  "antes": "Maressa: Nos games, o lançamento de GTA 6 esgotou o PS5 nas grandes lojas dos Estados Unidos. A Sony diz que foi o maior número de consoles novos ligados em um só dia, fora do fim de ano."
+ },
+ {
+  "quem": "junior",
+  "n": 15,
+  "texto": "Em publicidade, a Galeria.Holding lançou o Studio Galeria, com R$ 30 milhões e 200 profissionais. O estúdio diz que não é agência e não compra mídia: o cliente paga por entrega, e não por hora trabalhada.",
+  "secao": "Marketing"
+ },
+ {
+  "quem": "maressa",
+  "n": 15,
+  "texto": "Na moda, o tênis Air Jordan 7, na cor Raptors, volta às lojas em 20 de fevereiro de 2027, por US$ 215. É a primeira vez em 15 anos. Ainda não há data nem preço para o Brasil.",
+  "secao": "Moda",
+  "antes": "Junior: Em publicidade, a Galeria.Holding lançou o Studio Galeria, com R$ 30 milhões e 200 profissionais. O estúdio diz que não é agência e não compra mídia: o cliente paga por entrega, e não por hora trabalhada."
+ },
+ {
+  "quem": "junior",
+  "n": 16,
+  "texto": "No tênis, Roger Federer e João Fonseca tinham duelo marcado para o sábado, no Pacaembu, em São Paulo, o primeiro entre os dois no Brasil.",
+  "secao": "Esporte",
+  "antes": "Maressa: Na moda, o tênis Air Jordan 7, na cor Raptors, volta às lojas em 20 de fevereiro de 2027, por US$ 215. É a primeira vez em 15 anos. Ainda não há data nem preço para o Brasil."
+ },
+ {
+  "quem": "maressa",
+  "n": 16,
+  "texto": "No editorial de hoje, A pena tem medida, e a medida não pertence a quem a aplica. Com o Neves.",
+  "secao": "Editorial",
+  "antes": "Junior: No tênis, Roger Federer e João Fonseca tinham duelo marcado para o sábado, no Pacaembu, em São Paulo, o primeiro entre os dois no Brasil."
+ },
+ {
+  "quem": "junior",
+  "n": 17,
+  "texto": "Cinco ministros já votaram pela Lei da Dosimetria, e metade do país leu o placar como vitória e a outra metade como derrota. Mas a lei não perdoa ninguém sozinha. A pena de cada condenado, inclusive a do Jair Bolsonaro, só sai de uma conta refeita pela Justiça. Quem promete ou teme um resultado antes disso está vendendo torcida.",
+  "antes": "Maressa: No editorial de hoje, A pena tem medida, e a medida não pertence a quem a aplica. Com o Neves."
+ },
+ {
+  "quem": "junior",
+  "n": 18,
+  "texto": "As críticas à lei são sérias. O PT diz que aplicar a lei a casos antigos é anistia disfarçada. Do outro lado, defende-se que o Congresso pode decidir como as penas se somam. Nenhum dos dois lados é tolo, e por isso ninguém deveria falar como se fosse."
+ },
+ {
+  "quem": "junior",
+  "n": 19,
+  "texto": "O voto do Nunes Marques e o do Moraes chegam ao mesmo placar, mas dizem coisas diferentes. O Nunes Marques diz que o Congresso pode suavizar regras e que o Judiciário não deve invadir esse terreno. O Moraes valida a lei e põe um teto: nada de redução automática. Os dois dizem proteger a Constituição, e o que se espera dos dois é que protejam também a proporção."
+ },
+ {
+  "quem": "junior",
+  "n": 20,
+  "texto": "Quem foi à Praça dos Três Poderes para quebrar o que não era seu responde pelo que quebrou. E quem decide por quanto tempo vai responder deve usar a mesma régua que cobra dos outros. Calvino chamava o magistrado de servo de Deus, e servo não é dono da pena. O 8 de janeiro não se resolve com palmas nem com pedras. Resolve-se com uma sentença que caiba no tamanho do que foi feito."
+ },
+ {
+  "quem": "maressa",
+  "n": 17,
+  "texto": "Eu sou Maressa Neves, e este foi A Nevasca em 10 Minutos. As matérias completas, com todas as fontes, e o editorial inteiro estão em anevasca.com.br. Obrigada pela companhia e até amanhã!",
+  "secao": "Encerramento",
+  "antes": "Junior: Quem foi à Praça dos Três Poderes para quebrar o que não era seu responde pelo que quebrou. E quem decide por quanto tempo vai responder deve usar a mesma régua que cobra dos outros. Calvino chamava o magistrado de servo de Deus, e servo não é dono da pena. O 8 de janeiro não se resolve com palmas nem com pedras. Resolve-se com uma sentença que caiba no tamanho do que foi feito."
+ }
+]
