@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
   previa:
-    if: startsWith(github.head_ref, 'edicao-pendente-') || startsWith(github.head_ref, 'ultimas-')
+    if: startsWith(github.head_ref, 'edicao-pendente-') || startsWith(github.head_ref, 'ultimas-') || startsWith(github.head_ref, 'previa-')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     environment:
