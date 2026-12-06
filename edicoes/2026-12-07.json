@@ -1,0 +1,488 @@
+{
+  "data": "2026-12-07",
+  "dataExtenso": "Segunda-feira, 7 de dezembro de 2026",
+  "numero": 20,
+  "atualizadoEm": "06/12/2026, 20h00 (Brasília)",
+  "indicadores": [
+    {
+      "rotulo": "STF — Dosimetria",
+      "valor": "6 a 0",
+      "nota": "Maioria formada neste domingo (6) com o voto de Flávio Dino; julgamento vai até 15/12; Gazeta do Povo e Revista Oeste"
+    },
+    {
+      "rotulo": "Dólar",
+      "valor": "R$ 5,71",
+      "nota": "Fechamento de sexta, 04/12 (R$ 5,7081); sem pregão no fim de semana; InfoMoney"
+    },
+    {
+      "rotulo": "Selic",
+      "valor": "13,75% ao ano",
+      "nota": "Taxa mantida desde 4/11; Copom decide na quarta, 9/12; InfoMoney e Gazeta do Povo"
+    },
+    {
+      "rotulo": "Bitcoin",
+      "valor": "cerca de US$ 47 mil",
+      "nota": "Alta no domingo (6) depois de perder cerca de um quarto do valor na semana; InfoMoney e CNN Brasil"
+    }
+  ],
+  "manchete": {
+    "secao": "Política",
+    "titulo": "OAB pede ao STF que acabe com o sigilo automático de até 100 anos em documentos com dados pessoais",
+    "linhaFina": "Ação protocolada na sexta (4) quer justificativa para cada negativa e divulgação do que não for pessoal; não há relator nem data de julgamento informados",
+    "resumo": "O Conselho Federal da OAB pediu ao Supremo, na sexta (4), que o sigilo de até cem anos deixe de valer de forma automática para qualquer documento com dado pessoal. A Ordem quer justificativa para cada negativa e a divulgação do que não for pessoal. As fontes não informam o relator nem quando o Supremo vai julgar.",
+    "texto": [
+      "O Conselho Federal da OAB pediu ao Supremo, na sexta-feira (4), que o sigilo de até 100 anos da Lei de Acesso à Informação deixe de ser aplicado de forma automática a qualquer documento que cite um dado pessoal. As reportagens da Gazeta do Povo e da Revista Oeste não informam o número da ação nem o relator, e também não dizem quando o Supremo deve analisar o pedido.",
+      "O alvo é o artigo 31, parágrafo 1º, inciso I, da lei, de 2011. O trecho permite restringir o acesso a informações pessoais ligadas à intimidade, à vida privada, à honra e à imagem. Segundo a OAB, na prática os órgãos públicos aplicam o prazo máximo sem exame do caso: basta o nome de um servidor ou de uma autoridade aparecer no papel para o documento inteiro ser negado.",
+      "A Ordem sustenta que a transparência é a regra e o sigilo, a exceção, que precisa ser demonstrada caso a caso. Para o Conselho, a inconstitucionalidade está na leitura que presume suficiente a simples presença de um dado pessoal. A entidade chama o prazo de 100 anos de excessivo em sentido estrito e afirma que gastos públicos e condutas de quem exerce função pública não são segredos pessoais, segundo a Gazeta do Povo.",
+      "Há ainda o argumento da liberdade de expressão e de imprensa. Para a OAB, esconder a matéria-prima do jornalismo, da pesquisa científica e da produção histórica é uma restrição indireta a essas liberdades, e a entidade cita a Convenção Americana sobre Direitos Humanos. A alternativa proposta é tarjar só o trecho sensível, como prontuários e dados bancários, e liberar o restante do documento.",
+      "Entre os pedidos estão que o órgão explique de forma objetiva por que aquela informação precisa de proteção, que a presença de dado pessoal não justifique ocultar o documento todo quando for possível esconder só o trecho confidencial, e que o prazo seja ajustado à necessidade real, sem o teto automático de 100 anos. Segundo a Gazeta, a OAB quer uma orientação do Supremo válida para toda a administração pública e diz que só uma decisão com efeito vinculante garante um padrão único, porque as portarias da CGU não têm força de lei nacional.",
+      "O caminho até aqui foi longo. O Conselho Pleno da OAB aprovou em 18 de maio, em Salvador, o ajuizamento de uma ação direta de inconstitucionalidade contra esse dispositivo, com relatoria da conselheira federal Helia Nara Parente Santos Jacome, e na ocasião o tema voltou à comissão para a redação da petição. A Gazeta do Povo lembra que a prática atravessa governos. As reportagens não comparam as gestões nem dizem qual delas negou mais pedidos."
+    ],
+    "fontes": [
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/oab-pede-que-stf-limite-uso-do-sigilo-de-100-anos-pelo-governo/"
+      },
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/oab-pede-ao-stf-que-limite-uso-do-sigilo-de-100-anos-pelo-governo/"
+      },
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/oab-questiona-sigilo-de-100-anos-no-supremo-tribunal-federal/"
+      },
+      {
+        "nome": "OAB",
+        "url": "https://www.oab.org.br/noticia/64193/conselho-pleno-da-oab-nacional-aprova-ajuizamento-de-adi-contra-regra-da-lai-que-permite-sigilo-automatico-por-ate-cem-anos"
+      },
+      {
+        "nome": "Congresso em Foco",
+        "url": "https://www.congressoemfoco.com.br/noticia/119041/oab-decide-acionar-o-stf-contra-sigilo-de-cem-anos-previsto-na-lai"
+      }
+    ],
+    "imagem": {
+      "arquivo": "img/2026-12-07-manchete.jpg",
+      "legenda": "Ilustração gerada por IA",
+      "credito": "Imagem gerada por IA (ChatGPT)"
+    }
+  },
+  "destaques": [
+    {
+      "secao": "Política",
+      "titulo": "STF forma maioria de 6 a 0 pela validade da Lei da Dosimetria; Dino acompanha o relator com ressalvas",
+      "linhaFina": "Julgamento virtual segue até 15 de dezembro, e quatro ministros ainda não votaram",
+      "resumo": "O Supremo formou maioria neste domingo (6) para validar a Lei da Dosimetria, com o voto de Flávio Dino, que acompanhou o relator com ressalvas. O placar está em 6 a 0, e o julgamento virtual segue até 15 de dezembro. Faltam quatro ministros.",
+      "texto": [
+        "O Supremo Tribunal Federal formou maioria neste domingo (6) para declarar constitucional a Lei da Dosimetria. O sexto voto foi de Flávio Dino, que acompanhou, com ressalvas, o relator, Alexandre de Moraes, segundo a Gazeta do Povo e a Revista Oeste. A norma pode reduzir a pena de Jair Bolsonaro, condenado a 27 anos e três meses, e a de centenas de outros condenados pelos atos de 8 de janeiro.",
+        "Já votaram pela validade da lei Moraes, Dias Toffoli, Gilmar Mendes, Cristiano Zanin, Kassio Nunes Marques e Dino, sem nenhum voto contrário até agora. Ainda não votaram Edson Fachin, presidente da Corte, Cármen Lúcia, Luiz Fux e André Mendonça. A sessão virtual termina às 23h59 de 15 de dezembro, a não ser que algum ministro peça vista ou destaque, o que interrompe o julgamento. As fontes consultadas não detalham quais são as ressalvas de Dino.",
+        "A lei muda o cálculo das penas por crimes contra a democracia. Segundo a Gazeta do Povo, quando um mesmo ato gera dois crimes, as penas deixam de ser somadas, e vale a do crime mais grave. Moraes lembrou, em seu voto, que a progressão de regime a partir de um sexto da pena já estava na Lei de Execução Penal, de 1984. A Revista Oeste informa que a lei prevê redução de um terço a dois terços para quem não teve papel de liderança.",
+        "O benefício não é automático. A Gazeta do Povo registra que cada caso ainda depende da avaliação do juiz responsável, e a Oeste informa que caberá a Moraes decidir sobre o recálculo da pena de Bolsonaro. A defesa do ex-presidente calcula que a pena possa cair a cerca de 19 anos, segundo a Oeste. É uma conta da defesa, e não uma decisão.",
+        "Em nota, o PT classificou a maioria como retrocesso e criticou a redução das penas dos condenados pelo 8 de janeiro, segundo a Revista Oeste. A decisão final só sai quando o julgamento virtual terminar."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/stf-maioria-lei-dosimetria-reducao-pena-bolsonaro/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/stf-forma-maioria-para-validar-lei-da-dosimetria/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/pt-ve-retrocesso-em-maioria-do-stf-a-favor-da-lei-da-dosimetria/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-07-destaque-1.jpg",
+        "legenda": "Flávio Dino, ministro do STF (foto de arquivo)",
+        "credito": "Foto: Gustavo Moreno/STF"
+      }
+    },
+    {
+      "secao": "Economia",
+      "titulo": "Lula dá aval à PEC da segunda etapa do ajuste fiscal, que deve ser apresentada no Senado nesta segunda (7)",
+      "linhaFina": "Governo quer aprovar as medidas antes da análise final do Orçamento de 2027, prevista para 17 de dezembro",
+      "resumo": "Lula autorizou no sábado (5) a PEC que será a segunda etapa do ajuste fiscal. O texto deve ser protocolado no Senado nesta segunda e relatado por Camilo Santana. O governo quer aprovar as medidas antes de 17 de dezembro.",
+      "texto": [
+        "O presidente Lula autorizou no sábado (5) a apresentação de uma PEC que será a segunda etapa do ajuste fiscal, segundo a CNN Brasil. O texto deve ser protocolado nesta segunda-feira (7) no Senado e relatado pelo líder do governo na Casa, Camilo Santana.",
+        "Pelo que a CNN apurou, a proposta prevê redução de emendas parlamentares e mecanismos de contenção de despesas obrigatórias. A equipe econômica pretende aprovar as medidas antes da análise final do projeto de Orçamento de 2027, prevista para 17 de dezembro.",
+        "O tamanho do ajuste depende do que se conta. Em reportagem anterior, a CNN registrou impacto estimado de R$ 20 bilhões em 2027 para a PEC, que mexe em gastos obrigatórios como o Fundeb. A Gazeta do Povo relatou que o pacote completo, com projeto de lei além da PEC, poderia chegar a R$ 80 bilhões.",
+        "Há resistência dentro do próprio governo. Segundo a Gazeta do Povo, a bancada do PT defende ampliar gastos e propõe novas formas de arrecadação, como a tributação de grandes fortunas.",
+        "No domingo, em transmissão ao vivo ao lado do deputado André Janones, Lula disse que o Ministério da Segurança Pública, que será chefiado pelo vice-presidente Geraldo Alckmin, vai precisar de recursos extras. Ele afirmou que a Fazenda deve se preparar, segundo a CNN. Não há, nas fontes consultadas, valor para esse gasto."
+      ],
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/governo-prepara-nova-etapa-do-ajuste-fiscal-com-corte-de-emendas/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/ministerio-da-seguranca-precisara-de-dinheirinho-extra-da-fazenda-diz-lula/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/economia/equipe-de-lula-projeta-novo-corte-de-gastos-enquanto-petistas-sugerem-mais-investimentos/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-07-destaque-2.jpg",
+        "legenda": "Lula, presidente da República (foto de arquivo)",
+        "credito": "Foto: Ricardo Stuckert (CC BY-SA 4.0)"
+      }
+    },
+    {
+      "secao": "Economia",
+      "titulo": "Bitcoin reage no domingo, perto de US$ 47 mil, depois de perder cerca de um quarto do valor na semana",
+      "linhaFina": "Alerta da NSA sobre a segurança da criptografia derrubou o mercado de criptomoedas",
+      "resumo": "O Bitcoin subiu neste domingo (6) para a faixa de US$ 45 mil a US$ 47 mil, depois de quatro dias de queda forte. O mercado de criptomoedas perdeu cerca de US$ 360 bilhões desde quinta (3), segundo a CoinGecko. O gatilho foi um alerta da NSA.",
+      "texto": [
+        "O Bitcoin voltou a subir neste domingo (6), para a faixa de US$ 45 mil a US$ 47 mil, depois de quatro dias de queda forte. Na semana, a moeda recuou entre 24% e 28%, segundo a CNN Brasil, e chegou ao menor patamar em quase três anos, segundo a InfoMoney.",
+        "O mercado de criptomoedas como um todo perdeu cerca de US$ 360 bilhões em valor desde quinta-feira (3), segundo dados da CoinGecko citados pela CNN. O Bitcoin ainda está cerca de 60% abaixo da máxima de aproximadamente US$ 126 mil, registrada em outubro de 2025, segundo a InfoMoney.",
+        "O gatilho foi um alerta da NSA, a agência de segurança nacional dos Estados Unidos. Na quarta-feira (2), ela recomendou que organizações façam a transição imediata para a criptografia pós-quântica, com base em descobertas de empresas de inteligência artificial que as fontes não detalham. Grandes empresas de tecnologia apoiaram a recomendação em nota conjunta, segundo a InfoMoney e a CNN.",
+        "As saídas de fundos de ETFs de Bitcoin e o medo no mercado já pesavam antes do alerta, segundo a CNN. A mesma reportagem diz que empresas do setor minimizam o risco imediato, e a InfoMoney relata que governo e especialistas não veem ameaça imediata. A recomendação dos especialistas, nas palavras da InfoMoney, é agir sem entrar em pânico."
+      ],
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/ameaca-a-criptografia-acelera-planos-de-protecao-e-faz-moedas-despencarem/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/bitcoin-volta-a-subir-em-meio-a-temor-sobre-ameaca-a-criptografia/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/onde-investir/bitcoin-hoje-alta-recuperacao-riscos-ia-criptografia-06122026/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/onde-investir/computacao-quantica-ameaca-o-bitcoin-entenda-o-alerta-que-derrubou-a-criptomoeda/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-07-destaque-3.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "politica": [],
+  "mundo": [
+    {
+      "secao": "Mundo",
+      "titulo": "Milei acusa Lula de impor política protecionista ao Mercosul; Lula rebate em live e critica \"lambe-botas\" aos EUA",
+      "linhaFina": "A troca de acusações vem dois dias depois da cúpula de Montevidéu, em que Lula anunciou que o Brasil passará a negociar acordos sozinho",
+      "resumo": "O presidente argentino Javier Milei acusou Lula, neste domingo (6), de impor uma política protecionista que prejudica o Mercosul. No mesmo dia, em live, Lula criticou o que chamou de lambe-botas do bloco aos Estados Unidos. A Argentina assume a presidência do bloco em 2027.",
+      "texto": [
+        "Javier Milei acusou Lula neste domingo (6), em publicação no X, de tentar impor uma política protecionista aos países do Mercosul. Segundo a Gazeta do Povo, ele escreveu que Lula \"pretende impor sua política protecionista, prejudicando todo o Mercosul em benefício de seus amigos\". O argentino também questionou a aproximação de Lula com o presidente do Irã, Masoud Pezeshkian.",
+        "A crítica veio dois dias depois da cúpula do Mercosul em Montevidéu. Lula disse na sexta (4) que o bloco deveria servir de anteparo ao tarifaço americano e que, em vez disso, virou foco de insegurança. Anunciou que o Brasil passará a negociar acordos comerciais individualmente, como fazem outros membros, segundo a CNN Brasil. A Gazeta do Povo registrou que Lula e Milei não se cumprimentaram na foto oficial.",
+        "Neste domingo, em live, Lula disse que \"brigou\" com a América Latina porque os países precisam funcionar em bloco e negociar juntos, e criticou o que chamou de \"lambe-botas\" do Mercosul aos Estados Unidos, segundo a CNN.",
+        "Na cúpula, Milei disse que a Argentina não aceitará que sócios tenham poder de veto sobre os acordos que negociar sozinha e anunciou que pretende revisar a Tarifa Externa Comum durante a presidência do bloco, que a Argentina assume no primeiro semestre de 2027, segundo a CNN."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/mundo/milei-acusa-lula-de-impor-politica-protecionista-e-prejudicar-todo-o-mercosul/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/blogs/luciana-taddeo/internacional/milei-diz-que-lula-quer-impor-protecionismo-e-prejudicar-mercosul/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/em-live-lula-critica-lambe-botas-do-mercosul-aos-eua/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/milei-diz-que-argentina-nao-aceitara-vetos-de-socios-do-mercosul-a-acordos-comerciais/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-07-mundo-1.jpg",
+        "legenda": "Javier Milei na cerimônia de transmissão da presidência do Mercosul, em Montevidéu",
+        "credito": "Foto: Casa Rosada (CC BY 2.5 AR)"
+      }
+    }
+  ],
+  "cultura": [
+    {
+      "secao": "Games",
+      "titulo": "Geoff Keighley lança o trailer oficial do The Game Awards, a quatro dias da cerimônia",
+      "linhaFina": "Vídeo de cerca de três minutos reúne cenas dos seis candidatos a Jogo do Ano; a transmissão é na quinta (10), às 21h30 em Brasília",
+      "resumo": "Geoff Keighley, criador do The Game Awards, publicou neste domingo (6) o trailer oficial da premiação, com cerca de três minutos e cenas dos seis candidatos a Jogo do Ano. A cerimônia será na quinta-feira (10), às 21h30 em Brasília.",
+      "texto": [
+        "Geoff Keighley, criador e apresentador do The Game Awards, publicou neste domingo (6) o trailer oficial da edição 2026, com cerca de três minutos. O vídeo foi para o canal oficial da premiação no YouTube, a quatro dias da cerimônia, segundo a Pro-Gamer e o Flow Games.",
+        "A montagem usa a música Badlands, de Mumford & Sons e Gracie Abrams, e traz cenas dos seis candidatos a Jogo do Ano: GTA 6, Resident Evil Requiem, Control Resonant, Phantom Blade Zero, 007 First Light e The Legend of Zelda: Ocarina of Time. A Defesa Perfeita cita ainda trechos de Saros, Onimusha: Way of the Sword e Assassin's Creed Black Flag Resynced.",
+        "Segundo a Defesa Perfeita, Keighley escreveu no X que edita um trailer todos os anos e que, desta vez, os temas escolhidos foram família, amor e a ideia de se importar com algo maior que si mesmo.",
+        "O site francês Big-N alerta que o vídeo tem spoilers de GTA 6, porque mostra momentos importantes da história, e diz que o trailer não traz anúncios inéditos. Dias antes, segundo o Notebookcheck, Keighley já tinha postado no X uma imagem cifrada chamada SOUL, que gerou palpites sem nenhuma confirmação.",
+        "A cerimônia será na quinta-feira (10), no Peacock Theater, em Los Angeles, às 21h30 em Brasília. A transmissão será gratuita no YouTube, na Twitch, no X e na Steam, e também no Disney+, segundo a Pro-Gamer e a Defesa Perfeita."
+      ],
+      "video": {
+        "youtubeId": "aSzsj1__JBs",
+        "legenda": "Trailer oficial do The Game Awards 2026, montado por Geoff Keighley",
+        "credito": "Reprodução/YouTube"
+      },
+      "fontes": [
+        {
+          "nome": "Flow Games",
+          "url": "https://flowgames.gg/the-game-awards-2026-trailer-hype-geoff-keighley/"
+        },
+        {
+          "nome": "Pro-Gamer",
+          "url": "https://pro-gamer.gg/the-game-awards-2026-official-hype-trailer-geoff-keighley/"
+        },
+        {
+          "nome": "Defesa Perfeita",
+          "url": "https://defesaperfeita.com/geoff-keighley-divulga-trailer-de-aquecimento-do-the-game-awards-2026/"
+        },
+        {
+          "nome": "Big-N",
+          "url": "https://big-n.fr/actualites/77050-the-game-awards-2026-geoff-keighley-trailer-hype/"
+        },
+        {
+          "nome": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Cryptic-Game-Awards-2026-teaser-sparks-AI-and-cryptocurrency-speculation.1468433.0.html"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-07-cultura-1.jpg",
+        "legenda": "Cena do trailer oficial do The Game Awards 2026, que marca a cerimônia para quinta-feira (10)",
+        "credito": "Reprodução/YouTube"
+      }
+    }
+  ],
+  "tecnologia": [
+    {
+      "secao": "Tecnologia",
+      "titulo": "Google e Mozilla vão abandonar padrão criptográfico depois do alerta da NSA sobre descobertas de IA",
+      "linhaFina": "A agência americana diz que o risco não é imediato, e especialistas recomendam agir sem pânico",
+      "resumo": "O Google e a Mozilla anunciaram na sexta (4) que estão em vias de abandonar um padrão criptográfico muito usado. A decisão veio depois do aviso da NSA de que descobertas não especificadas, impulsionadas por IA, são uma ameaça significativa. A agência diz que o risco não é imediato.",
+      "texto": [
+        "Os desenvolvedores dos navegadores Google e Mozilla anunciaram na sexta-feira (4) que estão em vias de abandonar um padrão criptográfico amplamente usado, segundo a CNN Brasil. O anúncio veio depois do aviso da NSA, a agência de segurança nacional dos Estados Unidos, de que descobertas não especificadas, impulsionadas por inteligência artificial, representam uma ameaça significativa aos sistemas que protegem informações confidenciais.",
+        "A NSA recomendou na quarta-feira (2) a transição imediata para a criptografia pós-quântica. Segundo a InfoMoney, Amazon, Anthropic, Apple, Google, Microsoft e OpenAI apoiaram a recomendação. A CNN registra uma nota conjunta de empresas americanas de tecnologia, assinada também por Oracle e Apple.",
+        "O presidente-executivo da Cloudflare, Matthew Prince, escreveu no X que a empresa foi informada de algo muito sério e que ainda não pode dar todos os detalhes, mas que é urgente migrar os sistemas para padrões pós-quânticos, segundo a InfoMoney.",
+        "A própria NSA acrescentou que o risco não é imediato, segundo a CNN, e especialistas ouvidos pela InfoMoney recomendam ação, não pânico.",
+        "As fontes consultadas não revelam quais foram as descobertas das empresas de IA. O efeito no mercado aparece na reportagem sobre o Bitcoin, nesta edição."
+      ],
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/google-e-mozilla-decidem-abandonar-padrao-criptografico/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/entenda-corrida-para-proteger-criptografia-contra-ia-e-computacao-quantica/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/ia-ameaca-criptografia-especialistas-recomendam-acao-nao-panico/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/onde-investir/bitcoin-em-queda-livre-o-que-fazer-apos-alerta-sobre-ia-e-criptografia/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-07-tecnologia-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "negocios": [
+    {
+      "secao": "Negócios",
+      "titulo": "Warren Buffett é sepultado em Omaha em cerimônia restrita; homenagem pública fica para a assembleia da Berkshire em 2027",
+      "linhaFina": "O investidor morreu na terça (1º), aos 96 anos, e a empresa já era comandada por Greg Abel",
+      "resumo": "Warren Buffett foi sepultado na quinta (3), em Omaha, em cerimônia restrita à família, disse o filho Howard na sexta (4). Uma homenagem pública será feita na assembleia anual da Berkshire Hathaway em 2027. Buffett morreu na terça (1º), aos 96 anos.",
+      "texto": [
+        "Warren Buffett foi sepultado na quinta-feira (3), em Omaha, no cemitério Forest Lawn, em cerimônia restrita que contou com os três filhos e a irmã, segundo o filho Howard Buffett, que falou na sexta (4). A CNN Brasil e a InfoMoney trazem a informação.",
+        "Howard disse que uma celebração da vida do pai, organizada por amigos, está prevista para uma data futura e que haverá uma homenagem pública na assembleia anual de acionistas da Berkshire Hathaway, no ano que vem.",
+        "Buffett morreu na terça-feira (1º), aos 96 anos, segundo a Berkshire. A Gazeta do Povo informa que ele deixou o cargo de diretor-executivo no fim de 2025, sucedido por Greg Abel. Pela CNN, ele havia deixado a presidência do conselho em setembro, e o filho Howard assumiu o posto. A InfoMoney avalia que a morte não deve ter impacto direto nos negócios, porque a sucessão estava concluída.",
+        "A fortuna de Buffett foi estimada em cerca de US$ 160 bilhões pela Bloomberg, segundo a Gazeta do Povo. A Gazeta registra que ele assumiu o compromisso público de destinar mais de 99% do patrimônio à filantropia e fixou o fim de 2034 como prazo para transferir todas as suas ações da Berkshire a quatro fundações ligadas à família."
+      ],
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/warren-buffett-e-sepultado-em-omaha-filho-anuncia-homenagem-publica-em-2027/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/warren-buffett-e-sepultado-em-omaha-filho-anuncia-homenagem-publica-em-2027/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/como-fica-a-berkshire-hathaway-sem-buffett/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/mundo/por-que-warren-buffett-decidiu-doar-mais-de-99-de-sua-fortuna-em-vez-de-deixa-la-aos-filhos/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-07-negocios-1.jpg",
+        "legenda": "Warren Buffett em 2015 (foto de arquivo)",
+        "credito": "Foto: U.S. International Trade Administration"
+      }
+    }
+  ],
+  "marketing": [
+    {
+      "secao": "Marketing",
+      "titulo": "Sonho de Valsa questiona o uso da inteligência artificial nas relações amorosas em campanha de fim de ano",
+      "linhaFina": "Pesquisa da marca ouviu 1,5 mil usuários de IA; o filme contrapõe afeto e cálculo",
+      "resumo": "A Sonho de Valsa estreou a campanha \"O amor não é inteligente nem artificial\", criada pela David. A pesquisa que a inspirou ouviu 1,5 mil pessoas que já usaram IA em relacionamentos, e 25,7% a escolhem para falar de sentimentos.",
+      "texto": [
+        "A Sonho de Valsa estreou a campanha \"O amor não é inteligente nem artificial\", criada pela agência David, que questiona até onde a inteligência artificial pode ajudar a interpretar sentimentos e orientar decisões afetivas, segundo o Meio & Mensagem. A marca, da Mondelēz Brasil, lança a peça para o fim de ano. O conceito é da Ogilvy Índia, inspirado em uma iniciativa da Mondelēz naquele país, e foi adaptado ao Brasil, informa a Janela Publicitária, que registra veiculação em dezembro e janeiro.",
+        "A ideia nasce de uma pesquisa encomendada pela própria marca, chamada \"Amor em tempos de IA\", feita com a especialista em relacionamentos Carol Tilkian e com as agências PROS e On The Go Consumer Insights. O levantamento foi feito online, de 30 de outubro a 5 de novembro, com 1,5 mil homens e mulheres de 18 anos ou mais, de todas as classes sociais e regiões, que já recorreram à inteligência artificial em situações de relacionamento, segundo o Grandes Nomes da Propaganda.",
+        "Os números mostram o tamanho do fenômeno nesse grupo. Segundo o Meio & Mensagem, 25,7% dos entrevistados escolhem a inteligência artificial como principal interlocutora para falar de sentimentos e inseguranças. De acordo com o Propmark, 60,9% acham que, em algumas situações, é mais fácil conversar com a IA sobre o que sentem do que com a pessoa envolvida. A Janela Publicitária acrescenta que 57,5% não contam ao parceiro que recorrem a algoritmos e que 74,5% mudam a forma de agir com alguém depois da orientação da IA. Como todos os ouvidos já usavam IA nesse tema, os percentuais não representam toda a população.",
+        "O filme parte da premissa de que a inteligência artificial responde a praticamente qualquer pergunta, e a usa para contrapor o afeto, segundo o Mundo do Marketing. Para a pesquisadora Carol Tilkian, a IA \"se tornou o novo mediador, tradutor e juiz afetivo\", conforme a Janela Publicitária. Já o Grandes Nomes da Propaganda afirma que a campanha mostra que os gestos de amor nem sempre são, ou deveriam ser, calculados. A marca está nas histórias de afeto dos brasileiros desde 1938, de acordo com a publicação."
+      ],
+      "fontes": [
+        {
+          "nome": "Meio & Mensagem",
+          "url": "https://www.meioemensagem.com.br/comunicacao/sonho-de-valsa-questiona-uso-de-ia-nas-relacoes-amorosas"
+        },
+        {
+          "nome": "Propmark",
+          "url": "https://propmark.com.br/?p=138227"
+        },
+        {
+          "nome": "Mundo do Marketing",
+          "url": "https://mundodomarketing.com.br/sonho-de-valsa-questiona-limites-da-ia-nas-relacoes-amorosas-em-campanha-de-fim-de-ano"
+        },
+        {
+          "nome": "Grandes Nomes da Propaganda",
+          "url": "https://grandesnomesdapropaganda.com.br/?p=251158"
+        },
+        {
+          "nome": "Janela Publicitária",
+          "url": "https://janela.com.br/2026/12/03/sonho-de-valsa-revela-impacto-da-ia-nos-romances-e-lanca-campanha-sobre-afeto-real/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-07-marketing-1.jpg",
+        "legenda": "Cena do filme da campanha \"O amor não é inteligente nem artificial\", da Sonho de Valsa",
+        "credito": "Reprodução/YouTube"
+      },
+      "video": {
+        "youtubeId": "o9geG9JZAto",
+        "legenda": "Filme da campanha \"O amor não é inteligente nem artificial\", da Sonho de Valsa",
+        "credito": "Reprodução/YouTube"
+      }
+    }
+  ],
+  "moda": [
+    {
+      "secao": "Moda",
+      "titulo": "Casa de Criadores 58 teve 36 desfiles e seis estreantes; Agender se inspirou em Clarice Lispector",
+      "linhaFina": "A semana de moda de estilistas independentes terminou em 29 de novembro, em São Paulo",
+      "resumo": "A 58ª Casa de Criadores reuniu 36 desfiles e seis marcas estreantes, entre 24 e 29 de novembro, em São Paulo. A Agender apresentou coleção inspirada em Macabéa, de Clarice Lispector. Daniel venceu o Desafio Sou de Algodão e garantiu vaga na próxima edição.",
+      "texto": [
+        "A 58ª Casa de Criadores, semana de moda que impulsiona estilistas independentes, aconteceu de 24 a 29 de novembro no Edifício Gazeta, sede da Fundação Cásper Líbero, na Avenida Paulista, em São Paulo. Foram 36 desfiles e seis estreantes: Dih Moraes, Labô Young, Mama Nossa Cultura, NAXSHI, Praefica e A Versão, segundo a ELLE Brasil.",
+        "No quarto dia, a Agender, do estilista Anderson George, apresentou a coleção \"A Hora da Estrela\", inspirada em Macabéa, personagem de Clarice Lispector, com transparências e modelagens variadas, segundo o Times Brasil. A noite teve ainda Vittor Sinistra, com a coleção \"Disfarce\", e Leandro Castro, com \"Mola do Mundo\", que reaproveita tecidos.",
+        "No sábado (28), a Nalimo, que completa dez anos, desfilou, e a Fábia Bercsek apresentou a coleção \"Hobby\", segundo a ELLE. No domingo (29), último dia, a catarinense Nívea Wagner Pinto estreou a Praefica, marca vegana que trabalha com couro de cogumelo e fibras vegetais, também segundo a ELLE.",
+        "No Desafio Sou de Algodão, cinco finalistas desfilaram, e Daniel venceu, o que garante a ele vaga na próxima edição da Casa de Criadores, segundo o Times Brasil."
+      ],
+      "fontes": [
+        {
+          "nome": "ELLE Brasil",
+          "url": "https://elle.com.br/moda/tudo-sobre-a-casa-de-criadores-58"
+        },
+        {
+          "nome": "ELLE Brasil",
+          "url": "https://elle.com.br/desfiles/casa-de-criadores-58-praefica"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/empresas-e-negocios/moda-textil/moda-autoral-macabea-clarice-lispector-casa-de-criadores/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-07-moda-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "paraEntender": {
+    "titulo": "Como ler os termos da semana",
+    "itens": [
+      "PEC. É a proposta de emenda à Constituição. Para ser aprovada, precisa de três quintos dos votos em cada Casa do Congresso, em dois turnos. A do ajuste fiscal começa pelo Senado.",
+      "Criptografia pós-quântica. É a criptografia pensada para resistir a computadores quânticos, muito mais potentes que os atuais. A NSA pediu pressa na troca dos padrões em uso, por causa de descobertas de empresas de inteligência artificial que não foram detalhadas.",
+      "Copom. É o Comitê de Política Monetária do Banco Central, que define a Selic, a taxa básica de juros. Ele se reúne oito vezes por ano, e a de quarta (9) é a última de 2026.",
+      "Sigilo de cem anos. A Lei de Acesso à Informação permite restringir por até um século o acesso a informações pessoais. A OAB quer que o órgão justifique cada negativa e entregue o que não for pessoal."
+    ]
+  },
+  "breves": [
+    {
+      "texto": "Copom. O comitê decide a Selic na quarta-feira (9). A taxa está em 13,75% ao ano desde 4 de novembro, quando o Banco Central interrompeu uma sequência de cinco cortes, segundo a InfoMoney.",
+      "fonte": {
+        "nome": "InfoMoney",
+        "url": "https://www.infomoney.com.br/economia/banco-central-copom-decisao-selic-04112026/"
+      }
+    },
+    {
+      "texto": "Itália. O país disse que as empresas devem mapear seus sistemas de criptografia, depois do alerta da NSA, segundo a CNN Brasil.",
+      "fonte": {
+        "nome": "CNN Brasil",
+        "url": "https://cnnbrasil.com.br/economia/money/tecnologia/italia-diz-que-empresas-devem-mapear-sistemas-de-criptografia"
+      }
+    },
+    {
+      "texto": "Cibersegurança. Ações de empresas como Cloudflare e Fortinet subiram mais de 20% na semana, depois do alerta da NSA, segundo a CNN Brasil.",
+      "fonte": {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/economia/money/mercado/ameaca-a-criptografia-faz-acoes-de-ciberseguranca-dispararem-nos-eua/"
+      }
+    },
+    {
+      "texto": "Lula. O presidente retirou uma lesão no braço e fez cirurgia nas pálpebras no sábado (5), no Hospital Sírio-Libanês, em São Paulo, sem intercorrências, segundo a CNN Brasil.",
+      "fonte": {
+        "nome": "CNN Brasil",
+        "url": "https://cnnbrasil.com.br/politica/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp"
+      }
+    },
+    {
+      "texto": "Ajuste. A bancada do PT propõe sete medidas para aumentar a arrecadação, entre elas um imposto sobre grandes fortunas, segundo a Gazeta do Povo.",
+      "fonte": {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/economia/governo-ajuste-fiscal-segunda-etapa-pt-aumento-gastos/"
+      }
+    },
+    {
+      "texto": "Dosimetria. Em seu voto, Moraes ressalvou que anistia ou indulto aos condenados pelo 8 de janeiro não seriam admitidos pelo STF, segundo a Gazeta do Povo.",
+      "fonte": {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/moraes-acena-a-direita-com-reducao-de-penas-mas-descarta-perdao-no-8-de-janeiro/"
+      }
+    }
+  ],
+  "editorial": {
+    "secao": "Editorial",
+    "linhaFina": "Opinião",
+    "resumo": "A OAB pediu ao Supremo que o sigilo de cem anos deixe de ser automático. Proteger o dado pessoal é legítimo, mas quem governa responde a quem é governado. Protege-se a pessoa, abre-se o poder.",
+    "titulo": "Protege-se a pessoa, abre-se o poder",
+    "texto": [
+      "Na sexta-feira (4), o Conselho Federal da OAB pediu ao Supremo que o sigilo de até cem anos da Lei de Acesso à Informação deixe de valer de forma automática para qualquer documento com dado pessoal. Cem anos é mais do que a vida de quase todos que pedem o documento e de quase todos que o guardam. Este editorial acha que o pedido tem razão, e o argumento cabe numa frase: protege-se a pessoa, abre-se o poder.",
+      "A regra nasceu de uma preocupação justa. O CPF, o prontuário e a conta no banco do cidadão não devem virar leitura pública só porque um órgão os arquivou. O problema, segundo a OAB, está na aplicação: basta o nome de um servidor aparecer no papel para o documento inteiro ser negado. Nesse ponto a lei deixa de proteger uma pessoa e passa a proteger um ato de governo, e ato de governo não tem vida íntima. A pergunta é antiga, e os livros mais velhos sobre o poder já a responderam.",
+      "Em Deuteronômio 17, o rei de Israel recebe uma ordem estranha para quem manda: copiar a lei com as próprias mãos, a partir do exemplar guardado pelos sacerdotes, e lê-la todos os dias da vida. O texto diz por quê, e a razão é de psicologia política: \"para que seu coração não se exalte sobre seus irmãos\", na tradução Almeida. Quem sabe o que os outros não sabem tende a se achar acima deles. Por isso a Bíblia não entrega a contenção do poder ao bom caráter de quem o exerce. Ela põe a lei à vista de todos, e à vista dele também.",
+      "Provérbios 25:2 leva o raciocínio adiante ao contrastar duas glórias: a de Deus é encobrir, a dos reis é investigar. Matthew Henry, comentarista clássico, explica a diferença. Deus não precisa investigar porque conhece tudo sem esforço. O rei não conhece, e sua honra está em procurar, com empenho, o que se faz em seu nome. O segredo, que em Deus é grandeza, em quem governa é pretensão de um atributo que não lhe pertence. E há um efeito prático: governo que não mostra os próprios papéis acaba deixando de olhar para eles.",
+      "A tradição conservadora chega ao mesmo lugar por outro caminho. Em 1783, Edmund Burke acusou a Companhia das Índias Orientais de se esconder atrás da própria carta de privilégios para escapar da fiscalização do Parlamento. Sua resposta foi que privilégios são, no sentido mais estrito, um encargo, e que prestar contas é da essência de todo encargo. Vale para o sigilo aplicado por reflexo: uma proteção legal usada como escudo contra quem tem o direito de cobrar. Quase um século e meio antes, em 1644, o ministro presbiteriano escocês Samuel Rutherford tinha escrito em Lex, Rex que a lei é o rei, e que o governante recebe o poder do povo, para o bem comum, e responde a ele.",
+      "Russell Kirk, um dos autores que sistematizaram o pensamento conservador americano, resumiu a desconfiança que une todos eles: o poder é cheio de perigos, e por isso o bom Estado é aquele em que ele é limitado e equilibrado. Isso não é hostilidade ao governo, e sim atenção ao que acontece quando ninguém precisa dar explicação. Um sigilo automático de cem anos é poder sem esse limite. Lord Acton, historiador católico, avisou em 1861 que tudo o que é secreto degenera, e escolheu um exemplo incômodo: até a administração da justiça.",
+      "A saída que a OAB propõe é pequena e respeita o que há de legítimo na regra: o órgão explica por que aquela informação precisa de proteção, tarja só o trecho pessoal e entrega o resto. A Revista Oeste registrou casos em que o sigilo de cem anos apareceu, como a lista de visitas a Daniel Vorcaro na Polícia Federal e processos de autorização de casas de apostas no Ministério da Fazenda. São casos relatados pela imprensa, e cada órgão tem o direito de explicar o seu. A cobrança vale para qualquer governo, o de agora e os que vierem.",
+      "Cem anos é prazo de testamento, e não de transparência. Protege-se a pessoa, abre-se o poder. O segredo útil dura enquanto o risco dura, e depois volta a ser da República.",
+      "Para quem quiser ler mais: Bíblia, Deuteronômio 17:18-20 e Provérbios 25:2; Matthew Henry, Comentário a Provérbios 25:2-3; Edmund Burke, Discurso sobre o projeto de lei da Índia de Fox (1783); Samuel Rutherford, Lex, Rex (1644); Russell Kirk, Dez princípios conservadores (1993); Lord Acton, carta a Richard Simpson (23 de janeiro de 1861); Lei de Acesso à Informação, Lei 12.527/2011, artigo 31."
+    ],
+    "imagem": {
+      "arquivo": "img/2026-12-07-editorial.jpg",
+      "legenda": "Ilustração gerada por IA",
+      "credito": "Imagem gerada por IA (ChatGPT)"
+    }
+  }
+}
