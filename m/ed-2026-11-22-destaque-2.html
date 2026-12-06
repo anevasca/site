@@ -120,6 +120,7 @@
   .grade4 article:last-child{border-right:0;padding-right:0}
   .grade4.n1{grid-template-columns:1fr}
   .grade4.n1 article{display:grid;grid-template-columns:minmax(240px,1fr) 1.7fr;column-gap:28px;align-items:start;padding:0}
+  .grade4.n1 article.sem-foto{grid-template-columns:1fr}
   .grade4.n1 article>a:first-child{grid-row:1 / span 3}
   .grade4.n1 .thumb{margin:0}
   .grade4.n1 h4{font-size:30px;line-height:1.12}
@@ -688,7 +689,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     if(ed.politica && ed.politica.length){
       h += '<section class="secao"><h3><a href="'+linkSecao(ed,"politica")+'">Brasília →</a> <small>Congresso, STF e partidos</small></h3><div class="grade4 n'+Math.min(ed.politica.length,4)+'">' + ed.politica.map(function(a, i){
         var id = pre + "politica-" + (i+1);
-        return '<article>'+chamadaFoto(a.imagem,id)+'<p class="kicker">'+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
+        return '<article'+((!a.imagem||!a.imagem.arquivo)?' class="sem-foto"':'')+'>'+chamadaFoto(a.imagem,id)+'<p class="kicker">'+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
       }).join("") + '</div></section>';
     }
     h += '<div class="wrap"><div class="anuncio" id="anuncio-1"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2999691612248366" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true"></ins></div></div>';
@@ -696,7 +697,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     if(mundoRest.length){
       h += '<section class="secao"><h3><a href="'+linkSecao(ed,"mundo")+'">Mundo →</a> <small>O que mexe com o Ocidente</small></h3><div class="grade4 n'+Math.min(mundoRest.length,4)+'">' + mundoRest.map(function(a, i){
         var id = pre + "mundo-" + (i+1+mundoOff);
-        return '<article>'+chamadaFoto(a.imagem,id)+'<p class="kicker azul">'+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
+        return '<article'+((!a.imagem||!a.imagem.arquivo)?' class="sem-foto"':'')+'>'+chamadaFoto(a.imagem,id)+'<p class="kicker azul">'+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
       }).join("") + '</div></section>';
       h += '<div class="wrap"><div class="anuncio" id="anuncio-2"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2999691612248366" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true"></ins></div></div>';
     }
