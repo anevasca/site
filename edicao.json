@@ -1,42 +1,42 @@
 {
-  "data": "2026-12-05",
-  "dataExtenso": "Sábado, 5 de dezembro de 2026",
-  "numero": 18,
-  "atualizadoEm": "04/12/2026, 23h00 (Brasília)",
+  "data": "2026-12-06",
+  "dataExtenso": "Domingo, 6 de dezembro de 2026",
+  "numero": 19,
+  "atualizadoEm": "05/12/2026, 22h00 (Brasília)",
   "indicadores": [
+    {
+      "rotulo": "STF — Dosimetria",
+      "valor": "5 a 0",
+      "nota": "Placar do plenário virtual após o voto de Nunes Marques; julgamento vai até 15/12; Gazeta do Povo e InfoMoney"
+    },
     {
       "rotulo": "Dólar",
       "valor": "acima de R$ 5,70",
-      "nota": "Fechamento de sexta, 04/12; alta de cerca de 0,5% no dia e de 3,5% na semana; Agência Brasil e InfoMoney"
+      "nota": "Fechamento de sexta, 04/12; sem pregão no sábado; Agência Brasil e InfoMoney"
     },
     {
       "rotulo": "Ibovespa",
       "valor": "cerca de 170,3 mil pts",
-      "nota": "Fechamento de sexta, 04/12; queda de 0,25%, quarta seguida; Agência Brasil e InfoMoney"
+      "nota": "Fechamento de sexta, 04/12; sem pregão no sábado; Agência Brasil e InfoMoney"
     },
     {
-      "rotulo": "Balança (nov.)",
-      "valor": "US$ 7,66 bi",
-      "nota": "Superávit de novembro, divulgado em 04/12; Agência Brasil e Exame"
-    },
-    {
-      "rotulo": "PIB 3º tri",
-      "valor": "-0,4%",
-      "nota": "Divulgado em 02/12 pelo IBGE; primeira queda desde 2021; Gazeta do Povo e Tribuna PR"
+      "rotulo": "Diplomação",
+      "valor": "10/12, 17h",
+      "nota": "Lula e Alckmin no TSE, depois da aprovação das contas; O Tempo e TV Sim Brasil"
     }
   ],
   "manchete": {
-    "secao": "STF",
-    "titulo": "STF forma 4 a 0 pela validade da Lei da Dosimetria; julgamento virtual vai até 15 de dezembro",
-    "linhaFina": "O relator, Alexandre de Moraes, impôs limite à redução de pena de lideranças, e nenhuma redução será automática. Faltam dois votos para a maioria.",
-    "resumo": "Quatro ministros do Supremo votaram nesta sexta-feira, 4, pela validade da Lei da Dosimetria. O relator, Alexandre de Moraes, foi seguido por Toffoli, Gilmar Mendes e Zanin. A lei pode reduzir a pena de Jair Bolsonaro, mas nenhuma redução é automática.",
+    "secao": "Política",
+    "titulo": "Nunes Marques vota pela validade da Lei da Dosimetria e placar no STF chega a 5 a 0",
+    "linhaFina": "Falta um voto para a maioria de seis; julgamento virtual segue até 15 de dezembro",
+    "resumo": "O ministro Nunes Marques votou neste sábado (5) pela validade integral da Lei da Dosimetria. O placar no plenário virtual do Supremo chega a 5 a 0. O julgamento vai até 15 de dezembro, e ainda faltam os votos de cinco ministros.",
     "texto": [
-      "O Supremo Tribunal Federal tem placar de 4 a 0 pela validade da Lei da Dosimetria, que muda o cálculo das penas por crimes contra a democracia e pode reduzir a pena do ex-presidente Jair Bolsonaro e de condenados pelo 8 de janeiro. O relator, Alexandre de Moraes, votou nesta sexta-feira (4), no plenário virtual, e foi acompanhado por Dias Toffoli, Gilmar Mendes e Cristiano Zanin, segundo a Gazeta do Povo, O Tempo e o Transmissão Política.",
-      "Ainda não há maioria. A Constituição exige maioria absoluta, ou seja, seis votos, e o tribunal tem dez ministros por causa da vaga aberta com a aposentadoria de Luís Roberto Barroso, informa O Tempo. Segundo o Transmissão Política, faltam votar Edson Fachin, Cármen Lúcia, Luiz Fux, Kassio Nunes Marques, André Mendonça e Flávio Dino. A sessão vai até as 23h59 de 15 de dezembro, e os ministros podem mudar o voto até lá. Em caso de empate em 5 a 5, as ações que pedem a invalidade da lei são rejeitadas, o que manteria a norma válida, de acordo com O Tempo.",
-      "O voto de Moraes tem 155 páginas, segundo a ACM Notícias. Para o relator, o Congresso não perdoou ninguém: apenas mudou a forma de calcular e cumprir as penas, o que está dentro de seu poder, conforme O Tempo. Ele também rejeitou as críticas sobre a tramitação. O Senado só corrigiu a redação, sem devolver o texto à Câmara, e a forma de votar o veto do presidente Lula é decisão interna do Legislativo. Moraes lembrou ainda que a regra de um sexto para a progressão de regime vigorou de 1984 a 2019 e nunca foi declarada inconstitucional.",
-      "A Lei 15.402/2026 prevê, segundo O Tempo e a ACM Notícias, que crimes cometidos no mesmo contexto não tenham as penas somadas: vale a do crime mais grave, com acréscimo de um sexto até a metade. Antes, o STF somava as punições nas 455 condenações do 8 de janeiro. Quem agiu no meio da multidão, sem financiar nem liderar, pode ter desconto de um terço a dois terços da pena. A lei também permite que condenados por crimes contra a democracia passem a um regime mais brando depois de cumprir um sexto da pena e prevê redução da pena com trabalho ou estudo.",
-      "O relator impôs um limite. Segundo O Tempo, Moraes fixou que são inconstitucionais decretos ou leis que concedam clemência, anistia ou perdão, total ou parcial, aos condenados pelo 8 de janeiro, e citou um voto de Toffoli de 2023, no julgamento que anulou o perdão dado por Bolsonaro ao ex-deputado Daniel Silveira. A Gazeta do Povo registra que o voto prevê desconto menor para lideranças, como Bolsonaro, que foi condenado a 27 anos e 3 meses de prisão. Nenhuma redução é automática: se a lei for mantida, a Justiça recalculará cada pena de acordo com a participação do condenado.",
-      "A lei foi aprovada pelo Congresso em dezembro de 2025, vetada integralmente por Lula em janeiro e promulgada em 8 de maio pelo presidente do Senado, Davi Alcolumbre, depois de o veto ser derrubado em parte, segundo a ACM Notícias. No dia seguinte, Moraes suspendeu a aplicação das novas regras nas execuções penais em curso até o plenário decidir. Quatro ações diretas de inconstitucionalidade questionam a norma: da Associação Brasileira de Imprensa, do PDT e das federações PSOL-Rede e Brasil da Esperança (PT, PCdoB e PV). O julgamento foi marcado a pedido dos presidentes da Câmara, Hugo Motta, e do Senado, Alcolumbre, e na quinta-feira (3) Moraes rejeitou o pedido do PSOL-Rede para que a análise fosse presencial."
+      "O ministro Nunes Marques votou neste sábado (5) pela constitucionalidade integral da Lei da Dosimetria, e o placar no plenário virtual do Supremo Tribunal Federal chega a 5 a 0. Antes dele, já tinham votado pela validade da lei o relator, Alexandre de Moraes, além de Dias Toffoli, Gilmar Mendes e Cristiano Zanin. Falta um voto para a maioria de seis, número citado pelas reportagens entre os dez ministros que participam do julgamento.",
+      "Ainda não votaram Edson Fachin, presidente da Corte, Cármen Lúcia, Luiz Fux, André Mendonça e Flávio Dino. A sessão termina às 23h59 do dia 15 de dezembro, a não ser que algum ministro peça vista ou destaque, o que interrompe o julgamento virtual. Segundo O Tempo, se o placar terminar em 5 a 5, as ações são rejeitadas e a norma continua valendo. Nenhum dos cinco que faltam tinha registrado voto até a publicação desta edição, na noite de sábado, e qualquer um deles ainda pode pedir mais tempo para analisar o caso.",
+      "No voto, Nunes Marques considerou improcedentes as quatro ações que questionam a Lei 15.402 de 2026, as ADIs 7966, 7967, 7968 e 7969. Para ele, derrubar a lei seria uma \"interferência desproporcional do Poder Judiciário na esfera da política criminal\". O ministro escreveu também que o Congresso criou regras mais brandas para pacificar e reconciliar o país depois do 8 de janeiro, e lembrou que a maior parte dos condenados eram réus sem antecedentes. Ele apoiou a decisão na separação entre os Poderes.",
+      "A lei muda a conta das penas. Quando vários crimes acontecem no mesmo contexto, as penas deixam de ser somadas: vale a do crime mais grave, com aumento de um sexto a metade. Foram 455 condenações pelo 8 de janeiro, e quem participou apenas da multidão pode ter redução de um terço a dois terços. A progressão de regime passa a valer depois de um sexto da pena, e trabalho ou estudo reduzem o tempo de prisão. Nada disso vira desconto automático: segundo o voto de Moraes, é a Justiça que recalcula cada caso. Jair Bolsonaro, condenado a 27 anos e 3 meses, não tem a pena reduzida pelo julgamento.",
+      "As ações foram apresentadas pela Associação Brasileira de Imprensa, pelo PDT, pelo PSOL com a Rede e pela federação Brasil da Esperança, de PT, PCdoB e PV. A federação do PT sustenta que aplicar a lei a casos antigos equivale a uma anistia indireta. A ABI afirma que o texto esvazia o artigo 5º, inciso XLIV, da Constituição, que trata de ações armadas contra a ordem constitucional. A ConJur registra ainda um argumento de forma: o texto deveria ter voltado à Casa iniciadora depois de alterado.",
+      "A lei foi aprovada em dezembro de 2025, vetada por inteiro por Lula em janeiro e promulgada em 8 de maio por Davi Alcolumbre, depois que o veto foi derrubado em parte. Moraes suspendeu os efeitos no dia seguinte, 9 de maio, e só agora o plenário decide. Moraes rejeitou o pedido de PSOL e Rede para que o caso fosse julgado em sessão presencial, e o julgamento foi marcado a pedido de Hugo Motta e Alcolumbre. A Constituição dá ao Supremo a palavra final sobre o assunto, e o resultado aparece só depois do último voto."
     ],
     "fontes": [
       {
@@ -44,830 +44,727 @@
         "url": "https://www.gazetadopovo.com.br/gazeta-agora/gazeta-agora-moraes-valida-lei-da-dosimetria-mas-impoe-trava-a-reducao-de-pena-de-bolsonaro/"
       },
       {
+        "nome": "InfoMoney",
+        "url": "https://infomoney.com.br/mercados/lei-dosimetria-stf-voto-nunes-marques"
+      },
+      {
+        "nome": "ND Mais",
+        "url": "https://ndmais.com.br/justica/lei-da-dosimetria-nunes-marques-stf-bolsonaro"
+      },
+      {
+        "nome": "Agência Brasil (via Hoje em Dia)",
+        "url": "https://www.hojeemdia.com.br/geral/seguindo-relator-nunes-marques-vota-a-favor-da-lei-da-dosimetria-1.1143555"
+      },
+      {
         "nome": "O Tempo",
         "url": "https://www.otempo.com.br/politica/judiciario/2026/12/4/placar-stf-julgamento-virtual-lei-da-dosimetria"
       },
       {
-        "nome": "ACM Notícias",
-        "url": "https://acmnoticias.com.br/stf-valida-lei-da-dosimetria-por-4-a-0-e-bolsonaro-pode-ter-pena-reduzida/"
+        "nome": "ConJur",
+        "url": "https://www.conjur.com.br/?p=902393"
       },
       {
-        "nome": "Diário de Pernambuco",
-        "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11730773-4x0-zanin-acompanha-moraes-pela-constitucionalidade-da-lei-da-dosimetria.html"
-      },
-      {
-        "nome": "Transmissão Política",
-        "url": "https://transmissaopolitica.com.br/politica-nacional/2026/12/04/stf-tem-quatro-votos-para-validar-lei-que-pode-reduzir-pena-de-bolsonaro/"
-      },
-      {
-        "nome": "Cliquesim Notícias",
-        "url": "https://cliquesimnoticias.com.br/moraes-vota-validar-lei-dosimetria-bolsonaro/"
+        "nome": "Congresso em Foco",
+        "url": "https://www.congressoemfoco.com.br/noticia/132158/moraes-nega-pedido-do-psol-e-mantem-julgamento-virtual-da-dosimetria"
       }
     ],
     "imagem": {
-      "arquivo": "img/2026-12-05-manchete.jpg",
-      "legenda": "Vista da Praça dos Três Poderes a partir do STF, em Brasília, em foto de arquivo",
-      "credito": "Pedro França/Agência Senado",
-      "origem": "https://commons.wikimedia.org/wiki/File:Fachada_do_Supremo_Tribunal_Federal_(STF)_(54334331921).jpg",
-      "licenca": "https://creativecommons.org/licenses/by/2.0/",
-      "rotuloLicenca": "CC BY 2.0"
+      "arquivo": "img/2026-12-06-manchete.jpg",
+      "legenda": "Nunes Marques, ministro do STF",
+      "credito": "Foto: divulgação"
     }
   },
   "destaques": [
     {
       "secao": "Economia",
-      "titulo": "Dólar passa de R$ 5,70 e Ibovespa cai pelo quarto pregão seguido; moeda sobe 3,5% na semana",
-      "linhaFina": "A bolsa perdeu mais de 3% em cinco dias, segundo o InfoMoney, e os índices dos EUA também fecharam em queda.",
-      "resumo": "O dólar fechou acima de R$ 5,70 nesta sexta-feira, com alta de cerca de 0,5% no dia e de 3,5% na semana. O Ibovespa caiu 0,25%, para perto de 170,3 mil pontos, na quarta queda seguida.",
+      "titulo": "CNI pede adiar para junho de 2027 o início da reforma tributária",
+      "linhaFina": "Indústria quer seis meses de fiscalização só orientativa; Receita mantém o cronograma",
+      "resumo": "A Confederação Nacional da Indústria pediu a Lula que o início da reforma tributária, previsto para 1º de janeiro de 2027, fique para junho. A Receita Federal mantém o calendário, e não há decisão do governo.",
       "texto": [
-        "O mercado brasileiro fechou a sexta-feira (4) com o dólar acima de R$ 5,70 e a bolsa em queda pelo quarto pregão consecutivo, segundo a Agência Brasil. A moeda americana subiu cerca de 0,5% no dia e 3,5% na semana. O Ibovespa recuou 0,25% e terminou perto dos 170,3 mil pontos.",
-        "No acumulado da semana, o InfoMoney registra que o Ibovespa perdeu mais de 3%. O portal também registra que os índices de Nova York fecharam em queda, com preocupações com ações de inteligência artificial e com o noticiário da OpenAI e da Nvidia. A Nvidia ganhou matéria própria na coluna de Tecnologia desta edição.",
-        "A semana desfez parte do alívio da anterior. Na sexta-feira, 27 de novembro, o dólar havia caído quase 4%, para R$ 5,52, depois da confirmação de Luiz Trabuco na Fazenda, e o Ibovespa chegou a 177 mil pontos, segundo a Band. A moeda tinha batido perto de R$ 6 durante aquela semana. Em 13 de novembro, o dólar fechou a R$ 5,65, o maior valor desde junho de 2025, segundo o Metrópoles.",
-        "Quinta-feira também foi de perdas: o dólar subiu 1,77% e o Ibovespa caiu 1,11%, como esta edição registrou ontem. A Forbes Brasil, na quinta, já falava em terceira queda seguida sem anúncio de novas medidas fiscais. A próxima segunda-feira abre com a incerteza sobre o pacote fiscal ainda em aberto, tema do destaque seguinte desta edição."
+        "A Confederação Nacional da Indústria pediu na quinta-feira (3) que o início efetivo da reforma tributária, previsto para 1º de janeiro de 2027, seja adiado para junho do mesmo ano. O pedido foi feito pelo presidente da entidade, Ricardo Alban, ao presidente Lula e ao ministro da Fazenda, Dario Durigan, em ofício que também foi encaminhado ao Ministério do Desenvolvimento, Indústria, Comércio e Serviços.",
+        "A CNI propõe que, nos seis primeiros meses, a fiscalização seja apenas orientativa, sem punição para quem errar ao se adaptar às novas regras. Alban disse confiar que o governo vai aceitar a proposta. Até agora, porém, não há resposta oficial, e a Receita Federal mantém o cronograma original, segundo o SBT News.",
+        "A indústria diz apoiar a reforma. O argumento do pedido é outro: as pequenas e médias empresas, segundo a entidade, não estão preparadas para as novas regras, e o pedido diz buscar evitar impacto nas empresas. Uma fiscalização orientativa significa que o fiscal explica o erro e dá prazo para corrigir, em vez de multar de imediato.",
+        "Segundo A Crítica, o Palácio do Planalto estuda um programa de conformidade tributária amigável, que seria uma forma de acompanhar as empresas na transição sem aplicar punições logo no começo. A reportagem trata a ideia como estudo, e nenhuma das fontes consultadas informa que o governo tenha decidido por ela.",
+        "Para quem paga imposto, o pedido importa por um motivo prático. Faltam 26 dias para 1º de janeiro. Se o calendário seguir como está, as regras novas começam a valer nessa data, sem período de fiscalização só orientativa. Se a CNI for atendida, as empresas ganham um semestre de transição mais branda. A decisão cabe ao governo, e o Congresso não é citado nas fontes como parte do pedido. A CNI diz que a indústria apoia a reforma e pede apenas mais tempo. Este jornal não encontrou resposta pública do Ministério da Fazenda ao ofício até o fechamento desta edição."
       ],
       "fontes": [
         {
-          "nome": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana"
+          "nome": "Portal da Indústria (CNI)",
+          "url": "https://noticias.portaldaindustria.com.br/noticias/economia/cni-pede-adiamento-da-implementacao-da-reforma-tributaria-para-junho-de-2027/"
         },
         {
-          "nome": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-04122026/"
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/cni-pede-adiamento-da-reforma-tributaria-para-junho-de-2027"
         },
         {
-          "nome": "InfoMoney (Nova York)",
-          "url": "https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-caem-com-nvidia-apos-noticia-de-atraso-de-relatorio-trimestral/"
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/brasil/cni-pede-adiamento-da-reforma-tributaria-ate-junho-para-evitar-impactos-nas-empresas/"
         },
         {
-          "nome": "Band",
-          "url": "https://www.band.com.br/economia/dolar-fecha-a-r-551-com-efeito-trabuco-e-ibovespa-vai-aos-177-mil-pts"
+          "nome": "A Tarde",
+          "url": "https://atarde.com.br/economia/cni-apela-a-lula-pelo-adiamento-da-reforma-tributaria-1411591"
         },
         {
-          "nome": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/dolar-ibovespa-bolsa-13-novembro"
+          "nome": "A Crítica",
+          "url": "https://acritica.net/economia/industria-pressiona-governo-cni-pede-adiamento-reforma-tributaria-2028/"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-05-destaque-1.jpg",
-        "legenda": "Ilustração gerada por IA",
-        "credito": "Imagem gerada por IA (ChatGPT)"
+        "arquivo": "img/2026-12-06-destaque-1.jpg",
+        "legenda": "Ricardo Alban, presidente da CNI",
+        "credito": "Foto: divulgação"
       }
     },
     {
       "secao": "Economia",
-      "titulo": "Balança comercial tem superávit de US$ 7,66 bilhões em novembro, o segundo maior para o mês desde 1989",
-      "linhaFina": "O saldo é 33% maior que o de novembro de 2025, segundo a Agência Brasil. A Exame publica outro percentual no título, e a diferença não está explicada.",
-      "resumo": "A balança comercial brasileira registrou superávit de US$ 7,66 bilhões em novembro, 33% a mais que no mesmo mês de 2025. É o segundo melhor novembro da série histórica, iniciada em 1989.",
+      "titulo": "Governo lança pacote de R$ 3 bilhões em crédito e alívio de impostos para as companhias aéreas",
+      "linhaFina": "Lula assinou medidas provisórias na quinta-feira; custo do combustível pressiona o setor",
+      "resumo": "Lula assinou na quinta-feira (3) medidas provisórias com crédito de até R$ 3 bilhões para as companhias aéreas. O pacote mantém um imposto menor sobre o aluguel de aviões e adia tarifas de navegação.",
       "texto": [
-        "A balança comercial registrou superávit de US$ 7,66 bilhões em novembro, 33% acima dos US$ 5,76 bilhões de novembro de 2025, segundo a Agência Brasil. O valor é o segundo melhor para o mês desde o início da série histórica, em 1989; só perde para novembro de 2023.",
-        "A Exame informa que as exportações cresceram 24,4% no mês, com alta de 55,9% na indústria extrativa, e que o saldo do ano chegou a US$ 78,5 bilhões. A Forbes Brasil descreve o resultado do mês como abaixo do esperado.",
-        "Há uma divergência nos números: o título da Exame fala em alta de 23,4% no saldo, e a Agência Brasil fala em 33%. Esta edição usa os números da Agência Brasil, que cita o valor de novembro de 2025.",
-        "O resultado vem depois de um outubro forte. Segundo a Tribuna do Sertão, o superávit de outubro foi de US$ 9,32 bilhões, 39,4% acima do de outubro de 2025 e o maior para o mês desde 1989, com as exportações impulsionadas por petróleo, combustíveis, cereais e soja. Até a terceira semana de novembro, o saldo do mês era de US$ 6,299 bilhões, segundo o Canal Rural, com base nos dados da Secex.",
-        "Para o ano, o Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) projetava, antes do resultado de novembro, um superávit de US$ 84,4 bilhões em 2026, 24% acima do de 2025, segundo o Times Brasil. A estimativa foi revisada no início de outubro, quando estava em US$ 90 bilhões. O Jornal do Comércio registra que, até a terceira semana de novembro, o saldo acumulado no ano era de US$ 77,339 bilhões, alta de 37% sobre o mesmo período de 2025."
+        "O governo federal lançou na quinta-feira (3) um novo pacote de socorro às companhias aéreas, com linha de crédito de até R$ 3 bilhões para capital de giro em 2027. Lula assinou as medidas provisórias que formalizam a ajuda. O dinheiro vem de recursos do Fundo Nacional de Aviação Civil, operado pelo Banco do Brasil, com garantia da União, e os limites mudam conforme o tamanho de cada empresa. O crédito vale para a operação de 2027, ou seja, ajuda as empresas a pagar as contas do dia a dia no próximo ano.",
+        "A segunda parte do pacote é tributária. O imposto de renda retido na fonte sobre o aluguel de aeronaves e motores fica em 3% até o fim de 2027. Sem a medida, a alíquota voltaria a 15%, o que encareceria o arrendamento de aviões e motores. O pacote prevê ainda o adiamento do pagamento das tarifas de navegação aérea.",
+        "As reportagens ligam a ajuda ao custo do combustível, que pesa no preço das passagens. O Congresso em Foco descreve a medida provisória como um esforço para reduzir a pressão sobre as tarifas aéreas. Não é a primeira ajuda do ano: em junho, o governo editou uma medida provisória de R$ 8 bilhões e outra de R$ 1 bilhão para o setor.",
+        "Medida provisória tem força de lei assim que é publicada, mas perde a validade se o Congresso não a votar em até 120 dias. Por isso, o pacote ainda passa pela Câmara e pelo Senado. As fontes consultadas não informam se as companhias terão de cumprir contrapartidas, como manter rotas ou limitar aumentos, e este jornal não encontrou esse detalhe.",
+        "Quem voa deve acompanhar o efeito na ponta. O texto do pacote não promete queda de preços, e nenhuma fonte consultada garante que a economia obtida pelas empresas chegue ao valor das passagens. O Congresso em Foco descreve o objetivo como reduzir a pressão sobre os preços, que é diferente de baixá-los."
       ],
       "fontes": [
         {
-          "nome": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/balanca-comercial-tem-segundo-maior-superavit-para-meses-de-novembro"
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/governo-lanca-novo-pacote-de-socorro-as-companhias-aereas"
         },
         {
-          "nome": "Exame",
-          "url": "https://exame.com/economia/balanca-comercial-tem-superavit-de-us-77-bilhoes-em-novembro-alta-de-234/"
+          "nome": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132165/lula-edita-mp-para-reduzir-pressao-sobre-precos-de-passagens-aereas"
         },
         {
-          "nome": "Tribuna do Sertão",
-          "url": "https://www.tribunadosertao.com.br/geral/2026/11/06/1015483-balanca-comercial-tem-maior-superavit-para-outubro-desde-1989"
+          "nome": "Agência Infra",
+          "url": "https://agenciainfra.com/blog/?p=51252"
         },
         {
-          "nome": "Canal Rural",
-          "url": "https://www.canalrural.com.br/economia/balanca-comercial-registra-superavit-de-us-3103-bilhoes-na-terceira-semana-de-novembro/"
+          "nome": "Acessa.com",
+          "url": "https://www.acessa.com/economia/2026/12/345466-governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-rs-3-bilhoes.html"
+        },
+        {
+          "nome": "O Liberal",
+          "url": "https://www.oliberal.com/economia/governo-lanca-pacote-de-ajuda-a-setor-aereo-com-linha-de-credito-de-r-3-bi-1.1201036"
         },
         {
           "nome": "Times Brasil",
-          "url": "https://timesbrasil.com.br/brasil/balanca-comercial-registra-superavit-de-us-1377-bilhao-na-primeira-semana-de-novembro/"
-        },
-        {
-          "nome": "Jornal do Comércio",
-          "url": "https://www.jornaldocomercio.com/economia/2026/11/1271421-balanca-comercial-tem-superavit-de-uss-3103-bilhoes-na-3-semana-de-novembro.html"
+          "url": "https://timesbrasil.com.br/brasil/governo-anuncia-pacote-de-r-3-bilhoes-e-medidas-tributarias-para-socorrer-companhias-aereas/"
         }
-      ],
-      "imagem": {
-        "arquivo": "img/2026-12-05-destaque-2.jpg",
-        "legenda": "Navios porta-contêineres no terminal Burchardkai, no porto de Hamburgo, em foto de arquivo",
-        "credito": "Shotbyp4ul",
-        "origem": "https://commons.wikimedia.org/wiki/File:Containerschiffe_am_Containerterminal_Burchardkai_in_Waltershof%2C_Hamburger_Hafen.jpg",
-        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rotuloLicenca": "CC BY-SA 4.0"
-      }
+      ]
     },
     {
-      "secao": "Economia",
-      "titulo": "Governo prepara novo pacote fiscal de R$ 80 bilhões, com teto para precatórios e sem mudanças na Previdência",
-      "linhaFina": "É um plano em preparo, não uma decisão. O valor vem de uma única reportagem, da NeoFeed; ontem, o Jornal GGN falava em R$ 70 bilhões.",
-      "resumo": "A NeoFeed informa que o governo ajusta os últimos detalhes de um novo pacote fiscal de cerca de R$ 80 bilhões. O texto teria gatilho para isenções e teto para precatórios, e não mexeria na Previdência.",
+      "secao": "Trabalho",
+      "titulo": "Portaria define a escala 5x2 para jornalistas, telefonistas, radialistas e mais quatro grupos",
+      "linhaFina": "Regras valem para categorias com regime especial; compensação depende de convenção ou acordo coletivo",
+      "resumo": "O Ministério do Trabalho publicou a Portaria 2.141 com regras da escala 5x2 para sete grupos de regime especial, entre eles jornalistas e operadores de telemarketing. A compensação de horas depende de acordo coletivo.",
       "texto": [
-        "O governo está nos detalhes finais de um novo pacote fiscal que mira R$ 80 bilhões, segundo a NeoFeed. O texto incluiria um gatilho para isenções e um teto para precatórios, e deixaria a Previdência de fora. A pressa tem motivo: o governo quer aprovar as medidas com o Congresso atual, antes de os novos parlamentares tomarem posse.",
-        "Nada disso foi enviado ao Congresso, e o valor ainda não foi confirmado por outro veículo. A edição de ontem citou R$ 70 bilhões, com base no Jornal GGN, e a diferença não está explicada. Esta edição trata o pacote como plano, não como decisão.",
-        "A Forbes Brasil registrou na quinta-feira que o Ibovespa fechou a terceira queda seguida sem anúncio de novas medidas fiscais, o que mostra a espera do mercado pelo texto. Nesta sexta, o dólar passou de R$ 5,70 e a bolsa caiu pelo quarto pregão, como mostra o destaque de mercado desta edição.",
-        "Há um pacote anterior em tramitação. Segundo o Times Brasil, em 12 de novembro o governo propôs medidas de até R$ 60 bilhões, com mudanças nas regras orçamentárias, redução de benefícios tributários e ações sobre supersalários. O Suno informa que o projeto passou pelo Senado e chegou à Câmara com a promessa de melhorar o resultado primário de 2027 em até R$ 56,1 bilhões. As fontes consultadas não esclarecem como o novo texto se relaciona com esse projeto."
+        "O Ministério do Trabalho e Emprego publicou a Portaria 2.141 de 2026, assinada pelo ministro Luiz Marinho, com as regras da escala 5x2 para categorias de regime especial. O texto saiu em edição extra do Diário Oficial da União, entre quinta (3) e sexta-feira (4), conforme o veículo. Estão incluídos telefonistas, operadores de teleatendimento e telemarketing, jornalistas, radialistas, serviços auxiliares do transporte aéreo, minas de subsolo, artistas e técnicos de espetáculos.",
+        "Para essas categorias, a compensação de horas pode ser definida por convenção ou acordo coletivo, desde que o trabalhador tenha dois dias de descanso. A portaria também altera a Norma Regulamentadora 17, que trata de ergonomia. Gazeta Web informa que outras categorias, como motoristas de longa distância, petroleiros e trabalhadores embarcados, também são contempladas pelo texto.",
+        "No telemarketing, haverá transição. Entre 16 de dezembro de 2026 e 15 de dezembro de 2027, vale a transição prevista na portaria, e em 16 de dezembro de 2028 a jornada chega a 30 horas semanais, sem redução de salário. A data de 16 de dezembro marca ainda o início da primeira etapa do fim da escala 6x1, segundo as reportagens.",
+        "Na prática, a compensação não vem pronta: ela depende de convenção ou acordo coletivo, ou seja, de empresa e sindicato fecharem o combinado. As fontes consultadas não detalham o que vale para quem ainda não tem acordo, e este jornal não encontrou essa informação.",
+        "A norma ainda gera dúvidas. O Plantão Brasil informa que o Supremo analisa questões ligadas ao tema, e este jornal não encontrou o detalhe de quais pontos estão em discussão. Quem trabalha em uma das categorias deve consultar o sindicato antes de assumir que a nova escala já vale na empresa. As fontes divergem na conta: o SBT News fala em sete grupos de regime especial, e o título de A Rede fala em 12 categorias. Este jornal não encontrou a lista completa e, por isso, cita aqui apenas os sete grupos nomeados."
       ],
       "fontes": [
         {
-          "nome": "NeoFeed",
-          "url": "https://neofeed.com.br/poder/com-gatilho-para-isencoes-teto-em-precatorios-e-sem-previdencia-novo-pacote-fiscal-mira-r-80-bilhoes/"
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/5x2-jornalistas-e-telefonistas-entram-nas-regras-especiais"
         },
         {
-          "nome": "Forbes Brasil",
-          "url": "https://forbes.com.br/forbes-money/2026/12/ibovespa-registra-3a-queda-seguida-sem-anuncio-de-novas-medidas-fiscais/"
+          "nome": "Gazeta Web",
+          "url": "https://www.gazetaweb.com/noticias/brasil/governo-publica-portaria-sobre-escala-5x2-para-profissoes-com-regime-especial-953594"
         },
         {
-          "nome": "Times Brasil",
-          "url": "https://timesbrasil.com.br/brasil/governo-propoe-corte-de-beneficios-fiscais-controle-de-supersalarios-e-mudancas-nas-despesas-publicas-em-pacote-de-r-60-bilhoes/"
+          "nome": "A Rede",
+          "url": "https://arede.info/cotidiano/697612/escala-5x2-governo-define-regras-especiais-para-12-categorias-profissionais-veja-o-que-muda"
         },
         {
-          "nome": "Suno",
-          "url": "https://www.suno.com.br/noticias/pacote-fiscal-medidas-governo-camara-2027/"
+          "nome": "Portal de Notícias",
+          "url": "https://www.portaldenoticias.com.br/noticia/45422/sao-jeronimo-rs/economia/ministerio-do-trabalho-detalha-regras-da-escala-5x2-para-categorias-com-jornadas-especiais.html"
+        },
+        {
+          "nome": "TV Flórida USA",
+          "url": "https://tvfloridausa.com/2026/12/04/governo-inclui-jornalistas-artistas-e-telemarketing-em-regime-especial-da-escala-5x2/"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-05-destaque-3.jpg",
-        "legenda": "Ilustração gerada por IA",
-        "credito": "Imagem gerada por IA (ChatGPT)"
+        "arquivo": "img/2026-12-06-destaque-3.jpg",
+        "legenda": "Luiz Marinho, ministro do Trabalho",
+        "credito": "Foto: divulgação"
       }
     }
   ],
   "politica": [
     {
-      "secao": "Caso Master",
-      "titulo": "FGC afasta o presidente, Daniel Lima, após 452 mensagens com Daniel Vorcaro; fundo abre investigação interna",
-      "linhaFina": "A troca de mensagens vai de 2023 até a liquidação do Banco Master, em novembro de 2025. A apuração terá apoio independente.",
-      "resumo": "O conselho do Fundo Garantidor de Créditos afastou o presidente, Daniel Lima, e abriu uma investigação interna. Ele trocou 452 mensagens e 52 ligações com Daniel Vorcaro, ex-dono do Banco Master. Lima diz estar à disposição para esclarecer.",
+      "secao": "Política",
+      "titulo": "TSE aprova sem ressalvas as contas da campanha de Lula e Alckmin",
+      "linhaFina": "Decisão foi unânime e libera a diplomação, marcada para quinta-feira (10)",
+      "resumo": "O TSE aprovou por unanimidade, sem ressalvas, as contas da campanha de Lula e Geraldo Alckmin. A diplomação da chapa será na quinta-feira (10), às 17h.",
       "texto": [
-        "O conselho de administração do Fundo Garantidor de Créditos (FGC) afastou nesta sexta-feira (4) o diretor-presidente, Daniel Lima, e abriu uma investigação interna sobre as conversas dele com o ex-banqueiro Daniel Vorcaro, segundo O Tempo, a CNN Brasil e o Poder360. Lima ocupava o cargo desde 2019, de acordo com o Poder360. O conselheiro Genaro Dueire Lins assumiu interinamente as funções, informa O Tempo.",
-        "Entre 2023 e a liquidação do Banco Master, em novembro de 2025, os dois trocaram 452 mensagens, 52 ligações telefônicas (39 atendidas) e 10 encontros privados, no Master ou em restaurantes, segundo O Tempo. O jornal descreve os diálogos como uma relação de afagos e camaradagens durante toda a crise do banco, sem citar trechos. A reportagem que revelou as conversas é da revista piauí e foi publicada na quarta-feira (2), segundo O Tempo e a Revista Fórum. A CNN Brasil registra que o FGC soube da reportagem nessa data.",
-        "O afastamento tem caráter preventivo. O Tempo informa que Lima aceitou a recomendação do conselho e que a investigação será feita \"sob a supervisão de profissionais externos independentes\". O Diário do Poder acrescenta que a medida vale até a conclusão de uma auditoria externa. Lima disse estar \"à inteira disposição para colaborar com a investigação\". O jornal não informa prazo nem resultado da apuração.",
-        "O conteúdo das conversas ainda está em apuração. Segundo a Revista Fórum, a piauí afirma que Lima orientou Vorcaro a buscar dinheiro do próprio fundo; o FGC não confirmou isso, e o texto d'O Tempo não detalha o que as mensagens dizem.",
-        "O caso toca o coração do sistema de proteção do depositante. O Tempo lembra que a liquidação do Master, em 2025, consumiu quase metade do caixa do FGC, que garante o ressarcimento de até R$ 250 mil por CPF ou CNPJ. A NeoFeed aponta que o afastamento amplia o alcance dos questionamentos sobre a rede de relações de Vorcaro no sistema financeiro, depois de episódios envolvendo o Banco Central e o BRB."
+        "O Tribunal Superior Eleitoral aprovou na sexta-feira (4), sem ressalvas, as contas da campanha de Luiz Inácio Lula da Silva e Geraldo Alckmin. A votação foi unânime, com sete votos, em sessão virtual extraordinária. O relator foi o ministro Dias Toffoli. A aprovação libera a diplomação da chapa, marcada para a quinta-feira (10), às 17h, na sede do TSE.",
+        "A campanha arrecadou R$ 138,2 milhões. A área técnica do tribunal tinha recomendado aprovar as contas com ressalvas e devolver R$ 1,08 milhão aos cofres públicos. A Procuradoria-Geral Eleitoral também pediu aprovação com ressalvas, mas calculou uma devolução menor, de R$ 394,8 mil. Os ministros decidiram não impor nenhuma das duas condições.",
+        "A principal divergência entre os órgãos de análise era de R$ 688,8 mil do Fundo Especial de Financiamento de Campanha, o fundo eleitoral, usados em conteúdo audiovisual sobre as agendas oficiais da campanha. A discussão era sobre a regularidade desse valor. O resultado final, segundo as reportagens, foi a aprovação sem ressalvas.",
+        "Aprovar com ressalvas significa aceitar as contas apontando falhas que não são graves o bastante para rejeitá-las, e muitas vezes com obrigação de devolver dinheiro. Aprovar sem ressalvas quer dizer que o tribunal não encontrou pendência a registrar. O Diário Carioca chegou a noticiar um placar de 4 a 0 em um momento da sessão, e as demais fontes consultadas informam o resultado final de 7 a 0.",
+        "A diplomação é o ato em que a Justiça Eleitoral certifica quem foi eleito, e é o passo formal antes da posse, marcada para 5 de janeiro de 2027, em Brasília. Com as contas aprovadas, não há pendência de prestação de contas da campanha no caminho da chapa, segundo as reportagens consultadas, que tratam a aprovação como condição para a cerimônia de quinta-feira."
       ],
       "fontes": [
         {
           "nome": "O Tempo",
-          "url": "https://www.otempo.com.br/politica/judiciario/2026/12/4/fgc-afasta-diretor-presidente-do-orgao-apos-revelacao-de-troca-de-mensagens-com-daniel-vorcaro"
+          "url": "https://www.otempo.com.br/politica/judiciario/2026/12/4/tse-julga-nesta-sexta-contas-da-campanha-de-lula-e-alckmin-aprovacao-libera-diplomacao-da-chapa"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/eleicoes-2026/noticia/2026/12/05/tse-aprova-sem-ressalvas-contas-lula-alckmin"
+        },
+        {
+          "nome": "Fala News",
+          "url": "https://www.falanews.com.br/2026/12/tse-aprova-contas-campanha-lula-alckmin.html"
         },
         {
           "nome": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/blogs/larissa-rodrigues/economia/fgc-afasta-presidente-do-orgao-por-troca-de-mensagens-com-vorcaro/"
+          "url": "https://cnnbrasil.com.br/politica/pge-defende-aprovacao-com-ressalvas-das-contas-de-lula-e-alckmin"
         },
         {
-          "nome": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/presidente-do-fgc-e-afastado-apos-mensagens-com-vorcaro/"
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/mpe-apoia-aprovacao-de-contas-da-chapa-de-lula-com-ressalvas"
         },
         {
-          "nome": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/diretor-presidente-do-fgc-se-afasta-apos-reportagem-revelar-vazamentos-a-vorcaro/"
-        },
-        {
-          "nome": "Revista Fórum",
-          "url": "https://revistaforum.com.br/economia/caso-master-presidente-fgc"
-        },
-        {
-          "nome": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/csa-brasil/fgc-afasta-seu-presidente-e-o-investiga-por-relacao-com-vorcaro"
-        },
-        {
-          "nome": "NeoFeed",
-          "url": "https://neofeed.com.br/negocios/bc-brb-e-agora-fgc-o-efeito-domino-das-relacoes-de-daniel-vorcaro-no-sistema-financeiro/"
+          "nome": "BH24 Horas",
+          "url": "https://bh24horas.com.br/politica/tse-alcanca-unanimidade-para-aprovar-contas-da-campanha-de-lula-e-alckmin/"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-05-politica-1.jpg",
-        "legenda": "Ilustração gerada por IA",
-        "credito": "Imagem gerada por IA (ChatGPT)"
+        "arquivo": "img/2026-12-06-politica-1.jpg",
+        "legenda": "Lula e Alckmin em cerimônia oficial",
+        "credito": "Foto: divulgação"
       }
     },
     {
-      "secao": "INSS",
-      "titulo": "PGR denuncia ao STF o ex-presidente do INSS e mais 19 por fraude de ao menos R$ 736 milhões em descontos de aposentados",
-      "linhaFina": "É a primeira denúncia da Operação Sem Desconto. Cabe ao ministro André Mendonça decidir se a recebe.",
-      "resumo": "A Procuradoria-Geral da República denunciou 20 pessoas, entre elas o ex-presidente do INSS Alessandro Stefanutto e o deputado Euclydes Pettersen. Segundo a PGR, o esquema movimentou ao menos R$ 736 milhões entre 2019 e 2025.",
+      "secao": "Política",
+      "titulo": "Cúpula do Mercosul termina sem acordo, e Lula diz que bloco cruzou a \"linha vermelha\"",
+      "linhaFina": "Milei assume a presidência rotativa por seis meses e defende negociar sozinho com outros países",
+      "resumo": "A 69ª cúpula do Mercosul, em Montevidéu, terminou sem acordo. Lula acusou sócios de violar o tratado ao negociar sozinhos com terceiros, e Milei assumiu a presidência do bloco.",
       "texto": [
-        "A Procuradoria-Geral da República (PGR) denunciou ao Supremo Tribunal Federal o ex-presidente do INSS Alessandro Stefanutto e mais 19 pessoas por um esquema de descontos sem autorização válida em benefícios de aposentados e pensionistas, de ao menos R$ 736 milhões, entre 2019 e 2025, segundo a CartaCapital e o NC News. É a primeira denúncia da PGR na Operação Sem Desconto, e o relator no STF é o ministro André Mendonça.",
-        "Os valores se dividem entre duas entidades: R$ 708 milhões ligados à Conafer, a Confederação Nacional dos Agricultores Familiares e Empreendedores Familiares Rurais do Brasil, e R$ 27,9 milhões ligados à Associação dos Aposentados do Brasil (AAB), segundo a CartaCapital. A PGR aponta como líder da organização Carlos Roberto Ferreira Lopes, presidente da Conafer. O Instituto Terra e Trabalho também aparece na denúncia, de acordo com a CartaCapital.",
-        "Os 20 denunciados respondem por organização criminosa e inserção de dados falsos em sistema de informações, e 19 deles também por lavagem de dinheiro. Entre eles estão o deputado federal Euclydes Pettersen (Republicanos-MG), acusado de receber mais de R$ 14,7 milhões por meio de terceiros e empresas, e José Carlos Oliveira, ex-presidente do INSS e ex-ministro da Previdência. O NC News informa que Stefanutto é acusado dos três crimes, nega as acusações e diz que vai provar sua inocência. Também constam ex-dirigentes do INSS, como o ex-procurador Virgílio Antônio Ribeiro de Oliveira Filho e o ex-diretor de Benefícios André Paulo Félix Fidelis.",
-        "A PGR pede que os denunciados sejam notificados para apresentar resposta preliminar, que o STF receba a denúncia e abra a ação penal, que haja condenação e que os acusados paguem indenização mínima equivalente aos valores atribuídos às duas entidades. Os denunciados ainda não são réus: isso depende de o Supremo aceitar a denúncia. Como lembra o NC News, a apresentação da denúncia não representa condenação.",
-        "O valor não deve ser somado ao de R$ 6,3 bilhões citado quando a operação foi deflagrada, em 23 de abril de 2025, que se refere ao total estimado de mensalidades associativas cobradas de aposentados entre 2019 e 2024. Segundo o NC News, as duas cifras cobrem partes diferentes da investigação. O NC News também informa que Lula e Bolsonaro não estão entre os denunciados."
+        "A 69ª cúpula do Mercosul terminou na sexta-feira (4), em Montevidéu, sem acordo entre os presidentes sobre a possibilidade de cada país negociar sozinho com terceiros. Lula afirmou que a \"linha vermelha está sendo cruzada\" e acusou sócios do bloco de violar o artigo 1º do Tratado de Assunção. O presidente argentino, Javier Milei, assumiu a presidência rotativa por seis meses.",
+        "Segundo a Agência Brasil, Lula disse que acordos individuais com os Estados Unidos, os Emirados Árabes e outros violam a letra e o espírito do tratado. Ele ameaçou rever as regras de origem, os controles alfandegários e a Tarifa Externa Comum, que é o imposto de importação cobrado igual por todos os sócios de fora do bloco.",
+        "Milei defendeu o direito de cada país negociar por conta própria e também defende rever a Tarifa Externa Comum. O uruguaio Yamandú Orsi pediu flexibilidade. Participaram da cúpula Lula, Milei, Orsi, o paraguaio Pedro Alliana e o boliviano Rodrigo Paz.",
+        "Para o exportador brasileiro, a briga importa porque as regras de origem definem quando um produto pode circular dentro do bloco sem pagar imposto. O ND Mais examina o que a ameaça muda para quem exporta. Nenhuma das reportagens consultadas informa data para uma nova rodada de negociação, e a reunião terminou sem declaração conjunta que resolva o ponto central: se cada país pode fechar acordo comercial sozinho. Para Lula, a resposta é não, porque o tratado de 1991 criou uma união aduaneira. Para Milei, a resposta é sim.",
+        "O impasse ocorre entre os países que sentaram à mesa em Montevidéu.  Nos próximos seis meses, a presidência rotativa fica com Milei, que defende o caminho contrário ao de Lula. As declarações de Lula citadas aqui vêm da Agência Brasil; as de Milei, do SP Diário e do Mix Vale."
       ],
       "fontes": [
-        {
-          "nome": "Revista Oeste",
-          "url": "https://revistaoeste.com/politica/pgr-denuncia-ex-presidente-do-inss-por-fraude-contra-aposentados/"
-        },
-        {
-          "nome": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/pgr-denuncia-ex-presidente-do-inss-e-mais-19-por-esquema-de-fraudes/"
-        },
-        {
-          "nome": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/fraude-no-inss-pgr-denuncia-ex-presidente-da-autarquia-e-mais-19-pessoas/"
-        },
-        {
-          "nome": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/pgr-denuncia-ex-presidente-do-inss-e-mais-19-por-fraudes/"
-        },
-        {
-          "nome": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/justica/pgr-denuncia-ex-presidente-do-inss-e-outras-19-pessoas-por-fraude-em-descontos-de-aposentados/"
-        },
-        {
-          "nome": "NC News",
-          "url": "https://ncnews.com.br/2026/12/04/pgr-denuncia-ex-presidente-inss-governo-lula/"
-        },
-        {
-          "nome": "Vanguarda do Norte",
-          "url": "https://vanguardadonorte.com.br/politica/pgr-denuncia-ex-presidente-do-inss-e-mais-19-por-esquema-de-fraudes/"
-        }
-      ],
-      "imagem": {
-        "arquivo": "img/2026-12-05-politica-2.jpg",
-        "legenda": "Fachada do INSS com a identificação da Previdência Social, em foto de arquivo",
-        "credito": "Jefferson Rudy/Agência Senado",
-        "origem": "https://commons.wikimedia.org/wiki/File:Fachada_do_Instituto_Nacional_do_Seguro_Social_(INSS)_(47095608621).jpg",
-        "licenca": "https://creativecommons.org/licenses/by/2.0/",
-        "rotuloLicenca": "CC BY 2.0"
-      }
-    },
-    {
-      "secao": "STF",
-      "titulo": "Lula diz que não é preciso ter pressa para indicar uma mulher negra ao STF e que terá quatro indicações no próximo mandato",
-      "linhaFina": "A fala foi dada em evento no Uruguai, em reação à pressão de movimentos sociais. A vaga de Barroso segue aberta.",
-      "resumo": "Em evento no Uruguai, o presidente Lula reagiu à cobrança por uma ministra negra no Supremo e disse que não é preciso ter pressa. Ele afirmou que terá de indicar quatro nomes ao tribunal no próximo mandato.",
-      "texto": [
-        "O presidente Lula disse nesta sexta-feira (4) que quem cobra a indicação de uma mulher negra ao Supremo Tribunal Federal não pode ter pressa, segundo a CNN Brasil, a Jovem Pan e a Gazeta do Povo. A declaração foi dada durante evento no Uruguai. Lula afirmou que terá de apontar quatro nomes à Corte no próximo mandato, segundo a Jovem Pan e a CNN Brasil, e a Gazeta do Povo registra que ele reagiu à cobrança de movimentos sociais.",
-        "A vaga de Luís Roberto Barroso segue aberta, e a edição de 3 de dezembro registrou que o presidente do Senado, Davi Alcolumbre, disse que Lula só indicará o novo ministro em 2027. As quatro indicações vêm da conta da própria vaga de Barroso mais três aposentadorias compulsórias previstas até 2030, as de Luiz Fux, Cármen Lúcia e Gilmar Mendes, segundo coluna publicada em O Povo.",
-        "A pressão é antiga. A campanha “Ministra Negra Já”, do movimento Mulheres Negras Decidem, defende a primeira mulher negra no STF em 135 anos, segundo o jornal português DN. Segundo O Povo, a Corte conta hoje com apenas uma mulher, a ministra Cármen Lúcia, que deve se aposentar nos próximos anos. A Tribuna do Planalto informa que a campanha é apoiada por cerca de 40 entidades, lembra que a Corte nunca teve uma ministra negra e diz que o movimento defende que as próximas quatro vagas sejam ocupadas por mulheres, ao menos duas delas negras.",
-        "O DN registra que a cadeira de Barroso está vaga desde abril. Nas falas desta sexta-feira, segundo as fontes, Lula não indicou nome nem data para a escolha."
-      ],
-      "fontes": [
-        {
-          "nome": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/lula-diz-nao-ser-necessario-ter-pressa-para-indicar-mulher-negra-ao-stf/"
-        },
-        {
-          "nome": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/lula-critica-pressao-mulher-negra-stf-nao-precisa-ter-pressa/"
-        },
-        {
-          "nome": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/lula-reage-a-pedidos-de-ministra-negra-no-stf-nao-podem-ter-pressa/"
-        },
         {
           "nome": "O Povo",
-          "url": "https://mais.opovo.com.br/colunistas/juliana-diniz/2026/11/27/o-poder-de-lula-e-o-futuro-do-stf.html"
+          "url": "https://www.opovo.com.br/noticias/politica/2026/12/04/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras.html"
         },
         {
-          "nome": "DN (Portugal)",
-          "url": "https://www.dn.pt/internacional/lula-pressionado-a-escolher-mulher-negra-para-o-supremo"
+          "nome": "ND Mais",
+          "url": "https://ndmais.com.br/mundo/cupula-do-mercosul-lula-ameaca-rever-regras-do-bloco-o-que-muda-para-o-exportador"
         },
         {
-          "nome": "Tribuna do Planalto",
-          "url": "https://tribunadoplanalto.com.br/?p=118960"
+          "nome": "SP Diário",
+          "url": "https://spdiario.com.br/noticias/mundo/milei-assume-a-presidencia-do-mercosul-em-meio-a-impasse-com-lula-sobre-acordos.html"
+        },
+        {
+          "nome": "Mix Vale",
+          "url": "https://www.mixvale.com.br/2026/12/05/lula-ameaca-rever-regras-de-origem-do-mercosul-milei-defende-acordos-proprios/"
+        },
+        {
+          "nome": "O Jacaré (Agência Brasil)",
+          "url": "https://www.ojacare.com.br/2026/12/04/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-05-politica-3.jpg",
-        "legenda": "Lula durante reunião do Conselhão no Palácio Itamaraty, em 10 de junho de 2026, em foto de arquivo",
-        "credito": "Marcelo Camargo/Agência Brasil",
-        "origem": "https://agenciabrasil.ebc.com.br/foto/2026-06/7a-reuniao-plenaria-do-conselhao-1781112655-2",
-        "licenca": "https://agenciabrasil.ebc.com.br/sobre",
-        "rotuloLicenca": "Reprodução jornalística com crédito"
+        "arquivo": "img/2026-12-06-politica-2.jpg",
+        "legenda": "Cúpula de Presidentes do Mercosul, em Montevidéu",
+        "credito": "Foto: divulgação"
       }
     }
   ],
   "mundo": [
     {
-      "secao": "Mercosul",
-      "titulo": "Lula diz que uma “linha vermelha” foi cruzada no Mercosul; Milei assume a presidência do bloco e rejeita vetos a acordos",
-      "linhaFina": "Na cúpula de Montevidéu, Brasil e Argentina expuseram visões opostas sobre acordos comerciais fora do bloco.",
-      "resumo": "Na 69ª cúpula do Mercosul, em Montevidéu, Lula criticou acordos individuais e ameaçou rever regras do bloco. O argentino Javier Milei, que assumiu a presidência por seis meses, disse que não aceita vetos a acordos que a Argentina decidir fechar.",
+      "secao": "Mundo",
+      "titulo": "EUA marcam para este sábado o fuzilamento de Nidal Hasan, atirador de Fort Hood",
+      "linhaFina": "Seria a primeira execução militar americana em décadas; o desfecho não estava confirmado no fechamento",
+      "resumo": "O Exército dos Estados Unidos marcou para sábado (5) a execução por fuzilamento do ex-major Nidal Hasan, que matou 13 pessoas em Fort Hood em 2009. Até o fechamento desta edição, não encontramos confirmação de que ela tenha ocorrido.",
       "texto": [
-        "A 69ª cúpula do Mercosul, nesta sexta-feira (4), em Montevidéu, passou a presidência temporária do bloco do Uruguai para a Argentina por seis meses, segundo a Agência Brasil e o SBT News. Participaram os presidentes Lula, Javier Milei, Yamandú Orsi (Uruguai), Rodrigo Paz (Bolívia) e Pedro Alliana (Paraguai), que estreou no encontro como chefe de Estado.",
-        "Lula disse que uma “linha vermelha está sendo cruzada” e acusou “alguns sócios” de obstrução sistemática às negociações coletivas, segundo a Agência Brasil. Para ele, isso viola o artigo 1º do Tratado de Assunção, que prevê a negociação conjunta de acordos comerciais com países de fora, e a Decisão 32 de 2000, que reafirma o compromisso. Lula não citou nomes. A agência observa que a crítica pode alcançar a Argentina, que fechou um acordo comercial com os Estados Unidos no início de 2026, ainda pendente de aprovação do Congresso argentino. Lula também disse que acordos individuais com os EUA e os Emirados Árabes e a entrada de sócios no Acordo Transpacífico enfraquecem a união aduaneira, e que as respostas ao convite do Brasil para discutir o futuro do bloco foram “decepcionantes”.",
-        "O Brasil ameaçou responder. Segundo a Agência Brasil, o governo pretende negociar com terceiros por conta própria, com base na reciprocidade (“toda ação tem reação”), e os demais sócios poderão aderir depois. O governo também deve propor a revisão das regras de origem, o reforço dos controles aduaneiros e a avaliação de quais linhas tarifárias cobertas por acordos individuais devem continuar na Tarifa Externa Comum. O Portal Salvador FM registra a mesma linha. Lula acrescentou que as restrições unilaterais da União Europeia a carne, frango, mel, aço e açúcar são injustificadas.",
-        "Milei respondeu que a Argentina não aceitará “de forma alguma” vetos a acordos que decidir fazer, segundo a CNN Brasil e a Agência Brasil. Para ele, o Tratado de Assunção fixa uma política comercial comum como meta, mas não obriga que toda negociação seja conjunta. A CNN Brasil acrescenta que ele pretende revisar a tarifa externa comum. A Jovem Pan registra três prioridades de Milei: mais liberdade para negociar com o mundo, avanço para uma zona de livre comércio e combate ao crime organizado transnacional.",
-        "O uruguaio Yamandú Orsi disse apoiar acordos conjuntos quando houver consenso, mas defendeu que o bloco explore alternativas quando não houver, com o objetivo de fortalecer o Mercosul, que tem 35 anos, segundo a Agência Brasil. O bloco negocia acordos de livre comércio com Canadá, Índia, Coreia do Sul e Japão; as conversas com a China e com países do Caribe seguem em debate. A Gazeta do Povo informa que Milei não cumprimentou Lula na foto oficial, e o SBT News lembra que o argentino contesta a leitura brasileira do Tratado de Assunção."
+        "O Exército dos Estados Unidos marcou para este sábado (5), às 13h no horário do Texas, 16h em Brasília, a execução por fuzilamento do ex-major Nidal Hasan, em Fort Hood. Até o fechamento desta edição, não encontramos nenhuma fonte que confirme que a execução foi cumprida, e por isso este texto trata o caso como marcado, não como concluído.",
+        "Hasan, de 56 anos, ex-psiquiatra do Exército, matou 13 pessoas e feriu outras 32 na base de Fort Hood, em 5 de novembro de 2009, segundo a BBC News Brasil. Alguns veículos contam 31 feridos. Ele foi condenado à morte por um tribunal militar em 2013. O presidente Donald Trump aprovou o pelotão de fuzilamento em 5 de outubro, segundo o porta-voz do Pentágono, Sean Parnell.",
+        "A data mudou. A execução estava prevista para quinta-feira (3), foi remarcada para sábado para que sobreviventes e familiares pudessem viajar como testemunhas, e a defesa pediu na quarta (2) que a Suprema Corte a suspendesse. A defesa alega que Hasan nunca teve a chance de pedir habeas corpus à Justiça federal com ajuda de advogados. O Departamento de Justiça respondeu que a condenação já passou por ampla revisão. A CNN Brasil informa que a Suprema Corte rejeitou o recurso e manteve a execução.",
+        "Se for cumprida, será a primeira execução decorrente de condenação da Justiça militar dos Estados Unidos em décadas. Os veículos divergem na conta: AP, ABC e Fox falam em primeira desde 1961, quando um soldado foi enforcado, e a BBC News Brasil fala em primeiro militar fuzilado desde 1945. A última execução por fuzilamento foi a do soldado Eddie Slovik, em 31 de janeiro de 1945, por deserção.",
+        "A defesa também afirma que houve influência indevida de comando no caso. A Gazeta do Povo informa que o governo chegou a dizer que transmitiria a execução e depois recuou. Hasan estava preso em Fort Leavenworth, no Kansas, um dos quatro presos no corredor da morte militar."
       ],
       "fontes": [
         {
-          "nome": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras"
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/mundo/justica-eua-reverte-suspensao-ex-militar-sera-fuzilado/"
+        },
+        {
+          "nome": "BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/ck8795e395jzo"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/suprema-corte-dos-eua-rejeita-recurso-e-mantem-execucao-de-nidal-hasan/"
         },
         {
           "nome": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/milei-expoe-divergencia-com-lula-e-nega-limites-do-mercosul"
+          "url": "https://sbtnews.sbt.com.br/noticia/mundo/eua-adiam-fuzilamento-de-ex-militar-para-sabado-5"
         },
         {
-          "nome": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/milei-diz-que-argentina-nao-aceitara-vetos-de-socios-do-mercosul-a-acordos-comerciais/"
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/exercito-dos-eua-se-prepara-para-executar-por-fuzilamento-nidal-hasan/"
         },
         {
-          "nome": "Jovem Pan",
-          "url": "https://jovempan.com.br/mundo/milei-define-tres-prioridades-para-mercosul-ao-assumir-a-presidencia-do-bloco/"
-        },
-        {
-          "nome": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/mundo/lula-milei-discurso-cupula-mercosul-uruguai/"
-        },
-        {
-          "nome": "Portal Salvador FM",
-          "url": "https://www.portalsalvadorfm.com.br/politica/lula-cobra-uniao-no-mercosul-e-ameaca-adotar-negociacoes-individuais/"
+          "nome": "La Patilla",
+          "url": "https://lapatilla.com/2026/12/03/el-ejercito-de-eeuu-fija-para-el-5dic-la-ejecucion-de-nidal-hasan/"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-05-mundo-1.jpg",
-        "legenda": "Sessão plenária da 69ª Cúpula de Presidentes do Mercosul, em Montevidéu, em 4 de dezembro de 2026",
-        "credito": "Ricardo Stuckert/PR",
-        "origem": "https://agenciabrasil.ebc.com.br/foto/2026-12/sessao-plenaria-da-69a-cupula-de-presidentes-do-mercosul-1796411547",
-        "licenca": "https://agenciabrasil.ebc.com.br/sobre",
-        "rotuloLicenca": "Foto oficial da Presidência publicada pela Agência Brasil"
-      }
-    },
-    {
-      "secao": "Rússia",
-      "titulo": "Incêndio no centro nuclear de Sarov, na Rússia, mata cinco funcionários; autoridades dizem que a radiação está normal",
-      "linhaFina": "A causa informada é a detonação espontânea de um propelente em área industrial sem material nuclear. A AIEA pediu mais informações à Rússia.",
-      "resumo": "Cinco funcionários do Centro Nuclear Federal Russo morreram em um incêndio na noite de quinta-feira, 3, em Sarov. Segundo a Rosatom, os níveis de radiação estão normais e não há ameaça ao meio ambiente.",
-      "texto": [
-        "Cinco funcionários do Centro Nuclear Federal Russo morreram em um incêndio na noite de quinta-feira (3), em Sarov, segundo a Revista Oeste, o Estado de Minas e o Observador. A cidade, no oblast de Níjni Novgorod, abriga o principal centro de pesquisa de armas nucleares do país e é ligada à estatal Rosatom.",
-        "A causa oficial informada é a detonação espontânea de um propelente, segundo o Estado de Minas e o Observador. De acordo com o Observador, uma comissão concluiu que a carga de pólvora detonou numa unidade de produção de munições convencionais, e as vítimas trabalhavam na seção de montagem experimental. A Revista Oeste registra que o fogo ocorreu durante um procedimento de rotina, em área industrial que não armazenava materiais nucleares. O centro afirma que a área foi isolada, o que permitiu controlar e apagar o incêndio rapidamente.",
-        "Sobre a radiação, o Estado de Minas informa que as autoridades russas disseram que os depósitos de material físsil não foram ameaçados, que o Kremlin descartou riscos para a população e que a Rosatom declarou níveis normais, sem ameaça ao meio ambiente. A CBC News registra que as autoridades disseram não ter havido ameaça ao público e que a Agência Internacional de Energia Atômica pediu mais informações à Rússia. O Ministério de Emergências investiga as circunstâncias.",
-        "O Estado de Minas lembra que, no mesmo dia, drones ucranianos atingiram a região de Níjni Novgorod, onde fica Sarov, e que o governador regional disse que duas instalações industriais não identificadas foram danificadas em um ataque na madrugada de sexta-feira. As autoridades russas não ligaram o ataque ao incêndio, a Ucrânia não comentou, e não há confirmação de que ação militar ucraniana tenha causado o acidente. As outras fontes não citam essa possibilidade.",
-        "Sarov foi conhecida como Arzamas-16 e permanece uma cidade fechada, de acesso restrito, segundo o Observador e o Estado de Minas. O jornal mineiro lembra que foi ali, no instituto VNIIEF, que cientistas desenvolveram a RDS-1, a primeira bomba atômica soviética, testada com sucesso em 1949."
-      ],
-      "fontes": [
-        {
-          "nome": "Revista Oeste",
-          "url": "https://revistaoeste.com/mundo/incendio-em-centro-de-pesquisa-nuclear-da-russia-deixa-5-mortos/"
-        },
-        {
-          "nome": "Estado de Minas",
-          "url": "https://www.em.com.br/internacional/2026/12/7549060-incendio-em-centro-de-armas-nucleares-da-russia-deixa-cinco-mortos.html"
-        },
-        {
-          "nome": "CBC News",
-          "url": "https://www.cbc.ca/news/world/russia-nuclear-accident-workers-killed-9.7447695"
-        },
-        {
-          "nome": "Observador",
-          "url": "https://observador.pt/2026/12/04/cinco-mortos-num-incendio-em-instalacao-nuclear-russa"
-        }
-      ],
-      "imagem": {
-        "arquivo": "img/2026-12-05-mundo-2.jpg",
+        "arquivo": "img/2026-12-06-mundo-1.jpg",
         "legenda": "Ilustração gerada por IA",
         "credito": "Imagem gerada por IA (ChatGPT)"
       }
     },
     {
-      "secao": "Clima",
-      "titulo": "ONU diz que o El Niño atual é o mais forte já registrado e pode levar 49 milhões de pessoas à insegurança alimentar aguda",
-      "linhaFina": "O pico deve vir entre dezembro e janeiro, e o fenômeno pode seguir até maio. A OMM espera 2027 ainda mais quente que 2026.",
-      "resumo": "A Organização Meteorológica Mundial disse que o El Niño 2026/27 é o mais forte desde o início dos registros modernos, em 1950. FAO e PMA estimam até 49 milhões de pessoas a mais em insegurança alimentar aguda até o fim de 2027.",
+      "secao": "Mundo",
+      "titulo": "Kristersson é reeleito primeiro-ministro da Suécia à frente de governo minoritário",
+      "linhaFina": "Quase três meses após a eleição, ele governa com quatro partidos e 136 cadeiras",
+      "resumo": "O Parlamento sueco reelegeu Ulf Kristersson primeiro-ministro na segunda-feira (30), 78 dias depois da eleição. O governo é minoritário, com quatro partidos e 136 cadeiras, e fica fora a extrema direita.",
       "texto": [
-        "O El Niño de 2026/27 é o mais forte desde o início dos registros modernos, em 1950, segundo a Organização Meteorológica Mundial (OMM), em comunicado desta quinta-feira (3). A secretária-geral, Celeste Saulo, disse que o fenômeno “ultrapassa literalmente os limites de nossas escalas de monitoramento”, segundo O Povo. A FAO e o Programa Mundial de Alimentos estimam que ele pode levar mais 49 milhões de pessoas à insegurança alimentar aguda até o fim de 2027, em análise preliminar, segundo o ONU News.",
-        "O pico deve ocorrer entre dezembro e janeiro. O ONU News informa que a OMM espera uma anomalia de 3,8 °C no Pacífico em janeiro de 2027, ante cerca de 3 °C nos eventos anteriores. O Povo registra uma média recorde de 3,6 °C acima do normal nas águas equatoriais do Pacífico de dezembro a fevereiro. A probabilidade de as condições durarem até março de 2027 é próxima de 100%, e de 80% até maio.",
-        "Para as temperaturas, a OMM prevê que 2026 será um dos anos mais quentes já registrados e que 2027 pode ser ainda mais quente, segundo o ONU News. De dezembro a fevereiro, temperaturas acima da média são mais prováveis em quase todas as áreas de terra do planeta.",
-        "Os efeitos previstos variam por região, segundo o ONU News. Chuva forte e inundações são esperadas no leste da África, na Península Arábica, no sudeste da América do Sul e no norte do Caribe, entre outras áreas. Seca e calor são esperados no sul da África, no Sudeste Asiático, no norte da América do Sul, especialmente na Bacia Amazônica, e no sul da América Central. Peru e Equador já declararam emergência, e El Salvador, Honduras, Colômbia, Panamá e Fiji declararam desastre por escassez de água. Celeste Saulo disse que o fenômeno já causou perdas de “centenas de milhões de dólares” e pode trazer rupturas econômicas mais graves, segundo O Povo."
+        "O Parlamento da Suécia reelegeu Ulf Kristersson primeiro-ministro na segunda-feira (30 de novembro), quase três meses depois da eleição de 13 de setembro. A votação teve 127 votos a favor, 158 contra e 63 abstenções. Na Suécia, o primeiro-ministro só é barrado se 175 dos 349 deputados votarem contra, e por isso os 158 votos contrários não bastaram.",
+        "O novo governo é minoritário e reúne quatro partidos: Moderados, Centro, Democratas-Cristãos e Liberais, que juntos somam 136 cadeiras. Os Democratas da Suécia, de extrema direita, não participam. Eles apoiavam Kristersson desde 2022, e agora o governo depende de votos de fora da coalizão para aprovar suas propostas, segundo a Euronews.",
+        "A eleição de setembro terminou apertada: o bloco de esquerda fez 176 cadeiras, e o de direita, 173. Kristersson pediu demissão em 17 de setembro. O que mudou o jogo foi o Partido do Centro, que trocou de bloco e abriu caminho para a nova coalizão. A formação do governo levou 78 dias.",
+        "A Euronews, em espanhol, diz que Kristersson voltará a governar em minoria e dependerá dos votos da extrema direita. As reportagens não detalham quais partidos devem apoiar cada projeto, e este jornal não encontrou essa informação.",
+        "Governar em minoria significa que o governo não tem votos próprios para aprovar sozinho o orçamento e as leis: com 136 cadeiras em 349, ele precisa de apoio de partidos de fora em cada votação importante. O Riksdag, como se chama o Parlamento sueco, vota o nome do primeiro-ministro, e quem governa só cai se a maioria absoluta votar contra. Kristersson, do Partido Moderado, já era primeiro-ministro desde 2022 e continua no cargo. A diferença é que, desta vez, o partido de extrema direita não integra a coalizão de governo."
       ],
       "fontes": [
         {
-          "nome": "ONU News",
-          "url": "https://news.un.org/pt/story/2026/12/1855072"
+          "nome": "Euronews",
+          "url": "https://www.euronews.com/2026/11/30/swedish-lawmakers-elect-ulf-kristersson-to-second-term-as-prime-minister"
+        },
+        {
+          "nome": "Euronews (italiano)",
+          "url": "https://it.euronews.com/2026/11/30/svezia-ulf-kristersson-rieletto-primo-ministro-guidera-governo-di-minoranza"
         },
         {
           "nome": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/03/el-nino-mais-intenso-ja-observado-provavelmente-prosseguira-ate-maio-alerta-onu.html"
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/11/30/deputados-suecos-reelegem-premier-como-chefe-de-governo.html"
         },
         {
-          "nome": "Notícias Agrícolas",
-          "url": "https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/432445-el-nino-entra-para-a-historia-como-o-mais-intenso-desde-1950-e-deve-permanecer-ativo-ate-2027.html"
+          "nome": "Emol",
+          "url": "https://www.emol.com/noticias/Internacional/2026/11/30/1218629/ulf-kristersson-primer-ministro-suecia.html"
+        },
+        {
+          "nome": "TRT World",
+          "url": "https://www.trtworld.com/article/26a14bef1f78"
+        },
+        {
+          "nome": "Euronews (setembro)",
+          "url": "https://es.euronews.com/my-europe/2026/09/17/primer-ministro-sueco-ulf-kristersson-dimite-tras-victoria-izquierda-elecciones"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-05-mundo-3.jpg",
-        "legenda": "Ilustração gerada por IA",
-        "credito": "Imagem gerada por IA (ChatGPT)"
+        "arquivo": "img/2026-12-06-mundo-2.jpg",
+        "legenda": "Ulf Kristersson, primeiro-ministro da Suécia",
+        "credito": "Foto: divulgação"
       }
     },
     {
-      "secao": "Economia global",
-      "titulo": "Christine Lagarde será a próxima presidente do Fórum Econômico Mundial; ela deixa o BCE em fevereiro",
-      "linhaFina": "A posse, em março, depende do aval do Comitê de Ética do Banco Central Europeu.",
-      "resumo": "Christine Lagarde foi eleita a próxima presidente do Fórum Econômico Mundial. Ela deixa a presidência do Banco Central Europeu em fevereiro, e a posse em março depende de aval do comitê de ética do BCE.",
+      "secao": "Mundo",
+      "titulo": "Paris e Londres chamam de falsa a \"transcrição\" de conversa entre Macron e Burnham que a Rússia usa contra a Europa",
+      "linhaFina": "Texto falso sobre bloqueio de Kaliningrado e Crimeia circulou em mídia pró-Kremlin; Moscou convocou embaixadores",
+      "resumo": "França e Reino Unido dizem que é falsa uma suposta transcrição de conversa entre Emmanuel Macron e Andy Burnham. A Rússia convocou os embaixadores dos dois países e Lavrov disse que não negocia com eles.",
       "texto": [
-        "Christine Lagarde foi eleita a próxima presidente do Fórum Econômico Mundial, segundo a CNN Brasil e a Forbes Brasil. Ela preside o Banco Central Europeu (BCE) e deixa o banco em fevereiro, segundo o Poder360. A posse, em março, depende do aval do Comitê de Ética do BCE, segundo o mesmo veículo.",
-        "Aos 70 anos, Lagarde será a segunda pessoa a ocupar a presidência permanente do fórum em seus 55 anos de história, segundo a Bloomberg, em texto reproduzido pela La República. A CNN Brasil lembra que o fundador, Klaus Schwab, deixou o cargo em 2025 em meio a uma investigação sobre supostas condutas impróprias. Desde então, o fórum tem sido dirigido de forma interina, entre outros, pelos copresidentes Larry Fink, presidente-executivo da BlackRock, e André Hoffmann, vice-presidente da Roche, segundo a Bloomberg Línea e a Euronews.",
-        "A função principal é supervisionar a organização das reuniões anuais de Davos, na Suíça, segundo a Agência EFE. Lagarde, ex-diretora-gerente do Fundo Monetário Internacional (FMI), disse em 18 de novembro, no DealBook Summit, que continuaria no BCE até 7 de fevereiro e que não pretende se aposentar, segundo o BP Money, sem confirmar naquele momento o que faria depois."
+        "O governo francês e o britânico classificaram como falsa uma suposta transcrição de conversa entre o presidente Emmanuel Macron e o primeiro-ministro Andy Burnham, que circulou desde 2 de dezembro em mídia pró-Kremlin e em canais de Telegram. O texto fala em bloquear Kaliningrado e a Crimeia e em manter a Ucrânia na guerra até 2029. Paris e Londres negam que a conversa tenha existido.",
+        "O Ministério das Relações Exteriores da França ironizou o documento: o cabeçalho traz a data de 16 de outubro de 2008, e a pasta escreveu que a viagem no tempo existe. O texto apareceu primeiro em uma conta do Medium com 16 seguidores, em 1º de dezembro, segundo a Meduza.",
+        "A Meduza rastreou a origem até a Social Design Agency, consultoria que, segundo fontes próximas ao Kremlin, trabalha para a administração presidencial russa. Uma fonte disse ao veículo que a intenção era afastar a Europa das negociações de paz sobre a Ucrânia. É uma única fonte, e a informação não foi confirmada por outro veículo.",
+        "A Rússia usou o documento mesmo assim. Moscou convocou os embaixadores da França e do Reino Unido, em ato anunciado pela porta-voz Maria Zakharova, e o chanceler Serguei Lavrov afirmou que a Rússia não pode negociar com Macron nem com Burnham. O Kyiv Independent, em checagem sobre o caso, afirma que a Rússia transformou o falso documento em um susto de guerra sobre Kaliningrado, o enclave russo entre a Polônia e a Lituânia.",
+        "Este jornal não encontrou, até o fechamento, declaração do Kremlin admitindo que o texto seja falso. A avaliação de que o texto foi feito para afastar a Europa das negociações vem de uma fonte da Meduza, e não de documento público. O que está confirmado é o desmentido de Paris e de Londres, o cabeçalho com data de 2008 e a reação diplomática de Moscou."
       ],
       "fontes": [
         {
-          "nome": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/christine-lagarde-e-eleita-proxima-presidente-do-forum-economico-mundial/"
+          "nome": "Meduza (Paris e Londres)",
+          "url": "https://meduza.io/en/news/2026/12/03/russian-propaganda-doesn-t-warrant-a-response-paris-follows-london-in-calling-macron-burnham-conversation-fake"
         },
         {
-          "nome": "Forbes Brasil",
-          "url": "https://forbes.com.br/forbes-money/2026/12/christine-lagarde-e-eleita-proxima-presidente-do-forum-economico-mundial/"
+          "nome": "Meduza (embaixadores)",
+          "url": "https://meduza.io/en/news/2026/12/03/russia-summoned-the-french-and-british-ambassadors-to-its-foreign-ministry-over-a-fake-macron-burnham-conversation-about-blockading-crimea-and-the-baltic-exclave-of-kaliningrad"
         },
         {
-          "nome": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/christine-lagarde-vai-presidir-o-forum-economico-mundial/"
+          "nome": "Meduza (Lavrov)",
+          "url": "https://meduza.io/en/news/2026/12/04/russian-foreign-minister-ruled-out-talks-with-macron-and-burnham-citing-a-fake-transcript-of-the-two-plotting-to-blockade-kaliningrad-and-crimea"
         },
         {
-          "nome": "Bloomberg (via La República)",
-          "url": "https://www.larepublica.co/globoeconomia/lagarde-presidiria-el-foro-economico-mundial-tras-dejar-el-bce-4537675"
+          "nome": "Meduza (rastreio)",
+          "url": "https://meduza.io/en/feature/2026/12/03/meduza-traces-a-fake-macron-burnham-transcript-about-blockading-kaliningrad-to-kremlin-linked-consultants-a-source-says-it-was-meant-to-sideline-europe-in-ukraine-peace-talks"
         },
         {
-          "nome": "Bloomberg Línea",
-          "url": "https://www.bloomberglinea.com/mundo/christine-lagarde-sera-nombrada-presidenta-del-foro-economico-mundial-tras-su-salida-del-bce/"
+          "nome": "Kyiv Independent",
+          "url": "https://kyivindependent.com/fact-check-russia-turns-fake-macron-burnham-call-into-kaliningrad-war-scare/"
         },
         {
-          "nome": "Euronews",
-          "url": "https://es.euronews.com/my-europe/2026/08/23/la-presidenta-del-bce-christine-lagarde-lista-para-servir-al-wef-segun-un-informe"
-        },
-        {
-          "nome": "BP Money",
-          "url": "https://bpmoney.com.br/?p=437708"
-        },
-        {
-          "nome": "Agência EFE (Revista Mercado)",
-          "url": "https://revistamercado.do/money-invest/internacional-economia/christine-lagarde-presidencia-foro-economico-mundial-davos/"
+          "nome": "UNN",
+          "url": "https://unn.ua/en/news/time-travel-exists-frances-foreign-ministry-mocked-a-russian-fake-about-a-conversation-between-macron-and-burnham-regarding-crimea"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-05-mundo-4.jpg",
-        "legenda": "Christine Lagarde fala em sessão plenária do Parlamento Europeu sobre o relatório anual do BCE, em foto de arquivo",
-        "credito": "© União Europeia 2023– Fonte: PE",
-        "origem": "https://commons.wikimedia.org/wiki/File:European_Parliament_plenary_debate_on_the_ECB_Annual_Report_(52704884268).jpg",
-        "licenca": "https://creativecommons.org/licenses/by/4.0/",
-        "rotuloLicenca": "CC BY 4.0"
+        "arquivo": "img/2026-12-06-mundo-3.jpg",
+        "legenda": "Emmanuel Macron e Andy Burnham",
+        "credito": "Foto: divulgação"
       }
     }
   ],
   "cultura": [
     {
-      "secao": "Games",
-      "titulo": "The Game Awards terá show ao vivo com a trilha de GTA VI na quinta-feira, 10; o jogo lidera as indicações com oito",
-      "linhaFina": "A cerimônia começa às 21h30, no horário de Brasília. Ainda não se sabe quem vai se apresentar.",
-      "resumo": "A organização do The Game Awards anunciou um show especial chamado “The Music of Grand Theft Auto VI”. A cerimônia é na quinta-feira, 10, às 21h30 em Brasília. GTA VI tem oito indicações, incluindo Jogo do Ano.",
+      "secao": "Música",
+      "titulo": "Roger Waters fará show na posse de Lula em 5 de janeiro, e entidades judaicas criticam a escolha",
+      "linhaFina": "Planalto confirmou o músico na programação cultural; artista não cobrará cachê, segundo veículos",
+      "resumo": "O Planalto confirmou Roger Waters, cofundador do Pink Floyd, na programação cultural da posse de Lula, em 5 de janeiro de 2027. Entidades judaicas criticam a escolha. Os nomes dos demais artistas não foram confirmados.",
       "texto": [
-        "A organização do The Game Awards 2026 anunciou nesta sexta-feira (4) uma apresentação musical ao vivo dedicada a GTA VI, batizada de “The Music of Grand Theft Auto VI”, segundo o GameBlast, o Flow Games e o IGN Brasil. A cerimônia será na quinta-feira (10), às 21h30 no horário de Brasília, no Peacock Theater, em Los Angeles, segundo o Flow Games e a Fast Company Brasil.",
-        "Ainda não está claro quem vai tocar. O IGN e o GameSpot informam que a lista de artistas não foi divulgada, e o IGN levanta duas possibilidades: a dupla francesa Justice, que assina a trilha original, ou artistas que lançaram faixas inéditas no jogo. Segundo o site oficial da Rockstar, a trilha original, composta por Justice, chega às plataformas de streaming, CD e vinil em 11 de dezembro, com 30 faixas, e o álbum “Grand Theft Auto VI: The Album” reúne 34 faixas originais de artistas como Travis Scott, Yung Lean e Keith Richards.",
-        "GTA VI, lançado em 19 de novembro para PlayStation 5 e Xbox Series X e S, lidera as indicações com oito, o maior número da edição, segundo a Hypebeast e a Fast Company Brasil. Control Resonant e Resident Evil Requiem têm seis cada. O jogo concorre a Jogo do Ano, ao lado de 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem e The Legend of Zelda: Ocarina of Time, e também a Melhor Direção de Jogo, Narrativa, Direção de Arte, Trilha Sonora e Música, Direção de Áudio, Performance (com Manni L. Perez) e Ação e Aventura, segundo a Fast Company Brasil.",
-        "A votação é dividida entre um júri especializado, que responde por 90% do resultado, e os fãs, com 10%, segundo a Fast Company Brasil, que registra ainda que o streamer brasileiro Cellbit concorre a Criador de Conteúdo do Ano, contra CDawg, iShowSpeed, LilSimsie e OhnePixel. A transmissão será pelo YouTube, pela Twitch e, pela primeira vez, pelo Disney+, segundo a Rolling Stone Brasil."
+        "O Palácio do Planalto confirmou na quinta-feira (3) que o músico Roger Waters, cofundador do Pink Floyd, fará show na cerimônia de posse do presidente Lula, em 5 de janeiro de 2027, na Esplanada dos Ministérios, em Brasília. A organização espera mais de 500 mil pessoas, segundo as reportagens. O Planalto informou ainda que conversa com artistas brasileiros para completar a programação.",
+        "Segundo a coluna de Mônica Bergamo, na Folha, repercutida pelo Diário do Centro do Mundo, Waters se apresentará com a cantora palestina Mona Miari, sua banda e sua equipe técnica. O Diário de Pernambuco e o Correio Braziliense informam que ele não cobrará cachê. A Rolling Stone Brasil afirma que a primeira-dama, Janja, coordena a programação cultural.",
+        "A escolha provocou reação. Segundo a Poder360, a Confederação Israelita do Brasil e o grupo Judias e Judeus pela Democracia questionaram a presença do músico. A DW Brasil lembra que a Conib lamentou a escolha de um artista que é seguidamente acusado de antissemitismo. Segundo o Projeto Comprova, do Metrópoles, Waters apoia o BDS, movimento de boicote a Israel que, para muitos judeus, é uma forma de antissemitismo. Em maio de 2023, a polícia de Berlim anunciou investigação por incitação ao ódio depois que ele vestiu um uniforme de estilo nazista em um show, segundo a CartaCapital. Este jornal não encontrou, nas fontes consultadas, nota do Planalto nem resposta de Waters às entidades.",
+        "Outros nomes circularam antes do anúncio, entre eles Bad Bunny, Tom Morello e Manu Chao. O Omelete publicou em 24 de novembro que Bad Bunny e Waters estavam confirmados, citando o colunista Lauro Jardim, mas o bpmoney, no mesmo período, informou que não havia confirmação oficial. Até o fechamento desta edição, só Waters tem confirmação do Planalto, e os demais são especulação.",
+        "A programação cultural será parte da cerimônia de posse do quarto mandato de Lula, que antes disso recebe a diplomação do TSE, na quinta-feira (10). O Planalto informou que ainda negocia com artistas brasileiros e não divulgou o roteiro completo da programação."
       ],
       "fontes": [
         {
-          "nome": "GameBlast",
-          "url": "https://www.gameblast.com.br/2026/12/a-trilha-sonora-de-gta-vi-ganhara-show-exclusivo-no-the-game-awards-2026.html"
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/planalto-confirma-roger-waters-na-cerimonia-de-posse-de-lula"
         },
         {
-          "nome": "Flow Games",
-          "url": "https://flowgames.gg/the-game-awards-2026-tera-apresentacao-musical-gta-6/"
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/planalto-confirma-show-de-roger-waters-na-posse-de-lula/"
         },
         {
-          "nome": "IGN Brasil",
-          "url": "https://br.ign.com/grand-theft-auto-vi/158237/the-game-awards-2026-contara-com-performance-ao-vivo-da-trilha-sonora-de-gta-6"
+          "nome": "Poder360",
+          "url": "https://www.poder360.com.br/poder-governo/entidades-judaicas-criticam-show-de-roger-waters-na-posse-de-lula/"
         },
         {
-          "nome": "IGN",
-          "url": "https://www.ign.com/articles/the-game-awards-live-music-gta-6"
+          "nome": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/planalto-anuncia-roger-waters-na-posse-de-lula/a-80150170"
         },
         {
-          "nome": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/"
+          "nome": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11730670-roger-waters-e-confirmado-na-posse-de-lula-em-brasilia.html"
         },
         {
-          "nome": "Hypebeast",
-          "url": "https://hypebeast.com/2026/11/grand-theft-auto-6-nominations-the-game-awards-2026"
-        },
-        {
-          "nome": "Fast Company Brasil",
-          "url": "https://fastcompanybrasil.com/games/gta-6-oito-categorias-the-game-awards-concorrentes/"
+          "nome": "Diário do Centro do Mundo",
+          "url": "https://www.diariodocentrodomundo.com.br/roger-waters-fara-show-com-cantora-palestina-na-posse-de-lula/"
         },
         {
           "nome": "Rolling Stone Brasil",
-          "url": "https://rollingstone.com.br/?p=329331"
+          "url": "https://rollingstone.com.br/?p=328025"
         },
         {
-          "nome": "Rockstar Games (site oficial)",
-          "url": "https://www.rockstargames.com/fr/VI/music"
+          "nome": "Projeto Comprova (Metrópoles)",
+          "url": "https://www.metropoles.com/projeto-comprova/roger-waters-entenda-as-acusacoes-de-antissemitismo-contra-o-musico"
+        },
+        {
+          "nome": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/?p=350538"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-05-cultura-1.jpg",
-        "legenda": "Captura de GTA VI divulgada pela Rockstar Games",
-        "credito": "Divulgação/Rockstar Games",
-        "origem": "https://www.rockstargames.com/VI/media/screenshots",
-        "rotuloLicenca": "Material promocional oficial"
+        "arquivo": "img/2026-12-06-cultura-1.jpg",
+        "legenda": "Roger Waters, cofundador do Pink Floyd",
+        "credito": "Foto: divulgação"
       }
     },
     {
-      "secao": "Cinema",
-      "titulo": "“Homem-Aranha: Além do Aranhaverso” ganha primeiro trailer, apresentado no CCXP; estreia é no verão de 2027 nos EUA",
-      "linhaFina": "A Sony também divulgou teaser, pôster e detalhes da trama. O personagem Miles Morales volta ao lado do Prowler.",
-      "resumo": "A Sony mostrou o primeiro trailer de “Spider-Man: Beyond the Spider-Verse” no CCXP, no Brasil, com o dublador Shameik Moore e os diretores. O filme de animação estreia no próximo verão americano.",
+      "secao": "Games",
+      "titulo": "GTA 6 esgota o PS5 nas lojas dos EUA e a Sony registra recorde de consoles novos conectados",
+      "linhaFina": "Lançamento de 19 de novembro puxou a procura; no mercado de revenda, preço do PS5 Pro passa de US$ 1.200",
+      "resumo": "O lançamento de GTA 6, em 19 de novembro, esgotou o PS5 em grandes lojas dos Estados Unidos. A Sony diz que foi o maior número de consoles novos conectados em um dia, fora das festas de fim de ano.",
       "texto": [
-        "A Sony revelou o primeiro trailer de “Spider-Man: Beyond the Spider-Verse”, segundo o The Hollywood Reporter. O ator Shameik Moore, voz de Miles Morales, subiu ao palco do CCXP, no Brasil, com os diretores Bob Persichetti e Justin K. Thompson. A animação chega aos cinemas no próximo verão dos Estados Unidos, em 18 de junho de 2027, segundo o ComicBookMovie e o TheWrap.",
-        "O Polygon informa que a Sony divulgou também um novo teaser, um pôster e uma sinopse oficial, e que Miles Morales volta como Homem-Aranha ao lado do Prowler. A Variety registra que os produtores Phil Lord e Chris Miller falaram, após uma sessão do trailer em Los Angeles, sobre variantes antigas e novas do personagem. O roteiro é de Lord, Miller e David Callaham, segundo o ComicBookMovie.",
-        "O filme encerra a trilogia iniciada com “Homem-Aranha no Aranhaverso”. O TheWrap lembra que ele chega pouco mais de quatro anos depois de “Através do Aranhaverso” e que a estreia chegou a ser marcada para 29 de março de 2024. A data de 4 de junho de 2027 foi anunciada em 2025, no CinemaCon, e depois antecipada para 18 de junho, segundo o TechRadar.",
-        "As primeiras cenas haviam sido mostradas apenas a convidados. Segundo o TechRadar, a Sony exibiu em abril de 2026, no CinemaCon, em Las Vegas, os dois primeiros minutos do filme e uma sequência de trechos; o TheWrap descreve uma cena de Miles Morales contra Miles Morales. Segundo o The Hollywood Reporter, o trailer apresentado no CCXP é o primeiro do filme."
+        "O lançamento de GTA 6, em 19 de novembro, esgotou o PlayStation 5 na loja oficial PlayStation Direct, na Best Buy e na Amazon nos Estados Unidos, entre 24 e 25 de novembro. Parte da Europa e da Ásia também registrou falta de estoque, segundo o Notebookcheck. A procura chegou às vésperas da Black Friday.",
+        "A Sony informou que, entre 19 e 22 de novembro, houve o maior número de PS5 novos conectados em um único dia desde o lançamento do console, sem contar o fim de ano. Segundo a empresa, GTA 6 foi o primeiro jogo em 70% desses aparelhos. O GadgetReview, sem citar a fonte do cálculo, fala em vendas de unidades 2,4 vezes maiores do que um ano antes.",
+        "Com a falta de estoque, o preço de revenda subiu. O PS5 Pro, que custa US$ 899 na loja oficial, aparece à venda entre US$ 1.200 e US$ 1.300 em mercados de segunda mão, segundo o GadgetReview. Esses valores vêm de anúncios, e não de uma pesquisa oficial de preços.",
+        "A Sony vem de uma sequência de lojas sem estoque: Push Square, GGRecon e Critical Hits registram a falta do console em grandes varejistas americanos. As reportagens não informam quando o estoque de consoles será normalizado, e a Sony não deu previsão pública nos veículos consultados.",
+        "Para o jogador brasileiro, as fontes consultadas falam do mercado americano, europeu e asiático. Este jornal não encontrou informação sobre falta de estoque no Brasil. A falta de estoque foi registrada em lojas diferentes, entre elas PlayStation Direct, Best Buy e Amazon, e antes da Black Friday, segundo o Push Square e o Critical Hits. As reportagens não mencionam anúncio de reposição pela Sony. Os números de terceiros, como o do GadgetReview, não foram confirmados por outra fonte."
       ],
       "fontes": [
         {
-          "nome": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/spider-man-beyond-the-spider-verse-first-trailer-1236769770/"
+          "nome": "Push Square",
+          "url": "https://pushsquare.com/news/2026/11/gta-6-causes-ps5-consoles-to-sell-out-in-us-before-black-friday"
         },
         {
-          "nome": "Polygon",
-          "url": "https://www.polygon.com/spider-man-beyond-the-spider-verse-teaser-poster-official-synopsis/"
+          "nome": "GGRecon",
+          "url": "https://www.ggrecon.com/articles/ps5-sold-out-gta-6-launch/"
         },
         {
-          "nome": "Variety",
-          "url": "https://variety.com/2026/film/news/spider-man-beyond-the-spider-verse-phil-lord-chris-miller-1236962558/"
+          "nome": "Critical Hits",
+          "url": "https://criticalhits.com.br/games/gta-6-esgota-estoques-de-ps5-em-grandes-lojas-dos-eua-antes-da-black-friday/"
         },
         {
-          "nome": "ComicBookMovie",
-          "url": "https://comicbookmovie.com/spider_man/into-the-spider_verse/update-spider-man-beyond-the-spider-verse-trailer-release-date-revealed-as-spider-tracker-starts-glitching-a231273"
+          "nome": "Notebookcheck",
+          "url": "https://notebookcheck.net/GTA-6-release-date-causes-mass-PS5-console-shortage-before-Black-Friday-sales.1459434.0.html"
         },
         {
-          "nome": "TheWrap",
-          "url": "https://www.thewrap.com/creative-content/movies/spider-man-beyond-the-spider-verse-footage-description-cinemacon/"
-        },
-        {
-          "nome": "TechRadar",
-          "url": "https://www.techradar.com/streaming/entertainment/hope-this-doesnt-get-delayed-further-spider-man-beyond-the-spider-verse-footage-and-new-images-reveal-gets-overshadowed-by-ongoing-fan-concerns-about-its-current-launch-date"
+          "nome": "GadgetReview",
+          "url": "https://www.gadgetreview.com/?p=433750"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-05-cultura-2.jpg",
-        "legenda": "Imagem de Homem-Aranha: Além do Aranhaverso divulgada na cobertura oficial da CinemaCon",
-        "credito": "Divulgação/Sony Pictures",
-        "origem": "https://www.sony.com/en/SonyInfo/blog/2026/05/19/",
-        "rotuloLicenca": "Material promocional oficial"
+        "arquivo": "img/2026-12-06-cultura-2.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
       }
     }
   ],
   "tecnologia": [
     {
       "secao": "Tecnologia",
-      "titulo": "Nvidia atrasa o relatório trimestral à SEC, admite falhas em controles financeiros ligadas a vínculos pessoais de Jensen Huang e cai quase 8%",
-      "linhaFina": "É o primeiro atraso do formulário 10-Q desde 2006, segundo o AVNews. Huang depõe de novo no Congresso dos EUA na quinta-feira, 10.",
-      "resumo": "A Nvidia informou à SEC que não entregará no prazo o relatório trimestral 10-Q. A empresa identificou falhas nos controles de suas demonstrações financeiras, e as ações caíram quase 8% na sexta-feira, 4.",
+      "titulo": "Justiça libera lives do Discord no Brasil só para maiores de 18 anos, sob multa de até R$ 10 milhões",
+      "linhaFina": "Decisão desta quinta mantém a plataforma bloqueada para menores e contas sem idade verificada",
+      "resumo": "A Justiça Federal do DF autorizou a volta parcial das lives do Discord no Brasil, só para maiores de 18 anos com idade verificada. A plataforma segue bloqueada para menores. Há multa de até R$ 10 milhões se houver morte.",
       "texto": [
-        "A Nvidia comunicou nesta sexta-feira (4) que não entregará no prazo o formulário 10-Q, relatório trimestral exigido pela SEC, o regulador do mercado de capitais dos Estados Unidos, segundo o InfoMoney, a Exame e o Olhar Digital. A empresa divulgou os resultados do terceiro trimestre fiscal em 17 de novembro, mas ainda não apresentou o formulário, segundo o InfoMoney. As ações caíram quase 8% no pregão, segundo a Exame, e o AVNews registra uma queda de cerca de 1% a mais depois do fechamento, quando a empresa fez o anúncio.",
-        "Em documento enviado à SEC, a Nvidia diz ter identificado falhas nos controles internos sobre suas demonstrações financeiras. Segundo a Exame, a alta administração deixou de comunicar relacionamentos pessoais, como exigem as regras da empresa sobre conflitos de interesse, e as falhas estão ligadas a vínculos pessoais do presidente-executivo, Jensen Huang. O AVNews informa que a empresa reportou deficiências materiais nos controles do relatório financeiro e que está reavaliando suas divulgações à luz das audiências no Congresso desta semana e de questões ligadas a embarques de produtos em Taiwan.",
-        "O AVNews registra que, em 8 de novembro, o conselho abriu uma investigação sobre Huang para apurar se a relação dele com um ex-executivo da Megaspeed violou a lei americana ou o código de conduta e a política de conflito de interesses da Nvidia, e que os conselheiros independentes contrataram assessoria jurídica externa. O Olhar Digital informa que a investigação foi ampliada para Huang, outros executivos e possíveis violações de regras de exportação.",
-        "O AVNews registra que é a primeira vez que a Nvidia perde esse prazo desde 2006, quando a empresa precisou reapresentar balanços já publicados e recebeu um aviso da Nasdaq sobre possível retirada das ações da bolsa. As ações já haviam perdido 25% em novembro, o pior mês desde 2022, segundo a mesma fonte.",
-        "A CNN Brasil informa que Huang deve depor na quinta-feira (10) ao Comitê de Inteligência da Câmara dos Estados Unidos, a terceira vez que fala ao Capitólio. Falta saber quando a empresa entrega o relatório e qual será o resultado da investigação."
+        "A Justiça Federal do Distrito Federal autorizou na quinta-feira (3) a volta parcial das transmissões ao vivo do Discord no Brasil, apenas para maiores de 18 anos com idade verificada. A decisão é do juiz federal Waldemar Cláudio de Carvalho, da 14ª Vara, depois de audiência de conciliação com o Discord, a Agência Nacional de Proteção de Dados, a União e o Ministério Público Federal.",
+        "As lives estavam suspensas desde 12 de agosto de 2026 por decisão da ANPD, depois da morte de uma menina de 13 anos em julho, em Mato Grosso do Sul. A plataforma continua bloqueada para menores de 18 anos e para contas sem idade verificada. A decisão vale para a transmissão de vídeo, e não para todo o serviço.",
+        "A decisão prevê multa de R$ 1 milhão por transmissão de crimes que envolvam menores e de R$ 10 milhões se houver morte, segundo o Metrópoles e o Brasil 247, que cita o G1. A CNN Brasil informa que o Ciberlab, do Ministério da Justiça, vai receber relatórios mensais sobre as medidas de proteção.",
+        "Nem todos concordam que as proteções bastam. O SBT News registra que a ANPD afirmou que as salvaguardas apresentadas ainda eram insuficientes. A Advocacia-Geral da União move ação em que pede R$ 500 milhões ao Discord. Em 30 de setembro, outra decisão judicial já tinha exigido medidas imediatas de proteção, com multa diária de R$ 100 mil.",
+        "Para os pais, a regra prática é que contas de menores não acessam as lives. O que a decisão não resolve, segundo as reportagens, é como a verificação de idade será feita e quem fiscaliza no dia a dia. Este jornal não encontrou, nas fontes consultadas, como a verificação de idade será auditada. A decisão prevê relatórios mensais e multas, e a ANPD e o Ministério Público Federal participaram da audiência que levou ao acordo."
       ],
       "fontes": [
         {
-          "nome": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/nvidia-anuncia-que-a-divulgacao-do-relatorio-10-q-de-resultados-sera-adiada/"
+          "nome": "Band",
+          "url": "https://www.band.com.br/politica/justica-libera-lives-no-discord-so-para-maiores-de-18-anos-sob-multa"
         },
         {
-          "nome": "Exame",
-          "url": "https://exame.com/invest/mercados/nvidia-identifica-falhas-em-controles-financeiros-ligadas-a-vinculos-pessoais-de-jensen-huang/"
-        },
-        {
-          "nome": "Olhar Digital",
-          "url": "https://olhardigital.com.br/2026/12/04/pro/nvidia-admite-falhas-em-controles-financeiros-e-atrasa-relatorio-trimestral/"
-        },
-        {
-          "nome": "AVNews",
-          "url": "https://www.ativovirtual.com.br/avnews/artigos/nvidia-adia-10-q-e-cai-quase-8-1-vez-desde-2006"
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/justica-libera-lives-do-discord-para-maiores-de-18-anos"
         },
         {
           "nome": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/huang-deve-fazer-novo-depoimento-ao-congresso-dos-eua-na-quinta-feira-10/"
+          "url": "https://www.cnnbrasil.com.br/politica/justica-libera-lives-no-discord-para-maiores-de-18-anos/"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://metropoles.com/colunas/manoela-alcantara/justica-autoriza-discord-a-retomar-transmissoes-ao-vivo-so-para-adultos"
+        },
+        {
+          "nome": "Brasil 247",
+          "url": "https://brasil247.com/midia/justica-libera-lives-do-discord-para-adultos-e-preve-multas-de-ate-r-10-mi"
+        },
+        {
+          "nome": "Juristas",
+          "url": "https://juristas.com.br/noticias/justica-autoriza-retorno-parcial-das-lives-do-discord-para-maiores-de-18-anos-sob-medidas-de-protecao/"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-05-tecnologia-1.jpg",
-        "legenda": "Jensen Huang conversa com Josep Borrell em Santa Clara, nos Estados Unidos, em maio de 2024, em foto de arquivo",
-        "credito": "Peter Dasilva/União Europeia",
-        "origem": "https://commons.wikimedia.org/wiki/File:Josep_Borrell_with_NVIDIA_CEO_and_founder_Jensen_Huang_(2024).jpg",
-        "licenca": "https://creativecommons.org/licenses/by/4.0/",
-        "rotuloLicenca": "CC BY 4.0"
+        "arquivo": "img/2026-12-06-tecnologia-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
       }
     }
   ],
   "negocios": [
     {
       "secao": "Negócios",
-      "titulo": "Primeiros leilões de baterias do Brasil contratam cerca de 3 GW e preveem R$ 20,4 bilhões em investimentos; Nordeste fica com quase dois terços",
-      "linhaFina": "Foram 93 projetos e 20 grupos vencedores. O desconto médio sobre o preço máximo foi de 53,5%, segundo a NeoFeed.",
-      "resumo": "Os dois primeiros leilões de armazenamento de energia em baterias do país contrataram cerca de 3 gigawatts, com investimentos previstos de R$ 20,4 bilhões. A Bessin, ligada à Enerwatt, foi a maior vencedora.",
+      "titulo": "Wall Street passa a operar 23 horas por dia a partir deste domingo, com sessão noturna em cinco bolsas",
+      "linhaFina": "Pregão estendido começa às 21h no horário de Nova York; liquidez menor e ordens limitadas são os riscos citados",
+      "resumo": "Cinco bolsas americanas passam a negociar ações 23 horas por dia a partir deste domingo (6). A sessão noturna vai das 21h às 4h em Nova York, com restrições a ordens a mercado.",
       "texto": [
-        "Os primeiros leilões de baterias do Brasil somaram R$ 20,4 bilhões em investimentos previstos e cerca de 3 gigawatts (GW) de potência contratada, segundo a NeoFeed, a Bloomberg Línea e a pv magazine. Foram selecionados 93 projetos de 20 grupos, e o Nordeste ficou com 65% da potência, segundo a NeoFeed. A Bloomberg Línea soma 3,7 GW nos dois leilões, número maior que o das demais fontes.",
-        "O primeiro leilão, na quarta-feira (2), exigia conteúdo nacional nos equipamentos e contratou 2,1 GW em 69 projetos, com deságio médio de 53,58%, segundo a Tribuna do Sertão. O segundo, nesta sexta-feira (4), aceitou baterias importadas, durou cerca de três horas e contratou 824 megawatts (MW) em 24 ofertas de 13 empresas, com investimento previsto de R$ 5,5 bilhões. O preço de referência era de R$ 1,58 milhão por MW ao ano, e o deságio médio foi de 53,28%, o que levou o valor a R$ 738,1 mil por MW ao ano, segundo o mesmo jornal. A NeoFeed fala em desconto médio de 53,5%, que, segundo a CCEE, reduz em R$ 45 bilhões os custos de contratação ao longo de 15 anos.",
-        "A Bessin, ligada à goiana Enerwatt, foi a maior vencedora, com 540 MW em 18 projetos de 30 MW cada, nove em Irecê (Bahia) e nove em Araçuaí (Minas Gerais), e investimento de cerca de R$ 3,1 bilhões, segundo a NeoFeed e a Eixos. A Eixos observa que a CCEE divulga apenas os nomes das sociedades vencedoras, e a ligação com a Enerwatt vem de levantamentos da Absae e da NewCharge. Bessin, EDF e Engie ficaram com 41% da potência. A EDF tem 13 projetos na Bahia, em Minas Gerais e na Paraíba, e a Engie, dois complexos na Bahia (Campo Largo e Juazeiro), com R$ 1,94 bilhão previstos. A Neoenergia levou sete projetos, que somam 210 MW, segundo a NeoFeed.",
-        "No segundo leilão, os projetos se distribuíram por Pernambuco (6), Paraíba (5), Bahia (4), Minas Gerais (4), Ceará (2), Mato Grosso do Sul (2) e Goiás (1), segundo a Tribuna do Sertão. No total, a Bahia lidera com 720 MW, seguida de Pernambuco (360 MW), Ceará (352 MW), Piauí (270 MW) e Paraíba (242 MW), segundo a NeoFeed.",
-        "Os contratos duram 15 anos, com início de fornecimento em 1º de agosto de 2028, e somam R$ 39,1 bilhões antes dos reajustes, cerca de R$ 2,6 bilhões por ano, segundo a NeoFeed. O Operador Nacional do Sistema (ONS) decidirá quando as baterias serão acionadas. Os vencedores têm menos de dois anos para licenciar, instalar e conectar os equipamentos. A Bloomberg Línea explica que a contratação busca absorver o excesso de energia solar e eólica em períodos de sol e vento forte, quando o operador precisa restringir a geração renovável. Para a NeoFeed, o sucesso do leilão depende agora de transformar a contratação em projetos entregues."
+        "Cinco bolsas dos Estados Unidos passam a negociar ações 23 horas por dia a partir deste domingo (6): Nasdaq, NYSE Arca, Cboe EDGX, MEMX e 24X. A nova sessão noturna funciona das 21h às 4h no horário de Nova York, o que corresponde, em Brasília, a 23h até as 5h59, segundo a Bloomberg Línea. Há pausa de 20h às 21h, e a semana de negociação vai do domingo, 21h, até a sexta-feira, 20h.",
+        "A mudança é a do chamado 23/5, projeto da Nasdaq cujo regulamento a SEC, a comissão que regula o mercado americano, aprovou em 10 de abril de 2026. A Bolsa de Nova York, a NYSE propriamente dita, mantém o horário anterior. Para quem negocia a partir do Brasil, o primeiro pregão noturno cai na madrugada de segunda-feira (7).",
+        "Haverá restrições. Segundo a Euronews, a Nasdaq e a NYSE Arca não aceitam ordens a mercado na sessão noturna, aquelas em que o investidor compra ou vende pelo preço que estiver, e existem faixas de preço para limitar saltos. Os leilões de abertura e de fechamento continuam sendo o que define os preços oficiais do dia.",
+        "Os riscos citados nas reportagens são a liquidez e o spread. Liquidez é a facilidade de comprar ou vender sem mexer no preço, e spread é a diferença entre o preço de compra e o de venda. Em agosto de 2026, segundo a Russell, o pregão noturno respondia por 0,9% do volume diário negociado, ou seja, poucos negócios, o que tende a deixar o preço mais instável.",
+        "Chuck Mack, da Nasdaq, afirma que o comportamento dos investidores globais está mudando. A ideia é facilitar a negociação de investidores em países como Japão e Austrália durante o dia local, segundo a CNN Brasil. A conversão para o horário de Brasília deve ser conferida na corretora de cada investidor. Cada corretora define se oferece o horário novo aos clientes, e a conversão para Brasília muda com o horário de verão dos Estados Unidos."
       ],
       "fontes": [
         {
-          "nome": "NeoFeed",
-          "url": "https://neofeed.com.br/negocios/na-corrida-de-r-20-bilhoes-pelas-baterias-o-nordeste-sai-na-frente/"
-        },
-        {
-          "nome": "NeoFeed (vencedoras)",
-          "url": "https://neofeed.com.br/negocios/quem-sao-as-maiores-vencedoras-dos-primeiros-leiloes-de-baterias-no-brasil/"
-        },
-        {
           "nome": "Bloomberg Línea",
-          "url": "https://www.bloomberglinea.com.br/brasil/brasil-atrai-r-204-bi-em-investimentos-em-leiloes-de-armazenamento-de-energia/"
+          "url": "https://www.bloomberglinea.com.br/mercados/wall-street-funcionara-23-horas-por-dia-como-isso-funcionara-e-o-que-muda-para-os-investidores/"
         },
         {
-          "nome": "pv magazine Brasil",
-          "url": "http://www.pv-magazine-brasil.com/2026/12/04/bessin-edf-e-engie-lideram-contratacao-nos-primeiros-leiloes-de-baterias-do-brasil/"
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/wall-street-tera-pregao-de-23-horas-a-partir-de-domingo-entenda-o-que-muda/"
         },
         {
-          "nome": "Eixos",
-          "url": "https://eixos.com.br/energia-eletrica/projetos-bessin-levam-um-quarto-do-leilao-de-baterias/"
+          "nome": "Euronews",
+          "url": "https://euronews.com/2026/12/01/what-23-hour-trading-of-us-stocks-means-for-european-investors"
         },
         {
-          "nome": "Tribuna do Sertão",
-          "url": "https://www.tribunadosertao.com.br/financas/2026/12/04/1037223-segundo-leilao-de-baterias-registra-desagio-medio-de-5328-e-preve-investimento-de-r-204-bilhoes"
+          "nome": "AP (via El Nuevo Día)",
+          "url": "https://www.elnuevodia.com/negocios/economia/notas/cinco-bolsas-de-wall-street-negociaran-acciones-23-horas-al-dia/"
+        },
+        {
+          "nome": "247 Wall St.",
+          "url": "https://247wallst.com/investing/2026/11/30/nasdaq-and-nyse-arca-are-set-to-launch-23-hour-stock-trading-on-dec-6/"
+        },
+        {
+          "nome": "Nasdaq",
+          "url": "https://www.nasdaq.com/23-5-trading"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-05-negocios-1.jpg",
-        "legenda": "Sistema de armazenamento de energia em baterias do projeto Turner, em Pullman, nos Estados Unidos, em foto de arquivo",
-        "credito": "UniEnergy Technologies",
-        "origem": "https://commons.wikimedia.org/wiki/File:1_MW_4_MWh_Turner_Energy_Storage_Project_in_Pullman,_WA.jpg",
-        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rotuloLicenca": "CC BY-SA 4.0"
+        "arquivo": "img/2026-12-06-negocios-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
       }
     }
   ],
   "marketing": [
     {
       "secao": "Marketing e Publicidade",
-      "titulo": "Globo pede ao Cade que investigue a relação entre a Futebol Forte União, a LiveMode, a CazéTV e o YouTube",
-      "linhaFina": "O pedido foi feito por ofício. O Cade já analisa a venda coletiva de direitos de clubes do bloco.",
-      "resumo": "A Globo enviou um ofício ao Conselho Administrativo de Defesa Econômica pedindo que apure a relação comercial entre a Futebol Forte União e LiveMode, CazéTV e YouTube. O Cade já analisa o modelo de venda dos direitos de transmissão.",
+      "titulo": "Galeria.Holding lança o Studio Galeria, empresa de creative tech com R$ 30 milhões e 200 profissionais",
+      "linhaFina": "Nova operação diz não ser agência, não compra mídia e cobra por unidades de entrega, não por horas",
+      "resumo": "A Galeria.Holding lançou o Studio Galeria, empresa de tecnologia criativa com investimento de R$ 30 milhões e 200 profissionais. Ela não é agência, não compra mídia e cobra por entrega, não por hora trabalhada.",
       "texto": [
-        "A Globo enviou um ofício ao Conselho Administrativo de Defesa Econômica (Cade) pedindo a apuração da relação comercial entre a Futebol Forte União (FFU), liga formada por parte dos clubes das Séries A e B, e a LiveMode, a CazéTV e o YouTube, segundo o Meio & Mensagem. O documento foi noticiado inicialmente pelo F5, da Folha.",
-        "A emissora aponta três aspectos. O primeiro são ligações que chama de “opacas e profundas” entre FFU, a SME, a LiveMode e a CazéTV/YouTube/Google. O segundo é a concorrência: o Campeonato Brasileiro não tem ativo esportivo plenamente equiparável, o que, para a Globo, torna as questões “peculiares, ainda mais relevantes e urgentes”. O terceiro é a governança do condomínio dos clubes, cuja estrutura, segundo o ofício, confere “amplos poderes” à SME e à LiveMode, o que levanta preocupações sobre a liberdade dos clubes. A base da alegação é que a LiveMode detém 100% da CazéTV, canal que transmite o torneio, e também negocia parte dos direitos do campeonato.",
-        "Do outro lado, a Globo disse não comentar casos sub judice, e o YouTube também não quis comentar. A CazéTV/LiveMode refuta irregularidades, segundo o Meio & Mensagem. A SME pediu à LCA Consultoria Econômica um estudo, apresentado ao Cade em novembro, que concluiu que não houve favorecimento comercial à plataforma digital: ele comparou os contratos da Record e do YouTube (CazéTV) e apontou que o valor por unidade de audiência do digital seria superior ao da TV aberta.",
-        "O Meio & Mensagem informa que a Libra negociou com a Globo, num valor acima de R$ 1 bilhão, segundo o F5, e que a arrecadação média projetada da FFU é de R$ 1,7 bilhão por ano. A FFU adota um modelo multiplataforma: Record e CazéTV exibem um jogo por rodada, o Prime Video tem um jogo exclusivo, e a Globo mostra outros nove por rodada, oito deles exclusivos.",
-        "O caso já estava no Cade. Segundo o Netvasco, a chefia do órgão classificou o ato de concentração como “complexo”, o que exige investigação mais profunda, e deu dez dias para os envolvidos prestarem informações. Entre os pontos a analisar estão os contratos de longo prazo entre clubes e a SME, que prevê 50 anos e a compra de frações de até 20% dos direitos de arena, e as relações verticais entre o condomínio e a LiveMode. O blog Drible de Corpo, do Correio Braziliense, registrou em 23 de novembro que clubes e SME pediram ao Cade aval sem restrições ao modelo, com a SME tendo pago R$ 1,824 bilhão adiantados, e que a receita média de transmissão dos clubes da Série A no condomínio subiu 47%, de R$ 95 milhões para R$ 140 milhões em 2025, segundo a LCA."
+        "A Galeria.Holding lançou o Studio Galeria, sua 13ª empresa, voltada a creative tech, a produção de conteúdo e peças com apoio de tecnologia e inteligência artificial. O investimento é de R$ 30 milhões, e a operação reúne 200 profissionais: 120 no Brasil e 80 na América Latina, com bases em Buenos Aires e na Cidade do México. A sede, em São Paulo, tem 2 mil metros quadrados, com estúdios de foto e audiovisual.",
+        "Clientes como Itaú, McDonald's, Natura e Vivo já usam o estúdio, segundo o Meio & Mensagem e o Propmark. A empresa tem parceria com a Adobe, e a ferramenta Firefly entra no processo de criação. O diretor-geral é Daniel Martins.",
+        "O modelo comercial é o ponto mais incomum. O estúdio adota o que chama de modelo token-driven: o cliente contrata unidades de entrega, e não horas de trabalho, como numa agência tradicional. A manchete do NeoFeed resume a posição da empresa: não é agência e não compra mídia. Ou seja, ela vende produção, e a compra de mídia fica com outras empresas.",
+        "A Galeria.Holding projeta faturamento de R$ 2,8 bilhões em 2026, segundo informações já publicadas sobre o grupo. Este jornal não reconfirmou o número nas reportagens deste lançamento, e por isso ele deve ser lido como projeção da própria empresa.",
+        "Para o mercado, o recado é a mudança de cobrança. Quando o cliente paga por entrega, e não por hora, o ganho de velocidade da tecnologia entra no preço da entrega, e não em horas faturadas. As reportagens não informam quanto custa cada unidade de entrega. O Studio Galeria é a 13ª empresa do grupo, e o NeoFeed enquadra o lançamento como parte da aposta da Galeria.Holding em inteligência artificial e na América Latina, com equipe de 80 pessoas fora do Brasil."
       ],
       "fontes": [
         {
           "nome": "Meio & Mensagem",
-          "url": "https://www.meioemensagem.com.br/midia/globo-x-cazetv-por-que-a-disputa-foi-parar-no-cade"
+          "url": "https://www.meioemensagem.com.br/comunicacao/galeria-holding-investe-r-30-milhoes-em-estudio-de-tecnologia"
         },
         {
-          "nome": "Netvasco",
-          "url": "https://netvasco.com.br/n/394580/cade-investiga-relacao-de-clubes-da-ffu-com-a-sme-e-a-livemode"
+          "nome": "Propmark",
+          "url": "https://propmark.com.br/agencias/galeria-holding-lanca-empresa-de-creative-tech-para-grandes-marcas/"
         },
         {
-          "nome": "Correio Braziliense (Drible de Corpo)",
-          "url": "https://blogs.correiobraziliense.com.br/dribledecorpo/clubes-pedem-ao-cade-aval-sem-restricoes-para-negocio-bilionario/"
+          "nome": "NeoFeed",
+          "url": "https://neofeed.com.br/negocios/nao-e-agencia-e-nao-compra-midia-a-nova-aposta-da-galeria-holding-em-ia-e-na-america-latina/"
+        },
+        {
+          "nome": "AdNews",
+          "url": "https://adnews.com.br/post/galeria-holding-lanca-studio-galeria-com-200-profissionais-e-atuacao-em-tres-paises"
+        },
+        {
+          "nome": "Grandes Nomes da Propaganda",
+          "url": "https://grandesnomesdapropaganda.com.br/produtora/galeria-holding-apresenta-studio-galeria/"
+        },
+        {
+          "nome": "Abramark",
+          "url": "https://abramark.com.br/inteligemcia/negocios/galeria-holding-lanca-studio-galeria-com-200-profissionais/"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-05-marketing-1.jpg",
-        "legenda": "Ilustração gerada por IA",
-        "credito": "Imagem gerada por IA (ChatGPT)"
+        "arquivo": "img/2026-12-06-marketing-1.jpg",
+        "legenda": "Fachada do Studio Galeria",
+        "credito": "Foto: divulgação"
       }
     }
   ],
   "moda": [
     {
       "secao": "Moda",
-      "titulo": "Dior apresenta a coleção pre-fall 2027 na Biblioteca Antiga do Trinity College, em Dublin: o primeiro desfile da marca na Irlanda",
-      "linhaFina": "Jonathan Anderson, irlandês, mostra pela primeira vez no país uma coleção como diretor criativo da Dior. São mais de 60 silhuetas, segundo o Irish Times.",
-      "resumo": "A Dior apresentou nesta sexta-feira, 4, a coleção pre-fall 2027 no Trinity College, em Dublin. É o primeiro desfile da marca na Irlanda e a primeira vez que Jonathan Anderson mostra uma coleção no país onde começou a carreira.",
+      "titulo": "Air Jordan 7 OG \"Playoffs\" volta em 20 de fevereiro de 2027, no fim de semana do All-Star Game",
+      "linhaFina": "Cor de 1992 retorna pela primeira vez em 15 anos, por US$ 215, no aniversário de 35 anos do modelo",
+      "resumo": "A Nike e a Jordan Brand relançam o Air Jordan 7 OG \"Playoffs\", também chamado de Raptors, em 20 de fevereiro de 2027. O preço é de US$ 215, e a cor volta depois de 15 anos.",
       "texto": [
-        "A Dior apresentou nesta sexta-feira (4) a coleção pre-fall 2027 na Long Room, da Biblioteca Antiga do Trinity College, em Dublin, segundo a WWD e a Vogue. É o primeiro desfile da marca na Irlanda e a primeira vez que o diretor criativo, o irlandês Jonathan Anderson, apresenta uma coleção no país, segundo o Irish Times e a Hypebeast.",
-        "O Irish Times informa que a coleção reúne mais de 60 silhuetas para o outono-inverno 2027. Anderson disse, segundo o jornal, que mostrar a coleção no Trinity College é “um sonho que se realiza” e que começou a carreira em Dublin, o que torna a volta algo muito pessoal. O site Visit Trinity lembra que ele começou na loja Brown Thomas, na cidade, e que, em 2025, foi o primeiro estilista a ser nomeado patrono honorário da Sociedade Filosófica Universitária do Trinity.",
-        "O Irish Examiner registra que Anderson foi nomeado diretor criativo das linhas masculina, feminina e de alta-costura da Dior em 2025, e que um trevo de quatro folhas, motivo recorrente nas peças desde que ele assumiu, ilustrou o anúncio do desfile. O The Industry observa que o desfile em dezembro, num destino fora de Paris, marca uma mudança no formato do pre-fall em relação ao da antecessora, Maria Grazia Chiuri.",
-        "O local também é parte da notícia. A Long Room fica na Biblioteca Antiga, edifício do século 18, segundo o Irish Examiner, que abriga o Livro de Kells; o Trinity foi fundado em 1592, segundo a Tourism Ireland. O The Industry informa que o prédio fica aberto a visitantes até o fim de 2027, quando começam obras de restauração.",
-        "A Elle Brasil, a WWD e a Vogue já publicaram as resenhas da coleção. Esta edição registra o desfile e o local; a análise das peças fica com os críticos de moda."
+        "O Air Jordan 7 OG na cor conhecida como Playoffs, ou Raptors, volta às lojas em 20 de fevereiro de 2027, no fim de semana do All-Star Game da NBA, por US$ 215. O lançamento marca os 35 anos do modelo, e a venda será na Nike e em varejistas Jordan selecionados.",
+        "A cor original é de 1992 e foi um dos cinco lançamentos iniciais do Air Jordan 7, ao lado de Hare, Bordeaux, Cardinal e Olympic. Segundo a WWD, citada pelo luxe.digital, é o primeiro retorno em 15 anos. Versões retrô anteriores saíram em 2002 e 2012.",
+        "O Air Jordan 7 foi desenhado por Tinker Hatfield. Michael Jordan conquistou o segundo título da NBA usando o modelo. Nas imagens divulgadas por varejistas, o par tem nobuck, um couro com textura aveludada, na cor carvão, com detalhes pretos e o número 23 em vermelho.",
+        "Os veículos usam os nomes Playoffs e Raptors para a mesma combinação de cores, e por isso este jornal usa os dois. Sneaker News e Sole Retriever apontam a data de fevereiro, e as lojas ainda não divulgaram a data de início de venda no Brasil. Este jornal não encontrou preço em reais nem informação de distribuição brasileira.",
+        "A data coincide com o fim de semana do All-Star Game, segundo as reportagens, e os 35 anos do modelo são o motivo apontado para o relançamento. O que as fontes confirmam: data de 20 de fevereiro de 2027, preço de US$ 215, volta da cor de 1992 e aniversário de 35 anos do modelo. O que não informam: preço em reais, data de venda no Brasil e quantidade de pares. Quem pretende comprar no Brasil deve aguardar o anúncio dos varejistas locais."
       ],
       "fontes": [
         {
-          "nome": "WWD",
-          "url": "https://wwd.com/runway/pre-fall-2027/paris/christian-dior/review/"
+          "nome": "Kicks Crew",
+          "url": "https://www.kickscrew.com/blogs/sneakernews/air-jordan-7-playoffs-raptors-set-to-return-for-2027-all-star-weekend"
         },
         {
-          "nome": "Vogue",
-          "url": "https://www.vogue.com/slideshow/jonathan-andersons-homecoming-the-dior-designer-brings-his-pre-fall-2027-show-to-dublin"
+          "nome": "Crep Protect",
+          "url": "https://eu.crepprotect.com/pt/blogs/crepdaily/air-jordan-7-og-playoffs-returns-in-2027-for-the-sneaker-s-35th-anniversary"
         },
         {
-          "nome": "Irish Times",
-          "url": "https://www.irishtimes.com/life-style/fashion/2026/07/22/jonathan-anderson-to-present-dior-show-in-trinity-college/"
+          "nome": "Sole Retriever",
+          "url": "https://www.soleretriever.com/news/articles/air-jordan-7-retro-raptors-retailer-images"
         },
         {
-          "nome": "Hypebeast",
-          "url": "https://hypebeast.com/2026/7/dior-jonathan-anderson-stage-pre-fall-2027-show-trinity-college-dublin-ireland"
+          "nome": "luxe.digital",
+          "url": "https://luxe.digital/news/air-jordan-7-retro-og-playoffs-return/"
         },
         {
-          "nome": "Elle Brasil",
-          "url": "https://elle.com.br/desfiles/dior-pre-fall-2027"
+          "nome": "HotNewHipHop",
+          "url": "https://www.hotnewhiphop.com/1010641-air-jordan-7-playoffs-sneaker-news"
         },
         {
-          "nome": "Irish Examiner",
-          "url": "https://www.irishexaminer.com/lifestyle/fashionandbeauty/arid-41942859.html"
-        },
-        {
-          "nome": "Visit Trinity",
-          "url": "https://www.visittrinity.ie/blog/dior-to-host-pre-fall-2027-show-in-trinity-college-dublins-old-library/"
-        },
-        {
-          "nome": "The Industry",
-          "url": "https://www.theindustry.fashion/dior-pre-fall-2027-show-trinity-college-dublin/"
-        },
-        {
-          "nome": "Tourism Ireland",
-          "url": "https://www.tourismireland.com/international/en-us/news-releases/article/trinity-college-dublin-is-in-fashion-as-dior-s-jonathan-anderson-chooses-iconic-dublin-landmark-for-his-runway-show"
+          "nome": "Yardbarker",
+          "url": "https://www.yardbarker.com/nba/articles/air_jordan_7_raptors_returns_after_15_years_this_og_might_run_2027/s1_17615_43688016"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-05-moda-1.jpg",
-        "legenda": "Long Room da Biblioteca Antiga do Trinity College, em Dublin, em foto de arquivo",
-        "credito": "David Iliff",
-        "origem": "https://commons.wikimedia.org/wiki/File:Long_Room_Interior%2C_Trinity_College_Dublin%2C_Ireland_-_Diliff.jpg",
-        "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "rotuloLicenca": "CC BY-SA 3.0"
+        "arquivo": "img/2026-12-06-moda-1.jpg",
+        "legenda": "Air Jordan 7 OG",
+        "credito": "Foto: divulgação"
       }
     }
   ],
   "paraEntender": {
-    "titulo": "Como ler o julgamento da Dosimetria",
+    "titulo": "Como ler os termos da semana",
     "itens": [
-      "Plenário virtual. Os ministros registram os votos por escrito, num sistema eletrônico, dentro de um prazo, sem sessão ao vivo. Neste caso o prazo vai de 4 a 15 de dezembro, segundo a ACM Notícias.",
-      "Dosimetria. É o cálculo da pena: o juiz parte de uma base e soma ou subtrai agravantes e atenuantes. A lei muda essas regras para crimes contra a democracia e para a progressão de regime, segundo a Gazeta do Povo.",
-      "Constitucionalidade. Julgar se uma lei é constitucional é decidir se ela respeita a Constituição. Se o Supremo a declarar válida, ela deixa de estar suspensa, mas, segundo O Tempo, nenhuma redução de pena será automática.",
-      "Deságio. No leilão de baterias, é o desconto do preço fechado em relação ao preço máximo que o governo aceitava pagar. Quanto maior o deságio, menos o sistema elétrico paga.",
-      "FGC. O Fundo Garantidor de Créditos devolve depósitos, até um limite, quando um banco é liquidado. É mantido por contribuições das instituições financeiras."
+      "Plenário virtual. Os ministros do Supremo registram os votos por escrito, em um sistema eletrônico e dentro de um prazo, sem sessão ao vivo. Se um ministro pede vista ou destaque, o caso sai do sistema e volta para o plenário.",
+      "Ordem a mercado. É a ordem de comprar ou vender uma ação pelo preço que estiver na hora. Na sessão noturna de Wall Street, Nasdaq e NYSE Arca não aceitam esse tipo de ordem, segundo a Euronews.",
+      "Fiscalização orientativa. É quando o fiscal explica o erro e dá prazo para corrigir, sem multar de imediato. A CNI pede seis meses assim, no início da reforma tributária.",
+      "Medida provisória. É um ato do presidente com força de lei, que vale desde a publicação e precisa ser votado pelo Congresso em até 120 dias. O pacote às aéreas foi feito assim.",
+      "Tarifa Externa Comum. É o imposto de importação que os sócios do Mercosul cobram igual de produtos de fora do bloco. Lula e Milei querem revê-la, mas por caminhos diferentes."
     ]
   },
   "breves": [
     {
-      "texto": "Esporte. Tite deixa o Botafogo depois de pouco mais de dois meses no cargo e 11 jogos, após o rebaixamento à Série B. A rescisão deve ser assinada até segunda-feira (7), segundo a CNN Brasil e a Exame.",
+      "texto": "Economia. O IBGE informa que a pobreza caiu para 24,8% da população em 2025, o menor índice da série iniciada em 2012. São 52,8 milhões de pessoas, 3,4 milhões a menos do que em 2024, segundo a Síntese de Indicadores Sociais.",
+      "fonte": {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-pobreza-atinge-menor-valor-da-serie-historica"
+      }
+    },
+    {
+      "texto": "Apostas. Pesquisa da Febrafar indica que 97% dos apostadores pararam ou reduziram o jogo depois da proibição das bets. Os gastos acima de R$ 300 por mês caíram de 29,1% para 3,9% dos entrevistados, segundo a Forbes Brasil.",
+      "fonte": {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo"
+      }
+    },
+    {
+      "texto": "Tênis. O suíço Roger Federer e o brasileiro João Fonseca jogam neste sábado (5), no ginásio do Pacaembu, em São Paulo, em duelo inédito no Brasil. O evento faz parte do On Clubhouse Nights, segundo CNN Brasil e Meio & Mensagem.",
       "fonte": {
         "nome": "CNN Brasil",
-        "url": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/botafogo-chega-a-acordo-por-saida-de-tite-apos-rebaixamento-a-serie-b/"
+        "url": "https://www.cnnbrasil.com.br/esportes/tenis/joao-fonseca-x-federer-saiba-tudo-sobre-o-duelo-inedito-no-brasil/"
       }
     },
     {
-      "texto": "Tempo. O Inmet emitiu alerta laranja de tempestade para áreas de cinco Estados neste sábado (5), com chuva de até 60 milímetros por hora, segundo a Revista Oeste.",
+      "texto": "Governo. CNN Brasil e Correio da Manhã informam que Lula avalia chamar a deputada Gleisi Hoffmann para a Secom ou a Secretaria-Geral em 2027. A informação vem de fontes, não há decisão oficial, e este jornal não conseguiu confirmá-la com o Planalto.",
       "fonte": {
-        "nome": "Revista Oeste",
-        "url": "https://revistaoeste.com/brasil/inmet-alerta-para-tempestades-em-5-estados-2/"
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/lula-deve-chamar-gleisi-hoffmann-de-volta-ao-governo/"
       }
     },
     {
-      "texto": "Mercado. As bolsas dos Estados Unidos passam a funcionar 23 horas por dia a partir de domingo (6), com uma sessão noturna da Nasdaq, das 21h às 4h no horário de Nova York, segundo a Revista Oeste e o InfoMoney.",
+      "texto": "Clima. A B3 e o Ministério da Fazenda formalizaram na sexta-feira (4), em São Paulo, acordo de cooperação técnica para estruturar o mercado regulado de carbono no Brasil. A parceria é com a Secretaria Extraordinária do Mercado de Carbono.",
       "fonte": {
-        "nome": "InfoMoney",
-        "url": "https://www.infomoney.com.br/mercados/bolsas-de-ny-funcionarao-23-horas-por-dia-a-partir-de-domingo-entenda/"
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/b3-e-fazenda-iniciam-estudos-para-mercado-regulado-de-carbono"
       }
     },
     {
-      "texto": "Música. O Primavera Sound volta ao Brasil neste sábado (5) e no domingo (6), no Autódromo de Interlagos, com produção da Bonus Track e apresentação da Heineken, segundo o Meio & Mensagem.",
+      "texto": "Pirataria. A Ancine ordenou e a Anatel bloqueou mais de 300 sites de pirataria, em ação que envolveu outros 10 países e teve 90 mandados de busca e apreensão, segundo o Tecnoblog, a única fonte consultada.",
       "fonte": {
-        "nome": "Meio & Mensagem",
-        "url": "https://www.meioemensagem.com.br/marketing/o-que-as-marcas-estao-preparando-para-o-primavera-sound-2026"
-      }
-    },
-    {
-      "texto": "Patrocínio. A Honda fechou patrocínio com o Comitê Olímpico do Brasil, com exclusividade no setor automotivo até Los Angeles 2028, segundo o Propmark.",
-      "fonte": {
-        "nome": "Propmark",
-        "url": "https://propmark.com.br/anunciantes/honda-fecha-patrocinio-com-o-comite-olimpico-do-brasil/"
-      }
-    },
-    {
-      "texto": "Streaming. O Spotify Wrapped registrou 635 milhões de compartilhamentos em 24 horas, e mais de 225 milhões de usuários interagiram com o resumo, segundo a Forbes Brasil.",
-      "fonte": {
-        "nome": "Forbes Brasil",
-        "url": "https://forbes.com.br/forbes-tech/2026/12/spotify-wrapped-atinge-recorde-de-635-milhoes-de-compartilhamentos-em-24-horas/"
+        "nome": "Tecnoblog",
+        "url": "https://tecnoblog.net/noticias/ancine-ordena-e-anatel-bloqueia-mais-de-300-sites-de-pirataria/"
       }
     }
   ],
   "editorial": {
     "secao": "Editorial",
     "linhaFina": "Opinião",
-    "resumo": "O FGC afastou o presidente depois de 452 mensagens com Vorcaro. Nada está provado, mas quem garante o dinheiro dos depositantes precisa de distância dos bancos. A apuração tem de ser externa, rápida e pública.",
-    "titulo": "Quem garante o dinheiro dos outros precisa de distância",
+    "resumo": "O Supremo caminha para validar a Lei da Dosimetria, e o debate virou torcida. A pena justa tem medida, e ninguém a mede sozinho: nem quem condena, nem quem legisla, nem quem julga.",
+    "titulo": "A pena tem medida, e a medida não pertence a quem a aplica",
     "texto": [
-      "Entre 2023 e a liquidação do Banco Master, em novembro de 2025, o presidente do Fundo Garantidor de Créditos e o banqueiro Daniel Vorcaro trocaram 452 mensagens e 52 ligações, além de encontros, segundo O Tempo. Nesta sexta-feira, o conselho do FGC afastou o dirigente. É a decisão certa, e ela chegou depois de uma reportagem, não antes.",
-      "Ninguém provou ainda o que essas conversas significam. A piauí afirma que Daniel Lima orientou Vorcaro a buscar dinheiro do próprio fundo, e o FGC não confirmou isso. Lima diz estar à disposição para esclarecer. A apuração é o lugar de provar ou derrubar a acusação. Mas a existência de uma relação tão frequente já basta para discutir a regra.",
-      "O FGC é mantido por contribuições dos bancos e paga a conta quando um deles quebra. Quem ocupa a presidência de um fundo assim não deveria conversar com um banqueiro em dificuldade em tom de intimidade, e ainda menos sem avisar o conselho. A investigação precisa ser externa e rápida, e o resultado, público. Até lá, o afastamento é o mínimo."
+      "Cinco ministros do Supremo já votaram pela validade da Lei da Dosimetria, e metade do Brasil leu o placar como vitória e a outra metade como derrota. Foram 455 condenações pelo 8 de janeiro, e nenhuma muda sozinha: a Justiça vai recalcular caso a caso. Brasília transformou uma calculadora de pena em arquibancada, e isso diz mais sobre nós do que sobre a lei.",
+      "A pergunta que sobra, quando a torcida cansa, é quem mede a pena. A resposta deste editorial é que ninguém a mede sozinho. Quem legisla responde pelo limite, quem julga responde pela proporção, e quem condena responde por ter feito o que fez. Pena sem medida vira vingança, e perdão sem verdade vira cumplicidade.",
+      "Vale olhar o que a lei faz antes de torcer por ela ou contra ela. Quando vários crimes acontecem no mesmo contexto, as penas deixam de ser somadas, e vale a do crime mais grave, com aumento de um sexto a metade. Quem esteve apenas na multidão pode ter redução de um terço a dois terços, e a progressão de regime chega depois de um sexto da pena. Nada disso é desconto automático. A conta de cada condenado, inclusive a de Jair Bolsonaro, condenado a 27 anos e 3 meses, só sai de um recálculo feito pela Justiça. Quem promete ou teme um resultado antes disso está vendendo torcida.",
+      "As objeções à lei são sérias e merecem resposta, não deboche. A federação do PT diz que aplicar a lei a casos antigos é anistia indireta. A ABI diz que o texto esvazia o artigo da Constituição que trata de ações armadas contra a ordem constitucional. A ConJur lembra ainda um problema de forma: o texto deveria ter voltado à Casa iniciadora depois de alterado. Do outro lado, o argumento é que o Congresso tem o direito de definir como as penas se somam, e que a maior parte dos condenados eram réus sem antecedentes. Nenhum dos dois lados é tolo, e é por isso que ninguém deveria falar como se fosse.",
+      "Há também o caminho até aqui. A lei foi aprovada em dezembro de 2025, vetada por inteiro por Lula em janeiro e promulgada por Davi Alcolumbre em 8 de maio, depois que o veto foi derrubado em parte. No dia seguinte, Moraes suspendeu os efeitos. Foi quase um ano de empurra-empurra entre Planalto, Congresso e Supremo, cada um convencido de que protegia o país dos outros dois. Chegamos a dezembro com cinco votos registrados, cinco ministros ainda em silêncio e um prazo que corre até o dia 15.",
+      "A Escritura trata disso com uma imagem de feira: a balança enganosa é abominação, e o peso justo agrada a Deus. O texto não pergunta de que lado está o comerciante. Quem adultera o peso para favorecer o amigo e quem adultera para punir o inimigo estão fazendo a mesma coisa. Vale para o legislador que desenha a conta sob medida para quem lhe é próximo, e vale para o juiz que aperta a pena porque a causa é popular. A régua serve para todos ou não serve.",
+      "Por isso o voto de Nunes Marques e o de Moraes, mesmo no mesmo placar, dizem coisas diferentes. Nunes Marques defende que o Congresso pode suavizar regras e que o Judiciário não deve invadir essa esfera. Kuyper, que ensinava que cada esfera da vida tem autoridade própria, reconheceria a discussão: Congresso e tribunal disputando quem manda onde. Moraes valida a lei e põe um teto: nada de redução automática, nada de perdão por decreto. Os dois dizem proteger a Constituição, e o que se espera dos dois é que protejam também a proporção.",
+      "Quem foi à Praça dos Três Poderes para quebrar o que não era seu responde pelo que quebrou. E quem decide por quanto tempo vai responder deve usar a mesma régua que cobra dos outros. Calvino chamava o magistrado de servo de Deus, e servo não é dono da pena. O 8 de janeiro não se resolve com palmas nem com pedras. Resolve-se com uma sentença que caiba no tamanho do que foi feito."
     ]
   }
 }

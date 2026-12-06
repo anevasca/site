@@ -1,0 +1,770 @@
+{
+  "data": "2026-12-06",
+  "dataExtenso": "Domingo, 6 de dezembro de 2026",
+  "numero": 19,
+  "atualizadoEm": "05/12/2026, 22h00 (Brasília)",
+  "indicadores": [
+    {
+      "rotulo": "STF — Dosimetria",
+      "valor": "5 a 0",
+      "nota": "Placar do plenário virtual após o voto de Nunes Marques; julgamento vai até 15/12; Gazeta do Povo e InfoMoney"
+    },
+    {
+      "rotulo": "Dólar",
+      "valor": "acima de R$ 5,70",
+      "nota": "Fechamento de sexta, 04/12; sem pregão no sábado; Agência Brasil e InfoMoney"
+    },
+    {
+      "rotulo": "Ibovespa",
+      "valor": "cerca de 170,3 mil pts",
+      "nota": "Fechamento de sexta, 04/12; sem pregão no sábado; Agência Brasil e InfoMoney"
+    },
+    {
+      "rotulo": "Diplomação",
+      "valor": "10/12, 17h",
+      "nota": "Lula e Alckmin no TSE, depois da aprovação das contas; O Tempo e TV Sim Brasil"
+    }
+  ],
+  "manchete": {
+    "secao": "Política",
+    "titulo": "Nunes Marques vota pela validade da Lei da Dosimetria e placar no STF chega a 5 a 0",
+    "linhaFina": "Falta um voto para a maioria de seis; julgamento virtual segue até 15 de dezembro",
+    "resumo": "O ministro Nunes Marques votou neste sábado (5) pela validade integral da Lei da Dosimetria. O placar no plenário virtual do Supremo chega a 5 a 0. O julgamento vai até 15 de dezembro, e ainda faltam os votos de cinco ministros.",
+    "texto": [
+      "O ministro Nunes Marques votou neste sábado (5) pela constitucionalidade integral da Lei da Dosimetria, e o placar no plenário virtual do Supremo Tribunal Federal chega a 5 a 0. Antes dele, já tinham votado pela validade da lei o relator, Alexandre de Moraes, além de Dias Toffoli, Gilmar Mendes e Cristiano Zanin. Falta um voto para a maioria de seis, número citado pelas reportagens entre os dez ministros que participam do julgamento.",
+      "Ainda não votaram Edson Fachin, presidente da Corte, Cármen Lúcia, Luiz Fux, André Mendonça e Flávio Dino. A sessão termina às 23h59 do dia 15 de dezembro, a não ser que algum ministro peça vista ou destaque, o que interrompe o julgamento virtual. Segundo O Tempo, se o placar terminar em 5 a 5, as ações são rejeitadas e a norma continua valendo. Nenhum dos cinco que faltam tinha registrado voto até a publicação desta edição, na noite de sábado, e qualquer um deles ainda pode pedir mais tempo para analisar o caso.",
+      "No voto, Nunes Marques considerou improcedentes as quatro ações que questionam a Lei 15.402 de 2026, as ADIs 7966, 7967, 7968 e 7969. Para ele, derrubar a lei seria uma \"interferência desproporcional do Poder Judiciário na esfera da política criminal\". O ministro escreveu também que o Congresso criou regras mais brandas para pacificar e reconciliar o país depois do 8 de janeiro, e lembrou que a maior parte dos condenados eram réus sem antecedentes. Ele apoiou a decisão na separação entre os Poderes.",
+      "A lei muda a conta das penas. Quando vários crimes acontecem no mesmo contexto, as penas deixam de ser somadas: vale a do crime mais grave, com aumento de um sexto a metade. Foram 455 condenações pelo 8 de janeiro, e quem participou apenas da multidão pode ter redução de um terço a dois terços. A progressão de regime passa a valer depois de um sexto da pena, e trabalho ou estudo reduzem o tempo de prisão. Nada disso vira desconto automático: segundo o voto de Moraes, é a Justiça que recalcula cada caso. Jair Bolsonaro, condenado a 27 anos e 3 meses, não tem a pena reduzida pelo julgamento.",
+      "As ações foram apresentadas pela Associação Brasileira de Imprensa, pelo PDT, pelo PSOL com a Rede e pela federação Brasil da Esperança, de PT, PCdoB e PV. A federação do PT sustenta que aplicar a lei a casos antigos equivale a uma anistia indireta. A ABI afirma que o texto esvazia o artigo 5º, inciso XLIV, da Constituição, que trata de ações armadas contra a ordem constitucional. A ConJur registra ainda um argumento de forma: o texto deveria ter voltado à Casa iniciadora depois de alterado.",
+      "A lei foi aprovada em dezembro de 2025, vetada por inteiro por Lula em janeiro e promulgada em 8 de maio por Davi Alcolumbre, depois que o veto foi derrubado em parte. Moraes suspendeu os efeitos no dia seguinte, 9 de maio, e só agora o plenário decide. Moraes rejeitou o pedido de PSOL e Rede para que o caso fosse julgado em sessão presencial, e o julgamento foi marcado a pedido de Hugo Motta e Alcolumbre. A Constituição dá ao Supremo a palavra final sobre o assunto, e o resultado aparece só depois do último voto."
+    ],
+    "fontes": [
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/gazeta-agora/gazeta-agora-moraes-valida-lei-da-dosimetria-mas-impoe-trava-a-reducao-de-pena-de-bolsonaro/"
+      },
+      {
+        "nome": "InfoMoney",
+        "url": "https://infomoney.com.br/mercados/lei-dosimetria-stf-voto-nunes-marques"
+      },
+      {
+        "nome": "ND Mais",
+        "url": "https://ndmais.com.br/justica/lei-da-dosimetria-nunes-marques-stf-bolsonaro"
+      },
+      {
+        "nome": "Agência Brasil (via Hoje em Dia)",
+        "url": "https://www.hojeemdia.com.br/geral/seguindo-relator-nunes-marques-vota-a-favor-da-lei-da-dosimetria-1.1143555"
+      },
+      {
+        "nome": "O Tempo",
+        "url": "https://www.otempo.com.br/politica/judiciario/2026/12/4/placar-stf-julgamento-virtual-lei-da-dosimetria"
+      },
+      {
+        "nome": "ConJur",
+        "url": "https://www.conjur.com.br/?p=902393"
+      },
+      {
+        "nome": "Congresso em Foco",
+        "url": "https://www.congressoemfoco.com.br/noticia/132158/moraes-nega-pedido-do-psol-e-mantem-julgamento-virtual-da-dosimetria"
+      }
+    ],
+    "imagem": {
+      "arquivo": "img/2026-12-06-manchete.jpg",
+      "legenda": "Nunes Marques, ministro do STF",
+      "credito": "Foto: divulgação"
+    }
+  },
+  "destaques": [
+    {
+      "secao": "Economia",
+      "titulo": "CNI pede adiar para junho de 2027 o início da reforma tributária",
+      "linhaFina": "Indústria quer seis meses de fiscalização só orientativa; Receita mantém o cronograma",
+      "resumo": "A Confederação Nacional da Indústria pediu a Lula que o início da reforma tributária, previsto para 1º de janeiro de 2027, fique para junho. A Receita Federal mantém o calendário, e não há decisão do governo.",
+      "texto": [
+        "A Confederação Nacional da Indústria pediu na quinta-feira (3) que o início efetivo da reforma tributária, previsto para 1º de janeiro de 2027, seja adiado para junho do mesmo ano. O pedido foi feito pelo presidente da entidade, Ricardo Alban, ao presidente Lula e ao ministro da Fazenda, Dario Durigan, em ofício que também foi encaminhado ao Ministério do Desenvolvimento, Indústria, Comércio e Serviços.",
+        "A CNI propõe que, nos seis primeiros meses, a fiscalização seja apenas orientativa, sem punição para quem errar ao se adaptar às novas regras. Alban disse confiar que o governo vai aceitar a proposta. Até agora, porém, não há resposta oficial, e a Receita Federal mantém o cronograma original, segundo o SBT News.",
+        "A indústria diz apoiar a reforma. O argumento do pedido é outro: as pequenas e médias empresas, segundo a entidade, não estão preparadas para as novas regras, e o pedido diz buscar evitar impacto nas empresas. Uma fiscalização orientativa significa que o fiscal explica o erro e dá prazo para corrigir, em vez de multar de imediato.",
+        "Segundo A Crítica, o Palácio do Planalto estuda um programa de conformidade tributária amigável, que seria uma forma de acompanhar as empresas na transição sem aplicar punições logo no começo. A reportagem trata a ideia como estudo, e nenhuma das fontes consultadas informa que o governo tenha decidido por ela.",
+        "Para quem paga imposto, o pedido importa por um motivo prático. Faltam 26 dias para 1º de janeiro. Se o calendário seguir como está, as regras novas começam a valer nessa data, sem período de fiscalização só orientativa. Se a CNI for atendida, as empresas ganham um semestre de transição mais branda. A decisão cabe ao governo, e o Congresso não é citado nas fontes como parte do pedido. A CNI diz que a indústria apoia a reforma e pede apenas mais tempo. Este jornal não encontrou resposta pública do Ministério da Fazenda ao ofício até o fechamento desta edição."
+      ],
+      "fontes": [
+        {
+          "nome": "Portal da Indústria (CNI)",
+          "url": "https://noticias.portaldaindustria.com.br/noticias/economia/cni-pede-adiamento-da-implementacao-da-reforma-tributaria-para-junho-de-2027/"
+        },
+        {
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/cni-pede-adiamento-da-reforma-tributaria-para-junho-de-2027"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/brasil/cni-pede-adiamento-da-reforma-tributaria-ate-junho-para-evitar-impactos-nas-empresas/"
+        },
+        {
+          "nome": "A Tarde",
+          "url": "https://atarde.com.br/economia/cni-apela-a-lula-pelo-adiamento-da-reforma-tributaria-1411591"
+        },
+        {
+          "nome": "A Crítica",
+          "url": "https://acritica.net/economia/industria-pressiona-governo-cni-pede-adiamento-reforma-tributaria-2028/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-06-destaque-1.jpg",
+        "legenda": "Ricardo Alban, presidente da CNI",
+        "credito": "Foto: divulgação"
+      }
+    },
+    {
+      "secao": "Economia",
+      "titulo": "Governo lança pacote de R$ 3 bilhões em crédito e alívio de impostos para as companhias aéreas",
+      "linhaFina": "Lula assinou medidas provisórias na quinta-feira; custo do combustível pressiona o setor",
+      "resumo": "Lula assinou na quinta-feira (3) medidas provisórias com crédito de até R$ 3 bilhões para as companhias aéreas. O pacote mantém um imposto menor sobre o aluguel de aviões e adia tarifas de navegação.",
+      "texto": [
+        "O governo federal lançou na quinta-feira (3) um novo pacote de socorro às companhias aéreas, com linha de crédito de até R$ 3 bilhões para capital de giro em 2027. Lula assinou as medidas provisórias que formalizam a ajuda. O dinheiro vem de recursos do Fundo Nacional de Aviação Civil, operado pelo Banco do Brasil, com garantia da União, e os limites mudam conforme o tamanho de cada empresa. O crédito vale para a operação de 2027, ou seja, ajuda as empresas a pagar as contas do dia a dia no próximo ano.",
+        "A segunda parte do pacote é tributária. O imposto de renda retido na fonte sobre o aluguel de aeronaves e motores fica em 3% até o fim de 2027. Sem a medida, a alíquota voltaria a 15%, o que encareceria o arrendamento de aviões e motores. O pacote prevê ainda o adiamento do pagamento das tarifas de navegação aérea.",
+        "As reportagens ligam a ajuda ao custo do combustível, que pesa no preço das passagens. O Congresso em Foco descreve a medida provisória como um esforço para reduzir a pressão sobre as tarifas aéreas. Não é a primeira ajuda do ano: em junho, o governo editou uma medida provisória de R$ 8 bilhões e outra de R$ 1 bilhão para o setor.",
+        "Medida provisória tem força de lei assim que é publicada, mas perde a validade se o Congresso não a votar em até 120 dias. Por isso, o pacote ainda passa pela Câmara e pelo Senado. As fontes consultadas não informam se as companhias terão de cumprir contrapartidas, como manter rotas ou limitar aumentos, e este jornal não encontrou esse detalhe.",
+        "Quem voa deve acompanhar o efeito na ponta. O texto do pacote não promete queda de preços, e nenhuma fonte consultada garante que a economia obtida pelas empresas chegue ao valor das passagens. O Congresso em Foco descreve o objetivo como reduzir a pressão sobre os preços, que é diferente de baixá-los."
+      ],
+      "fontes": [
+        {
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/governo-lanca-novo-pacote-de-socorro-as-companhias-aereas"
+        },
+        {
+          "nome": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132165/lula-edita-mp-para-reduzir-pressao-sobre-precos-de-passagens-aereas"
+        },
+        {
+          "nome": "Agência Infra",
+          "url": "https://agenciainfra.com/blog/?p=51252"
+        },
+        {
+          "nome": "Acessa.com",
+          "url": "https://www.acessa.com/economia/2026/12/345466-governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-rs-3-bilhoes.html"
+        },
+        {
+          "nome": "O Liberal",
+          "url": "https://www.oliberal.com/economia/governo-lanca-pacote-de-ajuda-a-setor-aereo-com-linha-de-credito-de-r-3-bi-1.1201036"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/brasil/governo-anuncia-pacote-de-r-3-bilhoes-e-medidas-tributarias-para-socorrer-companhias-aereas/"
+        }
+      ]
+    },
+    {
+      "secao": "Trabalho",
+      "titulo": "Portaria define a escala 5x2 para jornalistas, telefonistas, radialistas e mais quatro grupos",
+      "linhaFina": "Regras valem para categorias com regime especial; compensação depende de convenção ou acordo coletivo",
+      "resumo": "O Ministério do Trabalho publicou a Portaria 2.141 com regras da escala 5x2 para sete grupos de regime especial, entre eles jornalistas e operadores de telemarketing. A compensação de horas depende de acordo coletivo.",
+      "texto": [
+        "O Ministério do Trabalho e Emprego publicou a Portaria 2.141 de 2026, assinada pelo ministro Luiz Marinho, com as regras da escala 5x2 para categorias de regime especial. O texto saiu em edição extra do Diário Oficial da União, entre quinta (3) e sexta-feira (4), conforme o veículo. Estão incluídos telefonistas, operadores de teleatendimento e telemarketing, jornalistas, radialistas, serviços auxiliares do transporte aéreo, minas de subsolo, artistas e técnicos de espetáculos.",
+        "Para essas categorias, a compensação de horas pode ser definida por convenção ou acordo coletivo, desde que o trabalhador tenha dois dias de descanso. A portaria também altera a Norma Regulamentadora 17, que trata de ergonomia. Gazeta Web informa que outras categorias, como motoristas de longa distância, petroleiros e trabalhadores embarcados, também são contempladas pelo texto.",
+        "No telemarketing, haverá transição. Entre 16 de dezembro de 2026 e 15 de dezembro de 2027, vale a transição prevista na portaria, e em 16 de dezembro de 2028 a jornada chega a 30 horas semanais, sem redução de salário. A data de 16 de dezembro marca ainda o início da primeira etapa do fim da escala 6x1, segundo as reportagens.",
+        "Na prática, a compensação não vem pronta: ela depende de convenção ou acordo coletivo, ou seja, de empresa e sindicato fecharem o combinado. As fontes consultadas não detalham o que vale para quem ainda não tem acordo, e este jornal não encontrou essa informação.",
+        "A norma ainda gera dúvidas. O Plantão Brasil informa que o Supremo analisa questões ligadas ao tema, e este jornal não encontrou o detalhe de quais pontos estão em discussão. Quem trabalha em uma das categorias deve consultar o sindicato antes de assumir que a nova escala já vale na empresa. As fontes divergem na conta: o SBT News fala em sete grupos de regime especial, e o título de A Rede fala em 12 categorias. Este jornal não encontrou a lista completa e, por isso, cita aqui apenas os sete grupos nomeados."
+      ],
+      "fontes": [
+        {
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/5x2-jornalistas-e-telefonistas-entram-nas-regras-especiais"
+        },
+        {
+          "nome": "Gazeta Web",
+          "url": "https://www.gazetaweb.com/noticias/brasil/governo-publica-portaria-sobre-escala-5x2-para-profissoes-com-regime-especial-953594"
+        },
+        {
+          "nome": "A Rede",
+          "url": "https://arede.info/cotidiano/697612/escala-5x2-governo-define-regras-especiais-para-12-categorias-profissionais-veja-o-que-muda"
+        },
+        {
+          "nome": "Portal de Notícias",
+          "url": "https://www.portaldenoticias.com.br/noticia/45422/sao-jeronimo-rs/economia/ministerio-do-trabalho-detalha-regras-da-escala-5x2-para-categorias-com-jornadas-especiais.html"
+        },
+        {
+          "nome": "TV Flórida USA",
+          "url": "https://tvfloridausa.com/2026/12/04/governo-inclui-jornalistas-artistas-e-telemarketing-em-regime-especial-da-escala-5x2/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-06-destaque-3.jpg",
+        "legenda": "Luiz Marinho, ministro do Trabalho",
+        "credito": "Foto: divulgação"
+      }
+    }
+  ],
+  "politica": [
+    {
+      "secao": "Política",
+      "titulo": "TSE aprova sem ressalvas as contas da campanha de Lula e Alckmin",
+      "linhaFina": "Decisão foi unânime e libera a diplomação, marcada para quinta-feira (10)",
+      "resumo": "O TSE aprovou por unanimidade, sem ressalvas, as contas da campanha de Lula e Geraldo Alckmin. A diplomação da chapa será na quinta-feira (10), às 17h.",
+      "texto": [
+        "O Tribunal Superior Eleitoral aprovou na sexta-feira (4), sem ressalvas, as contas da campanha de Luiz Inácio Lula da Silva e Geraldo Alckmin. A votação foi unânime, com sete votos, em sessão virtual extraordinária. O relator foi o ministro Dias Toffoli. A aprovação libera a diplomação da chapa, marcada para a quinta-feira (10), às 17h, na sede do TSE.",
+        "A campanha arrecadou R$ 138,2 milhões. A área técnica do tribunal tinha recomendado aprovar as contas com ressalvas e devolver R$ 1,08 milhão aos cofres públicos. A Procuradoria-Geral Eleitoral também pediu aprovação com ressalvas, mas calculou uma devolução menor, de R$ 394,8 mil. Os ministros decidiram não impor nenhuma das duas condições.",
+        "A principal divergência entre os órgãos de análise era de R$ 688,8 mil do Fundo Especial de Financiamento de Campanha, o fundo eleitoral, usados em conteúdo audiovisual sobre as agendas oficiais da campanha. A discussão era sobre a regularidade desse valor. O resultado final, segundo as reportagens, foi a aprovação sem ressalvas.",
+        "Aprovar com ressalvas significa aceitar as contas apontando falhas que não são graves o bastante para rejeitá-las, e muitas vezes com obrigação de devolver dinheiro. Aprovar sem ressalvas quer dizer que o tribunal não encontrou pendência a registrar. O Diário Carioca chegou a noticiar um placar de 4 a 0 em um momento da sessão, e as demais fontes consultadas informam o resultado final de 7 a 0.",
+        "A diplomação é o ato em que a Justiça Eleitoral certifica quem foi eleito, e é o passo formal antes da posse, marcada para 5 de janeiro de 2027, em Brasília. Com as contas aprovadas, não há pendência de prestação de contas da campanha no caminho da chapa, segundo as reportagens consultadas, que tratam a aprovação como condição para a cerimônia de quinta-feira."
+      ],
+      "fontes": [
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/judiciario/2026/12/4/tse-julga-nesta-sexta-contas-da-campanha-de-lula-e-alckmin-aprovacao-libera-diplomacao-da-chapa"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/eleicoes-2026/noticia/2026/12/05/tse-aprova-sem-ressalvas-contas-lula-alckmin"
+        },
+        {
+          "nome": "Fala News",
+          "url": "https://www.falanews.com.br/2026/12/tse-aprova-contas-campanha-lula-alckmin.html"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://cnnbrasil.com.br/politica/pge-defende-aprovacao-com-ressalvas-das-contas-de-lula-e-alckmin"
+        },
+        {
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/mpe-apoia-aprovacao-de-contas-da-chapa-de-lula-com-ressalvas"
+        },
+        {
+          "nome": "BH24 Horas",
+          "url": "https://bh24horas.com.br/politica/tse-alcanca-unanimidade-para-aprovar-contas-da-campanha-de-lula-e-alckmin/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-06-politica-1.jpg",
+        "legenda": "Lula e Alckmin em cerimônia oficial",
+        "credito": "Foto: divulgação"
+      }
+    },
+    {
+      "secao": "Política",
+      "titulo": "Cúpula do Mercosul termina sem acordo, e Lula diz que bloco cruzou a \"linha vermelha\"",
+      "linhaFina": "Milei assume a presidência rotativa por seis meses e defende negociar sozinho com outros países",
+      "resumo": "A 69ª cúpula do Mercosul, em Montevidéu, terminou sem acordo. Lula acusou sócios de violar o tratado ao negociar sozinhos com terceiros, e Milei assumiu a presidência do bloco.",
+      "texto": [
+        "A 69ª cúpula do Mercosul terminou na sexta-feira (4), em Montevidéu, sem acordo entre os presidentes sobre a possibilidade de cada país negociar sozinho com terceiros. Lula afirmou que a \"linha vermelha está sendo cruzada\" e acusou sócios do bloco de violar o artigo 1º do Tratado de Assunção. O presidente argentino, Javier Milei, assumiu a presidência rotativa por seis meses.",
+        "Segundo a Agência Brasil, Lula disse que acordos individuais com os Estados Unidos, os Emirados Árabes e outros violam a letra e o espírito do tratado. Ele ameaçou rever as regras de origem, os controles alfandegários e a Tarifa Externa Comum, que é o imposto de importação cobrado igual por todos os sócios de fora do bloco.",
+        "Milei defendeu o direito de cada país negociar por conta própria e também defende rever a Tarifa Externa Comum. O uruguaio Yamandú Orsi pediu flexibilidade. Participaram da cúpula Lula, Milei, Orsi, o paraguaio Pedro Alliana e o boliviano Rodrigo Paz.",
+        "Para o exportador brasileiro, a briga importa porque as regras de origem definem quando um produto pode circular dentro do bloco sem pagar imposto. O ND Mais examina o que a ameaça muda para quem exporta. Nenhuma das reportagens consultadas informa data para uma nova rodada de negociação, e a reunião terminou sem declaração conjunta que resolva o ponto central: se cada país pode fechar acordo comercial sozinho. Para Lula, a resposta é não, porque o tratado de 1991 criou uma união aduaneira. Para Milei, a resposta é sim.",
+        "O impasse ocorre entre os países que sentaram à mesa em Montevidéu.  Nos próximos seis meses, a presidência rotativa fica com Milei, que defende o caminho contrário ao de Lula. As declarações de Lula citadas aqui vêm da Agência Brasil; as de Milei, do SP Diário e do Mix Vale."
+      ],
+      "fontes": [
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/politica/2026/12/04/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras.html"
+        },
+        {
+          "nome": "ND Mais",
+          "url": "https://ndmais.com.br/mundo/cupula-do-mercosul-lula-ameaca-rever-regras-do-bloco-o-que-muda-para-o-exportador"
+        },
+        {
+          "nome": "SP Diário",
+          "url": "https://spdiario.com.br/noticias/mundo/milei-assume-a-presidencia-do-mercosul-em-meio-a-impasse-com-lula-sobre-acordos.html"
+        },
+        {
+          "nome": "Mix Vale",
+          "url": "https://www.mixvale.com.br/2026/12/05/lula-ameaca-rever-regras-de-origem-do-mercosul-milei-defende-acordos-proprios/"
+        },
+        {
+          "nome": "O Jacaré (Agência Brasil)",
+          "url": "https://www.ojacare.com.br/2026/12/04/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-06-politica-2.jpg",
+        "legenda": "Cúpula de Presidentes do Mercosul, em Montevidéu",
+        "credito": "Foto: divulgação"
+      }
+    }
+  ],
+  "mundo": [
+    {
+      "secao": "Mundo",
+      "titulo": "EUA marcam para este sábado o fuzilamento de Nidal Hasan, atirador de Fort Hood",
+      "linhaFina": "Seria a primeira execução militar americana em décadas; o desfecho não estava confirmado no fechamento",
+      "resumo": "O Exército dos Estados Unidos marcou para sábado (5) a execução por fuzilamento do ex-major Nidal Hasan, que matou 13 pessoas em Fort Hood em 2009. Até o fechamento desta edição, não encontramos confirmação de que ela tenha ocorrido.",
+      "texto": [
+        "O Exército dos Estados Unidos marcou para este sábado (5), às 13h no horário do Texas, 16h em Brasília, a execução por fuzilamento do ex-major Nidal Hasan, em Fort Hood. Até o fechamento desta edição, não encontramos nenhuma fonte que confirme que a execução foi cumprida, e por isso este texto trata o caso como marcado, não como concluído.",
+        "Hasan, de 56 anos, ex-psiquiatra do Exército, matou 13 pessoas e feriu outras 32 na base de Fort Hood, em 5 de novembro de 2009, segundo a BBC News Brasil. Alguns veículos contam 31 feridos. Ele foi condenado à morte por um tribunal militar em 2013. O presidente Donald Trump aprovou o pelotão de fuzilamento em 5 de outubro, segundo o porta-voz do Pentágono, Sean Parnell.",
+        "A data mudou. A execução estava prevista para quinta-feira (3), foi remarcada para sábado para que sobreviventes e familiares pudessem viajar como testemunhas, e a defesa pediu na quarta (2) que a Suprema Corte a suspendesse. A defesa alega que Hasan nunca teve a chance de pedir habeas corpus à Justiça federal com ajuda de advogados. O Departamento de Justiça respondeu que a condenação já passou por ampla revisão. A CNN Brasil informa que a Suprema Corte rejeitou o recurso e manteve a execução.",
+        "Se for cumprida, será a primeira execução decorrente de condenação da Justiça militar dos Estados Unidos em décadas. Os veículos divergem na conta: AP, ABC e Fox falam em primeira desde 1961, quando um soldado foi enforcado, e a BBC News Brasil fala em primeiro militar fuzilado desde 1945. A última execução por fuzilamento foi a do soldado Eddie Slovik, em 31 de janeiro de 1945, por deserção.",
+        "A defesa também afirma que houve influência indevida de comando no caso. A Gazeta do Povo informa que o governo chegou a dizer que transmitiria a execução e depois recuou. Hasan estava preso em Fort Leavenworth, no Kansas, um dos quatro presos no corredor da morte militar."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/mundo/justica-eua-reverte-suspensao-ex-militar-sera-fuzilado/"
+        },
+        {
+          "nome": "BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/ck8795e395jzo"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/suprema-corte-dos-eua-rejeita-recurso-e-mantem-execucao-de-nidal-hasan/"
+        },
+        {
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/mundo/eua-adiam-fuzilamento-de-ex-militar-para-sabado-5"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/exercito-dos-eua-se-prepara-para-executar-por-fuzilamento-nidal-hasan/"
+        },
+        {
+          "nome": "La Patilla",
+          "url": "https://lapatilla.com/2026/12/03/el-ejercito-de-eeuu-fija-para-el-5dic-la-ejecucion-de-nidal-hasan/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-06-mundo-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    },
+    {
+      "secao": "Mundo",
+      "titulo": "Kristersson é reeleito primeiro-ministro da Suécia à frente de governo minoritário",
+      "linhaFina": "Quase três meses após a eleição, ele governa com quatro partidos e 136 cadeiras",
+      "resumo": "O Parlamento sueco reelegeu Ulf Kristersson primeiro-ministro na segunda-feira (30), 78 dias depois da eleição. O governo é minoritário, com quatro partidos e 136 cadeiras, e fica fora a extrema direita.",
+      "texto": [
+        "O Parlamento da Suécia reelegeu Ulf Kristersson primeiro-ministro na segunda-feira (30 de novembro), quase três meses depois da eleição de 13 de setembro. A votação teve 127 votos a favor, 158 contra e 63 abstenções. Na Suécia, o primeiro-ministro só é barrado se 175 dos 349 deputados votarem contra, e por isso os 158 votos contrários não bastaram.",
+        "O novo governo é minoritário e reúne quatro partidos: Moderados, Centro, Democratas-Cristãos e Liberais, que juntos somam 136 cadeiras. Os Democratas da Suécia, de extrema direita, não participam. Eles apoiavam Kristersson desde 2022, e agora o governo depende de votos de fora da coalizão para aprovar suas propostas, segundo a Euronews.",
+        "A eleição de setembro terminou apertada: o bloco de esquerda fez 176 cadeiras, e o de direita, 173. Kristersson pediu demissão em 17 de setembro. O que mudou o jogo foi o Partido do Centro, que trocou de bloco e abriu caminho para a nova coalizão. A formação do governo levou 78 dias.",
+        "A Euronews, em espanhol, diz que Kristersson voltará a governar em minoria e dependerá dos votos da extrema direita. As reportagens não detalham quais partidos devem apoiar cada projeto, e este jornal não encontrou essa informação.",
+        "Governar em minoria significa que o governo não tem votos próprios para aprovar sozinho o orçamento e as leis: com 136 cadeiras em 349, ele precisa de apoio de partidos de fora em cada votação importante. O Riksdag, como se chama o Parlamento sueco, vota o nome do primeiro-ministro, e quem governa só cai se a maioria absoluta votar contra. Kristersson, do Partido Moderado, já era primeiro-ministro desde 2022 e continua no cargo. A diferença é que, desta vez, o partido de extrema direita não integra a coalizão de governo."
+      ],
+      "fontes": [
+        {
+          "nome": "Euronews",
+          "url": "https://www.euronews.com/2026/11/30/swedish-lawmakers-elect-ulf-kristersson-to-second-term-as-prime-minister"
+        },
+        {
+          "nome": "Euronews (italiano)",
+          "url": "https://it.euronews.com/2026/11/30/svezia-ulf-kristersson-rieletto-primo-ministro-guidera-governo-di-minoranza"
+        },
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/11/30/deputados-suecos-reelegem-premier-como-chefe-de-governo.html"
+        },
+        {
+          "nome": "Emol",
+          "url": "https://www.emol.com/noticias/Internacional/2026/11/30/1218629/ulf-kristersson-primer-ministro-suecia.html"
+        },
+        {
+          "nome": "TRT World",
+          "url": "https://www.trtworld.com/article/26a14bef1f78"
+        },
+        {
+          "nome": "Euronews (setembro)",
+          "url": "https://es.euronews.com/my-europe/2026/09/17/primer-ministro-sueco-ulf-kristersson-dimite-tras-victoria-izquierda-elecciones"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-06-mundo-2.jpg",
+        "legenda": "Ulf Kristersson, primeiro-ministro da Suécia",
+        "credito": "Foto: divulgação"
+      }
+    },
+    {
+      "secao": "Mundo",
+      "titulo": "Paris e Londres chamam de falsa a \"transcrição\" de conversa entre Macron e Burnham que a Rússia usa contra a Europa",
+      "linhaFina": "Texto falso sobre bloqueio de Kaliningrado e Crimeia circulou em mídia pró-Kremlin; Moscou convocou embaixadores",
+      "resumo": "França e Reino Unido dizem que é falsa uma suposta transcrição de conversa entre Emmanuel Macron e Andy Burnham. A Rússia convocou os embaixadores dos dois países e Lavrov disse que não negocia com eles.",
+      "texto": [
+        "O governo francês e o britânico classificaram como falsa uma suposta transcrição de conversa entre o presidente Emmanuel Macron e o primeiro-ministro Andy Burnham, que circulou desde 2 de dezembro em mídia pró-Kremlin e em canais de Telegram. O texto fala em bloquear Kaliningrado e a Crimeia e em manter a Ucrânia na guerra até 2029. Paris e Londres negam que a conversa tenha existido.",
+        "O Ministério das Relações Exteriores da França ironizou o documento: o cabeçalho traz a data de 16 de outubro de 2008, e a pasta escreveu que a viagem no tempo existe. O texto apareceu primeiro em uma conta do Medium com 16 seguidores, em 1º de dezembro, segundo a Meduza.",
+        "A Meduza rastreou a origem até a Social Design Agency, consultoria que, segundo fontes próximas ao Kremlin, trabalha para a administração presidencial russa. Uma fonte disse ao veículo que a intenção era afastar a Europa das negociações de paz sobre a Ucrânia. É uma única fonte, e a informação não foi confirmada por outro veículo.",
+        "A Rússia usou o documento mesmo assim. Moscou convocou os embaixadores da França e do Reino Unido, em ato anunciado pela porta-voz Maria Zakharova, e o chanceler Serguei Lavrov afirmou que a Rússia não pode negociar com Macron nem com Burnham. O Kyiv Independent, em checagem sobre o caso, afirma que a Rússia transformou o falso documento em um susto de guerra sobre Kaliningrado, o enclave russo entre a Polônia e a Lituânia.",
+        "Este jornal não encontrou, até o fechamento, declaração do Kremlin admitindo que o texto seja falso. A avaliação de que o texto foi feito para afastar a Europa das negociações vem de uma fonte da Meduza, e não de documento público. O que está confirmado é o desmentido de Paris e de Londres, o cabeçalho com data de 2008 e a reação diplomática de Moscou."
+      ],
+      "fontes": [
+        {
+          "nome": "Meduza (Paris e Londres)",
+          "url": "https://meduza.io/en/news/2026/12/03/russian-propaganda-doesn-t-warrant-a-response-paris-follows-london-in-calling-macron-burnham-conversation-fake"
+        },
+        {
+          "nome": "Meduza (embaixadores)",
+          "url": "https://meduza.io/en/news/2026/12/03/russia-summoned-the-french-and-british-ambassadors-to-its-foreign-ministry-over-a-fake-macron-burnham-conversation-about-blockading-crimea-and-the-baltic-exclave-of-kaliningrad"
+        },
+        {
+          "nome": "Meduza (Lavrov)",
+          "url": "https://meduza.io/en/news/2026/12/04/russian-foreign-minister-ruled-out-talks-with-macron-and-burnham-citing-a-fake-transcript-of-the-two-plotting-to-blockade-kaliningrad-and-crimea"
+        },
+        {
+          "nome": "Meduza (rastreio)",
+          "url": "https://meduza.io/en/feature/2026/12/03/meduza-traces-a-fake-macron-burnham-transcript-about-blockading-kaliningrad-to-kremlin-linked-consultants-a-source-says-it-was-meant-to-sideline-europe-in-ukraine-peace-talks"
+        },
+        {
+          "nome": "Kyiv Independent",
+          "url": "https://kyivindependent.com/fact-check-russia-turns-fake-macron-burnham-call-into-kaliningrad-war-scare/"
+        },
+        {
+          "nome": "UNN",
+          "url": "https://unn.ua/en/news/time-travel-exists-frances-foreign-ministry-mocked-a-russian-fake-about-a-conversation-between-macron-and-burnham-regarding-crimea"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-06-mundo-3.jpg",
+        "legenda": "Emmanuel Macron e Andy Burnham",
+        "credito": "Foto: divulgação"
+      }
+    }
+  ],
+  "cultura": [
+    {
+      "secao": "Música",
+      "titulo": "Roger Waters fará show na posse de Lula em 5 de janeiro, e entidades judaicas criticam a escolha",
+      "linhaFina": "Planalto confirmou o músico na programação cultural; artista não cobrará cachê, segundo veículos",
+      "resumo": "O Planalto confirmou Roger Waters, cofundador do Pink Floyd, na programação cultural da posse de Lula, em 5 de janeiro de 2027. Entidades judaicas criticam a escolha. Os nomes dos demais artistas não foram confirmados.",
+      "texto": [
+        "O Palácio do Planalto confirmou na quinta-feira (3) que o músico Roger Waters, cofundador do Pink Floyd, fará show na cerimônia de posse do presidente Lula, em 5 de janeiro de 2027, na Esplanada dos Ministérios, em Brasília. A organização espera mais de 500 mil pessoas, segundo as reportagens. O Planalto informou ainda que conversa com artistas brasileiros para completar a programação.",
+        "Segundo a coluna de Mônica Bergamo, na Folha, repercutida pelo Diário do Centro do Mundo, Waters se apresentará com a cantora palestina Mona Miari, sua banda e sua equipe técnica. O Diário de Pernambuco e o Correio Braziliense informam que ele não cobrará cachê. A Rolling Stone Brasil afirma que a primeira-dama, Janja, coordena a programação cultural.",
+        "A escolha provocou reação. Segundo a Poder360, a Confederação Israelita do Brasil e o grupo Judias e Judeus pela Democracia questionaram a presença do músico. A DW Brasil lembra que a Conib lamentou a escolha de um artista que é seguidamente acusado de antissemitismo. Segundo o Projeto Comprova, do Metrópoles, Waters apoia o BDS, movimento de boicote a Israel que, para muitos judeus, é uma forma de antissemitismo. Em maio de 2023, a polícia de Berlim anunciou investigação por incitação ao ódio depois que ele vestiu um uniforme de estilo nazista em um show, segundo a CartaCapital. Este jornal não encontrou, nas fontes consultadas, nota do Planalto nem resposta de Waters às entidades.",
+        "Outros nomes circularam antes do anúncio, entre eles Bad Bunny, Tom Morello e Manu Chao. O Omelete publicou em 24 de novembro que Bad Bunny e Waters estavam confirmados, citando o colunista Lauro Jardim, mas o bpmoney, no mesmo período, informou que não havia confirmação oficial. Até o fechamento desta edição, só Waters tem confirmação do Planalto, e os demais são especulação.",
+        "A programação cultural será parte da cerimônia de posse do quarto mandato de Lula, que antes disso recebe a diplomação do TSE, na quinta-feira (10). O Planalto informou que ainda negocia com artistas brasileiros e não divulgou o roteiro completo da programação."
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/planalto-confirma-roger-waters-na-cerimonia-de-posse-de-lula"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/planalto-confirma-show-de-roger-waters-na-posse-de-lula/"
+        },
+        {
+          "nome": "Poder360",
+          "url": "https://www.poder360.com.br/poder-governo/entidades-judaicas-criticam-show-de-roger-waters-na-posse-de-lula/"
+        },
+        {
+          "nome": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/planalto-anuncia-roger-waters-na-posse-de-lula/a-80150170"
+        },
+        {
+          "nome": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11730670-roger-waters-e-confirmado-na-posse-de-lula-em-brasilia.html"
+        },
+        {
+          "nome": "Diário do Centro do Mundo",
+          "url": "https://www.diariodocentrodomundo.com.br/roger-waters-fara-show-com-cantora-palestina-na-posse-de-lula/"
+        },
+        {
+          "nome": "Rolling Stone Brasil",
+          "url": "https://rollingstone.com.br/?p=328025"
+        },
+        {
+          "nome": "Projeto Comprova (Metrópoles)",
+          "url": "https://www.metropoles.com/projeto-comprova/roger-waters-entenda-as-acusacoes-de-antissemitismo-contra-o-musico"
+        },
+        {
+          "nome": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/?p=350538"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-06-cultura-1.jpg",
+        "legenda": "Roger Waters, cofundador do Pink Floyd",
+        "credito": "Foto: divulgação"
+      }
+    },
+    {
+      "secao": "Games",
+      "titulo": "GTA 6 esgota o PS5 nas lojas dos EUA e a Sony registra recorde de consoles novos conectados",
+      "linhaFina": "Lançamento de 19 de novembro puxou a procura; no mercado de revenda, preço do PS5 Pro passa de US$ 1.200",
+      "resumo": "O lançamento de GTA 6, em 19 de novembro, esgotou o PS5 em grandes lojas dos Estados Unidos. A Sony diz que foi o maior número de consoles novos conectados em um dia, fora das festas de fim de ano.",
+      "texto": [
+        "O lançamento de GTA 6, em 19 de novembro, esgotou o PlayStation 5 na loja oficial PlayStation Direct, na Best Buy e na Amazon nos Estados Unidos, entre 24 e 25 de novembro. Parte da Europa e da Ásia também registrou falta de estoque, segundo o Notebookcheck. A procura chegou às vésperas da Black Friday.",
+        "A Sony informou que, entre 19 e 22 de novembro, houve o maior número de PS5 novos conectados em um único dia desde o lançamento do console, sem contar o fim de ano. Segundo a empresa, GTA 6 foi o primeiro jogo em 70% desses aparelhos. O GadgetReview, sem citar a fonte do cálculo, fala em vendas de unidades 2,4 vezes maiores do que um ano antes.",
+        "Com a falta de estoque, o preço de revenda subiu. O PS5 Pro, que custa US$ 899 na loja oficial, aparece à venda entre US$ 1.200 e US$ 1.300 em mercados de segunda mão, segundo o GadgetReview. Esses valores vêm de anúncios, e não de uma pesquisa oficial de preços.",
+        "A Sony vem de uma sequência de lojas sem estoque: Push Square, GGRecon e Critical Hits registram a falta do console em grandes varejistas americanos. As reportagens não informam quando o estoque de consoles será normalizado, e a Sony não deu previsão pública nos veículos consultados.",
+        "Para o jogador brasileiro, as fontes consultadas falam do mercado americano, europeu e asiático. Este jornal não encontrou informação sobre falta de estoque no Brasil. A falta de estoque foi registrada em lojas diferentes, entre elas PlayStation Direct, Best Buy e Amazon, e antes da Black Friday, segundo o Push Square e o Critical Hits. As reportagens não mencionam anúncio de reposição pela Sony. Os números de terceiros, como o do GadgetReview, não foram confirmados por outra fonte."
+      ],
+      "fontes": [
+        {
+          "nome": "Push Square",
+          "url": "https://pushsquare.com/news/2026/11/gta-6-causes-ps5-consoles-to-sell-out-in-us-before-black-friday"
+        },
+        {
+          "nome": "GGRecon",
+          "url": "https://www.ggrecon.com/articles/ps5-sold-out-gta-6-launch/"
+        },
+        {
+          "nome": "Critical Hits",
+          "url": "https://criticalhits.com.br/games/gta-6-esgota-estoques-de-ps5-em-grandes-lojas-dos-eua-antes-da-black-friday/"
+        },
+        {
+          "nome": "Notebookcheck",
+          "url": "https://notebookcheck.net/GTA-6-release-date-causes-mass-PS5-console-shortage-before-Black-Friday-sales.1459434.0.html"
+        },
+        {
+          "nome": "GadgetReview",
+          "url": "https://www.gadgetreview.com/?p=433750"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-06-cultura-2.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "tecnologia": [
+    {
+      "secao": "Tecnologia",
+      "titulo": "Justiça libera lives do Discord no Brasil só para maiores de 18 anos, sob multa de até R$ 10 milhões",
+      "linhaFina": "Decisão desta quinta mantém a plataforma bloqueada para menores e contas sem idade verificada",
+      "resumo": "A Justiça Federal do DF autorizou a volta parcial das lives do Discord no Brasil, só para maiores de 18 anos com idade verificada. A plataforma segue bloqueada para menores. Há multa de até R$ 10 milhões se houver morte.",
+      "texto": [
+        "A Justiça Federal do Distrito Federal autorizou na quinta-feira (3) a volta parcial das transmissões ao vivo do Discord no Brasil, apenas para maiores de 18 anos com idade verificada. A decisão é do juiz federal Waldemar Cláudio de Carvalho, da 14ª Vara, depois de audiência de conciliação com o Discord, a Agência Nacional de Proteção de Dados, a União e o Ministério Público Federal.",
+        "As lives estavam suspensas desde 12 de agosto de 2026 por decisão da ANPD, depois da morte de uma menina de 13 anos em julho, em Mato Grosso do Sul. A plataforma continua bloqueada para menores de 18 anos e para contas sem idade verificada. A decisão vale para a transmissão de vídeo, e não para todo o serviço.",
+        "A decisão prevê multa de R$ 1 milhão por transmissão de crimes que envolvam menores e de R$ 10 milhões se houver morte, segundo o Metrópoles e o Brasil 247, que cita o G1. A CNN Brasil informa que o Ciberlab, do Ministério da Justiça, vai receber relatórios mensais sobre as medidas de proteção.",
+        "Nem todos concordam que as proteções bastam. O SBT News registra que a ANPD afirmou que as salvaguardas apresentadas ainda eram insuficientes. A Advocacia-Geral da União move ação em que pede R$ 500 milhões ao Discord. Em 30 de setembro, outra decisão judicial já tinha exigido medidas imediatas de proteção, com multa diária de R$ 100 mil.",
+        "Para os pais, a regra prática é que contas de menores não acessam as lives. O que a decisão não resolve, segundo as reportagens, é como a verificação de idade será feita e quem fiscaliza no dia a dia. Este jornal não encontrou, nas fontes consultadas, como a verificação de idade será auditada. A decisão prevê relatórios mensais e multas, e a ANPD e o Ministério Público Federal participaram da audiência que levou ao acordo."
+      ],
+      "fontes": [
+        {
+          "nome": "Band",
+          "url": "https://www.band.com.br/politica/justica-libera-lives-no-discord-so-para-maiores-de-18-anos-sob-multa"
+        },
+        {
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/justica-libera-lives-do-discord-para-maiores-de-18-anos"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/justica-libera-lives-no-discord-para-maiores-de-18-anos/"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://metropoles.com/colunas/manoela-alcantara/justica-autoriza-discord-a-retomar-transmissoes-ao-vivo-so-para-adultos"
+        },
+        {
+          "nome": "Brasil 247",
+          "url": "https://brasil247.com/midia/justica-libera-lives-do-discord-para-adultos-e-preve-multas-de-ate-r-10-mi"
+        },
+        {
+          "nome": "Juristas",
+          "url": "https://juristas.com.br/noticias/justica-autoriza-retorno-parcial-das-lives-do-discord-para-maiores-de-18-anos-sob-medidas-de-protecao/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-06-tecnologia-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "negocios": [
+    {
+      "secao": "Negócios",
+      "titulo": "Wall Street passa a operar 23 horas por dia a partir deste domingo, com sessão noturna em cinco bolsas",
+      "linhaFina": "Pregão estendido começa às 21h no horário de Nova York; liquidez menor e ordens limitadas são os riscos citados",
+      "resumo": "Cinco bolsas americanas passam a negociar ações 23 horas por dia a partir deste domingo (6). A sessão noturna vai das 21h às 4h em Nova York, com restrições a ordens a mercado.",
+      "texto": [
+        "Cinco bolsas dos Estados Unidos passam a negociar ações 23 horas por dia a partir deste domingo (6): Nasdaq, NYSE Arca, Cboe EDGX, MEMX e 24X. A nova sessão noturna funciona das 21h às 4h no horário de Nova York, o que corresponde, em Brasília, a 23h até as 5h59, segundo a Bloomberg Línea. Há pausa de 20h às 21h, e a semana de negociação vai do domingo, 21h, até a sexta-feira, 20h.",
+        "A mudança é a do chamado 23/5, projeto da Nasdaq cujo regulamento a SEC, a comissão que regula o mercado americano, aprovou em 10 de abril de 2026. A Bolsa de Nova York, a NYSE propriamente dita, mantém o horário anterior. Para quem negocia a partir do Brasil, o primeiro pregão noturno cai na madrugada de segunda-feira (7).",
+        "Haverá restrições. Segundo a Euronews, a Nasdaq e a NYSE Arca não aceitam ordens a mercado na sessão noturna, aquelas em que o investidor compra ou vende pelo preço que estiver, e existem faixas de preço para limitar saltos. Os leilões de abertura e de fechamento continuam sendo o que define os preços oficiais do dia.",
+        "Os riscos citados nas reportagens são a liquidez e o spread. Liquidez é a facilidade de comprar ou vender sem mexer no preço, e spread é a diferença entre o preço de compra e o de venda. Em agosto de 2026, segundo a Russell, o pregão noturno respondia por 0,9% do volume diário negociado, ou seja, poucos negócios, o que tende a deixar o preço mais instável.",
+        "Chuck Mack, da Nasdaq, afirma que o comportamento dos investidores globais está mudando. A ideia é facilitar a negociação de investidores em países como Japão e Austrália durante o dia local, segundo a CNN Brasil. A conversão para o horário de Brasília deve ser conferida na corretora de cada investidor. Cada corretora define se oferece o horário novo aos clientes, e a conversão para Brasília muda com o horário de verão dos Estados Unidos."
+      ],
+      "fontes": [
+        {
+          "nome": "Bloomberg Línea",
+          "url": "https://www.bloomberglinea.com.br/mercados/wall-street-funcionara-23-horas-por-dia-como-isso-funcionara-e-o-que-muda-para-os-investidores/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/wall-street-tera-pregao-de-23-horas-a-partir-de-domingo-entenda-o-que-muda/"
+        },
+        {
+          "nome": "Euronews",
+          "url": "https://euronews.com/2026/12/01/what-23-hour-trading-of-us-stocks-means-for-european-investors"
+        },
+        {
+          "nome": "AP (via El Nuevo Día)",
+          "url": "https://www.elnuevodia.com/negocios/economia/notas/cinco-bolsas-de-wall-street-negociaran-acciones-23-horas-al-dia/"
+        },
+        {
+          "nome": "247 Wall St.",
+          "url": "https://247wallst.com/investing/2026/11/30/nasdaq-and-nyse-arca-are-set-to-launch-23-hour-stock-trading-on-dec-6/"
+        },
+        {
+          "nome": "Nasdaq",
+          "url": "https://www.nasdaq.com/23-5-trading"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-06-negocios-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "marketing": [
+    {
+      "secao": "Marketing e Publicidade",
+      "titulo": "Galeria.Holding lança o Studio Galeria, empresa de creative tech com R$ 30 milhões e 200 profissionais",
+      "linhaFina": "Nova operação diz não ser agência, não compra mídia e cobra por unidades de entrega, não por horas",
+      "resumo": "A Galeria.Holding lançou o Studio Galeria, empresa de tecnologia criativa com investimento de R$ 30 milhões e 200 profissionais. Ela não é agência, não compra mídia e cobra por entrega, não por hora trabalhada.",
+      "texto": [
+        "A Galeria.Holding lançou o Studio Galeria, sua 13ª empresa, voltada a creative tech, a produção de conteúdo e peças com apoio de tecnologia e inteligência artificial. O investimento é de R$ 30 milhões, e a operação reúne 200 profissionais: 120 no Brasil e 80 na América Latina, com bases em Buenos Aires e na Cidade do México. A sede, em São Paulo, tem 2 mil metros quadrados, com estúdios de foto e audiovisual.",
+        "Clientes como Itaú, McDonald's, Natura e Vivo já usam o estúdio, segundo o Meio & Mensagem e o Propmark. A empresa tem parceria com a Adobe, e a ferramenta Firefly entra no processo de criação. O diretor-geral é Daniel Martins.",
+        "O modelo comercial é o ponto mais incomum. O estúdio adota o que chama de modelo token-driven: o cliente contrata unidades de entrega, e não horas de trabalho, como numa agência tradicional. A manchete do NeoFeed resume a posição da empresa: não é agência e não compra mídia. Ou seja, ela vende produção, e a compra de mídia fica com outras empresas.",
+        "A Galeria.Holding projeta faturamento de R$ 2,8 bilhões em 2026, segundo informações já publicadas sobre o grupo. Este jornal não reconfirmou o número nas reportagens deste lançamento, e por isso ele deve ser lido como projeção da própria empresa.",
+        "Para o mercado, o recado é a mudança de cobrança. Quando o cliente paga por entrega, e não por hora, o ganho de velocidade da tecnologia entra no preço da entrega, e não em horas faturadas. As reportagens não informam quanto custa cada unidade de entrega. O Studio Galeria é a 13ª empresa do grupo, e o NeoFeed enquadra o lançamento como parte da aposta da Galeria.Holding em inteligência artificial e na América Latina, com equipe de 80 pessoas fora do Brasil."
+      ],
+      "fontes": [
+        {
+          "nome": "Meio & Mensagem",
+          "url": "https://www.meioemensagem.com.br/comunicacao/galeria-holding-investe-r-30-milhoes-em-estudio-de-tecnologia"
+        },
+        {
+          "nome": "Propmark",
+          "url": "https://propmark.com.br/agencias/galeria-holding-lanca-empresa-de-creative-tech-para-grandes-marcas/"
+        },
+        {
+          "nome": "NeoFeed",
+          "url": "https://neofeed.com.br/negocios/nao-e-agencia-e-nao-compra-midia-a-nova-aposta-da-galeria-holding-em-ia-e-na-america-latina/"
+        },
+        {
+          "nome": "AdNews",
+          "url": "https://adnews.com.br/post/galeria-holding-lanca-studio-galeria-com-200-profissionais-e-atuacao-em-tres-paises"
+        },
+        {
+          "nome": "Grandes Nomes da Propaganda",
+          "url": "https://grandesnomesdapropaganda.com.br/produtora/galeria-holding-apresenta-studio-galeria/"
+        },
+        {
+          "nome": "Abramark",
+          "url": "https://abramark.com.br/inteligemcia/negocios/galeria-holding-lanca-studio-galeria-com-200-profissionais/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-06-marketing-1.jpg",
+        "legenda": "Fachada do Studio Galeria",
+        "credito": "Foto: divulgação"
+      }
+    }
+  ],
+  "moda": [
+    {
+      "secao": "Moda",
+      "titulo": "Air Jordan 7 OG \"Playoffs\" volta em 20 de fevereiro de 2027, no fim de semana do All-Star Game",
+      "linhaFina": "Cor de 1992 retorna pela primeira vez em 15 anos, por US$ 215, no aniversário de 35 anos do modelo",
+      "resumo": "A Nike e a Jordan Brand relançam o Air Jordan 7 OG \"Playoffs\", também chamado de Raptors, em 20 de fevereiro de 2027. O preço é de US$ 215, e a cor volta depois de 15 anos.",
+      "texto": [
+        "O Air Jordan 7 OG na cor conhecida como Playoffs, ou Raptors, volta às lojas em 20 de fevereiro de 2027, no fim de semana do All-Star Game da NBA, por US$ 215. O lançamento marca os 35 anos do modelo, e a venda será na Nike e em varejistas Jordan selecionados.",
+        "A cor original é de 1992 e foi um dos cinco lançamentos iniciais do Air Jordan 7, ao lado de Hare, Bordeaux, Cardinal e Olympic. Segundo a WWD, citada pelo luxe.digital, é o primeiro retorno em 15 anos. Versões retrô anteriores saíram em 2002 e 2012.",
+        "O Air Jordan 7 foi desenhado por Tinker Hatfield. Michael Jordan conquistou o segundo título da NBA usando o modelo. Nas imagens divulgadas por varejistas, o par tem nobuck, um couro com textura aveludada, na cor carvão, com detalhes pretos e o número 23 em vermelho.",
+        "Os veículos usam os nomes Playoffs e Raptors para a mesma combinação de cores, e por isso este jornal usa os dois. Sneaker News e Sole Retriever apontam a data de fevereiro, e as lojas ainda não divulgaram a data de início de venda no Brasil. Este jornal não encontrou preço em reais nem informação de distribuição brasileira.",
+        "A data coincide com o fim de semana do All-Star Game, segundo as reportagens, e os 35 anos do modelo são o motivo apontado para o relançamento. O que as fontes confirmam: data de 20 de fevereiro de 2027, preço de US$ 215, volta da cor de 1992 e aniversário de 35 anos do modelo. O que não informam: preço em reais, data de venda no Brasil e quantidade de pares. Quem pretende comprar no Brasil deve aguardar o anúncio dos varejistas locais."
+      ],
+      "fontes": [
+        {
+          "nome": "Kicks Crew",
+          "url": "https://www.kickscrew.com/blogs/sneakernews/air-jordan-7-playoffs-raptors-set-to-return-for-2027-all-star-weekend"
+        },
+        {
+          "nome": "Crep Protect",
+          "url": "https://eu.crepprotect.com/pt/blogs/crepdaily/air-jordan-7-og-playoffs-returns-in-2027-for-the-sneaker-s-35th-anniversary"
+        },
+        {
+          "nome": "Sole Retriever",
+          "url": "https://www.soleretriever.com/news/articles/air-jordan-7-retro-raptors-retailer-images"
+        },
+        {
+          "nome": "luxe.digital",
+          "url": "https://luxe.digital/news/air-jordan-7-retro-og-playoffs-return/"
+        },
+        {
+          "nome": "HotNewHipHop",
+          "url": "https://www.hotnewhiphop.com/1010641-air-jordan-7-playoffs-sneaker-news"
+        },
+        {
+          "nome": "Yardbarker",
+          "url": "https://www.yardbarker.com/nba/articles/air_jordan_7_raptors_returns_after_15_years_this_og_might_run_2027/s1_17615_43688016"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-06-moda-1.jpg",
+        "legenda": "Air Jordan 7 OG",
+        "credito": "Foto: divulgação"
+      }
+    }
+  ],
+  "paraEntender": {
+    "titulo": "Como ler os termos da semana",
+    "itens": [
+      "Plenário virtual. Os ministros do Supremo registram os votos por escrito, em um sistema eletrônico e dentro de um prazo, sem sessão ao vivo. Se um ministro pede vista ou destaque, o caso sai do sistema e volta para o plenário.",
+      "Ordem a mercado. É a ordem de comprar ou vender uma ação pelo preço que estiver na hora. Na sessão noturna de Wall Street, Nasdaq e NYSE Arca não aceitam esse tipo de ordem, segundo a Euronews.",
+      "Fiscalização orientativa. É quando o fiscal explica o erro e dá prazo para corrigir, sem multar de imediato. A CNI pede seis meses assim, no início da reforma tributária.",
+      "Medida provisória. É um ato do presidente com força de lei, que vale desde a publicação e precisa ser votado pelo Congresso em até 120 dias. O pacote às aéreas foi feito assim.",
+      "Tarifa Externa Comum. É o imposto de importação que os sócios do Mercosul cobram igual de produtos de fora do bloco. Lula e Milei querem revê-la, mas por caminhos diferentes."
+    ]
+  },
+  "breves": [
+    {
+      "texto": "Economia. O IBGE informa que a pobreza caiu para 24,8% da população em 2025, o menor índice da série iniciada em 2012. São 52,8 milhões de pessoas, 3,4 milhões a menos do que em 2024, segundo a Síntese de Indicadores Sociais.",
+      "fonte": {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-pobreza-atinge-menor-valor-da-serie-historica"
+      }
+    },
+    {
+      "texto": "Apostas. Pesquisa da Febrafar indica que 97% dos apostadores pararam ou reduziram o jogo depois da proibição das bets. Os gastos acima de R$ 300 por mês caíram de 29,1% para 3,9% dos entrevistados, segundo a Forbes Brasil.",
+      "fonte": {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo"
+      }
+    },
+    {
+      "texto": "Tênis. O suíço Roger Federer e o brasileiro João Fonseca jogam neste sábado (5), no ginásio do Pacaembu, em São Paulo, em duelo inédito no Brasil. O evento faz parte do On Clubhouse Nights, segundo CNN Brasil e Meio & Mensagem.",
+      "fonte": {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/esportes/tenis/joao-fonseca-x-federer-saiba-tudo-sobre-o-duelo-inedito-no-brasil/"
+      }
+    },
+    {
+      "texto": "Governo. CNN Brasil e Correio da Manhã informam que Lula avalia chamar a deputada Gleisi Hoffmann para a Secom ou a Secretaria-Geral em 2027. A informação vem de fontes, não há decisão oficial, e este jornal não conseguiu confirmá-la com o Planalto.",
+      "fonte": {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/lula-deve-chamar-gleisi-hoffmann-de-volta-ao-governo/"
+      }
+    },
+    {
+      "texto": "Clima. A B3 e o Ministério da Fazenda formalizaram na sexta-feira (4), em São Paulo, acordo de cooperação técnica para estruturar o mercado regulado de carbono no Brasil. A parceria é com a Secretaria Extraordinária do Mercado de Carbono.",
+      "fonte": {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/b3-e-fazenda-iniciam-estudos-para-mercado-regulado-de-carbono"
+      }
+    },
+    {
+      "texto": "Pirataria. A Ancine ordenou e a Anatel bloqueou mais de 300 sites de pirataria, em ação que envolveu outros 10 países e teve 90 mandados de busca e apreensão, segundo o Tecnoblog, a única fonte consultada.",
+      "fonte": {
+        "nome": "Tecnoblog",
+        "url": "https://tecnoblog.net/noticias/ancine-ordena-e-anatel-bloqueia-mais-de-300-sites-de-pirataria/"
+      }
+    }
+  ],
+  "editorial": {
+    "secao": "Editorial",
+    "linhaFina": "Opinião",
+    "resumo": "O Supremo caminha para validar a Lei da Dosimetria, e o debate virou torcida. A pena justa tem medida, e ninguém a mede sozinho: nem quem condena, nem quem legisla, nem quem julga.",
+    "titulo": "A pena tem medida, e a medida não pertence a quem a aplica",
+    "texto": [
+      "Cinco ministros do Supremo já votaram pela validade da Lei da Dosimetria, e metade do Brasil leu o placar como vitória e a outra metade como derrota. Foram 455 condenações pelo 8 de janeiro, e nenhuma muda sozinha: a Justiça vai recalcular caso a caso. Brasília transformou uma calculadora de pena em arquibancada, e isso diz mais sobre nós do que sobre a lei.",
+      "A pergunta que sobra, quando a torcida cansa, é quem mede a pena. A resposta deste editorial é que ninguém a mede sozinho. Quem legisla responde pelo limite, quem julga responde pela proporção, e quem condena responde por ter feito o que fez. Pena sem medida vira vingança, e perdão sem verdade vira cumplicidade.",
+      "Vale olhar o que a lei faz antes de torcer por ela ou contra ela. Quando vários crimes acontecem no mesmo contexto, as penas deixam de ser somadas, e vale a do crime mais grave, com aumento de um sexto a metade. Quem esteve apenas na multidão pode ter redução de um terço a dois terços, e a progressão de regime chega depois de um sexto da pena. Nada disso é desconto automático. A conta de cada condenado, inclusive a de Jair Bolsonaro, condenado a 27 anos e 3 meses, só sai de um recálculo feito pela Justiça. Quem promete ou teme um resultado antes disso está vendendo torcida.",
+      "As objeções à lei são sérias e merecem resposta, não deboche. A federação do PT diz que aplicar a lei a casos antigos é anistia indireta. A ABI diz que o texto esvazia o artigo da Constituição que trata de ações armadas contra a ordem constitucional. A ConJur lembra ainda um problema de forma: o texto deveria ter voltado à Casa iniciadora depois de alterado. Do outro lado, o argumento é que o Congresso tem o direito de definir como as penas se somam, e que a maior parte dos condenados eram réus sem antecedentes. Nenhum dos dois lados é tolo, e é por isso que ninguém deveria falar como se fosse.",
+      "Há também o caminho até aqui. A lei foi aprovada em dezembro de 2025, vetada por inteiro por Lula em janeiro e promulgada por Davi Alcolumbre em 8 de maio, depois que o veto foi derrubado em parte. No dia seguinte, Moraes suspendeu os efeitos. Foi quase um ano de empurra-empurra entre Planalto, Congresso e Supremo, cada um convencido de que protegia o país dos outros dois. Chegamos a dezembro com cinco votos registrados, cinco ministros ainda em silêncio e um prazo que corre até o dia 15.",
+      "A Escritura trata disso com uma imagem de feira: a balança enganosa é abominação, e o peso justo agrada a Deus. O texto não pergunta de que lado está o comerciante. Quem adultera o peso para favorecer o amigo e quem adultera para punir o inimigo estão fazendo a mesma coisa. Vale para o legislador que desenha a conta sob medida para quem lhe é próximo, e vale para o juiz que aperta a pena porque a causa é popular. A régua serve para todos ou não serve.",
+      "Por isso o voto de Nunes Marques e o de Moraes, mesmo no mesmo placar, dizem coisas diferentes. Nunes Marques defende que o Congresso pode suavizar regras e que o Judiciário não deve invadir essa esfera. Kuyper, que ensinava que cada esfera da vida tem autoridade própria, reconheceria a discussão: Congresso e tribunal disputando quem manda onde. Moraes valida a lei e põe um teto: nada de redução automática, nada de perdão por decreto. Os dois dizem proteger a Constituição, e o que se espera dos dois é que protejam também a proporção.",
+      "Quem foi à Praça dos Três Poderes para quebrar o que não era seu responde pelo que quebrou. E quem decide por quanto tempo vai responder deve usar a mesma régua que cobra dos outros. Calvino chamava o magistrado de servo de Deus, e servo não é dono da pena. O 8 de janeiro não se resolve com palmas nem com pedras. Resolve-se com uma sentença que caiba no tamanho do que foi feito."
+    ]
+  }
+}
