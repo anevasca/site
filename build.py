@@ -5,7 +5,7 @@ compartilhamento. Rode depois de atualizar edicao.json, edicoes/, ultimas/ ou co
 
     python3 build.py
 """
-import glob, hashlib, html, json, os, re
+import datetime, glob, hashlib, html, json, os, re
 from pathlib import Path
 
 BASE = "https://anevasca.com.br"
@@ -335,7 +335,12 @@ SCHEMA_HOME = re.compile(
 
 def main():
     os.makedirs("m", exist_ok=True)
-    urls = [BASE + "/"]
+    hoje_iso = datetime.date.today().isoformat()
+    urls = [
+        (BASE + "/", hoje_iso),
+        (BASE + "/privacidade.html", "2026-12-04"),
+        (BASE + "/termos.html", "2026-12-04"),
+    ]
     n = 0
     index = Path("index.html")
     atual = json.loads(Path("edicao.json").read_text(encoding="utf-8"))
@@ -364,7 +369,7 @@ def main():
             pid, t, d, img, rot, artigo = item
             img = img or cartao(pid, t.replace("Editorial: ", "", 1), rot, ed["data"])
             open(f"m/{pid}.html", "w", encoding="utf-8").write(pagina(template, pid, t, d, img, artigo, rot, ed["data"]))
-            urls.append(f"{BASE}/m/{pid}.html"); n += 1
+            urls.append((f"{BASE}/m/{pid}.html", ed["data"])); n += 1
     # Matérias publicadas ao longo do dia: ultimas/AAAA-MM-DD.json (lista em ordem de publicação)
     for f in sorted(glob.glob("ultimas/*.json")):
         data = os.path.basename(f)[:-5]
@@ -373,7 +378,7 @@ def main():
             d = u.get("resumo") or u.get("linhaFina") or (u.get("texto") or [""])[0]
             img = (u.get("imagem") or {}).get("arquivo") or cartao(pid, u["titulo"], "Últimas notícias · " + u.get("secao", ""), data)
             open(f"m/{pid}.html", "w", encoding="utf-8").write(pagina(template, pid, u["titulo"], d, img, u, "Últimas notícias · " + u.get("secao", ""), data))
-            urls.append(f"{BASE}/m/{pid}.html"); n += 1
+            urls.append((f"{BASE}/m/{pid}.html", data)); n += 1
     if os.path.exists("colunas.json"):
         for c in json.load(open("colunas.json", encoding="utf-8")):
             pid = "coluna-" + c["id"]
@@ -381,14 +386,14 @@ def main():
             d = c.get("linhaFina") or (c.get("texto") or [""])[0]
             img = cartao(pid, c["titulo"], "O Doido Sensato · Doido Neves", c.get("data", ""))
             open(f"m/{pid}.html", "w", encoding="utf-8").write(pagina(template, pid, t, d, img, c, "O Doido Sensato · Opinião", c.get("data", "")))
-            urls.append(f"{BASE}/m/{pid}.html"); n += 1
+            urls.append((f"{BASE}/m/{pid}.html", c.get("data", hoje_iso))); n += 1
     # Apaga cartões que nenhuma página usa mais (títulos corrigidos)
     for f in glob.glob("cartoes/*.jpg"):
         if Path(f).as_posix() not in USADOS:
             os.remove(f)
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    sm += [f"  <url><loc>{e(u)}</loc></url>" for u in urls]
+    sm += [f"  <url><loc>{e(u)}</loc><lastmod>{d}</lastmod></url>" for u, d in urls]
     sm.append("</urlset>")
     open("sitemap.xml", "w", encoding="utf-8").write("\n".join(sm) + "\n")
     open("robots.txt", "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
