@@ -8,15 +8,11 @@ próxima IA não começar do zero.
 
 ## Hoje
 
-- **Data:** 2026-11-27
-- **Edição da manhã (`edicao.json`):** publicada. Número 10. Manchete: "Da oração à mesa,
-  a Ação de Graças em Tupã".
-- **Últimas notícias (`ultimas/2026-11-27.json`):** 2 publicadas às 12h, aprovadas pelo Junior: desemprego de 5,1% (IBGE) e dólar/Bolsa com a escolha de Trabuco. A prévia antiga das 12h (branch `ultimas-2026-11-27-12h`) foi descartada.
-- **Pendências do dia:** nenhuma registrada.
-- **Última IA que trabalhou no jornal:** Claude, nesta sessão — criou `CONTRATO.md` e
-  este arquivo, e trocou o rótulo "Ao longo do dia" por "Últimas notícias" no site.
-- **Créditos:** inventário ainda não preenchido (ver seção 4 de `Arquitetura-A-Nevasca`,
-  no projeto do Claude).
+- **Data:** 2026-12-07
+- **Edição nº 20 (`edicao.json`, `edicoes/2026-12-07.json`):** aprovada pelo Junior e mesclada na `main`; vai ao ar na publicação das 4h30. Manchete: OAB e o sigilo de 100 anos. Tem player do YouTube (campo `video`) nas matérias de Marketing e de Games. A menção à marca vegana (Casa de Criadores) foi tirada do texto a pedido dele, antes de a edição ir ao ar.
+- **Podcast:** roteiro em `podcast/roteiro-2026-12-07.json`, aprovado; aguardando a gravação do Junior.
+- **Pendências do dia:** conferir o resultado do "Publicar o site" depois das 4h30 (a tentativa de 00h20 falhou no deploy do GitHub Pages) e se os dois players do YouTube abrem o vídeo certo.
+- **Última IA que trabalhou no jornal:** Claude, no chat da Redação.
 
 ## Como usar isto (para a próxima IA, de qualquer ferramenta)
 
