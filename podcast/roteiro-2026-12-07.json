@@ -1,0 +1,200 @@
+[
+ {
+  "quem": "maressa",
+  "n": 1,
+  "texto": "Oi, eu sou Maressa Neves.",
+  "secao": "Abertura"
+ },
+ {
+  "quem": "junior",
+  "n": 1,
+  "texto": "E eu sou Junior Neves.",
+  "antes": "Maressa: Oi, eu sou Maressa Neves."
+ },
+ {
+  "quem": "maressa",
+  "n": 2,
+  "texto": "Hoje é segunda-feira, 7 de dezembro, e está no ar A Nevasca em 10 Minutos. A OAB pede ao Supremo que o sigilo de 100 anos deixe de ser automático. O Supremo já tem 6 votos para validar a Lei da Dosimetria. O Lula autoriza a segunda PEC do ajuste fiscal. E o Bitcoin reage, depois de perder cerca de um quarto do valor na semana. No fim, o editorial, com o Neves.",
+  "antes": "Junior: E eu sou Junior Neves."
+ },
+ {
+  "quem": "junior",
+  "n": 2,
+  "texto": "A OAB pediu ao Supremo, na sexta-feira, que o sigilo de até 100 anos deixe de valer de forma automática para qualquer documento que cite um dado pessoal. Hoje, segundo a OAB, basta o nome de um servidor ou de uma autoridade aparecer no papel para o documento inteiro ser negado. A regra está na Lei de Acesso à Informação, de 2011.",
+  "secao": "Manchete",
+  "antes": "Maressa: Hoje é segunda-feira, 7 de dezembro, e está no ar A Nevasca em 10 Minutos. A OAB pede ao Supremo que o sigilo de 100 anos deixe de ser automático. O Supremo já tem 6 votos para validar a Lei da Dosimetria. O Lula autoriza a segunda PEC do ajuste fiscal. E o Bitcoin reage, depois de perder cerca de um quarto do valor na semana. No fim, o editorial, com o Neves."
+ },
+ {
+  "quem": "maressa",
+  "n": 3,
+  "texto": "A OAB diz que a transparência é a regra, e que o sigilo é a exceção, que precisa ser justificada caso a caso. Ela quer que o órgão explique por que aquela informação precisa de proteção. E, se só um trecho for sensível, como um prontuário ou um dado bancário, que só ele seja tarjado e o resto do documento seja liberado. Para a OAB, gasto público e a conduta de quem exerce função pública não são segredo pessoal.",
+  "antes": "Junior: A OAB pediu ao Supremo, na sexta-feira, que o sigilo de até 100 anos deixe de valer de forma automática para qualquer documento que cite um dado pessoal. Hoje, segundo a OAB, basta o nome de um servidor ou de uma autoridade aparecer no papel para o documento inteiro ser negado. A regra está na Lei de Acesso à Informação, de 2011."
+ },
+ {
+  "quem": "junior",
+  "n": 3,
+  "texto": "As reportagens da Gazeta do Povo e da Revista Oeste não dizem quem é o relator nem quando o Supremo vai julgar. A Gazeta lembra que essa prática atravessa governos. A matéria completa está no site, com todas as fontes, e o editorial de hoje é justamente sobre isso.",
+  "antes": "Maressa: A OAB diz que a transparência é a regra, e que o sigilo é a exceção, que precisa ser justificada caso a caso. Ela quer que o órgão explique por que aquela informação precisa de proteção. E, se só um trecho for sensível, como um prontuário ou um dado bancário, que só ele seja tarjado e o resto do documento seja liberado. Para a OAB, gasto público e a conduta de quem exerce função pública não são segredo pessoal."
+ },
+ {
+  "quem": "maressa",
+  "n": 4,
+  "texto": "O Supremo já tem 6 votos a 0 para validar a Lei da Dosimetria. O sexto voto saiu no domingo, do ministro Flávio Dino, que acompanhou o relator, Alexandre de Moraes, com ressalvas. Já votaram a favor Moraes, Dias Toffoli, Gilmar Mendes, Cristiano Zanin, Nunes Marques e Dino. Faltam Fachin, Cármen Lúcia, Fux e André Mendonça.",
+  "secao": "Supremo",
+  "antes": "Junior: As reportagens da Gazeta do Povo e da Revista Oeste não dizem quem é o relator nem quando o Supremo vai julgar. A Gazeta lembra que essa prática atravessa governos. A matéria completa está no site, com todas as fontes, e o editorial de hoje é justamente sobre isso."
+ },
+ {
+  "quem": "junior",
+  "n": 4,
+  "texto": "O julgamento é virtual e vai até as 23h59 de 15 de dezembro, a não ser que algum ministro peça vista ou destaque, o que interrompe tudo. A lei muda a conta das penas: quando um mesmo ato gera 2 crimes, as penas deixam de ser somadas, e vale a do crime mais grave. Para quem não teve papel de liderança, a lei prevê redução de 1 terço a 2 terços, segundo a Revista Oeste.",
+  "antes": "Maressa: O Supremo já tem 6 votos a 0 para validar a Lei da Dosimetria. O sexto voto saiu no domingo, do ministro Flávio Dino, que acompanhou o relator, Alexandre de Moraes, com ressalvas. Já votaram a favor Moraes, Dias Toffoli, Gilmar Mendes, Cristiano Zanin, Nunes Marques e Dino. Faltam Fachin, Cármen Lúcia, Fux e André Mendonça."
+ },
+ {
+  "quem": "maressa",
+  "n": 5,
+  "texto": "A lei pode reduzir a pena de Jair Bolsonaro, condenado a 27 anos e 3 meses, e a de centenas de outros condenados pelo 8 de janeiro. E um detalhe do voto do Moraes: ele ressalvou que o Supremo não admitiria anistia nem indulto para esses condenados, segundo a Gazeta do Povo.",
+  "antes": "Junior: O julgamento é virtual e vai até as 23h59 de 15 de dezembro, a não ser que algum ministro peça vista ou destaque, o que interrompe tudo. A lei muda a conta das penas: quando um mesmo ato gera 2 crimes, as penas deixam de ser somadas, e vale a do crime mais grave. Para quem não teve papel de liderança, a lei prevê redução de 1 terço a 2 terços, segundo a Revista Oeste."
+ },
+ {
+  "quem": "junior",
+  "n": 5,
+  "texto": "O presidente Lula autorizou, no sábado, a PEC que será a segunda etapa do ajuste fiscal, segundo a CNN Brasil. O texto deve ser protocolado hoje no Senado e relatado pelo líder do governo, Camilo Santana. Pelo que a CNN apurou, ela prevê redução de emendas parlamentares e mecanismos para conter despesas obrigatórias.",
+  "secao": "Brasília",
+  "antes": "Maressa: A lei pode reduzir a pena de Jair Bolsonaro, condenado a 27 anos e 3 meses, e a de centenas de outros condenados pelo 8 de janeiro. E um detalhe do voto do Moraes: ele ressalvou que o Supremo não admitiria anistia nem indulto para esses condenados, segundo a Gazeta do Povo."
+ },
+ {
+  "quem": "maressa",
+  "n": 6,
+  "texto": "O governo quer aprovar as medidas antes de 17 de dezembro, quando está prevista a análise final do Orçamento de 2027. O tamanho do ajuste depende do que se conta: a CNN registrou impacto estimado de R$ 20 bilhões em 2027 para a PEC, e a Gazeta do Povo relatou que o pacote completo, com projeto de lei, poderia chegar a R$ 80 bilhões. A bancada do PT propõe 7 medidas para aumentar a arrecadação, entre elas um imposto sobre grandes fortunas.",
+  "antes": "Junior: O presidente Lula autorizou, no sábado, a PEC que será a segunda etapa do ajuste fiscal, segundo a CNN Brasil. O texto deve ser protocolado hoje no Senado e relatado pelo líder do governo, Camilo Santana. Pelo que a CNN apurou, ela prevê redução de emendas parlamentares e mecanismos para conter despesas obrigatórias."
+ },
+ {
+  "quem": "junior",
+  "n": 6,
+  "texto": "Uma pausa rápida, porque tem gente chegando agora. A Nevasca é um jornal digital que sai todo dia de manhã cedo, e este programa é o resumo de 10 minutos. Cada notícia é conferida em pelo menos 2 veículos diferentes, e as fontes aparecem no fim de cada matéria. É um jeito de ficar bem informado todo dia, sem perder o que importa. Voltando às notícias.",
+  "secao": "Recado",
+  "antes": "Maressa: O governo quer aprovar as medidas antes de 17 de dezembro, quando está prevista a análise final do Orçamento de 2027. O tamanho do ajuste depende do que se conta: a CNN registrou impacto estimado de R$ 20 bilhões em 2027 para a PEC, e a Gazeta do Povo relatou que o pacote completo, com projeto de lei, poderia chegar a R$ 80 bilhões. A bancada do PT propõe 7 medidas para aumentar a arrecadação, entre elas um imposto sobre grandes fortunas."
+ },
+ {
+  "quem": "maressa",
+  "n": 7,
+  "texto": "Na economia, o Bitcoin reagiu no domingo, para perto de US$ 47 mil, depois de 4 dias de queda forte. Na semana, a moeda recuou entre 24% e 28%, segundo a CNN Brasil, e chegou ao menor valor em quase 3 anos, segundo a InfoMoney. Ainda está cerca de 60% abaixo da máxima de outubro de 2025, de mais ou menos US$ 126 mil.",
+  "secao": "Economia",
+  "antes": "Junior: Uma pausa rápida, porque tem gente chegando agora. A Nevasca é um jornal digital que sai todo dia de manhã cedo, e este programa é o resumo de 10 minutos. Cada notícia é conferida em pelo menos 2 veículos diferentes, e as fontes aparecem no fim de cada matéria. É um jeito de ficar bem informado todo dia, sem perder o que importa. Voltando às notícias."
+ },
+ {
+  "quem": "junior",
+  "n": 7,
+  "texto": "O gatilho foi um alerta da NSA, a agência de segurança nacional dos Estados Unidos. Na quarta-feira, ela recomendou que as organizações troquem logo os padrões de criptografia pela chamada criptografia pós-quântica, por causa de descobertas de empresas de inteligência artificial que as fontes não detalham. A agência diz que o risco não é imediato. Segundo a CoinGecko, o mercado de criptomoedas perdeu cerca de US$ 360 bilhões desde quinta-feira.",
+  "antes": "Maressa: Na economia, o Bitcoin reagiu no domingo, para perto de US$ 47 mil, depois de 4 dias de queda forte. Na semana, a moeda recuou entre 24% e 28%, segundo a CNN Brasil, e chegou ao menor valor em quase 3 anos, segundo a InfoMoney. Ainda está cerca de 60% abaixo da máxima de outubro de 2025, de mais ou menos US$ 126 mil."
+ },
+ {
+  "quem": "maressa",
+  "n": 8,
+  "texto": "Depois do aviso, o Google e a Mozilla anunciaram, na sexta, que estão em vias de abandonar um padrão criptográfico muito usado. E, segundo a CNN Brasil, ações de empresas de cibersegurança, como Cloudflare e Fortinet, subiram mais de 20% na semana. Criptografia pós-quântica, para quem ficou perdido, é a criptografia pensada para resistir a computadores quânticos, muito mais potentes que os atuais.",
+  "antes": "Junior: O gatilho foi um alerta da NSA, a agência de segurança nacional dos Estados Unidos. Na quarta-feira, ela recomendou que as organizações troquem logo os padrões de criptografia pela chamada criptografia pós-quântica, por causa de descobertas de empresas de inteligência artificial que as fontes não detalham. A agência diz que o risco não é imediato. Segundo a CoinGecko, o mercado de criptomoedas perdeu cerca de US$ 360 bilhões desde quinta-feira."
+ },
+ {
+  "quem": "junior",
+  "n": 8,
+  "texto": "E na quarta-feira o Copom decide a Selic. A taxa está em 13,75% ao ano desde 4 de novembro, quando o Banco Central interrompeu uma sequência de 5 cortes, segundo a InfoMoney. Essa é a última reunião do Copom em 2026.",
+  "antes": "Maressa: Depois do aviso, o Google e a Mozilla anunciaram, na sexta, que estão em vias de abandonar um padrão criptográfico muito usado. E, segundo a CNN Brasil, ações de empresas de cibersegurança, como Cloudflare e Fortinet, subiram mais de 20% na semana. Criptografia pós-quântica, para quem ficou perdido, é a criptografia pensada para resistir a computadores quânticos, muito mais potentes que os atuais."
+ },
+ {
+  "quem": "maressa",
+  "n": 9,
+  "texto": "No mundo, o presidente da Argentina, Javier Milei, acusou o Lula, no domingo, de impor uma política protecionista ao Mercosul, em publicação no X, segundo a Gazeta do Povo. A crítica veio 2 dias depois da cúpula do bloco, em Montevidéu. A Argentina assume a presidência do Mercosul em 2027.",
+  "secao": "Mundo",
+  "antes": "Junior: E na quarta-feira o Copom decide a Selic. A taxa está em 13,75% ao ano desde 4 de novembro, quando o Banco Central interrompeu uma sequência de 5 cortes, segundo a InfoMoney. Essa é a última reunião do Copom em 2026."
+ },
+ {
+  "quem": "junior",
+  "n": 9,
+  "texto": "O Lula respondeu em live, no mesmo domingo. Disse que \"brigou\" com a América Latina porque os países precisam negociar juntos, e criticou o que chamou de \"lambe-botas\" do Mercosul aos Estados Unidos, segundo a CNN. Na sexta, ele já tinha anunciado que o Brasil vai negociar acordos comerciais individualmente. A Gazeta do Povo registrou que Lula e Milei não se cumprimentaram na foto oficial.",
+  "antes": "Maressa: No mundo, o presidente da Argentina, Javier Milei, acusou o Lula, no domingo, de impor uma política protecionista ao Mercosul, em publicação no X, segundo a Gazeta do Povo. A crítica veio 2 dias depois da cúpula do bloco, em Montevidéu. A Argentina assume a presidência do Mercosul em 2027."
+ },
+ {
+  "quem": "maressa",
+  "n": 10,
+  "texto": "Nos negócios, Warren Buffett foi sepultado na quinta-feira, em Omaha, numa cerimônia só para a família, disse o filho, Howard Buffett. Ele morreu na terça, 1º de dezembro, aos 96 anos. Uma homenagem pública será feita na assembleia anual da Berkshire Hathaway, em 2027.",
+  "secao": "Negócios",
+  "antes": "Junior: O Lula respondeu em live, no mesmo domingo. Disse que \"brigou\" com a América Latina porque os países precisam negociar juntos, e criticou o que chamou de \"lambe-botas\" do Mercosul aos Estados Unidos, segundo a CNN. Na sexta, ele já tinha anunciado que o Brasil vai negociar acordos comerciais individualmente. A Gazeta do Povo registrou que Lula e Milei não se cumprimentaram na foto oficial."
+ },
+ {
+  "quem": "junior",
+  "n": 10,
+  "texto": "A InfoMoney avalia que a morte não deve ter impacto direto nos negócios, porque a sucessão já estava concluída. Segundo a Gazeta do Povo, ele deixou o cargo de diretor-executivo no fim de 2025, e quem assumiu foi o Greg Abel. E uma notícia rápida: o Lula retirou uma lesão no braço e fez uma cirurgia nas pálpebras no sábado, no Hospital Sírio-Libanês, em São Paulo, sem intercorrências, segundo a CNN Brasil.",
+  "antes": "Maressa: Nos negócios, Warren Buffett foi sepultado na quinta-feira, em Omaha, numa cerimônia só para a família, disse o filho, Howard Buffett. Ele morreu na terça, 1º de dezembro, aos 96 anos. Uma homenagem pública será feita na assembleia anual da Berkshire Hathaway, em 2027."
+ },
+ {
+  "quem": "maressa",
+  "n": 11,
+  "texto": "Em publicidade, a Sonho de Valsa estreou a campanha \"O amor não é inteligente nem artificial\", criada pela agência David. O filme parte da ideia de que a inteligência artificial responde a quase qualquer pergunta, e usa isso para mostrar que o afeto não precisa ser calculado.",
+  "secao": "Marketing",
+  "antes": "Junior: A InfoMoney avalia que a morte não deve ter impacto direto nos negócios, porque a sucessão já estava concluída. Segundo a Gazeta do Povo, ele deixou o cargo de diretor-executivo no fim de 2025, e quem assumiu foi o Greg Abel. E uma notícia rápida: o Lula retirou uma lesão no braço e fez uma cirurgia nas pálpebras no sábado, no Hospital Sírio-Libanês, em São Paulo, sem intercorrências, segundo a CNN Brasil."
+ },
+ {
+  "quem": "junior",
+  "n": 11,
+  "texto": "A campanha nasceu de uma pesquisa da própria marca, com 1,5 mil pessoas que já usaram IA em relacionamentos. Entre elas, 25,7% escolhem a IA como principal interlocutora para falar de sentimentos. Como todos os ouvidos já usavam IA, o número não vale para a população inteira. E o filme está no site: no fim da matéria tem um player, para você assistir à peça na íntegra.",
+  "antes": "Maressa: Em publicidade, a Sonho de Valsa estreou a campanha \"O amor não é inteligente nem artificial\", criada pela agência David. O filme parte da ideia de que a inteligência artificial responde a quase qualquer pergunta, e usa isso para mostrar que o afeto não precisa ser calculado."
+ },
+ {
+  "quem": "maressa",
+  "n": 12,
+  "texto": "Na moda, a 58ª Casa de Criadores reuniu 36 desfiles e 6 marcas estreantes, de 24 a 29 de novembro, em São Paulo. A Agender, do estilista Anderson George, apresentou uma coleção inspirada em Macabéa, a personagem de Clarice Lispector. E a estreante Praefica, de Nívea Wagner Pinto, é uma marca vegana que trabalha com couro de cogumelo e fibras vegetais.",
+  "secao": "Moda",
+  "antes": "Junior: A campanha nasceu de uma pesquisa da própria marca, com 1,5 mil pessoas que já usaram IA em relacionamentos. Entre elas, 25,7% escolhem a IA como principal interlocutora para falar de sentimentos. Como todos os ouvidos já usavam IA, o número não vale para a população inteira. E o filme está no site: no fim da matéria tem um player, para você assistir à peça na íntegra."
+ },
+ {
+  "quem": "junior",
+  "n": 12,
+  "texto": "Nos games, o Geoff Keighley, criador do The Game Awards, lançou no domingo o trailer oficial da premiação, com cerca de 3 minutos e cenas dos 6 candidatos a Jogo do Ano: GTA 6, Resident Evil Requiem, Control Resonant, Phantom Blade Zero, 007 First Light e The Legend of Zelda: Ocarina of Time. A música é Badlands, de Mumford & Sons e Gracie Abrams.",
+  "secao": "Games",
+  "antes": "Maressa: Na moda, a 58ª Casa de Criadores reuniu 36 desfiles e 6 marcas estreantes, de 24 a 29 de novembro, em São Paulo. A Agender, do estilista Anderson George, apresentou uma coleção inspirada em Macabéa, a personagem de Clarice Lispector. E a estreante Praefica, de Nívea Wagner Pinto, é uma marca vegana que trabalha com couro de cogumelo e fibras vegetais."
+ },
+ {
+  "quem": "maressa",
+  "n": 13,
+  "texto": "A cerimônia é na quinta-feira, 10 de dezembro, às 21h30 no horário de Brasília, com transmissão no YouTube, na Twitch, no X, na Steam e no Disney+. Um aviso: segundo o site Big-N, o trailer tem spoilers do GTA 6. Quem quiser ver o trailer na íntegra encontra o vídeo na matéria de games, no site.",
+  "antes": "Junior: Nos games, o Geoff Keighley, criador do The Game Awards, lançou no domingo o trailer oficial da premiação, com cerca de 3 minutos e cenas dos 6 candidatos a Jogo do Ano: GTA 6, Resident Evil Requiem, Control Resonant, Phantom Blade Zero, 007 First Light e The Legend of Zelda: Ocarina of Time. A música é Badlands, de Mumford & Sons e Gracie Abrams."
+ },
+ {
+  "quem": "maressa",
+  "n": 14,
+  "texto": "No editorial de hoje: Protege-se a pessoa, abre-se o poder. Com o Neves.",
+  "secao": "Editorial",
+  "antes": "Maressa: A cerimônia é na quinta-feira, 10 de dezembro, às 21h30 no horário de Brasília, com transmissão no YouTube, na Twitch, no X, na Steam e no Disney+. Um aviso: segundo o site Big-N, o trailer tem spoilers do GTA 6. Quem quiser ver o trailer na íntegra encontra o vídeo na matéria de games, no site."
+ },
+ {
+  "quem": "junior",
+  "n": 13,
+  "texto": "Na sexta, a OAB pediu ao Supremo que o sigilo de 100 anos deixe de ser automático. Cem anos é mais do que a vida de quase todo mundo que pede o documento. Este editorial acha que o pedido tem razão, e cabe numa frase: protege-se a pessoa, abre-se o poder. O CPF, o prontuário e a conta no banco do cidadão merecem proteção. Mas ato de governo não tem vida íntima.",
+  "antes": "Maressa: No editorial de hoje: Protege-se a pessoa, abre-se o poder. Com o Neves."
+ },
+ {
+  "quem": "junior",
+  "n": 14,
+  "texto": "O argumento começa num livro bem velho. No Deuteronômio, o rei de Israel recebe uma ordem estranha: copiar a lei com as próprias mãos e ler todos os dias. O motivo é que o coração dele não se exalte sobre os irmãos. Quem sabe o que os outros não sabem tende a se achar acima deles. O editorial completo segue com outros autores clássicos e termina assim: cem anos é prazo de testamento, e não de transparência. Leia inteiro, no site.",
+  "antes": "Junior: Na sexta, a OAB pediu ao Supremo que o sigilo de 100 anos deixe de ser automático. Cem anos é mais do que a vida de quase todo mundo que pede o documento. Este editorial acha que o pedido tem razão, e cabe numa frase: protege-se a pessoa, abre-se o poder. O CPF, o prontuário e a conta no banco do cidadão merecem proteção. Mas ato de governo não tem vida íntima."
+ },
+ {
+  "quem": "maressa",
+  "n": 15,
+  "texto": "Eu sou Maressa Neves, e este foi A Nevasca em 10 Minutos. As matérias completas, com todas as fontes, o editorial inteiro, o filme da Sonho de Valsa e o trailer do The Game Awards estão em anevasca.com.br.",
+  "secao": "Encerramento",
+  "antes": "Junior: O argumento começa num livro bem velho. No Deuteronômio, o rei de Israel recebe uma ordem estranha: copiar a lei com as próprias mãos e ler todos os dias. O motivo é que o coração dele não se exalte sobre os irmãos. Quem sabe o que os outros não sabem tende a se achar acima deles. O editorial completo segue com outros autores clássicos e termina assim: cem anos é prazo de testamento, e não de transparência. Leia inteiro, no site."
+ },
+ {
+  "quem": "junior",
+  "n": 15,
+  "texto": "A Nevasca é feita com ajuda de inteligência artificial, e a gente explica como na página Como fazemos, no site. Siga o jornal no X e no canal do WhatsApp, e procure este programa no Spotify, para começar o dia sabendo do que importa.",
+  "antes": "Maressa: Eu sou Maressa Neves, e este foi A Nevasca em 10 Minutos. As matérias completas, com todas as fontes, o editorial inteiro, o filme da Sonho de Valsa e o trailer do The Game Awards estão em anevasca.com.br."
+ },
+ {
+  "quem": "maressa",
+  "n": 16,
+  "texto": "Obrigada pela companhia e até amanhã!",
+  "antes": "Junior: A Nevasca é feita com ajuda de inteligência artificial, e a gente explica como na página Como fazemos, no site. Siga o jornal no X e no canal do WhatsApp, e procure este programa no Spotify, para começar o dia sabendo do que importa."
+ }
+]
