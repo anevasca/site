@@ -146,6 +146,20 @@ def figura(foto):
             f'<figcaption>{legenda}{(" <span>" + credito + "</span>") if credito else ""}</figcaption></figure>')
 
 
+def video(v):
+    """Player do YouTube (youtube-nocookie) para matéria com campo opcional "video"."""
+    import re
+    if not v or not re.fullmatch(r"[A-Za-z0-9_-]{11}", v.get("youtubeId") or ""):
+        return ""
+    legenda = e(v.get("legenda"))
+    credito = e(v.get("credito"))
+    return ('<figure class="video"><div class="video-quadro"><iframe '
+            f'src="https://www.youtube-nocookie.com/embed/{v["youtubeId"]}" title="{legenda}" loading="lazy" '
+            'allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" '
+            'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
+            f'<figcaption>{legenda}{(" <span>" + credito + "</span>") if credito else ""}</figcaption></figure>')
+
+
 def corpo(artigo):
     blocos = []
     for pos, paragrafo in enumerate(artigo.get("texto") or [artigo.get("resumo")], 1):
@@ -219,7 +233,7 @@ def pagina(template, pid, titulo, desc, img, artigo, rotulo, data):
     conteudo = (f'<article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p>'
                 f'<p class="kicker">{e(rotulo)}</p><h1>{e(titulo)}</h1>{linha_fina}'
                 f'{assinatura}'
-                f'{figura(artigo.get("imagem"))}<div class="corpo">{corpo(artigo)}</div></article>')
+                f'{figura(artigo.get("imagem"))}<div class="corpo">{corpo(artigo)}</div>{video(artigo.get("video"))}</article>')
     return substituir_conteudo(html_pagina, conteudo)
 
 
