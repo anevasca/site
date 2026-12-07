@@ -9,7 +9,7 @@ próxima IA não começar do zero.
 ## Hoje
 
 - **Data:** 2026-12-07
-- **Edição nº 20 (`edicao.json`, `edicoes/2026-12-07.json`):** aprovada pelo Junior e mesclada na `main`; vai ao ar na publicação das 4h30. Manchete: OAB e o sigilo de 100 anos. Tem player do YouTube (campo `video`) nas matérias de Marketing e de Games. A menção à marca vegana (Casa de Criadores) foi tirada do texto a pedido dele, antes de a edição ir ao ar.
+- **Edição nº 20 (`edicao.json`, `edicoes/2026-12-07.json`):** aprovada pelo Junior e mesclada na `main`; vai ao ar na publicação das 4h30. Manchete: OAB e o sigilo de 100 anos. Tem player do YouTube (campo `video`) nas matérias de Marketing e de Games. Uma menção na matéria de Moda foi tirada do texto a pedido dele, antes de a edição ir ao ar.
 - **Podcast:** roteiro em `podcast/roteiro-2026-12-07.json`, aprovado; aguardando a gravação do Junior.
 - **Pendências do dia:** conferir o resultado do "Publicar o site" depois das 4h30 (a tentativa de 00h20 falhou no deploy do GitHub Pages) e se os dois players do YouTube abrem o vídeo certo.
 - **Última IA que trabalhou no jornal:** Claude, no chat da Redação.
