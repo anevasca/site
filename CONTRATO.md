@@ -178,3 +178,9 @@ espera as 4h30, porque é notícia que não pode esperar o dia seguinte.
 Se você é uma IA que só conversa com o Junior (sem acesso ao repositório), seu trabalho
 continua sendo só entregar o JSON certo — quem abre o Pull Request é sempre o mesmo
 processo separado, como já dizia a seção 4.
+
+### Campo opcional `video` (matéria com filme ou vídeo no YouTube)
+
+Em qualquer matéria, `"video": {"youtubeId": "11caracteres", "legenda": "...", "credito": "Reprodução/YouTube"}`
+mostra um player (youtube-nocookie) logo abaixo da foto. Só use o ID de um vídeo que pelo menos
+dois veículos incorporam na própria matéria, ou do canal oficial da marca ou órgão.

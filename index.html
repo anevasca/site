@@ -331,7 +331,7 @@
   .ultimas-lista p{margin:0;font-size:15.5px;color:#2b2b2b}
   .selo-urg{font-family:var(--sans);font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:var(--acento);color:#fff;padding:2px 6px;margin-right:6px;vertical-align:2px}
   .como .destaque-frase{font-family:var(--titulo);font-size:30px;line-height:1.15;font-weight:800;margin:6px 0 18px}
-  .foto{margin:14px 0 18px}.foto img{width:100%;height:auto;display:block}.foto figcaption{font-size:13px;color:#555;margin-top:6px;font-style:italic}.foto figcaption span{font-style:normal;text-transform:uppercase;font-size:11px;letter-spacing:.5px;color:#777}.thumb{width:100%;height:auto;display:block;margin-bottom:8px}
+  .video{margin:14px 0 18px}.video-quadro{position:relative;aspect-ratio:16/9;background:#000}.video-quadro iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.video figcaption{font-size:13px;color:#555;margin-top:6px;font-style:italic}.video figcaption span{font-style:normal;text-transform:uppercase;font-size:11px;letter-spacing:.5px;color:#777}.foto{margin:14px 0 18px}.foto img{width:100%;height:auto;display:block}.foto figcaption{font-size:13px;color:#555;margin-top:6px;font-style:italic}.foto figcaption span{font-style:normal;text-transform:uppercase;font-size:11px;letter-spacing:.5px;color:#777}.thumb{width:100%;height:auto;display:block;margin-bottom:8px}
   .roteiro .rot-dicas{background:var(--fundo-box);padding:12px 14px;font-family:var(--sans);font-size:14px;margin:14px 0 20px}
   .rot-bloco{border-left:5px solid var(--azul);padding:6px 0 6px 14px;margin:0 0 16px}
   .rot-bloco.rot-m{border-left-color:var(--acento)}
@@ -544,12 +544,12 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
 
   function artigos(ed){
     var pre = "ed-" + ed.data + "-", L = [], m = ed.manchete, e = ed.editorial;
-    L.push({id:pre+"manchete", chave:"manchete", secao:m.secao, titulo:m.titulo, fina:m.linhaFina, resumo:m.resumo, img:m.imagem, graf:m.grafico, texto:m.texto, fontes:m.fontes, aba:(/^(games|cinema|séries|series|música|musica|livros|cultura|tv|streaming)$/i.test(String(m.secao||"").trim()) ? "cultura" : "politica")});
-    (ed.politica||[]).forEach(function(a,i){ L.push({id:pre+"politica-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, aba:"politica"}); });
-    (ed.destaques||[]).forEach(function(a,i){ L.push({id:pre+"destaque-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, aba:"economia"}); });
-    (ed.mundo||[]).forEach(function(a,i){ L.push({id:pre+"mundo-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, aba:"mundo"}); });
-    (ed.cultura||[]).forEach(function(a,i){ L.push({id:pre+"cultura-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, aba:"cultura"}); });
-    NOVAS.forEach(function(k){ (ed[k]||[]).forEach(function(a,i){ L.push({id:pre+k+"-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, aba:k}); }); });
+    L.push({id:pre+"manchete", chave:"manchete", secao:m.secao, titulo:m.titulo, fina:m.linhaFina, resumo:m.resumo, img:m.imagem, video:m.video, graf:m.grafico, texto:m.texto, fontes:m.fontes, aba:(/^(games|cinema|séries|series|música|musica|livros|cultura|tv|streaming)$/i.test(String(m.secao||"").trim()) ? "cultura" : "politica")});
+    (ed.politica||[]).forEach(function(a,i){ L.push({id:pre+"politica-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, video:a.video, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, aba:"politica"}); });
+    (ed.destaques||[]).forEach(function(a,i){ L.push({id:pre+"destaque-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, video:a.video, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, aba:"economia"}); });
+    (ed.mundo||[]).forEach(function(a,i){ L.push({id:pre+"mundo-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, video:a.video, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, aba:"mundo"}); });
+    (ed.cultura||[]).forEach(function(a,i){ L.push({id:pre+"cultura-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, video:a.video, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, aba:"cultura"}); });
+    NOVAS.forEach(function(k){ (ed[k]||[]).forEach(function(a,i){ L.push({id:pre+k+"-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, video:a.video, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, aba:k}); }); });
     L.push({id:pre+"editorial", chave:"editorial", secao:"Editorial", titulo:e.titulo, texto:e.texto, resumo:e.resumo, fontes:e.fontes, aba:"opiniao", editorial:true});
     return L;
   }
@@ -782,6 +782,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     h += '<h1>'+esc(a.titulo)+'</h1>' + (a.fina ? '<p class="fina">'+esc(a.fina)+'</p>' : '');
     h += '<p class="assinatura">'+(a.editorial?"Editorial":"Da redação")+' · '+esc(ed.dataExtenso)+(a.hora?' · Publicado às '+esc(a.hora):'')+'<span id="leituras-mat"></span></p>';
     if(a.img && a.img.arquivo) h += '<figure class="foto"><img src="'+esc(a.img.arquivo)+'" alt="'+esc(a.img.legenda||a.titulo)+'" loading="lazy"><figcaption>'+esc(a.img.legenda||"")+creditoFoto(a.img)+'</figcaption></figure>';
+    if(a.video && /^[A-Za-z0-9_-]{11}$/.test(a.video.youtubeId||"")) h += '<figure class="video"><div class="video-quadro"><iframe src="https://www.youtube-nocookie.com/embed/'+a.video.youtubeId+'" title="'+esc(a.video.legenda||a.titulo)+'" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>'+esc(a.video.legenda||"")+(a.video.credito?' <span>'+esc(a.video.credito)+'</span>':'')+'</figcaption></figure>';
     h += ouvirHTML(a) + resumoHTML(a);
     h += grafico(a.graf) + '<div class="corpo">';
     if(a.id === "ed-2026-11-26-manchete"){
