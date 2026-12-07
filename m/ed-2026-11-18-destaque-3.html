@@ -64,7 +64,8 @@
   .anuncio{text-align:center}
   .anuncio.ativo{padding:14px 0 10px;border-bottom:1px solid var(--linha)}
   .anuncio.ativo::before{content:"Publicidade";display:block;font-family:var(--sans);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--cinza);margin-bottom:6px}
-  .anuncio ins{display:block;margin:0 auto}
+  .anuncio ins{display:block;margin:0 auto;height:0!important;overflow:hidden}
+  .anuncio.ativo ins{height:auto!important;overflow:visible}
 
   /* indicadores */
   .indicadores{display:grid;grid-template-columns:repeat(var(--n,4),1fr);border-bottom:1px solid var(--linha)}
@@ -726,11 +727,12 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
       adsbygoogle.push({});
       // Mostra o bloco só quando o AdSense preencher o anúncio
       var observer = new MutationObserver(function(){
-        if(ins.getAttribute("data-ad-status") === "filled"){
+        var status = ins.getAttribute("data-ad-status");
+        if(status === "filled"){
           ins.closest(".anuncio").classList.add("ativo");
         }
       });
-      observer.observe(ins, {attributes:true, attributeFilter:["data-ad-status"]});
+      observer.observe(ins, {attributes:true, attributeFilter:["data-ad-status","style"]});
     });
     podcastCapa(ed);
     getUltimas(ed.data).then(function(lista){
