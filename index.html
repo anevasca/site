@@ -58,8 +58,9 @@
   nav.secoes a.opiniao{color:var(--acento)}
 
   /* anúncios */
-  .anuncio{text-align:center;padding:14px 0 10px;border-bottom:1px solid var(--linha)}
-  .anuncio::before{content:"Publicidade";display:block;font-family:var(--sans);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--cinza);margin-bottom:6px}
+  .anuncio{text-align:center}
+  .anuncio.ativo{padding:14px 0 10px;border-bottom:1px solid var(--linha)}
+  .anuncio.ativo::before{content:"Publicidade";display:block;font-family:var(--sans);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--cinza);margin-bottom:6px}
   .anuncio ins{display:block;margin:0 auto}
 
   /* indicadores */
@@ -708,7 +709,16 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("conteudo").innerHTML = h;
     // inicializa os spots manuais do AdSense após inserção no DOM
     (window.adsbygoogle = window.adsbygoogle || []);
-    document.querySelectorAll("#anuncio-1 ins, #anuncio-2 ins, #anuncio-3 ins").forEach(function(){ adsbygoogle.push({}); });
+    document.querySelectorAll(".anuncio ins.adsbygoogle").forEach(function(ins){
+      adsbygoogle.push({});
+      // Mostra o bloco só quando o AdSense preencher o anúncio
+      var observer = new MutationObserver(function(){
+        if(ins.getAttribute("data-ad-status") === "filled"){
+          ins.closest(".anuncio").classList.add("ativo");
+        }
+      });
+      observer.observe(ins, {attributes:true, attributeFilter:["data-ad-status"]});
+    });
     podcastCapa(ed);
     getUltimas(ed.data).then(function(lista){
       if(!lista.length) return;
