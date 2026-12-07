@@ -233,7 +233,7 @@ def pagina(template, pid, titulo, desc, img, artigo, rotulo, data):
     conteudo = (f'<article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p>'
                 f'<p class="kicker">{e(rotulo)}</p><h1>{e(titulo)}</h1>{linha_fina}'
                 f'{assinatura}'
-                f'{figura(artigo.get("imagem"))}{video(artigo.get("video"))}<div class="corpo">{corpo(artigo)}</div></article>')
+                f'{figura(artigo.get("imagem"))}<div class="corpo">{corpo(artigo)}</div>{video(artigo.get("video"))}</article>')
     return substituir_conteudo(html_pagina, conteudo)
 
 
