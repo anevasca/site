@@ -8,11 +8,11 @@ próxima IA não começar do zero.
 
 ## Hoje
 
-- **Data:** 2026-12-07
-- **Edição nº 20 (`edicao.json`, `edicoes/2026-12-07.json`):** no ar desde as 4h43 (horário de Brasília), por disparo manual (workflow_dispatch, run 47773866753, deploy com sucesso). Manchete: OAB e o sigilo de 100 anos. Tem player do YouTube (campo `video`) nas matérias de Marketing e de Games. Uma menção na matéria de Moda foi tirada do texto a pedido dele, antes de a edição ir ao ar.
-- **Podcast:** episódio gravado pelo Junior (13min51) subiu junto, como veio, no release `audio` (`pod-2026-12-07.mp3`).
-- **Publicação agendada:** o cron do `publicar.yml` está em `0 5 * * *` UTC (2h de Brasília) e não rodou até as 4h41; por isso a publicação de hoje foi manual. As tentativas das 0h20 e 1h11 falharam no deploy do GitHub Pages ("Deployment failed, try again later"), mesmo com o site do tamanho de sempre. Se o Junior quiser a publicação automática às 4h30, trocar o cron para `30 7 * * *` e acompanhar.
-- **Pendências do dia:** conferir no celular se os dois players do YouTube abrem o vídeo certo.
+- **Data:** 2026-12-08 (terça-feira)
+- **Edição nº 21 (`edicao.json`, `edicoes/2026-12-08.json`):** aprovada pelo Junior na noite de 07/12 e mesclada na main (PR #23, commit c25fa9e). Ainda NÃO está no ar: a mesclagem leva "edicao-pendente-" na mensagem, então não publica sozinha. Manchete: pacote fiscal de R$ 100,4 bilhões para 2027. Seções: Economia (destaques: Zelensky e Focus/Copom), Mundo (Israel e Bolívia), Negócios (Tesla/SpaceX e Petrobras/Neomille), Tecnologia (Letterboxd), Marketing (Sans AI), Moda (Azzas), Cultura & Games (indicados a Jogo do Ano do The Game Awards). Política está vazia nesta edição.
+- **Pendências de imagem:** as matérias de Mundo (2), Economia (Focus) e Negócios (Petrobras) ainda estão sem imagem. O crédito da foto do Letterboxd está provisório ("Reprodução"); falta o crédito real.
+- **Podcast:** roteiro de 08/12 gerado (`podcast/roteiro-2026-12-08.json`, PDFs por apresentador). Regra nova do Junior: no podcast não se citam veículos; o crédito vai para quem deu a informação (pessoa ou instituição), e saem frases como "as fontes não dizem". A atribuição aos veículos continua só nas matérias do site.
+- **Publicação:** meta de 4h30, no ar até as 5h. O cron do `publicar.yml` está em `0 5 * * *` UTC (2h de Brasília) e não rodou em 07/12; sugestão: `30 7 * * *`, ou disparo manual (workflow_dispatch).
 - **Última IA que trabalhou no jornal:** Claude, no chat da Redação.
 
 ## Como usar isto (para a próxima IA, de qualquer ferramenta)

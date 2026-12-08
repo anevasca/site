@@ -1,0 +1,187 @@
+[
+ {
+  "quem": "maressa",
+  "n": 1,
+  "texto": "Oi, eu sou Maressa Neves.",
+  "secao": "Abertura"
+ },
+ {
+  "quem": "junior",
+  "n": 1,
+  "texto": "E eu sou Junior Neves.",
+  "antes": "Maressa: Oi, eu sou Maressa Neves."
+ },
+ {
+  "quem": "maressa",
+  "n": 2,
+  "texto": "Hoje é terça-feira, 8 de dezembro, e está no ar A Nevasca em 10 Minutos. O governo anuncia um pacote fiscal de 100 bilhões de reais para 2027. O Zelensky diz que iria a um encontro com o Putin se o Lula organizasse. A oposição de Israel anuncia um governo sem o Netanyahu. E o Copom decide a Selic amanhã. No fim, o editorial, com o Neves.",
+  "antes": "Junior: E eu sou Junior Neves."
+ },
+ {
+  "quem": "junior",
+  "n": 2,
+  "texto": "O governo Lula anunciou ontem um pacote fiscal de 100 bilhões e 400 milhões de reais para 2027. Até 2030, são quase 391 bilhões. Do total deste ano, 78 bilhões e 400 milhões vêm de uma PEC que corta despesas, e 22 bilhões vêm de receitas novas, por meio de um projeto de lei e de um decreto. Quem apresentou foi o ministro do Planejamento, Bruno Moretti, ao lado do ministro da Fazenda, Dario Durigan, e do líder do governo, Paulo Pimenta. Também estava lá o banqueiro Luiz Carlos Trabuco, anunciado como futuro ministro da Fazenda a partir de 2027.",
+  "secao": "Manchete",
+  "antes": "Maressa: … E o Copom decide a Selic amanhã. No fim, o editorial, com o Neves."
+ },
+ {
+  "quem": "maressa",
+  "n": 3,
+  "texto": "O centro da PEC é um gatilho da dívida. Quando a dívida cresce em relação ao PIB, o limite de aumento real dos gastos cai de 2 e meio por cento para 1,8 por cento. Em 2027 o gatilho já nasce ligado. Ele corta 30% das emendas parlamentares, o que dá 17 bilhões e 200 milhões de reais, e 30% dos fundos partidário e eleitoral. O custeio da máquina, fora saúde e educação, também cai 30%.",
+  "antes": "Junior: … Também estava lá o banqueiro Luiz Carlos Trabuco, anunciado como futuro ministro da Fazenda a partir de 2027."
+ },
+ {
+  "quem": "junior",
+  "n": 3,
+  "texto": "Pelo lado das receitas, a CSLL dos bancos sobe de 20% para 25%. As big techs seriam tributadas num modelo parecido com o da Cide, e a renda agrícola de pessoa física entraria no imposto mínimo da alta renda. Os títulos incentivados, como LCI e LCA, passam a pagar IOF. O decreto desses títulos não depende do Congresso. A PEC começa pelo Senado, e o projeto de lei, pela Câmara, apresentado por Pimenta. Ainda não há data para votar nenhum dos dois.",
+  "antes": "Maressa: … Ele corta 30% das emendas parlamentares, o que dá 17 bilhões e 200 milhões de reais, e 30% dos fundos partidário e eleitoral. O custeio da máquina, fora saúde e educação, também cai 30%."
+ },
+ {
+  "quem": "maressa",
+  "n": 4,
+  "texto": "Sobre as emendas, o ministro Moretti disse que a redução é um item do cardápio que o governo sugere ao Congresso. O objetivo declarado do Lula é um grande pacto pelo equilíbrio fiscal, que permita ao Banco Central afrouxar a política monetária e baixar os juros. E esse é o ponto que o editorial de hoje discute, mais adiante.",
+  "antes": "Junior: … A PEC começa pelo Senado, e o projeto de lei, pela Câmara, apresentado por Pimenta. Ainda não há data para votar nenhum dos dois."
+ },
+ {
+  "quem": "junior",
+  "n": 4,
+  "texto": "No mundo, o presidente da Ucrânia, Volodymyr Zelensky, disse numa entrevista ao Fantástico, exibida no domingo, que iria a um encontro com o presidente russo, Vladimir Putin, se o Lula o organizasse. Ele justificou dizendo que o Brasil tem uma voz muito forte na América Latina e grande influência no mundo.",
+  "secao": "Mundo",
+  "antes": "Maressa: … E esse é o ponto que o editorial de hoje discute, mais adiante."
+ },
+ {
+  "quem": "maressa",
+  "n": 5,
+  "texto": "Na mesma conversa, Zelensky descartou ceder a região do Donbass num eventual acordo de paz, e disse que, se a Ucrânia perder, a Europa perde imediatamente. O pedido não é novo: em junho, ele teria pedido a mediação do Lula no G7, na França. O Planalto e o Itamaraty não comentaram de imediato, e não houve resposta de Moscou.",
+  "antes": "Junior: … Ele justificou dizendo que o Brasil tem uma voz muito forte na América Latina e grande influência no mundo."
+ },
+ {
+  "quem": "junior",
+  "n": 5,
+  "texto": "Em Israel, o líder da oposição, Gadi Eisenkot, anunciou um acordo para formar governo sem o primeiro-ministro Benjamin Netanyahu. O Parlamento, o Knesset, deve votar nesta semana. A eleição de 27 de outubro não deu maioria a ninguém: o bloco do Netanyahu ficou com 53 cadeiras de 120, a oposição, com 48, e os partidos árabes, com 19. Para governar, são necessárias 61.",
+  "antes": "Maressa: … O Planalto e o Itamaraty não comentaram de imediato, e não houve resposta de Moscou."
+ },
+ {
+  "quem": "maressa",
+  "n": 6,
+  "texto": "Pelo acordo, Naftali Bennett seria ministro das Finanças, Yair Lapid cuidaria das Relações Exteriores, e Avigdor Lieberman ficaria com a Defesa. Falta o partido ultraortodoxo Judaísmo da Torá Unida, com 7 cadeiras, que trava na questão do alistamento militar. O professor Sandro Moita, que acompanha o tema, chama a estratégia do Eisenkot de muito arriscada e diz que as próximas duas semanas são decisivas.",
+  "antes": "Junior: … A eleição de 27 de outubro não deu maioria a ninguém: o bloco do Netanyahu ficou com 53 cadeiras de 120, a oposição, com 48, e os partidos árabes, com 19. Para governar, são necessárias 61."
+ },
+ {
+  "quem": "junior",
+  "n": 6,
+  "texto": "Ontem, o ministro da Defesa, Israel Katz, afirmou no X que o Eisenkot apressou o anúncio para evitar um ataque conjunto com os Estados Unidos ao Irã. O partido do Eisenkot negou e disse que ele está aberto a uma operação contra o Irã.",
+  "antes": "Maressa: … O professor Sandro Moita, que acompanha o tema, chama a estratégia do Eisenkot de muito arriscada e diz que as próximas duas semanas são decisivas."
+ },
+ {
+  "quem": "maressa",
+  "n": 7,
+  "texto": "E na Bolívia, na madrugada de ontem, mais de 30 homens armados invadiram uma clínica em Santa Cruz de la Sierra para tentar libertar o brasileiro Engri Júnior de Almeida Maia, de 38 anos. O Ministério Público de Goiás o aponta como um dos fundadores e líderes da facção Amigos do Estado, ligada ao PCC. Sete policiais impediram o resgate. Não houve mortes.",
+  "antes": "Junior: … O partido do Eisenkot negou e disse que ele está aberto a uma operação contra o Irã."
+ },
+ {
+  "quem": "junior",
+  "n": 7,
+  "texto": "Segundo a promotora Rose María Barrientos, os invasores usaram três pessoas como escudos humanos para chegar ao setor de internação. Dois seguranças ficaram feridos. O ministro Marco Antonio Oviedo declarou estado de emergência nos órgãos de segurança e disse que o governo quer acelerar a expulsão dele para o Brasil. Almeida estava preso desde outubro, quando levou um tiro na cabeça num confronto com policiais.",
+  "antes": "Maressa: … O Ministério Público de Goiás o aponta como um dos fundadores e líderes da facção Amigos do Estado, ligada ao PCC. Sete policiais impediram o resgate. Não houve mortes."
+ },
+ {
+  "quem": "maressa",
+  "n": 8,
+  "texto": "Uma pausa rápida, porque tem gente chegando agora. A Nevasca é um jornal digital que sai todo dia de manhã cedo, e este programa é o resumo de 10 minutos. Cada notícia é conferida em pelo menos 2 veículos diferentes, e as fontes aparecem no fim de cada matéria. Voltando às notícias.",
+  "secao": "Recado",
+  "antes": "Junior: … Almeida estava preso desde outubro, quando levou um tiro na cabeça num confronto com policiais."
+ },
+ {
+  "quem": "junior",
+  "n": 8,
+  "texto": "Na economia, o mercado piorou as projeções antes do Copom. O boletim Focus, do Banco Central, mostrou que a inflação esperada para 2027 subiu de 5,19% para 5,32%, a oitava alta seguida. A estimativa de crescimento do PIB de 2027 caiu de 0,9% para 0,71%. Para este ano, a inflação projetada é de 5,18%, acima do teto da meta, que é de 4 e meio por cento.",
+  "secao": "Economia",
+  "antes": "Maressa: … Cada notícia é conferida em pelo menos 2 veículos diferentes, e as fontes aparecem no fim de cada matéria. Voltando às notícias."
+ },
+ {
+  "quem": "maressa",
+  "n": 9,
+  "texto": "O Copom decide a Selic amanhã, e o mercado espera que ela fique em 13,75% ao ano, o nível em que está desde 4 de novembro. É a última reunião do ano, e o comunicado vai dizer se o Banco Central vê espaço para cortes em 2027. O mercado projeta Selic de 13% no fim do ano que vem.",
+  "antes": "Junior: … Para este ano, a inflação projetada é de 5,18%, acima do teto da meta, que é de 4 e meio por cento."
+ },
+ {
+  "quem": "junior",
+  "n": 9,
+  "texto": "Nos negócios, a presidente do conselho da Tesla, Robyn Denholm, disse na assembleia da empresa, na quinta, que a fusão com a SpaceX não está fechada. Ela afirmou que as conversas avançam, mas que não há acordo nem garantia de que haverá. As ações da Tesla caíram 3% no dia, depois de subirem cerca de 11% na semana por causa das expectativas.",
+  "secao": "Negócios",
+  "antes": "Maressa: … O mercado projeta Selic de 13% no fim do ano que vem."
+ },
+ {
+  "quem": "maressa",
+  "n": 10,
+  "texto": "A Petrobras anunciou, em 23 de novembro, a compra de 42% da Neomille, produtora de etanol de milho, por 2 bilhões e 800 milhões de reais. Desse total, 1,8 bilhão entra no caixa da empresa para financiar a expansão das duas usinas, em Goiás e no Mato Grosso do Sul. A Petrobras volta a produzir etanol, setor que deixou em 2020. A conclusão depende da aprovação do Cade.",
+  "antes": "Junior: … As ações da Tesla caíram 3% no dia, depois de subirem cerca de 11% na semana por causa das expectativas."
+ },
+ {
+  "quem": "junior",
+  "n": 10,
+  "texto": "Em tecnologia, o New York Times negocia comprar o Letterboxd, a rede social dos cinéfilos, por cerca de 330 milhões de dólares. O próprio jornal avisou, em 5 de novembro, que o negócio não está fechado e pode não acontecer. Não há registro de que a compra tenha sido concluída.",
+  "secao": "Tecnologia",
+  "antes": "Maressa: … A Petrobras volta a produzir etanol, setor que deixou em 2020. A conclusão depende da aprovação do Cade."
+ },
+ {
+  "quem": "maressa",
+  "n": 11,
+  "texto": "Em publicidade, a universidade australiana RMIT lançou a Sans AI, uma fonte que o leitor enxerga normalmente, mas que embaralha o texto para os robôs de inteligência artificial. Quem copia ou raspa o texto recebe uma sequência sem sentido. O projeto foi feito com a agência TBWA Melbourne e o sindicato dos roteiristas da Austrália, e ainda não há dados independentes sobre a eficácia.",
+  "secao": "Marketing",
+  "antes": "Junior: … O próprio jornal avisou, em 5 de novembro, que o negócio não está fechado e pode não acontecer. Não há registro de que a compra tenha sido concluída."
+ },
+ {
+  "quem": "junior",
+  "n": 11,
+  "texto": "Na moda, a Azzas 2154 convocou uma assembleia para 23 de dezembro, às 10h, para votar a primeira etapa da separação entre a Arezzo&Co e o Grupo Soma. A própria empresa diz que essa etapa não conclui a separação. Só depois, com a cisão da própria Azzas, prevista para o primeiro semestre de 2027, os acionistas passam a ter ações das duas empresas.",
+  "secao": "Moda",
+  "antes": "Maressa: … O projeto foi feito com a agência TBWA Melbourne e o sindicato dos roteiristas da Austrália, e ainda não há dados independentes sobre a eficácia."
+ },
+ {
+  "quem": "maressa",
+  "n": 12,
+  "texto": "Nos games, estão definidos os seis indicados a Jogo do Ano do The Game Awards: 007 First Light, Control Resonant, Grand Theft Auto VI, Phantom Blade Zero, Resident Evil Requiem e The Legend of Zelda: Ocarina of Time. O GTA 6 lidera, com 8 indicações. O vencedor sai na quinta-feira, 10 de dezembro, às 21h30, no horário de Brasília. O público também pode votar, no site da premiação, até amanhã.",
+  "secao": "Games",
+  "antes": "Junior: … Só depois, com a cisão da própria Azzas, prevista para o primeiro semestre de 2027, os acionistas passam a ter ações das duas empresas."
+ },
+ {
+  "quem": "junior",
+  "n": 12,
+  "texto": "No editorial de hoje: quem pede mais ao contribuinte deve cortar primeiro o que é seu. O texto não discute se a conta do pacote fecha. Discute a pergunta que vem antes: quem aperta o cinto primeiro.",
+  "secao": "Editorial",
+  "antes": "Maressa: … O vencedor sai na quinta-feira, 10 de dezembro, às 21h30, no horário de Brasília. O público também pode votar, no site da premiação, até amanhã."
+ },
+ {
+  "quem": "maressa",
+  "n": 13,
+  "texto": "O teste está no próprio pacote. O gatilho corta 30% das emendas e dos fundos partidário e eleitoral, justamente o trecho que toca a classe política. Já os 22 bilhões de receitas novas não dependem de ninguém abrir mão de nada. Um pacote que chega inteiro à sanção só pelo lado de quem paga, diz o editorial, não é um ajuste, é uma cobrança.",
+  "antes": "Junior: … O texto não discute se a conta do pacote fecha. Discute a pergunta que vem antes: quem aperta o cinto primeiro."
+ },
+ {
+  "quem": "junior",
+  "n": 13,
+  "texto": "O texto vai à Bíblia, em Primeiro Samuel 8, quando Israel pede um rei e Samuel avisa que ele tomará o dízimo, os filhos e a lavoura. Passa por Edmund Burke, para quem tributar e agradar ao mesmo tempo não é dado aos homens, e por Ludwig von Mises, para quem o governo não tem recursos próprios. O editorial reconhece que 78 bilhões do total vêm de corte de despesas, mas pede atenção ao Senado: o que acontece com as emendas e com os fundos vem antes de qualquer outra linha. Leia inteiro, no site.",
+  "antes": "Maressa: … Um pacote que chega inteiro à sanção só pelo lado de quem paga, diz o editorial, não é um ajuste, é uma cobrança."
+ },
+ {
+  "quem": "maressa",
+  "n": 14,
+  "texto": "Eu sou Maressa Neves, e este foi A Nevasca em 10 Minutos. As matérias completas, com todas as fontes, o editorial inteiro e a lista dos indicados do The Game Awards estão em anevasca.com.br.",
+  "secao": "Encerramento",
+  "antes": "Junior: … O editorial reconhece que 78 bilhões do total vêm de corte de despesas, mas pede atenção ao Senado: o que acontece com as emendas e com os fundos vem antes de qualquer outra linha. Leia inteiro, no site."
+ },
+ {
+  "quem": "junior",
+  "n": 14,
+  "texto": "A Nevasca é feita com ajuda de inteligência artificial, e a gente explica como na página Como fazemos, no site. Siga o jornal no X e no canal do WhatsApp, e procure este programa no Spotify, para começar o dia sabendo do que importa.",
+  "antes": "Maressa: … As matérias completas, com todas as fontes, o editorial inteiro e a lista dos indicados do The Game Awards estão em anevasca.com.br."
+ },
+ {
+  "quem": "maressa",
+  "n": 15,
+  "texto": "Obrigada pela companhia e até amanhã!",
+  "antes": "Junior: … Siga o jornal no X e no canal do WhatsApp, e procure este programa no Spotify, para começar o dia sabendo do que importa."
+ }
+]
