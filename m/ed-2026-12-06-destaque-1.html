@@ -584,7 +584,11 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   function topo(ed){
     document.title = "A Nevasca — " + ed.dataExtenso;
     document.getElementById("topo-data").innerHTML = "<strong>" + esc(ed.dataExtenso) + "</strong>";
-    document.getElementById("topo-atual").textContent = ed.atualizadoEm ? "\u00a0\u00a0·\u00a0\u00a0Atualizado em " + ed.atualizadoEm : "";
+    (function(){ // só mostra "Atualizado em" se a atualização é do próprio dia da edição
+      var m = (ed.atualizadoEm||"").match(/^(\d{2})\/(\d{2})\/(\d{4})/);
+      var mesmoDia = m && (m[3]+"-"+m[2]+"-"+m[1]) === ed.data;
+      document.getElementById("topo-atual").textContent = mesmoDia ? "\u00a0\u00a0·\u00a0\u00a0Atualizado em " + ed.atualizadoEm : "";
+    })();
     document.getElementById("ed-num").textContent = "Edição nº " + ed.numero;
   }
   function nav(ed, ativa){
