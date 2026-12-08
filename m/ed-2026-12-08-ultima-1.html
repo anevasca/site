@@ -571,6 +571,16 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   function linkSecao(ed, aba){ return (ed.data === hoje) ? "#"+aba : "#ed-"+ed.data+"-sec-"+aba; }
   function linkCapa(ed){ return (ed.data === hoje) ? "#hoje" : "#ed-"+ed.data; }
 
+  function setMeta(titulo, descricao){
+    document.title = titulo;
+    var d = document.querySelector('meta[name="description"]');
+    if(d) d.setAttribute("content", descricao);
+    var ogt = document.querySelector('meta[property="og:title"]');
+    if(ogt) ogt.setAttribute("content", titulo);
+    var ogd = document.querySelector('meta[property="og:description"]');
+    if(ogd) ogd.setAttribute("content", descricao);
+  }
+
   function topo(ed){
     document.title = "A Nevasca — " + ed.dataExtenso;
     document.getElementById("topo-data").innerHTML = "<strong>" + esc(ed.dataExtenso) + "</strong>";
@@ -671,6 +681,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   // ---------- CAPA ----------
   function capa(ed){
     topo(ed); nav(ed, "capa");
+    setMeta("A Nevasca — " + ed.dataExtenso, ed.manchete && ed.manchete.titulo ? ed.manchete.titulo : "As notícias do dia com fontes, e opinião reformada e conservadora.");
     var A = artigos(ed), byId = {}; A.forEach(function(a){ byId[a.id] = a; });
     var pre = "ed-"+ed.data+"-", m = ed.manchete, e = ed.editorial;
     var novo = ed.data >= "2026-12-02", nPar = ed.data === "2026-11-26" ? 5 : (novo ? 2 : 3);
@@ -804,7 +815,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   // ---------- PÁGINA DA MATÉRIA ----------
   function materia(ed, a){
     topo(ed); nav(ed, a.aba);
-    document.title = a.titulo + " — A Nevasca";
+    setMeta(a.titulo + " — A Nevasca", a.fina || a.resumo || a.titulo);
     var h = aviso(ed) + '<article class="artigo-pag'+(a.editorial?" editorial-pag":"")+'">';
     h += '<p class="migalha"><a href="'+linkCapa(ed)+'">Capa</a> › <a href="'+linkSecao(ed,a.aba)+'">'+SECOES[a.aba].nome+'</a></p>';
     h += a.editorial ? '<div class="selo"><span>Editorial</span><em>Opinião do jornal</em></div>' : '<p class="kicker">'+esc(a.secao)+'</p>';
@@ -976,7 +987,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   }
   function paginaColuna(c){
     nav(null, "opiniao");
-    document.title = c.titulo + " — " + AUTOR + " · A Nevasca";
+    setMeta(c.titulo + " — " + AUTOR + " · A Nevasca", c.linhaFina || c.titulo);
     document.getElementById("topo-data").innerHTML = "<strong>"+NOME_COLUNA+"</strong>";
     document.getElementById("topo-atual").textContent = ""; document.getElementById("ed-num").textContent = "";
     var id = "coluna-" + c.id;
