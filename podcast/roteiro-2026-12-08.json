@@ -147,30 +147,28 @@
   "antes": "Junior: … Só depois, com a cisão da própria Azzas, prevista para o primeiro semestre de 2027, os acionistas passam a ter ações das duas empresas."
  },
  {
-  "quem": "junior",
-  "n": 12,
-  "texto": "No editorial de hoje: quem pede mais ao contribuinte deve cortar primeiro o que é seu. O texto não discute se a conta do pacote fecha. Discute a pergunta que vem antes: quem aperta o cinto primeiro.",
-  "secao": "Editorial",
-  "antes": "Maressa: … O vencedor sai na quinta-feira, 10 de dezembro, às 21h30, no horário de Brasília. O público também pode votar, no site da premiação, até amanhã."
- },
- {
   "quem": "maressa",
   "n": 13,
-  "texto": "O teste está no próprio pacote. O gatilho corta 30% das emendas e dos fundos partidário e eleitoral, justamente o trecho que toca a classe política. Já os 22 bilhões de receitas novas não dependem de ninguém abrir mão de nada. Um pacote que chega inteiro à sanção só pelo lado de quem paga, diz o editorial, não é um ajuste, é uma cobrança.",
-  "antes": "Junior: … O texto não discute se a conta do pacote fecha. Discute a pergunta que vem antes: quem aperta o cinto primeiro."
+  "texto": "No editorial de hoje: quem pede mais ao contribuinte deve cortar primeiro o que é seu. Com o Neves.",
+  "secao": "Editorial"
+ },
+ {
+  "quem": "junior",
+  "n": 12,
+  "texto": "O editorial de hoje não discute se a conta do pacote fecha. Discute a pergunta que vem antes: quem aperta o cinto primeiro. O teste está no próprio pacote. O gatilho corta 30% das emendas e dos fundos partidário e eleitoral, justamente o trecho que toca a classe política. Já os 22 bilhões de receitas novas não dependem de ninguém abrir mão de nada. Um pacote que chega inteiro à sanção só pelo lado de quem paga não é um ajuste, é uma cobrança.",
+  "antes": "Maressa: No editorial de hoje: quem pede mais ao contribuinte deve cortar primeiro o que é seu. Com o Neves."
  },
  {
   "quem": "junior",
   "n": 13,
-  "texto": "O texto vai à Bíblia, em Primeiro Samuel 8, quando Israel pede um rei e Samuel avisa que ele tomará o dízimo, os filhos e a lavoura. Passa por Edmund Burke, para quem tributar e agradar ao mesmo tempo não é dado aos homens, e por Ludwig von Mises, para quem o governo não tem recursos próprios. O editorial reconhece que 78 bilhões do total vêm de corte de despesas, mas pede atenção ao Senado: o que acontece com as emendas e com os fundos vem antes de qualquer outra linha. Leia inteiro, no site.",
-  "antes": "Maressa: … Um pacote que chega inteiro à sanção só pelo lado de quem paga, diz o editorial, não é um ajuste, é uma cobrança."
+  "texto": "O texto vai à Bíblia, em Primeiro Samuel 8, quando Israel pede um rei e Samuel avisa que ele tomará o dízimo, os filhos e a lavoura. Passa por Edmund Burke, para quem tributar e agradar ao mesmo tempo não é dado aos homens, e por Ludwig von Mises, para quem o governo não tem recursos próprios. Reconhece que 78 bilhões do total vêm de corte de despesas, mas pede atenção ao Senado: o que acontece com as emendas e com os fundos vem antes de qualquer outra linha. O editorial completo está no site."
  },
  {
   "quem": "maressa",
   "n": 14,
   "texto": "Eu sou Maressa Neves, e este foi A Nevasca em 10 Minutos. As matérias completas, com todas as fontes, o editorial inteiro e a lista dos indicados do The Game Awards estão em anevasca.com.br.",
   "secao": "Encerramento",
-  "antes": "Junior: … O editorial reconhece que 78 bilhões do total vêm de corte de despesas, mas pede atenção ao Senado: o que acontece com as emendas e com os fundos vem antes de qualquer outra linha. Leia inteiro, no site."
+  "antes": "Junior: … Reconhece que 78 bilhões do total vêm de corte de despesas, mas pede atenção ao Senado: o que acontece com as emendas e com os fundos vem antes de qualquer outra linha. O editorial completo está no site."
  },
  {
   "quem": "junior",
