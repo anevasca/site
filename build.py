@@ -74,12 +74,73 @@ def _quebra(draw, texto, fonte, largura):
     return linhas
 
 
+def cartao_coluna(pid, titulo, rotulo, data, H=630, destino=None):
+    """Cartão da coluna: foto do autor (com a caneca) à esquerda e o título à direita.
+    Com H=630 sai o cartão de compartilhamento (1200x630); com H=900, a arte para o X (1600x900)."""
+    from PIL import Image, ImageDraw, ImageFont
+    s = H / 630
+    pw = round(H * 0.8)
+    W = round(1200 * s) if H == 630 else 1600
+    F = lambda nome, tam: ImageFont.truetype(f"fontes/{nome}", int(tam * s))
+    im = Image.new("RGB", (W, H), CREME)
+    d = ImageDraw.Draw(im)
+    foto = Image.open("img/autor/doido-neves.jpg").convert("RGB").resize((pw, H), Image.LANCZOS)
+    im.paste(foto, (0, 0))
+    d.rectangle([pw, 0, pw + int(8 * s), H], fill=VINHO)
+    x0, x1 = pw + int(56 * s), W - int(56 * s)
+    d.text((x0, int(44 * s)), "A Nevasca", font=F("PlayfairDisplay-ExtraBold.ttf", 44), fill=PRETO)
+    rot = " ".join(rotulo.strip(" ·").upper().split())
+    fr = F("LibreFranklin-Bold.ttf", 20)
+    lw = d.textlength(rot, font=fr)
+    d.rectangle([x0, int(110 * s), x0 + lw + int(28 * s), int(150 * s)], fill=VINHO)
+    d.text((x0 + int(14 * s), int(118 * s)), rot, font=fr, fill=CREME)
+    d.rectangle([x0, int(172 * s), x1, int(173 * s)], fill=PRETO)
+    y0, y1 = int(196 * s), int(500 * s)
+    for tam in range(66, 33, -2):
+        ft = F("PlayfairDisplay-ExtraBold.ttf", tam)
+        linhas = _quebra(d, titulo, ft, x1 - x0)
+        alt = int(tam * s * 1.16)
+        if len(linhas) <= 5 and len(linhas) * alt <= y1 - y0:
+            break
+    y = y0 + (y1 - y0 - len(linhas) * alt) // 2
+    for ln in linhas:
+        d.text((x0, y), ln, font=ft, fill=PRETO)
+        y += alt
+    d.rectangle([x0, H - int(92 * s), x1, H - int(91 * s)], fill=PRETO)
+    d.rectangle([x0, H - int(87 * s), x1, H - int(86 * s)], fill=PRETO)
+    try:
+        a, mth, dd = data.split("-")
+        quando = f"{int(dd)} de {MESES[int(mth) - 1]} de {a}"
+    except Exception:
+        quando = ""
+    d.text((x0, H - int(68 * s)), quando, font=F("LibreFranklin-Medium.ttf", 22), fill=CINZA)
+    site = "ANEVASCA.COM.BR"
+    fs = F("LibreFranklin-Bold.ttf", 22)
+    d.text((x1 - d.textlength(site, font=fs), H - int(68 * s)), site, font=fs, fill=VINHO)
+    os.makedirs("cartoes", exist_ok=True)
+    im.save(destino, "JPEG", quality=90, optimize=True)
+    return destino
+
+
 def cartao(pid, titulo, rotulo, data):
     """Desenha cartoes/<pid>.jpg. Devolve o caminho, ou None se o Pillow não estiver instalado."""
     # O nome leva um código do título: se o título for corrigido, nasce um cartão novo.
-    cod = hashlib.sha1(f"{titulo}|{rotulo}|{data}".encode("utf-8")).hexdigest()[:8]
+    coluna = pid.startswith("coluna-")
+    cod = hashlib.sha1(f"{titulo}|{rotulo}|{data}{'|foto' if coluna else ''}".encode("utf-8")).hexdigest()[:8]
     destino = f"cartoes/{pid}-{cod}.jpg"
     USADOS.add(destino)
+    if coluna:
+        # arte para postar no X (1600x900), no mesmo estilo
+        arte = f"cartoes/x-{pid}-{cod}.jpg"
+        USADOS.add(arte)
+        try:
+            if not os.path.exists(arte):
+                cartao_coluna(pid, titulo, rotulo, data, 900, arte)
+            if not os.path.exists(destino):
+                cartao_coluna(pid, titulo, rotulo, data, 630, destino)
+        except ImportError:
+            return None
+        return destino
     if os.path.exists(destino):
         return destino
     try:
