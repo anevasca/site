@@ -74,54 +74,67 @@ def _quebra(draw, texto, fonte, largura):
     return linhas
 
 
+def _fundo_coluna(W, H):
+    """Foto do autor (quadrada) à direita e o fundo/mesa prolongados para a esquerda, sem emenda visível."""
+    import numpy as np
+    from PIL import Image, ImageFilter
+    foto = Image.open("img/autor/doido-neves-quadrado.jpg").convert("RGB").resize((H, H), Image.LANCZOS)
+    px = W - H
+    arr = np.zeros((H, W, 3), np.float32)
+    arr[:, px:] = np.asarray(foto, np.float32)
+    borda = np.asarray(foto, np.float32)[:, :6].mean(axis=1)          # coluna média da borda esquerda
+    arr[:, :px] = borda[:, None, :]
+    base = Image.fromarray(arr.astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2))
+    # grão leve para casar com a foto
+    out = np.asarray(base, np.float32)
+    ruido = np.random.RandomState(7).normal(0, 2.2, (H, px, 1)).astype(np.float32)
+    out[:, :px] += ruido
+    return Image.fromarray(np.clip(out, 0, 255).astype(np.uint8))
+
+
 def cartao_coluna(pid, titulo, rotulo, data, H=630, destino=None):
-    """Cartão da coluna no estilo da tarja azul do site: texto à esquerda e a foto do autor (com a caneca) à direita.
-    Com H=630 sai o cartão de compartilhamento (1200x630); com H=900, a arte para o X (1600x900)."""
+    """Cartão da coluna: foto expandida de ponta a ponta, sem molduras, e a tipografia ao lado.
+    H=630 -> cartão do link (1200x630); H=900 -> arte para o X (1600x900)."""
     from PIL import Image, ImageDraw, ImageFont
-    AZUL, OURO, BRANCO, FINA = (27, 42, 65), (230, 201, 149), (255, 255, 255), (185, 192, 208)
+    OURO, BRANCO, FINA = (230, 201, 149), (255, 255, 255), (200, 208, 220)
     s = H / 630
-    W = round(1200 * s) if H == 630 else 1600
+    W = 1200 if H == 630 else 1600
     F = lambda nome, tam: ImageFont.truetype(f"fontes/{nome}", int(tam * s))
-    im = Image.new("RGB", (W, H), AZUL)
+    im = _fundo_coluna(W, H)
+    sombra = Image.new("L", (W, H), 0)
+    sd = ImageDraw.Draw(sombra)
+    for yy in range(H):
+        t = max(0.0, (yy - H * 0.80) / (H * 0.20))
+        sd.line([(0, yy), (W, yy)], fill=int(150 * t))
+    im = Image.composite(Image.new("RGB", (W, H), (8, 16, 24)), im, sombra)
     d = ImageDraw.Draw(im)
-    m = int(40 * s)                       # margem
-    fh = H - 2 * m                        # altura da foto
-    fw = round(fh * 0.8)                  # proporção 4:5 da foto
-    fx = W - m - fw
-    bd = max(3, int(5 * s))
-    d.rectangle([fx - bd, m - bd, fx + fw + bd - 1, m + fh + bd - 1], fill=BRANCO)
-    foto = Image.open("img/autor/doido-neves.jpg").convert("RGB").resize((fw, fh), Image.LANCZOS)
-    im.paste(foto, (fx, m))
-    x0, x1 = int(64 * s), fx - int(48 * s)
-    d.text((x0, int(52 * s)), "A Nevasca", font=F("PlayfairDisplay-ExtraBold.ttf", 44), fill=BRANCO)
+    m = int(56 * s)
+    x0, x1 = m, int(W * 0.60)
+    d.text((x0, int(48 * s)), "A Nevasca", font=F("PlayfairDisplay-ExtraBold.ttf", 46), fill=BRANCO)
     d.rectangle([x0, int(112 * s), x1, int(113 * s)], fill=FINA)
-    kick = "O DOIDO SENSATO · A COLUNA DE DOIDO NEVES"
     fk = F("LibreFranklin-Bold.ttf", 19)
-    d.text((x0, int(134 * s)), "O DOIDO SENSATO", font=fk, fill=OURO)
-    d.text((x0, int(162 * s)), "A COLUNA DE DOIDO NEVES", font=fk, fill=OURO)
-    y0, y1 = int(204 * s), int(500 * s)
-    for tam in range(68, 33, -2):
+    d.text((x0, int(132 * s)), "O DOIDO SENSATO", font=fk, fill=OURO)
+    d.text((x0, int(160 * s)), "A COLUNA DE DOIDO NEVES", font=fk, fill=OURO)
+    y0, y1 = int(200 * s), int(500 * s)
+    for tam in range(84, 33, -2):
         ft = F("PlayfairDisplay-ExtraBold.ttf", tam)
         linhas = _quebra(d, titulo, ft, x1 - x0)
-        alt = int(tam * s * 1.14)
-        if len(linhas) <= 5 and len(linhas) * alt <= y1 - y0:
+        alt = int(tam * s * 1.12)
+        if len(linhas) <= 5 and len(linhas) * alt <= y1 - y0 and max(d.textlength(l, font=ft) for l in linhas) <= x1 - x0:
             break
     y = y0 + (y1 - y0 - len(linhas) * alt) // 2
     for ln in linhas:
         d.text((x0, y), ln, font=ft, fill=BRANCO)
         y += alt
-    d.rectangle([x0, H - int(96 * s), x1, H - int(95 * s)], fill=FINA)
     try:
         a_, mth, dd = data.split("-")
         quando = f"{int(dd):02d}/{int(mth):02d}/{a_}"
     except Exception:
         quando = ""
-    d.text((x0, H - int(74 * s)), "POR DOIDO NEVES · " + quando, font=F("LibreFranklin-Medium.ttf", 18), fill=FINA)
-    site = "ANEVASCA.COM.BR"
-    fs = F("LibreFranklin-Bold.ttf", 18)
-    d.text((x0, H - int(48 * s)), site, font=fs, fill=OURO)
+    d.text((x0, H - int(78 * s)), "POR DOIDO NEVES · " + quando, font=F("LibreFranklin-Medium.ttf", 18), fill=FINA)
+    d.text((x0, H - int(50 * s)), "ANEVASCA.COM.BR", font=F("LibreFranklin-Bold.ttf", 18), fill=OURO)
     os.makedirs("cartoes", exist_ok=True)
-    im.save(destino, "JPEG", quality=90, optimize=True)
+    im.save(destino, "JPEG", quality=92, optimize=True)
     return destino
 
 
@@ -174,7 +187,7 @@ def cartao(pid, titulo, rotulo, data):
     """Desenha cartoes/<pid>.jpg. Devolve o caminho, ou None se o Pillow não estiver instalado."""
     # O nome leva um código do título: se o título for corrigido, nasce um cartão novo.
     coluna = pid.startswith("coluna-")
-    cod = hashlib.sha1(f"{titulo}|{rotulo}|{data}{'|azul' if coluna else ''}".encode("utf-8")).hexdigest()[:8]
+    cod = hashlib.sha1(f"{titulo}|{rotulo}|{data}{'|expandida' if coluna else ''}".encode("utf-8")).hexdigest()[:8]
     destino = f"cartoes/{pid}-{cod}.jpg"
     USADOS.add(destino)
     if coluna:
