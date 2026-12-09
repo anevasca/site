@@ -1,425 +1,644 @@
 {
-  "data": "2026-12-08",
-  "dataExtenso": "Terça-feira, 8 de dezembro de 2026",
-  "numero": 21,
-  "atualizadoEm": "07/12/2026, 21h00 (Brasília)",
+  "data": "2026-12-09",
+  "dataExtenso": "Quarta-feira, 9 de dezembro de 2026",
+  "numero": 22,
+  "atualizadoEm": "08/12/2026, 22h00 (Brasília)",
   "indicadores": [
     {
-      "rotulo": "Pacote fiscal 2027",
-      "valor": "R$ 100,4 bi",
-      "nota": "Valor anunciado pelo governo, segundo o Estado de Minas; a PEC e o corte de emendas dependem do Congresso"
-    },
-    {
       "rotulo": "Ibovespa",
-      "valor": "168.866,78 pontos",
-      "nota": "Queda de 0,83% no fechamento de segunda (7/12)"
+      "valor": "167.726,17 pontos",
+      "nota": "-0,68% em 8/12, segundo o BPMoney"
     },
     {
       "rotulo": "Dólar",
-      "valor": "R$ 5,691",
-      "nota": "Queda de 0,30% no fechamento de segunda (7/12)"
+      "valor": "R$ 5,724",
+      "nota": "+0,57% em 8/12, segundo o InfoMoney"
     },
     {
       "rotulo": "Selic",
-      "valor": "13,75% ao ano",
-      "nota": "Taxa mantida desde 4/11; Copom decide na quarta, 9/12; InfoMoney"
+      "valor": "13,75%",
+      "nota": "Copom decide na quarta (9)"
+    },
+    {
+      "rotulo": "Pacote fiscal na Câmara",
+      "valor": "Plenário na quarta (9)",
+      "nota": "Votação do projeto de lei prevista, segundo o Poder360"
     }
   ],
   "manchete": {
-    "secao": "Economia",
-    "titulo": "Governo anuncia pacote fiscal de R$ 100,4 bilhões para 2027, com corte de emendas e mais impostos para bancos, big techs e agro",
-    "linhaFina": "Do total, R$ 78,4 bilhões viriam de despesas e R$ 22 bilhões de receitas; a PEC e o corte de emendas dependem do Congresso, e não há calendário de votação",
-    "resumo": "O governo Lula anunciou um pacote fiscal de R$ 100,4 bilhões para 2027. Segundo o Estado de Minas, R$ 78,4 bilhões vêm de corte de despesas e R$ 22 bilhões de receitas novas. A PEC e o corte de emendas dependem do Congresso, e não há data para votar.",
+    "secao": "Política",
+    "titulo": "Valdemar embarca para Miami na quinta para tentar estancar o racha no PL",
+    "linhaFina": "A viagem tenta estancar o racha entre alas do partido, que envolve Nikolas Ferreira, os filhos de Jair Bolsonaro e o aceno de Valdemar a Lula",
+    "resumo": "O presidente do PL, Valdemar Costa Neto, viaja na quinta-feira (10) a Miami para se reunir com Eduardo Bolsonaro, informou a Folhapress. A viagem tenta estancar o racha no partido, que envolve Nikolas Ferreira e os filhos de Jair Bolsonaro. O que será tratado não foi divulgado.",
     "texto": [
-      "O governo Lula anunciou na segunda-feira (7) um pacote fiscal de R$ 100,4 bilhões para 2027, ou R$ 390,9 bilhões até 2030, segundo o Estado de Minas. Desse total, R$ 78,4 bilhões em 2027 vêm de uma PEC que corta despesas, e R$ 22 bilhões, de um projeto de lei e de um decreto que criam receitas. A apresentação foi do ministro do Planejamento, Bruno Moretti, ao lado do ministro da Fazenda, Dario Durigan, e do líder do governo, Paulo Pimenta. A reportagem também identifica Luiz Carlos Trabuco, na apresentação, como futuro ministro da Fazenda a partir de 2027.",
-      "A parte mais sensível depende do Congresso, e a própria reportagem prevê resistência da classe política às medidas sobre emendas e fundos. A PEC será protocolada no Senado e prevê R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões até 2030. O projeto de lei, com as medidas que não exigem mudança na Constituição, será apresentado na Câmara por Pimenta. O decreto sobre títulos incentivados não depende de votação. A reportagem não informa data para votar nenhuma das propostas.",
-      "O centro da PEC é um gatilho da dívida. Se a dívida bruta em relação ao PIB crescer na comparação defasada em dois anos, o limite de alta real dos gastos cai de 2,5% para 1,8%. Para o Orçamento de 2027 o gatilho já nasce ativado, porque a comparação usa 2024 e 2025. Ele aciona cortes de 30% nas emendas individuais, de bancada e de comissão, que somam R$ 17,2 bilhões em 2027 e R$ 74,2 bilhões até 2030, e de 30% nos fundos partidário e eleitoral, com R$ 0,5 bilhão em 2027 e R$ 5,3 bilhões até 2030. O custeio administrativo, exceto saúde e educação, também cai 30%, com R$ 4,1 bilhões em 2027. O ajuste para chegar ao limite de 1,8%, incluindo a contenção prevista na Lei Complementar 239, soma R$ 12,3 bilhões.",
-      "Sobre as emendas, Moretti disse que a redução é um item do cardápio que o governo sugere ao Congresso, segundo o Estado de Minas. A PEC também proíbe novas vinculações de receitas e pisos de gastos até 2030 e cria um conselho de governança fiscal reunindo os três Poderes. Metade da economia gerada vai para o resultado primário, e a outra metade para um fundo de investimentos, até a dívida se estabilizar.",
-      "Há ainda medidas permanentes, com valores para 2027. A meta é reduzir R$ 16 bilhões em Previdência e BPC com combate a fraudes, com meta obrigatória. Outros R$ 5,9 bilhões viriam de critérios únicos para benefícios concedidos pela Justiça. O uso de até 10% da complementação da União ao Fundeb em alimentação e transporte escolar renderia R$ 7,5 bilhões. Uma instância que examine os precatórios antes de eles entrarem no Orçamento economizaria R$ 15 bilhões. A fatia do Fundeb destinada ao ensino em tempo integral sobe de 4% para 8%, e o texto prevê transparência sobre supersalários. Os valores de cada medida são os informados pelo Estado de Minas, e a reportagem não detalha como foram calculados.",
-      "Pelo lado das receitas, a CSLL dos bancos sobe de 20% para 25%, com R$ 5 bilhões em 2027 e R$ 21,2 bilhões até 2030. Os títulos incentivados, como LCI e LCA, passam a pagar IOF sobre o fluxo, e não sobre o estoque, o que renderia R$ 4 bilhões. As big techs seriam tributadas em modelo parecido com o da Cide, com R$ 7 bilhões. A renda agrícola de pessoa física entraria no imposto mínimo da alta renda, com R$ 6 bilhões. O pacote prevê ainda reduzir em 20% os benefícios tributários, inclusive os constitucionais, e vetar a compensação cruzada de contribuições previdenciárias. Nesses dois itens, a reportagem não traz estimativa de arrecadação, e a página consultada não traz as alíquotas do agro.",
-      "O objetivo declarado de Lula, segundo o Estado de Minas, é um grande pacto pelo equilíbrio fiscal que permita ao Banco Central afrouxar a política monetária e baixar os juros. O governo conta com apoio popular para as medidas. A reportagem registra que o governo quer construir esse pacto também com o Supremo, sem detalhar como. A página consultada não traz reação da oposição, do centrão nem do mercado ao pacote.",
-      "Há outro projeto fiscal em tramitação, e as reportagens não explicam como ele se liga ao pacote novo. É o PLP 299/2026, que a Gazeta do Povo trata como ajuste do governo, com ganho de R$ 56,1 bilhões no resultado primário de 2027. Ele inclui contingenciamento, revisão de benefícios fiscais, regras para o lucro presumido e limites aos repasses das leis Kandir e Hauly. O Senado aprovou o texto em 12 de novembro, por 45 votos a 31, segundo a Gazeta. Para o tributarista João Eloi Olenike, do IBPT, é mais tributação do que ajuste fiscal puro. O senador Rogério Marinho (PL-RN) chamou o projeto de nova pedalada fiscal. O governo diz que as medidas garantem as metas de 2027 e abrem espaço para compromissos de campanha. A Gazeta registra que o projeto ainda dependia da Câmara, e as reportagens consultadas não informam o desfecho.",
-      "Na segunda, o Ibovespa fechou em queda de 0,83%, a 168.866,78 pontos, e o dólar caiu 0,30%, a R$ 5,691. As fontes não ligam esses movimentos ao pacote."
+      "O presidente do PL, Valdemar Costa Neto, vai se reunir com o ex-deputado Eduardo Bolsonaro, nos Estados Unidos, em uma tentativa de estancar a escalada do racha entre alas do partido, informou a Folhapress, que confirmou informação do Metrópoles. Segundo o Jornal do Comércio, Valdemar viaja na quinta-feira (10) para Miami, onde está o senador Flávio Bolsonaro, derrotado na eleição presidencial. O Antagonista, a Revista Oeste e a Gazeta do Povo também registraram o encontro.",
+      "A viagem vem depois de críticas a Valdemar por ele dizer que se encontraria com Lula, segundo o Jornal do Comércio. A Gazeta do Povo afirma que esse aceno gerou divisão no PL e cria barreiras para a candidatura de Rogério Marinho à presidência do Senado. O NSC Total, citando a CNN, registra que Flávio criticou declarações de Valdemar em transmissão ao vivo.",
+      "O atrito com Nikolas Ferreira começou em 27 de novembro. Depois de o governo confirmar que Luiz Carlos Trabuco aceitou comandar a Fazenda, o deputado elogiou a escolha e desejou sucesso ao futuro ministro, informaram a Revista Oeste e O Antagonista. No mesmo dia, Eduardo criticou parlamentares da oposição que fizeram o mesmo gesto, segundo O Antagonista.",
+      "Na sexta-feira (4), Nikolas deixou de seguir no Instagram Eduardo, Carlos e Jair Renan Bolsonaro. Continua seguindo Flávio, Michelle e Jair Bolsonaro, de acordo com o ND Mais e O Antagonista. Ele respondeu com indiretas, sem citar nomes, segundo o ND Mais e o B News. Na segunda (7), o senador eleito Carlos Bolsonaro (PL-SC) respondeu a uma postagem sobre um conteúdo de Ana Campagnolo republicado por Nikolas e cobrou Valdemar, informou a Folhapress.",
+      "No domingo (6), Flávio publicou no X um texto sobre \"traíras\" que ele mesmo chamou de \"textão enigmático\". Na segunda, disse que o recado não era para Nikolas e elogiou o deputado, segundo O Antagonista e o Metrópoles.",
+      "A disputa também chegou à Câmara. A Gazeta do Povo registra que o deputado Luiz Philippe mantém a candidatura à presidência da Casa em 2027, rejeita acordo por cargos com Hugo Motta e desafia a ala pragmática do partido, liderada por Valdemar.",
+      "O que será tratado em Miami não foi divulgado. O Antagonista diz que a viagem ocorre em meio a divergências públicas no partido, mas não afirma que a reunião vá tratar do caso de Nikolas, e as reportagens consultadas não dizem se ele será chamado."
     ],
     "fontes": [
       {
-        "nome": "Estado de Minas",
-        "url": "https://www.em.com.br/politica/2026/12/7550575-governo-lula-anuncia-pacote-fiscal-de-rs-100-bilhoes-para-2027.html"
+        "nome": "Folhapress (ICL Notícias)",
+        "url": "https://iclnoticias.com.br/valdemar-vai-aos-eua-encontrar-eduardo/"
+      },
+      {
+        "nome": "Jornal do Comércio",
+        "url": "https://www.jornaldocomercio.com/politica/2026/12/1273180-valdemar-vai-aos-eua-se-encontrar-com-eduardo-bolsonaro-em-meio-a-racha-no-pl.html"
+      },
+      {
+        "nome": "NSC Total",
+        "url": "https://www.nsctotal.com.br/politica/em-meio-a-crise-no-pl-valdemar-costa-neto-deve-se-reunir-com-eduardo-bolsonaro-nos-estados-unidos"
       },
       {
         "nome": "Gazeta do Povo",
-        "url": "https://www.gazetadopovo.com.br/economia/lula-ajuste-fiscal-tributaco-aumento-impostos/"
+        "url": "https://www.gazetadopovo.com.br/cafe-com-a-gazeta/valdemar-viaja-aos-eua-para-se-reunir-com-eduardo-bolsonaro-em-meio-a-crise-no-pl/"
+      },
+      {
+        "nome": "O Antagonista",
+        "url": "https://oantagonista.com.br/brasil/valdemar-vai-aos-eua-para-se-reunir-com-eduardo-em-meio-a-atritos-no-pl/"
+      },
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/no-ponto/valdemar-se-reune-com-eduardo-nos-eua/"
       },
       {
         "nome": "Gazeta do Povo",
-        "url": "https://www.gazetadopovo.com.br/economia/governo-lula-avanca-com-ajuste-fiscal-baseado-em-aumento-de-impostos/"
+        "url": "https://www.gazetadopovo.com.br/republica/valdemar-costa-neto-gera-crise-no-pl-ao-sinalizar-aproximacao-com-lula/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/luiz-philippe-rejeita-alianca-com-hugo-motta-e-sustenta-disputa-na-camara/"
+      },
+      {
+        "nome": "O Antagonista",
+        "url": "https://oantagonista.com.br/brasil/flavio-nega-que-textao-enigmatico-fosse-para-nikolas/"
+      },
+      {
+        "nome": "Metrópoles",
+        "url": "https://metropoles.com/mundo/flavio-nega-que-textao-tenha-nikolas-com-alvo-e-elogia-jovem-aguerrido"
+      },
+      {
+        "nome": "ND Mais",
+        "url": "https://ndmais.com.br/politica/briga-nikolas-ferreira-eduardo-carlos-bolsonaro/"
+      },
+      {
+        "nome": "B News",
+        "url": "https://www.bnews.com.br/noticias/politica/em-meio-a-troca-de-farpas-nikolas-ferreira-manda-nova-indireta-para-bolsonaros.html"
       }
     ],
     "imagem": {
-      "arquivo": "img/2026-12-08-manchete.jpg",
-      "legenda": "Ilustração gerada por IA",
-      "credito": "Imagem gerada por IA (ChatGPT)"
+      "arquivo": "img/2026-12-09-manchete.jpg",
+      "legenda": "Valdemar Costa Neto fala na tribuna durante sessão solene da Alesp, em fevereiro de 2026, em foto de arquivo.",
+      "credito": "Foto: Agência Alesp",
+      "origem": "https://www.al.sp.gov.br/noticia/album/?id=509725",
+      "licenca": "https://creativecommons.org/licenses/by/4.0/",
+      "rotuloLicenca": "CC BY 4.0"
     }
+  },
+  "editorial": {
+    "secao": "Editorial",
+    "linhaFina": "Opinião",
+    "titulo": "Se o jovem responde aos 16, o Estado precisa responder por onde ele cumpre a pena",
+    "resumo": "A comissão da Câmara aprovou por 22 a 7 a redução da maioridade penal para 16 anos em todos os crimes. Este editorial defende que quem responde como adulto tenha um Estado que responda por onde cumpre a pena: unidade separada e dinheiro garantido, antes da canetada.",
+    "texto": [
+      "Vinte e dois a sete. Foi o placar com que a comissão especial da Câmara aprovou nesta terça-feira (8) a PEC 32/2015, que reduz a maioridade penal de 18 para 16 anos, segundo a Revista Oeste. O parecer do relator, Mendonça Filho (PL-PE), vale para todos os crimes, e não só para os hediondos, informou a InfoMoney. O texto segue ao plenário, onde precisa de 308 votos em dois turnos, de acordo com a CNN Brasil.",
+      "Este editorial é a favor de que quem faz escolha de adulto responda como adulto. Mas só é justo se o Estado cumprir a parte dele. O mesmo parecer prevê unidades separadas das destinadas a adultos e novas fontes de financiamento para o sistema prisional, segundo a BBC News Brasil. Responsabilizar aos 16 sem ter onde cumprir a pena não resolve o problema, só o antecipa.",
+      "O princípio é bíblico e mais antigo que a lei. Em Ezequiel 18:20, a alma que pecar é a que morrerá: cada um responde pelo que faz, sem esconder a culpa atrás de ninguém. A Escritura não fixa idade, fixa responsabilidade pessoal. A lei dos homens precisa traçar uma linha, e a linha deve ser justa para quem a cruza e para quem vai cumprir a pena do lado de lá.",
+      "A tradição conservadora liga direito a dever: quem recebe liberdade responde por ela. Aos 16 anos, o brasileiro já pode votar e escolher quem governa o país. A lei já o trata como alguém que decide. Reconhecer o voto e negar a consequência é incoerência, e incoerência na lei vira privilégio na prática.",
+      "A escola austríaca parte de que quem age escolhe diante dos custos que espera pagar. Se a consequência some, a escolha muda. Isso não é argumento para encarcerar mais. É argumento para que a consequência exista, seja certa e seja cumprida no lugar certo. Pena que não é cumprida em lugar adequado não é consequência, é adiamento. Reduzir a idade é uma canetada. Construir a unidade é obra. Se a Câmara aprovar a PEC, que aprove junto o dinheiro e a vaga, e o leitor deve cobrar das duas coisas."
+    ]
   },
   "destaques": [
     {
-      "secao": "Mundo",
-      "titulo": "Zelensky diz à TV Globo que iria a um encontro com Putin se Lula o organizasse",
-      "linhaFina": "Presidente ucraniano descartou ceder o Donbass; Planalto e Itamaraty não comentaram de imediato",
-      "resumo": "Em entrevista ao Fantástico, exibida no domingo (6), o presidente da Ucrânia disse que compareceria a um encontro com Vladimir Putin organizado por Lula. Zelensky descartou ceder o Donbass. O Planalto e o Itamaraty não comentaram de imediato.",
+      "secao": "Economia",
+      "titulo": "Motta dá dois dias à Câmara para votar o pacote que mexe com bancos, big techs e ricos",
+      "linhaFina": "Relatores já foram escolhidos. O pacote tem uma PEC, que começa pelo Senado, e um projeto de lei, que passa pela Câmara",
+      "resumo": "O presidente da Câmara, Hugo Motta, quer votar em dois dias o projeto de lei do pacote fiscal, que pode ir ao plenário na quarta (9). A PEC do ajuste será votada no Senado esta semana. Motta disse esperar que o Congresso melhore o texto.",
       "texto": [
-        "O presidente da Ucrânia, Volodymyr Zelensky, disse em entrevista ao Fantástico, da TV Globo, exibida na noite de domingo (6), que iria a um encontro com o presidente russo, Vladimir Putin, se o encontro fosse organizado pelo presidente Lula. O objetivo, segundo ele, é chegar mais perto do fim da guerra iniciada com a invasão russa em larga escala, em 2022. O Palácio do Planalto e o Itamaraty não comentaram de imediato, e as reportagens não registram resposta de Moscou.",
-        "Zelensky justificou o recado pela influência do Brasil. Segundo a tradução exibida pelo programa, o país tem uma voz muito forte na América Latina e grande influência no mundo, conforme a CNN Brasil, que republicou texto da Reuters. Ele afirmou que sua relação com Putin é conhecida de todos, mas que, se Lula organizar o encontro, \"nós vamos\", conforme a Gazeta do Povo. A entrevista é do produtor Gabriel Chaim, e as falas foram traduzidas do inglês pelo programa.",
-        "Na mesma conversa, de acordo com a Reuters, Zelensky descartou ceder a região do Donbass, parcialmente ocupada pelas tropas russas, em um eventual acordo de paz. A Gazeta do Povo registra ainda que ele disse que, se a Ucrânia perder, a Europa perde imediatamente.",
-        "O pedido não é novo. Em junho, segundo a CNN Brasil, Zelensky teria pedido a intermediação de Lula durante a Cúpula do G7, em Évian-les-Bains, na França. Dias depois, o assessor de comunicação da presidência ucraniana, Dmytro Lytvyn, confirmou que Zelensky aceitou a oferta de Lula de ajudar a negociar a paz. Na época, Lula planejava ligar para Putin, e auxiliares avaliavam um encontro presencial, possivelmente em reuniões do Brics ou do G20. A ideia era pedir a Putin que conversasse diretamente com Zelensky, por vídeo ou em território neutro. A CNN Brasil lembra que, em ocasião anterior, Lula consultou Putin, e o russo recusou falar com o adversário. A reportagem não informa a data desse episódio.",
-        "O cenário em Moscou continua fechado, segundo a Gazeta do Povo. Em novembro, representantes da Ucrânia, da Rússia e dos Estados Unidos tiveram em Abu Dhabi as primeiras conversas diretas em nove meses, sem acordo. Dias depois, após encontro com Donald Trump e Xi Jinping na China, Putin disse que Moscou não negociaria com Kiev após os ataques ucranianos à ponte da Crimeia. A Rússia manteve bombardeios em larga escala nas últimas semanas.",
-        "A Gazeta do Povo lembra que Zelensky agradeceu ao Brasil, em mensagem no X, pelo apoio à soberania ucraniana depois da reeleição de Lula, em outubro. Integrantes do governo brasileiro avaliam, segundo a CNN Brasil, que Zelensky faz o pedido porque Lula conversa com Putin e, ao mesmo tempo, com outras nações. As reportagens consultadas não informam se Putin foi procurado de novo depois da entrevista."
+        "O presidente da Câmara, Hugo Motta, pretende votar em apenas dois dias o projeto de lei do pacote fiscal que aumenta impostos, enquanto a PEC do ajuste aguarda no Senado, informou a Gazeta do Povo. Segundo o Poder360, a Câmara previa votar na terça (8) a urgência do projeto, que pode ir ao plenário na quarta (9), e a PEC será votada no Senado nesta semana.",
+        "A CNN Brasil informa que Motta escolheu Mauro Benevides e Cláudio Cajado para relatar o ajuste. A Forbes registra que Cajado é o relator do projeto de lei, que prevê mudanças na tributação de bancos, grandes plataformas digitais e pessoas físicas de alta renda.",
+        "O pacote tem duas partes, apresentadas na segunda-feira (7). A PEC cria um gatilho: se a dívida pública crescer em relação ao PIB, o governo reduz em 30% as emendas parlamentares, os fundos Partidário e Eleitoral e as despesas de custeio administrativo, segundo a Jovem Pan. O InfoMoney acrescenta que o texto limita o crescimento das despesas a 1,8%.",
+        "Já o projeto de lei, que passa pela Câmara, eleva de 20% para 25% a CSLL dos bancos e cobra IOF sobre novas emissões de títulos incentivados, de acordo com o Times Brasil. O Canal Rural informa que a proposta inclui os rendimentos da atividade rural na base do imposto mínimo de até 10% para pessoas físicas com renda acima de R$ 600 mil por ano.",
+        "Motta disse ter a expectativa de que o Congresso melhore o texto, em meio à incerteza do governo sobre a permanência do corte nas emendas parlamentares previsto na proposta, segundo o InfoMoney. A resistência da classe política a esse corte já era apontada na apresentação do pacote.",
+        "Os números aparecem separados. O efeito estimado é de R$ 100,4 bilhões em 2027, segundo o SpaceMoney. A economia de R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões até 2030, citada pela Jovem Pan, é a parte da PEC. Os R$ 22 bilhões restantes vêm de receitas, como esta edição informou na terça (8)."
       ],
       "fontes": [
         {
           "nome": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/mundo/zelensky-diz-pode-encontrar-putin-lula-organizar-reuniao/"
+          "url": "https://www.gazetadopovo.com.br/republica/motta-estima-apenas-2-dias-tramitacao-pacote-fiscal-governo-camara/"
         },
         {
-          "nome": "Reuters, via Terra",
-          "url": "https://www.terra.com.br/noticias/mundo/zelenskiy-diz-em-entrevista-a-tv-globo-que-iria-a-encontro-com-putin-mediado-por-lula,7d2fca9621797ec3f7b83be3ad9cecd845xfr3sl.html"
-        },
-        {
-          "nome": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/zelensky-afirma-que-aceitaria-encontro-com-putin-mediado-por-lula/"
+          "nome": "Poder360",
+          "url": "https://www.poder360.com.br/poder-congresso/camara-vota-urgencia-de-pl-do-pacote-fiscal-nesta-3a-feira/"
         },
         {
           "nome": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/lula-deve-contatar-putin-para-tratar-de-guerra-na-ucrania/"
+          "url": "https://www.cnnbrasil.com.br/politica/hugo-escolhe-mauro-benevides-e-claudio-cajado-para-relatar-ajuste-na-camara/"
+        },
+        {
+          "nome": "Forbes Brasil",
+          "url": "https://forbes.com.br/forbes-money/2026/12/projeto-de-ajuste-fiscal-pode-ser-votado-na-camara-na-quarta-feira-diz-motta/"
+        },
+        {
+          "nome": "Jovem Pan",
+          "url": "https://jovempan.com.br/economia/fiesp-critica-pacote-fiscal-e-diz-que-novo-ajuste-e-mais-um-abacaxi-para-o-brasil/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-alta-com-desconfianca-do-mercado-sobre-pacote-fiscal/"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/brasil/fiesp-diz-que-ajuste-fiscal-e-abacaxi-e-critica-alta-de-impostos/"
+        },
+        {
+          "nome": "Canal Rural",
+          "url": "https://www.canalrural.com.br/agricultura/mais-de-530-mil-produtores-serao-tributados-com-medidas-de-ajuste-fiscal-do-governo-diz-cna/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/motta-diz-que-tem-expectativa-de-que-congresso-melhore-o-texto-sobre-o-ajuste-fiscal/"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/agronegocio/cna-produtores-rurais-pacote-fiscal"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-08-destaque-1.jpg",
-        "legenda": "Lula e Volodymyr Zelensky durante reunião bilateral na sede da ONU, em Nova York, em 24 de setembro de 2025, em foto de arquivo",
-        "credito": "Foto: Ricardo Stuckert / PR",
-        "origem": "https://www.flickr.com/photos/lulaoficial/54808807192/",
-        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rotuloLicenca": "CC BY-SA 4.0"
+        "arquivo": "img/2026-12-09-destaque-1.jpg",
+        "legenda": "Hugo Motta preside sessão no plenário da Câmara dos Deputados, em foto de arquivo.",
+        "credito": "Foto: Kayo Magalhães / Câmara dos Deputados",
+        "origem": "https://www.camara.leg.br/noticias/1325930-motta-comemora-aprovacao-do-projeto-de-lei-dos-mercados-digitais",
+        "licenca": "https://www.camara.leg.br/noticias/59026-agencia-camara-inaugura-banco-de-imagens",
+        "rotuloLicenca": "Reprodução autorizada com crédito"
       }
     },
     {
       "secao": "Economia",
-      "titulo": "Mercado eleva a inflação de 2027 para 5,32% e corta o PIB para 0,71% na véspera do Copom, que deve manter a Selic em 13,75%",
-      "linhaFina": "É a oitava alta seguida da projeção de inflação para 2027; a decisão do Banco Central sai na quarta-feira (9)",
-      "resumo": "O boletim Focus de segunda (7) elevou a projeção de inflação de 2027 para 5,32% e reduziu a do PIB para 0,71%. A Selic esperada segue em 13,75%. O Copom decide na quarta (9).",
+      "titulo": "Dólar sobe a R$ 5,72 e Ibovespa cai 0,68% com desconfiança sobre o pacote fiscal",
+      "linhaFina": "Juros futuros também fecharam em alta; as decisões do Copom e do Fed saem na quarta (9)",
+      "resumo": "O Ibovespa fechou a terça (8) em 167.726,17 pontos, queda de 0,68%, segundo o BPMoney. O dólar subiu 0,57%, a R$ 5,724. Investidores desconfiam do pacote fiscal e esperam as decisões do Copom e do Fed na quarta.",
       "texto": [
-        "O mercado financeiro elevou de 5,19% para 5,32% a projeção de inflação para 2027 e reduziu de 0,90% para 0,71% a estimativa de crescimento do PIB no mesmo ano, segundo o boletim Focus divulgado pelo Banco Central na segunda-feira (7). A projeção de inflação para 2027 subiu pela oitava semana seguida, de acordo com o AVNews. A decisão do Copom sobre a Selic sai na quarta-feira (9), e o mercado espera manutenção em 13,75% ao ano, segundo O Tempo.",
-        "Para 2026, a mediana do IPCA passou de 5,17% para 5,18%, acima do teto da meta de inflação, de 4,5%, segundo a Revista Soberana. O centro da meta é de 3%. Para 2028, a projeção subiu de 4% para 4,02%. O Focus mostra o que as instituições esperam, não a inflação já registrada, como lembra o Repórter Sul.",
-        "A Selic projetada para o fim de 2026 ficou em 13,75% ao ano, e a de 2027, em 13%, de acordo com a TV Sim Brasil. A taxa está nesse patamar desde a decisão de 4 de novembro, quando o Copom encerrou o ciclo de cortes iniciado em março, segundo O Povo. Na ocasião, o comitê citou o prolongamento dos conflitos no Oriente Médio e os efeitos sobre o preço do petróleo.",
-        "O PIB de 2026 ficou parado em 1,70% pela segunda semana, e o dólar projetado para o fim do ano, em R$ 5,60, segundo o Bahia na Política. Quatro semanas antes, o Focus de 30 de novembro mostrava o IPCA de 2026 em 5,17% e o PIB de 2027 em 0,9%, segundo a Agência Brasil, publicada pela Folha de Pernambuco. Aquela coleta terminou um dia depois do anúncio de que Luiz Carlos Trabuco assumirá o Ministério da Fazenda em 2027, e a reportagem observa que parte das estimativas pode ter incorporado essa expectativa.",
-        "O boletim chega um dia depois do anúncio do pacote fiscal de R$ 100,4 bilhões para 2027, que depende do Congresso. O nx1 registra que a abertura da bolsa na segunda foi pautada pelo pacote e pelo Focus, e que o mercado avalia quanto as medidas poderão reduzir a pressão das despesas obrigatórias sobre a dívida pública. As fontes consultadas não ligam a alta das projeções de inflação ao pacote.",
-        "A quarta-feira (9) é a última Superquarta do ano, com decisões de juros no Brasil e nos Estados Unidos, segundo O Tempo. Resta saber se o comunicado do Copom sinalizará cortes em 2027, como o mercado projeta, ou mais tempo de juros altos: a decisão só sai na quarta."
+        "O Ibovespa fechou a terça-feira (8) em 167.726,17 pontos, queda de 0,68%, segundo o BPMoney. O dólar comercial subiu 0,57%, a R$ 5,724, de acordo com o InfoMoney, que registra que a moeda fechou longe das máximas do dia.",
+        "O mercado reagiu mal, em parte, às críticas ao pacote fiscal anunciado na segunda (7). As taxas dos contratos de juros futuros (DIs) fecharam em alta com a desconfiança dos investidores, informaram o InfoMoney e a Forbes. Segundo a Forbes, os investidores questionam a viabilidade das medidas de contenção de despesas e de aumento de receitas.",
+        "O InfoMoney lembra que o pacote prevê limitar o crescimento das despesas a 1,8% e ativar gatilhos de contenção de gastos se a dívida aumentar. Uma parte dessas medidas depende de aprovação do Congresso, e a entidade patronal Fiesp também criticou o aumento de impostos, como mostra a matéria seguinte.",
+        "Os investidores também ajustavam posições antes das decisões de política monetária do Fed e do Copom, previstas para quarta-feira (9), segundo o InfoMoney. O Copom decide a Selic, hoje em 13,75% ao ano. Os veículos divergem sobre o número exato do fechamento do Ibovespa, e a edição usa o do BPMoney."
       ],
       "fontes": [
         {
-          "nome": "Istoé Dinheiro",
-          "url": "https://istoedinheiro.com.br/boletim-focus-07-dezembro-2026-selic-inflacao-pib"
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/mercado/ibovespa-cai-dolar-sobe-pacote-fiscal-super-quarta/"
         },
         {
-          "nome": "AVNews",
-          "url": "https://www.ativovirtual.com.br/avnews/artigos/selic-focus-mantem-1375-e-ipca-2027-a-532"
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-08122026/"
         },
         {
-          "nome": "O Tempo",
-          "url": "https://www.otempo.com.br/economia/2026/12/7/semana-tem-ultima-superquarta-do-ano-com-decisao-sobre-juros-no-brasil-e-nos-eua-o-que-esperar"
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-alta-com-desconfianca-do-mercado-sobre-pacote-fiscal/"
         },
         {
-          "nome": "Revista Soberana",
-          "url": "https://revistasoberana.com.br/2026/12/07/mercado-eleva-previsao-da-inflacao-brasileira-para-518-em-2026/"
+          "nome": "Forbes Brasil",
+          "url": "https://forbes.com.br/forbes-money/2026/12/juros-futuros-sobem-com-desconfianca-do-mercado-sobre-pacote-fiscal-do-governo/"
         },
         {
-          "nome": "Repórter Sul",
-          "url": "https://www.reportersul.com.br/mercado-eleva-previsao-de-inflacao-antes-da-ultima-reuniao-do-copom-do-ano/"
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/economia/dolar-termina-a-terca-feira-em-alta-a-r-572/"
         },
         {
-          "nome": "TV Sim Brasil",
-          "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/07/boletim-focus-eleva-inflacao-corta-pib-2027-antes-copom"
-        },
-        {
-          "nome": "Bahia na Política",
-          "url": "https://bahianapolitica.com.br/focus-mercado-mantem-selic-em-1375-e-eleva-projecoes-de-inflacao-para-2026/"
-        },
-        {
-          "nome": "Folha de Pernambuco / Agência Brasil",
-          "url": "https://www.folhape.com.br/economia/mercado-eleva-projecoes-de-inflacao-e-dolar-para-2026/526928/"
-        },
-        {
-          "nome": "O Povo",
-          "url": "https://mais.opovo.com.br/jornal/economia/2026/11/05/copom-mantem-selic-em-1375-e-encerra-ciclo-de-cortes-iniciado-em-marco-deste-ano.html"
-        },
-        {
-          "nome": "nx1",
-          "url": "https://nx1.com.br/2026/12/07/ibovespa-sobe-e-dolar-cai-a-r-568-com-pacote-fiscal-no-radar-bolsas-da-asia-recuam/"
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/ibovespa-recua-e-dolar-sobe-a-r-5-72-antes-da-superquarta"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-09-destaque-2.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    },
+    {
+      "secao": "Economia",
+      "titulo": "Skaf chama pacote de \"abacaxi\" e CNA diz que 537 mil produtores serão atingidos",
+      "linhaFina": "Skaf chama o ajuste de \"abacaxi\"; a CNA aponta imposto mínimo sobre renda rural e IOF sobre títulos que financiam o agro",
+      "resumo": "A Fiesp diz que o pacote fiscal deve encarecer o crédito. A CNA estima que 537 mil produtores rurais, 55% dos que declaram Imposto de Renda, serão atingidos. A Revista Oeste diz que a bancada do agro articula reação no Congresso.",
+      "texto": [
+        "A Federação das Indústrias do Estado de São Paulo (Fiesp) criticou nesta terça-feira (8) o novo pacote fiscal. Em nota, o presidente da entidade, Paulo Skaf, chamou o plano de mais um \"abacaxi\", informaram a Revista Oeste e a Exame. A Jovem Pan registra a frase de Skaf: o Brasil não aguenta mais abacaxis.",
+        "Skaf criticou o aumento da CSLL dos bancos, de 20% para 25%, que, segundo ele, será repassado a empréstimos e preços, e a taxação das letras incentivadas que financiam o agro e a construção, de acordo com a Jovem Pan e o Times Brasil. A Fiesp vê risco de alta dos juros, informou a Revista Oeste.",
+        "A Confederação da Agricultura e Pecuária do Brasil (CNA) estima que o pacote atinja cerca de 537 mil produtores rurais, o equivalente a 55% dos que entregam declaração de Imposto de Renda, segundo o coordenador do Núcleo Econômico da entidade, Renato Conchon, em vídeo divulgado nesta terça, conforme o Times Brasil e o SpaceMoney.",
+        "Duas medidas pesam sobre o setor, de acordo com o Canal Rural: a inclusão dos rendimentos da atividade rural no imposto mínimo de até 10% para pessoas físicas com renda acima de R$ 600 mil por ano, e o IOF sobre novas emissões de Letras de Crédito do Agronegócio (LCAs) e de Letras de Crédito Imobiliário (LCIs). A CNA avalia que isso aumenta a carga tributária e encarece o financiamento do agro.",
+        "O AgFeed diz que o anúncio põe fim à trégua com o agro e cita levantamento de novembro do professor Luiz Cláudio Caffagni, da FGV, segundo o qual as LCAs financiaram R$ 109 bilhões em operações de crédito na safra 2025/2026. A Gazeta do Povo registra a preocupação de produtores do Paraná, e a Revista Oeste diz que a bancada do agro articula reação contra o que chama de \"tarifaço fiscal\"."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/economia/fiesp-ve-risco-de-aumento-dos-juros-com-novo-pacote-fiscal-de-lula/"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/economia/fiesp-critica-novos-impostos-do-pacote-fiscal-do-governo-lula-novo-abacaxi/"
+        },
+        {
+          "nome": "Jovem Pan",
+          "url": "https://jovempan.com.br/economia/fiesp-critica-pacote-fiscal-e-diz-que-novo-ajuste-e-mais-um-abacaxi-para-o-brasil/"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/brasil/fiesp-diz-que-ajuste-fiscal-e-abacaxi-e-critica-alta-de-impostos/"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/empresas-e-negocios/agro/cna-alerta-que-pacote-fiscal-pode-reduzir-financiamento-do-agro/"
+        },
+        {
+          "nome": "Canal Rural",
+          "url": "https://www.canalrural.com.br/agricultura/mais-de-530-mil-produtores-serao-tributados-com-medidas-de-ajuste-fiscal-do-governo-diz-cna/"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/agronegocio/cna-produtores-rurais-pacote-fiscal"
+        },
+        {
+          "nome": "AgFeed",
+          "url": "https://agfeed.com.br/negocios/sob-os-olhos-de-trabuco-anuncio-de-pacote-fiscal-poe-fim-a-tregua-com-o-agro/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/parana/pacote-fiscal-do-governo-lula-preocupa-produtores-rurais-do-parana/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/bancada-do-agro-articula-reacao-contra-tarifaco-fiscal-do-governo/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-09-destaque-3.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
     }
   ],
-  "politica": [],
+  "politica": [
+    {
+      "secao": "Política",
+      "titulo": "Comissão aprova maioridade penal aos 16 anos para todos os crimes, por 22 a 7",
+      "linhaFina": "Parecer de Mendonça Filho amplia a redução, antes restrita a crimes hediondos; o texto vai ao plenário, onde precisa de 308 votos em dois turnos",
+      "resumo": "A comissão especial da Câmara aprovou por 22 votos a 7 o parecer da PEC 32/2015, que reduz a maioridade penal de 18 para 16 anos em todos os crimes. O texto vai ao plenário, onde precisa de 308 votos em dois turnos. Críticos dizem que a mudança é inconstitucional.",
+      "texto": [
+        "A comissão especial da Câmara dos Deputados aprovou nesta terça-feira (8) o parecer da Proposta de Emenda à Constituição (PEC) 32/2015, que reduz a maioridade penal de 18 para 16 anos em qualquer crime. O relatório do deputado Mendonça Filho (PL-PE) recebeu 22 votos favoráveis e 7 contrários, informaram a Revista Oeste e a Gazeta do Povo. Os destaques devem ser votados na quarta (9), segundo a Gazeta.",
+        "O parecer mantém a limitação à responsabilização penal, mas amplia a redução para todos os crimes, segundo a Gazeta. A InfoMoney lembra que a redução, antes, se restringia aos crimes hediondos. A PEC original, de Gonzaga Patriota (ex-PSB-PE), fixava 16 anos para a maioridade civil e penal, e a CCJ, com relatoria de Coronel Assis (PL-MT), restringiu a mudança aos hediondos, de acordo com a Gazeta.",
+        "Pelo texto aprovado, jovens de 16 e 17 anos respondem por todos os crimes, cumprem pena em estabelecimentos separados dos de adultos e têm tratamento menos gravoso na dosimetria e na execução, segundo a Gazeta e a BBC News Brasil. Há 180 dias, contados da publicação da emenda, para o Congresso aprovar uma lei regulamentadora. Até lá, os jovens seguem no ECA, e a lei não retroage.",
+        "O financiamento sai de fundos. O parecer eleva de 10% para 15% o superávit do Fundo Social do Pré-Sal destinado ao Fundo Nacional de Segurança Pública e ao Funpen, destina 10% da arrecadação de loterias e apostas aos dois fundos (3,33% em 2027, 6,66% em 2028 e 10% a partir de 2029) e inclui valores apreendidos no combate às bets. Os recursos não podem pagar pessoal, benefícios nem indenizações, segundo a Gazeta.",
+        "Houve protesto na votação. Orlando Silva (PCdoB-SP) puxou gritos de \"não à redução\", e o presidente da comissão, Aluisio Mendes (Republicanos-MA), determinou votação nominal, informou a Gazeta. As deputadas Juliana Cardoso (PT-SP) e Taliria Petrone (PSOL-RJ) defendem a rejeição total. Elas dizem que a inimputabilidade até os 18 anos é cláusula pétrea, que a proposta contraria tratados de direitos humanos e que o ECA já responsabiliza a partir dos 12 anos.",
+        "A matéria segue para o plenário da Câmara, onde precisa de no mínimo 308 votos favoráveis em dois turnos, segundo a CNN Brasil. Depois, a emenda é promulgada e começa a contar o prazo de 180 dias para a lei regulamentadora. A Gazeta publicou como cada deputado da comissão votou."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/comissao-pec-reducao-maioridade-penal/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/comissao-da-camara-aprova-relatorio-da-pec-que-reduz-maioridade-penal-para-16-anos/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/comissao-da-camara-aprova-pec-que-reduz-maioridade-penal/"
+        },
+        {
+          "nome": "BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/c6lyem41m13mo"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/comissao-da-camara-aprova-texto-base-de-pec-que-reduz-maioridade-penal-para-16-anos/"
+        },
+        {
+          "nome": "Poder360",
+          "url": "https://www.poder360.com.br/poder-congresso/comissao-aprova-reduzir-maioridade-penal-para-16-anos/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-09-politica-1.jpg",
+        "legenda": "Mendonça Filho na comissão especial que analisa a PEC da maioridade penal, em foto de arquivo.",
+        "credito": "Foto: Kayo Magalhães / Câmara dos Deputados",
+        "origem": "https://www.camara.leg.br/noticias/1326382-comissao-especial-pode-votar-nesta-terca-feira-parecer-sobre-reducao-da-maioridade-penal",
+        "licenca": "https://www.camara.leg.br/noticias/59026-agencia-camara-inaugura-banco-de-imagens",
+        "rotuloLicenca": "Reprodução autorizada com crédito"
+      }
+    },
+    {
+      "secao": "Política",
+      "titulo": "DPU acusa Moraes de agir como delegado e pede que STF anule ação do 8 de janeiro",
+      "linhaFina": "Defesa prévia diz que o ministro acumulou funções de investigação e julgamento e que réu sem foro deve ser julgado pela Justiça Federal",
+      "resumo": "A Defensoria Pública da União pediu ao STF a anulação de uma ação penal do 8 de janeiro contra um produtor rural. A defesa alega que o ministro Alexandre de Moraes atuou como delegado e agiu com animosidade. São argumentos da defesa, sem decisão do tribunal.",
+      "texto": [
+        "A Defensoria Pública da União (DPU) pediu ao Supremo Tribunal Federal a anulação de uma ação penal contra Valdemar Crestani, produtor rural acusado de participar dos atos de 8 de janeiro de 2023, informou a CNN Brasil. Na defesa prévia, assinada na segunda-feira (7), o defensor público Antônio Ezequiel Inácio Barbosa questiona a atuação do ministro Alexandre de Moraes, relator do caso, segundo o Portal VV8 e o Goiás 246.",
+        "A principal alegação é que Moraes acumulou funções de investigação e julgamento. Segundo a defesa, o ministro atuou como delegado de polícia ao pedir à Polícia Federal imagens de câmeras de segurança no Distrito Federal e informações sobre hóspedes de hotéis em Brasília, informaram o Diário do Poder e o ND Mais. A DPU cita a lei de 2013 que disciplina a investigação policial e atribui ao delegado a requisição de perícia, informações e dados, segundo o Goiás 246.",
+        "A defesa também aponta \"animosidade\" do relator contra os investigados, em trechos de decisões que chama de \"prejulgamento\", e pede a suspeição do ministro, de acordo com a CNN Brasil e o Goiás 246. O ND Mais registra ainda críticas ao fatiamento de inquéritos e à denúncia coletiva, sem provas individuais.",
+        "No campo da competência, a DPU sustenta que um réu sem foro por prerrogativa de função deve ser julgado pela Justiça Federal e não pelo STF, segundo a CNN Brasil. O ContraFatos informa que a Defensoria pede o afastamento do relator ou o envio do caso à primeira instância.",
+        "São argumentos da defesa prévia, a primeira manifestação da defesa na ação. As reportagens consultadas não registram resposta de Moraes ou decisão do STF."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/defensoria-publica-da-uniao-questiona-conduta-de-moraes-em-processo-do-8-de-janeiro/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/dpu-questiona-parcialidade-de-moraes-e-pede-anulacao-de-processo-do-8-1/"
+        },
+        {
+          "nome": "ND Mais",
+          "url": "https://ndmais.com.br/justica/dpu-contesta-moraes-atos-do-8-de-janeiro-de-2023/"
+        },
+        {
+          "nome": "Goiás 246",
+          "url": "https://www.goias246.com.br/noticia/35848/ultimas/dpu-diz-que-moraes-atuou-como-delegado-em-acao-do-8-de-janeiro.html"
+        },
+        {
+          "nome": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/e10-brasil/dpu-acusa-moraes-de-agir-como-delegado-e-pede-anulacao-de-acao-do-8-de-janeiro"
+        },
+        {
+          "nome": "Portal VV8",
+          "url": "https://portalvv8.com.br/noticia/89772/defensoria-publica-questiona-atuacao-do-ministro-alexandre-de-moraes-em-processo-do-8-de-janeiro"
+        },
+        {
+          "nome": "ContraFatos",
+          "url": "https://www.contrafatos.com.br/dpu-acusa-moraes-de-agir-como-delegado-em-investigacoes-do-8-de-janeiro-e-pede-anulacao-da-acao-penal"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-09-politica-2.jpg",
+        "legenda": "Alexandre de Moraes durante sessão plenária extraordinária do STF, em 15 de setembro de 2026, em foto de arquivo.",
+        "credito": "Foto: Rosinei Coutinho/STF",
+        "origem": "https://www.flickr.com/photos/supremotribunalfederal/55530502380/",
+        "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rotuloLicenca": "Domínio público"
+      }
+    }
+  ],
   "mundo": [
     {
       "secao": "Mundo",
-      "titulo": "Oposição de Israel anuncia acordo para formar governo sem Netanyahu, mas a maioria no Parlamento ainda não está garantida",
-      "linhaFina": "O Knesset deve votar nesta semana; o partido ultraortodoxo Judaísmo da Torá Unida ainda não aderiu",
-      "resumo": "Gadi Eisenkot, líder da oposição de Israel, anunciou um acordo para formar governo sem o premiê Benjamin Netanyahu. O Parlamento deve votar nesta semana. A maioria ainda não está garantida.",
+      "titulo": "AfD vence na Saxônia-Anhalt e vai governar um estado alemão pela primeira vez",
+      "linhaFina": "Dez dos 16 estados apoiam um grupo de trabalho para analisar a proibição do partido; protestos tomaram Magdeburgo, Berlim e Munique",
+      "resumo": "O AfD venceu a eleição no Parlamento da Saxônia-Anhalt e vai governar um estado alemão pela primeira vez. Dez dos 16 estados apoiam um grupo de trabalho para analisar a proibição do partido. Houve protestos em Magdeburgo, Berlim e Munique.",
       "texto": [
-        "Gadi Eisenkot, líder do partido Yashar e opositor do premiê Benjamin Netanyahu, anunciou no fim de semana um acordo para formar governo em Israel, segundo a Gazeta do Povo. O Knesset, o Parlamento israelense, deve votar nesta semana se aceita o novo governo. A maioria, porém, ainda não está garantida: para o professor Sandro Teixeira Moita, ouvido pela Gazeta, as próximas duas semanas serão decisivas.",
-        "A eleição de 27 de outubro não deu maioria a nenhum bloco. A coalizão de Netanyahu ficou com 53 das 120 cadeiras, o bloco de oposição, com 48, e os partidos árabes, com 19, número recorde, segundo a Gazeta. Formar governo exige 61 cadeiras, de acordo com a Al Jazeera, que registra 21 cadeiras para o Yashar.",
-        "Em 1º de dezembro, segundo o Times of Israel, Eisenkot assinou um acordo de coalizão com o B'Yachad, dos ex-primeiros-ministros Naftali Bennett e Yair Lapid, e fechou acordos com todos os partidos do seu bloco. Pelo combinado, Bennett seria ministro das Finanças, e Lapid, das Relações Exteriores. O líder do Yisrael Beytenu, Avigdor Lieberman, ficaria com a Defesa, o que a Gazeta também registra.",
-        "Os partidos árabes Ra'am e Lista Conjunta, com 19 cadeiras, devem votar a favor ou se abster, o que daria maioria no plenário, segundo o Times of Israel. O ultraortodoxo Judaísmo da Torá Unida, com 7 cadeiras, ainda não aderiu, e Bennett condicionou seu apoio à inclusão do partido. As negociações travam no alistamento militar: a legenda quer revogar a condição criminal de cerca de 100 mil desertores ultraortodoxos e manter isenções em massa para as escolas religiosas, de acordo com o Times of Israel.",
-        "Moita avalia que o Judaísmo da Torá Unida é a principal aposta de Eisenkot para chegar à maioria. Na conta dele, Eisenkot teria 55 votos contra 54, e o professor classificou a estratégia como muito arriscada. Segundo a Gazeta, Netanyahu continua cortejando parlamentares da nova legislatura. Como premiê interino, não reconhece a derrota e convocou protesto no Knesset, de acordo com o Times of Israel.",
-        "Na segunda-feira (7), o ministro da Defesa, Israel Katz, afirmou no X que Eisenkot apressou o anúncio para evitar um ataque conjunto com os Estados Unidos ao Irã. O Yashar refutou a alegação e disse que Eisenkot está aberto à possibilidade de uma operação contra o Irã, segundo a Gazeta.",
-        "A analista Celine Touboul, ouvida pela Gazeta, descreve Eisenkot como alguém que acredita que a força militar sozinha não garante a segurança de Israel e que seria mais comedido em ofensivas. Ela diz que ele relutaria em abrir mão de territórios sem arranjos de segurança confiáveis. A jornalista Tal Shalev, da CNN em Israel, aponta que o maior desafio será manter unida uma coalizão heterogênea, que concorda em pouca coisa além de quem não deveria estar no poder."
+        "O partido Alternativa para a Alemanha (AfD) venceu a eleição entre deputados no Parlamento da Saxônia-Anhalt e vai governar um estado pela primeira vez desde a criação da legenda, informou a Gazeta do Povo nesta terça-feira (8). A DW classifica o AfD como ultradireita e diz que é a primeira vez desde 1945 que um partido desse campo governa um estado alemão.",
+        "A votação fecha um processo que começou em 6 de setembro. Naquele dia, o AfD teve cerca de 44% dos votos na eleição estadual, contra 17% da CDU, que governava o estado, segundo o O Povo, o Jornal Opção e o DN. O partido não alcançou maioria absoluta e precisava de apoios para eleger o chefe do Executivo regional, segundo a Deutschland.de. A Folha de Pernambuco registra que a eleição estava prevista para dezembro, com Ulrich Siegmund como candidato do AfD.",
+        "A Saxônia-Anhalt fica no leste do país, integrava a Alemanha Oriental e tem pouco mais de 2 milhões de habitantes, segundo o Jornal Opção. Na eleição de setembro, o AfD já havia conquistado a presidência do Parlamento regional, com 48 dos 82 votos, de acordo com a Folha de Pernambuco.",
+        "Dez dos 16 estados alemães apoiam a proposta de criar um grupo de trabalho que analisaria a proibição do AfD, segundo a Gazeta do Povo. É uma proposta de análise, não uma decisão de proibir o partido.",
+        "Vigílias à luz de velas e marchas tomaram cidades como Magdeburgo, Berlim e Munique depois da vitória, informou o Poder360."
       ],
       "fontes": [
         {
           "nome": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/mundo/que-pode-mudar-israel-adversarios-netanyahu-poder-se-durarem-desta-vez/"
+          "url": "https://www.gazetadopovo.com.br/mundo/afd-vence-eleicao-deputados-vai-governar-estado-primeira-vez/"
         },
-        {
-          "nome": "Times of Israel",
-          "url": "https://www.timesofisrael.com/eisenkot-says-closer-than-ever-to-ousting-netanyahu-after-inking-byachad-deal/"
-        },
-        {
-          "nome": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/01/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
-        }
-      ]
-    },
-    {
-      "secao": "Mundo",
-      "titulo": "Grupo armado invade clínica na Bolívia para tentar libertar brasileiro apontado como líder de facção ligada ao PCC",
-      "linhaFina": "Sete policiais impediram o resgate em Santa Cruz de la Sierra; não houve mortes, e o governo boliviano quer expulsar o preso para o Brasil",
-      "resumo": "Mais de 30 homens armados invadiram na madrugada de segunda (7) uma clínica em Santa Cruz de la Sierra, na Bolívia, para libertar o brasileiro Engri Júnior de Almeida Maia. Sete policiais impediram o resgate. Não houve mortes.",
-      "texto": [
-        "Um grupo de mais de 30 homens armados invadiu, na madrugada de segunda-feira (7), a Clínica Las Américas, em Santa Cruz de la Sierra, na Bolívia, para tentar libertar o brasileiro Engri Júnior de Almeida Maia, de 38 anos, segundo a Gazeta do Povo. O Ministério Público de Goiás o aponta como um dos fundadores e principais líderes da facção Amigos do Estado, criada em Goiás e ligada ao PCC. Sete policiais que faziam a segurança impediram o resgate, e não houve mortes.",
-        "Os invasores chegaram em carros de luxo, com roupas escuras, capuzes e coletes à prova de balas, entraram por diferentes acessos e atiraram contra os policiais, de acordo com a Gazeta. A promotora Rose María Barrientos disse que três pessoas, um segurança privado e dois civis, foram usadas como escudos humanos para chegar ao setor de internação. Dois seguranças ficaram feridos, e nenhum paciente foi atingido.",
-        "A polícia apreendeu quatro veículos ligados à ação e busca os fugitivos, que abandonaram armas e um carro, segundo o jornal El Deber, citado pela Gazeta. O ministro de Governo da Bolívia, Marco Antonio Oviedo, declarou estado de emergência nos órgãos de segurança e afirmou que 32 homens vindos do Brasil participaram. O governo pretende acelerar a expulsão de Almeida para o Brasil. Em 3 de dezembro, as autoridades já haviam detido dois brasileiros suspeitos de viajar ao país para retirá-lo da clínica.",
-        "Almeida, conhecido como Júnior Trindade, vivia na Bolívia desde 2021 e, segundo a imprensa argentina, usava documentos falsos em nome de Julio Salles Barbosa, de acordo com a Gazeta. No Brasil, responde por homicídio e tráfico de drogas, e Oviedo disse que o país o procura por 40 assassinatos. Para o Rio Times, investigadores ligam a facção ao PCC, mas essa ligação está sob investigação. Relatos que citam a Polícia Federal indicam que o grupo movimentou ao menos R$ 70 milhões por um banco digital, e promotores de Goiás estimam R$ 1 bilhão desde a criação. O Rio Times lembra que são estimativas, e não prova de que todo o valor era ilícito.",
-        "Ele foi preso em outubro, depois de um confronto com policiais em Concepción, no departamento de Santa Cruz, e levou um tiro na cabeça. A Polícia Federal participou do trabalho de inteligência que levou à sua localização, segundo a Gazeta. O vice-ministro Dorian Badani contou que a caminhonete com quatro brasileiros não parou e os ocupantes atiraram, mas o Rio Times ressalta que quem atirou primeiro não foi estabelecido de forma independente.",
-        "Almeida segue internado sob custódia policial, em prisão preventiva por 180 dias, por suspeita de organização criminosa, tráfico de drogas e associação criminosa, segundo a Gazeta. A promotora informou que ele enfrenta pedidos de extradição de dois países, que não identificou. As autoridades analisam a situação jurídica para definir o procedimento, e a expulsão ao Brasil é a via preferida do governo boliviano.",
-        "A AFP, citada pela Gazeta, registra que o PCC e o Comando Vermelho ampliaram a presença na Bolívia e disputam rotas de transporte de cocaína, com confrontos concentrados em Santa Cruz de la Sierra. Em agosto, o governo boliviano atribuiu nove mortes em cinco dias na região a uma guerra entre as duas facções, segundo o Estado de Minas."
-      ],
-      "fontes": [
         {
           "nome": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/mundo/grupo-armado-invade-clinica-na-bolivia-para-resgatar-narcotraficante-brasileiro-ligado-ao-pcc/"
+          "url": "https://www.gazetadopovo.com.br/mundo/estados-alemaes-vao-tentar-proibir-afd-apos-partido-chegar-governo-estadual-primeira-vez/"
         },
         {
-          "nome": "Rio Times",
-          "url": "https://www.riotimesonline.com/bolivia-clash-wounds-brazil-fugitive-pcc-2026/"
+          "nome": "Poder360",
+          "url": "https://www.poder360.com.br/poder-internacional/protestos-se-espalham-pela-alemanha-apos-vitoria-da-afd/"
         },
         {
-          "nome": "Estado de Minas",
-          "url": "https://www.em.com.br/internacional/2026/08/7473203-conflito-entre-pcc-e-cv-deixa-nove-mortos-na-bolivia.html"
+          "nome": "DW",
+          "url": "https://www.dw.com/pt-br/ultradireita-governará-estado-na-alemanha-pela-1ª-vez-desde-1945/live-80164836"
+        },
+        {
+          "nome": "O Povo",
+          "url": "https://mais.opovo.com.br/jornal/farol/2026/09/08/extrema-direita-inicia-negociacoes-para-governar-regiao-da-alemanha.html"
+        },
+        {
+          "nome": "Jornal Opção",
+          "url": "https://www.jornalopcao.com.br/ultimas-noticias/extrema-direita-vence-eleicao-estadual-na-alemanha-pela-primeira-vez-apos-a-guerra-865906/"
+        },
+        {
+          "nome": "Deutschland.de",
+          "url": "https://www.deutschland.de/pt-br/news/afd-vence-na-saxonia-anhalt"
+        },
+        {
+          "nome": "Folha de Pernambuco",
+          "url": "https://www.folhape.com.br/noticias/pela-primeira-vez-desde-1945-extrema-direita-alema-conquista/516827/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-09-mundo-1.jpg",
+        "legenda": "Parlamento estadual da Saxônia-Anhalt, na praça Domplatz, em Magdeburgo, em foto de arquivo.",
+        "credito": "Foto: FalkoMD",
+        "origem": "https://commons.wikimedia.org/wiki/File:Landtag_Sachsen-Anhalt_in_Magdeburg.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "rotuloLicenca": "CC BY-SA 2.0"
+      }
     }
   ],
   "cultura": [
     {
       "secao": "Cultura",
-      "titulo": "The Game Awards 2026: veja os seis indicados a Jogo do Ano",
-      "linhaFina": "Cerimônia é na quinta-feira, 10 de dezembro, às 21h30 em Brasília; o público também vota",
-      "resumo": "Seis jogos disputam o prêmio de Jogo do Ano no The Game Awards 2026. A cerimônia é na quinta-feira, 10, às 21h30, no horário de Brasília. O público também pode votar.",
+      "titulo": "Morre Frank Miller, o quadrinista que reinventou o Batman e criou Sin City",
+      "linhaFina": "O irmão, Steve Miller, disse à Variety que a morte foi no domingo (6), em um hospital de Nova York",
+      "resumo": "O quadrinista americano Frank Miller morreu aos 69 anos. O irmão, Steve Miller, disse à Variety que a morte ocorreu no domingo (6), em um hospital de Nova York, por doença cardiovascular aterosclerótica. Miller criou Sin City e 300.",
       "texto": [
-        "Seis jogos disputam o prêmio de Jogo do Ano no The Game Awards 2026: 007 First Light, Control Resonant, Grand Theft Auto VI, Phantom Blade Zero, Resident Evil Requiem e The Legend of Zelda: Ocarina of Time, de acordo com O Povo e o Game Informer. A lista foi divulgada em 17 de novembro, segundo a Gematsu. O vencedor só é conhecido na cerimônia, na quinta-feira, 10 de dezembro.",
-        "A transmissão está marcada para as 21h30 no horário de Brasília, segundo a Rolling Stone Brasil. O evento acontece no Peacock Theater, em Los Angeles, e terá apresentações da Orquestra do The Game Awards, regida por Lorne Balfe, além de trailers e anúncios de lançamentos, de acordo com a Gematsu. A cerimônia passa em mais de 40 plataformas, entre elas YouTube, Twitch, Steam, Prime Video e Disney+.",
-        "Os indicados foram escolhidos por um júri global de mais de 160 veículos de imprensa e criadores de conteúdo, segundo a Gematsu. O público também vota, no site da premiação, em todas as categorias, com votação autenticada. A Gematsu informa que o prazo termina em 9 de dezembro, às 18h no horário da Costa Oeste dos Estados Unidos. A página não informa o peso do voto do público em relação ao do júri.",
-        "Entre as indicações gerais, Grand Theft Auto VI lidera, com oito, segundo a Gematsu. Control Resonant tem seis, e Phantom Blade Zero, cinco. Resident Evil Requiem aparece com seis na Gematsu e com sete no sdpnoticias, e as fontes consultadas não explicam a diferença. A Gematsu soma quatro indicações para Ocarina of Time: Jogo do Ano, Direção de Arte, Trilha Sonora e Ação/Aventura.",
-        "Em Melhor Direção, concorrem Control Resonant, Grand Theft Auto VI, Phantom Blade Zero, Pragmata e Resident Evil Requiem, segundo o Game Informer. Em Narrativa, a lista é 007 First Light, Control Resonant, Grand Theft Auto VI, Resident Evil Requiem e The Blood of Dawnwalker. Em Melhor Atuação, disputam Angela Sant'Albano, como Grace Ashcroft, de Resident Evil Requiem, Liam McIntyre, como Wolverine, Manni L. Perez, como Lucia Caminos, de GTA VI, Patrick Gibson, como James Bond, em 007 First Light, e Rahul Kohli, como Arjun Devraj, de Saros.",
-        "A categoria de Jogo Mais Aguardado reúne Fable, Final Fantasy VII Revelation, God of War Laufey, Resident Evil Veronica e The Witcher IV, de acordo com o Game Informer. Na lista de criadores de conteúdo, a Rolling Stone Brasil registra o brasileiro Cellbit, ao lado de ISHOWSPEED, Lilsimsie e Ohnepixel."
+        "O quadrinista americano Frank Miller morreu aos 69 anos. Segundo o GameSpot, que cita a Variety, o irmão dele, Steve Miller, informou que a morte ocorreu no domingo (6), em um hospital de Nova York, por doença cardiovascular aterosclerótica. A notícia foi confirmada pela família.",
+        "Miller nasceu em 27 de janeiro de 1957, em Olney, Maryland, segundo a Britannica. Escreveu Demolidor de 1979 a 1983 e voltou ao personagem em 1986 com o arco \"Born Again\", que no Brasil saiu como \"A queda de Murdock\", de acordo com a Wikipédia e o Omelete. É creditado como criador da personagem Elektra.",
+        "Na DC, publicou \"Batman: The Dark Knight Returns\", de 1986, e \"Batman: Year One\", de 1987, segundo a SF Encyclopedia. A Gazeta do Povo diz que Miller reinventou o Batman. O IGN Brasil cita ainda a passagem dele por Wolverine e o legado na Marvel e na DC.",
+        "Nos anos 1990, Miller dedicou-se a Sin City, noir publicado em vários volumes pela Dark Horse, de acordo com a Britannica, e a \"300\", de 1998. As obras foram para o cinema: ele dividiu a direção de Sin City, de 2005, com Robert Rodriguez e produziu 300, de 2006, segundo a Britannica e a Wikipédia. Também escreveu os roteiros de RoboCop 2 e RoboCop 3.",
+        "A SF Encyclopedia registra que ele está no Hall da Fama do Prêmio Will Eisner."
       ],
       "fontes": [
         {
-          "nome": "Gematsu",
-          "url": "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced"
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/cultura/morre-a-lenda-dos-quadrinhos-frank-miller-criador-de-sin-city-e-que-reinventou-batman/"
         },
         {
-          "nome": "Game Informer",
-          "url": "https://www.gameinformer.com/2026/11/17/here-are-the-nominees-for-the-game-awards-2026"
+          "nome": "IGN Brasil",
+          "url": "https://br.ign.com/frank-miller/158291/lenda-das-hqs-por-tras-de-o-cavaleiro-das-trevas-ressurge-sin-city-e-mais-frank-miller-morre-aos-69"
         },
         {
-          "nome": "O Povo",
-          "url": "https://www.opovo.com.br/vidaearte/2026/11/17/amp/the-game-awards-2026-confira-a-lista-completa-de-indicados.html"
+          "nome": "GameSpot",
+          "url": "https://www.gamespot.com/articles/frank-miller-the-comic-book-legend-who-redefined-batman-and-daredevil-has-died/"
         },
         {
-          "nome": "Rolling Stone Brasil",
-          "url": "https://rollingstone.com.br/?p=329331"
+          "nome": "Kotaku",
+          "url": "https://kotaku.com/frank-miller-dies-dead-cause-of-death-300-sin-city-batman-2001006208"
         },
         {
-          "nome": "sdpnoticias",
-          "url": "https://www.sdpnoticias.com/geek/the-game-awards-2026-lista-completa-de-nominados-por-categoria/"
+          "nome": "Britannica",
+          "url": "https://www.britannica.com/biography/Frank-Miller"
+        },
+        {
+          "nome": "Wikipédia",
+          "url": "https://en.wikipedia.org/wiki/Frank_Miller"
+        },
+        {
+          "nome": "SF Encyclopedia",
+          "url": "https://sf-encyclopedia.com/entry/miller_frank"
+        },
+        {
+          "nome": "Omelete",
+          "url": "https://www.omelete.com.br/batman/a-trajetoria-de-frank-miller"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-08-cultura-1.jpg",
-        "legenda": "Montagem com imagens de divulgação dos seis indicados a Jogo do Ano",
-        "credito": "Divulgação: Rockstar Games, IO Interactive, Remedy, S-GAME, Capcom e Nintendo"
+        "arquivo": "img/2026-12-09-cultura-1.jpg",
+        "legenda": "Frank Miller durante painel no SXSW de 2018, em foto de arquivo (recorte).",
+        "credito": "Foto: Daniel Benavides",
+        "origem": "https://commons.wikimedia.org/wiki/File:Jim_Lee_and_Frank_Miller_at_SXSW_2018.jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
       }
     }
   ],
   "tecnologia": [
     {
       "secao": "Tecnologia",
-      "titulo": "New York Times negocia comprar o Letterboxd, rede social de cinéfilos, por US$ 330 milhões",
-      "linhaFina": "Negociação é exclusiva e, segundo o próprio jornal, pode não se concretizar; as fontes consultadas não registram fechamento",
-      "resumo": "O New York Times está em negociações exclusivas para comprar o Letterboxd por cerca de US$ 330 milhões. O jornal avisou em 5 de novembro que o negócio não está fechado. As fontes consultadas não registram a conclusão.",
+      "titulo": "EUA acusam três homens de desviar chips da Nvidia para a Megaspeed",
+      "linhaFina": "Denúncia atualizada liga a Megaspeed ao envio de chips de IA para a China; as acusações ainda não foram julgadas",
+      "resumo": "O Departamento de Justiça dos EUA acusa três homens de desviar GPUs da Nvidia para vendê-las à Megaspeed, de Singapura. Segundo a denúncia, um executivo atuou em nome da empresa para levar chips de IA à China. São acusações, sem condenação.",
       "texto": [
-        "O New York Times entrou em negociações exclusivas para comprar o Letterboxd, rede social para quem gosta de cinema, em um acordo que avalia a plataforma em cerca de US$ 330 milhões. A informação foi publicada pelo próprio jornal na quinta-feira, 5 de novembro, com base em duas pessoas familiarizadas com as conversas. O jornal ressaltou que o negócio ainda não foi fechado e pode não se concretizar, segundo o Omelete. As reportagens consultadas, publicadas desde então, não registram a conclusão da compra.",
-        "O valor é mais de 20 vezes o lucro projetado do Letterboxd para 2026, de cerca de US$ 15 milhões, segundo o Omelete e o Brazil Journal. A Tiny, empresa canadense de capital aberto que controla a rede, procura comprador desde abril, de acordo com o IndieWire, citado pelo Brazil Journal. O banco LionTree estrutura a venda e sondou outros interessados além do Times.",
-        "Entre eles, a Sony Pictures analisou o negócio. A A24 chegou a fazer oferta, mas desistiu quando o preço subiu, segundo o Brazil Journal e o Digg. A TheWrap cita ainda Netflix, Paramount e os fundos RedBird e TPG entre os que participaram das conversas iniciais, além do investidor Alexis Ohanian. O Times superou os concorrentes na reta final, de acordo com o Omelete.",
-        "O Letterboxd foi criado em 2011, na Nova Zelândia, pelos fundadores Matthew Buchanan e Karl von Randow. A rede reúne cerca de 30 milhões de usuários, que avaliam filmes, montam listas e mantêm um diário do que assistiram, segundo o Brazil Journal; o Omelete fala em 26 milhões. Os recursos básicos são gratuitos, e há planos pagos. O modelo mistura assinaturas e publicidade, parecido com o do jornal, de acordo com o Brazil Journal. A empresa não divulga quantos pagam.",
-        "Em 2023, a Tiny comprou 60% da rede, quando ela era avaliada em cerca de US$ 50 milhões. Buchanan e von Randow ficaram com os outros 40%. Pelas condições discutidas, segundo a Reuters relatada pelo Digg, os dois continuariam no comando, com relatório a um executivo do Times. O Letterboxd seguiria como site independente por um bom tempo, e a tecnologia de publicidade do Times seria integrada a ele. O Brazil Journal registra que o Times ainda não decidiu se manterá os fundadores. Nada disso está acordado, e o Digg destaca que não há confirmação oficial do Times nem do Letterboxd.",
-        "O Times quer oferecer produtos além do jornalismo, segundo o Brazil Journal. Nos últimos anos, gastou centenas de milhões de dólares em compras como The Athletic, Wirecutter e o jogo Wordle. O jornal tem 13,8 milhões de assinantes pagantes e meta de 15 milhões até o fim de 2027. No terceiro trimestre, somou 420 mil assinantes digitais. O Letterboxd poderia ajudar a chegar a essa meta, de acordo com o Brazil Journal. O jornalista Jeff Sneider, citado pelo Digg, disse que o valor é alto para um site fácil de copiar, mas que o Times seria bom administrador da marca."
+        "O Departamento de Justiça dos Estados Unidos acusou três homens de desviar GPUs da Nvidia para vendê-las à Megaspeed, empresa de computação em nuvem de Singapura. Eles respondem por violar a lei de reforma do controle de exportações, por conspirar para contrabandear mercadorias e por conspirar para fraudar os EUA, informou o TechCrunch nesta terça-feira (8).",
+        "A denúncia atualizada, tornada pública nesta terça, diz que um executivo chinês atuou em nome da Megaspeed para desviar chips de inteligência artificial da Nvidia para a China, segundo o The Verge. A Exame identifica o executivo como Shuwei Shao e registra que Jensen e Alice Huang não são réus na peça. A CNN Brasil afirma, com base na denúncia, que a empresa contrabandeava chips para a China.",
+        "O caso vinha sendo investigado. Segundo o SCMP, os departamentos de Justiça e Comércio dos EUA conduzem uma investigação criminal sobre a Megaspeed por possíveis violações às regras de exportação de chips. Os investigadores pediram registros de vendas à Nvidia em maio de 2025, e a Nvidia colocou a empresa em sua lista de \"não vender\" no mês seguinte, de acordo com o SCMP e o Technode.",
+        "Os chips avançados de IA têm exportação restrita para a China pelos EUA, e esses casos fazem parte de uma série de processos sobre o contrabando de GPUs, segundo o Technode.",
+        "São acusações apresentadas pelo governo americano, ainda sem julgamento."
       ],
       "fontes": [
         {
-          "nome": "Omelete",
-          "url": "https://www.omelete.com.br/filmes/letterboxd-new-york-times"
+          "nome": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
         },
         {
-          "nome": "Brazil Journal",
-          "url": "https://braziljournal.com/new-york-times-perto-de-comprar-o-letterboxd-a-a-rede-social-dos-cinefilos"
+          "nome": "The Verge",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
         },
         {
-          "nome": "Digg",
-          "url": "https://digg.com/entertainment/mnegmc0c"
+          "nome": "Exame",
+          "url": "https://exame.com/inteligencia-artificial/eua-acusam-executivo-de-desviar-servidores-com-chips-da-nvidia-para-a-china/"
         },
         {
-          "nome": "TheWrap",
-          "url": "https://www.thewrap.com/industry-news/business/letterboxd-sale-a24-new-york-times/"
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/empresa-citada-em-caso-nvidia-contrabandeava-chips-para-china-diz-denuncia/"
+        },
+        {
+          "nome": "SCMP",
+          "url": "https://scmp.com/tech/tech-war/article/3374742/us-details-criminal-probe-nvidia-customer-megaspeed-over-potential-chip-diversion"
+        },
+        {
+          "nome": "Technode",
+          "url": "https://technode.global/?p=997893"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-08-tecnologia-1.jpg",
-        "legenda": "Logotipo do Letterboxd na tela de um celular",
-        "credito": "Reprodução"
+        "arquivo": "img/2026-12-09-tecnologia-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
       }
     }
   ],
   "negocios": [
     {
       "secao": "Negócios",
-      "titulo": "Conselho da Tesla diz que não há acordo de fusão com a SpaceX, e as ações caem 3%",
-      "linhaFina": "Presidente do conselho diz que as conversas avançam, mas não há acordo nem garantia; a fusão não estava na pauta da assembleia",
-      "resumo": "A presidente do conselho da Tesla, Robyn Denholm, disse na quinta (3) que não há acordo de fusão com a SpaceX. Ela afirmou que as conversas avançam, mas que não pode garantir o resultado. As ações da Tesla caíram 3% no dia.",
+      "titulo": "Mottu vira unicórnio com US$ 125 milhões liderados pela Uber",
+      "linhaFina": "A Valor Capital também participou; a empresa já vê porte para abrir capital no Brasil, segundo a Exame",
+      "resumo": "A locadora de motos Mottu foi avaliada em US$ 1,2 bilhão em uma rodada de US$ 125 milhões liderada pelo Uber, com participação da Valor Capital. A empresa pretende ampliar a frota, criar novos modelos de moto e reduzir custos de manutenção.",
       "texto": [
-        "A presidente do conselho da Tesla, Robyn Denholm, disse na assembleia anual da empresa, na quinta-feira (3), que a fusão com a SpaceX não está fechada. Segundo o Finimize, que cita a Reuters, ela afirmou que as negociações avançam, mas que ainda não há acordo nem garantia de que haverá. O site Tikr registrou queda de 3% nas ações da Tesla no dia, depois de uma alta de cerca de 11% em uma semana por causa das expectativas de fusão.",
-        "A fusão não estava na pauta da assembleia, realizada na fábrica de Austin, no Texas. Nem a Tesla nem Elon Musk aceitaram perguntas sobre o tema, e acionistas que queriam conhecer os termos saíram sem eles, segundo o Finimize. Denholm, Musk e o cofundador JB Straubel foram reeleitos para o conselho. A Reuters destacou o resultado porque Denholm lidera o comitê especial que analisa o negócio e foi criticada por algumas consultorias de voto por procuração.",
-        "A operação, segundo o Financial Times citado pela brapi, seria feita só com troca de ações e daria à empresa resultante valor de cerca de US$ 3,5 trilhões. O Olhar Digital calcula US$ 3,4 trilhões, somando cerca de US$ 1,8 trilhão da SpaceX e US$ 1,6 trilhão da Tesla. As duas empresas criaram comitês especiais de diretores independentes em outubro. Segundo a brapi, são três representantes da Tesla e dois da SpaceX, e o Olhar Digital cita as assessoras Evercore, pela Tesla, e Goldman Sachs e Morgan Stanley, pela SpaceX. Musk, que comanda as duas empresas, está impedido de participar das negociações.",
-        "O ponto central é a relação de troca, ou seja, quantas ações da SpaceX cada ação da Tesla vale. Investidores e consultores avaliam, segundo o Olhar Digital, que é preciso um prêmio de cerca de 20% ou mais para ganhar o apoio dos acionistas da Tesla. O analista Gary Black, citado pelo Tikr, estima prêmio de 15% a 20% e diz que isso agregaria pouco valor a quem já tem ações da Tesla. A aprovação na Tesla exige o voto de mais da metade das ações, de acordo com o Olhar Digital e o Finimize.",
-        "Musk detém cerca de 80% dos votos na SpaceX e cerca de 20% das ações da Tesla, segundo a brapi, o que pesa na estrutura de qualquer acordo. O Olhar Digital lista possíveis obstáculos regulatórios: a União Europeia e a China devem analisar a operação, e procuradores-gerais de estados americanos, inclusive o do Texas, podem contestá-la. A China pode questionar o fato de a SpaceX ser contratada militar dos Estados Unidos, e o Tikr lembra que a China respondeu por 22,1% da receita da Tesla em 2025.",
-        "Sobre o prazo, a CNBC apurou, segundo a brapi, que as empresas querem anunciar o negócio até o Natal, e a mesma página descreve as conversas como avançadas. O Olhar Digital fala em acordo até o fim do ano ou pouco depois, com risco de se estender. A bpmoney, ao contrário, ouviu fonte que diz que as conversas ainda estão em estágio inicial. Os termos não foram divulgados. A SpaceX teve receita de US$ 14,6 bilhões no terceiro trimestre, alta de 161%, segundo o Tikr."
+        "A Mottu, que aluga motos para motoboys e para uso cotidiano, foi avaliada em US$ 1,2 bilhão em uma rodada de US$ 125 milhões liderada pelo Uber, informaram o Brazil Journal e o TechCrunch nesta terça-feira (8). A Valor Capital também participou do aporte, segundo o Brazil Journal, que chama a empresa de novo unicórnio brasileiro.",
+        "A Mottu foi fundada em 2020 por Rubens Zanelatto, em São Paulo, segundo a Sacra. O modelo é alugar motos a entregadores de aplicativo, com valores a partir de R$ 18 por dia, de acordo com a Folha Vitória. É um negócio que exige muito capital, porque a empresa compra as motos que aluga, segundo a Bloomberg Línea.",
+        "Para financiar a frota, a empresa recorreu à dívida: o Motonline registra uma emissão de R$ 400 milhões em debêntures. Em rodada anterior, a empresa levantou US$ 50 milhões, liderada pela QED Investors e pela Bicycle Capital, segundo o Brazil Journal.",
+        "Com o novo dinheiro, a empresa pretende ampliar a frota, desenvolver novos modelos de moto e reduzir custos de manutenção, de acordo com o Startups.com.br. A Exame registra que a locadora já vê porte para abrir capital no Brasil, considera novos aportes privados e mira uma frota de 1 milhão de motos."
       ],
       "fontes": [
         {
-          "nome": "brapi",
-          "url": "https://brapi.dev/news/acordo-para-unir-tesla-e-spacex-pode-ser-anunciado-no-natal-aponta-40643bdc"
+          "nome": "Brazil Journal",
+          "url": "https://braziljournal.com/mottu-vale-us-1-2-bilhao-em-rodada-que-inclui-o-uber"
         },
         {
-          "nome": "Tikr",
-          "url": "https://www.tikr.com/blog/tesla-falls-3-as-chair-says-no-spacex-merger-yet-we-cannot-guarantee-that-we-will"
+          "nome": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/"
         },
         {
-          "nome": "Finimize (Reuters)",
-          "url": "https://finimize.com/content/tesla-keeps-spacex-merger-talks-under-wraps-for-now"
+          "nome": "Exame",
+          "url": "https://exame.com/exame-in/o-que-a-uber-traz-a-mottu-alem-do-cheque-de-us-125-milhoes/"
         },
         {
-          "nome": "Olhar Digital",
-          "url": "https://olhardigital.com.br/2026/11/30/pro/fusao-entre-spacex-e-tesla-pode-ser-fechada-ate-o-fim-deste-ano/"
-        }
-      ],
-      "imagem": {
-        "arquivo": "img/2026-12-08-negocios-1.jpg",
-        "legenda": "Ilustração gerada por IA",
-        "credito": "Imagem gerada por IA (ChatGPT)"
-      }
-    },
-    {
-      "secao": "Negócios",
-      "titulo": "Petrobras compra 42% da Neomille por R$ 2,8 bilhões e volta a produzir etanol",
-      "linhaFina": "Anúncio é de 23 de novembro; a CerradinhoBio segue controladora, com 58%, e a conclusão depende do Cade",
-      "resumo": "A Petrobras fechou acordo para comprar 42% da Neomille, produtora de etanol de milho, por R$ 2,8 bilhões. O anúncio foi em 23 de novembro. A conclusão depende do Cade, e as fontes consultadas não registram o desfecho.",
-      "texto": [
-        "A Petrobras anunciou em 23 de novembro um acordo para comprar 42% da Neomille, produtora de etanol de milho do grupo CerradinhoBio, por R$ 2,8 bilhões, segundo a brapi e o InvestNews. A operação marca o retorno da estatal à produção de etanol e depende da aprovação do Cade, de acordo com o AgFeed. As reportagens consultadas não registram a conclusão do negócio.",
-        "Do total, R$ 1,8 bilhão é aporte primário, com subscrição de novas ações, e entra no caixa da Neomille para financiar a expansão. O restante é a compra de ações dos atuais sócios e inclui pagamento contingente de até R$ 397 milhões, condicionado às metas do contrato, segundo o InvestNews e a Suno. O AgFeed calcula que o negócio avalia o capital total da empresa em R$ 6,67 bilhões, ou 2,44 vezes a receita líquida de R$ 2,73 bilhões na safra 2025/2026.",
-        "A CerradinhoBio continua como controladora, com 58% do capital, segundo a brapi. De acordo com a NovaCana, o acordo prevê participação ativa da Petrobras na gestão da Neomille e abre espaço para parcerias comerciais em etanol, óleo técnico de milho, diesel, ureia e enxofre.",
-        "A Neomille é a terceira maior produtora de etanol de milho do país, segundo o AgFeed. Tem duas usinas, em Chapadão do Céu (GO) e em Maracaju (MS), com capacidade de 800 milhões de litros por ano. O InvestNews informa que a empresa pretende chegar a cerca de 1,5 bilhão de litros por ano até 2028. A Bloomberg Línea fala em aumento de cerca de 80% da capacidade nos próximos dois anos.",
-        "A Petrobras deixou o etanol em 2020, quando vendeu a última participação no setor, na mineira Bambuí Bioenergia, segundo o InvestNews. A volta entrou no plano de negócios em novembro de 2024, com US$ 2,2 bilhões reservados, e a estatal passou a procurar uma produtora da qual pudesse ser sócia minoritária ou dividir o controle. Para a Bloomberg Línea, o movimento é uma proteção contra uma queda na demanda por gasolina.",
-        "Em 12 de novembro, a Petrobras assinou um acordo de R$ 620 milhões para comprar os 70% que ainda não tinha da Logum, dona da principal rede de dutos de etanol do país, segundo o InvestNews. O anúncio da Neomille saiu poucos minutos depois da divulgação do plano de negócios 2027-2031, com US$ 122 bilhões em investimentos e R$ 15,6 bilhões em dividendos extraordinários, de acordo com o AgFeed. Na semana passada, a estatal aprovou dividendos de R$ 1,21 por ação, com data de corte em 7 de dezembro, segundo o Visão Invest."
-      ],
-      "fontes": [
-        {
-          "nome": "brapi",
-          "url": "https://brapi.dev/news/petrobras-compra-42-da-neomille-por-r-2-8-bi-e-retorna-9defd29a"
+          "nome": "Startups.com.br",
+          "url": "https://startups.com.br/negocios/rodada-de-investimento/mottu-vira-unicornio-com-rodada-de-us-125m-liderada-pela-uber/"
         },
         {
-          "nome": "InvestNews",
-          "url": "https://investnews.com.br/negocios/petrobras-etanol-milho-aquisicao/amp/"
+          "nome": "Brazil Journal (rodada anterior)",
+          "url": "https://braziljournal.com/d6fy"
         },
         {
-          "nome": "AgFeed",
-          "url": "https://agfeed.com.br/?p=85376"
-        },
-        {
-          "nome": "Suno",
-          "url": "https://www.suno.com.br/noticias/?p=671799"
+          "nome": "Folha Vitória",
+          "url": "https://www.folhavitoria.com.br/economia/mundo-business/2024/02/05"
         },
         {
           "nome": "Bloomberg Línea",
-          "url": "https://www.bloomberglinea.com.br/negocios/petrobras-compra-42-da-neomille-por-r-28-bilhoes-em-expansao-em-biocombustiveis/"
+          "url": "https://www.bloomberglinea.com/english/brazil-motorbike-rental-startup-attracts-hedge-funds-raises-40m/?outputType=amp"
         },
         {
-          "nome": "NovaCana",
-          "url": "https://www.novacana.com/noticias/petrobras-volta-ao-mercado-de-etanol-com-aquisicao-de-fatia-da-neomille-por-r-2-8-bilhoes"
+          "nome": "Motonline",
+          "url": "https://motonline.com.br/noticia/?p=301077"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-09-negocios-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
     }
   ],
   "marketing": [
     {
       "secao": "Marketing",
-      "titulo": "Universidade e agência criam a Sans AI, fonte que o leitor enxerga e os robôs de IA não conseguem ler",
-      "linhaFina": "Projeto da RMIT, da TBWA Melbourne e do sindicato de roteiristas da Austrália tem extensão gratuita para o Chrome; um site técnico questiona o alcance",
-      "resumo": "A universidade australiana RMIT lançou a Sans AI, fonte que o leitor enxerga normalmente, mas que embaralha o texto para robôs de IA. A TBWA Melbourne e o sindicato de roteiristas do país participaram do projeto. Um site técnico polonês questiona o alcance.",
+      "titulo": "Thiaguinho vai fazer o pagode correr: Tardezinha estreia circuito de corridas em 2027",
+      "linhaFina": "Seis capitais, percursos de 4 km e 8 km e primeira etapa em 21 de março; a Amstel assumiu o patrocínio máster do projeto",
+      "resumo": "A Tardezinha, de Thiaguinho, estreia um circuito de corridas em 2027, com seis capitais, percursos de 4 km e 8 km e shows após as provas, segundo o Propmark. O Bradesco Prime é o apresentador oficial. A Amstel assumiu o patrocínio máster do projeto.",
       "texto": [
-        "A universidade australiana RMIT apresentou a Sans AI, uma fonte e extensão para o Chrome que mantêm o texto legível para pessoas e transformam a camada lida por máquinas em uma sequência de caracteres sem sentido. O objetivo, segundo a universidade, é dificultar a coleta em massa de textos para treinar inteligência artificial sem o consentimento dos autores, de acordo com o Mezha. As fontes consultadas não trazem dados independentes sobre a eficácia.",
-        "O projeto foi criado pela TBWA Melbourne com a RMIT e a Australian Writers' Guild, o sindicato de roteiristas e autores do país, segundo o Mezha. A fonte foi desenhada por Eino Korkala e Daniel Coull, do estúdio finlandês Public Letters, de Helsinque, de acordo com a RMIT. A Reason Why cita também a dotdotdash, do grupo Omnicom, entre os participantes. A fonte tem 395 caracteres, incluindo os de línguas aborígenes australianas, como pitjantjatjara, yankunytjatjara e yolŋu matha, e tem o aval do sindicato, segundo a Russh.",
-        "O truque está no código por trás das letras. Cada caractere é trocado por um código aleatório e oculto, e uma cópia da fonte embutida no documento mostra a letra correta na tela. Quem copia ou raspa o texto recebe uma sequência sem sentido, e a RMIT diz que a correspondência muda a cada uso. Para usar, o autor escreve, seleciona o texto, clica com o botão direito e escolhe a opção de ocultar com a Sans AI. A extensão tem modos para redes sociais, sites e documentos. Arquivos em PDF e Word viram PDFs protegidos, com o layout preservado.",
-        "A fonte usa o mesmo espaçamento da Courier, padrão em roteiros, para que roteiristas troquem de fonte sem mudar a contagem de linhas, segundo a Russh e a Reason Why. A RMIT diz que a extensão funciona localmente, na máquina do usuário, sem conta nem envio de texto a servidores. A ferramenta é gratuita para estudantes, acadêmicos, escritores, criativos e o público em geral, de acordo com a Russh.",
-        "A motivação, segundo a Russh, é uma pesquisa citada no texto em que 98% dos autores australianos dizem querer que as empresas de IA peçam autorização antes de usar seus trabalhos. A professora Lisa Waller, vice-decana associada da RMIT, afirmou que a fonte não é uma rejeição da IA e que dá aos criadores uma forma prática de proteger a escrita humana. A Reason Why registra que o sindicato vê na iniciativa proteção às histórias australianas e à soberania cultural dos autores.",
-        "A própria RMIT lista limites. A fonte não protege contra o reconhecimento óptico de caracteres, o OCR: uma captura de tela do texto legível ainda pode ser lida por IA, e o objetivo é barrar a raspagem passiva em massa, não a cópia deliberada. Atualizar a página não remove o que já foi coletado ou arquivado, e a troca de caracteres pode atrapalhar copiar, pesquisar e traduzir. O Mezha menciona um teste da PC Gamer, em um PDF, no qual o ChatGPT não conseguiu ler o texto copiado, e ressalta que não é um estudo independente.",
-        "O Spider's Web, da Polônia, é cético: o autor, Marcin Kusz, duvida que leitores aceitem decifrar letras só para atrapalhar rastreadores, e diz que seria preciso verificar como leitores de tela, usados por pessoas cegas, lidam com esses textos. O texto lembra que a Sans AI não é a primeira fonte pensada contra máquinas, e cita a ZXX, de 2012. Este jornal não testou a fonte."
+        "A Tardezinha, projeto musical de Thiaguinho, vai estrear no universo das corridas de rua em 2027, com o Bradesco Prime como apresentador oficial, informou o Propmark. O circuito terá seis etapas, com provas de 4 km e 8 km e uma programação musical ao ar livre, depois da chegada dos participantes.",
+        "O calendário começa em 21 de março, no Rio de Janeiro, e segue por Curitiba (11 de abril), Salvador (16 de maio), Brasília (6 de junho), Belém (29 de agosto) e São Paulo (21 de novembro), segundo o Propmark e o DJ Sound. No Rio, a largada é no Aterro do Flamengo, com chegada na Marina da Glória; em São Paulo, a largada é na praça Charles Miller, com chegada na Arena Pacaembu, de acordo com o Esportividade.",
+        "Clientes com cartões Bradesco têm venda antecipada nos dias 15 e 16 de dezembro, segundo o DJ Sound. O Agita Brasília informa que a venda geral da etapa de Brasília começa em 18 de dezembro, pela Go Dream.",
+        "Em 2 de dezembro, o Meio & Mensagem e o Propmark informaram que a Amstel, do Grupo Heineken, assumiu a cota de patrocínio máster do projeto, em acordo que inclui a turnê de 2028 e a corrida, que estreia em 2027. As primeiras ativações estão previstas para 2027, com os produtos Amstel Lager, Amstel Ultra e Amstel 0.0.",
+        "A mistura de corrida e música não é inédita. O BandAB lembra que o cantor Bell Marques já percorre o país com um circuito que une prova esportiva e show."
       ],
       "fontes": [
         {
-          "nome": "RMIT",
-          "url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
+          "nome": "Propmark",
+          "url": "https://propmark.com.br/anunciantes/tardezinha-de-thiaguinho-estreia-circuito-de-corridas-em-2027-com-bradesco-prime/"
         },
         {
-          "nome": "Mezha",
-          "url": "https://mezha.ua/en/news/sans-ai-317827/"
+          "nome": "DJ Sound",
+          "url": "https://djsound.com.br/?p=19658"
         },
         {
-          "nome": "Russh",
-          "url": "https://www.russh.com/?p=313586"
+          "nome": "Esportividade",
+          "url": "https://esportividade.com.br/etapa-sao-paulo-encerra-circuito-de-corrida-tardezinha-do-cantor-thiaguinho/"
         },
         {
-          "nome": "Reason Why",
-          "url": "https://www.reasonwhy.es/actualidad/sans-ai-tipografia-proteccion-trabajo-humano-inteligencia-artificial"
+          "nome": "Agita Brasília",
+          "url": "https://agitabrasilia.com/brasilia-recebe-corrida-com-show-de-thiaguinho/"
         },
         {
-          "nome": "Spider's Web",
-          "url": "https://spidersweb.pl/2026/12/sans-ai-font-ochrona-tekstow-przed-ai.html"
+          "nome": "Meio & Mensagem",
+          "url": "https://www.meioemensagem.com.br/marketing/tardezinha-troca-cerveja-oficial-e-anuncia-amstel"
+        },
+        {
+          "nome": "Propmark (Amstel)",
+          "url": "https://propmark.com.br/?p=138321"
+        },
+        {
+          "nome": "BandAB",
+          "url": "https://www.bandab.com.br/esporte/corridas/corrida-mistura-musica-famosos/"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-08-marketing-1.jpg",
+        "arquivo": "img/2026-12-09-marketing-1.jpg",
         "legenda": "Ilustração gerada por IA",
         "credito": "Imagem gerada por IA (ChatGPT)"
       }
@@ -428,37 +647,39 @@
   "moda": [
     {
       "secao": "Moda",
-      "titulo": "Azzas 2154 vota em 23 de dezembro a primeira etapa da separação entre Arezzo&Co e Soma",
-      "linhaFina": "Se aprovada, a cisão parcial vale a partir de 1º de janeiro de 2027; acionistas recebem ações das duas empresas na mesma proporção",
-      "resumo": "A Azzas 2154 convocou assembleia para 23 de dezembro, às 10h, para votar uma etapa da separação entre Arezzo&Co e Soma. Se tudo for aprovado, a cisão passa a valer em 1º de janeiro de 2027. Os acionistas ficam com ações das duas empresas.",
+      "titulo": "Fernanda Yamamoto fecha a grife após 17 anos; loja online sai do ar dia 13",
+      "linhaFina": "A loja online fecha no dia 13; a loja física, na Vila Madalena, funciona até o dia 19",
+      "resumo": "A estilista Fernanda Yamamoto anunciou em carta aberta o fim da marca que leva seu nome, após 17 anos. A loja online fecha no dia 13, e a loja física, na Vila Madalena, em São Paulo, funciona até o dia 19.",
       "texto": [
-        "A Azzas 2154 convocou uma assembleia geral extraordinária digital para 23 de dezembro, às 10h, para votar uma das etapas da separação entre Arezzo&Co e Grupo Soma, segundo o Times Brasil, licenciado da CNBC. A pauta é a cisão parcial do Grupo de Moda Soma, o laudo de avaliação e a autorização para a diretoria executar a operação, de acordo com a brapi. A própria empresa diz que essa etapa não conclui a separação. Se for aprovada e as condições forem cumpridas, a cisão parcial produz efeitos a partir de 1º de janeiro de 2027.",
-        "O que muda, e o que não muda, para o acionista nessa etapa: segundo o Investidor10, a reorganização interna da assembleia de dezembro não altera a participação dos acionistas, e ativos e passivos continuam integralmente na Azzas. A cisão da própria Azzas, que separa de vez as duas companhias, deve ser votada em outra assembleia, no primeiro semestre de 2027. Só então cada acionista passa a ter ações das duas empresas, na mesma proporção que tinha na Azzas, e sem direito de retirada, segundo a brapi. Sem esse direito, o acionista não pode pedir à empresa a recompra dos papéis por causa da reorganização, de acordo com a bpmoney.",
-        "Os números da etapa de dezembro: o capital social do Soma será reduzido em cerca de R$ 4,02 bilhões, sem cancelamento de ações, segundo o Times Brasil. As participações na Alma Carioca Varejo e Comércio Digital, ligada à Farm, têm valor contábil de R$ 239,3 milhões. Os custos são estimados em até R$ 39 milhões, com assessores jurídicos, avaliadores e procedimentos societários. O Cade aprovou a operação sem restrições em 14 de outubro, em decisão definitiva, de acordo com o Times Brasil.",
-        "A divisão das marcas foi acertada em 2 de setembro pelos acionistas Alexandre Birman, do bloco Birman, e Roberto Jatahy Gonçalves, do bloco Jatahy, segundo o Meio & Mensagem. A Arezzo&Co, liderada pelo bloco Birman, fica com Arezzo, Schutz, Anacapri, Vans, Alexandre Birman, Carol Bassi e Hering. O Soma, liderado pelo bloco Jatahy, fica com Animale, NV, Maria Filó, Cris Barros, Reserva, Oficina e Foxton. A Farm será reunida em sociedade com gestão própria, com 57,4% nas mãos da Arezzo&Co e 42,6% nas do Soma.",
-        "Depois da separação, o bloco Birman terá 32,13% da Arezzo&Co e 6,18% do Soma, e o bloco Jatahy terá 25,95% do Soma. Os demais acionistas ficam com 67,87% de cada companhia, segundo o Times Brasil. O Soma pediu registro como companhia aberta na CVM e quer listar as ações na B3, mas a negociação só começa depois da conclusão da cisão da Azzas.",
-        "Cada empresa terá administração separada, com foco nos seus modelos de negócio e acesso direto ao mercado de capitais, segundo a Azzas, citada pelo Times Brasil. A Azzas nasceu da fusão entre Arezzo&Co e Grupo Soma, concluída em agosto de 2024, e chegou a reunir 34 marcas e 2.057 lojas, segundo o Meio & Mensagem. O texto registra que as duas companhias seguem avaliando alternativas estratégicas para a Farm Rio, processo já comunicado ao mercado."
+        "A estilista Fernanda Yamamoto anunciou nesta terça-feira (8), em carta aberta nas redes sociais, o encerramento da marca que leva seu nome, após 17 anos, informaram a Folhapress e o CHNews. A Harper's Bazaar Brasil descreve a estilista como um dos nomes mais representativos da moda autoral brasileira. A empresa encerra as operações no varejo e nas passarelas, segundo o CHNews.",
+        "A loja online encerra as atividades no dia 13, e a loja física, na rua Aspicuelta, na Vila Madalena, em São Paulo, funciona até o dia 19, segundo a Folhapress. Na carta, a estilista disse que a decisão foi amadurecida com tempo e calma e que hoje a vive com serenidade.",
+        "Yamamoto lembrou os desfiles na São Paulo Fashion Week, o uso da renda renascença das rendeiras do Cariri paraibano e a parceria com a comunidade agrícola Yuba, no interior de São Paulo. O CHNews registra que a marca ressignificou o próprio acervo em novas coleções e revisou o modo de criar e de produzir.",
+        "Ela disse esperar que os caminhos do segmento sejam mais justos, lentos e humanos, e escreveu que \"todo fim bem cuidado abre espaço para um novo começo\", segundo o Jornal de Brasília. Yamamoto não anunciou o que fará depois, de acordo com a Matrix News."
       ],
       "fontes": [
         {
-          "nome": "Times Brasil (CNBC)",
-          "url": "https://timesbrasil.com.br/empresas-e-negocios/azzas-2154-convoca-acionistas-para-votar-primeira-etapa-da-separacao-entre-arezzoco-e-soma/"
+          "nome": "Bem Paraná (Folhapress)",
+          "url": "https://www.bemparana.com.br/noticias/brasil/apos-17-anos-fernanda-yamamoto-anuncia-fim-da-grife/"
         },
         {
-          "nome": "brapi",
-          "url": "https://brapi.dev/news/azzas-2154-detalha-cisao-entre-arezzo-co-e-soma-com-aval-do-abaf9037"
+          "nome": "Jornal de Brasília (Folhapress)",
+          "url": "https://jornaldebrasilia.com.br/estilo-de-vida/moda-beleza/fernanda-yamamoto-anuncia-fechamento-de-grife-apos-17-anos/"
         },
         {
-          "nome": "Investidor10",
-          "url": "https://investidor10.com.br/noticias/azzas-2154-azza3-aprova-etapas-de-reorganizacao-o-que-muda-para-o-acionista-124229/"
+          "nome": "CHNews",
+          "url": "https://www.chnews.com.br/fernanda-yamamoto-anuncia-o-encerramento-da-sua-grife-homonima/"
         },
         {
-          "nome": "Meio & Mensagem",
-          "url": "https://www.meioemensagem.com.br/marketing/grupo-azzas-2154-sera-dividido-em-arezzoco-e-soma"
+          "nome": "Harper's Bazaar Brasil",
+          "url": "https://harpersbazaar.uol.com.br/moda/fernanda-yamamoto-anuncia-fechamento-de-sua-marca-apos-17-anos/"
+        },
+        {
+          "nome": "Matrix News",
+          "url": "https://web.matrixnews.in/news/qvcvj52bn4xr4/fernanda-yamamoto-to-close-her-fashion-brand-after-17-years"
         }
       ],
       "imagem": {
-        "arquivo": "img/2026-12-08-moda-1.jpg",
+        "arquivo": "img/2026-12-09-moda-1.jpg",
         "legenda": "Ilustração gerada por IA",
         "credito": "Imagem gerada por IA (ChatGPT)"
       }
@@ -467,21 +688,14 @@
   "paraEntender": {
     "titulo": "Como ler os termos da semana",
     "itens": [
-      "Gatilho da dívida. É uma regra que liga sozinha quando a dívida pública cresce em relação ao PIB. No pacote anunciado, ela baixa o limite de alta real dos gastos de 2,5% para 1,8% e já nasce ligada em 2027.",
-      "PEC. É a proposta de emenda à Constituição. Para ser aprovada, precisa de três quintos dos votos em cada Casa do Congresso, em dois turnos. A do ajuste fiscal começa pelo Senado.",
-      "CSLL. É a contribuição social sobre o lucro líquido das empresas. No pacote, a dos bancos sobe de 20% para 25%.",
-      "Cisão parcial. É quando uma empresa separa parte do seu patrimônio em outra. Na Azzas 2154, a primeira etapa é votada em 23 de dezembro, e os acionistas só passam a ter ações das duas empresas depois da cisão da própria Azzas, prevista para o primeiro semestre de 2027.",
-      "Copom. É o Comitê de Política Monetária do Banco Central, que define a Selic, a taxa básica de juros. A reunião de quarta (9) é a última de 2026."
+      "PEC. É a proposta de emenda à Constituição. Na Câmara, precisa de 308 votos favoráveis em dois turnos, segundo a CNN Brasil. A da maioridade penal passou na comissão e segue ao plenário.",
+      "Urgência. É o regime que acelera a tramitação de um projeto e permite levá-lo ao plenário sem cumprir todas as etapas. O projeto do pacote fiscal teve a urgência prevista para votação na terça (8).",
+      "Foro por prerrogativa de função. É o direito de certas autoridades serem julgadas por tribunal superior. A DPU sustenta que quem não tem foro deve ser julgado pela Justiça Federal e não pelo STF.",
+      "DI (juros futuros). São contratos que refletem a aposta do mercado para os juros no futuro. Quando as taxas sobem, o mercado está esperando juros maiores ou mais risco fiscal.",
+      "Copom e Fed. O Copom é o comitê do Banco Central que define a Selic. O Fed é o banco central dos Estados Unidos. Os dois decidem na quarta (9), segundo o InfoMoney."
     ]
   },
   "breves": [
-    {
-      "texto": "STF. O julgamento da Lei da Dosimetria segue no plenário virtual até 15 de dezembro, e são necessários seis votos para formar maioria, segundo o Congresso em Foco.",
-      "fonte": {
-        "nome": "Congresso em Foco",
-        "url": "https://www.congressoemfoco.com.br/noticia/132197/com-voto-de-zanin-stf-tem-4x0-pela-constitucionalidade-da-dosimetria"
-      }
-    },
     {
       "texto": "Copom. O comitê decide a Selic na quarta-feira (9). A taxa está em 13,75% ao ano desde 4 de novembro, segundo a InfoMoney.",
       "fonte": {
@@ -490,36 +704,25 @@
       }
     },
     {
-      "texto": "Games. O The Game Awards 2026 será na quinta (10), em Los Angeles, às 21h30 em Brasília. Geoff Keighley anunciou a apresentação especial \"The Music of Grand Theft Auto VI\", segundo o site Final Weapon.",
+      "texto": "Câmara. O deputado Luiz Philippe mantém a candidatura à presidência da Câmara em 2027 e chamou Hugo Motta de \"fantoche de Lula\", segundo a Gazeta do Povo.",
       "fonte": {
-        "nome": "Final Weapon",
-        "url": "https://finalweapon.net/2026/12/04/the-game-awards-2026-grand-theft-auto-vi-performance/"
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/luiz-philippe-mantem-candidatura-a-presidencia-da-camara-e-chama-motta-de-fantoche-de-lula/"
       }
     },
     {
-      "texto": "Pacote fiscal. A mesma reportagem do Estado de Minas diz que o decreto dos títulos incentivados não depende do Congresso e que não há cronograma de votação para a PEC e o projeto de lei.",
+      "texto": "Venezuela. Delcy Rodríguez defendeu diálogo com os EUA, priorizou a recuperação econômica e evitou fixar prazo para novas eleições, segundo a Gazeta do Povo.",
       "fonte": {
-        "nome": "Estado de Minas",
-        "url": "https://www.em.com.br/politica/2026/12/7550575-governo-lula-anuncia-pacote-fiscal-de-rs-100-bilhoes-para-2027.html"
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/mundo/delcy-rodriguez-chama-captura-de-maduro-de-inicio-de-transformacao-na-venezuela/"
+      }
+    },
+    {
+      "texto": "Moda. A Dover Street Market, de Rei Kawakubo e Adrian Joffe, chega ao Brasil na Mata Lab Store, com marcas como Simone Rocha e Undercover, segundo a Elle Brasil.",
+      "fonte": {
+        "nome": "Elle Brasil",
+        "url": "https://elle.com.br/moda/dover-street-market-brasil"
       }
     }
-  ],
-  "editorial": {
-    "secao": "Editorial",
-    "linhaFina": "Opinião",
-    "titulo": "Quem pede mais ao contribuinte deve cortar primeiro o que é seu",
-    "resumo": "O governo anunciou um pacote de R$ 100,4 bilhões, e as contas divergem. A pergunta que vem antes dos números é quem aperta o cinto primeiro. Quem pede mais ao contribuinte deve começar pelo que o poder gasta com a própria política.",
-    "texto": [
-      "Na segunda-feira (7), o governo anunciou um pacote fiscal de R$ 100,4 bilhões para 2027. Segundo o Estado de Minas, R$ 78,4 bilhões viriam de corte de despesas e R$ 22 bilhões de receitas novas, tiradas de bancos, big techs, agro e títulos incentivados. Este editorial não discute se a conta fecha. Discute a pergunta que vem antes dela: quem aperta o cinto primeiro. Quem pede mais ao contribuinte deve cortar primeiro o que é seu.",
-      "O teste está no próprio texto anunciado. O gatilho da dívida corta 30% das emendas parlamentares, R$ 17,2 bilhões, e 30% dos fundos partidário e eleitoral, R$ 0,5 bilhão. É o trecho que toca a classe política, e é justamente o que a reportagem prevê que vai encontrar resistência. Os R$ 22 bilhões de receitas novas, ao contrário, não dependem de ninguém precisar abrir mão de nada que lhe interesse. Um pacote que chega inteiro à sanção apenas pelo lado de quem paga não é um ajuste, é uma cobrança.",
-      "A Bíblia não é contra o tributo, mas desconfia de quem o recolhe. Em 1 Samuel 8:10-18, quando Israel pede um rei, Samuel avisa o que ele fará: tomará o dízimo, os filhos e a lavoura, e o povo clamará por causa dele sem ter a quem recorrer. O texto não proíbe o governo. Descreve o hábito de quem tem o poder de pedir e passa a pedir sem limite. O limite, portanto, precisa vir de fora, de quem paga.",
-      "Edmund Burke, no discurso de 1774 sobre a tributação da América, disse que tributar e agradar ao mesmo tempo não é dado aos homens. A frase vale como régua para a tradição conservadora: governo que tributa não deve esperar aplauso, e por isso deve ao contribuinte uma explicação e um exemplo. Antes de perguntar quanto o banco, o produtor e a plataforma de tecnologia vão pagar, pergunta-se quanto o Congresso aceita deixar de gastar com emendas e com o dinheiro dos partidos.",
-      "A escola austríaca explica por que a ordem importa. Para Ludwig von Mises, em Ação Humana, o governo não tem recursos próprios: tudo o que gasta já foi produzido por alguém, e cada real que ele retira muda o que as pessoas fazem com o resto. Nessa leitura, o gasto público tem custo real, e o corte que fica de fora volta depois como mais imposto, mais dívida ou mais inflação. Isso não prova que o pacote seja só imposto: R$ 78,4 bilhões do total vêm de corte de despesas. Mas se a PEC chegar ao fim sem os cortes que tocam quem a vota, sobra para o contribuinte a parte que não exigia coragem de ninguém. O leitor deve acompanhar, no Senado, o que acontece com as emendas e com os fundos antes de qualquer outra linha do pacote."
-    ],
-    "imagem": {
-      "arquivo": "img/2026-12-08-editorial.jpg",
-      "legenda": "Ilustração gerada por IA",
-      "credito": "Imagem gerada por IA (ChatGPT)"
-    }
-  }
+  ]
 }

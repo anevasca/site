@@ -1,0 +1,728 @@
+{
+  "data": "2026-12-09",
+  "dataExtenso": "Quarta-feira, 9 de dezembro de 2026",
+  "numero": 22,
+  "atualizadoEm": "08/12/2026, 22h00 (Brasília)",
+  "indicadores": [
+    {
+      "rotulo": "Ibovespa",
+      "valor": "167.726,17 pontos",
+      "nota": "-0,68% em 8/12, segundo o BPMoney"
+    },
+    {
+      "rotulo": "Dólar",
+      "valor": "R$ 5,724",
+      "nota": "+0,57% em 8/12, segundo o InfoMoney"
+    },
+    {
+      "rotulo": "Selic",
+      "valor": "13,75%",
+      "nota": "Copom decide na quarta (9)"
+    },
+    {
+      "rotulo": "Pacote fiscal na Câmara",
+      "valor": "Plenário na quarta (9)",
+      "nota": "Votação do projeto de lei prevista, segundo o Poder360"
+    }
+  ],
+  "manchete": {
+    "secao": "Política",
+    "titulo": "Valdemar embarca para Miami na quinta para tentar estancar o racha no PL",
+    "linhaFina": "A viagem tenta estancar o racha entre alas do partido, que envolve Nikolas Ferreira, os filhos de Jair Bolsonaro e o aceno de Valdemar a Lula",
+    "resumo": "O presidente do PL, Valdemar Costa Neto, viaja na quinta-feira (10) a Miami para se reunir com Eduardo Bolsonaro, informou a Folhapress. A viagem tenta estancar o racha no partido, que envolve Nikolas Ferreira e os filhos de Jair Bolsonaro. O que será tratado não foi divulgado.",
+    "texto": [
+      "O presidente do PL, Valdemar Costa Neto, vai se reunir com o ex-deputado Eduardo Bolsonaro, nos Estados Unidos, em uma tentativa de estancar a escalada do racha entre alas do partido, informou a Folhapress, que confirmou informação do Metrópoles. Segundo o Jornal do Comércio, Valdemar viaja na quinta-feira (10) para Miami, onde está o senador Flávio Bolsonaro, derrotado na eleição presidencial. O Antagonista, a Revista Oeste e a Gazeta do Povo também registraram o encontro.",
+      "A viagem vem depois de críticas a Valdemar por ele dizer que se encontraria com Lula, segundo o Jornal do Comércio. A Gazeta do Povo afirma que esse aceno gerou divisão no PL e cria barreiras para a candidatura de Rogério Marinho à presidência do Senado. O NSC Total, citando a CNN, registra que Flávio criticou declarações de Valdemar em transmissão ao vivo.",
+      "O atrito com Nikolas Ferreira começou em 27 de novembro. Depois de o governo confirmar que Luiz Carlos Trabuco aceitou comandar a Fazenda, o deputado elogiou a escolha e desejou sucesso ao futuro ministro, informaram a Revista Oeste e O Antagonista. No mesmo dia, Eduardo criticou parlamentares da oposição que fizeram o mesmo gesto, segundo O Antagonista.",
+      "Na sexta-feira (4), Nikolas deixou de seguir no Instagram Eduardo, Carlos e Jair Renan Bolsonaro. Continua seguindo Flávio, Michelle e Jair Bolsonaro, de acordo com o ND Mais e O Antagonista. Ele respondeu com indiretas, sem citar nomes, segundo o ND Mais e o B News. Na segunda (7), o senador eleito Carlos Bolsonaro (PL-SC) respondeu a uma postagem sobre um conteúdo de Ana Campagnolo republicado por Nikolas e cobrou Valdemar, informou a Folhapress.",
+      "No domingo (6), Flávio publicou no X um texto sobre \"traíras\" que ele mesmo chamou de \"textão enigmático\". Na segunda, disse que o recado não era para Nikolas e elogiou o deputado, segundo O Antagonista e o Metrópoles.",
+      "A disputa também chegou à Câmara. A Gazeta do Povo registra que o deputado Luiz Philippe mantém a candidatura à presidência da Casa em 2027, rejeita acordo por cargos com Hugo Motta e desafia a ala pragmática do partido, liderada por Valdemar.",
+      "O que será tratado em Miami não foi divulgado. O Antagonista diz que a viagem ocorre em meio a divergências públicas no partido, mas não afirma que a reunião vá tratar do caso de Nikolas, e as reportagens consultadas não dizem se ele será chamado."
+    ],
+    "fontes": [
+      {
+        "nome": "Folhapress (ICL Notícias)",
+        "url": "https://iclnoticias.com.br/valdemar-vai-aos-eua-encontrar-eduardo/"
+      },
+      {
+        "nome": "Jornal do Comércio",
+        "url": "https://www.jornaldocomercio.com/politica/2026/12/1273180-valdemar-vai-aos-eua-se-encontrar-com-eduardo-bolsonaro-em-meio-a-racha-no-pl.html"
+      },
+      {
+        "nome": "NSC Total",
+        "url": "https://www.nsctotal.com.br/politica/em-meio-a-crise-no-pl-valdemar-costa-neto-deve-se-reunir-com-eduardo-bolsonaro-nos-estados-unidos"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/cafe-com-a-gazeta/valdemar-viaja-aos-eua-para-se-reunir-com-eduardo-bolsonaro-em-meio-a-crise-no-pl/"
+      },
+      {
+        "nome": "O Antagonista",
+        "url": "https://oantagonista.com.br/brasil/valdemar-vai-aos-eua-para-se-reunir-com-eduardo-em-meio-a-atritos-no-pl/"
+      },
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/no-ponto/valdemar-se-reune-com-eduardo-nos-eua/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/valdemar-costa-neto-gera-crise-no-pl-ao-sinalizar-aproximacao-com-lula/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/luiz-philippe-rejeita-alianca-com-hugo-motta-e-sustenta-disputa-na-camara/"
+      },
+      {
+        "nome": "O Antagonista",
+        "url": "https://oantagonista.com.br/brasil/flavio-nega-que-textao-enigmatico-fosse-para-nikolas/"
+      },
+      {
+        "nome": "Metrópoles",
+        "url": "https://metropoles.com/mundo/flavio-nega-que-textao-tenha-nikolas-com-alvo-e-elogia-jovem-aguerrido"
+      },
+      {
+        "nome": "ND Mais",
+        "url": "https://ndmais.com.br/politica/briga-nikolas-ferreira-eduardo-carlos-bolsonaro/"
+      },
+      {
+        "nome": "B News",
+        "url": "https://www.bnews.com.br/noticias/politica/em-meio-a-troca-de-farpas-nikolas-ferreira-manda-nova-indireta-para-bolsonaros.html"
+      }
+    ],
+    "imagem": {
+      "arquivo": "img/2026-12-09-manchete.jpg",
+      "legenda": "Valdemar Costa Neto fala na tribuna durante sessão solene da Alesp, em fevereiro de 2026, em foto de arquivo.",
+      "credito": "Foto: Agência Alesp",
+      "origem": "https://www.al.sp.gov.br/noticia/album/?id=509725",
+      "licenca": "https://creativecommons.org/licenses/by/4.0/",
+      "rotuloLicenca": "CC BY 4.0"
+    }
+  },
+  "editorial": {
+    "secao": "Editorial",
+    "linhaFina": "Opinião",
+    "titulo": "Se o jovem responde aos 16, o Estado precisa responder por onde ele cumpre a pena",
+    "resumo": "A comissão da Câmara aprovou por 22 a 7 a redução da maioridade penal para 16 anos em todos os crimes. Este editorial defende que quem responde como adulto tenha um Estado que responda por onde cumpre a pena: unidade separada e dinheiro garantido, antes da canetada.",
+    "texto": [
+      "Vinte e dois a sete. Foi o placar com que a comissão especial da Câmara aprovou nesta terça-feira (8) a PEC 32/2015, que reduz a maioridade penal de 18 para 16 anos, segundo a Revista Oeste. O parecer do relator, Mendonça Filho (PL-PE), vale para todos os crimes, e não só para os hediondos, informou a InfoMoney. O texto segue ao plenário, onde precisa de 308 votos em dois turnos, de acordo com a CNN Brasil.",
+      "Este editorial é a favor de que quem faz escolha de adulto responda como adulto. Mas só é justo se o Estado cumprir a parte dele. O mesmo parecer prevê unidades separadas das destinadas a adultos e novas fontes de financiamento para o sistema prisional, segundo a BBC News Brasil. Responsabilizar aos 16 sem ter onde cumprir a pena não resolve o problema, só o antecipa.",
+      "O princípio é bíblico e mais antigo que a lei. Em Ezequiel 18:20, a alma que pecar é a que morrerá: cada um responde pelo que faz, sem esconder a culpa atrás de ninguém. A Escritura não fixa idade, fixa responsabilidade pessoal. A lei dos homens precisa traçar uma linha, e a linha deve ser justa para quem a cruza e para quem vai cumprir a pena do lado de lá.",
+      "A tradição conservadora liga direito a dever: quem recebe liberdade responde por ela. Aos 16 anos, o brasileiro já pode votar e escolher quem governa o país. A lei já o trata como alguém que decide. Reconhecer o voto e negar a consequência é incoerência, e incoerência na lei vira privilégio na prática.",
+      "A escola austríaca parte de que quem age escolhe diante dos custos que espera pagar. Se a consequência some, a escolha muda. Isso não é argumento para encarcerar mais. É argumento para que a consequência exista, seja certa e seja cumprida no lugar certo. Pena que não é cumprida em lugar adequado não é consequência, é adiamento. Reduzir a idade é uma canetada. Construir a unidade é obra. Se a Câmara aprovar a PEC, que aprove junto o dinheiro e a vaga, e o leitor deve cobrar das duas coisas."
+    ]
+  },
+  "destaques": [
+    {
+      "secao": "Economia",
+      "titulo": "Motta dá dois dias à Câmara para votar o pacote que mexe com bancos, big techs e ricos",
+      "linhaFina": "Relatores já foram escolhidos. O pacote tem uma PEC, que começa pelo Senado, e um projeto de lei, que passa pela Câmara",
+      "resumo": "O presidente da Câmara, Hugo Motta, quer votar em dois dias o projeto de lei do pacote fiscal, que pode ir ao plenário na quarta (9). A PEC do ajuste será votada no Senado esta semana. Motta disse esperar que o Congresso melhore o texto.",
+      "texto": [
+        "O presidente da Câmara, Hugo Motta, pretende votar em apenas dois dias o projeto de lei do pacote fiscal que aumenta impostos, enquanto a PEC do ajuste aguarda no Senado, informou a Gazeta do Povo. Segundo o Poder360, a Câmara previa votar na terça (8) a urgência do projeto, que pode ir ao plenário na quarta (9), e a PEC será votada no Senado nesta semana.",
+        "A CNN Brasil informa que Motta escolheu Mauro Benevides e Cláudio Cajado para relatar o ajuste. A Forbes registra que Cajado é o relator do projeto de lei, que prevê mudanças na tributação de bancos, grandes plataformas digitais e pessoas físicas de alta renda.",
+        "O pacote tem duas partes, apresentadas na segunda-feira (7). A PEC cria um gatilho: se a dívida pública crescer em relação ao PIB, o governo reduz em 30% as emendas parlamentares, os fundos Partidário e Eleitoral e as despesas de custeio administrativo, segundo a Jovem Pan. O InfoMoney acrescenta que o texto limita o crescimento das despesas a 1,8%.",
+        "Já o projeto de lei, que passa pela Câmara, eleva de 20% para 25% a CSLL dos bancos e cobra IOF sobre novas emissões de títulos incentivados, de acordo com o Times Brasil. O Canal Rural informa que a proposta inclui os rendimentos da atividade rural na base do imposto mínimo de até 10% para pessoas físicas com renda acima de R$ 600 mil por ano.",
+        "Motta disse ter a expectativa de que o Congresso melhore o texto, em meio à incerteza do governo sobre a permanência do corte nas emendas parlamentares previsto na proposta, segundo o InfoMoney. A resistência da classe política a esse corte já era apontada na apresentação do pacote.",
+        "Os números aparecem separados. O efeito estimado é de R$ 100,4 bilhões em 2027, segundo o SpaceMoney. A economia de R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões até 2030, citada pela Jovem Pan, é a parte da PEC. Os R$ 22 bilhões restantes vêm de receitas, como esta edição informou na terça (8)."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/motta-estima-apenas-2-dias-tramitacao-pacote-fiscal-governo-camara/"
+        },
+        {
+          "nome": "Poder360",
+          "url": "https://www.poder360.com.br/poder-congresso/camara-vota-urgencia-de-pl-do-pacote-fiscal-nesta-3a-feira/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/hugo-escolhe-mauro-benevides-e-claudio-cajado-para-relatar-ajuste-na-camara/"
+        },
+        {
+          "nome": "Forbes Brasil",
+          "url": "https://forbes.com.br/forbes-money/2026/12/projeto-de-ajuste-fiscal-pode-ser-votado-na-camara-na-quarta-feira-diz-motta/"
+        },
+        {
+          "nome": "Jovem Pan",
+          "url": "https://jovempan.com.br/economia/fiesp-critica-pacote-fiscal-e-diz-que-novo-ajuste-e-mais-um-abacaxi-para-o-brasil/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-alta-com-desconfianca-do-mercado-sobre-pacote-fiscal/"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/brasil/fiesp-diz-que-ajuste-fiscal-e-abacaxi-e-critica-alta-de-impostos/"
+        },
+        {
+          "nome": "Canal Rural",
+          "url": "https://www.canalrural.com.br/agricultura/mais-de-530-mil-produtores-serao-tributados-com-medidas-de-ajuste-fiscal-do-governo-diz-cna/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/motta-diz-que-tem-expectativa-de-que-congresso-melhore-o-texto-sobre-o-ajuste-fiscal/"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/agronegocio/cna-produtores-rurais-pacote-fiscal"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-09-destaque-1.jpg",
+        "legenda": "Hugo Motta preside sessão no plenário da Câmara dos Deputados, em foto de arquivo.",
+        "credito": "Foto: Kayo Magalhães / Câmara dos Deputados",
+        "origem": "https://www.camara.leg.br/noticias/1325930-motta-comemora-aprovacao-do-projeto-de-lei-dos-mercados-digitais",
+        "licenca": "https://www.camara.leg.br/noticias/59026-agencia-camara-inaugura-banco-de-imagens",
+        "rotuloLicenca": "Reprodução autorizada com crédito"
+      }
+    },
+    {
+      "secao": "Economia",
+      "titulo": "Dólar sobe a R$ 5,72 e Ibovespa cai 0,68% com desconfiança sobre o pacote fiscal",
+      "linhaFina": "Juros futuros também fecharam em alta; as decisões do Copom e do Fed saem na quarta (9)",
+      "resumo": "O Ibovespa fechou a terça (8) em 167.726,17 pontos, queda de 0,68%, segundo o BPMoney. O dólar subiu 0,57%, a R$ 5,724. Investidores desconfiam do pacote fiscal e esperam as decisões do Copom e do Fed na quarta.",
+      "texto": [
+        "O Ibovespa fechou a terça-feira (8) em 167.726,17 pontos, queda de 0,68%, segundo o BPMoney. O dólar comercial subiu 0,57%, a R$ 5,724, de acordo com o InfoMoney, que registra que a moeda fechou longe das máximas do dia.",
+        "O mercado reagiu mal, em parte, às críticas ao pacote fiscal anunciado na segunda (7). As taxas dos contratos de juros futuros (DIs) fecharam em alta com a desconfiança dos investidores, informaram o InfoMoney e a Forbes. Segundo a Forbes, os investidores questionam a viabilidade das medidas de contenção de despesas e de aumento de receitas.",
+        "O InfoMoney lembra que o pacote prevê limitar o crescimento das despesas a 1,8% e ativar gatilhos de contenção de gastos se a dívida aumentar. Uma parte dessas medidas depende de aprovação do Congresso, e a entidade patronal Fiesp também criticou o aumento de impostos, como mostra a matéria seguinte.",
+        "Os investidores também ajustavam posições antes das decisões de política monetária do Fed e do Copom, previstas para quarta-feira (9), segundo o InfoMoney. O Copom decide a Selic, hoje em 13,75% ao ano. Os veículos divergem sobre o número exato do fechamento do Ibovespa, e a edição usa o do BPMoney."
+      ],
+      "fontes": [
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/mercado/ibovespa-cai-dolar-sobe-pacote-fiscal-super-quarta/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-08122026/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-alta-com-desconfianca-do-mercado-sobre-pacote-fiscal/"
+        },
+        {
+          "nome": "Forbes Brasil",
+          "url": "https://forbes.com.br/forbes-money/2026/12/juros-futuros-sobem-com-desconfianca-do-mercado-sobre-pacote-fiscal-do-governo/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/economia/dolar-termina-a-terca-feira-em-alta-a-r-572/"
+        },
+        {
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/ibovespa-recua-e-dolar-sobe-a-r-5-72-antes-da-superquarta"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-09-destaque-2.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    },
+    {
+      "secao": "Economia",
+      "titulo": "Skaf chama pacote de \"abacaxi\" e CNA diz que 537 mil produtores serão atingidos",
+      "linhaFina": "Skaf chama o ajuste de \"abacaxi\"; a CNA aponta imposto mínimo sobre renda rural e IOF sobre títulos que financiam o agro",
+      "resumo": "A Fiesp diz que o pacote fiscal deve encarecer o crédito. A CNA estima que 537 mil produtores rurais, 55% dos que declaram Imposto de Renda, serão atingidos. A Revista Oeste diz que a bancada do agro articula reação no Congresso.",
+      "texto": [
+        "A Federação das Indústrias do Estado de São Paulo (Fiesp) criticou nesta terça-feira (8) o novo pacote fiscal. Em nota, o presidente da entidade, Paulo Skaf, chamou o plano de mais um \"abacaxi\", informaram a Revista Oeste e a Exame. A Jovem Pan registra a frase de Skaf: o Brasil não aguenta mais abacaxis.",
+        "Skaf criticou o aumento da CSLL dos bancos, de 20% para 25%, que, segundo ele, será repassado a empréstimos e preços, e a taxação das letras incentivadas que financiam o agro e a construção, de acordo com a Jovem Pan e o Times Brasil. A Fiesp vê risco de alta dos juros, informou a Revista Oeste.",
+        "A Confederação da Agricultura e Pecuária do Brasil (CNA) estima que o pacote atinja cerca de 537 mil produtores rurais, o equivalente a 55% dos que entregam declaração de Imposto de Renda, segundo o coordenador do Núcleo Econômico da entidade, Renato Conchon, em vídeo divulgado nesta terça, conforme o Times Brasil e o SpaceMoney.",
+        "Duas medidas pesam sobre o setor, de acordo com o Canal Rural: a inclusão dos rendimentos da atividade rural no imposto mínimo de até 10% para pessoas físicas com renda acima de R$ 600 mil por ano, e o IOF sobre novas emissões de Letras de Crédito do Agronegócio (LCAs) e de Letras de Crédito Imobiliário (LCIs). A CNA avalia que isso aumenta a carga tributária e encarece o financiamento do agro.",
+        "O AgFeed diz que o anúncio põe fim à trégua com o agro e cita levantamento de novembro do professor Luiz Cláudio Caffagni, da FGV, segundo o qual as LCAs financiaram R$ 109 bilhões em operações de crédito na safra 2025/2026. A Gazeta do Povo registra a preocupação de produtores do Paraná, e a Revista Oeste diz que a bancada do agro articula reação contra o que chama de \"tarifaço fiscal\"."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/economia/fiesp-ve-risco-de-aumento-dos-juros-com-novo-pacote-fiscal-de-lula/"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/economia/fiesp-critica-novos-impostos-do-pacote-fiscal-do-governo-lula-novo-abacaxi/"
+        },
+        {
+          "nome": "Jovem Pan",
+          "url": "https://jovempan.com.br/economia/fiesp-critica-pacote-fiscal-e-diz-que-novo-ajuste-e-mais-um-abacaxi-para-o-brasil/"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/brasil/fiesp-diz-que-ajuste-fiscal-e-abacaxi-e-critica-alta-de-impostos/"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/empresas-e-negocios/agro/cna-alerta-que-pacote-fiscal-pode-reduzir-financiamento-do-agro/"
+        },
+        {
+          "nome": "Canal Rural",
+          "url": "https://www.canalrural.com.br/agricultura/mais-de-530-mil-produtores-serao-tributados-com-medidas-de-ajuste-fiscal-do-governo-diz-cna/"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/agronegocio/cna-produtores-rurais-pacote-fiscal"
+        },
+        {
+          "nome": "AgFeed",
+          "url": "https://agfeed.com.br/negocios/sob-os-olhos-de-trabuco-anuncio-de-pacote-fiscal-poe-fim-a-tregua-com-o-agro/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/parana/pacote-fiscal-do-governo-lula-preocupa-produtores-rurais-do-parana/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/bancada-do-agro-articula-reacao-contra-tarifaco-fiscal-do-governo/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-09-destaque-3.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "politica": [
+    {
+      "secao": "Política",
+      "titulo": "Comissão aprova maioridade penal aos 16 anos para todos os crimes, por 22 a 7",
+      "linhaFina": "Parecer de Mendonça Filho amplia a redução, antes restrita a crimes hediondos; o texto vai ao plenário, onde precisa de 308 votos em dois turnos",
+      "resumo": "A comissão especial da Câmara aprovou por 22 votos a 7 o parecer da PEC 32/2015, que reduz a maioridade penal de 18 para 16 anos em todos os crimes. O texto vai ao plenário, onde precisa de 308 votos em dois turnos. Críticos dizem que a mudança é inconstitucional.",
+      "texto": [
+        "A comissão especial da Câmara dos Deputados aprovou nesta terça-feira (8) o parecer da Proposta de Emenda à Constituição (PEC) 32/2015, que reduz a maioridade penal de 18 para 16 anos em qualquer crime. O relatório do deputado Mendonça Filho (PL-PE) recebeu 22 votos favoráveis e 7 contrários, informaram a Revista Oeste e a Gazeta do Povo. Os destaques devem ser votados na quarta (9), segundo a Gazeta.",
+        "O parecer mantém a limitação à responsabilização penal, mas amplia a redução para todos os crimes, segundo a Gazeta. A InfoMoney lembra que a redução, antes, se restringia aos crimes hediondos. A PEC original, de Gonzaga Patriota (ex-PSB-PE), fixava 16 anos para a maioridade civil e penal, e a CCJ, com relatoria de Coronel Assis (PL-MT), restringiu a mudança aos hediondos, de acordo com a Gazeta.",
+        "Pelo texto aprovado, jovens de 16 e 17 anos respondem por todos os crimes, cumprem pena em estabelecimentos separados dos de adultos e têm tratamento menos gravoso na dosimetria e na execução, segundo a Gazeta e a BBC News Brasil. Há 180 dias, contados da publicação da emenda, para o Congresso aprovar uma lei regulamentadora. Até lá, os jovens seguem no ECA, e a lei não retroage.",
+        "O financiamento sai de fundos. O parecer eleva de 10% para 15% o superávit do Fundo Social do Pré-Sal destinado ao Fundo Nacional de Segurança Pública e ao Funpen, destina 10% da arrecadação de loterias e apostas aos dois fundos (3,33% em 2027, 6,66% em 2028 e 10% a partir de 2029) e inclui valores apreendidos no combate às bets. Os recursos não podem pagar pessoal, benefícios nem indenizações, segundo a Gazeta.",
+        "Houve protesto na votação. Orlando Silva (PCdoB-SP) puxou gritos de \"não à redução\", e o presidente da comissão, Aluisio Mendes (Republicanos-MA), determinou votação nominal, informou a Gazeta. As deputadas Juliana Cardoso (PT-SP) e Taliria Petrone (PSOL-RJ) defendem a rejeição total. Elas dizem que a inimputabilidade até os 18 anos é cláusula pétrea, que a proposta contraria tratados de direitos humanos e que o ECA já responsabiliza a partir dos 12 anos.",
+        "A matéria segue para o plenário da Câmara, onde precisa de no mínimo 308 votos favoráveis em dois turnos, segundo a CNN Brasil. Depois, a emenda é promulgada e começa a contar o prazo de 180 dias para a lei regulamentadora. A Gazeta publicou como cada deputado da comissão votou."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/comissao-pec-reducao-maioridade-penal/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/comissao-da-camara-aprova-relatorio-da-pec-que-reduz-maioridade-penal-para-16-anos/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/comissao-da-camara-aprova-pec-que-reduz-maioridade-penal/"
+        },
+        {
+          "nome": "BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/c6lyem41m13mo"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/comissao-da-camara-aprova-texto-base-de-pec-que-reduz-maioridade-penal-para-16-anos/"
+        },
+        {
+          "nome": "Poder360",
+          "url": "https://www.poder360.com.br/poder-congresso/comissao-aprova-reduzir-maioridade-penal-para-16-anos/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-09-politica-1.jpg",
+        "legenda": "Mendonça Filho na comissão especial que analisa a PEC da maioridade penal, em foto de arquivo.",
+        "credito": "Foto: Kayo Magalhães / Câmara dos Deputados",
+        "origem": "https://www.camara.leg.br/noticias/1326382-comissao-especial-pode-votar-nesta-terca-feira-parecer-sobre-reducao-da-maioridade-penal",
+        "licenca": "https://www.camara.leg.br/noticias/59026-agencia-camara-inaugura-banco-de-imagens",
+        "rotuloLicenca": "Reprodução autorizada com crédito"
+      }
+    },
+    {
+      "secao": "Política",
+      "titulo": "DPU acusa Moraes de agir como delegado e pede que STF anule ação do 8 de janeiro",
+      "linhaFina": "Defesa prévia diz que o ministro acumulou funções de investigação e julgamento e que réu sem foro deve ser julgado pela Justiça Federal",
+      "resumo": "A Defensoria Pública da União pediu ao STF a anulação de uma ação penal do 8 de janeiro contra um produtor rural. A defesa alega que o ministro Alexandre de Moraes atuou como delegado e agiu com animosidade. São argumentos da defesa, sem decisão do tribunal.",
+      "texto": [
+        "A Defensoria Pública da União (DPU) pediu ao Supremo Tribunal Federal a anulação de uma ação penal contra Valdemar Crestani, produtor rural acusado de participar dos atos de 8 de janeiro de 2023, informou a CNN Brasil. Na defesa prévia, assinada na segunda-feira (7), o defensor público Antônio Ezequiel Inácio Barbosa questiona a atuação do ministro Alexandre de Moraes, relator do caso, segundo o Portal VV8 e o Goiás 246.",
+        "A principal alegação é que Moraes acumulou funções de investigação e julgamento. Segundo a defesa, o ministro atuou como delegado de polícia ao pedir à Polícia Federal imagens de câmeras de segurança no Distrito Federal e informações sobre hóspedes de hotéis em Brasília, informaram o Diário do Poder e o ND Mais. A DPU cita a lei de 2013 que disciplina a investigação policial e atribui ao delegado a requisição de perícia, informações e dados, segundo o Goiás 246.",
+        "A defesa também aponta \"animosidade\" do relator contra os investigados, em trechos de decisões que chama de \"prejulgamento\", e pede a suspeição do ministro, de acordo com a CNN Brasil e o Goiás 246. O ND Mais registra ainda críticas ao fatiamento de inquéritos e à denúncia coletiva, sem provas individuais.",
+        "No campo da competência, a DPU sustenta que um réu sem foro por prerrogativa de função deve ser julgado pela Justiça Federal e não pelo STF, segundo a CNN Brasil. O ContraFatos informa que a Defensoria pede o afastamento do relator ou o envio do caso à primeira instância.",
+        "São argumentos da defesa prévia, a primeira manifestação da defesa na ação. As reportagens consultadas não registram resposta de Moraes ou decisão do STF."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/defensoria-publica-da-uniao-questiona-conduta-de-moraes-em-processo-do-8-de-janeiro/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/dpu-questiona-parcialidade-de-moraes-e-pede-anulacao-de-processo-do-8-1/"
+        },
+        {
+          "nome": "ND Mais",
+          "url": "https://ndmais.com.br/justica/dpu-contesta-moraes-atos-do-8-de-janeiro-de-2023/"
+        },
+        {
+          "nome": "Goiás 246",
+          "url": "https://www.goias246.com.br/noticia/35848/ultimas/dpu-diz-que-moraes-atuou-como-delegado-em-acao-do-8-de-janeiro.html"
+        },
+        {
+          "nome": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/e10-brasil/dpu-acusa-moraes-de-agir-como-delegado-e-pede-anulacao-de-acao-do-8-de-janeiro"
+        },
+        {
+          "nome": "Portal VV8",
+          "url": "https://portalvv8.com.br/noticia/89772/defensoria-publica-questiona-atuacao-do-ministro-alexandre-de-moraes-em-processo-do-8-de-janeiro"
+        },
+        {
+          "nome": "ContraFatos",
+          "url": "https://www.contrafatos.com.br/dpu-acusa-moraes-de-agir-como-delegado-em-investigacoes-do-8-de-janeiro-e-pede-anulacao-da-acao-penal"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-09-politica-2.jpg",
+        "legenda": "Alexandre de Moraes durante sessão plenária extraordinária do STF, em 15 de setembro de 2026, em foto de arquivo.",
+        "credito": "Foto: Rosinei Coutinho/STF",
+        "origem": "https://www.flickr.com/photos/supremotribunalfederal/55530502380/",
+        "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rotuloLicenca": "Domínio público"
+      }
+    }
+  ],
+  "mundo": [
+    {
+      "secao": "Mundo",
+      "titulo": "AfD vence na Saxônia-Anhalt e vai governar um estado alemão pela primeira vez",
+      "linhaFina": "Dez dos 16 estados apoiam um grupo de trabalho para analisar a proibição do partido; protestos tomaram Magdeburgo, Berlim e Munique",
+      "resumo": "O AfD venceu a eleição no Parlamento da Saxônia-Anhalt e vai governar um estado alemão pela primeira vez. Dez dos 16 estados apoiam um grupo de trabalho para analisar a proibição do partido. Houve protestos em Magdeburgo, Berlim e Munique.",
+      "texto": [
+        "O partido Alternativa para a Alemanha (AfD) venceu a eleição entre deputados no Parlamento da Saxônia-Anhalt e vai governar um estado pela primeira vez desde a criação da legenda, informou a Gazeta do Povo nesta terça-feira (8). A DW classifica o AfD como ultradireita e diz que é a primeira vez desde 1945 que um partido desse campo governa um estado alemão.",
+        "A votação fecha um processo que começou em 6 de setembro. Naquele dia, o AfD teve cerca de 44% dos votos na eleição estadual, contra 17% da CDU, que governava o estado, segundo o O Povo, o Jornal Opção e o DN. O partido não alcançou maioria absoluta e precisava de apoios para eleger o chefe do Executivo regional, segundo a Deutschland.de. A Folha de Pernambuco registra que a eleição estava prevista para dezembro, com Ulrich Siegmund como candidato do AfD.",
+        "A Saxônia-Anhalt fica no leste do país, integrava a Alemanha Oriental e tem pouco mais de 2 milhões de habitantes, segundo o Jornal Opção. Na eleição de setembro, o AfD já havia conquistado a presidência do Parlamento regional, com 48 dos 82 votos, de acordo com a Folha de Pernambuco.",
+        "Dez dos 16 estados alemães apoiam a proposta de criar um grupo de trabalho que analisaria a proibição do AfD, segundo a Gazeta do Povo. É uma proposta de análise, não uma decisão de proibir o partido.",
+        "Vigílias à luz de velas e marchas tomaram cidades como Magdeburgo, Berlim e Munique depois da vitória, informou o Poder360."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/mundo/afd-vence-eleicao-deputados-vai-governar-estado-primeira-vez/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/mundo/estados-alemaes-vao-tentar-proibir-afd-apos-partido-chegar-governo-estadual-primeira-vez/"
+        },
+        {
+          "nome": "Poder360",
+          "url": "https://www.poder360.com.br/poder-internacional/protestos-se-espalham-pela-alemanha-apos-vitoria-da-afd/"
+        },
+        {
+          "nome": "DW",
+          "url": "https://www.dw.com/pt-br/ultradireita-governará-estado-na-alemanha-pela-1ª-vez-desde-1945/live-80164836"
+        },
+        {
+          "nome": "O Povo",
+          "url": "https://mais.opovo.com.br/jornal/farol/2026/09/08/extrema-direita-inicia-negociacoes-para-governar-regiao-da-alemanha.html"
+        },
+        {
+          "nome": "Jornal Opção",
+          "url": "https://www.jornalopcao.com.br/ultimas-noticias/extrema-direita-vence-eleicao-estadual-na-alemanha-pela-primeira-vez-apos-a-guerra-865906/"
+        },
+        {
+          "nome": "Deutschland.de",
+          "url": "https://www.deutschland.de/pt-br/news/afd-vence-na-saxonia-anhalt"
+        },
+        {
+          "nome": "Folha de Pernambuco",
+          "url": "https://www.folhape.com.br/noticias/pela-primeira-vez-desde-1945-extrema-direita-alema-conquista/516827/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-09-mundo-1.jpg",
+        "legenda": "Parlamento estadual da Saxônia-Anhalt, na praça Domplatz, em Magdeburgo, em foto de arquivo.",
+        "credito": "Foto: FalkoMD",
+        "origem": "https://commons.wikimedia.org/wiki/File:Landtag_Sachsen-Anhalt_in_Magdeburg.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "rotuloLicenca": "CC BY-SA 2.0"
+      }
+    }
+  ],
+  "cultura": [
+    {
+      "secao": "Cultura",
+      "titulo": "Morre Frank Miller, o quadrinista que reinventou o Batman e criou Sin City",
+      "linhaFina": "O irmão, Steve Miller, disse à Variety que a morte foi no domingo (6), em um hospital de Nova York",
+      "resumo": "O quadrinista americano Frank Miller morreu aos 69 anos. O irmão, Steve Miller, disse à Variety que a morte ocorreu no domingo (6), em um hospital de Nova York, por doença cardiovascular aterosclerótica. Miller criou Sin City e 300.",
+      "texto": [
+        "O quadrinista americano Frank Miller morreu aos 69 anos. Segundo o GameSpot, que cita a Variety, o irmão dele, Steve Miller, informou que a morte ocorreu no domingo (6), em um hospital de Nova York, por doença cardiovascular aterosclerótica. A notícia foi confirmada pela família.",
+        "Miller nasceu em 27 de janeiro de 1957, em Olney, Maryland, segundo a Britannica. Escreveu Demolidor de 1979 a 1983 e voltou ao personagem em 1986 com o arco \"Born Again\", que no Brasil saiu como \"A queda de Murdock\", de acordo com a Wikipédia e o Omelete. É creditado como criador da personagem Elektra.",
+        "Na DC, publicou \"Batman: The Dark Knight Returns\", de 1986, e \"Batman: Year One\", de 1987, segundo a SF Encyclopedia. A Gazeta do Povo diz que Miller reinventou o Batman. O IGN Brasil cita ainda a passagem dele por Wolverine e o legado na Marvel e na DC.",
+        "Nos anos 1990, Miller dedicou-se a Sin City, noir publicado em vários volumes pela Dark Horse, de acordo com a Britannica, e a \"300\", de 1998. As obras foram para o cinema: ele dividiu a direção de Sin City, de 2005, com Robert Rodriguez e produziu 300, de 2006, segundo a Britannica e a Wikipédia. Também escreveu os roteiros de RoboCop 2 e RoboCop 3.",
+        "A SF Encyclopedia registra que ele está no Hall da Fama do Prêmio Will Eisner."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/cultura/morre-a-lenda-dos-quadrinhos-frank-miller-criador-de-sin-city-e-que-reinventou-batman/"
+        },
+        {
+          "nome": "IGN Brasil",
+          "url": "https://br.ign.com/frank-miller/158291/lenda-das-hqs-por-tras-de-o-cavaleiro-das-trevas-ressurge-sin-city-e-mais-frank-miller-morre-aos-69"
+        },
+        {
+          "nome": "GameSpot",
+          "url": "https://www.gamespot.com/articles/frank-miller-the-comic-book-legend-who-redefined-batman-and-daredevil-has-died/"
+        },
+        {
+          "nome": "Kotaku",
+          "url": "https://kotaku.com/frank-miller-dies-dead-cause-of-death-300-sin-city-batman-2001006208"
+        },
+        {
+          "nome": "Britannica",
+          "url": "https://www.britannica.com/biography/Frank-Miller"
+        },
+        {
+          "nome": "Wikipédia",
+          "url": "https://en.wikipedia.org/wiki/Frank_Miller"
+        },
+        {
+          "nome": "SF Encyclopedia",
+          "url": "https://sf-encyclopedia.com/entry/miller_frank"
+        },
+        {
+          "nome": "Omelete",
+          "url": "https://www.omelete.com.br/batman/a-trajetoria-de-frank-miller"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-09-cultura-1.jpg",
+        "legenda": "Frank Miller durante painel no SXSW de 2018, em foto de arquivo (recorte).",
+        "credito": "Foto: Daniel Benavides",
+        "origem": "https://commons.wikimedia.org/wiki/File:Jim_Lee_and_Frank_Miller_at_SXSW_2018.jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
+      }
+    }
+  ],
+  "tecnologia": [
+    {
+      "secao": "Tecnologia",
+      "titulo": "EUA acusam três homens de desviar chips da Nvidia para a Megaspeed",
+      "linhaFina": "Denúncia atualizada liga a Megaspeed ao envio de chips de IA para a China; as acusações ainda não foram julgadas",
+      "resumo": "O Departamento de Justiça dos EUA acusa três homens de desviar GPUs da Nvidia para vendê-las à Megaspeed, de Singapura. Segundo a denúncia, um executivo atuou em nome da empresa para levar chips de IA à China. São acusações, sem condenação.",
+      "texto": [
+        "O Departamento de Justiça dos Estados Unidos acusou três homens de desviar GPUs da Nvidia para vendê-las à Megaspeed, empresa de computação em nuvem de Singapura. Eles respondem por violar a lei de reforma do controle de exportações, por conspirar para contrabandear mercadorias e por conspirar para fraudar os EUA, informou o TechCrunch nesta terça-feira (8).",
+        "A denúncia atualizada, tornada pública nesta terça, diz que um executivo chinês atuou em nome da Megaspeed para desviar chips de inteligência artificial da Nvidia para a China, segundo o The Verge. A Exame identifica o executivo como Shuwei Shao e registra que Jensen e Alice Huang não são réus na peça. A CNN Brasil afirma, com base na denúncia, que a empresa contrabandeava chips para a China.",
+        "O caso vinha sendo investigado. Segundo o SCMP, os departamentos de Justiça e Comércio dos EUA conduzem uma investigação criminal sobre a Megaspeed por possíveis violações às regras de exportação de chips. Os investigadores pediram registros de vendas à Nvidia em maio de 2025, e a Nvidia colocou a empresa em sua lista de \"não vender\" no mês seguinte, de acordo com o SCMP e o Technode.",
+        "Os chips avançados de IA têm exportação restrita para a China pelos EUA, e esses casos fazem parte de uma série de processos sobre o contrabando de GPUs, segundo o Technode.",
+        "São acusações apresentadas pelo governo americano, ainda sem julgamento."
+      ],
+      "fontes": [
+        {
+          "nome": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+        },
+        {
+          "nome": "The Verge",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/inteligencia-artificial/eua-acusam-executivo-de-desviar-servidores-com-chips-da-nvidia-para-a-china/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/empresa-citada-em-caso-nvidia-contrabandeava-chips-para-china-diz-denuncia/"
+        },
+        {
+          "nome": "SCMP",
+          "url": "https://scmp.com/tech/tech-war/article/3374742/us-details-criminal-probe-nvidia-customer-megaspeed-over-potential-chip-diversion"
+        },
+        {
+          "nome": "Technode",
+          "url": "https://technode.global/?p=997893"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-09-tecnologia-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "negocios": [
+    {
+      "secao": "Negócios",
+      "titulo": "Mottu vira unicórnio com US$ 125 milhões liderados pela Uber",
+      "linhaFina": "A Valor Capital também participou; a empresa já vê porte para abrir capital no Brasil, segundo a Exame",
+      "resumo": "A locadora de motos Mottu foi avaliada em US$ 1,2 bilhão em uma rodada de US$ 125 milhões liderada pelo Uber, com participação da Valor Capital. A empresa pretende ampliar a frota, criar novos modelos de moto e reduzir custos de manutenção.",
+      "texto": [
+        "A Mottu, que aluga motos para motoboys e para uso cotidiano, foi avaliada em US$ 1,2 bilhão em uma rodada de US$ 125 milhões liderada pelo Uber, informaram o Brazil Journal e o TechCrunch nesta terça-feira (8). A Valor Capital também participou do aporte, segundo o Brazil Journal, que chama a empresa de novo unicórnio brasileiro.",
+        "A Mottu foi fundada em 2020 por Rubens Zanelatto, em São Paulo, segundo a Sacra. O modelo é alugar motos a entregadores de aplicativo, com valores a partir de R$ 18 por dia, de acordo com a Folha Vitória. É um negócio que exige muito capital, porque a empresa compra as motos que aluga, segundo a Bloomberg Línea.",
+        "Para financiar a frota, a empresa recorreu à dívida: o Motonline registra uma emissão de R$ 400 milhões em debêntures. Em rodada anterior, a empresa levantou US$ 50 milhões, liderada pela QED Investors e pela Bicycle Capital, segundo o Brazil Journal.",
+        "Com o novo dinheiro, a empresa pretende ampliar a frota, desenvolver novos modelos de moto e reduzir custos de manutenção, de acordo com o Startups.com.br. A Exame registra que a locadora já vê porte para abrir capital no Brasil, considera novos aportes privados e mira uma frota de 1 milhão de motos."
+      ],
+      "fontes": [
+        {
+          "nome": "Brazil Journal",
+          "url": "https://braziljournal.com/mottu-vale-us-1-2-bilhao-em-rodada-que-inclui-o-uber"
+        },
+        {
+          "nome": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/exame-in/o-que-a-uber-traz-a-mottu-alem-do-cheque-de-us-125-milhoes/"
+        },
+        {
+          "nome": "Startups.com.br",
+          "url": "https://startups.com.br/negocios/rodada-de-investimento/mottu-vira-unicornio-com-rodada-de-us-125m-liderada-pela-uber/"
+        },
+        {
+          "nome": "Brazil Journal (rodada anterior)",
+          "url": "https://braziljournal.com/d6fy"
+        },
+        {
+          "nome": "Folha Vitória",
+          "url": "https://www.folhavitoria.com.br/economia/mundo-business/2024/02/05"
+        },
+        {
+          "nome": "Bloomberg Línea",
+          "url": "https://www.bloomberglinea.com/english/brazil-motorbike-rental-startup-attracts-hedge-funds-raises-40m/?outputType=amp"
+        },
+        {
+          "nome": "Motonline",
+          "url": "https://motonline.com.br/noticia/?p=301077"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-09-negocios-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "marketing": [
+    {
+      "secao": "Marketing",
+      "titulo": "Thiaguinho vai fazer o pagode correr: Tardezinha estreia circuito de corridas em 2027",
+      "linhaFina": "Seis capitais, percursos de 4 km e 8 km e primeira etapa em 21 de março; a Amstel assumiu o patrocínio máster do projeto",
+      "resumo": "A Tardezinha, de Thiaguinho, estreia um circuito de corridas em 2027, com seis capitais, percursos de 4 km e 8 km e shows após as provas, segundo o Propmark. O Bradesco Prime é o apresentador oficial. A Amstel assumiu o patrocínio máster do projeto.",
+      "texto": [
+        "A Tardezinha, projeto musical de Thiaguinho, vai estrear no universo das corridas de rua em 2027, com o Bradesco Prime como apresentador oficial, informou o Propmark. O circuito terá seis etapas, com provas de 4 km e 8 km e uma programação musical ao ar livre, depois da chegada dos participantes.",
+        "O calendário começa em 21 de março, no Rio de Janeiro, e segue por Curitiba (11 de abril), Salvador (16 de maio), Brasília (6 de junho), Belém (29 de agosto) e São Paulo (21 de novembro), segundo o Propmark e o DJ Sound. No Rio, a largada é no Aterro do Flamengo, com chegada na Marina da Glória; em São Paulo, a largada é na praça Charles Miller, com chegada na Arena Pacaembu, de acordo com o Esportividade.",
+        "Clientes com cartões Bradesco têm venda antecipada nos dias 15 e 16 de dezembro, segundo o DJ Sound. O Agita Brasília informa que a venda geral da etapa de Brasília começa em 18 de dezembro, pela Go Dream.",
+        "Em 2 de dezembro, o Meio & Mensagem e o Propmark informaram que a Amstel, do Grupo Heineken, assumiu a cota de patrocínio máster do projeto, em acordo que inclui a turnê de 2028 e a corrida, que estreia em 2027. As primeiras ativações estão previstas para 2027, com os produtos Amstel Lager, Amstel Ultra e Amstel 0.0.",
+        "A mistura de corrida e música não é inédita. O BandAB lembra que o cantor Bell Marques já percorre o país com um circuito que une prova esportiva e show."
+      ],
+      "fontes": [
+        {
+          "nome": "Propmark",
+          "url": "https://propmark.com.br/anunciantes/tardezinha-de-thiaguinho-estreia-circuito-de-corridas-em-2027-com-bradesco-prime/"
+        },
+        {
+          "nome": "DJ Sound",
+          "url": "https://djsound.com.br/?p=19658"
+        },
+        {
+          "nome": "Esportividade",
+          "url": "https://esportividade.com.br/etapa-sao-paulo-encerra-circuito-de-corrida-tardezinha-do-cantor-thiaguinho/"
+        },
+        {
+          "nome": "Agita Brasília",
+          "url": "https://agitabrasilia.com/brasilia-recebe-corrida-com-show-de-thiaguinho/"
+        },
+        {
+          "nome": "Meio & Mensagem",
+          "url": "https://www.meioemensagem.com.br/marketing/tardezinha-troca-cerveja-oficial-e-anuncia-amstel"
+        },
+        {
+          "nome": "Propmark (Amstel)",
+          "url": "https://propmark.com.br/?p=138321"
+        },
+        {
+          "nome": "BandAB",
+          "url": "https://www.bandab.com.br/esporte/corridas/corrida-mistura-musica-famosos/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-09-marketing-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "moda": [
+    {
+      "secao": "Moda",
+      "titulo": "Fernanda Yamamoto fecha a grife após 17 anos; loja online sai do ar dia 13",
+      "linhaFina": "A loja online fecha no dia 13; a loja física, na Vila Madalena, funciona até o dia 19",
+      "resumo": "A estilista Fernanda Yamamoto anunciou em carta aberta o fim da marca que leva seu nome, após 17 anos. A loja online fecha no dia 13, e a loja física, na Vila Madalena, em São Paulo, funciona até o dia 19.",
+      "texto": [
+        "A estilista Fernanda Yamamoto anunciou nesta terça-feira (8), em carta aberta nas redes sociais, o encerramento da marca que leva seu nome, após 17 anos, informaram a Folhapress e o CHNews. A Harper's Bazaar Brasil descreve a estilista como um dos nomes mais representativos da moda autoral brasileira. A empresa encerra as operações no varejo e nas passarelas, segundo o CHNews.",
+        "A loja online encerra as atividades no dia 13, e a loja física, na rua Aspicuelta, na Vila Madalena, em São Paulo, funciona até o dia 19, segundo a Folhapress. Na carta, a estilista disse que a decisão foi amadurecida com tempo e calma e que hoje a vive com serenidade.",
+        "Yamamoto lembrou os desfiles na São Paulo Fashion Week, o uso da renda renascença das rendeiras do Cariri paraibano e a parceria com a comunidade agrícola Yuba, no interior de São Paulo. O CHNews registra que a marca ressignificou o próprio acervo em novas coleções e revisou o modo de criar e de produzir.",
+        "Ela disse esperar que os caminhos do segmento sejam mais justos, lentos e humanos, e escreveu que \"todo fim bem cuidado abre espaço para um novo começo\", segundo o Jornal de Brasília. Yamamoto não anunciou o que fará depois, de acordo com a Matrix News."
+      ],
+      "fontes": [
+        {
+          "nome": "Bem Paraná (Folhapress)",
+          "url": "https://www.bemparana.com.br/noticias/brasil/apos-17-anos-fernanda-yamamoto-anuncia-fim-da-grife/"
+        },
+        {
+          "nome": "Jornal de Brasília (Folhapress)",
+          "url": "https://jornaldebrasilia.com.br/estilo-de-vida/moda-beleza/fernanda-yamamoto-anuncia-fechamento-de-grife-apos-17-anos/"
+        },
+        {
+          "nome": "CHNews",
+          "url": "https://www.chnews.com.br/fernanda-yamamoto-anuncia-o-encerramento-da-sua-grife-homonima/"
+        },
+        {
+          "nome": "Harper's Bazaar Brasil",
+          "url": "https://harpersbazaar.uol.com.br/moda/fernanda-yamamoto-anuncia-fechamento-de-sua-marca-apos-17-anos/"
+        },
+        {
+          "nome": "Matrix News",
+          "url": "https://web.matrixnews.in/news/qvcvj52bn4xr4/fernanda-yamamoto-to-close-her-fashion-brand-after-17-years"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-09-moda-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "paraEntender": {
+    "titulo": "Como ler os termos da semana",
+    "itens": [
+      "PEC. É a proposta de emenda à Constituição. Na Câmara, precisa de 308 votos favoráveis em dois turnos, segundo a CNN Brasil. A da maioridade penal passou na comissão e segue ao plenário.",
+      "Urgência. É o regime que acelera a tramitação de um projeto e permite levá-lo ao plenário sem cumprir todas as etapas. O projeto do pacote fiscal teve a urgência prevista para votação na terça (8).",
+      "Foro por prerrogativa de função. É o direito de certas autoridades serem julgadas por tribunal superior. A DPU sustenta que quem não tem foro deve ser julgado pela Justiça Federal e não pelo STF.",
+      "DI (juros futuros). São contratos que refletem a aposta do mercado para os juros no futuro. Quando as taxas sobem, o mercado está esperando juros maiores ou mais risco fiscal.",
+      "Copom e Fed. O Copom é o comitê do Banco Central que define a Selic. O Fed é o banco central dos Estados Unidos. Os dois decidem na quarta (9), segundo o InfoMoney."
+    ]
+  },
+  "breves": [
+    {
+      "texto": "Copom. O comitê decide a Selic na quarta-feira (9). A taxa está em 13,75% ao ano desde 4 de novembro, segundo a InfoMoney.",
+      "fonte": {
+        "nome": "InfoMoney",
+        "url": "https://www.infomoney.com.br/economia/banco-central-copom-decisao-selic-04112026/"
+      }
+    },
+    {
+      "texto": "Câmara. O deputado Luiz Philippe mantém a candidatura à presidência da Câmara em 2027 e chamou Hugo Motta de \"fantoche de Lula\", segundo a Gazeta do Povo.",
+      "fonte": {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/luiz-philippe-mantem-candidatura-a-presidencia-da-camara-e-chama-motta-de-fantoche-de-lula/"
+      }
+    },
+    {
+      "texto": "Venezuela. Delcy Rodríguez defendeu diálogo com os EUA, priorizou a recuperação econômica e evitou fixar prazo para novas eleições, segundo a Gazeta do Povo.",
+      "fonte": {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/mundo/delcy-rodriguez-chama-captura-de-maduro-de-inicio-de-transformacao-na-venezuela/"
+      }
+    },
+    {
+      "texto": "Moda. A Dover Street Market, de Rei Kawakubo e Adrian Joffe, chega ao Brasil na Mata Lab Store, com marcas como Simone Rocha e Undercover, segundo a Elle Brasil.",
+      "fonte": {
+        "nome": "Elle Brasil",
+        "url": "https://elle.com.br/moda/dover-street-market-brasil"
+      }
+    }
+  ]
+}
