@@ -888,7 +888,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     // Áudio gravado com voz neural (se existir); senão, voz do aparelho
     var au = new Audio(); au.preload = "metadata"; ouvirAudio = au;
     var rot = el.querySelector(".ouvir-rot");
-    function rotulo(){ rot.textContent = "Ouvir notícia" + (o.modo === "audio" ? " · voz Francisca" : o.modo === "tts" ? " · voz do aparelho" : ""); }
+    function rotulo(){ rot.textContent = "Ouvir notícia" + (o.modo === "audio" ? " · voz " + (a.voz || "Francisca") : o.modo === "tts" ? " · voz do aparelho" : ""); }
     au.addEventListener("loadedmetadata", function(){ if(o.modo !== "tts"){ o.modo = "audio"; pinta(0); rotulo(); var bx = el.querySelector(".ouvir-baixar"); if(bx){ bx.href = au.currentSrc || au.src; bx.hidden = false; } } });
     var tentouReserva = false;
     au.addEventListener("error", function(){ if(o.modo !== "?") return; if(!tentouReserva){ tentouReserva = true; au.src = AUDIO_RESERVA + a.id + ".mp3"; return; } o.modo = "tts"; rotulo(); });
@@ -900,6 +900,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
       var vs = speechSynthesis.getVoices().filter(function(v){ return /^pt[-_]BR/i.test(v.lang); });
       if(!vs.length) vs = speechSynthesis.getVoices().filter(function(v){ return /^pt/i.test(v.lang); });
       var nota = function(v){ var n = v.name;
+        if(a.voz && /antonio|felipe|daniel|ricardo|male|masc/i.test(n)) return 6;
         if(/online.*natural|natural|neural/i.test(n)) return 5;
         if(/google/i.test(n)) return 4;
         if(/luciana|francisca|thalita|antonio|felipe|daniel/i.test(n)) return 3;
@@ -977,13 +978,14 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     setMeta(c.titulo + " — " + AUTOR + " · A Nevasca", c.linhaFina || c.titulo);
     document.getElementById("topo-data").innerHTML = "<strong>"+NOME_COLUNA+"</strong>";
     document.getElementById("topo-atual").textContent = ""; document.getElementById("ed-num").textContent = "";
-    var id = "coluna-" + c.id;
+    var id = "coluna-" + c.id, ac = {id:id, titulo:c.titulo, fina:c.linhaFina, texto:c.texto, voz:"Antonio"};
     var h = '<article class="artigo-pag coluna-pag"><p class="migalha"><a href="#hoje">Capa</a> › <a href="#opiniao">Opinião</a> › '+NOME_COLUNA+'</p>'+
       '<div class="selo azul"><span>Coluna</span><em>'+NOME_COLUNA+'</em></div><h1>'+esc(c.titulo)+'</h1>'+(c.linhaFina?'<p class="fina">'+esc(c.linhaFina)+'</p>':'')+
-      '<div class="autor"><img src="img/autor/doido-neves-rosto.jpg" alt="Doido Neves" width="56" height="56" loading="lazy"><p class="assinatura">Por <strong>'+AUTOR+'</strong> · '+dataBR(c.data)+'</p></div><div class="corpo">'+ps(c.texto)+'</div>'+
+      '<div class="autor"><img src="img/autor/doido-neves-rosto.jpg" alt="Doido Neves" width="56" height="56" loading="lazy"><p class="assinatura">Por <strong>'+AUTOR+'</strong> · '+dataBR(c.data)+'</p></div>'+ouvirHTML(ac)+'<div class="corpo">'+ps(c.texto)+'</div>'+
       '<p class="nota">Textos assinados expressam a opinião de quem assina. '+NOME_COLUNA+' · '+EPIGRAFE+'</p>'+share(id, c.titulo+" — "+AUTOR)+comente(id)+'</article>';
     h += '<section class="secao mais-edicao"><h3>Outras colunas</h3><div id="outras-col"></div></section>';
     document.getElementById("conteudo").innerHTML = h;
+    ouvirLigar(ac);
     getColunas().then(function(l){ document.getElementById("outras-col").innerHTML = listaColunasHTML(l, c.id); });
   }
 

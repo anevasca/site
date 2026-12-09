@@ -10,6 +10,7 @@ O site toca https://github.com/<repo>/releases/download/audio/<id>.mp3 e, se nã
 import asyncio, hashlib, json, os, re, subprocess, sys
 
 VOZ = "pt-BR-FranciscaNeural"
+VOZ_COLUNA = "pt-BR-AntonioNeural"  # coluna O Doido Sensato: voz masculina
 TAG = "audio"
 REPO = os.environ.get("GITHUB_REPOSITORY", "anevasca/site")
 PASTA = "/tmp/audios"
@@ -42,12 +43,17 @@ def itens():
     for pid, partes in L:
         txt = " ".join(p if re.search(r"[.!?…:]$", p) else p + "." for p in (limpa(x) for x in partes) if p)
         out.append((pid, txt))
+    if os.path.exists("colunas.json"):
+        for c in json.load(open("colunas.json", encoding="utf-8")):
+            partes = [c["titulo"], c.get("linhaFina")] + (c.get("texto") or [])
+            txt = " ".join(p if re.search(r"[.!?…:]$", p) else p + "." for p in (limpa(x) for x in partes) if p)
+            out.append(("coluna-" + c["id"], txt))
     return out
 
 
-async def falar(texto, destino):
+async def falar(texto, destino, voz=VOZ):
     import edge_tts
-    await edge_tts.Communicate(texto, VOZ, rate="+0%").save(destino)
+    await edge_tts.Communicate(texto, voz, rate="+0%").save(destino)
 
 
 def main():
@@ -63,13 +69,14 @@ def main():
             marcas = {}
     feitos = 0
     for pid, txt in itens():
-        h = hashlib.sha1((VOZ + "|" + txt).encode("utf-8")).hexdigest()[:12]
+        voz = VOZ_COLUNA if pid.startswith("coluna-") else VOZ
+        h = hashlib.sha1((voz + "|" + txt).encode("utf-8")).hexdigest()[:12]
         if marcas.get(pid) == h:
             continue
         mp3 = f"{PASTA}/{pid}.mp3"
         for tentativa in range(3):
             try:
-                asyncio.run(falar(txt, mp3))
+                asyncio.run(falar(txt, mp3, voz))
                 break
             except Exception as ex:
                 print("falhou", pid, ex, file=sys.stderr)
