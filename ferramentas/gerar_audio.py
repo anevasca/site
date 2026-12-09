@@ -7,7 +7,7 @@ Roda sozinho no GitHub Actions (.github/workflows/audio.yml). Para cada matéria
 O site toca https://github.com/<repo>/releases/download/audio/<id>.mp3 e, se não houver
 áudio, usa a voz do próprio aparelho do leitor.
 """
-import asyncio, hashlib, json, os, re, subprocess, sys
+import asyncio, glob, hashlib, json, os, re, subprocess, sys
 
 VOZ = "pt-BR-FranciscaNeural"
 VOZ_COLUNA = "pt-BR-AntonioNeural"  # coluna O Doido Sensato: voz masculina
@@ -68,10 +68,20 @@ def main():
         except Exception:
             marcas = {}
     feitos = 0
+    # Áudios gravados pelo próprio autor (pasta audio-manual/<id>.mp3) entram no lugar da voz de IA
+    for arq in sorted(glob.glob("audio-manual/*.mp3")):
+        pid = os.path.splitext(os.path.basename(arq))[0]
+        marca = "manual:" + hashlib.sha1(open(arq, "rb").read()).hexdigest()[:12]
+        if marcas.get(pid) == marca:
+            continue
+        gh("release", "upload", TAG, arq, "--clobber")
+        marcas[pid] = marca
+        feitos += 1
+        print("áudio do autor:", pid)
     for pid, txt in itens():
         voz = VOZ_COLUNA if pid.startswith("coluna-") else VOZ
         h = hashlib.sha1((voz + "|" + txt).encode("utf-8")).hexdigest()[:12]
-        if marcas.get(pid) == h:
+        if marcas.get(pid) == h or str(marcas.get(pid, "")).startswith("manual"):  # "manual": áudio gravado pelo autor, não regerar
             continue
         mp3 = f"{PASTA}/{pid}.mp3"
         for tentativa in range(3):
