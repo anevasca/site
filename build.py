@@ -126,46 +126,47 @@ def cartao_coluna(pid, titulo, rotulo, data, H=630, destino=None):
 
 
 def cartao_coluna_quadrado(pid, titulo, rotulo, data, destino, L=1080):
-    """Arte 1:1 da coluna (WhatsApp/Instagram): foto à direita no alto, título grande embaixo."""
+    """Arte 1:1 da coluna (WhatsApp/Instagram): foto expandida de ponta a ponta, sem molduras,
+    com a tipografia no espaço vazio à esquerda."""
     from PIL import Image, ImageDraw, ImageFont
-    AZUL, OURO, BRANCO, FINA = (27, 42, 65), (230, 201, 149), (255, 255, 255), (185, 192, 208)
+    OURO, BRANCO, FINA = (230, 201, 149), (255, 255, 255), (200, 208, 220)
     s = L / 1080
     F = lambda nome, tam: ImageFont.truetype(f"fontes/{nome}", int(tam * s))
-    im = Image.new("RGB", (L, L), AZUL)
+    im = Image.open("img/autor/doido-neves-quadrado.jpg").convert("RGB").resize((L, L), Image.LANCZOS)
+    # escurece de leve a base (onde fica a mesa) para o texto ler bem
+    sombra = Image.new("L", (L, L), 0)
+    sd = ImageDraw.Draw(sombra)
+    for yy in range(L):
+        t = max(0.0, (yy - L * 0.80) / (L * 0.20))
+        sd.line([(0, yy), (L, yy)], fill=int(150 * t))
+    im = Image.composite(Image.new("RGB", (L, L), (8, 16, 24)), im, sombra)
     d = ImageDraw.Draw(im)
-    m = int(48 * s)
-    fw, fh = int(480 * s), int(600 * s)
-    fx, fy = L - m - fw, m
-    bd = max(3, int(6 * s))
-    d.rectangle([fx - bd, fy - bd, fx + fw + bd - 1, fy + fh + bd - 1], fill=BRANCO)
-    im.paste(Image.open("img/autor/doido-neves.jpg").convert("RGB").resize((fw, fh), Image.LANCZOS), (fx, fy))
-    x0, x1 = m, fx - int(40 * s)
-    d.text((x0, fy + int(6 * s)), "A Nevasca", font=F("PlayfairDisplay-ExtraBold.ttf", 52), fill=BRANCO)
-    d.rectangle([x0, fy + int(78 * s), x1, fy + int(79 * s)], fill=FINA)
+    m = int(60 * s)
+    x0, x1 = m, int(450 * s)
+    d.text((x0, int(64 * s)), "A Nevasca", font=F("PlayfairDisplay-ExtraBold.ttf", 56), fill=BRANCO)
+    d.rectangle([x0, int(140 * s), x1, int(141 * s)], fill=FINA)
     fk = F("LibreFranklin-Bold.ttf", 21)
-    d.text((x0, fy + int(104 * s)), "O DOIDO SENSATO", font=fk, fill=OURO)
-    d.text((x0, fy + int(136 * s)), "A COLUNA DE DOIDO NEVES", font=fk, fill=OURO)
+    d.text((x0, int(164 * s)), "O DOIDO SENSATO", font=fk, fill=OURO)
+    d.text((x0, int(196 * s)), "A COLUNA DE DOIDO NEVES", font=fk, fill=OURO)
+    y0, y1 = int(250 * s), int(700 * s)
+    for tam in range(92, 39, -2):
+        ft = F("PlayfairDisplay-ExtraBold.ttf", tam)
+        linhas = _quebra(d, titulo, ft, x1 - x0)
+        alt = int(tam * s * 1.12)
+        if len(linhas) <= 6 and len(linhas) * alt <= y1 - y0 and max(d.textlength(l, font=ft) for l in linhas) <= x1 - x0:
+            break
+    y = y0 + (y1 - y0 - len(linhas) * alt) // 2
+    for ln in linhas:
+        d.text((x0, y), ln, font=ft, fill=BRANCO)
+        y += alt
     try:
         a_, mth, dd = data.split("-")
         quando = f"{int(dd):02d}/{int(mth):02d}/{a_}"
     except Exception:
         quando = ""
-    d.text((x0, fy + fh - int(72 * s)), "POR DOIDO NEVES · " + quando, font=F("LibreFranklin-Medium.ttf", 20), fill=FINA)
-    d.text((x0, fy + fh - int(40 * s)), "ANEVASCA.COM.BR", font=F("LibreFranklin-Bold.ttf", 20), fill=OURO)
-    ry = fy + fh + int(36 * s)
-    d.rectangle([m, ry, L - m, ry + 1], fill=FINA)
-    y0, y1 = ry + int(24 * s), L - m
-    for tam in range(104, 39, -2):
-        ft = F("PlayfairDisplay-ExtraBold.ttf", tam)
-        linhas = _quebra(d, titulo, ft, L - 2 * m)
-        alt = int(tam * s * 1.12)
-        if len(linhas) <= 3 and len(linhas) * alt <= y1 - y0:
-            break
-    y = y0 + (y1 - y0 - len(linhas) * alt) // 2
-    for ln in linhas:
-        d.text((m, y), ln, font=ft, fill=BRANCO)
-        y += alt
-    im.save(destino, "JPEG", quality=90, optimize=True)
+    d.text((x0, L - int(104 * s)), "POR DOIDO NEVES · " + quando, font=F("LibreFranklin-Medium.ttf", 21), fill=FINA)
+    d.text((x0, L - int(70 * s)), "ANEVASCA.COM.BR", font=F("LibreFranklin-Bold.ttf", 21), fill=OURO)
+    im.save(destino, "JPEG", quality=92, optimize=True)
     return destino
 
 
@@ -185,7 +186,7 @@ def cartao(pid, titulo, rotulo, data):
                 cartao_coluna(pid, titulo, rotulo, data, 900, arte)
             if not os.path.exists(destino):
                 cartao_coluna(pid, titulo, rotulo, data, 630, destino)
-            quad = f"cartoes/q-{pid}-{cod}.jpg"
+            quad = f"cartoes/q-{pid}-{cod}-v3.jpg"
             USADOS.add(quad)
             if not os.path.exists(quad):
                 cartao_coluna_quadrado(pid, titulo, rotulo, data, quad)
