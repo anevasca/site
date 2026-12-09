@@ -991,7 +991,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     setMeta(c.titulo + " — " + AUTOR + " · A Nevasca", c.linhaFina || c.titulo);
     document.getElementById("topo-data").innerHTML = "<strong>"+NOME_COLUNA+"</strong>";
     document.getElementById("topo-atual").textContent = ""; document.getElementById("ed-num").textContent = "";
-    var id = "coluna-" + c.id, ac = {id:id, titulo:c.titulo, fina:c.linhaFina, texto:c.texto, voz:"Antonio"};
+    var id = "coluna-" + c.id, ac = {id:id, titulo:c.titulo, fina:c.linhaFina, texto:c.texto, voz:c.voz||"Antonio"};
     var h = '<article class="artigo-pag coluna-pag"><p class="migalha"><a href="#hoje">Capa</a> › <a href="#opiniao">Opinião</a> › '+NOME_COLUNA+'</p>'+
       '<div class="selo azul"><span>Coluna</span><em>'+NOME_COLUNA+'</em></div><h1>'+esc(c.titulo)+'</h1>'+(c.linhaFina?'<p class="fina">'+esc(c.linhaFina)+'</p>':'')+
       '<div class="autor"><img src="img/autor/doido-neves-rosto.jpg" alt="Doido Neves" width="56" height="56" loading="lazy"><p class="assinatura">Por <strong>'+AUTOR+'</strong> · '+dataBR(c.data)+'</p></div>'+ouvirHTML(ac)+'<div class="corpo">'+ps(c.texto)+'</div>'+
