@@ -1,0 +1,620 @@
+{
+  "data": "2026-12-10",
+  "dataExtenso": "Quinta-feira, 10 de dezembro de 2026",
+  "numero": 23,
+  "atualizadoEm": "09/12/2026, 23h30 (Brasília)",
+  "indicadores": [
+    {
+      "rotulo": "Ibovespa",
+      "valor": "168.112,33 pontos",
+      "nota": "+0,23% em 9/12; interrompeu seis quedas"
+    },
+    {
+      "rotulo": "Dólar",
+      "valor": "R$ 5,6867",
+      "nota": "-0,66% em 9/12"
+    },
+    {
+      "rotulo": "Selic",
+      "valor": "13,75%",
+      "nota": "Mantida pelo Copom em 9/12, por unanimidade"
+    },
+    {
+      "rotulo": "Pacote fiscal",
+      "valor": "Urgência: 318 a 153",
+      "nota": "Votação do mérito do PL e da PEC 26 pendente até o fechamento"
+    }
+  ],
+  "manchete": {
+    "secao": "Política",
+    "titulo": "Flávio quer conversa franca com Valdemar e mais voz para os conservadores no PL",
+    "linhaFina": "Senador diz não saber se o encontro nos Estados Unidos será com Eduardo ou a sós",
+    "resumo": "O senador Flávio Bolsonaro disse a Augusto Nunes que quer uma conversa franca com Valdemar Costa Neto sobre o PL. Ele não sabe se o encontro nos Estados Unidos será com Eduardo ou a sós. Flávio criticou o estilo do presidente do partido e pediu atenção aos eleitores.",
+    "texto": [
+      "O senador Flávio Bolsonaro (PL-RJ) afirmou, em entrevista a Augusto Nunes exibida na noite de quarta-feira (9), que precisa ter uma conversa muito franca com Valdemar Costa Neto, presidente do PL. O encontro deve ocorrer nos Estados Unidos, durante a viagem do dirigente, que começa nesta quinta (10). Flávio disse não saber se conversará com Valdemar ao lado do irmão Eduardo Bolsonaro ou a sós. O formato, portanto, segue indefinido. A entrevista foi gravada na Flórida e publicada pela Revista Oeste.",
+      "Segundo a Oeste, Valdemar viaja a convite de Eduardo, acompanhado do senador eleito por São Paulo André do Prado (PL). Flávio disse que gostaria de participar do encontro e que possivelmente falará sobre o nome indicado por Eduardo para disputar em São Paulo. Ele está fora do Brasil desde 27 de outubro, segundo a mesma reportagem.",
+      "Flávio respondeu a uma fala de Valdemar, que disse que Lula havia dado um baile nos adversários. O senador perguntou que baile foi esse e lembrou que o PL elegeu 121 deputados federais, 19 senadores e seis governadores. Disse que Valdemar toca o partido de forma muito centrada em uma só pessoa e que quer discutir a composição da executiva nacional e a participação de lideranças conservadoras nas orientações de voto no Congresso.",
+      "O senador reconheceu que Valdemar sempre foi correto com a família: abriu o partido para Jair Bolsonaro e deu estrutura para Michelle Bolsonaro comandar o PL Mulher. Disse não querer ruptura, mas quis saber se Valdemar pensa em deixar a presidência do partido a médio ou longo prazo.",
+      "Segundo a Oeste, Valdemar chegou a cogitar um encontro com Lula sobre os condenados pelos atos de 8 de janeiro de 2023 e desistiu depois de declarações do presidente do PT, Edinho Silva, sobre a possibilidade de deputados do PL integrarem a base do governo. Flávio disse que quer limites na relação com o Planalto e que os eleitores votaram em um programa de redução de impostos, combate à corrupção e defesa de princípios conservadores.",
+      "No segundo turno, Lula teve 51,8% dos votos válidos e Flávio, 48,2%, com 59,8 milhões de votos, segundo a Oeste. Sobre o futuro, Flávio disse que sua trincheira agora é o Congresso Nacional, elogiou o deputado Nikolas Ferreira como liderança e afirmou que não está disputando espaço com ninguém. Disse também que, em oito anos de mandato, construiu relações com pessoas qualificadas e que poderá montar, no futuro, um governo com gente ainda mais capacitada.",
+      "Perguntado se enxerga o Brasil de outra forma morando nos Estados Unidos, respondeu que ganhou mais tempo com a família e passou a valorizar mais esse patrimônio. Os temas da anistia e da situação do pai, Jair Bolsonaro, também foram tratados na conversa."
+    ],
+    "fontes": [
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/flavio-bolsonaro-valdemar-pl-lula/"
+      },
+      {
+        "nome": "Revista Oeste (vídeo)",
+        "url": "https://revistaoeste.com/videos/conversa-com-augusto-nunes/augusto-nunes-conversa-com-o-senador-flavio-bolsonaro/"
+      }
+    ],
+    "imagem": {
+      "arquivo": "img/2026-12-10-manchete.jpg",
+      "legenda": "Flávio Bolsonaro fala durante sessão deliberativa do Senado, em foto de arquivo.",
+      "credito": "Carlos Moura/Agência Senado",
+      "origem": "https://www.flickr.com/photos/agenciasenado/55210334305/",
+      "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rotuloLicenca": "CC BY-SA 4.0"
+    }
+  },
+  "editorial": {
+    "secao": "Editorial",
+    "linhaFina": "Opinião",
+    "titulo": "Voto de confiança tem prazo",
+    "resumo": "Dar voto de confiança a um ministro é aceitar esperar. Esperar tem prazo, e quem paga a conta do ajuste precisa saber qual é.",
+    "texto": [
+      "Um voto de confiança é um empréstimo de paciência. Flávio Bolsonaro o ofereceu a Trabuco na entrevista desta quarta, e Trabuco, dois dias antes, disse que o equilíbrio das contas nunca é obra acabada. Os dois falam, no fundo, de tempo.",
+      "O problema é que o contribuinte não empresta paciência, paga em dinheiro. O pacote em tramitação no Congresso tem impacto estimado em 100,4 bilhões de reais em 2027, segundo a CNN Brasil, e o relator mexe nas regras a cada dia. A renda rural saiu do imposto mínimo, a taxação de investimentos entrou, o corte de emendas caiu de 30% para 10%. Quem paga precisa saber o que entra, o que sai e quando se avalia o resultado.",
+      "A Escritura ensina que o fiel no pouco é fiel também no muito. Vale para o orçamento: cortar o que se gasta mal, antes de pedir mais a quem trabalha. Esperar o futuro ministro é razoável. Esperar sem meta, sem data e sem corte de gasto não é confiança, é aposta com o dinheiro dos outros."
+    ],
+    "imagem": {
+      "arquivo": "img/2026-12-10-editorial.jpg",
+      "legenda": "Ilustração gerada por IA",
+      "credito": "Imagem gerada por IA (ChatGPT)"
+    }
+  },
+  "destaques": [
+    {
+      "secao": "Economia",
+      "titulo": "Copom mantém a Selic em 13,75% por unanimidade e deixa aberta a duração da pausa",
+      "linhaFina": "Segunda manutenção seguida, depois de cinco cortes; inflação segue acima do limite da meta",
+      "resumo": "O Copom manteve a Selic em 13,75% ao ano na quarta-feira, por unanimidade. É a segunda manutenção seguida, depois de cinco cortes de 0,25 ponto. O comitê volta a se reunir em 26 e 27 de janeiro.",
+      "texto": [
+        "O Comitê de Política Monetária do Banco Central manteve a taxa Selic em 13,75% ao ano na quarta-feira (9), por unanimidade, na 283ª reunião e a última de 2026. É a segunda manutenção consecutiva. Antes da pausa, foram cinco cortes seguidos de 0,25 ponto percentual, que levaram a taxa de 15% para 13,75%, segundo a Agenda do Poder.",
+        "No comunicado, o comitê afirmou que a inflação cheia acelerou e segue acima do limite superior do intervalo de tolerância da meta, enquanto a média das medidas subjacentes desacelerou e ficou ligeiramente abaixo desse limite, segundo o Amanhã. Para o segundo trimestre de 2028, o atual horizonte de política monetária, a projeção do Copom subiu para 3,56%, segundo o comparativo do comunicado publicado pelo Money Times.",
+        "A Revista Oeste observa que a inflação deve terminar 2026 em 5,18%, acima da meta de 3%, e que esta foi a primeira reunião depois do anúncio do ajuste fiscal do governo. Segundo a Agenda do Poder, o comunicado deixou em aberto a duração da pausa. O Seu Dinheiro registra que o mercado vê pequenas chances de corte somente em março de 2027.",
+        "A próxima reunião será nos dias 26 e 27 de janeiro, a primeira das oito previstas para 2027."
+      ],
+      "fontes": [
+        {
+          "nome": "Agenda do Poder",
+          "url": "https://agendadopoder.com.br/copom-mantem-selic-em-1375-ao-ano-na-ultima-reuniao-de-2026/"
+        },
+        {
+          "nome": "Amanhã",
+          "url": "https://amanha.com.br/economia-negocios/copom-decide-manter-selic-em-13-75-por-cento-na-ultima-reuniao-do-ano"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/economia/na-ultima-reuniao-do-ano-copom-nao-mexe-nos-juros-e-mantem-selic-a-1375/"
+        },
+        {
+          "nome": "Seu Dinheiro",
+          "url": "https://seudinheiro.com/2026/economia/copom-mantem-taxa-selic-em-1375-na-ultima-reuniao-de-2026-mlim"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-10-destaque-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    },
+    {
+      "secao": "Economia",
+      "titulo": "Relator tira renda rural do IR mínimo, mas mantém taxação de bancos e big techs",
+      "linhaFina": "Câmara aprovou a urgência por 318 a 153; resultado do mérito ainda não confirmado",
+      "resumo": "O relator Cláudio Cajado tirou a renda rural da base do imposto mínimo e manteve a alta da CSLL dos bancos e a taxa sobre big techs. A urgência passou por 318 votos a 153. O resultado do mérito está pendente.",
+      "texto": [
+        "O deputado Cláudio Cajado (PP-BA), relator do PL 6155/2026, apresentou na quarta-feira (9) parecer que retira a renda rural da base do imposto de renda mínimo. O texto original previa IR mínimo de 10% para produtores rurais com renda anual acima de 600 mil reais, e o governo contava com 6 bilhões de reais em 2027 com essa regra, segundo o Money Times e a CNN Brasil.",
+        "O parecer mantém a CSLL dos bancos em 25%, contra os 20% de hoje, e a Cide-Digital de 5% sobre a receita bruta obtida no Brasil por grandes plataformas em publicidade digital, exploração de dados e intermediação. Segundo o BPMoney, a contribuição atinge grupos com faturamento global acima de 750 milhões de euros e exclui o jornalismo. O relator também cria IR de 5% sobre LCI, LCA, CRI e CRA a partir de 2027, incorpora as regras de cobrança do Imposto Seletivo e libera os cigarros eletrônicos, segundo a CNN Brasil.",
+        "Na terça (8), a Câmara aprovou a urgência do projeto por 318 votos a 153, com 4 abstenções, segundo a Gazeta do Povo. O governo estima 18 bilhões de reais em novas receitas em 2027 com as medidas do projeto, segundo o Money Times. O líder do governo, Paulo Pimenta (PT-RS), defendeu a taxação das plataformas. O deputado Pedro Lupion (Republicanos-PR) criticou o texto e disse que não há ajuste algum.",
+        "Na quarta, deputados da oposição questionaram a constitucionalidade da Cide-Digital, segundo O Antagonista. Marcel van Hattem (Novo-RS) apontou que o artigo 1º cita um parágrafo da Constituição que só existiria se a PEC 26 fosse aprovada. Carlos Jordy (PL-RJ) pediu a devolução do projeto ou o envio às comissões. Até o fechamento desta edição, o resultado da votação do mérito não havia sido confirmado; ele entra na edição seguinte."
+      ],
+      "fontes": [
+        {
+          "nome": "Money Times",
+          "url": "https://www.moneytimes.com.br/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs-fets/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://simnoticias.com.br/cnn-brasil/agora-camara-e-senado-analisam-propostas-de-ajuste-fiscal-entenda-textos/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/economia/camara-aprova-urgencia-de-projeto-de-ajuste-fiscal-que-taxa-big-techs-e-bancos/"
+        },
+        {
+          "nome": "O Antagonista",
+          "url": "https://oantagonista.com.br/brasil/oposicao-ve-inconstitucionalidades-relatorio-cajado-ajuste-fiscal"
+        },
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/politica/camara-aprova-urgencia-pl-ajuste-fiscal-318-votos-153/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-10-destaque-2.jpg",
+        "legenda": "Cláudio Cajado ao microfone na Câmara dos Deputados, em foto de arquivo.",
+        "credito": "Renato Araújo/Câmara dos Deputados",
+        "origem": "https://www.camara.leg.br/noticias/1242249-claudio-cajado-e-o-novo-presidente-da-comissao-de",
+        "licenca": "https://www.camara.leg.br/noticias/59026-agencia-camara-inaugura-banco-de-imagens",
+        "rotuloLicenca": "Reprodução com crédito"
+      }
+    },
+    {
+      "secao": "Economia",
+      "titulo": "Senado dá calendário especial à PEC do ajuste fiscal por 52 a 23",
+      "linhaFina": "Texto exige 49 votos em dois turnos; relator reduziu o corte de emendas de 30% para 10%",
+      "resumo": "O Senado aprovou por 52 a 23 o calendário especial da PEC 26, o que acelera a votação. A proposta precisa de 49 votos em dois turnos. O relator reduziu o corte de emendas de 30% para 10%.",
+      "texto": [
+        "O Senado aprovou na noite de quarta-feira (9), por 52 votos a 23, o requerimento que dá calendário especial à PEC 26/2026, o que dispensa, por exemplo, a obrigação de cinco sessões de discussão, segundo a Jovem Pan. O presidente da Casa, Davi Alcolumbre (União-AP), pretendia votar a proposta ainda na quarta. O resultado da votação da PEC em si não estava disponível até o fechamento desta edição.",
+        "A PEC foi apresentada em 8 de dezembro pelo líder do governo no Senado, Jaques Wagner (PT-BA). O governo e Alcolumbre combinaram levá-la direto ao plenário, sem passar pela CCJ, segundo a TV Sim. O relator é Camilo Santana (PT-CE). Para ser aprovada, a PEC precisa de 49 votos no Senado e de 308 na Câmara, em dois turnos em cada Casa, segundo o Mixvale.",
+        "A proposta cria um gatilho: quando a dívida pública cresce, o aumento real das despesas fica limitado a 1,8% ao ano, e os benefícios tributários da União são cortados em 20%, segundo a TV Sim. O corte proposto nas emendas parlamentares era de 30%. O relator o reduziu para 10%, segundo a CNN Brasil, e preservou o Fundo Partidário. A PEC volta ao plenário da Câmara antes do recesso. O governo quer concluir o processo antes da votação do Orçamento de 2027, marcada para 17 de dezembro, segundo a TV Sim.",
+        "O impacto total do pacote é estimado em 100,4 bilhões de reais em 2027: 78,4 bilhões vêm da PEC e 22 bilhões, do projeto de lei, segundo a CNN Brasil. O ministro do Planejamento, Bruno Moretti, descreveu a proposta como um pacto amplo de equilíbrio fiscal centrado na economia de gastos."
+      ],
+      "fontes": [
+        {
+          "nome": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/camara-e-senado-analisam-propostas-de-ajuste-fiscal"
+        },
+        {
+          "nome": "TV Sim",
+          "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/08/pec-ajuste-fiscal-votacao-direta-senado-quarta"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://simnoticias.com.br/cnn-brasil/agora-camara-e-senado-analisam-propostas-de-ajuste-fiscal-entenda-textos/"
+        },
+        {
+          "nome": "Mixvale",
+          "url": "https://www.mixvale.com.br/2026/12/09/camara-e-senado-votam-pacote-fiscal-com-taxacao-de-big-techs/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-10-destaque-3.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "politica": [
+    {
+      "secao": "Política",
+      "titulo": "Flávio dá voto de confiança a Trabuco, mas prevê que o futuro ministro se frustre com Lula",
+      "linhaFina": "Senador usou o apelido 'Faria Limer' para ironizar a escolha do presidente",
+      "resumo": "Flávio Bolsonaro disse que dará voto de confiança a Trabuco, futuro ministro da Fazenda, mas prevê que ele se frustre com Lula em alguns meses. Em 26 de novembro, havia ironizado a escolha.",
+      "texto": [
+        "O senador Flávio Bolsonaro afirmou a Augusto Nunes que dará um voto de confiança a Luiz Carlos Trabuco, futuro ministro da Fazenda, a quem descreveu como bem-intencionado, e que vai torcer para o Brasil dar certo. Previu, porém, que o ministro vai se frustrar com Lula em alguns meses, quando a ficha cair. Segundo a Revista Oeste, ele afirmou que Trabuco vai entregar o chapéu.",
+        "Flávio disse que Lula vai continuar gastando e não vai economizar com a própria base. Segundo ele, o pacote fiscal não convence o mercado, e o próprio Trabuco admitiu que se trata de uma sinalização, com outros ajustes por vir. A Oeste registra que o senador prevê piora dos indicadores, mas disse não desejar que isso aconteça.",
+        "O senador usou a expressão Faria Limer, apelido que ele próprio cunhou, para ironizar a escolha de um nome do mercado financeiro por um governo de esquerda. A expressão remete à Avenida Faria Lima, centro financeiro de São Paulo, e funciona como gíria para o mercado.",
+        "Em 26 de novembro, Flávio já havia ironizado a escolha de Trabuco, segundo a Revista Oeste. Na segunda-feira (7), ao detalhar o pacote ao lado do ministro Bruno Moretti, Trabuco afirmou que o equilíbrio das contas nunca é obra acabada e que as medidas não são solução milagrosa. Segundo o Brasil 247, ele disse que outras providências poderão ser tomadas sob orientação de Lula. A pergunta que fica é quando, e com que meta, esse voto de confiança será cobrado."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/flavio-bolsonaro-valdemar-pl-lula/"
+        },
+        {
+          "nome": "Revista Oeste (26/11)",
+          "url": "https://revistaoeste.com/politica/flavio-ironiza-lula-por-escolha-de-trabuco-para-a-fazenda/"
+        },
+        {
+          "nome": "Brasil 247",
+          "url": "https://www.brasil247.com/economia/trabuco-defende-pacote-fiscal-e-afirma-que-equilibrio-de-contas-nunca-e-obra-acabada/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-10-politica-1.jpg",
+        "legenda": "Luiz Carlos Trabuco fala no almoço anual da Febraban de 1º de dezembro de 2026, em foto de arquivo.",
+        "credito": "Paulo Pinto/Agência Brasil",
+        "origem": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-ajustes-continuos-e-preve-divida-mais-barata",
+        "licenca": "https://agenciabrasil.ebc.com.br/sobre",
+        "rotuloLicenca": "Reprodução jornalística com crédito"
+      }
+    },
+    {
+      "secao": "Política",
+      "titulo": "Flávio diz que Marinho tem mais de 41 votos para presidir o Senado",
+      "linhaFina": "Tereza Cristina também é candidata; eleição será em fevereiro de 2027",
+      "resumo": "Flávio Bolsonaro afirmou que Rogério Marinho tem mais de 41 votos para presidir o Senado. Tereza Cristina também é candidata da direita. A eleição será em fevereiro de 2027.",
+      "texto": [
+        "Flávio Bolsonaro afirmou, em entrevista à Revista Oeste, que Rogério Marinho (PL-RN), coordenador de sua campanha presidencial, tem mais de 41 votos para presidir o Senado. O número corresponde à maioria absoluta dos 81 senadores. Segundo Flávio, Marinho pode vencer no primeiro turno, mesmo com a candidatura da senadora Tereza Cristina (PP-MS), a outra candidata da direita. Perguntado se um deveria desistir em favor do outro, ele disse que a pergunta é difícil e que parte da premissa de que ambos têm os mesmos objetivos.",
+        "Sobre o atual presidente, Davi Alcolumbre (União-AP), Flávio reconheceu que ele respeitou os acordos sobre a composição das comissões, mas disse que deixou de cumprir compromissos sobre a anistia. Ele quer que o próximo presidente dê andamento a pedidos de impeachment de ministros do STF e a propostas de anistia.",
+        "Na Câmara, Flávio disse rejeitar a recondução de Hugo Motta (Republicanos-PB) e defendeu que deputados e senadores revelem, antes das votações, em quem pretendem votar. As eleições das Mesas das duas Casas ocorrem em fevereiro de 2027. A contagem de votos citada é afirmação do senador, não um levantamento independente."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/flavio-bolsonaro-valdemar-pl-lula/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-10-politica-2.jpg",
+        "legenda": "Rogério Marinho na bancada do Senado durante sessão deliberativa extraordinária, em foto de arquivo.",
+        "credito": "Edilson Rodrigues/Agência Senado",
+        "origem": "https://www.flickr.com/photos/agenciasenado/55461776963/",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "secao": "Política",
+      "titulo": "TSE diploma Lula e Alckmin nesta quinta, às 17h",
+      "linhaFina": "Cerimônia é fechada a convidados e será transmitida pelo YouTube do tribunal",
+      "resumo": "O Tribunal Superior Eleitoral diploma Lula e Geraldo Alckmin nesta quinta-feira, às 17h, em sessão solene. Três dias depois, Lula viaja aos Estados Unidos para o G20.",
+      "texto": [
+        "O Tribunal Superior Eleitoral realiza nesta quinta-feira (10), às 17h, no plenário do tribunal, em Brasília, a diplomação do presidente eleito Luiz Inácio Lula da Silva e do vice, Geraldo Alckmin (PSB). O convite é do presidente do TSE, ministro Kassio Nunes Marques, segundo A Crítica. A diplomação encerra o processo eleitoral e habilita os eleitos a tomar posse.",
+        "A cerimônia é fechada e restrita a convidados, segundo o TSE. A imprensa precisou se credenciar até terça (8), e os cinegrafistas não terão acesso ao plenário: o tribunal oferece o sinal oficial de áudio e vídeo e telões nos auditórios. A transmissão será ao vivo no canal do TSE no YouTube. O tribunal autorizou 14 carros de link.",
+        "Na agenda do presidente, a diplomação é seguida da viagem aos Estados Unidos no domingo (13), para a reunião do G20, segundo A Crítica. O Philadelphia Inquirer informa que a cúpula será no Trump National Doral, em Miami."
+      ],
+      "fontes": [
+        {
+          "nome": "TSE",
+          "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Dezembro/tse-abre-credenciamento-de-imprensa-para-diplomacao-presidencial"
+        },
+        {
+          "nome": "A Crítica",
+          "url": "https://acritica.net/politica/agenda-lula-segunda-7-dezembro-alvorada-diplomacao-tse-quinta-10/"
+        },
+        {
+          "nome": "Philadelphia Inquirer",
+          "url": "https://www.inquirer.com/news/nation-world/trump-tower-plan-hanoi-tallest-skyscraper-vietnam-funding-trade-deal-tariffs-20261207.html"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-10-politica-3.jpg",
+        "legenda": "Lula e Geraldo Alckmin chegam ao Congresso Nacional para a posse presidencial em 1º de janeiro de 2023, em foto de arquivo.",
+        "credito": "Ricardo Stuckert/PR",
+        "origem": "https://www.flickr.com/photos/palaciodoplanalto/52622116378/",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
+      }
+    },
+    {
+      "secao": "Política",
+      "titulo": "CBS fixada em 10,5% para 2027 na CAE do Senado",
+      "linhaFina": "Parecer de Eduardo Braga fica 0,8 ponto abaixo dos 11,3% calculados pelo TCU",
+      "resumo": "A Comissão de Assuntos Econômicos do Senado fixou a alíquota de referência da CBS em 10,5% para 2027. O TCU havia calculado 11,3%. A palavra final é do plenário do Senado.",
+      "texto": [
+        "A Comissão de Assuntos Econômicos do Senado aprovou o parecer do senador Eduardo Braga (MDB-AM), que fixa em 10,5% a alíquota de referência da CBS para 2027, segundo o TN Sul. O Tribunal de Contas da União havia calculado 11,3%, uma diferença de 0,8 ponto percentual.",
+        "A CBS é a Contribuição sobre Bens e Serviços, um dos tributos da reforma tributária sobre o consumo. Ela substitui o PIS e a Cofins a partir de janeiro de 2027. O IBS, o outro tributo da reforma, substitui gradualmente o ICMS dos estados e o ISS dos municípios.",
+        "A alíquota de 10,5% é a referência federal. O preço final de cada produto depende do regime de tributação, dos custos e da margem das empresas, e a reforma prevê alíquota zero para os itens da cesta básica nacional. A definição final cabe ao plenário do Senado, por meio de uma resolução. A reportagem não informa como cada membro da CAE votou."
+      ],
+      "fontes": [
+        {
+          "nome": "TN Sul",
+          "url": "https://tnsul.com/2026/12/09/pacote-fiscal-cbs-105-congresso/"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "secao": "Mundo",
+      "titulo": "Putin promete tomar toda a região de Zaporíjia; Kiev e analistas contestam os números",
+      "linhaFina": "Gerasimov diz que a Rússia chegará aos arredores da cidade ainda em dezembro",
+      "resumo": "Putin disse que os 15% restantes da região de Zaporíjia serão tomados. O general Gerasimov afirmou que a Rússia controla mais de 85% da área. A Ucrânia e analistas contestam os números.",
+      "texto": [
+        "Vladimir Putin afirmou na quarta-feira (9), em reunião televisionada com o chefe do Estado-Maior, Valery Gerasimov, que os 15% restantes do território da região de Zaporíjia, no sudeste da Ucrânia, serão tomados de forma gradual e sistemática, segundo o Moscow Times. Putin também disse que cerca de 8% da região de Donetsk continuam em mãos ucranianas e que tomar essa área é uma das principais prioridades.",
+        "Gerasimov afirmou que as forças russas controlam mais de 85% da região de Zaporíjia e que o Estado-Maior planeja chegar aos arredores da cidade de Zaporíjia, capital regional, em dezembro. Segundo ele, as tropas estão a menos de 2 quilômetros da capital, de acordo com o Moscow Times. A cidade tinha cerca de 710 mil habitantes antes da guerra e fica perto de uma usina nuclear já controlada pela Rússia, segundo a NBC News.",
+        "Analistas independentes questionam as alegações territoriais russas. Analistas militares ucranianos e ocidentais afirmam que a Ucrânia controla uma parcela maior do território do que Moscou apresenta, segundo o Moscow Times. A Meduza diz que vídeos da linha de frente contam outra história. Em outubro, Putin havia dito que a Ucrânia controlava 16,5% de Zaporíjia.",
+        "O diretor da CIA, John Ratcliffe, disse no fim de semana que Putin recebe avaliações mais otimistas de seus generais do que as que a inteligência americana fornece, e descreveu a situação como um impasse estratégico, segundo o Moscow Times. A Rússia declarou a anexação da região em setembro de 2022."
+      ],
+      "fontes": [
+        {
+          "nome": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/09/putin-vows-full-takeover-of-ukraines-zaporizhzhia-region-a812488"
+        },
+        {
+          "nome": "NBC News",
+          "url": "https://www.nbcnews.com/world/ukraine/russia-planning-storm-ukraines-zaporizhzhia-key-target-putins-war-rcna613661"
+        },
+        {
+          "nome": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/09/russian-general-staff-chief-valery-gerasimov-says-his-troops-are-about-to-reach-the-ukrainian-city-of-zaporizhzhia-front-line-videos-tell-a-different-story"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-10-mundo-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    },
+    {
+      "secao": "Mundo",
+      "titulo": "Zelensky diz ao Politico que o governo Trump não quer a vitória da Ucrânia",
+      "linhaFina": "Rubio respondeu cobrando gratidão; prazo das verbas americanas termina em 12 de dezembro",
+      "resumo": "Zelensky afirmou ao Politico que o governo Trump não quer que a Ucrânia vença, porque isso significaria derrota da Rússia. O secretário Marco Rubio respondeu cobrando gratidão.",
+      "texto": [
+        "Em entrevista ao Politico na terça-feira (8), o presidente Volodymyr Zelensky respondeu que não quando perguntado se o governo Trump quer a vitória da Ucrânia, segundo a CNN Brasil. Ele disse que Washington enxerga a vitória ucraniana como escalada e por isso defende um cessar-fogo sem vencedor. Para Zelensky, vencer significa salvar o país e o povo.",
+        "Zelensky afirmou que os Estados Unidos têm poder para travar Putin, com sanções e sistemas de defesa aérea, mas que não vê vontade, segundo a Renascença. Ele relatou períodos de dois a três meses sem receber mísseis americanos. Disse que a retirada do apoio dos EUA seria muito difícil, mas não impossível de superar, e lembrou ocasiões em que Kiev ficou sem inteligência americana.",
+        "O secretário de Estado, Marco Rubio, respondeu exigindo gratidão e apreço de Zelensky, segundo a Renascença. A entrevista ocorre em meio à ameaça de paralisação do governo americano. Trump escreveu que, se os democratas provocarem uma paralisação, os EUA deixariam de dar ajuda externa, inclusive à Ucrânia, e um memorando do Pentágono prevê suspender o apoio, segundo a CNN Brasil. O prazo para aprovar as verbas expira às 0h01 (horário da costa leste) de 12 de dezembro.",
+        "Trump disse que nunca cogitou convidar Zelensky para o G20 em Miami, mas que, se ele acabar com a guerra, será o primeiro a ser convidado. A delegação russa deve ser chefiada por Lavrov, segundo a mesma reportagem."
+      ],
+      "fontes": [
+        {
+          "nome": "BRA 1 (CNN Brasil)",
+          "url": "https://www.bra1.com.br/mundo/id-741374/zelensky_diz_que_trump_nao_quer_que_a_ucrania_venca_a_guerra"
+        },
+        {
+          "nome": "Observador",
+          "url": "https://observador.pt/2026/12/09/trump-nao-quer-que-a-ucrania-venca-a-guerra-contra-a-russia-diz-zelensky/"
+        },
+        {
+          "nome": "Renascença",
+          "url": "https://rr.pt/noticia/mundo/2026/12/09/marco-rubio-exige-gratidao-e-apreco-a-zelensky/496853"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-10-mundo-2.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    },
+    {
+      "secao": "Mundo",
+      "titulo": "Vietnã apresenta projeto de Trump Tower de 86 andares em Hanói",
+      "linhaFina": "Obra de US$ 919 milhões surge em meio à ameaça de tarifas de até 35% sobre produtos vietnamitas",
+      "resumo": "O Vietnã apresentou o projeto de uma Trump Tower de 86 andares em Hanói, de 919 milhões de dólares. O anúncio ocorre em meio à ameaça de tarifas americanas de até 35%.",
+      "texto": [
+        "O Vietnã anunciou um arranha-céu com a marca Trump em Hanói, segundo o New York Times, em reportagem reproduzida pelo Philadelphia Inquirer. O prédio teria 86 andares e ficaria cerca de 9 metros acima do mais alto da cidade. O valor é de 23,9 trilhões de dongs, o equivalente a 919 milhões de dólares.",
+        "O projeto fica na região do Lago Oeste, em um terreno de cerca de 3,2 hectares, e o complexo, chamado Trump Tower Diplomatic Quarter, incluiria também 30 vilas. As obras poderiam começar em 2027, segundo aviso do departamento de finanças de Hanói. O terreno é administrado por uma holding ligada à Kinh Bac City, a mesma incorporadora do campo de golfe com a marca Trump aprovado em regime acelerado no ano passado.",
+        "Depois de negociações travadas, a Casa Branca propôs no mês passado tarifas de até 35% sobre produtos vietnamitas. Dois funcionários vietnamitas, sob anonimato, disseram que o projeto faz parte dos esforços para obter um acordo melhor. Cerca de um terço das exportações do Vietnã foi para os EUA, somando 159,4 bilhões de dólares nos primeiros dez meses do ano. Kinh Bac, a Trump Organization, a Casa Branca e o governo vietnamita não responderam aos pedidos de comentário. O líder vietnamita To Lam deve ir à cúpula do G20 em Miami e busca encontros com Trump."
+      ],
+      "fontes": [
+        {
+          "nome": "Philadelphia Inquirer (NYT)",
+          "url": "https://www.inquirer.com/news/nation-world/trump-tower-plan-hanoi-tallest-skyscraper-vietnam-funding-trade-deal-tariffs-20261207.html"
+        },
+        {
+          "nome": "Deccan Chronicle",
+          "url": "https://www.deccanchronicle.com/amp/world/asia/vietnam-unveils-920-million-trump-tower-project-plans-for-hanoi-2011620"
+        },
+        {
+          "nome": "La Nación (Costa Rica)",
+          "url": "https://www.nacion.com/economia/vietnam-revela-los-planes-para-construir-una-trump/XEKXZHBITJGEVOXR44YWACMWSY/story/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-10-mundo-3.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    },
+    {
+      "secao": "Mundo",
+      "titulo": "NSA avalia exigir credenciais de segurança para pesquisa de IA em criptografia",
+      "linhaFina": "Google, OpenAI e Anthropic pausaram trabalhos na área, segundo a Reuters",
+      "resumo": "A NSA avalia restringir pesquisas de inteligência artificial sobre criptografia. Uma das ideias é exigir credencial de segurança dos pesquisadores. Google, OpenAI e Anthropic pausaram trabalhos na área.",
+      "texto": [
+        "A Agência de Segurança Nacional dos Estados Unidos avalia impor restrições amplas a pesquisas de criptografia feitas com inteligência artificial por empresas do setor, segundo a Reuters, com base em duas pessoas informadas sobre o assunto, em reportagem reproduzida pela CNN Brasil. Entre as ideias estão exigir credenciais de segurança do governo americano de profissionais envolvidos em pesquisa sensível, limitar a capacidade de usuários de ferramentas comerciais de IA de achar falhas em algoritmos e dar à agência acesso prioritário a descobertas relevantes.",
+        "A NSA compartilhou as propostas com empresas de IA. A Reuters não conseguiu apurar se elas viram exigência formal, como seriam aplicadas ou qual órgão as fiscalizaria. O Google teria praticamente parado o trabalho em novembro e a Anthropic o teria suspendido em outubro, segundo uma fonte. A OpenAI também pausou pesquisa relacionada, segundo o The Information. Em nota conjunta, OpenAI e Anthropic disseram que restringir a pesquisa legítima não impede adversários de fazer descobertas semelhantes.",
+        "A CNN Brasil informa que, na quarta-feira passada, a NSA e empresas de tecnologia dos EUA anunciaram que protocolos criptográficos importantes eram mais vulneráveis do que se pensava. O anúncio derrubou o preço do bitcoin, que depende de criptografia. O especialista Christopher Soghoian disse que o plano está fadado ao fracasso porque empresas estrangeiras de IA poderiam fazer a pesquisa restrita.",
+        "Se a exigência de credenciais for adotada, será a restrição mais rigorosa à tecnologia criptográfica nos Estados Unidos desde os anos 1990, quando o governo tentou, sem sucesso, controlar o uso e a exportação de programas avançados de criptografia. As regras ainda estão em discussão, segundo o CDO Magazine."
+      ],
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/nsa-avalia-restringir-pesquisas-de-ia-sobre-criptografia-nos-eua/"
+        },
+        {
+          "nome": "Just the News (Reuters)",
+          "url": "https://justthenews.com/nation/technology/nsa-considering-extensive-restrictions-ai-powered-cryptography-research-sources"
+        },
+        {
+          "nome": "CDO Magazine",
+          "url": "https://www.cdomagazine.tech/us-federal-news-bureau/nsa-weighs-restrictions-on-ai-powered-cryptography-research"
+        }
+      ]
+    }
+  ],
+  "cultura": [
+    {
+      "secao": "Cultura & Games",
+      "titulo": "Como o The Game Awards escolhe indicados e vencedores: o júri vale 90% do voto",
+      "linhaFina": "Mais de 100 veículos indicam; o público decide 10%. Entenda as regras antes da cerimônia desta quinta, às 21h30",
+      "resumo": "No The Game Awards, um júri de mais de 100 veículos e criadores define os indicados, e o vencedor sai de uma votação com 90% do júri e 10% do público. A cerimônia é nesta quinta, às 21h30, no horário de Brasília.",
+      "texto": [
+        "O The Game Awards acontece nesta quinta-feira (10), em Los Angeles, com transmissão a partir das 21h30 no horário de Brasília. A edição de 2026 tem quase 30 categorias, e Grand Theft Auto VI lidera, com oito indicações, segundo o Einerd e a Rolling Stone Brasil. Os indicados foram anunciados em 17 de novembro.",
+        "Quem indica? Um júri internacional de mais de 100 veículos de mídia e criadores de conteúdo, escolhidos pelo histórico de avaliação crítica de games, segundo o regulamento do prêmio. Cada veículo envia uma cédula confidencial e sem ordem de preferência, com até cinco nomes por categoria. A cédula representa a opinião de toda a equipe, e não de um jornalista isolado: um veículo, um voto. Os cinco nomes mais citados viram indicados. Em caso de empate, a categoria tem seis ou mais, o que explica os seis indicados a Jogo do Ano deste ano, entre eles 007 First Light, Control Resonant e GTA VI, segundo o Hardware.com.br. Categorias como esports, acessibilidade e adaptações têm júris especializados.",
+        "Quem vence? O resultado combina 90% do voto do júri e 10% do voto do público, apurados separadamente. O público vota no site do prêmio e, em categorias selecionadas, pelas redes sociais; na China, pelo Bilibili. A votação popular de 2026 terminou em 9 de dezembro, às 23h de Brasília, segundo o Game Over Drive. O Players' Voice é um prêmio à parte, decidido só pelo público. A organização justifica o peso menor dos fãs dizendo que um voto totalmente popular favoreceria jogos exclusivos de uma plataforma e poderia ser manipulado.",
+        "Quem não vota? O produtor Geoff Keighley não faz parte do júri e não vota. Patrocinadores e membros do conselho consultivo não têm vantagem, e os indicados e vencedores só são revelados na cerimônia. Também não há inscrição nem taxa: todos os jogos elegíveis são considerados automaticamente, e desenvolvedoras e distribuidoras não podem fazer campanha. Entre os jurados há veículos brasileiros, como Canaltech, Omelete, Folha de S.Paulo e TechTudo, segundo o Game Over Drive.",
+        "Quais jogos entram? A premiação aceita jogos lançados comercialmente até 20 de novembro de 2026, segundo o Critical Hits. Por isso GTA VI, lançado em 19 de novembro, dois dias depois do anúncio dos indicados, entrou na disputa. As distribuidoras podem enviar cópias antecipadas aos veículos votantes, e um jogo pode ser indicado antes das primeiras análises públicas. Jogos que recebem atualizações contínuas podem concorrer em qualquer categoria se o júri entender que o conteúdo novo justifica, e o acesso antecipado também vale. O Einerd lembra que premiar um jogo que chega às lojas na semana da votação reacende o debate sobre os critérios, já que boa parte do público ainda não o jogou. O Brasil aparece entre os indicados com Cellbit, LOUD e Erde."
+      ],
+      "fontes": [
+        {
+          "nome": "The Game Awards (regulamento)",
+          "url": "https://thegameawards.com/faq"
+        },
+        {
+          "nome": "Game Over Drive",
+          "url": "https://gameoverdrive.com.br/quem-escolhe-jogo-do-ano-the-game-awards/"
+        },
+        {
+          "nome": "Critical Hits",
+          "url": "https://criticalhits.com.br/games/gta-6-lidera-indicacoes-ao-the-game-awards-2026-com-oito-nomeacoes/"
+        },
+        {
+          "nome": "Einerd",
+          "url": "https://www.einerd.com/the-game-awards-2026-indicados-gta-6/"
+        },
+        {
+          "nome": "Hardware.com.br",
+          "url": "https://www.hardware.com.br/?p=389528"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-10-cultura-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "tecnologia": [
+    {
+      "secao": "Tecnologia",
+      "titulo": "Samsung negocia compra da Modexus, de refrigeração para data centers, por cerca de US$ 15 bilhões",
+      "linhaFina": "Seria a maior aquisição no exterior já feita por uma empresa sul-coreana, segundo a Bloomberg",
+      "resumo": "A Samsung negocia a compra da americana Modexus por cerca de 15 bilhões de dólares, segundo a Bloomberg. Seria a maior aquisição no exterior já feita por uma empresa sul-coreana. Nenhuma decisão final foi tomada.",
+      "texto": [
+        "A Samsung está nos retoques finais de um acordo para comprar a Modexus Solutions por cerca de 15 bilhões de dólares, em dinheiro, segundo pessoas a par do assunto ouvidas pela Bloomberg News. O anúncio pode ocorrer nos próximos dias. A fonte ressalva que nenhuma decisão final foi tomada, que o cronograma pode mudar e que as negociações podem fracassar. A informação foi publicada pela Bloomberg Línea.",
+        "A Modexus fica em Racine, em Wisconsin, e mudou de nome no mês anterior: antes se chamava Modine Manufacturing. A empresa fabrica sistemas de refrigeração. O segmento que mais cresce é o de sistemas de grande porte para os hyperscalers, as gigantes de nuvem que ampliam seus data centers. Depois da notícia, as ações da Modexus subiram cerca de 65% após o fechamento regular. Na sexta-feira, os papéis fecharam a 142,59 dólares, com valor de mercado de cerca de 7,6 bilhões de dólares.",
+        "Segundo a Bloomberg, o acordo permitiria à Samsung competir melhor, na Ásia e nos Estados Unidos, com rivais como Daikin, LG Electronics e Vertiv, que também investem pesado no setor. A transação faz parte de uma onda de negócios impulsionada pelo boom da inteligência artificial, em que empresas de tecnologia e energia disputam a infraestrutura para abastecer data centers. As ações da Samsung em Seul acumulam alta de mais de 56% no ano, e a empresa vale cerca de 838 bilhões de dólares. A Samsung não respondeu de imediato ao pedido de comentário, e um porta-voz da Modexus não quis comentar."
+      ],
+      "fontes": [
+        {
+          "nome": "Bloomberg Línea",
+          "url": "https://www.bloomberglinea.com.br/negocios/samsung-negocia-compra-de-us-15-bi-de-empresa-de-refrigeracao-de-data-centers/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-10-tecnologia-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "negocios": [
+    {
+      "secao": "Negócios",
+      "titulo": "Nubank anuncia recompra de US$ 2 bilhões e mira ROE acima de 40% até 2031",
+      "linhaFina": "Ação sobe mais de 6% depois do primeiro Investor Day; analista do Itaú prefere esperar",
+      "resumo": "O Nubank anunciou recompra de 2 bilhões de dólares em ações e meta de retorno sobre patrimônio acima de 40% até 2031. A ação subiu mais de 6%. A empresa tem 143 milhões de clientes.",
+      "texto": [
+        "O Nubank anunciou, no primeiro Investor Day, em Nova York, na terça-feira (8), uma meta de ROE, o retorno sobre o patrimônio, acima de 40% até 2031 e um programa de recompra de 2 bilhões de dólares em ações, segundo o Brazil Journal. No terceiro trimestre, o ROE foi de 32%. A ação subiu mais de 6% na quarta.",
+        "A recompra começou em 9 de dezembro e pode ir até 31 de dezembro de 2027, segundo o Status Invest. Ela substitui a autorização anterior, de 1 bilhão de dólares, que a empresa já havia usado por completo. Para 2031, a companhia também projeta receita média de 30 dólares por cliente (hoje, 18 dólares), margem de cerca de 12% ajustada ao risco e índice de eficiência próximo de 15%. No Brasil, o lucro deve mais que dobrar em cinco anos. A empresa atende cerca de 65% dos adultos brasileiros, mas tem apenas 8% do lucro do setor financeiro voltado a consumidores e pequenas empresas.",
+        "A Nu Holdings tem 143 milhões de clientes e lucro líquido de 3,9 bilhões de dólares em 12 meses, segundo o Portafolio. David Vélez disse que a meta é atender clientes em mais de 100 países. A licença definitiva nos Estados Unidos segue pendente da aprovação da FDIC e do Fed, segundo o Infobae.",
+        "O analista Pedro Leduc, do Itaú, disse que as metas implicam lucro de 10,8 bilhões de dólares em 2031, 32% acima da projeção dele, mas prefere ficar de fora por ora, citando desafios regulatórios e um cenário macro difícil no Brasil. Eduardo Rosman, do BTG, elogiou a visão de longo prazo e espera oportunidades de compra a preço menor em 2027, segundo o Brazil Journal."
+      ],
+      "fontes": [
+        {
+          "nome": "Brazil Journal",
+          "url": "https://braziljournal.com/nubank-projeta-roe-acima-de-40-acao-dispara"
+        },
+        {
+          "nome": "Status Invest",
+          "url": "https://statusinvest.com.br/noticias/recompra-us-2-bilhoes-nubank-roxo34"
+        },
+        {
+          "nome": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/09/el-colombiano-david-velez-fundador-de-nu-bank-toco-la-tradicional-campana-de-la-bolsa-de-nueva-york-cual-fue-la-razon/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-10-negocios-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "marketing": [
+    {
+      "secao": "Marketing",
+      "titulo": "AlmapBBDO assume a liderança em reputação e a Africa segue à frente em criatividade no Agency Scope",
+      "linhaFina": "Estudo ouviu 884 profissionais; IA entra na pesquisa pela primeira vez",
+      "resumo": "A AlmapBBDO tomou da Africa Creative a liderança do ranking de reputação do Agency Scope, que a rival ocupava desde 2016. A Africa lidera em criatividade. A pesquisa ouviu 884 profissionais.",
+      "texto": [
+        "A AlmapBBDO assumiu a primeira posição no ranking de reputação do Agency Scope 2026, superando a Africa Creative, que liderava desde 2016, segundo o Propmark. A Africa ficou em primeiro em conhecimento espontâneo, criatividade e atratividade, e a AlmapBBDO lidera em exemplaridade e na percepção do mercado e da concorrência. Na avaliação dos próprios clientes, a Druid aparece em primeiro, seguida de Milà e Galeria.",
+        "O estudo é realizado pela Scopen, com sede em Madri, e esta é a 11ª edição, bianual. Foram ouvidos 884 profissionais, 4% a mais que na edição anterior: 427 executivos de marketing de 331 anunciantes e 457 profissionais de 99 agências, em 695 relações cliente-agência. O trabalho de campo ocorreu entre maio e setembro de 2026. A inteligência artificial entrou na pesquisa pela primeira vez, segundo o Propmark.",
+        "Os dados do Grandes Nomes da Propaganda mostram que o investimento em marketing no Brasil é de 3,5% da receita, contra 2,3% na média global. O digital responde por 44,1% do orçamento, abaixo dos 49,4% da edição anterior. O modelo de remuneração por fee está presente em 82,4% das contas, e 56,6% dos executivos preferem pagar por desempenho. Resultados, eficácia e ROI são critério decisivo para 57% dos anunciantes, contra 38,1% em 2024. O Cannes Lions é o festival mais valorizado, com 72,9%.",
+        "Entre as marcas mais admiradas por profissionais de agências estão Mercado Livre, O Boticário, Heineken, Itaú e Nubank, segundo o Propmark. César Vacchiano, presidente da Scopen, descreve o momento como uma reconfiguração estrutural do setor, com fusões, aquisições e consolidação de grupos locais."
+      ],
+      "fontes": [
+        {
+          "nome": "Propmark",
+          "url": "https://propmark.com.br/agencias/almapbbdo-e-lider-de-reputacao-e-africa-em-criatividade-no-agency-scope-2026/"
+        },
+        {
+          "nome": "Grandes Nomes da Propaganda",
+          "url": "https://grandesnomesdapropaganda.com.br/mercado/estudo-agency-scope-no-brasil-2026-27/"
+        }
+      ]
+    }
+  ],
+  "moda": [
+    {
+      "secao": "Moda",
+      "titulo": "Birman Crafts estreia com Instituto Campana e transforma retalhos de couro em arte",
+      "linhaFina": "Peças serão mostradas na Milan Design Week, em abril de 2027, e leiloadas com renda 100% doada",
+      "resumo": "A marca de calçados Alexandre Birman lançou a Birman Crafts, que estreia com o Instituto Campana. Humberto Campana vai criar peças a partir de sobras de couro. A estreia é na Milan Design Week, em abril de 2027.",
+      "texto": [
+        "A Alexandre Birman anunciou na sexta-feira (4) a Birman Crafts, uma iniciativa social da marca de calçados, em encontro no Bal Harbour Shops durante a Art Basel Miami Beach, segundo a Forbes Brasil. A estreia é uma parceria com o Instituto Campana, liderado pelo designer Humberto Campana. O objetivo é transformar resíduos de produção em obras de arte, estimular o intercâmbio criativo entre artistas e designers e conectar a arte a um propósito social.",
+        "O projeto central chama-se The Art of Transformation. Campana irá à fábrica da Birman escolher retalhos de couro e componentes descartados, que serão reinventados. As formas, as texturas e as características dos materiais vão guiar as obras, e o designer terá total liberdade artística para criar uma série de peças únicas.",
+        "A estreia está prevista para a Milan Design Week, em abril de 2027. Depois de Milão, as obras serão leiloadas em um leilão beneficente, com 100% da renda doada a uma causa que ainda será escolhida por Campana e pelo Instituto Campana. A parceria surgiu de um convite pessoal de Guilherme Kfour, diretor criativo da Alexandre Birman. O Instituto Campana foi fundado pelos irmãos Fernando e Humberto Campana e defende o design como meio de transformação social e cultural. Número de peças, preços e data do leilão não foram divulgados. A informação tem fonte única."
+      ],
+      "fontes": [
+        {
+          "nome": "Forbes Brasil",
+          "url": "https://forbes.com.br/forbes-life/2026/12/alexandre-birman-e-humberto-campana-se-unem-para-transformar-retalhos-em-arte/"
+        }
+      ]
+    }
+  ],
+  "paraEntender": {
+    "titulo": "Como ler o pacote fiscal",
+    "itens": [
+      "CSLL. É a contribuição social sobre o lucro líquido das empresas. O projeto eleva a alíquota dos bancos de 20% para 25%, e o relator manteve o aumento.",
+      "Cide-Digital. É a contribuição de 5% sobre a receita de grandes plataformas digitais no Brasil. Segundo o BPMoney, atinge grupos com faturamento global acima de 750 milhões de euros e exclui o jornalismo.",
+      "IR mínimo. É um piso de imposto de renda para quem tem renda alta. A renda rural saiu da base de cálculo no parecer do relator.",
+      "Urgência. Acelera a tramitação e permite levar o projeto ao plenário sem passar pelas comissões. A Câmara aprovou por 318 votos a 153.",
+      "PEC. É a proposta de emenda à Constituição. Precisa de 49 votos no Senado e 308 na Câmara, em dois turnos em cada Casa, segundo o Mixvale.",
+      "Calendário especial. Dispensa prazos regimentais, como as cinco sessões de discussão. O Senado aprovou por 52 a 23 para a PEC 26.",
+      "ROE. É o retorno sobre o patrimônio: quanto o banco ganha em relação ao capital dos acionistas."
+    ]
+  },
+  "breves": [
+    {
+      "texto": "Bolsa. O Ibovespa subiu 0,23% e fechou em 168.112,33 pontos, interrompendo seis quedas seguidas. O dólar caiu 0,66%, a R$ 5,6867. No mês, o índice ainda acumula queda de 5,96%.",
+      "fonte": {
+        "nome": "B3",
+        "url": "https://www.b3.com.br/pt_br/market-data-e-indices/indices/indices-amplos/indice-ibovespa-ibovespa-composicao-da-carteira.htm"
+      }
+    },
+    {
+      "texto": "Prioridade. O presidente da Câmara, Hugo Motta, disse que as medidas do pacote terão total prioridade na pauta. Segundo ele, aprovar este ano busca garantir em 2027 perspectiva de queda dos juros, controle do dólar e mais investimentos.",
+      "fonte": {
+        "nome": "Money Times",
+        "url": "https://www.moneytimes.com.br/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs-fets/"
+      }
+    },
+    {
+      "texto": "Renda fixa. O parecer de Cajado cria IR de 5% sobre LCI, LCA, CRI e CRA a partir de 2027, segundo a CNN Brasil.",
+      "fonte": {
+        "nome": "CNN Brasil",
+        "url": "https://simnoticias.com.br/cnn-brasil/agora-camara-e-senado-analisam-propostas-de-ajuste-fiscal-entenda-textos/"
+      }
+    },
+    {
+      "texto": "Oposição. Marcel van Hattem (Novo-RS) apontou um parágrafo fantasma no texto do PL. Carlos Jordy (PL-RJ) disse que a Cide-Digital é um imposto disfarçado de contribuição e citou risco de retaliação comercial dos EUA, segundo O Antagonista.",
+      "fonte": {
+        "nome": "O Antagonista",
+        "url": "https://oantagonista.com.br/brasil/oposicao-ve-inconstitucionalidades-relatorio-cajado-ajuste-fiscal"
+      }
+    },
+    {
+      "texto": "Trabuco. O futuro ministro da Fazenda disse que tempos difíceis requerem medidas complexas e que o escrutínio do Congresso deve melhorar as propostas, segundo o Brasil 247.",
+      "fonte": {
+        "nome": "Brasil 247",
+        "url": "https://www.brasil247.com/economia/trabuco-defende-pacote-fiscal-e-afirma-que-equilibrio-de-contas-nunca-e-obra-acabada/"
+      }
+    },
+    {
+      "texto": "Vietnã. Um segundo arranha-céu com a marca Trump foi proposto para Ho Chi Minh, segundo o New York Times.",
+      "fonte": {
+        "nome": "Philadelphia Inquirer (NYT)",
+        "url": "https://www.inquirer.com/news/nation-world/trump-tower-plan-hanoi-tallest-skyscraper-vietnam-funding-trade-deal-tariffs-20261207.html"
+      }
+    }
+  ]
+}

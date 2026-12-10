@@ -1,0 +1,180 @@
+[
+ {
+  "quem": "maressa",
+  "n": 1,
+  "texto": "Oi, eu sou Maressa Neves.",
+  "secao": "Abertura"
+ },
+ {
+  "quem": "junior",
+  "n": 1,
+  "texto": "E eu sou Junior Neves.",
+  "antes": "Maressa: Oi, eu sou Maressa Neves."
+ },
+ {
+  "quem": "maressa",
+  "n": 2,
+  "texto": "Hoje é quinta-feira, 10 de dezembro, e está no ar A Nevasca em 10 Minutos. O senador Flávio Bolsonaro diz que quer uma conversa franca com o Valdemar, presidente do PL. O Banco Central mantém os juros em 13,75%. A Câmara e o Senado correm com o pacote fiscal do governo. A Rússia promete tomar toda a região de Zaporíjia, na Ucrânia. E o The Game Awards entrega os prêmios hoje à noite. No fim, o editorial, com o Neves.",
+  "antes": "Junior: E eu sou Junior Neves."
+ },
+ {
+  "quem": "junior",
+  "n": 2,
+  "texto": "O senador Flávio Bolsonaro disse numa entrevista que precisa ter uma conversa muito franca com Valdemar Costa Neto, o presidente do PL. O Valdemar viaja hoje para os Estados Unidos, a convite do Eduardo Bolsonaro, e o Flávio, que está lá desde outubro, ainda não sabe se vai encontrar os dois irmãos juntos com o Valdemar ou só o Valdemar.",
+  "secao": "Manchete",
+  "antes": "Maressa: … E o The Game Awards entrega os prêmios hoje à noite. No fim, o editorial, com o Neves."
+ },
+ {
+  "quem": "maressa",
+  "n": 3,
+  "texto": "O Flávio criticou o jeito do Valdemar de comandar o partido. Para ele, o PL é tocado de forma muito centrada numa pessoa só, e ele quer discutir quem faz parte da direção nacional e dar mais voz aos conservadores nas votações do Congresso. Ele disse que não quer briga: reconheceu que o Valdemar sempre foi correto com a família Bolsonaro. Mas perguntou se ele pensa em deixar a presidência do partido um dia.",
+  "antes": "Junior: … O Valdemar viaja hoje para os Estados Unidos, a convite do Eduardo Bolsonaro, e o Flávio, que está lá desde outubro, ainda não sabe se vai encontrar os dois irmãos juntos com o Valdemar ou só o Valdemar."
+ },
+ {
+  "quem": "junior",
+  "n": 3,
+  "texto": "Na mesma entrevista, o Flávio falou do governo. Ele disse que vai dar um voto de confiança ao Luiz Carlos Trabuco, que será o ministro da Fazenda a partir de 2027, e que o vê como alguém bem-intencionado. Só que, para o Flávio, em poucos meses o Trabuco vai se frustrar com o Lula, porque o governo vai continuar gastando.",
+  "antes": "Maressa: … Mas perguntou se ele pensa em deixar a presidência do partido um dia."
+ },
+ {
+  "quem": "maressa",
+  "n": 4,
+  "texto": "O Flávio também usou um apelido que ele mesmo criou: chamou o Lula de Faria Limer. É uma ironia, porque o Lula, de esquerda, escolheu alguém do mercado financeiro. Faria Lima é a avenida de São Paulo onde ficam os grandes bancos e as empresas de investimento.",
+  "antes": "Junior: … Só que, para o Flávio, em poucos meses o Trabuco vai se frustrar com o Lula, porque o governo vai continuar gastando."
+ },
+ {
+  "quem": "junior",
+  "n": 4,
+  "texto": "Agora, o pacote fiscal. É o conjunto de medidas que o governo apresentou na segunda-feira para arrumar as contas em 2027. O impacto estimado é de 100,4 bilhões de reais: 78,4 bilhões vêm de uma emenda à Constituição, a PEC, e 22 bilhões vêm de um projeto de lei.",
+  "secao": "Economia",
+  "antes": "Maressa: … Faria Lima é a avenida de São Paulo onde ficam os grandes bancos e as empresas de investimento."
+ },
+ {
+  "quem": "maressa",
+  "n": 5,
+  "texto": "No projeto de lei, o relator, o deputado Cláudio Cajado, manteve o aumento do imposto dos bancos, de 20% para 25% sobre o lucro, e a taxa de 5% sobre as grandes empresas de tecnologia. Mas ele tirou do imposto mínimo a renda de quem produz no campo, e criou um imposto de 5% sobre alguns investimentos que hoje não pagam, como LCI e LCA. Na terça, a Câmara aprovou, por 318 votos a 153, que o projeto passe na frente da fila.",
+  "antes": "Junior: … O impacto estimado é de 100,4 bilhões de reais: 78,4 bilhões vêm de uma emenda à Constituição, a PEC, e 22 bilhões vêm de um projeto de lei."
+ },
+ {
+  "quem": "junior",
+  "n": 5,
+  "texto": "No Senado, a PEC ganhou um calendário especial, aprovado por 52 votos a 23, o que acelera a votação. A proposta cria um freio: quando a dívida do país cresce, o gasto do governo só pode aumentar 1,8% acima da inflação por ano. O corte nas emendas dos parlamentares, que era de 30%, caiu para 10% no texto do relator. Para valer, a PEC precisa de 49 votos no Senado e 308 na Câmara. Quando gravamos este programa, o resultado final ainda não tinha saído. Você acompanha no site.",
+  "antes": "Maressa: … Na terça, a Câmara aprovou, por 318 votos a 153, que o projeto passe na frente da fila."
+ },
+ {
+  "quem": "maressa",
+  "n": 6,
+  "texto": "O Banco Central manteve os juros em 13,75% ao ano. A decisão foi unânime, e é a segunda vez seguida que a taxa fica parada, depois de 5 cortes. O comitê disse que a inflação está acima do limite da meta. A próxima reunião é nos dias 26 e 27 de janeiro.",
+  "antes": "Junior: … Quando gravamos este programa, o resultado final ainda não tinha saído. Você acompanha no site."
+ },
+ {
+  "quem": "junior",
+  "n": 6,
+  "texto": "Na Bolsa, o Ibovespa subiu 0,23% e fechou em 168 mil pontos, depois de 6 quedas seguidas. O dólar caiu e fechou em 5,69 reais.",
+  "antes": "Maressa: … O comitê disse que a inflação está acima do limite da meta. A próxima reunião é nos dias 26 e 27 de janeiro."
+ },
+ {
+  "quem": "maressa",
+  "n": 7,
+  "texto": "Em Brasília, o Tribunal Superior Eleitoral entrega hoje, às 17h, o diploma ao presidente Lula e ao vice, Geraldo Alckmin. É a cerimônia que encerra o processo eleitoral. No domingo, o Lula viaja para os Estados Unidos para a reunião do G20.",
+  "antes": "Junior: Na Bolsa, o Ibovespa subiu 0,23% e fechou em 168 mil pontos, depois de 6 quedas seguidas. O dólar caiu e fechou em 5,69 reais."
+ },
+ {
+  "quem": "junior",
+  "n": 7,
+  "texto": "E o Senado vai escolher o novo presidente em fevereiro. O Flávio diz que o senador Rogério Marinho tem mais de 41 votos, que é a maioria entre os 81 senadores. A senadora Tereza Cristina também é candidata. Essa conta de votos é do Flávio, e não de uma pesquisa independente.",
+  "antes": "Maressa: … No domingo, o Lula viaja para os Estados Unidos para a reunião do G20."
+ },
+ {
+  "quem": "maressa",
+  "n": 8,
+  "texto": "Agora, o mundo. O presidente da Rússia, Vladimir Putin, disse que vai tomar toda a região de Zaporíjia, no sul da Ucrânia. O chefe do Estado-Maior russo, o general Valery Gerasimov, disse que a Rússia já controla mais de 85% da região e quer chegar aos arredores da cidade de Zaporíjia ainda em dezembro. A Ucrânia e analistas independentes dizem que esses números são exagerados.",
+  "secao": "Mundo",
+  "antes": "Junior: … Essa conta de votos é do Flávio, e não de uma pesquisa independente."
+ },
+ {
+  "quem": "junior",
+  "n": 8,
+  "texto": "O presidente da Ucrânia, Volodymyr Zelensky, disse numa entrevista que o governo de Donald Trump não quer que a Ucrânia vença a guerra. Segundo ele, os Estados Unidos têm poder para segurar o Putin, mas ele não vê vontade. O secretário de Estado americano, Marco Rubio, respondeu cobrando gratidão do presidente ucraniano.",
+  "antes": "Maressa: … A Ucrânia e analistas independentes dizem que esses números são exagerados."
+ },
+ {
+  "quem": "maressa",
+  "n": 9,
+  "texto": "O Vietnã apresentou o projeto de uma torre com a marca Trump em Hanói, a capital. Seriam 86 andares e 919 milhões de dólares. O anúncio vem num momento em que os Estados Unidos ameaçam cobrar até 35% de imposto sobre produtos vietnamitas. 2 funcionários vietnamitas disseram, sem se identificar, que o projeto faz parte do esforço para conseguir um acordo melhor. A Casa Branca não respondeu.",
+  "antes": "Junior: … O secretário de Estado americano, Marco Rubio, respondeu cobrando gratidão do presidente ucraniano."
+ },
+ {
+  "quem": "junior",
+  "n": 9,
+  "texto": "Nos Estados Unidos, a NSA, a agência de segurança nacional, estuda criar regras para pesquisas de inteligência artificial sobre criptografia, que é a tecnologia que protege senhas, bancos e mensagens. Uma das ideias é exigir autorização de segurança dos pesquisadores. Segundo pessoas que conhecem as conversas, Google, OpenAI e Anthropic já pausaram parte desse trabalho. As regras ainda estão em discussão.",
+  "antes": "Maressa: … 2 funcionários vietnamitas disseram, sem se identificar, que o projeto faz parte do esforço para conseguir um acordo melhor. A Casa Branca não respondeu."
+ },
+ {
+  "quem": "maressa",
+  "n": 10,
+  "texto": "Uma pausa rápida, porque tem gente chegando agora. A Nevasca é um jornal digital que sai todo dia de manhã cedo, e este programa é o resumo de 10 minutos. Cada notícia é conferida em pelo menos 2 fontes, e as matérias completas, com os detalhes, estão no site. Voltando às notícias.",
+  "secao": "Recado",
+  "antes": "Junior: … Segundo pessoas que conhecem as conversas, Google, OpenAI e Anthropic já pausaram parte desse trabalho. As regras ainda estão em discussão."
+ },
+ {
+  "quem": "junior",
+  "n": 10,
+  "texto": "Nos negócios, o Nubank anunciou que vai recomprar 2 bilhões de dólares em ações e quer chegar, até 2031, a um lucro de mais de 40% sobre o dinheiro dos acionistas. O banco tem 143 milhões de clientes, e as ações subiram mais de 6%.",
+  "secao": "Negócios",
+  "antes": "Maressa: … Cada notícia é conferida em pelo menos 2 fontes, e as matérias completas, com os detalhes, estão no site. Voltando às notícias."
+ },
+ {
+  "quem": "maressa",
+  "n": 11,
+  "texto": "Em tecnologia, a Samsung negocia a compra da americana Modexus, que faz sistemas de refrigeração para data centers, por cerca de 15 bilhões de dólares. Seria a maior compra no exterior já feita por uma empresa da Coreia do Sul. Data center é o prédio cheio de computadores que faz a inteligência artificial funcionar, e ele esquenta muito. O negócio ainda não está fechado.",
+  "secao": "Tecnologia",
+  "antes": "Junior: … O banco tem 143 milhões de clientes, e as ações subiram mais de 6%."
+ },
+ {
+  "quem": "junior",
+  "n": 11,
+  "texto": "Em publicidade, uma pesquisa com 884 profissionais mostrou que a agência AlmapBBDO assumiu a liderança em reputação no mercado brasileiro. Ela tomou o lugar da Africa, que estava na frente desde 2016. A Africa continua como a mais criativa.",
+  "secao": "Marketing",
+  "antes": "Maressa: … Data center é o prédio cheio de computadores que faz a inteligência artificial funcionar, e ele esquenta muito. O negócio ainda não está fechado."
+ },
+ {
+  "quem": "maressa",
+  "n": 12,
+  "texto": "Na moda, a marca de calçados Alexandre Birman vai transformar retalhos de couro em arte. O designer Humberto Campana vai escolher as sobras da fábrica e criar peças únicas. A estreia está marcada para abril de 2027, na semana de design de Milão. Depois, as obras serão leiloadas, e toda a renda será doada para uma causa.",
+  "secao": "Moda",
+  "antes": "Junior: … Ela tomou o lugar da Africa, que estava na frente desde 2016. A Africa continua como a mais criativa."
+ },
+ {
+  "quem": "junior",
+  "n": 12,
+  "texto": "Nos games, o The Game Awards entrega os prêmios hoje, às 21h30, no horário de Brasília. O GTA 6 lidera, com 8 indicações. E como o prêmio escolhe os vencedores? Mais de 100 sites e criadores de conteúdo indicam os jogos, e cada site tem um voto só. O vencedor sai de uma conta: 90% do voto desse grupo e 10% do voto do público. O apresentador do evento, o Geoff Keighley, não vota. O GTA 6 só entrou porque o prêmio aceita jogos lançados até 20 de novembro, e ele chegou às lojas no dia 19. As regras completas estão no site.",
+  "secao": "Games",
+  "antes": "Maressa: … Depois, as obras serão leiloadas, e toda a renda será doada para uma causa."
+ },
+ {
+  "quem": "maressa",
+  "n": 13,
+  "texto": "No editorial de hoje: dar voto de confiança a um ministro é aceitar esperar, mas esperar tem prazo. Com o Neves.",
+  "secao": "Editorial",
+  "antes": "Junior: … O GTA 6 só entrou porque o prêmio aceita jogos lançados até 20 de novembro, e ele chegou às lojas no dia 19. As regras completas estão no site."
+ },
+ {
+  "quem": "junior",
+  "n": 13,
+  "texto": "Um voto de confiança é um empréstimo de paciência. O Flávio Bolsonaro ofereceu o dele ao Trabuco, e o Trabuco disse que o equilíbrio das contas nunca é obra acabada. Os dois falam, no fundo, de tempo. Só que o contribuinte não empresta paciência, paga em dinheiro. O pacote tem impacto estimado de 100,4 bilhões de reais em 2027, e o relator muda as regras a cada dia: a renda do campo saiu do imposto mínimo, o imposto sobre investimentos entrou e o corte nas emendas caiu de 30% para 10%. Esperar o futuro ministro é razoável. Esperar sem meta, sem data e sem corte de gasto não é confiança, é aposta com o dinheiro dos outros. O editorial completo está no site.",
+  "antes": "Maressa: No editorial de hoje: dar voto de confiança a um ministro é aceitar esperar, mas esperar tem prazo. Com o Neves."
+ },
+ {
+  "quem": "junior",
+  "n": 14,
+  "texto": "A Nevasca é feita com ajuda de inteligência artificial, e o passo a passo está na página Como fazemos, no site. Siga o jornal no X e no canal do WhatsApp, e procure este programa no Spotify, para começar o dia sabendo do que importa.",
+  "antes": "Junior: … Esperar sem meta, sem data e sem corte de gasto não é confiança, é aposta com o dinheiro dos outros. O editorial completo está no site."
+ },
+ {
+  "quem": "maressa",
+  "n": 14,
+  "texto": "Obrigada pela companhia e até amanhã!",
+  "antes": "Junior: … Siga o jornal no X e no canal do WhatsApp, e procure este programa no Spotify, para começar o dia sabendo do que importa."
+ }
+]
