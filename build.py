@@ -305,6 +305,39 @@ def corpo(artigo):
     return "".join(blocos)
 
 
+def outras_colunas(pid):
+    """Lista estática (links reais /m/coluna-...) das outras colunas de O Doido Sensato,
+    da mais nova para a mais antiga, para o leitor maratonar sem depender de JavaScript."""
+    if not os.path.exists("colunas.json"):
+        return ""
+    lista = sorted(json.load(open("colunas.json", encoding="utf-8")),
+                   key=lambda c: c.get("data", ""), reverse=True)
+    itens = []
+    for c in lista:
+        if "coluna-" + c["id"] == pid:
+            continue
+        d = c.get("data", "").split("-")
+        data_br = f"{d[2]}/{d[1]}/{d[0]}" if len(d) == 3 else ""
+        itens.append(f'<li><span>{e(data_br)}</span>'
+                     f'<a href="/m/coluna-{e(c["id"])}.html">{e(c["titulo"])}</a></li>')
+    saida = ""
+    if itens:
+        saida += ('<section class="secao mais-edicao"><h3>Leia também: outras colunas de O Doido Sensato</h3>'
+                  f'<ul class="lista-ed">{"".join(itens)}</ul></section>')
+    if os.path.exists("especiais.json"):
+        esp = sorted(json.load(open("especiais.json", encoding="utf-8")),
+                     key=lambda x: x.get("data", ""), reverse=True)
+        li = []
+        for x in esp:
+            d = x.get("data", "").split("-")
+            data_br = f"{d[2]}/{d[1]}/{d[0]}" if len(d) == 3 else ""
+            li.append(f'<li><span>{e(data_br)}</span><a href="{e(x["url"])}">{e(x["titulo"])}</a></li>')
+        if li:
+            saida += ('<section class="secao mais-edicao"><h3>Matérias especiais d\'A Nevasca</h3>'
+                      f'<ul class="lista-ed">{"".join(li)}</ul></section>')
+    return saida
+
+
 def pagina(template, pid, titulo, desc, img, artigo, rotulo, data):
     url = f"{BASE}/m/{pid}.html"
     imagem = f"{BASE}/{(img or 'og.png').lstrip('/')}"
@@ -360,6 +393,8 @@ def pagina(template, pid, titulo, desc, img, artigo, rotulo, data):
                 f'<p class="kicker">{e(rotulo)}</p><h1>{e(titulo)}</h1>{linha_fina}'
                 f'{assinatura}'
                 f'{figura(artigo.get("imagem"))}<div class="corpo">{corpo(artigo)}</div>{video(artigo.get("video"))}</article>')
+    if pid.startswith("coluna-"):
+        conteudo += outras_colunas(pid)
     return substituir_conteudo(html_pagina, conteudo)
 
 

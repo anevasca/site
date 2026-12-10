@@ -774,9 +774,11 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
       var e = ed.editorial, id = "ed-"+ed.data+"-editorial";
       h += '<article class="artigo-pag editorial-pag"><div class="selo"><span>Editorial</span><em>Opinião do jornal</em></div><h1><a href="#'+id+'">'+esc(e.titulo)+'</a></h1><div class="corpo">'+ps(e.texto.slice(0,1))+'</div><p><a class="leia" href="#'+id+'">Ler editorial completo →</a></p>'+fontes(e.fontes)+'<p class="nota">Este texto expressa a posição editorial de A Nevasca.</p>'+share(id, "Editorial: "+e.titulo)+'</article>';
       h += '<section class="secao bloco-coluna"><h3>'+NOME_COLUNA+' <small>a coluna de '+AUTOR+'</small></h3><p class="epigrafe">'+EPIGRAFE+'</p><div id="lista-col"></div></section>';
+      h += '<section class="secao" id="bloco-especiais" hidden><h3>Matérias especiais d\'A Nevasca</h3><div id="lista-especiais"></div></section>';
       h += '<section class="secao"><h3>Editoriais anteriores</h3><ul class="lista-ed" id="lista-ed"><li>Carregando…</li></ul></section>';
       document.getElementById("conteudo").innerHTML = h;
       getColunas().then(function(l){ document.getElementById("lista-col").innerHTML = listaColunasHTML(l, null); });
+      getEspeciais().then(function(l){ if(l.length){ document.getElementById("lista-especiais").innerHTML = listaEspeciaisHTML(l); document.getElementById("bloco-especiais").hidden = false; } });
       getArquivo().then(function(l){
         var outros = l.filter(function(x){ return x.data !== ed.data && x.editorial; });
         document.getElementById("lista-ed").innerHTML = outros.length ? outros.map(function(x){
@@ -967,6 +969,15 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     if(listaColunas) return Promise.resolve(listaColunas);
     return fetch("colunas.json", {cache:"no-store"}).then(function(r){ return r.ok ? r.json() : []; }).catch(function(){ return []; }).then(function(l){ listaColunas = l || []; return listaColunas; });
   }
+  var listaEspeciais = null;
+  function getEspeciais(){
+    if(listaEspeciais) return Promise.resolve(listaEspeciais);
+    return fetch("especiais.json", {cache:"no-store"}).then(function(r){ return r.ok ? r.json() : []; }).catch(function(){ return []; }).then(function(l){ listaEspeciais = (l||[]).slice().sort(function(a,b){ return a.data < b.data ? 1 : -1; }); return listaEspeciais; });
+  }
+  function listaEspeciaisHTML(l){
+    if(!l.length) return "";
+    return '<ul class="lista-ed">' + l.map(function(x){ return '<li><span>'+dataBR(x.data)+'</span><a href="'+esc(x.url.replace(/^\//,""))+'">'+esc(x.titulo)+'</a></li>'; }).join("") + '</ul>';
+  }
   function dataBR(d){ var p = d.split("-"); return p[2]+"/"+p[1]+"/"+p[0]; }
   function listaColunasHTML(l, excluir){
     var x = l.filter(function(c){ return c.id !== excluir; });
@@ -984,9 +995,11 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
       '<div class="autor"><img src="img/autor/doido-neves-rosto.jpg" alt="Doido Neves" width="56" height="56" loading="lazy"><p class="assinatura">Por <strong>'+AUTOR+'</strong> · '+dataBR(c.data)+'</p></div>'+ouvirHTML(ac)+'<div class="corpo">'+ps(c.texto)+'</div>'+
       '<p class="nota">Textos assinados expressam a opinião de quem assina. '+NOME_COLUNA+' · '+EPIGRAFE+'</p>'+share(id, c.titulo+" — "+AUTOR)+comente(id)+'</article>';
     h += '<section class="secao mais-edicao"><h3>Outras colunas</h3><div id="outras-col"></div></section>';
+    h += '<section class="secao mais-edicao" id="bloco-especiais" hidden><h3>Matérias especiais d\'A Nevasca</h3><div id="lista-especiais"></div></section>';
     document.getElementById("conteudo").innerHTML = h;
     ouvirLigar(ac);
     getColunas().then(function(l){ document.getElementById("outras-col").innerHTML = listaColunasHTML(l, c.id); });
+    getEspeciais().then(function(l){ if(l.length){ document.getElementById("lista-especiais").innerHTML = listaEspeciaisHTML(l); document.getElementById("bloco-especiais").hidden = false; } });
   }
 
   var listaArquivo = null;
