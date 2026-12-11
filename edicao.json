@@ -6,25 +6,28 @@
   "indicadores": [],
   "manchete": {
     "secao": "Política",
-    "titulo": "Câmara aprova PEC do ajuste fiscal por 362 a 121 e retira três trechos",
-    "linhaFina": "Texto volta a ser promulgado; estados e municípios, campanhas e precatórios saíram do texto",
-    "resumo": "A Câmara aprovou em segundo turno a PEC 26/2026, do ajuste fiscal, por 362 votos a 121. Os deputados retiraram três trechos do texto aprovado pelo Senado.",
+    "titulo": "Congresso promulga emenda do ajuste fiscal após aprovação em dois turnos na Câmara",
+    "linhaFina": "Emenda Constitucional 143 limita o aumento de despesas quando a dívida cresce; três trechos saíram antes da votação final",
+    "resumo": "O Congresso promulgou nesta sexta-feira (11) a Emenda Constitucional 143, resultado da PEC 26/2026, após a Câmara aprovar o texto em dois turnos, segundo a Agência Câmara e a Agência Senado.",
     "texto": [
-      "A Câmara dos Deputados aprovou em segundo turno a PEC 26/2026, do ajuste fiscal, por 362 votos a 121, segundo a Agência Brasil. A proposta segue agora para promulgação.",
-      "Antes da votação final, os deputados retiraram três dispositivos do texto que tinha passado pelo Senado. O primeiro tirava do texto o limite, até 2030, para os repasses do FPE e do FPM e a complementação da União ao Fundeb. A retirada foi aprovada por 446 votos a 10.",
-      "O segundo trecho fixava um teto de 30% dos recursos do Fundo Especial de Financiamento de Campanha para doações de empresas. Ele caiu porque, embora tenha recebido 212 votos pela manutenção, não atingiu os 308 necessários.",
-      "O terceiro submetia decisões já transitadas em julgado a uma câmara de conciliação. A retirada foi aprovada por 418 votos a 14.",
-      "Segundo a Agência Brasil, pela regra que ficou, quando a dívida pública cresce em relação ao PIB, o aumento das despesas acima da inflação fica limitado a 1,8%, e os gastos com pessoal são corrigidos só pela inflação. O governo estima uma economia de cerca de R$ 78 bilhões por ano a partir de 2027.",
-      "O Senado já tinha aprovado a proposta com um mecanismo de corte de gastos que se aciona quando a dívida sobe, conforme a Agência Senado. A reportagem desta prévia não localizou a fonte que detalhe a data da promulgação. Essa informação fica para confirmar antes da publicação."
+      "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143, que resulta da PEC 26/2026, do ajuste fiscal, segundo a Agência Senado. A promulgação foi em sessão solene, de acordo com a Agência Câmara.",
+      "Antes, a Câmara aprovou a proposta em dois turnos. Na votação de segundo turno, o placar foi de 362 votos a 121, segundo a Agência Brasil. Os deputados retiraram três trechos do texto que tinha passado pelo Senado: os repasses do FPE, do FPM e do Fundeb; o teto de 30% para doações de empresas ao fundo eleitoral; e o trecho sobre precatórios transitados em julgado.",
+      "Pela regra aprovada, quando a dívida pública cresce em relação ao PIB, o aumento das despesas acima da inflação fica limitado a 1,8%, e os gastos com pessoal são corrigidos só pela inflação, informa a Agência Brasil.",
+      "A Agência Senado cita uma projeção de até R$ 1 trilhão de economia em dez anos, segundo o relator na Câmara, deputado Mauro Benevides Filho. A própria página apresenta o número como projeção, não como valor garantido.",
+      "Esta matéria tem duas fontes oficiais: Agência Câmara e Agência Senado. A reportagem da Agência Câmara não informa o horário da votação. A página mostra uma imagem de 10/12 para o primeiro turno, e isso precisa ser conferido antes da publicação."
     ],
     "fontes": [
       {
-        "nome": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/limite-de-repasse-para-estados-e-municipios-fica-fora-do-ajuste-fiscal"
+        "nome": "Agência Câmara",
+        "url": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-proposta-foi-promulgada-nesta-sexta-feira"
       },
       {
         "nome": "Agência Senado",
-        "url": "https://www12.senado.leg.br/noticias/videos/2026/12/aprovada-pec-do-ajuste-fiscal-que-aciona-corte-de-gastos-se-a-divida-publica-subir"
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos"
+      },
+      {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/limite-de-repasse-para-estados-e-municipios-fica-fora-do-ajuste-fiscal"
       }
     ]
   },
@@ -37,6 +40,23 @@
     ]
   },
   "destaques": [
+    {
+      "secao": "Economia",
+      "titulo": "IPCA de novembro sobe 0,36% e acumulado em 12 meses chega a 4,82%",
+      "linhaFina": "Alimentação puxa a alta; tomate subiu com a falta de oferta, segundo o IBGE",
+      "resumo": "O IPCA de novembro foi de 0,36%, e o acumulado em 12 meses chegou a 4,82%, segundo o IBGE, conforme a Agência Brasil.",
+      "texto": [
+        "O IPCA de novembro foi de 0,36%, e o acumulado em 12 meses chegou a 4,82%, segundo o IBGE, de acordo com a Agência Brasil.",
+        "O gerente da pesquisa, Fernando Gonçalves, atribuiu a alta do tomate a fatores climáticos. A frase citada é: \"O clima atrasou a maturação do tomate, reduzindo a oferta\". Ele também disse que nas carnes houve redução de oferta.",
+        "Esta matéria tem uma fonte: a Agência Brasil, que reproduz o dado do IBGE. A segunda fonte ainda não foi confrontada, e a matéria só deve ir ao ar com essa ressalva."
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos"
+        }
+      ]
+    },
     {
       "secao": "Economia",
       "titulo": "CMN libera mais R$ 1 bilhão em crédito para estados e municípios",
@@ -70,23 +90,6 @@
         {
           "nome": "Agência Brasil",
           "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo"
-        }
-      ]
-    },
-    {
-      "secao": "Economia",
-      "titulo": "Governo bloqueou mais de 126 mil sites de apostas ilegais em 2026",
-      "linhaFina": "Balanço do Ministério da Justiça também soma 383 aplicativos removidos no ano",
-      "resumo": "O Ministério da Justiça informou, em balanço divulgado na sexta-feira (11), o bloqueio de mais de 126 mil sites irregulares de apostas em 2026.",
-      "texto": [
-        "O governo federal, por meio do Ministério da Justiça e Segurança Pública, informou em balanço divulgado nesta sexta-feira (11) o bloqueio de mais de 126 mil sites irregulares de apostas ao longo de 2026, segundo a Agência Brasil. Além dos sites, foram removidos 383 aplicativos no período.",
-        "O balanço cobre o ano inteiro. Entre 25 de setembro e 7 de dezembro, segundo a mesma reportagem, foram bloqueados 87.692 endereços eletrônicos e retirados 183 aplicativos.",
-        "Esta matéria tem uma fonte só: a Agência Brasil, que reproduz o balanço oficial. A segunda fonte ainda não foi confrontada, e a matéria só deve ir ao ar com essa ressalva."
-      ],
-      "fontes": [
-        {
-          "nome": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-bloqueou-mais-de-126-mil-sites-de-apostas-ilegais-em-2026"
         }
       ]
     }
