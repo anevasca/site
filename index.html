@@ -683,7 +683,6 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     var novo = ed.data >= "2026-12-02", nPar = ed.data === "2026-11-26" ? 5 : (novo ? 2 : 3);
     var h = aviso(ed) + '<div id="urgente"></div>' + indicadores(ed);
     if(ed.data === "2026-11-26") h += '<aside class="chamada-especial"><p class="kicker">Especial · Por Junior Neves</p><h2><a href="especial-acao-de-gracas.html">Dia de Ação de Graças: onde vive, o que come e por que agradece</a></h2><p>Das mesas dos Estados Unidos a uma igreja em Tupã, uma reportagem sobre as origens da celebração e suas raízes na fé cristã.</p></aside>';
-    h += '<div class="wrap"><style>#destaque-coluna .destaque-coluna{display:grid;grid-template-columns:200px 1fr;gap:22px;align-items:center;margin:20px 0 0}#destaque-coluna .retrato{margin:0}@media(max-width:640px){#destaque-coluna .destaque-coluna{grid-template-columns:1fr}}</style><div id="destaque-coluna"></div></div>';
     h += '<section class="capa">';
     h += '<div class="col">' + (ed.destaques||[]).map(function(x, i){
       var id = pre + "destaque-" + (i+1);
@@ -696,7 +695,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
          ps(m.texto.slice(0,nPar)) + '</div>' + grafico(m.grafico) + (m.texto.length>nPar?'<p class="leia"><a href="#'+pre+'manchete">Leia a matéria completa →</a></p>':'') + fontes(m.fontes) + share(pre+"manchete", m.titulo) + '</article></div>';
     var resumoEd = e.texto[0];
     h += '<div class="col"><aside class="editorial"><div class="selo"><span>Editorial</span><em>Opinião do jornal</em></div><h2><a href="#'+pre+'editorial">'+esc(e.titulo)+'</a></h2><p>'+esc(resumoEd)+'</p>'+
-         '<a class="leia" href="#'+pre+'editorial">Ler o editorial completo →</a></aside></div>';
+         '<a class="leia" href="#'+pre+'editorial">Ler o editorial completo →</a></aside><div id="destaque-coluna"></div></div>';
     h += '</section>';
     h += '<div id="podcast-capa"></div>';
     h += '<div id="ultimas-capa"></div>';
