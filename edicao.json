@@ -72,6 +72,23 @@
           "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo"
         }
       ]
+    },
+    {
+      "secao": "Economia",
+      "titulo": "Governo bloqueou mais de 126 mil sites de apostas ilegais em 2026",
+      "linhaFina": "Balanço do Ministério da Justiça também soma 383 aplicativos removidos no ano",
+      "resumo": "O Ministério da Justiça informou, em balanço divulgado na sexta-feira (11), o bloqueio de mais de 126 mil sites irregulares de apostas em 2026.",
+      "texto": [
+        "O governo federal, por meio do Ministério da Justiça e Segurança Pública, informou em balanço divulgado nesta sexta-feira (11) o bloqueio de mais de 126 mil sites irregulares de apostas ao longo de 2026, segundo a Agência Brasil. Além dos sites, foram removidos 383 aplicativos no período.",
+        "O balanço cobre o ano inteiro. Entre 25 de setembro e 7 de dezembro, segundo a mesma reportagem, foram bloqueados 87.692 endereços eletrônicos e retirados 183 aplicativos.",
+        "Esta matéria tem uma fonte só: a Agência Brasil, que reproduz o balanço oficial. A segunda fonte ainda não foi confrontada, e a matéria só deve ir ao ar com essa ressalva."
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-bloqueou-mais-de-126-mil-sites-de-apostas-ilegais-em-2026"
+        }
+      ]
     }
   ],
   "politica": [],
