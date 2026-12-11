@@ -462,7 +462,14 @@
           "nome": "games.gg",
           "url": "https://games.gg/news/everything-announced-at-the-game-awards-2026/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-12-cultura-1.jpg",
+        "legenda": "Lady Gaga como a vilã Aurelia Vanderhoff no trailer World on the Brink, de The Witcher 4, exibido no The Game Awards 2026.",
+        "credito": "Reprodução/CD Projekt Red",
+        "origem": "https://www.thecdprojekt.com/",
+        "rotuloLicenca": "Material promocional oficial"
+      }
     }
   ],
   "breves": [
