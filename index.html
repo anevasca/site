@@ -1191,8 +1191,18 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   }
 
   function paginaColunistas(){
-    document.getElementById("conteudo").innerHTML = '<header class="cab-secao"><h1>Colunistas</h1><p>Colunas de A Nevasca</p></header><section class="secao bloco-coluna"><div id="lista-col"></div></section>';
-    getColunas().then(function(l){ document.getElementById("lista-col").innerHTML = listaColunasHTML(l, null); });
+    var vaga = '<article class="colp-card vaga"><div class="colp-foto silhueta"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="42" r="26" fill="#8c8576"/><path d="M14 118c0-28 20-46 46-46s46 18 46 46z" fill="#8c8576"/></svg></div><h2 class="colp-nome">Em breve</h2><p class="colp-bio">Espaço reservado para o próximo colunista.</p></article>';
+    document.getElementById("conteudo").innerHTML = '<header class="cab-secao"><h1>Colunistas</h1><p>Opiniões assinadas, com periodicidade própria de cada coluna.</p></header>' +
+      '<style>.colp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin:24px 0 40px}.colp-card{background:var(--azul);color:#f5f1e6;padding:18px}.colp-card.vaga{background:#f1eee4;color:#121212;border:1px solid #d9d6cc}.colp-foto{display:block;aspect-ratio:4/3;overflow:hidden;border:2px solid #d9d6cc;margin-bottom:14px;background:#e6e1d4}.colp-foto img{width:100%;height:100%;object-fit:cover;display:block}.colp-foto.silhueta{display:flex;align-items:center;justify-content:center}.colp-foto.silhueta svg{width:45%;height:auto}.colp-kicker{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.14em;color:#e6c995;margin:0 0 6px}.colp-nome{font-family:var(--titulo);font-size:24px;font-weight:900;margin:0 0 6px;line-height:1.15}.colp-nome a{color:#fff;text-decoration:none}.colp-meta{font:600 12px var(--sans);color:#b8c2d6;margin:0 0 10px}.colp-bio{font-size:15px;color:#e8e3d4;margin:0 0 8px}.colp-card.vaga .colp-bio{color:#5a5a5a}.colp-tag{display:inline-block;font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.1em;background:#e6c995;color:#1b2a44;padding:3px 8px;margin-top:4px}</style>' +
+      '<section class="colp-grid" id="colp-grid">' + vaga + vaga + '</section>';
+    getColunas().then(function(l){
+      var hil = l.filter(function(c){ return c.autor === "Hil Zapf"; })[0];
+      var doido = l.filter(function(c){ return !c.autor; })[0];
+      var dId = doido ? esc(doido.id) : '';
+      var cards = '<article class="colp-card"><a class="colp-foto" href="#coluna-'+dId+'"><img src="img/autor/doido-neves-quadrado.jpg" alt="Doido Neves com a caneca A Nevasca" style="object-position:50% 20%"></a><p class="colp-kicker">O Doido Sensato</p><h2 class="colp-nome"><a href="#coluna-'+dId+'">Doido Neves</a></h2><p class="colp-meta">Coluna semanal · publicada às quartas-feiras</p><p class="colp-bio">Publicitário, designer e gamer. Metaleiro aposentado e fã de Tolkien.</p><p class="colp-bio">Editor-chefe e CEO do A Nevasca. Marido, pai e pecador em estado de regeneração!</p></article>';
+      if(hil) cards += '<article class="colp-card"><a class="colp-foto" href="#coluna-'+esc(hil.id)+'"><img src="'+(hil.foto||'img/autor/hil-zapf.png')+'" alt="Hil Zapf" style="object-position:50% 0%"></a><p class="colp-kicker">Além do Código</p><h2 class="colp-nome"><a href="#coluna-'+esc(hil.id)+'">Hil Zapf</a></h2><p class="colp-meta">Coluna mensal · estreia sábado, 12/12 (edição nº 25)</p><p class="colp-bio">Desenvolvedor de software, escreve sobre IA e tecnologia. Criador do Devotio e do Neon Maze.</p><span class="colp-tag">Estreia 12/12</span></article>';
+      document.getElementById("colp-grid").innerHTML = cards + vaga + vaga;
+    });
   }
   function paginaEspeciais(){
     document.getElementById("conteudo").innerHTML = '<header class="cab-secao"><h1>Especial</h1><p>Matérias especiais d\'A Nevasca</p></header><section class="secao"><div id="lista-especiais"></div></section>';
