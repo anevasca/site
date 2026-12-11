@@ -135,9 +135,15 @@ def validar_edicao_json():
     novas = ["tecnologia", "negocios", "marketing", "moda", "filosofia"]
     data_ed = str(ed.get("data", ""))
     if data_ed >= "2026-12-05":
+        # Exceção explícita do editor: "secoesSemMateria": {"tecnologia": "motivo"}.
+        # A seção continua vazia, mas o motivo fica registrado e aparece como aviso.
+        dispensas = ed.get("secoesSemMateria", {}) or {}
         for k in ["tecnologia", "negocios", "marketing", "moda"]:
             if not ed.get(k):
-                erro(f"edicao.json: a coluna '{k}' precisa de pelo menos 1 matéria")
+                if k in dispensas and str(dispensas[k]).strip():
+                    aviso(f"edicao.json: coluna '{k}' sem matéria, dispensada pelo editor: {dispensas[k]}")
+                else:
+                    erro(f"edicao.json: a coluna '{k}' precisa de pelo menos 1 matéria (ou justificativa em 'secoesSemMateria')")
         try:
             sexta = datetime.date.fromisoformat(data_ed).weekday() == 4
         except ValueError:

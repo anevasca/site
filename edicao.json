@@ -104,5 +104,11 @@
       "Pedido de investigação. Não é acusação. Abre a possibilidade de a Polícia Federal apurar fatos, e a apuração pode concluir que não houve crime."
     ]
   },
-  "breves": []
+  "breves": [],
+  "secoesSemMateria": {
+    "tecnologia": "Sem matéria nova checada em duas fontes nesta prévia; a seção será preenchida ou dispensada pelo editor antes da aprovação.",
+    "negocios": "Sem matéria nova checada em duas fontes nesta prévia; a seção será preenchida ou dispensada pelo editor antes da aprovação.",
+    "marketing": "Sem matéria nova checada em duas fontes nesta prévia; a seção será preenchida ou dispensada pelo editor antes da aprovação.",
+    "moda": "Sem matéria nova checada em duas fontes nesta prévia; a seção será preenchida ou dispensada pelo editor antes da aprovação."
+  }
 }
