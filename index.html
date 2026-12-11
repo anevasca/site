@@ -757,7 +757,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
       var el = document.getElementById("destaque-coluna"); if(!c || !el) return;
       var u = '#coluna-'+esc(c.id);
       el.innerHTML = '<aside class="destaque-coluna"><a class="retrato" href="'+u+'"><img src="img/autor/doido-neves.jpg" alt="Doido Neves, autor da coluna" loading="lazy"></a>'+
-        '<div><p class="kicker">'+NOME_COLUNA+' · A coluna de '+AUTOR+'</p><h2><a href="'+u+'">'+esc(c.titulo)+'</a></h2>'+
+        '<div><p class="kicker">'+(c.secao||NOME_COLUNA)+' · A coluna de '+(c.autor||AUTOR)+'</p><h2><a href="'+u+'">'+esc(c.titulo)+'</a></h2>'+
         (c.linhaFina?'<p class="fina">'+esc(c.linhaFina)+'</p>':'')+'<p class="por">Por '+AUTOR+' · '+dataBR(c.data)+'</p>'+
         '<a class="ler" href="'+u+'">Ler a coluna →</a></div></aside>';
     });
@@ -998,10 +998,11 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("topo-data").innerHTML = "<strong>"+NOME_COLUNA+"</strong>";
     document.getElementById("topo-atual").textContent = ""; document.getElementById("ed-num").textContent = "";
     var id = "coluna-" + c.id, ac = {id:id, titulo:c.titulo, fina:c.linhaFina, texto:c.texto, voz:c.voz||"Antonio"};
-    var h = '<article class="artigo-pag coluna-pag"><p class="migalha"><a href="#hoje">Capa</a> › <a href="#opiniao">Opinião</a> › '+NOME_COLUNA+'</p>'+
-      '<div class="selo azul"><span>Coluna</span><em>'+NOME_COLUNA+'</em></div><h1>'+esc(c.titulo)+'</h1>'+(c.linhaFina?'<p class="fina">'+esc(c.linhaFina)+'</p>':'')+
-      '<div class="autor"><img src="img/autor/doido-neves-rosto.jpg" alt="Doido Neves" width="56" height="56" loading="lazy"><p class="assinatura">Por <strong>'+AUTOR+'</strong> · '+dataBR(c.data)+'</p></div>'+ouvirHTML(ac)+'<div class="corpo">'+ps(c.texto)+'</div>'+
-      '<p class="nota">Textos assinados expressam a opinião de quem assina. '+NOME_COLUNA+' · '+EPIGRAFE+'</p>'+share(id, c.titulo+" — "+AUTOR)+comente(id)+'</article>';
+    var NOME_C = c.secao || NOME_COLUNA, AUTOR_C = c.autor || AUTOR;
+    var h = '<article class="artigo-pag coluna-pag"><p class="migalha"><a href="#hoje">Capa</a> › <a href="#opiniao">Opinião</a> › '+NOME_C+'</p>'+
+      '<div class="selo azul"><span>Coluna</span><em>'+NOME_C+'</em></div><h1>'+esc(c.titulo)+'</h1>'+(c.linhaFina?'<p class="fina">'+esc(c.linhaFina)+'</p>':'')+
+      '<div class="autor"><img src="img/autor/doido-neves-rosto.jpg" alt="'+AUTOR_C+'" width="56" height="56" loading="lazy"><p class="assinatura">Por <strong>'+AUTOR_C+'</strong> · '+dataBR(c.data)+'</p></div>'+ouvirHTML(ac)+'<div class="corpo">'+ps(c.texto)+'</div>'+
+      '<p class="nota">Textos assinados expressam a opinião de quem assina. '+NOME_C+' · '+EPIGRAFE+'</p>'+share(id, c.titulo+" — "+AUTOR_C)+comente(id)+'</article>';
     h += '<section class="secao mais-edicao"><h3>Outras colunas</h3><div id="outras-col"></div></section>';
     h += '<section class="secao mais-edicao" id="bloco-especiais" hidden><h3>Matérias especiais d\'A Nevasca</h3><div id="lista-especiais"></div></section>';
     document.getElementById("conteudo").innerHTML = h;
