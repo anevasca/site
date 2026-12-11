@@ -3,7 +3,28 @@
   "dataExtenso": "Sábado, 12 de dezembro de 2026",
   "numero": 25,
   "atualizadoEm": "11/12/2026, prévia (Brasília)",
-  "indicadores": [],
+  "indicadores": [
+    {
+      "rotulo": "Dólar",
+      "valor": "R$ 5,7503",
+      "nota": "-0,54% em 11/12; +0,74% na semana (Agência Brasil)"
+    },
+    {
+      "rotulo": "Ibovespa",
+      "valor": "165.174,38 pontos",
+      "nota": "-0,24% em 11/12; -3% na semana (Agência Brasil)"
+    },
+    {
+      "rotulo": "IPCA em 12 meses",
+      "valor": "4,82%",
+      "nota": "Novembro: 0,36% (IBGE, Agência Brasil)"
+    },
+    {
+      "rotulo": "Emenda do ajuste",
+      "valor": "EC 143/2026",
+      "nota": "Promulgada em 11/12 (Agência Senado)"
+    }
+  ],
   "manchete": {
     "secao": "Política",
     "titulo": "Congresso promulga emenda do ajuste fiscal após aprovação em dois turnos na Câmara",
