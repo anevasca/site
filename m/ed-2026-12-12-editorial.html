@@ -602,6 +602,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   function nav(ed, ativa){
     var itens = [["capa","Capa",ed?linkCapa(ed):"#hoje"]];
     Object.keys(SECOES).forEach(function(k){ if((k==="cultura" || NOVAS.indexOf(k)>=0) && !(ed && ed[k] && ed[k].length)) return; itens.push([k, SECOES[k].nome, ed?linkSecao(ed,k):"#"+k]); });
+    itens.push(["colunistas","Colunistas","#colunistas"],["especial","Especial","#especial"]);
     itens.push(["arquivo","Arquivo","#arquivo"],["criterios","Critérios","#criterios"],["como-fazemos","Como fazemos","#como-fazemos"]);
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
@@ -769,9 +770,9 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
       var c = l.filter(function(x){ return x.data === ed.data; })[0] || (ed.data === hoje ? l[0] : null);
       var el = document.getElementById("destaque-coluna"); if(!c || !el) return;
       var u = '#coluna-'+esc(c.id);
-      el.innerHTML = '<aside class="destaque-coluna"><a class="retrato" href="'+u+'"><img src="img/autor/doido-neves.jpg" alt="Doido Neves, autor da coluna" loading="lazy"></a>'+
-        '<div><p class="kicker">'+NOME_COLUNA+' · A coluna de '+AUTOR+'</p><h2><a href="'+u+'">'+esc(c.titulo)+'</a></h2>'+
-        (c.linhaFina?'<p class="fina">'+esc(c.linhaFina)+'</p>':'')+'<p class="por">Por '+AUTOR+' · '+dataBR(c.data)+'</p>'+
+      el.innerHTML = '<aside class="destaque-coluna"><a class="retrato" href="'+u+'"><img src="'+(c.foto||'img/autor/doido-neves.jpg')+'" alt="'+(c.autor||'Doido Neves')+', autor da coluna" loading="lazy"></a>'+
+        '<div><p class="kicker">'+(c.secao||NOME_COLUNA)+' · A coluna de '+(c.autor||AUTOR)+'</p><h2><a href="'+u+'">'+esc(c.titulo)+'</a></h2>'+
+        (c.linhaFina?'<p class="fina">'+esc(c.linhaFina)+'</p>':'')+'<p class="por">Por '+(c.autor||AUTOR)+' · '+dataBR(c.data)+'</p>'+
         '<a class="ler" href="'+u+'">Ler a coluna →</a></div></aside>';
     });
   }
@@ -794,8 +795,8 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     if(aba === "opiniao"){
       var e = ed.editorial, id = "ed-"+ed.data+"-editorial";
       h += '<article class="artigo-pag editorial-pag"><div class="selo"><span>Editorial</span><em>Opinião do jornal</em></div><h1><a href="#'+id+'">'+esc(e.titulo)+'</a></h1><div class="corpo">'+ps(e.texto.slice(0,1))+'</div><p><a class="leia" href="#'+id+'">Ler editorial completo →</a></p>'+fontes(e.fontes)+'<p class="nota">Este texto expressa a posição editorial de A Nevasca.</p>'+share(id, "Editorial: "+e.titulo)+'</article>';
-      h += '<section class="secao bloco-coluna"><h3>'+NOME_COLUNA+' <small>a coluna de '+AUTOR+'</small></h3><p class="epigrafe">'+EPIGRAFE+'</p><div id="lista-col"></div></section>';
       h += '<section class="secao" id="bloco-especiais" hidden><h3>Matérias especiais d\'A Nevasca</h3><div id="lista-especiais"></div></section>';
+      h += '<section class="secao bloco-coluna"><h3>'+NOME_COLUNA+' <small>a coluna de '+AUTOR+'</small></h3><p class="epigrafe">'+EPIGRAFE+'</p><div id="lista-col"></div></section>';
       h += '<section class="secao"><h3>Editoriais anteriores</h3><ul class="lista-ed" id="lista-ed"><li>Carregando…</li></ul></section>';
       document.getElementById("conteudo").innerHTML = h;
       getColunas().then(function(l){ document.getElementById("lista-col").innerHTML = listaColunasHTML(l, null); });
@@ -1011,10 +1012,12 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("topo-data").innerHTML = "<strong>"+NOME_COLUNA+"</strong>";
     document.getElementById("topo-atual").textContent = ""; document.getElementById("ed-num").textContent = "";
     var id = "coluna-" + c.id, ac = {id:id, titulo:c.titulo, fina:c.linhaFina, texto:c.texto, voz:c.voz||"Antonio"};
-    var h = '<article class="artigo-pag coluna-pag"><p class="migalha"><a href="#hoje">Capa</a> › <a href="#opiniao">Opinião</a> › '+NOME_COLUNA+'</p>'+
-      '<div class="selo azul"><span>Coluna</span><em>'+NOME_COLUNA+'</em></div><h1>'+esc(c.titulo)+'</h1>'+(c.linhaFina?'<p class="fina">'+esc(c.linhaFina)+'</p>':'')+
-      '<div class="autor"><img src="img/autor/doido-neves-rosto.jpg" alt="Doido Neves" width="56" height="56" loading="lazy"><p class="assinatura">Por <strong>'+AUTOR+'</strong> · '+dataBR(c.data)+'</p></div>'+ouvirHTML(ac)+'<div class="corpo">'+ps(c.texto)+'</div>'+
-      '<p class="nota">Textos assinados expressam a opinião de quem assina. '+NOME_COLUNA+' · '+EPIGRAFE+'</p>'+share(id, c.titulo+" — "+AUTOR)+comente(id)+'</article>';
+    var NOME_C = c.secao || NOME_COLUNA, AUTOR_C = c.autor || AUTOR;
+    var h = '<article class="artigo-pag coluna-pag"><p class="migalha"><a href="#hoje">Capa</a> › <a href="#opiniao">Opinião</a> › '+NOME_C+'</p>'+
+    '<p class="sala-voltar" style="margin:0 0 16px"><a href="#sala-'+(c.autor==="Hil Zapf"?"hil":"doido")+'">← Voltar à sala do colunista</a></p>'+
+      '<div class="selo azul"><span>Coluna</span><em>'+NOME_C+'</em></div><h1>'+esc(c.titulo)+'</h1>'+(c.linhaFina?'<p class="fina">'+esc(c.linhaFina)+'</p>':'')+
+      '<div class="autor"><img src="'+(c.foto||'img/autor/doido-neves-rosto.jpg')+'" alt="'+AUTOR_C+'" width="56" height="56" loading="lazy"><p class="assinatura">Por <strong>'+AUTOR_C+'</strong> · '+dataBR(c.data)+'</p></div>'+ouvirHTML(ac)+'<div class="corpo">'+ps(c.texto)+'</div>'+
+      '<p class="nota">Textos assinados expressam a opinião de quem assina. '+NOME_C+' · '+EPIGRAFE+'</p>'+share(id, c.titulo+" — "+AUTOR_C)+comente(id)+'</article>';
     h += '<section class="secao mais-edicao"><h3>Outras colunas</h3><div id="outras-col"></div></section>';
     h += '<section class="secao mais-edicao" id="bloco-especiais" hidden><h3>Matérias especiais d\'A Nevasca</h3><div id="lista-especiais"></div></section>';
     document.getElementById("conteudo").innerHTML = h;
@@ -1201,6 +1204,39 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     }).catch(function(){ alvo.innerHTML = '<div class="carregando">Não foi possível carregar o painel.</div>'; });
   }
 
+  function paginaColunistas(){
+    var vaga = '<article class="colp-card vaga"><div class="colp-foto silhueta"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="42" r="26" fill="#8c8576"/><path d="M14 118c0-28 20-46 46-46s46 18 46 46z" fill="#8c8576"/></svg></div><h2 class="colp-nome">Em breve</h2><p class="colp-bio">Espaço reservado para o próximo colunista.</p></article>';
+    document.getElementById("conteudo").innerHTML = '<header class="cab-secao"><h1>Colunistas</h1><p>Opiniões assinadas, com periodicidade própria de cada coluna.</p></header>' +
+      '<style>.colp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin:24px 0 40px}.colp-card{background:var(--azul);color:#f5f1e6;padding:18px}.colp-card.vaga{background:#f1eee4;color:#121212;border:1px solid #d9d6cc}.colp-foto{display:block;aspect-ratio:4/3;overflow:hidden;border:2px solid #d9d6cc;margin-bottom:14px;background:#e6e1d4}.colp-foto img{width:100%;height:100%;object-fit:cover;display:block}.colp-foto.silhueta{display:flex;align-items:center;justify-content:center}.colp-foto.silhueta svg{width:45%;height:auto}.colp-kicker{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.14em;color:#e6c995;margin:0 0 6px}.colp-nome{font-family:var(--titulo);font-size:24px;font-weight:900;margin:0 0 6px;line-height:1.15}.colp-nome a{color:#fff;text-decoration:none}.colp-meta{font:600 12px var(--sans);color:#b8c2d6;margin:0 0 10px}.colp-bio{font-size:15px;color:#e8e3d4;margin:0 0 8px}.colp-card.vaga .colp-bio{color:#5a5a5a}.colp-tag{display:inline-block;font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.1em;background:#e6c995;color:#1b2a44;padding:3px 8px;margin-top:4px}</style>' +
+      '<section class="colp-grid" id="colp-grid">' + vaga + vaga + '</section>';
+    getColunas().then(function(l){
+      var hil = l.filter(function(c){ return c.autor === "Hil Zapf"; })[0];
+      var doido = l.filter(function(c){ return !c.autor; })[0];
+      var dId = doido ? esc(doido.id) : '';
+      var cards = '<article class="colp-card"><a class="colp-foto" href="#sala-doido"><img src="img/autor/doido-neves-quadrado.jpg" alt="Doido Neves com a caneca A Nevasca" style="object-position:50% 20%"></a><p class="colp-kicker">O Doido Sensato</p><h2 class="colp-nome"><a href="#sala-doido">Doido Neves</a></h2><p class="colp-meta">Coluna semanal · publicada às quartas-feiras</p><p class="colp-bio">Publicitário, designer e gamer. Metaleiro aposentado e fã de Tolkien.</p><p class="colp-bio">Editor-chefe e CEO do A Nevasca. Marido, pai e pecador em estado de regeneração!</p></article>';
+      if(hil) cards += '<article class="colp-card"><a class="colp-foto" href="#sala-hil"><img src="'+(hil.foto||'img/autor/hil-zapf.png')+'" alt="Hil Zapf" style="object-position:50% 0%"></a><p class="colp-kicker">Além do Código</p><h2 class="colp-nome"><a href="#sala-hil">Hil Zapf</a></h2><p class="colp-meta">Coluna mensal · estreia sábado, 12/12 (edição nº 25)</p><p class="colp-bio">Desenvolvedor de software, escreve sobre IA e tecnologia. Criador do Devotio e do Neon Maze.</p><span class="colp-tag">Estreia 12/12</span></article>';
+      document.getElementById("colp-grid").innerHTML = cards + vaga + vaga;
+    });
+  }
+  function paginaSala(quem){
+    getColunas().then(function(l){
+      var hil = quem === "hil";
+      var lista = l.filter(function(c){ return hil ? c.autor === "Hil Zapf" : !c.autor; });
+      var nome = hil ? "Hil Zapf" : "Doido Neves";
+      var kicker = hil ? "Além do Código" : "O Doido Sensato";
+      var foto = hil ? ((lista[0] && lista[0].foto) || "img/autor/hil-zapf.png") : "img/autor/doido-neves-quadrado.jpg";
+      var bio = hil ? "Desenvolvedor de software, escreve sobre IA e tecnologia. Criador do Devotio e do Neon Maze." : "Publicitário, designer e gamer. Metaleiro aposentado e fã de Tolkien. Editor-chefe e CEO do A Nevasca.";
+      var itens = lista.map(function(c){ return '<li><span>'+dataBR(c.data)+'</span><a href="#coluna-'+esc(c.id)+'">'+esc(c.titulo)+'</a></li>'; }).join("");
+      document.getElementById("conteudo").innerHTML = '<header class="cab-secao"><h1>'+nome+'</h1><p>'+kicker+'</p></header><p class="sala-voltar" style="margin:0 0 8px"><a href="#colunistas">← Voltar aos colunistas</a></p>' +
+        '<style>.sala-topo{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:center;margin:24px 0 32px;background:var(--azul);color:#f5f1e6;padding:18px}.sala-topo img{width:100%;aspect-ratio:4/5;object-fit:cover;border:2px solid #d9d6cc;display:block}.sala-topo p{font-size:17px;margin:0 0 10px}.sala-topo .sala-kicker{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.14em;color:#e6c995}@media(max-width:640px){.sala-topo{grid-template-columns:1fr}}</style>' +
+        '<section class="sala"><div class="sala-topo"><img src="'+foto+'" alt="'+nome+'"><div><p class="sala-kicker">'+kicker+'</p><h2 style="font-family:var(--titulo);font-size:28px;margin:4px 0 8px;color:#fff">'+nome+'</h2><p>'+bio+'</p></div></div>' +
+        '<h3>Artigos</h3><ul class="lista-ed">'+(itens || '<li>Nenhum artigo publicado ainda.</li>')+'</ul></section>';
+    });
+  }
+  function paginaEspeciais(){
+    document.getElementById("conteudo").innerHTML = '<header class="cab-secao"><h1>Especial</h1><p>Matérias especiais d\'A Nevasca</p></header><section class="secao"><div id="lista-especiais"></div></section>';
+    getEspeciais().then(function(l){ document.getElementById("lista-especiais").innerHTML = l.length ? listaEspeciaisHTML(l) : "<p>Nenhuma matéria especial publicada.</p>"; });
+  }
   function rota(){
     ouvirParar();
     var hash = (location.hash || document.body.dataset.artigo || "").replace("#", "");
@@ -1209,8 +1245,11 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
       if(hash === "arquivo"){ nav(null, "arquivo"); rodapeArquivo(null); paginaArquivo(); return; }
       if(hash.indexOf("roteiro") === 0){ nav(null, "roteiro"); rodapeArquivo(null); paginaRoteiro(hash.slice(8) || null); return; }
       if(hash.indexOf("redacao") === 0){ nav(null, "redacao"); rodapeArquivo(null); paginaRedacao(hash.slice(8) || null); return; }
+      if(hash === "colunistas"){ nav(null, "colunistas"); rodapeArquivo(null); paginaColunistas(); return; }
+      if(hash === "especial"){ nav(null, "especial"); rodapeArquivo(null); paginaEspeciais(); return; }
       if(hash === "criterios"){ nav(null, "criterios"); rodapeArquivo(null); paginaCriterios(); return; }
       if(hash === "como-fazemos"){ nav(null, "como-fazemos"); rodapeArquivo(null); paginaComoFazemos(); return; }
+      if(hash === "sala-doido" || hash === "sala-hil"){ nav(null, "colunistas"); rodapeArquivo(null); paginaSala(hash === "sala-hil" ? "hil" : "doido"); return; }
       if(hash.indexOf("coluna-") === 0){
         return getColunas().then(function(l){
           var c = l.filter(function(x){ return "coluna-"+x.id === hash; })[0];

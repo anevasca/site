@@ -2,7 +2,7 @@
   "data": "2026-12-12",
   "dataExtenso": "Sábado, 12 de dezembro de 2026",
   "numero": 25,
-  "atualizadoEm": "11/12/2026, prévia (Brasília)",
+  "atualizadoEm": "11/12/2026 21:00",
   "indicadores": [
     {
       "rotulo": "Dólar",
@@ -29,26 +29,36 @@
     "secao": "Política",
     "titulo": "Congresso promulga emenda do ajuste fiscal após aprovação em dois turnos na Câmara",
     "linhaFina": "Emenda Constitucional 143 limita o aumento de despesas quando a dívida cresce; três trechos saíram antes da votação final",
-    "resumo": "O Congresso promulgou nesta sexta-feira (11) a Emenda Constitucional 143, resultado da PEC 26/2026, após a Câmara aprovar o texto em dois turnos, segundo a Agência Câmara e a Agência Senado.",
+    "resumo": "O Congresso promulgou nesta sexta-feira (11) a Emenda Constitucional 143, do ajuste fiscal, depois de a Câmara aprovar o texto em segundo turno por 362 a 121. A regra limita a 1,8% o aumento real das despesas quando a dívida cresce.",
     "texto": [
-      "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143, que resulta da PEC 26/2026, do ajuste fiscal, segundo a Agência Senado. A promulgação foi em sessão solene, de acordo com a Agência Câmara.",
-      "Antes, a Câmara aprovou a proposta em dois turnos. Na votação de segundo turno, o placar foi de 362 votos a 121, segundo a Agência Brasil. Os deputados retiraram três trechos do texto que tinha passado pelo Senado: os repasses do FPE, do FPM e do Fundeb; o teto de 30% para doações de empresas ao fundo eleitoral; e o trecho sobre precatórios transitados em julgado.",
-      "Pela regra aprovada, quando a dívida pública cresce em relação ao PIB, o aumento das despesas acima da inflação fica limitado a 1,8%, e os gastos com pessoal são corrigidos só pela inflação, informa a Agência Brasil.",
-      "A Agência Senado cita uma projeção de até R$ 1 trilhão de economia em dez anos, segundo o relator na Câmara, deputado Mauro Benevides Filho. A própria página apresenta o número como projeção, não como valor garantido.",
-      "Esta matéria tem duas fontes oficiais: Agência Câmara e Agência Senado. A reportagem da Agência Câmara não informa o horário da votação. A página mostra uma imagem de 10/12 para o primeiro turno, e isso precisa ser conferido antes da publicação."
+      "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143, que resulta da PEC 26/2026, a proposta do ajuste fiscal do governo Lula. A promulgação foi em sessão solene, segundo a Agência Senado e a Agência Câmara. Por ser emenda à Constituição, o texto não passa por sanção nem pode ser vetado pelo presidente.",
+      "A sessão foi conduzida pelo presidente do Congresso, senador Davi Alcolumbre (União-AP), com a presença do presidente da Câmara, Hugo Motta (Republicanos-PB), e dos ministros Bruno Moretti (Planejamento), Miriam Belchior (Casa Civil) e Wolney Queiroz (Previdência), segundo O Povo.",
+      "A votação na Câmara levou dois dias. Na noite de quinta-feira (10), o texto-base passou em primeiro turno por 356 votos a 116, com 3 abstenções, e Motta adiou o segundo turno e os destaques para sexta, segundo a Gazeta do Povo. Na tarde de sexta, o segundo turno teve 362 votos a 121, com 2 abstenções. O Senado já tinha aprovado a PEC na quinta, por 66 a 8 no segundo turno.",
+      "Os deputados retiraram três trechos do texto que veio do Senado: a parte que tratava dos repasses do FPE, do FPM e do Fundeb; o teto de 30% do fundo eleitoral para doações de empresas; e o trecho sobre precatórios transitados em julgado, segundo a Agência Brasil. Como as mudanças foram só supressões, a proposta não precisou voltar ao Senado.",
+      "O centro da emenda é um gatilho de gastos. Quando a dívida pública cresce em relação ao PIB, o aumento real das despesas fica limitado a 1,8% ao ano, e os gastos com pessoal passam a ser corrigidos só pela inflação, segundo a Agência Brasil. O Povo informa que o gatilho já nasce acionado, porque a relação entre dívida e PIB cresceu nos anos anteriores.",
+      "Os números do ajuste dependem de quem faz a conta. O ministro Bruno Moretti disse na quinta-feira que o pacote perderia cerca de R$ 8 bilhões com as mudanças no Congresso, e que o ganho previsto para 2027 cairia de R$ 100 bilhões para perto de R$ 92 bilhões, segundo O Povo. Técnicos do Congresso, citados pelo mesmo jornal, estimam um impacto total de até R$ 67 bilhões. O relator na Câmara, Mauro Benevides Filho, fala em até R$ 1 trilhão de economia em dez anos, segundo a Agência Senado; o número é uma projeção.",
+      "A PEC é uma das peças do pacote fiscal enviado pelo governo no início da semana. A outra, o PL 6155/2026, que eleva tributos de bancos e big techs, foi aprovada pela Câmara na quarta-feira (9)."
     ],
     "fontes": [
-      {
-        "nome": "Agência Câmara",
-        "url": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-proposta-foi-promulgada-nesta-sexta-feira"
-      },
       {
         "nome": "Agência Senado",
         "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos"
       },
       {
+        "nome": "Agência Câmara",
+        "url": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-proposta-foi-promulgada-nesta-sexta-feira"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/camara-aprova-pec-ajuste-fiscal-segundo-turno-texto-segue-promulgacao/"
+      },
+      {
         "nome": "Agência Brasil",
         "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/limite-de-repasse-para-estados-e-municipios-fica-fora-do-ajuste-fiscal"
+      },
+      {
+        "nome": "O Povo",
+        "url": "https://www.opovo.com.br/noticias/economia/2026/12/11/congresso-conclui-promulgacao-de-pec-do-ajuste-fiscal.html"
       }
     ]
   },
@@ -64,17 +74,27 @@
     {
       "secao": "Economia",
       "titulo": "IPCA de novembro sobe 0,36% e acumulado em 12 meses chega a 4,82%",
-      "linhaFina": "Alimentação puxa a alta; tomate subiu com a falta de oferta, segundo o IBGE",
-      "resumo": "O IPCA de novembro foi de 0,36%, e o acumulado em 12 meses chegou a 4,82%, segundo o IBGE, conforme a Agência Brasil.",
+      "linhaFina": "Alimentação e bebidas subiram 1,70%, a maior alta do grupo desde abril de 2022; o tomate acumula 172% no ano",
+      "resumo": "A inflação oficial acelerou de 0,14% em outubro para 0,36% em novembro, segundo o IBGE. No ano, o IPCA soma 4,47%; em 12 meses, 4,82%. Alimentação e bebidas puxaram o índice.",
       "texto": [
-        "O IPCA de novembro foi de 0,36%, e o acumulado em 12 meses chegou a 4,82%, segundo o IBGE, de acordo com a Agência Brasil.",
-        "O gerente da pesquisa, Fernando Gonçalves, atribuiu a alta do tomate a fatores climáticos. A frase citada é: \"O clima atrasou a maturação do tomate, reduzindo a oferta\". Ele também disse que nas carnes houve redução de oferta.",
-        "Esta matéria tem uma fonte: a Agência Brasil, que reproduz o dado do IBGE. A segunda fonte ainda não foi confrontada, e a matéria só deve ir ao ar com essa ressalva."
+        "O IPCA, a inflação oficial do país, foi de 0,36% em novembro, informou o IBGE nesta sexta-feira (11). Em outubro, a taxa tinha sido de 0,14%. No ano, o índice acumula 4,47%; em 12 meses, 4,82%.",
+        "O grupo Alimentação e bebidas subiu 1,70% e respondeu sozinho por 0,36 ponto percentual do índice, segundo o instituto. Foi a maior alta do grupo desde abril de 2022, quando ele subiu 2,06%.",
+        "O tomate, com alta de 43,36% no mês, foi o item de maior impacto individual. Em 2026, o produto já acumula alta de 172,04%, de acordo com o IBGE. Carnes (3,54%) e cebola (18,40%) também subiram.",
+        "O gerente da pesquisa, Fernando Gonçalves, atribuiu a alta do tomate ao clima, que atrasou a maturação do fruto e reduziu a oferta, segundo a Agência Brasil.",
+        "O resultado ficou próximo do que o mercado esperava. Pesquisa da Reuters, citada pelo InfoMoney, projetava 0,35% no mês e 4,80% em 12 meses. Com o dado, a inflação em 12 meses atingiu o maior nível em mais de um ano, segundo a agência."
       ],
       "fontes": [
         {
+          "nome": "IBGE — Agência de Notícias",
+          "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro"
+        },
+        {
           "nome": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos"
+          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/ipca-inflacao-de-novembro-fica-em-036-puxada-por-alta-de-alimentos"
+        },
+        {
+          "nome": "InfoMoney (Reuters)",
+          "url": "https://www.infomoney.com.br/economia/ipca-inflacao-novembro-2026-dados-ibge/"
         }
       ]
     },
@@ -82,58 +102,183 @@
       "secao": "Economia",
       "titulo": "CMN libera mais R$ 1 bilhão em crédito para estados e municípios",
       "linhaFina": "Teto anual sobe de R$ 31,625 bilhões para R$ 32,625 bilhões; a Fazenda diz que os limites estavam praticamente esgotados",
-      "resumo": "O Conselho Monetário Nacional ampliou em R$ 1 bilhão o limite de crédito de estados, municípios e do Distrito Federal, segundo a Agência Brasil.",
+      "resumo": "O Conselho Monetário Nacional ampliou em R$ 1 bilhão o limite de crédito de estados, municípios e do Distrito Federal para 2026. O valor vai para empréstimos com garantia da União.",
       "texto": [
-        "O Conselho Monetário Nacional aprovou nesta sexta-feira (11), em reunião extraordinária, a ampliação em R$ 1 bilhão do limite global de crédito para estados, municípios e o Distrito Federal. Segundo a Agência Brasil, o teto anual passa de R$ 31,625 bilhões para R$ 32,625 bilhões.",
-        "O sublimite com garantia da União sobe de R$ 11 bilhões para R$ 12 bilhões. Nesses empréstimos, o Tesouro Nacional cobre eventuais inadimplências. A resolução entra em vigor na data de publicação.",
-        "Segundo o Ministério da Fazenda, citado pela Agência Brasil, os limites para governos locais estavam praticamente esgotados. A reportagem informa que os recursos não são novos: um levantamento do Tesouro de novembro identificou cerca de R$ 7,49 bilhões de espaço fiscal até o fim de 2026, e o Tesouro considerou possível remanejar até R$ 2 bilhões. Metade desse valor foi transferida no fim de novembro, e a outra metade foi autorizada agora.",
-        "A mesma reportagem lista os limites mantidos: Novo PAC com garantia da União (R$ 2,8 bilhões), Novo PAC sem garantia (R$ 2,2 bilhões), entes sem garantia (R$ 7 bilhões), Correios (R$ 8 bilhões) e órgãos da União (R$ 625 milhões)."
+        "O Conselho Monetário Nacional aprovou nesta sexta-feira (11), em reunião extraordinária, a ampliação em R$ 1 bilhão do limite de crédito de estados, municípios e do Distrito Federal. Com a mudança, o teto anual passa de R$ 31,625 bilhões para R$ 32,625 bilhões, segundo a Agência Brasil.",
+        "Todo o acréscimo foi para o sublimite de operações com garantia da União, que sobe de R$ 11 bilhões para R$ 12 bilhões. Nesses empréstimos, o Tesouro Nacional cobre eventuais calotes dos governos locais.",
+        "Segundo o Ministério da Fazenda, os limites previstos pelo CMN para 2026 estavam praticamente esgotados. O dinheiro sai de espaço identificado pelo Tesouro em programas já existentes: o órgão avaliou como viável remanejar até R$ 2 bilhões. Metade já tinha sido realocada no fim de novembro, e a resolução desta sexta transfere o restante, informou o Diário do Grande ABC.",
+        "O CMN é presidido pelo ministro da Fazenda, Dario Durigan, e reúne ainda o presidente do Banco Central, Gabriel Galípolo, e o ministro do Planejamento, Bruno Moretti."
       ],
       "fontes": [
         {
           "nome": "Agência Brasil",
           "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao"
+        },
+        {
+          "nome": "Diário do Grande ABC",
+          "url": "https://www.dgabc.com.br/Noticia/4373882/cmn-amplia-limites-de-credito-para-estados-distrito-federal-e-municipios-em-2026"
+        },
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/12/11/cmn-amplia-limite-de-credito-a-estados-e-municipios-em-rs-1-bilhao.html"
         }
       ]
     },
     {
       "secao": "Economia",
       "titulo": "Aneel aprova tarifa por horário para grandes consumidores de baixa tensão",
-      "linhaFina": "Modalidade começa em 2028 para quem consome a partir de 1.800 kWh por mês e chega a 500 kWh em 2031",
-      "resumo": "A Aneel aprovou a Tarifa Hora Certa, em que o preço da energia varia conforme o horário, segundo a Agência Brasil.",
+      "linhaFina": "Tarifa Hora Certa começa em abril de 2028 para quem consome a partir de 1.800 kWh por mês e chega a 500 kWh em 2031",
+      "resumo": "A Aneel aprovou a Tarifa Hora Certa, em que o preço da energia muda conforme o horário do dia. A regra vale para comércios, indústrias e residências de consumo alto; quem gasta menos de 500 kWh por mês fica na tarifa atual.",
       "texto": [
-        "A Aneel aprovou a Tarifa Hora Certa, em que o preço da energia varia conforme o horário do dia, segundo a Agência Brasil. A modalidade atinge grandes consumidores de baixa tensão, a partir de 500 kWh por mês, como comércios, bares, mercados e frigoríficos.",
-        "A implantação é gradual. Em abril de 2028 entram as unidades com consumo médio a partir de 1.800 kWh por mês; em abril de 2029, a partir de 1.000 kWh; e em abril de 2031, a partir de 500 kWh. Ficam de fora a Tarifa Social, o Desconto Social, a iluminação pública e as unidades pré-pagas.",
-        "Segundo a reportagem, a cobrança tem três faixas: ponta, intermediária e fora de ponta. Os valores variam conforme a distribuidora. No exemplo da Cemig, em Minas Gerais, o kWh custa cerca de R$ 0,75 fora da ponta e R$ 1,73 na ponta. A Aneel diz que a motivação é o crescimento da geração distribuída, que foi de 3,01 GW em 2020 para mais de 55 GW em 2026.",
-        "Antes de enquadrar o consumidor, a distribuidora deve avisá-lo e enviar, por três meses, contas informativas sem cobrança. Nesse período, o consumidor pode optar por sair."
+        "A diretoria da Agência Nacional de Energia Elétrica aprovou nesta sexta-feira (11) a Tarifa Hora Certa. Nela, o valor da energia varia conforme o horário em que ela é consumida, segundo a Agência Brasil e o InfoMoney.",
+        "A modalidade vale para consumidores de baixa tensão que gastam a partir de 500 kWh por mês, como comércios, bares, mercados e pequenas indústrias, além de residências de consumo elevado. O consumo residencial médio no país é de cerca de 160 kWh por mês, de acordo com a agência reguladora.",
+        "A entrada é gradual. Em abril de 2028 entram as unidades com consumo médio a partir de 1.800 kWh por mês; em abril de 2029, a partir de 1.000 kWh; e em abril de 2031, a partir de 500 kWh. Cerca de 5,7 milhões de unidades devem migrar, segundo o InfoMoney.",
+        "A tarifa terá três faixas: ponta, intermediária e fora de ponta. Nos fins de semana e feriados nacionais vale o preço fora de ponta. Ficam de fora os beneficiários da Tarifa Social e do Desconto Social, a iluminação pública e as unidades pré-pagas. Quem consome menos de 500 kWh por mês continua na tarifa convencional.",
+        "A Hora Certa substitui a Tarifa Branca, criada em 2018, que já cobrava preços diferentes por horário para quem optasse por ela."
       ],
       "fontes": [
         {
           "nome": "Agência Brasil",
           "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://infomoney.com.br/minhas-financas/aneel-aprova-tarifa-de-luz-que-varia-conforme-o-horario-para-57-milhoes-de-unidades"
+        },
+        {
+          "nome": "Diário do Nordeste",
+          "url": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/mariana-lemos/aneel-aprova-tarifa-hora-certa-com-alivio-para-quem-produz-a-propria-energia-veja-o-que-muda-1.3811359"
         }
       ]
     },
     {
       "secao": "Economia",
       "titulo": "Governo bloqueou mais de 126 mil sites de apostas ilegais em 2026",
-      "linhaFina": "Balanço do Ministério da Justiça também soma 383 aplicativos removidos no ano",
-      "resumo": "O Ministério da Justiça informou, em balanço divulgado na sexta-feira (11), o bloqueio de mais de 126 mil sites irregulares de apostas em 2026.",
+      "linhaFina": "Quase 88 mil endereços saíram do ar depois da medida provisória que proibiu as bets, em setembro",
+      "resumo": "O Ministério da Justiça bloqueou mais de 126 mil sites de apostas e removeu 383 aplicativos em 2026, segundo balanço do governo. A maior parte dos bloqueios veio depois da proibição das bets.",
       "texto": [
-        "O governo federal, por meio do Ministério da Justiça e Segurança Pública, informou em balanço divulgado nesta sexta-feira (11) o bloqueio de mais de 126 mil sites irregulares de apostas ao longo de 2026, segundo a Agência Brasil. Além dos sites, foram removidos 383 aplicativos no período.",
-        "O balanço cobre o ano inteiro. Entre 25 de setembro e 7 de dezembro, segundo a mesma reportagem, foram bloqueados 87.692 endereços eletrônicos e retirados 183 aplicativos.",
-        "Esta matéria tem uma fonte só: a Agência Brasil, que reproduz o balanço oficial. A segunda fonte ainda não foi confrontada, e a matéria só deve ir ao ar com essa ressalva."
+        "O Ministério da Justiça e Segurança Pública bloqueou mais de 126 mil sites irregulares de apostas e removeu 383 aplicativos ao longo de 2026, segundo balanço divulgado pela Secretaria de Comunicação Social da Presidência.",
+        "De 25 de setembro a 7 de dezembro, depois da Medida Provisória 1.394, que proibiu as apostas de quota fixa no país, foram bloqueados 87.692 endereços e excluídos 183 aplicativos. Antes da proibição, o alvo eram só as empresas sem autorização: mais de 39 mil sites e mais de 200 aplicativos, segundo a Secom.",
+        "As ações também atingiram o dinheiro das operações. O governo enviou cerca de 1,6 mil notificações sobre transações suspeitas, e centenas de contas bancárias foram encerradas, de acordo com a Agência Brasil. A Polícia Federal investiga suspeitas de lavagem de dinheiro ligadas às plataformas."
       ],
       "fontes": [
         {
+          "nome": "Secom — Presidência da República",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/governo-federal-bloqueia-mais-de-126-mil-sites-de-apostas-em-2026"
+        },
+        {
           "nome": "Agência Brasil",
           "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-bloqueou-mais-de-126-mil-sites-de-apostas-ilegais-em-2026"
+        },
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/governo/2026/12/11/apos-proibicao-das-bets-governo-bloqueia-mais-de-87-mil-sites-em-pouco-mais-de-dois-meses"
         }
       ]
     }
   ],
-  "politica": [],
-  "mundo": [],
+  "politica": [
+    {
+      "secao": "Política",
+      "titulo": "Frentes católica e evangélica pedem retirada do PL da Misoginia da pauta da Câmara",
+      "linhaFina": "Texto inclui a misoginia na Lei do Racismo; bancadas religiosas dizem que a definição vaga pode alcançar pregações",
+      "resumo": "As frentes parlamentares Católica e Evangélica se posicionaram contra o PL 896/2023, que inclui a misoginia na Lei do Racismo. A Frente Católica pediu a retirada do projeto da pauta do plenário, alegando risco à liberdade religiosa.",
+      "texto": [
+        "A Frente Parlamentar Católica da Câmara divulgou nota na quarta-feira (9) pedindo a retirada da pauta do Projeto de Lei 896/2023, conhecido como PL da Misoginia. A Frente Parlamentar Evangélica também se manifestou contra a proposta, segundo a Gazeta do Povo e O Povo.",
+        "O projeto, da senadora Ana Paula Lobato (PSB-MA), inclui os crimes praticados por misoginia na Lei do Racismo (Lei 7.716/1989). Nessa lei, os crimes são inafiançáveis e imprescritíveis. A pena prevista é de 1 a 3 anos de reclusão e multa, e sobe para 2 a 5 anos quando o crime é cometido pela internet ou por meios de ampla divulgação, segundo a Gazeta do Povo.",
+        "A relatora na Câmara, deputada Tabata Amaral (PSB-SP), apresentou novo parecer em 2 de dezembro e trocou a expressão \"ofensa à dignidade da mulher\" por \"hostilidade degradante à mulher\". Para a Frente Católica, presidida pelo deputado Luiz Gastão (PSD-CE), a troca não resolve a falta de critérios objetivos.",
+        "O ponto mais citado pelos críticos é o artigo 4º. Ele garante as liberdades de consciência, crença e culto, mas um parágrafo único diz que essa garantia não impede a punição de condutas que sejam infração penal. Segundo a nota da Frente Católica, a redação pode expor homilias, catequeses e aconselhamentos sobre casamento e família. O advogado Rafael Durand, do Instituto Brasileiro de Direito e Religião, chamou a ressalva de \"salvaguarda de papel\", em entrevista à Gazeta do Povo.",
+        "As frentes afirmam apoiar o combate à violência contra a mulher. A Frente Católica diz que a defesa da mulher e a liberdade religiosa são compromissos conciliáveis e pede que o texto seja reformulado.",
+        "O projeto foi aprovado pelo Senado em março e tramita na Câmara em regime de urgência desde julho. O presidente da Casa, Hugo Motta (Republicanos-PB), havia indicado que queria votá-lo antes do recesso. As reportagens publicadas nesta sexta-feira (11) não registram votação em plenário."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/frente-catolica-pede-retirada-pl-misoginia-criminalizar-padres-pastores/"
+        },
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/politica/2026/12/11/bancadas-religiosas-se-unem-contra-pl-da-misoginia-entenda.html"
+        },
+        {
+          "nome": "ACI Digital",
+          "url": "https://www.acidigital.com/noticia/71445/frente-parlamentar-catolica-pede-retirada-do-pl-da-misoginia-e-alerta-para-risco-a-liberdade"
+        }
+      ]
+    },
+    {
+      "secao": "Política",
+      "titulo": "Lula vai ao G20 em Miami sem encontro marcado com Trump",
+      "linhaFina": "Presidente recebeu cerca de dez pedidos de bilaterais; diplomatas veem pouca chance de declaração final",
+      "resumo": "Lula viaja no domingo (13) para a cúpula do G20 em Miami, nos dias 14 e 15. Até quinta-feira não havia reunião prevista com Donald Trump, segundo a CNN Brasil. O Diário Oficial desta sexta autorizou a viagem da comitiva.",
+      "texto": [
+        "O presidente Luiz Inácio Lula da Silva participa da cúpula de líderes do G20 em Miami, nos Estados Unidos, nos dias 14 e 15 de dezembro. O encontro será no Trump National Doral, resort da Trump Organization. O Diário Oficial da União desta sexta-feira (11) autorizou a viagem de servidores da assessoria do presidente entre 13 e 16 de dezembro.",
+        "Lula recebeu cerca de dez pedidos de reuniões bilaterais, mas até quinta-feira (10) não havia previsão de encontro com Donald Trump, segundo a CNN Brasil. Um interlocutor disse ao canal que nenhum dos dois governos fez convite para uma conversa a sós.",
+        "Segundo fonte diplomática ouvida pela CNN, o Brasil espera respostas dos Estados Unidos sobre a negociação de tarifas e sobre a cooperação no combate ao crime organizado. Diplomatas brasileiros se dizem pessimistas sobre um documento final consensual, e o Brasil pode não assinar um texto incompatível com suas posições.",
+        "Lula e Trump se reuniram em maio, na Casa Branca. Em setembro, estiveram na Assembleia Geral da ONU sem conversar. Miami será o primeiro evento com os dois desde a reeleição de Lula.",
+        "A África do Sul, membro original do grupo, não foi convidada pelo governo americano, que preside o G20 neste ano. Lula chega a Miami no domingo (13) e volta ao Brasil na noite de terça-feira (15)."
+      ],
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/blogs/priscila-yazbek/internacional/lula-recebe-dez-pedidos-de-reunioes-no-g20-mas-ainda-sem-encontro-com-eua/"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/11/lula-recebe-dez-pedidos-reuniao-g20-sem-encontro-eua"
+        },
+        {
+          "nome": "Itamaraty",
+          "url": "https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/aviso-as-redacoes/briefing-sobre-a-participacao-do-presidente-da-republica-na-cupula-do-g20"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "secao": "Mundo",
+      "titulo": "Gadi Eisenkot toma posse em Israel e encerra a era Netanyahu",
+      "linhaFina": "Ex-chefe do Exército forma governo de minoria aprovado por 58 a 50; Netanyahu promete oposição diária",
+      "resumo": "O ex-chefe do Estado-Maior Gadi Eisenkot tomou posse como primeiro-ministro de Israel na quinta-feira (10), depois de o Parlamento aprovar seu governo por 58 votos a 50. Benjamin Netanyahu deixa o cargo e promete liderar a oposição.",
+      "texto": [
+        "Gadi Eisenkot, ex-chefe do Estado-Maior das Forças de Defesa de Israel, tomou posse como primeiro-ministro na noite de quinta-feira (10). O Knesset, o Parlamento israelense, aprovou seu governo por 58 votos a 50, segundo a RFI e a AFP, reproduzidas pelo Terra, e o Brasil 247.",
+        "Eisenkot lidera o partido Yashar, de centro. É o 15º primeiro-ministro do país. O governo é de minoria: a base não tem maioria formal das 120 cadeiras e conta com apoio externo do Ra'am, partido árabe, segundo o Brasil 247. O gabinete tem 24 ministros, dez deles mulheres, número recorde segundo a RFI.",
+        "Yair Lapid assume as Relações Exteriores, Avigdor Liberman a Defesa e Yair Golan a Segurança Nacional. As diretrizes do governo incluem uma comissão de inquérito sobre os ataques de 7 de outubro de 2023, um projeto sobre o serviço militar dos ultraortodoxos e limites de mandato para o primeiro-ministro.",
+        "Sobre o Irã, as diretrizes falam em impedir que o regime obtenha capacidade nuclear e em eliminar ameaças estratégicas, segundo a RFI. Netanyahu defendia publicamente a queda do regime. No discurso, Eisenkot disse que a sociedade israelense está dividida e ferida e citou o filho Gal, morto em combate em Gaza.",
+        "Netanyahu deixou o plenário antes do juramento. Depois, acusou o sucessor de trair compromissos e de dar a partidos árabes influência sobre o Estado, e prometeu oposição diária para derrubar o novo governo, segundo o Brasil 247.",
+        "Donald Trump disse que Eisenkot será um ótimo primeiro-ministro. Líderes europeus, como Emmanuel Macron e Friedrich Merz, enviaram felicitações. O Hamas afirmou que a troca de governo não muda sua posição."
+      ],
+      "fontes": [
+        {
+          "nome": "Terra (RFI/AFP)",
+          "url": "https://www.terra.com.br/noticias/mundo/israel-gadi-eisenkot-toma-posse-como-primeiro-ministro-e-promete-mudanca-na-politica-para-o-ira,c40d12b41add3d225e52805114eb43a9k01fr312.html"
+        },
+        {
+          "nome": "Brasil 247",
+          "url": "https://www.brasil247.com/mundo/eisenkot-toma-posse-como-premie-de-israel-e-encerra-ciclo-de-netanyahu/"
+        },
+        {
+          "nome": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/mundo/quem-e-o-ex-general-que-se-tornou-o-novo-primeiro-ministro-de-israel/"
+        }
+      ]
+    }
+  ],
   "cultura": [],
-  "breves": []
+  "breves": [
+    {
+      "texto": "Copa feminina. O sorteio da Copa do Mundo Feminina de 2027, feito nesta sexta-feira (11) no Rio, pôs o Brasil no Grupo A, com Nova Zelândia, Coreia do Norte e o vencedor de Áustria x El Salvador. A estreia é em 24 de junho, no Maracanã, onde também será a final, em 25 de julho. Também noticiaram Jovem Pan e CartaCapital.",
+      "fonte": {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/copa-do-mundo-feminina-2027-veja-os-grupos-definidos-no-sorteio-da-fifa/"
+      }
+    },
+    {
+      "texto": "Venezuela. Um tremor de magnitude 4,3, segundo a Funvisis (4,6 pelo Serviço Geológico dos EUA), levou moradores de Caracas às ruas na quinta-feira (10). O epicentro foi perto de Naiguatá, em La Guaira. Não houve vítimas nem danos graves, segundo a presidente interina Delcy Rodríguez. Em junho, dois terremotos mataram mais de 6.500 pessoas no país. Também noticiou o El País (Bolívia).",
+      "fonte": {
+        "nome": "Euronews",
+        "url": "https://www.euronews.com/video/2026/12/11/fresh-earthquake-sends-residents-into-the-streets-of-venezuelas-capital"
+      }
+    }
+  ]
 }
