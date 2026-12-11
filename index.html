@@ -1199,9 +1199,24 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
       var hil = l.filter(function(c){ return c.autor === "Hil Zapf"; })[0];
       var doido = l.filter(function(c){ return !c.autor; })[0];
       var dId = doido ? esc(doido.id) : '';
-      var cards = '<article class="colp-card"><a class="colp-foto" href="#coluna-'+dId+'"><img src="img/autor/doido-neves-quadrado.jpg" alt="Doido Neves com a caneca A Nevasca" style="object-position:50% 20%"></a><p class="colp-kicker">O Doido Sensato</p><h2 class="colp-nome"><a href="#coluna-'+dId+'">Doido Neves</a></h2><p class="colp-meta">Coluna semanal · publicada às quartas-feiras</p><p class="colp-bio">Publicitário, designer e gamer. Metaleiro aposentado e fã de Tolkien.</p><p class="colp-bio">Editor-chefe e CEO do A Nevasca. Marido, pai e pecador em estado de regeneração!</p></article>';
-      if(hil) cards += '<article class="colp-card"><a class="colp-foto" href="#coluna-'+esc(hil.id)+'"><img src="'+(hil.foto||'img/autor/hil-zapf.png')+'" alt="Hil Zapf" style="object-position:50% 0%"></a><p class="colp-kicker">Além do Código</p><h2 class="colp-nome"><a href="#coluna-'+esc(hil.id)+'">Hil Zapf</a></h2><p class="colp-meta">Coluna mensal · estreia sábado, 12/12 (edição nº 25)</p><p class="colp-bio">Desenvolvedor de software, escreve sobre IA e tecnologia. Criador do Devotio e do Neon Maze.</p><span class="colp-tag">Estreia 12/12</span></article>';
+      var cards = '<article class="colp-card"><a class="colp-foto" href="#sala-doido"><img src="img/autor/doido-neves-quadrado.jpg" alt="Doido Neves com a caneca A Nevasca" style="object-position:50% 20%"></a><p class="colp-kicker">O Doido Sensato</p><h2 class="colp-nome"><a href="#sala-doido">Doido Neves</a></h2><p class="colp-meta">Coluna semanal · publicada às quartas-feiras</p><p class="colp-bio">Publicitário, designer e gamer. Metaleiro aposentado e fã de Tolkien.</p><p class="colp-bio">Editor-chefe e CEO do A Nevasca. Marido, pai e pecador em estado de regeneração!</p></article>';
+      if(hil) cards += '<article class="colp-card"><a class="colp-foto" href="#sala-hil"><img src="'+(hil.foto||'img/autor/hil-zapf.png')+'" alt="Hil Zapf" style="object-position:50% 0%"></a><p class="colp-kicker">Além do Código</p><h2 class="colp-nome"><a href="#sala-hil">Hil Zapf</a></h2><p class="colp-meta">Coluna mensal · estreia sábado, 12/12 (edição nº 25)</p><p class="colp-bio">Desenvolvedor de software, escreve sobre IA e tecnologia. Criador do Devotio e do Neon Maze.</p><span class="colp-tag">Estreia 12/12</span></article>';
       document.getElementById("colp-grid").innerHTML = cards + vaga + vaga;
+    });
+  }
+  function paginaSala(quem){
+    getColunas().then(function(l){
+      var hil = quem === "hil";
+      var lista = l.filter(function(c){ return hil ? c.autor === "Hil Zapf" : !c.autor; });
+      var nome = hil ? "Hil Zapf" : "Doido Neves";
+      var kicker = hil ? "Além do Código" : "O Doido Sensato";
+      var foto = hil ? ((lista[0] && lista[0].foto) || "img/autor/hil-zapf.png") : "img/autor/doido-neves-quadrado.jpg";
+      var bio = hil ? "Desenvolvedor de software, escreve sobre IA e tecnologia. Criador do Devotio e do Neon Maze." : "Publicitário, designer e gamer. Metaleiro aposentado e fã de Tolkien. Editor-chefe e CEO do A Nevasca.";
+      var itens = lista.map(function(c){ return '<li><span>'+dataBR(c.data)+'</span><a href="#coluna-'+esc(c.id)+'">'+esc(c.titulo)+'</a></li>'; }).join("");
+      document.getElementById("conteudo").innerHTML = '<header class="cab-secao"><h1>'+nome+'</h1><p>'+kicker+'</p></header>' +
+        '<style>.sala-topo{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:center;margin:24px 0 32px;background:var(--azul);color:#f5f1e6;padding:18px}.sala-topo img{width:100%;aspect-ratio:4/5;object-fit:cover;border:2px solid #d9d6cc;display:block}.sala-topo p{font-size:17px;margin:0 0 10px}.sala-topo .sala-kicker{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.14em;color:#e6c995}@media(max-width:640px){.sala-topo{grid-template-columns:1fr}}</style>' +
+        '<section class="sala"><div class="sala-topo"><img src="'+foto+'" alt="'+nome+'"><div><p class="sala-kicker">'+kicker+'</p><h2 style="font-family:var(--titulo);font-size:28px;margin:4px 0 8px;color:#fff">'+nome+'</h2><p>'+bio+'</p></div></div>' +
+        '<h3>Artigos</h3><ul class="lista-ed">'+(itens || '<li>Nenhum artigo publicado ainda.</li>')+'</ul></section>';
     });
   }
   function paginaEspeciais(){
@@ -1220,6 +1235,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
       if(hash === "especial"){ nav(null, "especial"); rodapeArquivo(null); paginaEspeciais(); return; }
       if(hash === "criterios"){ nav(null, "criterios"); rodapeArquivo(null); paginaCriterios(); return; }
       if(hash === "como-fazemos"){ nav(null, "como-fazemos"); rodapeArquivo(null); paginaComoFazemos(); return; }
+      if(hash === "sala-doido" || hash === "sala-hil"){ nav(null, "colunistas"); rodapeArquivo(null); paginaSala(hash === "sala-hil" ? "hil" : "doido"); return; }
       if(hash.indexOf("coluna-") === 0){
         return getColunas().then(function(l){
           var c = l.filter(function(x){ return "coluna-"+x.id === hash; })[0];
