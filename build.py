@@ -286,11 +286,30 @@ def video(v):
             f'<figcaption>{legenda}{(" <span>" + credito + "</span>") if credito else ""}</figcaption></figure>')
 
 
+def bloco(paragrafo):
+    """Parágrafo, subtítulo ('## ' ou '### ') ou lista ('- ' por linha; **x** vira negrito)."""
+    s = str(paragrafo or "")
+    if s.startswith("### "):
+        return f'<h4 class="subsecao">{e(s[4:])}</h4>'
+    if s.startswith("## "):
+        return f'<h3 class="subsecao">{e(s[3:])}</h3>'
+    if s.startswith("- "):
+        itens = []
+        for linha in s.split("\n"):
+            linha = linha[2:] if linha.startswith("- ") else linha
+            if linha.startswith("**") and linha.endswith("**") and len(linha) > 4:
+                itens.append(f"<li><strong>{e(linha[2:-2])}</strong></li>")
+            else:
+                itens.append(f"<li>{e(linha)}</li>")
+        return '<ul class="lista-venc">' + "".join(itens) + "</ul>"
+    return f"<p>{par(s)}</p>"
+
+
 def corpo(artigo):
     blocos = []
     for pos, paragrafo in enumerate(artigo.get("texto") or [artigo.get("resumo")], 1):
         if paragrafo:
-            blocos.append(f'<p>{par(paragrafo)}</p>')
+            blocos.append(bloco(paragrafo))
         for extra in artigo.get("ilustracoes", []):
             if extra["apos"] != pos:
                 continue

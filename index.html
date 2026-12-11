@@ -249,6 +249,9 @@
   .artigo-pag h1 a{color:inherit}
   .artigo-pag .fina{font-size:20px;font-style:italic;color:#2b2b2b;margin:0 0 14px}
   .artigo-pag .corpo p{font-size:19px;line-height:1.65;margin:0 0 16px}
+  .artigo-pag .corpo h3.subsecao{font-family:var(--titulo);color:#b3141b;font-size:28px;margin:34px 0 6px;line-height:1.15}
+  .artigo-pag .corpo h4.subsecao{font-family:var(--titulo);color:#b3141b;font-size:21px;margin:22px 0 4px;line-height:1.2}
+  .artigo-pag .corpo ul.lista-venc{margin:0 0 14px;padding-left:24px;font-size:17px;line-height:1.5}
   .artigo-pag .corpo p:first-child::first-letter{font-family:var(--titulo);float:left;font-size:64px;line-height:.85;padding:6px 8px 0 0;font-weight:900}
   .artigo-pag .selo{display:flex;align-items:center;gap:10px;margin-bottom:6px}
   .artigo-pag .selo span{font-family:var(--sans);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;background:var(--acento);color:#fff;padding:4px 8px}
@@ -441,7 +444,12 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
       return '<a href="'+esc(f.url)+'" target="_blank" rel="noopener">'+esc(f.nome)+'</a>';
     }).join(", ") + '</div>';
   };
-  var ps = function(l){ return (l||[]).map(function(p){ var q = /^(Junior Neves|Reverendo Jeferson):\s/.exec(p||""); return "<p>"+(q ? "<strong>"+esc(q[1])+":</strong> "+esc(p.slice(q[0].length)) : esc(p))+"</p>"; }).join(""); };
+  var bloco = function(p){ p = String(p||"");
+    if(p.indexOf("### ")===0) return '<h4 class="subsecao">'+esc(p.slice(4))+'</h4>';
+    if(p.indexOf("## ")===0) return '<h3 class="subsecao">'+esc(p.slice(3))+'</h3>';
+    if(p.indexOf("- ")===0) return '<ul class="lista-venc">'+p.split("\n").map(function(l){ if(l.indexOf("- ")===0) l=l.slice(2); var n=/^\*\*(.+)\*\*$/.exec(l); return '<li>'+(n?'<strong>'+esc(n[1])+'</strong>':esc(l))+'</li>'; }).join("")+'</ul>';
+    return null; };
+  var ps = function(l){ return (l||[]).map(function(p){ var bl = bloco(p); if(bl!==null) return bl; var q = /^(Junior Neves|Reverendo Jeferson):\s/.exec(p||""); return "<p>"+(q ? "<strong>"+esc(q[1])+":</strong> "+esc(p.slice(q[0].length)) : esc(p))+"</p>"; }).join(""); };
   var hoje = null;
   var SECOES = {
     ultimas:{nome:"Últimas notícias", sub:"As notícias publicadas depois da edição da manhã"},
