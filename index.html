@@ -589,6 +589,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   function nav(ed, ativa){
     var itens = [["capa","Capa",ed?linkCapa(ed):"#hoje"]];
     Object.keys(SECOES).forEach(function(k){ if((k==="cultura" || NOVAS.indexOf(k)>=0) && !(ed && ed[k] && ed[k].length)) return; itens.push([k, SECOES[k].nome, ed?linkSecao(ed,k):"#"+k]); });
+    itens.push(["colunistas","Colunistas","#colunistas"],["especial","Especial","#especial"]);
     itens.push(["arquivo","Arquivo","#arquivo"],["criterios","Critérios","#criterios"],["como-fazemos","Como fazemos","#como-fazemos"]);
     document.getElementById("menu").innerHTML = itens.map(function(i){
       return '<a href="'+i[2]+'" class="'+(i[0]==="opiniao"?"opiniao ":"")+(i[0]===ativa?"ativa":"")+'">'+i[1]+'</a>';
@@ -1190,6 +1191,14 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     }).catch(function(){ alvo.innerHTML = '<div class="carregando">Não foi possível carregar o painel.</div>'; });
   }
 
+  function paginaColunistas(){
+    document.getElementById("conteudo").innerHTML = '<header class="cab-secao"><h1>Colunistas</h1><p>Colunas de A Nevasca</p></header><section class="secao bloco-coluna"><div id="lista-col"></div></section>';
+    getColunas().then(function(l){ document.getElementById("lista-col").innerHTML = listaColunasHTML(l, null); });
+  }
+  function paginaEspeciais(){
+    document.getElementById("conteudo").innerHTML = '<header class="cab-secao"><h1>Especial</h1><p>Matérias especiais d\'A Nevasca</p></header><section class="secao"><div id="lista-especiais"></div></section>';
+    getEspeciais().then(function(l){ document.getElementById("lista-especiais").innerHTML = l.length ? listaEspeciaisHTML(l) : "<p>Nenhuma matéria especial publicada.</p>"; });
+  }
   function rota(){
     ouvirParar();
     var hash = (location.hash || document.body.dataset.artigo || "").replace("#", "");
@@ -1198,6 +1207,8 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
       if(hash === "arquivo"){ nav(null, "arquivo"); rodapeArquivo(null); paginaArquivo(); return; }
       if(hash.indexOf("roteiro") === 0){ nav(null, "roteiro"); rodapeArquivo(null); paginaRoteiro(hash.slice(8) || null); return; }
       if(hash.indexOf("redacao") === 0){ nav(null, "redacao"); rodapeArquivo(null); paginaRedacao(hash.slice(8) || null); return; }
+      if(hash === "colunistas"){ nav(null, "colunistas"); rodapeArquivo(null); paginaColunistas(); return; }
+      if(hash === "especial"){ nav(null, "especial"); rodapeArquivo(null); paginaEspeciais(); return; }
       if(hash === "criterios"){ nav(null, "criterios"); rodapeArquivo(null); paginaCriterios(); return; }
       if(hash === "como-fazemos"){ nav(null, "como-fazemos"); rodapeArquivo(null); paginaComoFazemos(); return; }
       if(hash.indexOf("coluna-") === 0){
