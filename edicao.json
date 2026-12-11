@@ -237,6 +237,35 @@
           "url": "https://pt.euronews.com/video/2026/12/11/noticias-do-dia-11-de-dezembro-2026-tarde"
         }
       ]
+    },
+    {
+      "secao": "Mundo",
+      "titulo": "Presidente da Colômbia denuncia atentado com drone em Pasto e uma mulher morre",
+      "linhaFina": "De la Espriella diz que o alvo foi ele; investigação foi aberta e ele atribui o ataque a dissidentes das Farc",
+      "resumo": "O presidente Abelardo de la Espriella denunciou, na quarta-feira (9), um atentado com drone durante visita a Pasto.",
+      "texto": [
+        "O presidente da Colômbia, Abelardo de la Espriella, denunciou na quarta-feira (9) um atentado com drone contra ele durante visita a Pasto, capital de Nariño. Segundo o Democrata, ele disse que o drone não o atingiu e que a investigação foi aberta pelas forças de segurança.",
+        "Uma mulher que estava na área morreu no episódio, segundo o NTN24, que registra a fala do presidente prometendo encontrar os responsáveis. De la Espriella atribuiu o ataque a dissidentes das Farc, de acordo com o Cambio Colombia.",
+        "O ataque ocorre na região de Nariño, na fronteira com o Equador, onde grupos armados ilegais atuam com frequência, segundo El Nuevo Día. A reportagem não traz resposta da dissidência citada pelo presidente."
+      ],
+      "fontes": [
+        {
+          "nome": "NTN24",
+          "url": "https://www.ntn24.com/noticias-actualidad/abelardo-de-la-espriella-anuncio-que-sufrio-un-atentado-y-que-en-el-acto-terrorista-fallecio-una-persona-672432"
+        },
+        {
+          "nome": "Cambio Colombia",
+          "url": "https://cambiocolombia.com/poder/articulo/2026/12/abelardo-espriella-presidente-denuncia-ataque-dron-pasto-muertos"
+        },
+        {
+          "nome": "Democrata",
+          "url": "https://www.democrata.es/en/international/abelardo-de-la-espriella-denounces-an-attempt-at-murder-in-colombia-that-has-left-a-woman-dead/"
+        },
+        {
+          "nome": "El Nuevo Día",
+          "url": "https://www.elnuevodia.com/noticias/mundo/notas/presidente-colombiano-denuncia-supuesto-intento-de-atentado-en-su-contra-con-dron-que-no-lo-impacto/"
+        }
+      ]
     }
   ],
   "cultura": [],
