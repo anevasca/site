@@ -1,0 +1,81 @@
+{
+  "data": "2026-12-12",
+  "dataExtenso": "Sábado, 12 de dezembro de 2026",
+  "numero": 25,
+  "atualizadoEm": "11/12/2026, prévia (Brasília)",
+  "indicadores": [],
+  "manchete": {
+    "secao": "Política",
+    "titulo": "Câmara aprova PEC do ajuste fiscal por 362 a 121 e retira três trechos",
+    "linhaFina": "Texto volta a ser promulgado; estados e municípios, campanhas e precatórios saíram do texto",
+    "resumo": "A Câmara aprovou em segundo turno a PEC 26/2026, do ajuste fiscal, por 362 votos a 121. Os deputados retiraram três trechos do texto aprovado pelo Senado.",
+    "texto": [
+      "A Câmara dos Deputados aprovou em segundo turno a PEC 26/2026, do ajuste fiscal, por 362 votos a 121, segundo a Agência Brasil. A proposta segue agora para promulgação.",
+      "Antes da votação final, os deputados retiraram três dispositivos do texto que tinha passado pelo Senado. O primeiro tirava do texto o limite, até 2030, para os repasses do FPE e do FPM e a complementação da União ao Fundeb. A retirada foi aprovada por 446 votos a 10.",
+      "O segundo trecho fixava um teto de 30% dos recursos do Fundo Especial de Financiamento de Campanha para doações de empresas. Ele caiu porque, embora tenha recebido 212 votos pela manutenção, não atingiu os 308 necessários.",
+      "O terceiro submetia decisões já transitadas em julgado a uma câmara de conciliação. A retirada foi aprovada por 418 votos a 14.",
+      "Segundo a Agência Brasil, pela regra que ficou, quando a dívida pública cresce em relação ao PIB, o aumento das despesas acima da inflação fica limitado a 1,8%, e os gastos com pessoal são corrigidos só pela inflação. O governo estima uma economia de cerca de R$ 78 bilhões por ano a partir de 2027.",
+      "O Senado já tinha aprovado a proposta com um mecanismo de corte de gastos que se aciona quando a dívida sobe, conforme a Agência Senado. A reportagem desta prévia não localizou a fonte que detalhe a data da promulgação. Essa informação fica para confirmar antes da publicação."
+    ],
+    "fontes": [
+      {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/limite-de-repasse-para-estados-e-municipios-fica-fora-do-ajuste-fiscal"
+      },
+      {
+        "nome": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/videos/2026/12/aprovada-pec-do-ajuste-fiscal-que-aciona-corte-de-gastos-se-a-divida-publica-subir"
+      }
+    ]
+  },
+  "editorial": {
+    "titulo": "Ajuste se mede pela dívida, não pelo discurso",
+    "texto": [
+      "Um ajuste fiscal sério precisa de regra clara e de coragem para cortar o que não cabe no orçamento. A PEC aprovada pela Câmara aciona limites de gastos quando a dívida cresce, e isso é melhor do que promessas sem gatilho.",
+      "Os deputados fizeram bem ao retirar trechos que tocavam em repasses a estados e municípios, no financiamento de campanhas e nas decisões já transitadas em julgado. Mexer nessas partes exigiria um debate mais longo do que a pressa permitiu.",
+      "O texto ainda precisa ser promulgado e cumprido. Jesus lembrou, em Lucas 14:28, que quem vai construir uma torre calcula antes o custo. Que o governo mostre números e que o Congresso cobre resultados."
+    ]
+  },
+  "destaques": [
+    {
+      "secao": "Economia",
+      "titulo": "CMN libera mais R$ 1 bilhão em crédito para estados e municípios",
+      "linhaFina": "Teto anual sobe de R$ 31,625 bilhões para R$ 32,625 bilhões; a Fazenda diz que os limites estavam praticamente esgotados",
+      "resumo": "O Conselho Monetário Nacional ampliou em R$ 1 bilhão o limite de crédito de estados, municípios e do Distrito Federal, segundo a Agência Brasil.",
+      "texto": [
+        "O Conselho Monetário Nacional aprovou nesta sexta-feira (11), em reunião extraordinária, a ampliação em R$ 1 bilhão do limite global de crédito para estados, municípios e o Distrito Federal. Segundo a Agência Brasil, o teto anual passa de R$ 31,625 bilhões para R$ 32,625 bilhões.",
+        "O sublimite com garantia da União sobe de R$ 11 bilhões para R$ 12 bilhões. Nesses empréstimos, o Tesouro Nacional cobre eventuais inadimplências. A resolução entra em vigor na data de publicação.",
+        "Segundo o Ministério da Fazenda, citado pela Agência Brasil, os limites para governos locais estavam praticamente esgotados. A reportagem informa que os recursos não são novos: um levantamento do Tesouro de novembro identificou cerca de R$ 7,49 bilhões de espaço fiscal até o fim de 2026, e o Tesouro considerou possível remanejar até R$ 2 bilhões. Metade desse valor foi transferida no fim de novembro, e a outra metade foi autorizada agora.",
+        "A mesma reportagem lista os limites mantidos: Novo PAC com garantia da União (R$ 2,8 bilhões), Novo PAC sem garantia (R$ 2,2 bilhões), entes sem garantia (R$ 7 bilhões), Correios (R$ 8 bilhões) e órgãos da União (R$ 625 milhões)."
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao"
+        }
+      ]
+    },
+    {
+      "secao": "Economia",
+      "titulo": "Aneel aprova tarifa por horário para grandes consumidores de baixa tensão",
+      "linhaFina": "Modalidade começa em 2028 para quem consome a partir de 1.800 kWh por mês e chega a 500 kWh em 2031",
+      "resumo": "A Aneel aprovou a Tarifa Hora Certa, em que o preço da energia varia conforme o horário, segundo a Agência Brasil.",
+      "texto": [
+        "A Aneel aprovou a Tarifa Hora Certa, em que o preço da energia varia conforme o horário do dia, segundo a Agência Brasil. A modalidade atinge grandes consumidores de baixa tensão, a partir de 500 kWh por mês, como comércios, bares, mercados e frigoríficos.",
+        "A implantação é gradual. Em abril de 2028 entram as unidades com consumo médio a partir de 1.800 kWh por mês; em abril de 2029, a partir de 1.000 kWh; e em abril de 2031, a partir de 500 kWh. Ficam de fora a Tarifa Social, o Desconto Social, a iluminação pública e as unidades pré-pagas.",
+        "Segundo a reportagem, a cobrança tem três faixas: ponta, intermediária e fora de ponta. Os valores variam conforme a distribuidora. No exemplo da Cemig, em Minas Gerais, o kWh custa cerca de R$ 0,75 fora da ponta e R$ 1,73 na ponta. A Aneel diz que a motivação é o crescimento da geração distribuída, que foi de 3,01 GW em 2020 para mais de 55 GW em 2026.",
+        "Antes de enquadrar o consumidor, a distribuidora deve avisá-lo e enviar, por três meses, contas informativas sem cobrança. Nesse período, o consumidor pode optar por sair."
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo"
+        }
+      ]
+    }
+  ],
+  "politica": [],
+  "mundo": [],
+  "cultura": [],
+  "breves": []
+}
