@@ -3,7 +3,18 @@
   "dataExtenso": "Sábado, 12 de dezembro de 2026",
   "numero": 25,
   "atualizadoEm": "11/12/2026, 19h30 (Brasília)",
-  "indicadores": [],
+  "indicadores": [
+    {
+      "rotulo": "Ibovespa",
+      "valor": "165.174,38 pontos",
+      "nota": "-0,24% em 11/12; queda de 3% na semana"
+    },
+    {
+      "rotulo": "Dólar",
+      "valor": "R$ 5,7503",
+      "nota": "-0,54% em 11/12"
+    }
+  ],
   "manchete": {
     "secao": "Política",
     "titulo": "Fachin devolve a Mendonça o caso Master e PGR pede investigação de instituto que ele deixou",
@@ -52,8 +63,124 @@
       "O mesmo critério vale para todos. Os ministros que o campo conservador aplaude e os que ele critica devem se submeter às mesmas regras de impedimento e transparência. O jornal não tira conclusões sobre o mérito das investigações, que cabem à Polícia Federal, ao Ministério Público e ao Judiciário, com provas. Mas a sociedade tem o direito de ver o processo correr sem sombra."
     ]
   },
-  "destaques": [],
+  "destaques": [
+    {
+      "secao": "Economia",
+      "titulo": "Ibovespa fecha a semana em queda de 3%, com Petrobras pressionando",
+      "linhaFina": "Bolsa caiu 0,24% na sexta e acumulou perda semanal de 3%",
+      "resumo": "O Ibovespa encerrou a sexta-feira (11) aos 165.174,38 pontos, em queda de 0,24%, e perdeu 3% na semana.",
+      "texto": [
+        "O Ibovespa fechou a sexta-feira (11) em queda de 0,24%, aos 165.174,38 pontos. Segundo o Suno Notícias, a bolsa acumulou perda de 3% na semana e já devolveu mais de 13 mil pontos desde o fim de novembro.",
+        "A Petrobras foi a principal responsável pela queda do dia, com recuo de 3,94% nas ações PETR4. O ADVFN atribui o movimento à queda do preço do petróleo e à expectativa em torno do pacote fiscal, do IPCA e do IBC-Br, divulgados no dia.",
+        "O mercado chega à última semana útil do ano com o quadro fiscal ainda no centro das atenções. A reportagem do BPMoney destaca a inflação e a redução da estimativa de economia com a PEC do ajuste fiscal para 2027."
+      ],
+      "fontes": [
+        {
+          "nome": "Suno Notícias",
+          "url": "https://www.suno.com.br/noticias/ibovespa-hoje-11-dezembro-queda-semanal-petrobras/"
+        },
+        {
+          "nome": "Jovem Pan",
+          "url": "https://jovempan.com.br/economia/ibovespa-fecha-11-12-2026/"
+        },
+        {
+          "nome": "ADVFN",
+          "url": "https://br.advfn.com/jornal/2026/12/ibovespa-hoje-fechamento-mercados-brasil-sexta-11-12-2026"
+        },
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/mercado/ibovespa-fecha-em-queda-com-inflacao-e-ajuste-fiscal-no-radar/"
+        }
+      ]
+    },
+    {
+      "secao": "Economia",
+      "titulo": "Dólar fecha a R$ 5,75 e recua com a queda do petróleo",
+      "linhaFina": "Moeda americana caiu 0,54% na sexta, após forte alta na quinta",
+      "resumo": "O dólar comercial fechou a R$ 5,7503 na sexta-feira (11), em queda de 0,54%.",
+      "texto": [
+        "O dólar comercial fechou a sexta-feira (11) cotado a R$ 5,7503, em queda de 0,54%, segundo O Repórter. Na quinta-feira (10), a moeda havia encerrado perto de R$ 5,78.",
+        "A reportagem do NC News atribui a queda à desvalorização do petróleo, à divulgação de indicadores econômicos brasileiros e à aprovação da PEC do ajuste fiscal na Câmara."
+      ],
+      "fontes": [
+        {
+          "nome": "O Repórter",
+          "url": "https://oreporter.com/economia/dolar-cai-054-fecha-57503-ibovespa-recua-024-11-dezembro-2026"
+        },
+        {
+          "nome": "NC News",
+          "url": "https://ncnews.com.br/2026/12/11/dolar-e-ibovespa-hoje-11-dezembro/"
+        },
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/mercado/ibovespa-fecha-em-queda-com-inflacao-e-ajuste-fiscal-no-radar/"
+        }
+      ]
+    },
+    {
+      "secao": "Economia",
+      "titulo": "Petrobras cai 3,94% com a queda do petróleo",
+      "linhaFina": "Estatal foi a maior influência negativa sobre o Ibovespa na sexta",
+      "resumo": "As ações PETR4 recuaram 3,94% na sexta-feira (11), cotadas a R$ 39,79.",
+      "texto": [
+        "As ações preferenciais da Petrobras (PETR4) caíram 3,94% e fecharam a R$ 39,79 na sexta-feira (11). As ordinárias (PETR3) recuaram 4,09%, a R$ 45,00, segundo o Brasil em Folhas.",
+        "O ADVFN aponta a Petrobras como a principal responsável pela queda do Ibovespa no dia, acompanhando o movimento do petróleo."
+      ],
+      "fontes": [
+        {
+          "nome": "Brasil em Folhas",
+          "url": "https://brasilemfolhas.com.br/2026/12/ibovespa-fecha-em-queda-nesta-sexta-feira/"
+        },
+        {
+          "nome": "ADVFN",
+          "url": "https://br.advfn.com/jornal/2026/12/ibovespa-hoje-fechamento-mercados-brasil-sexta-11-12-2026"
+        }
+      ]
+    }
+  ],
   "politica": [
+    {
+      "secao": "Política",
+      "titulo": "Congresso promulga PEC do ajuste fiscal",
+      "linhaFina": "Texto foi aprovado na Câmara na tarde de sexta e promulgado pelo Congresso",
+      "resumo": "O Congresso promulgou na sexta-feira (11) a PEC do ajuste fiscal, parte do pacote enviado pelo governo no início da semana.",
+      "texto": [
+        "O Congresso promulgou na sexta-feira (11) a Proposta de Emenda à Constituição do ajuste fiscal. Segundo o DGABC, o texto foi aprovado no período da tarde na Câmara dos Deputados e faz parte do pacote que o governo enviou no início da semana.",
+        "A cerimônia teve a participação dos presidentes do Senado, Davi Alcolumbre, e da Câmara, Hugo Motta, além dos ministros do Planejamento, Bruno Moretti, e da Casa Civil, Miriam Belchior, segundo o mesmo veículo.",
+        "Na quinta-feira (10), Moretti afirmou que o pacote fiscal foi desidratado em apenas R$ 8 bilhões após as mudanças feitas na Câmara e no Senado, de acordo com o DGABC.",
+        "O NC News registra que a aprovação na Câmara ocorreu no mesmo dia em que o dólar e o Ibovespa recuaram."
+      ],
+      "fontes": [
+        {
+          "nome": "DGABC",
+          "url": "https://www.dgabc.com.br/Noticia/4373870/congresso-conclui-promulgacao-de-pec-do-ajuste-fiscal"
+        },
+        {
+          "nome": "NC News",
+          "url": "https://ncnews.com.br/2026/12/11/dolar-e-ibovespa-hoje-11-dezembro/"
+        }
+      ]
+    },
+    {
+      "secao": "Política",
+      "titulo": "Senado altera e aprova projeto do pacote fiscal que taxa big techs e bancos",
+      "linhaFina": "Texto-base foi aprovado por 47 a 25 e voltou à Câmara",
+      "resumo": "O Senado aprovou por 47 votos a 25 o projeto do pacote fiscal, com alterações, que volta à Câmara.",
+      "texto": [
+        "O Senado aprovou na quinta-feira (10), por 47 votos a 25, o texto-base do Projeto de Lei 6.155/2026, do pacote fiscal do governo Lula, segundo o bahia.ba. A proposta cria contribuição de 5% sobre a receita das grandes plataformas digitais e eleva de 20% para 25% a cobrança sobre o lucro dos bancos, de acordo com o AtualMT.",
+        "Como os senadores alteraram o texto, o projeto volta à Câmara dos Deputados, informa o AtualMT. O bahia.ba estima arrecadação extra de R$ 18 bilhões em 2027 com a medida."
+      ],
+      "fontes": [
+        {
+          "nome": "bahia.ba",
+          "url": "https://bahia.ba/politica/senado-aprova-texto-base-de-ajuste-fiscal-do-governo-lula/"
+        },
+        {
+          "nome": "AtualMT",
+          "url": "https://atualmt.com.br/2026/12/11/senado-aprova-projeto-do-lula-que-taxa-redes-sociais-cobra-5-do-agro-e-do-setor-imobiliario-e-tributa-bancos"
+        }
+      ]
+    },
     {
       "secao": "Política",
       "titulo": "Gonet pede investigação do Instituto Iter, que Mendonça fundou e deixou em setembro",
@@ -89,7 +216,29 @@
       ]
     }
   ],
-  "mundo": [],
+  "mundo": [
+    {
+      "secao": "Mundo",
+      "titulo": "Gadi Eisenkot é eleito primeiro-ministro de Israel e encerra período de Netanyahu",
+      "linhaFina": "Votação teve 58 votos a favor, 50 contra e 11 abstenções",
+      "resumo": "O Parlamento israelense elegeu Gadi Eisenkot primeiro-ministro na sexta-feira (11).",
+      "texto": [
+        "Gadi Eisenkot foi eleito primeiro-ministro de Israel com 58 votos favoráveis, 50 contrários e 11 abstenções, segundo a Agência Brasil, citada pelo ClicRDC.",
+        "A vitória encerra o período de poder de Benjamin Netanyahu, um dos líderes mais longevos da história israelense, de acordo com o mesmo veículo. Segundo o Euronews, manifestantes celebraram a saída de Netanyahu.",
+        "O novo governo pretende criar uma comissão independente para investigar as falhas de segurança relacionadas aos ataques do Hamas de 7 de outubro de 2023, segundo o ClicRDC."
+      ],
+      "fontes": [
+        {
+          "nome": "ClicRDC",
+          "url": "https://clicrdc.com.br/fique-bem-informado/cafe-com-noticias-de-sexta-feira-11-de-dezembro-de-2026/"
+        },
+        {
+          "nome": "Euronews",
+          "url": "https://pt.euronews.com/video/2026/12/11/noticias-do-dia-11-de-dezembro-2026-tarde"
+        }
+      ]
+    }
+  ],
   "cultura": [],
   "tecnologia": [],
   "negocios": [],
@@ -106,9 +255,10 @@
   },
   "breves": [],
   "secoesSemMateria": {
-    "tecnologia": "Sem matéria nova checada em duas fontes nesta prévia; a seção será preenchida ou dispensada pelo editor antes da aprovação.",
-    "negocios": "Sem matéria nova checada em duas fontes nesta prévia; a seção será preenchida ou dispensada pelo editor antes da aprovação.",
-    "marketing": "Sem matéria nova checada em duas fontes nesta prévia; a seção será preenchida ou dispensada pelo editor antes da aprovação.",
-    "moda": "Sem matéria nova checada em duas fontes nesta prévia; a seção será preenchida ou dispensada pelo editor antes da aprovação."
+    "cultura": "Sem matéria nova checada em duas fontes para sábado; GTA VI já saiu na edição 24.",
+    "tecnologia": "Sem matéria nova checada em duas fontes para sexta, 11/12.",
+    "negocios": "Sem matéria nova checada em duas fontes para sexta, 11/12.",
+    "marketing": "Sem matéria nova checada em duas fontes para sexta, 11/12.",
+    "moda": "Sem matéria nova checada em duas fontes para sexta, 11/12."
   }
 }
