@@ -1,0 +1,704 @@
+{
+  "data": "2026-12-11",
+  "dataExtenso": "Sexta-feira, 11 de dezembro de 2026",
+  "numero": 24,
+  "atualizadoEm": "10/12/2026, 22h00 (Brasília)",
+  "indicadores": [
+    {
+      "rotulo": "Ibovespa",
+      "valor": "165.566,43 pontos",
+      "nota": "-1,51% em 10/12; volume de R$ 17,9 bilhões"
+    },
+    {
+      "rotulo": "Dólar",
+      "valor": "R$ 5,7822",
+      "nota": "+1,69% em 10/12"
+    },
+    {
+      "rotulo": "Selic",
+      "valor": "13,75%",
+      "nota": "Mantida pelo Copom em 9/12, por unanimidade"
+    },
+    {
+      "rotulo": "PEC do ajuste fiscal",
+      "valor": "Senado: 66 a 8",
+      "nota": "Aprovada em 10/12; segue para a Câmara"
+    }
+  ],
+  "manchete": {
+    "secao": "Política",
+    "titulo": "Senado aprova PEC do ajuste fiscal por 66 a 8; texto vai à Câmara",
+    "linhaFina": "Proposta de Jaques Wagner cria gatilhos de corte de gastos; o corte nas emendas caiu de 30% para 10%",
+    "resumo": "O Senado aprovou na quinta-feira (10) a PEC 26/2026, do ajuste fiscal. O placar foi de 68 votos a 7 no primeiro turno e de 66 a 8 no segundo. O texto agora segue para a Câmara, onde também precisa de dois turnos.",
+    "texto": [
+      "O Senado aprovou na quinta-feira (10) a PEC 26/2026, a proposta de emenda à Constituição do ajuste fiscal. A votação foi em dois turnos, com calendário especial: 68 votos a 7 no primeiro e 66 a 8 no segundo, segundo a Agência Senado e o Jornal do Brasil. O texto segue agora para a Câmara, onde também precisa passar por dois turnos. As reportagens consultadas não informam a data da votação na Câmara.",
+      "A PEC é de autoria do senador Jaques Wagner (PT-BA). O relator foi Camilo Santana (PT-CE), que apresentou um texto substitutivo. A oposição retirou os destaques que havia apresentado.",
+      "O texto cria gatilhos de corte de gastos. Eles disparam quando a dívida pública cresceu em proporção ao PIB no ano anterior. Entre as medidas previstas estão a redução de 30% nas despesas de custeio previstas na Lei de Diretrizes Orçamentárias, com saúde e educação fora do corte, e a redução de 30% no Fundo Eleitoral. As emendas individuais, de bancada e de comissão terão corte de 10%: o relator reduziu o percentual, que era de 30% na versão anterior, segundo as reportagens.",
+      "A PEC traz ainda regras de transparência para os supersalários, novas regras para o pagamento de precatórios e um programa de combate a fraudes em benefícios. A contratação de servidores continua permitida, dentro dos limites legais.",
+      "Ficou de fora a emenda sobre a escala 5x2. O relator a incluiu na noite de quarta-feira (9) e a retirou na madrugada de quinta (10). A ideia era do senador Eduardo Braga (MDB-AM) e mexia nas regras do fim da escala 6x1, cuja emenda constitucional foi promulgada em 16 de outubro. A primeira etapa, com jornada de 42 horas, começa em 16 de dezembro. O trecho previa três mudanças: um dos dois dias de descanso semanal remunerado passaria a ser dia útil não trabalhado; as folgas poderiam ser compensadas dentro do mesmo mês, por acordo ou convenção coletiva, com pelo menos um dia de descanso por semana; e uma lei poderia autorizar jornadas e descansos diferentes para certas categorias. Camilo Santana disse que queria dar segurança jurídica, diante de questionamentos no STF. Depois das críticas, entre elas do ministro Guilherme Boulos e da deputada Erika Hilton, e de ouvir as centrais sindicais, ele retirou o trecho. Também saiu a venda de direitos sobre o lucro do petróleo, que as reportagens consultadas não detalham.",
+      "O governo estima que o conjunto das medidas tenha impacto de mais de R$ 640 bilhões entre 2027 e 2030, segundo o ND Mais. A conta soma a PEC, a Lei Complementar 239/2026, já sancionada e com efeito de R$ 56 bilhões no próximo ano, e o projeto de arrecadação aprovado pela Câmara na quarta-feira (9), que mira cerca de R$ 78 bilhões por ano a partir de 2027."
+    ],
+    "fontes": [
+      {
+        "nome": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara"
+      },
+      {
+        "nome": "ND Mais",
+        "url": "https://ndmais.com.br/politica/senado-aprova-ajuste-fiscal-impacto-640-bilhoes-supersalarios-emendas-fundo-eleitoral/"
+      },
+      {
+        "nome": "Jornal do Brasil",
+        "url": "https://www.jb.com.br/brasil/politica/2026/12/1061811-senado-aprova-pec-do-ajuste-fiscal-e-texto-segue-para-a-camara.html"
+      },
+      {
+        "nome": "A Crítica",
+        "url": "https://acritica.net/politica/senado-aprova-pec-26-2026-ajuste-fiscal-66-a-8-camara/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/relator-recua-e-retira-trecho-sobre-escala-5x2-da-pec-do-ajuste-fiscal/"
+      }
+    ],
+    "imagem": {
+      "arquivo": "img/2026-12-11-manchete.jpg",
+      "legenda": "Camilo Santana conversa com Davi Alcolumbre durante a discussão da PEC do ajuste fiscal no Senado.",
+      "credito": "Ton Molina/Agência Senado",
+      "origem": "https://www12.senado.leg.br/noticias/materias/2026/12/10/votacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira",
+      "licenca": "https://www12.senado.leg.br/assessoria-de-imprensa/politica-de-uso",
+      "rotuloLicenca": "Reprodução autorizada com crédito"
+    }
+  },
+  "editorial": {
+    "secao": "Editorial",
+    "linhaFina": "Opinião",
+    "titulo": "Antes de erguer a torre",
+    "resumo": "O Senado aprovou uma regra que corta gasto sozinha quando a dívida cresce. É um avanço. Mas o contribuinte ainda não viu a conta inteira, e a conta é o que importa.",
+    "texto": [
+      "Na quinta-feira, o Senado aprovou por 66 a 8 uma PEC que manda cortar gastos quando a dívida cresce. No mesmo dia, a Bolsa caiu 1,51% e o dólar subiu 1,69%, e as reportagens do pregão falaram em pacote desidratado. Os dois fatos não precisam ter relação para dizer a mesma coisa: ninguém ainda sabe quanto esse ajuste vale de verdade.",
+      "O gatilho automático é um acerto. Regra que dispara sozinha vale mais do que promessa de ministro. O corte de 30% no Fundo Eleitoral também. Mas o texto foi sendo aparado pelo caminho: o corte das emendas caiu de 30% para 10%, a mudança na escala 5x2 e a venda de direitos do petróleo saíram. Ajuste que só aperta onde dói pouco costuma ser lembrado pelo que adiou.",
+      "Jesus pergunta, em Lucas 14, quem entre os ouvintes, querendo construir uma torre, não se senta primeiro para calcular o gasto. É a pergunta que o Congresso deve ao contribuinte: quanto custa, quem paga e quando se confere o resultado. A Câmara tem agora a palavra. O País tem o direito de ver a conta antes da obra."
+    ],
+    "imagem": {
+      "arquivo": "img/2026-12-11-editorial.jpg",
+      "legenda": "Ilustração gerada por IA",
+      "credito": "Imagem gerada por IA (ChatGPT)"
+    }
+  },
+  "destaques": [
+    {
+      "secao": "Economia",
+      "titulo": "Câmara aprova por 361 a 122 projeto que taxa big techs e bancos",
+      "linhaFina": "Contribuição de 5% sobre as grandes plataformas e CSLL de 25% para bancos começam em abril de 2027; vapes ficaram de fora",
+      "resumo": "A Câmara aprovou na quarta-feira (9) o PL 6155/2026, parte da segunda fase do ajuste fiscal. O texto cria uma contribuição de 5% sobre a receita das big techs e eleva a CSLL dos bancos. A meta do governo é economizar cerca de R$ 78 bilhões por ano a partir de 2027.",
+      "texto": [
+        "A Câmara dos Deputados aprovou na quarta-feira (9) o PL 6155/2026, que faz parte da segunda fase do ajuste fiscal. O placar foi de 361 votos a 122, segundo a Tribuna do Sertão. A Agência Câmara registra que o texto-base foi aprovado às 22h30, como substitutivo do relator, e o projeto segue para o Senado.",
+        "O projeto é de autoria do líder do governo, deputado Paulo Pimenta (PT-RS). O relator foi Claudio Cajado (PP-BA). A meta do governo é economizar cerca de R$ 78 bilhões por ano a partir de 2027.",
+        "A Cide-Digital cobra 5% ao mês sobre a receita bruta das big techs no Brasil. Só pagam as empresas com receita global de pelo menos 750 milhões de euros, cerca de R$ 4,5 bilhões, e receita de ao menos R$ 100 milhões com serviços digitais no país. A estimativa é arrecadar R$ 29 bilhões em quatro anos. A CSLL dos bancos passa a ser de 25% a partir de abril de 2027, mês em que a Cide-Digital também começa.",
+        "Letras de crédito do agronegócio e imobiliárias (LCA, LCI, RCA, RCI e LIG) passam a ter 5% de imposto retido na fonte. Os títulos emitidos e integralizados até 31 de dezembro de 2026 continuam isentos. A retenção da Receita sobre as contribuições do Sistema S sobe de 3,5% para 7%, e o relator incorporou ao projeto o texto da MP 1399/2026, do Imposto Seletivo.",
+        "O relator retirou do texto a aplicação da alíquota mínima de 10% do imposto de renda a produtores rurais com renda acima de R$ 600 mil por ano. A medida renderia cerca de R$ 6 bilhões, segundo a Agência Câmara.",
+        "Os deputados rejeitaram a liberação dos cigarros eletrônicos, ao aprovar um destaque do PSB apoiado pela maioria dos partidos. A estimativa era de R$ 9,4 bilhões a R$ 13 bilhões em 2027. Também foram rejeitadas uma emenda de Carlos Jordy (PL-RJ), que reduziria a Cide-Digital de 5% para 2,5%, e uma de Bia Kicis (PL-DF), sobre recursos para a sustentabilidade do jornalismo e parcerias com organizações da sociedade civil e instituições de ensino. Destaques de PSOL, PL e Novo sobre créditos de bancos, retenção do Sistema S e tributação de títulos imobiliários e do agro tampouco passaram."
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Câmara",
+          "url": "https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos"
+        },
+        {
+          "nome": "Tribuna do Sertão"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-11-destaque-1.jpg",
+        "legenda": "Claudio Cajado, relator do projeto que taxa as big techs, no plenário da Câmara dos Deputados.",
+        "credito": "Bruno Spada/Câmara dos Deputados",
+        "origem": "https://www.camara.leg.br/noticias/1328038-relator-defende-taxar-plataformas-digitais-como-parte-de-ajuste-fiscal-maior-acompanhe",
+        "licenca": "https://www.camara.leg.br/noticias/59026-agencia-camara-inaugura-banco-de-imagens",
+        "rotuloLicenca": "Reprodução autorizada com crédito"
+      }
+    },
+    {
+      "secao": "Economia",
+      "titulo": "Senado fixa CBS em 10,5%, abaixo dos 11,3% do TCU",
+      "linhaFina": "Resolução vai direto à promulgação, sem passar pela Câmara nem pela sanção",
+      "resumo": "O plenário do Senado aprovou na quarta-feira (9) a alíquota de referência de 10,5% para a CBS em 2027. O número fica 0,8 ponto abaixo dos 11,3% calculados pelo TCU. O texto segue para promulgação.",
+      "texto": [
+        "O plenário do Senado aprovou na quarta-feira (9) a alíquota de referência da CBS para 2027: 10,5%. A CBS é o novo tributo federal da reforma tributária, que vai substituir o PIS e a Cofins. O número fica 0,8 ponto percentual abaixo dos 11,3% calculados pelo Tribunal de Contas da União, segundo a Agência Senado e o JOTA.",
+        "A votação foi do PRS 76/2026, um projeto de resolução do Senado. Por isso, ele não precisa voltar à Câmara nem ser sancionado: segue para a promulgação. A data da promulgação não consta das reportagens consultadas.",
+        "O relator foi o senador Eduardo Braga (MDB-AM). A Comissão de Assuntos Econômicos já havia aprovado o texto na manhã do mesmo dia, e o plenário votou à tarde.",
+        "O cálculo do TCU, de 11,3%, é a referência técnica citada nas reportagens. O Senado fixou um valor menor, e o texto não traz, nas reportagens consultadas, o número de votos da sessão."
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"
+        },
+        {
+          "nome": "JOTA",
+          "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/senado-aprova-aliquota-de-105-para-a-cbs-em-2027"
+        }
+      ]
+    },
+    {
+      "secao": "Economia",
+      "titulo": "Ibovespa cai 1,51% e dólar sobe 1,69%, a R$ 5,78",
+      "linhaFina": "Índice fechou em 165.566 pontos, com volume de R$ 17,9 bilhões",
+      "resumo": "O Ibovespa caiu 1,51% na quinta-feira (10) e fechou em 165.566 pontos. O dólar subiu 1,69%, a R$ 5,7822. As reportagens do pregão citam o pacote fiscal desidratado e a queda das bolsas em Nova York.",
+      "texto": [
+        "O Ibovespa, principal índice da bolsa brasileira, caiu 1,51% na quinta-feira (10) e fechou em 165.566,43 pontos. O volume financeiro foi de R$ 17,9 bilhões. O dólar subiu 1,69% e encerrou o dia em R$ 5,7822.",
+        "As reportagens sobre o pregão atribuem o movimento ao pacote fiscal considerado desidratado pelo mercado e à queda das bolsas em Wall Street.",
+        "Na véspera, quarta-feira (9), o Ibovespa havia subido 0,23%, a 168.112,33 pontos, e interrompido seis quedas seguidas. O dólar tinha caído 0,66%, a R$ 5,6867.",
+        "O Comitê de Política Monetária manteve a Selic em 13,75% ao ano na quarta-feira (9), por unanimidade. Foi a última reunião do ano. A próxima será em 26 e 27 de janeiro."
+      ],
+      "fontes": [
+        {
+          "nome": "Money Times"
+        },
+        {
+          "nome": "Times Brasil"
+        },
+        {
+          "nome": "Rádio Liberdade"
+        }
+      ]
+    }
+  ],
+  "politica": [
+    {
+      "secao": "Política",
+      "titulo": "PF vê indícios de possíveis crimes de Moraes, Toffoli e Nunes Marques",
+      "linhaFina": "Sobre André Mendonça, a PF mantém que não há elementos; os delegados não dizem quais seriam os crimes, e a decisão é da PGR",
+      "resumo": "A Polícia Federal entregou a Edson Fachin, na quarta-feira (9), relatórios complementares sobre ministros do STF no caso Banco Master. Em três deles, os delegados apontam indícios de possíveis crimes de Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques. Sobre André Mendonça, mantiveram que não há elementos. Caberá à PGR decidir se pede inquérito.",
+      "texto": [
+        "A Polícia Federal entregou ao presidente do Supremo, Edson Fachin, na quarta-feira (9), quatro relatórios complementares sobre menções a ministros do STF nas investigações do Banco Master. Em três deles, os delegados apontam indícios de possíveis crimes envolvendo Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques. No quarto, sobre André Mendonça, a PF manteve a avaliação de que não há elementos que mostrem fato de aparente relevância penal.",
+        "Os delegados não especificaram quais crimes teriam sido cometidos nem recomendaram a abertura de inquéritos contra os ministros. Essa avaliação cabe à Procuradoria-Geral da República. Os documentos sobre Moraes, Toffoli e Nunes Marques estão sob segredo de Justiça. O documento sobre Mendonça foi o único tornado público, a pedido do próprio ministro, segundo o Estadão Conteúdo. Os ministros citados não se manifestaram.",
+        "Os relatórios se baseiam no conteúdo extraído do celular do dono do Banco Master, Daniel Vorcaro, segundo o Estadão Conteúdo. No caso de Toffoli, o material aborda as relações do ministro com o resort Tayayá, em Ribeirão Claro (PR), segundo O Antagonista.",
+        "Os relatórios atendem à decisão de 3 de dezembro, em que Fachin deu 10 dias à PF para complementar os documentos enviados em novembro, a pedido do procurador-geral, Paulo Gonet. Segundo a CNN Brasil, o novo material retoma pontos de versões antes rejeitadas pela direção da PF, o que gerou divergência interna e a troca de delegados.",
+        "O caso vem de novembro. Em 18 de novembro, a PF entregou a Fachin dez relatórios com menções a ministros do Supremo. Fachin arquivou seis deles e, em 19 de novembro, enviou à PGR os quatro que citavam Moraes, Toffoli, Nunes Marques e Mendonça. Ele havia pedido que os relatórios fossem descritivos, sem imputação de crime, para não ferir a Lei Orgânica da Magistratura.",
+        "O que vem agora ainda não está decidido. Segundo a CNN, que cita interlocutores de Fachin e da PGR sem nomeá-los, Fachin deve enviar o material à PGR nos próximos dias, com prazo de 15 dias para Gonet se manifestar, e Gonet teria dito a interlocutores que pretende pedir inquéritos contra os três ministros. Esses bastidores não foram confirmados oficialmente. Se houver pedido, a avaliação no Supremo, segundo a mesma reportagem, é que ele seja analisado pelo plenário, por envolver integrantes da própria Corte."
+      ],
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/novos-relatorios-da-pf-sobre-ministros-do-stf-devem-ser-encaminhados-a-pgr/"
+        },
+        {
+          "nome": "O Antagonista",
+          "url": "https://oantagonista.com.br/brasil/pf-aponta-indicios-de-crimes-de-moraes-toffoli-e-nunes-marques-no-caso-master/"
+        },
+        {
+          "nome": "Estadão Conteúdo (Jornal do Commercio)",
+          "url": "https://jcam.com.br/noticias/master-pf-entrega-ao-stf-relatorios-com-indicios-de-crimes-de-moraes-toffoli-e-nunes-marques/"
+        },
+        {
+          "nome": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132150/fachin-da-dez-dias-para-pf-complementar-relatorios-sobre-caso-master"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-11-politica-1.jpg",
+        "legenda": "Edson Fachin durante sessão plenária do STF em 28 de outubro de 2026, em foto de arquivo.",
+        "credito": "Victor Piemonte/STF",
+        "origem": "https://www.flickr.com/photos/supremotribunalfederal/55618191004/",
+        "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rotuloLicenca": "Domínio público"
+      }
+    },
+    {
+      "secao": "Política",
+      "titulo": "Senado aprova regulação do streaming; texto vai à sanção",
+      "linhaFina": "Votação foi simbólica, em regime de urgência; YouTube e TikTok pagam até 0,8%",
+      "resumo": "O Senado aprovou na quarta-feira (9) o projeto que regula o streaming no Brasil, em votação simbólica. A Condecine pode ir de 0% a 3%, abaixo dos 4% defendidos pela Câmara. O texto não volta à Câmara e segue para sanção.",
+      "texto": [
+        "O Senado aprovou na quarta-feira (9), em votação simbólica e em regime de urgência, o PL 2.331/2022, que regula o streaming no Brasil. O projeto não volta à Câmara e segue direto para a sanção do presidente Lula, segundo a Agência Senado.",
+        "O relator foi o senador Eduardo Gomes (PL-TO). O projeto cria uma cobrança de Condecine, a contribuição para o desenvolvimento do cinema nacional, sobre as plataformas, com alíquota de 0% a 3%. A Câmara havia defendido 4%. Para YouTube e TikTok, o texto prevê alíquota de até 0,8%, segundo o InfoMoney.",
+        "O projeto prevê também cotas de conteúdo nacional nas plataformas, segundo a Agência Senado e o InfoMoney.",
+        "A Revista Oeste chama o projeto de PL da Globo, no título da reportagem, e destaca a cobrança de até 3% sobre o streaming. As reportagens consultadas não informam quando Lula deve decidir."
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-aprova-regulacao-do-streaming-que-vai-a-sancao"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/brasil/senado-aprova-regulamentacao-do-streaming-no-brasil/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/senado-aprova-pl-da-globo-com-cobranca-de-ate-3-sobre-istreaming-i"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "secao": "Mundo",
+      "titulo": "Presidente da Colômbia diz ter sido alvo de drone em Pasto",
+      "linhaFina": "Abelardo de la Espriella afirma que era o alvo; as reportagens divergem sobre o número de mortos",
+      "resumo": "O presidente da Colômbia, Abelardo de la Espriella, denunciou um ataque de drone contra o helicóptero em que viajava, em Pasto, na quarta-feira (9). Ele diz que era o alvo e culpa um líder de dissidentes das Farc. As reportagens divergem sobre o número de mortos.",
+      "texto": [
+        "O presidente da Colômbia, Abelardo de la Espriella, denunciou na quarta-feira (9) um ataque de drone contra o helicóptero em que viajava, em Pasto, no departamento de Nariño. Segundo ele, o drone tinha o presidente como alvo. O Observador reproduz a frase do presidente no título: o terrorismo tentou assassiná-lo.",
+        "De la Espriella atribuiu o ataque a um líder de dissidentes das Farc conhecido como Jimmy Care Gato, cujo nome é Luis Mario Caviche Ulcue, segundo o Observador.",
+        "As reportagens divergem sobre o saldo. Há relatos de uma ou duas pessoas mortas e de uma ferida. O Antagonista situa o episódio em meio à violência no país.",
+        "As reportagens consultadas apresentam a versão do presidente sobre o ataque."
+      ],
+      "fontes": [
+        {
+          "nome": "O Antagonista",
+          "url": "https://oantagonista.com.br/mundo/presidente-denuncia-atentado-em-meio-a-violencia-na-colombia/"
+        },
+        {
+          "nome": "Observador",
+          "url": "https://observador.pt/2026/12/10/o-terrorismo-tentou-assassinar-me-drone-falha-ataque-helicopetro-que-transportava-presidente-da-colombia"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-11-mundo-1.jpg",
+        "legenda": "Abelardo de la Espriella durante encontro oficial com Marco Rubio em Barranquilla, em 8 de setembro de 2026, em foto de arquivo.",
+        "credito": "Freddie Everett/U.S. Department of State",
+        "origem": "https://commons.wikimedia.org/wiki/File:Secretary_Rubio_Meets_with_Colombian_President_(55518135445).jpg",
+        "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rotuloLicenca": "Domínio público"
+      }
+    },
+    {
+      "secao": "Mundo",
+      "titulo": "Putin diz não haver prazo para o fim da guerra; Rússia ataca ponte em Kiev",
+      "linhaFina": "Macron e Zelensky adiaram o encontro presencial; reunião da coalizão antibalística fica para 16 de dezembro",
+      "resumo": "Putin disse na quinta-feira (10) que não há prazo para o fim da guerra na Ucrânia e prometeu manter a ofensiva. A Rússia atacou uma ponte importante em Kiev. Macron e Zelensky adiaram o encontro presencial e marcaram uma reunião antibalística para 16 de dezembro.",
+      "texto": [
+        "O presidente da Rússia, Vladimir Putin, disse na quinta-feira (10) que não há prazo para o fim da guerra na Ucrânia e prometeu manter a ofensiva militar, segundo O Tempo. Sobre o encontro pedido pelo presidente ucraniano, Volodimir Zelensky, Putin disse que ele pode ir à capital russa. Afirmou ainda que garantirá a segurança dele e que Zelensky recusa e propõe outros lugares.",
+        "No mesmo dia, a Rússia atacou uma ponte importante de Kiev, segundo O Povo. As autoridades locais informaram que a infraestrutura do metrô foi danificada e que as 46 estações subterrâneas funcionam como abrigos.",
+        "Pouco antes do ataque, em seu pronunciamento diário, Zelensky afirmou que a Rússia se concentra em atacar civis e espalhar terror, e pediu mais mísseis interceptadores aos aliados para conter os mísseis balísticos russos. Segundo ele, Putin não soube dar uma resposta direta sobre quando a guerra terminaria.",
+        "O presidente da França, Emmanuel Macron, falou com Zelensky na quinta-feira, depois de os dois adiarem na quarta o encontro presencial que estava marcado para esse dia. Macron acusou a Rússia de se esquivar do diálogo e confirmou a reunião da Coligação Antibalística para 16 de dezembro. Segundo o Observador, Paris diz estar pronta para negociações de paz, e Kiev espera decisões importantes de apoio francês."
+      ],
+      "fontes": [
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/mundo/2026/12/10/putin-se-recusa-a-dar-prazo-para-o-fim-da-guerra-na-ucrania"
+        },
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/10/russia-ataca-importante-ponte-em-kiev-em-novo-bombardeio-contra-a-ucrania.html"
+        },
+        {
+          "nome": "Observador",
+          "url": "https://observador.pt/2026/12/10/macron-acusa-russia-de-esquivar-se-ao-dialogo-e-confirma-reuniao-da-coligacao-antibalistica-para-16-de-dezembro/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-11-mundo-2.jpg",
+        "legenda": "Volodimir Zelensky discursa ao Parlamento alemão em 17 de março de 2022, em foto de arquivo.",
+        "credito": "Gabinete do Presidente da Ucrânia/President.gov.ua",
+        "origem": "https://commons.wikimedia.org/wiki/File:Address_by_President_of_Ukraine_Volodymyr_Zelenskyy_to_the_Bundestag.jpg",
+        "licenca": "https://creativecommons.org/licenses/by/4.0/",
+        "rotuloLicenca": "CC BY 4.0"
+      }
+    }
+  ],
+  "cultura": [
+    {
+      "secao": "Cultura & Games",
+      "titulo": "GTA VI vence o Jogo do Ano e leva sete dos oito prêmios em que concorria",
+      "linhaFina": "O jogo da Rockstar também ganhou o voto do público; só Zelda: Ocarina of Time o venceu, em Direção de Arte",
+      "resumo": "GTA VI foi o Jogo do Ano no The Game Awards 2026, em Los Angeles. O jogo da Rockstar levou sete dos oito prêmios em que concorria e também o voto do público. The Witcher 4 foi eleito o jogo mais aguardado.",
+      "texto": [
+        "GTA VI venceu o Jogo do Ano no The Game Awards 2026, na noite de quinta-feira (10), em Los Angeles. O jogo da Rockstar ganhou sete das oito categorias em que concorria, segundo a GameSpot. A única que escapou foi Direção de Arte, que ficou com The Legend of Zelda: Ocarina of Time. O game também levou o Players' Voice, prêmio escolhido pelo público, segundo a Game Rant.",
+        "Os sete prêmios de GTA VI foram Jogo do Ano, Direção, Narrativa, Ação e Aventura, Trilha Sonora e Música, Design de Áudio e Melhor Atuação, para Manni L. Perez, a voz da personagem Lucia.",
+        "Outros campeões da noite: Phantom Blade Zero (Ação), Pokémon Pokopia (Família e Simulação/Estratégia), Mina the Hollower (Independente), Orbitals (Estreia Indie), The Blood of Dawnwalker (RPG), Marvel Tokon: Fighting Souls (Luta), Big Walk (Jogos de Impacto e Multiplayer), Marvel's Wolverine (Acessibilidade), Star Wars: Galactic Racer (Esporte e Corrida), Little Nightmares VR: Altered Echoes (VR/AR), Where Winds Meet (Mobile), The Witcher 3: Wild Hunt (Jogo Contínuo), Crimson Desert (Suporte à Comunidade) e Resident Evil (Adaptação). The Witcher 4 foi eleito o Jogo Mais Aguardado.",
+        "Nos eSports, o melhor jogo foi League of Legends, o melhor atleta foi Yatoro, do Team Spirit, e o melhor time foi o Team Vitality, de Counter-Strike 2. IShowSpeed foi o Criador de Conteúdo do Ano, e A Dream of Silence: Revamped, feito para Baldur's Gate 3, levou Criação de Jogador.",
+        "A cerimônia abriu com The Weeknd e Michael McDonald, numa mistura de duas músicas da trilha de GTA VI, \"Starting From Zero\" e \"My Only Vice\", segundo a Deadline. A trilha do jogo foi composta pelo duo francês Justice. Lady Gaga fez uma aparição de surpresa e revelou o papel dela em The Witcher IV: a redação acompanhou a transmissão e ela é a vilã do jogo. Post Malone subiu ao palco para apresentar um trailer, e Keanu Reeves apresentou o anúncio de uma animação do mundo de Cyberpunk, que vai ao ar na Netflix.",
+        "Entre os lançamentos mostrados, o Flow Games lista BioShock Memento Mori, um jogo novo, e um remake do primeiro BioShock. Também apareceram um novo Dead Rising e The Witcher 4, ambos com previsão para 2028, Final Fantasy VII Revelation, em 8 de abril de 2027, Kingdom Hearts 4, para o fim de 2027, The Duskbloods, em 18 de março de 2027, e Metro 2039, em 4 de fevereiro de 2027. A redação também acompanhou na transmissão a revelação de Injustice 3, o novo jogo de luta da NetherRealm com personagens da DC. Antes da cerimônia, Comicbook e Wccftech já noticiavam vazamentos de imagens com Superman, Batman e a estreia da Batwoman.",
+        "## Todos os vencedores",
+        "### Melhor Jogo do Ano (GOTY)",
+        "- Control Resonant\n- 007: First Light\n- **GTA VI - VENCEDOR**\n- Phantom Blade Zero\n- Resident Evil Requiem\n- The Legend of Zelda: Ocarina of Time (Remake)",
+        "### Melhor Direção",
+        "- Control Resonant\n- **GTA VI - VENCEDOR**\n- Phantom Blade Zero\n- Pragmata\n- Resident Evil Requiem",
+        "### Melhor Jogo Indie",
+        "- Big Walk\n- Cairn\n- Denshattack!\n- Mewgenics!\n- **Mina The Hollower - VENCEDOR**",
+        "### Melhor Indie de Estreia",
+        "- Dressmaker\n- Esoteric Ebb\n- **Orbitals - VENCEDOR**\n- Replaced\n- Silver Pines",
+        "### Melhor Direção de Arte",
+        "- Control Resonant\n- GTA VI\n- Mouse: P.I. for Hire\n- Phantom Blade Zero\n- **The Legend of Zelda: Ocarina of Time (Remake) - VENCEDOR**",
+        "### Melhor Narrativa",
+        "- 007: First Light\n- Control Resonant\n- **GTA VI - VENCEDOR**\n- Resident Evil Requiem\n- The Blood of Dawnwalker",
+        "### Melhor Trilha Sonora",
+        "- Ace Combat 8: Wings of Theve\n- **GTA VI - VENCEDOR**\n- Mixtape\n- Phantom Blade Zero\n- The Legend of Zelda: Ocarina of Time (Remake)",
+        "### Melhor Jogo de Ação e Aventura",
+        "- 007: First Light\n- Control Resonant\n- **GTA VI - VENCEDOR**\n- Pragmata\n- The Legend of Zelda: Ocarina of Time (Remake)\n- Resident Evil Requiem",
+        "### Melhor Jogo de Ação",
+        "- Ace Combat 8: Wings of Theve\n- Gears of War: E-Day\n- Onimusha: Way of the Sword\n- **Phantom Blade Zero - VENCEDOR**\n- Saros",
+        "### Melhor RPG",
+        "- Final Fantasy Resonance\n- Fire Emblem: Fortune's Weave\n- Monster Hunter Stories 3: Twisted Reflection\n- **The Blood of Dawnwalker - VENCEDOR**\n- Trails in the Sky - 2nd Chapter",
+        "### Melhor Jogo Multiplayer",
+        "- **Big Walk - VENCEDOR**\n- Call of Duty: Modern Warfare 4\n- Gears of War: E-Day\n- Marathon\n- Meccha Chameleon\n- Orbitals",
+        "### Melhor Atuação",
+        "- Angela Sant'Albano - Resident Evil Requiem\n- Liam McIntyre - Marvel's Wolverine\n- **Manni L. Perez - GTA VI - VENCEDOR**\n- Patrick Gibson - 007: First Light\n- Rahul Kohli - Saros",
+        "### Melhor Jogo para a Família",
+        "- Big Walk\n- LEGO Batman: Legacy of the Dark Knight\n- Nintendo Switch Sports Resort\n- **Pokémon Pokopia - VENCEDOR**\n- Yoshi and the Mysterious Book",
+        "### Jogo de Impacto",
+        "- **Big Walk - VENCEDOR**\n- Cairn\n- Life is Strange: Reunion\n- Lily's World XD\n- Forever Ago\n- Mixtape",
+        "### Melhor Jogo em Andamento",
+        "- Final Fantasy XIV\n- ARC Raiders\n- Fortnite\n- **The Witcher 3: Wild Hunt - VENCEDOR**\n- No Man's Sky",
+        "### Melhor Suporte à Comunidade",
+        "- **Crimson Desert - VENCEDOR**\n- Helldivers 2\n- No Man's Sky\n- The Witcher 3: Wild Hunt\n- Warframe",
+        "### Melhor Adaptação",
+        "- Cyberpunk Mercenários 2ª temporada\n- Fallout 2ª temporada\n- Mortal Kombat 2\n- **Resident Evil - VENCEDOR**\n- Super Mario Galaxy",
+        "### Jogo Mais Aguardado",
+        "- Fable\n- Final Fantasy VII: Revelation\n- God of War: Laufey\n- Resident Evil: Veronica\n- **The Witcher 4 - VENCEDOR**",
+        "### Melhor Jogo de Luta",
+        "- 2XKO\n- Avatar Legends: The Fighting Game\n- Invincible VS.\n- **Marvel Tokon: Fighting Souls - VENCEDOR**\n- My Hero Academia: All's Justice",
+        "### Melhor Design de Áudio",
+        "- Ace Combat 8: Wings of Theve\n- Control Resonant\n- **GTA VI - VENCEDOR**\n- Resident Evil Requiem\n- Star Wars: Galactic Racer",
+        "### Melhor Jogo Mobile",
+        "- Arknights: Endfield\n- Monster Hunter: Outlanders\n- Neverness to Everness\n- Pokémon Champions\n- **Where Winds Meet - VENCEDOR**",
+        "### Melhor Jogo de VR/AR",
+        "- Forefront\n- Into the Radius 2\n- **Little Nightmares VR: Altered Echoes - VENCEDOR**\n- Teenage Mutant Ninja Turtles: Empire City\n- Thief VR: Legacy of Shadow",
+        "### Inovação em Acessibilidade",
+        "- Assassin's Creed: Black Flag Resynced\n- Forza Horizon 6\n- Gears of War: E-Day\n- **Marvel's Wolverine - VENCEDOR**\n- Rhythm Heaven Groove",
+        "### Melhor Jogo de Simulação/Estratégia",
+        "- Mewgenics!\n- Planet Zoo 2\n- **Pokémon Pokopia - VENCEDOR**\n- Slay the Spire 2\n- Star Wars: Zero Company",
+        "### Melhor Jogo de Esporte/Corrida",
+        "- EA Sports FC 27\n- Forza Horizon 6\n- Nintendo Switch Sports Resort\n- Screamer\n- **Star Wars: Galactic Racer - VENCEDOR**",
+        "### Melhor Jogo de eSports",
+        "- Counter-Strike 2\n- Dota 2\n- **League of Legends - VENCEDOR**\n- Mobile Legends: Bang Bang\n- Valorant",
+        "### Melhor Atleta de eSports",
+        "- Chovy\n- Donk\n- Erde\n- **Yatoro - VENCEDOR**\n- Zywoo",
+        "### Melhor Time de eSports",
+        "- GEN.G - League of Legends\n- LOUD - Valorant\n- Team Falcons - Counter-Strike 2\n- Team Falcons - Rocket League\n- Team Spirit - Dota 2\n- **Team Vitality - Counter-Strike 2 - VENCEDOR**",
+        "### Criador de Conteúdo do Ano",
+        "- CDawg\n- Cellbit\n- **IShowSpeed - VENCEDOR**\n- Lilsimsie\n- Ohnepixel"
+      ],
+      "fontes": [
+        {
+          "nome": "GameSpot",
+          "url": "https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/"
+        },
+        {
+          "nome": "Game Rant",
+          "url": "https://gamerant.com/game-awards-2026-winners-list/"
+        },
+        {
+          "nome": "IGN Brasil",
+          "url": "https://br.ign.com/the-game-awards/158343/the-legend-of-zelda-ocarina-of-time-gta-6-e-mais-todos-os-vencedores-do-the-game-awards-2026"
+        },
+        {
+          "nome": "Comicbook",
+          "url": "https://comicbook.com/gaming/news/game-awards-2026-winners-game-of-the-year/"
+        },
+        {
+          "nome": "Deadline",
+          "url": "https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/"
+        },
+        {
+          "nome": "Wccftech",
+          "url": "https://wccftech.com/injustice-3-key-art-screenshots-leak-superman-batman-batgirl/amp/"
+        },
+        {
+          "nome": "Flow Games",
+          "url": "https://flowgames.gg/the-game-awards-2026-todos-os-trailers-e-anuncios/"
+        },
+        {
+          "nome": "Transmissão do The Game Awards (acompanhada pela redação)"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-11-cultura-1.jpg",
+        "legenda": "Arte oficial do The Game Awards 2026, cerimônia realizada em 10 de dezembro, em Los Angeles",
+        "credito": "Divulgação/The Game Awards",
+        "origem": "https://thegameawards.com/",
+        "rotuloLicenca": "Material promocional oficial"
+      }
+    },
+    {
+      "secao": "Cultura & Games",
+      "titulo": "Críticas de Dune: Parte Três se dividem entre visual e conteúdo",
+      "linhaFina": "Embargo das resenhas caiu na quarta-feira (9); o filme estreia em 16 de dezembro fora dos EUA e em 18 nos EUA",
+      "resumo": "As primeiras críticas completas de Dune: Parte Três saíram na quarta-feira (9) e dividem a imprensa americana. A Deadline elogia os efeitos visuais e o elenco. A Wired diz que há atmosfera de sobra e pouco além disso. O filme estreia em 16 de dezembro fora dos EUA.",
+      "texto": [
+        "O embargo das críticas completas de Dune: Parte Três caiu na quarta-feira (9), e as resenhas saíram divididas. O filme encerra a trilogia de Denis Villeneuve. A estreia mundial foi em 2 de dezembro, em Los Angeles.",
+        "A Deadline elogia o espetáculo visual e o elenco. A Wired tem outro tom: a resenha diz que o filme tem muita atmosfera e pouco além disso.",
+        "A estreia é em 18 de dezembro nos Estados Unidos, segundo o Gulf News, e em 16 de dezembro nos mercados internacionais, segundo reportagens do setor. Nos EUA, a data coincide com a de Avengers: Doomsday.",
+        "Estiveram na estreia de Los Angeles Zendaya, Timothée Chalamet, Anya Taylor-Joy e Florence Pugh, segundo o Gulf News."
+      ],
+      "fontes": [
+        {
+          "nome": "Deadline",
+          "url": "https://deadline.com/2026/12/dune-part-three-review-spectacular-visuals-denis-villeneuve-1237244705/"
+        },
+        {
+          "nome": "Wired",
+          "url": "https://www.wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else/"
+        },
+        {
+          "nome": "Gulf News",
+          "url": "https://gulfnews.com/lifestyle/zendaya-takes-dune-part-three-tour-from-sci-fi-to-high-fashion-with-a-red-carpet-wardrobe-built-for-arrakis-1.500773780"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-11-cultura-2.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "tecnologia": [
+    {
+      "secao": "Tecnologia",
+      "titulo": "Microsoft desiste de trocar sozinha o Outlook clássico em 2027",
+      "linhaFina": "A decisão de migrar passa a ser do administrador de TI de cada organização",
+      "resumo": "A Microsoft confirmou que não vai trocar automaticamente os usuários do Outlook clássico pelo novo Outlook em março de 2027. A mudança de página foi feita em 4 de dezembro. Os administradores das organizações é que decidem se e quando migrar.",
+      "texto": [
+        "A Microsoft confirmou que não vai trocar automaticamente os usuários do Outlook clássico pelo novo Outlook na fase de adesão obrigatória prevista para março de 2027, segundo o Windows Latest. A empresa alterou a documentação em 4 de dezembro, segundo o ITdaily. As reportagens tratam de organizações que usam o Microsoft 365.",
+        "A partir de março de 2027, a Microsoft recomenda que os administradores comecem a usar a política de migração controlada por eles para tornar o novo Outlook o padrão, segundo o LazyAdmin. Antes, a documentação previa que a troca seria feita pela própria Microsoft. Os usuários podem voltar ao Outlook clássico.",
+        "É o segundo recuo no calendário. Em março de 2026, a empresa já havia adiado o início da fase de adesão obrigatória, de abril de 2026 para março de 2027, segundo The Register. Os administradores ganharam mais 12 meses, naquela ocasião.",
+        "As reportagens consultadas não trazem uma data para o fim do suporte ao Outlook clássico."
+      ],
+      "fontes": [
+        {
+          "nome": "Windows Latest",
+          "url": "https://www.windowslatest.com/2026/12/08/outlook-classic-holdouts-win-microsoft-planned-to-switch-you-to-new-outlook-without-asking-in-2027-and-it-has-now-quietly-backed-down/"
+        },
+        {
+          "nome": "ITdaily",
+          "url": "https://itdaily.com/blogs/software/classic-outlook-no-automatic-switch/"
+        },
+        {
+          "nome": "LazyAdmin",
+          "url": "https://lazyadmin.nl/office-365/microsoft-drops-automatic-switch-to-new-outlook-in-2027/"
+        },
+        {
+          "nome": "The Register",
+          "url": "https://www.theregister.com/2026/03/06/microsoft_outlook_migration_postponed/"
+        }
+      ]
+    }
+  ],
+  "negocios": [
+    {
+      "secao": "Negócios",
+      "titulo": "Italac compra fábrica da Rezende, em Sergipe, e entra no Nordeste",
+      "linhaFina": "Negócio inclui a unidade de Muribeca, a captação de leite e as marcas Sabe e Sabidinho",
+      "resumo": "A Italac, fabricante goiana de laticínios, anunciou na quinta-feira (10) a compra de ativos da Laticínios Rezende, em Sergipe. O negócio inclui a fábrica de Muribeca, a captação de leite e as marcas Sabe e Sabidinho. É a segunda aquisição da empresa em quatro meses.",
+      "texto": [
+        "A Italac, empresa de laticínios de Goiás, anunciou na quinta-feira (10) a assinatura de um contrato para comprar ativos operacionais da Laticínios Rezende, segundo o AgFeed. O negócio inclui a unidade de Muribeca, em Sergipe, a captação de leite e as marcas Sabe e Sabidinho.",
+        "Com a compra, a Italac passa a ter presença no Nordeste e, segundo o AgFeed, em todas as regiões do País. O valor do negócio não aparece na reportagem consultada.",
+        "É a segunda aquisição da empresa em quatro meses. Em agosto, a Italac assinou contrato para comprar as marcas Líder e Tânia e ativos da A.R.C. Logística e Alimentos. Segundo o Canal Rural, aquele negócio envolve três fábricas e postos de captação de leite em quatro estados e depende de aval do Cade.",
+        "A Goiásminas, dona da marca Italac, nasceu em Corumbaíba, em Goiás, e tem fábricas em Minas Gerais, Rio Grande do Sul, São Paulo, Rondônia, Pará e Paraná, segundo o Diário do Comércio."
+      ],
+      "fontes": [
+        {
+          "nome": "AgFeed",
+          "url": "https://agfeed.com.br/negocios/italac-compra-fabrica-de-sergipe-e-entra-no-nordeste-na-segunda-aquisicao-em-quatro-meses/"
+        },
+        {
+          "nome": "Canal Rural",
+          "url": "https://www.canalrural.com.br/economia/italac-firma-contrato-para-comprar-marcas-lider-e-tania-e-ativos-da-a-r-c/"
+        },
+        {
+          "nome": "Diário do Comércio",
+          "url": "https://diariodocomercio.com.br/?p=618679"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-11-negocios-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "marketing": [
+    {
+      "secao": "Marketing & Publicidade",
+      "titulo": "ChatGPT testa Agentes Patrocinados no Brasil com 7 marcas",
+      "linhaFina": "Formato deixa o usuário conversar com o agente da marca a partir de um anúncio",
+      "resumo": "O ChatGPT começou a testar no Brasil os Agentes Patrocinados, formato em que o usuário conversa com a inteligência artificial de uma marca depois de clicar num anúncio. Sete marcas participam, entre elas Nestlé, Bradesco e Volkswagen. O ChatGPT já vende anúncios no Brasil desde agosto.",
+      "texto": [
+        "O ChatGPT começou a testar no Brasil o formato Agentes Patrocinados. Nestlé, Electrolux, Banco Bradesco, Magazine Luiza, Volkswagen, Bradesco Seguros e Localiza são as primeiras marcas, segundo o Meio & Mensagem. O formato permite que o usuário converse com um agente de inteligência artificial da marca a partir de um anúncio exibido na plataforma.",
+        "O Propmark informa que o teste conta com as agências AlmapBBDO, Publicis Brasil, DPZ e Monks. Na Nestlé, o agente sugere receitas de Natal, esclarece dúvidas sobre o preparo e leva o usuário ao site Receitas Nestlé.",
+        "Segundo a plataforma, os anúncios são identificados e exibidos separadamente das respostas do ChatGPT, que não são influenciadas pela publicidade. O formato foi apresentado em setembro nos Estados Unidos, segundo o Propmark.",
+        "Não é a primeira solução de anúncios do ChatGPT no Brasil. Desde agosto, a plataforma vende o ChatGPT Ads, que começou nos planos Free e Go, segundo a CNN Brasil. Em outra reportagem, o Propmark lembra que, segundo a OpenAI, o Brasil está entre os três maiores mercados do ChatGPT em usuários ativos semanais."
+      ],
+      "fontes": [
+        {
+          "nome": "Meio & Mensagem",
+          "url": "https://www.meioemensagem.com.br/midia/chatgpt-testa-agentes-patrocinados-com-7-marcas-no-brasil"
+        },
+        {
+          "nome": "Propmark",
+          "url": "https://propmark.com.br/digital/anunciantes-iniciam-testes-com-agentes-de-ia-no-chatgpt/"
+        },
+        {
+          "nome": "Propmark (piloto de anúncios)",
+          "url": "https://propmark.com.br/digital/openai-inicia-piloto-de-anuncios-no-chatgpt-no-brasil/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/inteligencia-artificial/chatgpt-comeca-a-exibir-anuncios-no-brasil/"
+        }
+      ]
+    }
+  ],
+  "moda": [
+    {
+      "secao": "Moda",
+      "titulo": "Zendaya leva moda de arquivo ao tapete de Dune: Gaultier e McQueen",
+      "linhaFina": "Atriz repete na divulgação do filme a aposta em peças históricas de grifes",
+      "resumo": "Zendaya usou um vestido sob medida da Jean Paul Gaultier, inspirado em uma peça de arquivo, na estreia de Dune: Parte Três em Los Angeles. Na estreia londrina, em 9 de dezembro, apostou num vestido de arquivo da Alexander McQueen, segundo a Elle.",
+      "texto": [
+        "Zendaya usou um vestido sob medida da Jean Paul Gaultier na estreia mundial de Dune: Parte Três, em 2 de dezembro, em Los Angeles. O modelo se inspira numa peça da coleção de alta-costura da primavera de 1999 da grife, segundo a Marie Claire, que cita o estilista Law Roach.",
+        "Na estreia em Londres, em 9 de dezembro, ela apostou numa peça de arquivo da Alexander McQueen, segundo a Elle. A WWD também cobriu a noite, com os looks de Zendaya, Florence Pugh e Anya Taylor-Joy.",
+        "A divulgação do filme teve outras escolhas de peso. A Marie Claire registra um vestido de malha inspirado em cota de malha, da Issey Miyake, e um vestido de alças da Fear of God, inspirado nos anos 1990, usado no programa de Jimmy Kimmel.",
+        "As reportagens consultadas não detalham a coleção nem o ano da peça de McQueen usada em Londres."
+      ],
+      "fontes": [
+        {
+          "nome": "Marie Claire",
+          "url": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-dune-part-three-premiere-jean-paul-gaultier-red-carpet-look/"
+        },
+        {
+          "nome": "Elle",
+          "url": "https://www.elle.com/fashion/celebrity-style/a74655114/zendaya-archival-mcqueen-dress-dune-three-premiere-london/"
+        },
+        {
+          "nome": "WWD",
+          "url": "https://wwd.com/pop-culture/celebrity-news/dune-part-three-zendaya-florence-anya-london-premiere-1239488444/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-11-moda-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "paraEntender": {
+    "titulo": "Como ler a PEC do ajuste fiscal",
+    "itens": [
+      "PEC. É a proposta de emenda à Constituição. Precisa de 308 votos na Câmara e 49 no Senado, em dois turnos em cada Casa. O Senado já votou a PEC 26.",
+      "Gatilho. É uma regra que dispara sozinha. Na PEC 26, os cortes são acionados quando a dívida cresceu em proporção ao PIB no ano anterior.",
+      "Custeio. São os gastos para manter a máquina pública funcionando, como contas e contratos. Não inclui investimentos. A PEC prevê corte de 30% no custeio, com saúde e educação fora.",
+      "LDO. É a Lei de Diretrizes Orçamentárias, que define metas e prioridades do orçamento do ano seguinte.",
+      "Emendas parlamentares. É o dinheiro do orçamento que deputados e senadores indicam para obras e serviços. A PEC corta 10% das emendas individuais, de bancada e de comissão.",
+      "Precatório. É uma dívida do governo reconhecida pela Justiça, que o poder público paga em fila.",
+      "CBS. É o novo tributo federal da reforma tributária, que vai substituir o PIS e a Cofins. O Senado fixou em 10,5% a alíquota de referência para 2027.",
+      "Condecine. É a contribuição para o desenvolvimento da indústria do cinema nacional. O projeto do streaming prevê alíquota de 0% a 3%."
+    ]
+  },
+  "breves": [
+    {
+      "texto": "Kaliningrado. Zelensky disse que a Rússia planeja enviar 40 mil soldados ao enclave de Kaliningrado, e comparou a situação à anexação da Crimeia, em 2014. Segundo ele, a decisão é política, e não há ameaça militar real à Rússia na região.",
+      "fonte": {
+        "nome": "Observador",
+        "url": "https://observador.pt/2026/12/10/russia-planeia-destacar-40-000-soldados-para-kaliningrado-diz-zelensky/"
+      }
+    },
+    {
+      "texto": "Ubisoft. A empresa anunciou um novo acordo vinculante com a Tencent, que investirá 448 milhões de euros, cerca de R$ 2,7 bilhões. O dinheiro vai reforçar o caixa, ajudar a refinanciar dívidas e apoiar os próximos jogos das principais franquias.",
+      "fonte": {
+        "nome": "Manual dos Games",
+        "url": "https://manualdosgames.com/ubisoft-anuncia-investimento-tencent/"
+      }
+    },
+    {
+      "texto": "SpaceX. A empresa projeta US$ 164 bilhões em investimentos ligados a um projeto de superinteligência artificial. A unidade de IA teve prejuízo operacional de US$ 6,4 bilhões em 2025, segundo o BPMoney.",
+      "fonte": {
+        "nome": "BPMoney",
+        "url": "https://bpmoney.com.br/inovacao/inteligencia-artificial/spacex-superinteligencia-artificial-164-bilhoes-investimentos/"
+      }
+    }
+  ],
+  "filosofia": [
+    {
+      "secao": "Teologia & Filosofia",
+      "titulo": "Oxford identifica 170 papiros de Oxirrinco, com cerca de 40 passagens do Novo Testamento",
+      "linhaFina": "Material está em Oxford desde as escavações de 1896 a 1907; a datação ainda não está definida e a lista de passagens não foi divulgada",
+      "resumo": "A Universidade de Oxford anunciou, segundo o TNH1, a identificação de 170 papiros da coleção de Oxirrinco, no Egito. Cerca de 40 passagens são do Novo Testamento e cerca de 120, da Septuaginta. A datação ainda não está definida.",
+      "texto": [
+        "A Universidade de Oxford anunciou a identificação de cerca de 170 papiros da coleção de Oxirrinco, no Egito, segundo o TNH1, que publicou a notícia em 4 de dezembro. Cerca de 40 passagens são do Novo Testamento, cerca de 120 são da Septuaginta, a tradução grega do Antigo Testamento, e cerca de 10 são de outras obras cristãs antigas, como as dos Pais Apostólicos. O Euro Weekly News registra que alguns fragmentos trazem trechos do Novo Testamento ainda não documentados em cópias gregas em papiro que sobreviveram.",
+        "Os fragmentos vêm de antigos depósitos de lixo de Oxirrinco, hoje al-Bahnasa. Entre 1896 e 1907, os pesquisadores de Oxford Bernard Grenfell e Arthur Hunt recuperaram, com equipes egípcias, centenas de milhares de pedaços descartados, levados depois para Oxford, segundo o TNH1. O Euro Weekly News lembra que o material chegou ao Reino Unido há mais de um século e aguardava estudo mais detido. O que muda agora é a identificação dos textos.",
+        "A datação é o ponto em aberto. Nikolaos Gonis, da University College London e líder do projeto, disse ao Daily Mail, segundo as reportagens, que muitas peças estão em mau estado e que ainda não há datas definitivas. Ele suspeita que os papiros tenham sido escritos entre os séculos III e V, segundo o TNH1.",
+        "As reportagens também registram ressalvas. O Euro Weekly News afirma que a identificação não significa que uma Bíblia perdida tenha sido encontrada. T. C. Schmidt, professor da Universidade de Fairfield que não participa do projeto, disse, segundo o TNH1, que não foi encontrado conteúdo essencialmente novo, mas que os manuscritos podem preencher lacunas sobre o cristianismo primitivo. Os pesquisadores ainda não divulgaram a lista completa das passagens.",
+        "O estudo continua no projeto Christian Books from Oxyrhynchus, que teria começado em 24 de novembro, segundo o Euro Weekly News. Ele reúne as universidades de Oxford, University College London e Birmingham, com financiamento do Conselho de Pesquisa em Artes e Humanidades do Reino Unido, e vai até outubro de 2030. Estão previstas as primeiras edições acadêmicas dos novos manuscritos.",
+        "Ambas as reportagens mencionam cerca de 110 manuscritos bíblicos de Oxirrinco já publicados, e nenhuma esclarece se eles fazem parte dos 170. Os dados acima vêm de reportagens que citam entrevistas ao Daily Mail; a íntegra do comunicado da universidade não foi consultada."
+      ],
+      "fontes": [
+        {
+          "nome": "TNH1",
+          "url": "https://www.tnh1.com.br/noticia/nid/cientistas-encontram-40-fragmentos-perdidos-do-novo-testamento/"
+        },
+        {
+          "nome": "Euro Weekly News",
+          "url": "https://euroweeklynews.com/2026/12/06/170-forgotten-bible-manuscripts-discovered-after-1000-years-could-rewrite-early-christian-history/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-11-filosofia-1.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    },
+    {
+      "secao": "Teologia & Filosofia",
+      "titulo": "Fides Reformata traz Salmos 108 a 110, Romanos 13 e Tolkien no número de 2026",
+      "linhaFina": "Revista do Centro Presbiteriano de Pós-Graduação Andrew Jumper, de acesso aberto, reúne seis artigos e cinco resenhas",
+      "resumo": "A revista Fides Reformata publicou o volume 31, número 1, com seis artigos e cinco resenhas. Entre os temas estão os Salmos davídicos, os exorcismos de Jesus em Marcos, a espada de Romanos 13 e Tolkien. A revista é do Centro Presbiteriano de Pós-Graduação Andrew Jumper, ligado ao Mackenzie.",
+      "texto": [
+        "A Fides Reformata, revista teológica do Centro Presbiteriano de Pós-Graduação Andrew Jumper (CPAJ), ligado ao Instituto Presbiteriano Mackenzie e à Igreja Presbiteriana do Brasil, publicou o volume 31, número 1, de 2026. O número traz seis artigos e cinco resenhas. A revista é semestral e tem acesso aberto pela internet, segundo as diretrizes publicadas no próprio volume. O texto consultado não informa o mês da publicação.",
+        "O primeiro artigo, de Geimar de Lima, analisa o papel teológico e editorial das coletâneas davídicas no Livro dos Salmos, com atenção aos Salmos 108 a 110. Segundo o resumo, o autor sustenta que as coleções de Davi (Salmos 3 a 41, 51 a 72 e 138 a 145) e a dos Salmos 108 a 110 não apenas preservam, mas também desenvolvem uma expectativa teológica. O texto discute a tese de Gerald H. Wilson de que Davi teria sido reduzido a um modelo de sabedoria.",
+        "Paulo Victor Celestino Ferreira examina a leitura anti-imperialista dos exorcismos de Jesus, a partir de Marcos 1.21-28. Essa leitura os vê como resistência política. O autor defende que eles apontam para um Reino espiritual e escatológico.",
+        "Jefferson S. Oliveira pergunta se a espada de Romanos 13.4 se refere ao poder geral do Estado de punir ou especificamente à pena de morte. Chun Kwang Chung interpreta a perda do primeiro amor em Apocalipse 2.4 como declínio do zelo missionário inicial em Éfeso, e não apenas como esfriamento emocional ou devocional. Everton Levi Matos do Nascimento examina a literatura de J. R. R. Tolkien como espaço de reflexão sobre o transcendente, em diálogo com a teologia reformada.",
+        "O sexto artigo é uma palestra traduzida de Bryan Chapell sobre pregação cristocêntrica. O texto define o que ela é, responde a interpretações equivocadas e propõe como aplicá-la.",
+        "As resenhas tratam de A verdade aplicada, de Jay E. Adams; Bavinck e a vida cristã, de John Bolt; Cristianismo e paganismo, de Bruce W. Winter; Tipologia, de James M. Hamilton; e Maldade oculta, de Eryl Davis, uma resposta bíblica pastoral ao abuso doméstico."
+      ],
+      "fontes": [
+        {
+          "nome": "Fides Reformata, v. 31, n. 1 (CPAJ/Mackenzie)",
+          "url": "https://cpaj.mackenzie.br/fileadmin/ARQUIVOS/Public/50-outros/cpaj/Fides_Reformata/31-1/Volume_31_Fides_Reformata_n_1_COMPLETA.pdf"
+        },
+        {
+          "nome": "Geimar de Lima, artigo na Fides Reformata",
+          "url": "https://cpaj.mackenzie.br/fileadmin/ARQUIVOS/Public/50-outros/cpaj/Fides_Reformata/31-1/%E2%80%9CO_Que_de_Mim_Est%C3%A1_Escrito_nos_Salmos%E2%80%9D_Uma_An%C3%A1lise_das_Colet%C3%A2neas_Dav%C3%ADdicas_no_Livro_dos_Salmos_-_Geimar_de_Lima.pdf"
+        }
+      ]
+    },
+    {
+      "secao": "Teologia & Filosofia",
+      "titulo": "PL da Bíblia vai a Lula; juristas pedem veto e pastor reformado diz que a Escritura dispensa lei",
+      "linhaFina": "Projeto proíbe alterar o texto bíblico; críticas vêm de católicos, evangélicos e de um artigo na revista da Igreja Presbiteriana Independente",
+      "resumo": "O projeto que proíbe alterações nos textos publicados como Bíblia Sagrada aguarda a decisão de Lula. Juristas evangélicos pedem o veto integral. Em artigo, um pastor da Igreja Presbiteriana Independente defende que a proteção da Escritura cabe a Deus e à igreja, não ao Estado.",
+      "texto": [
+        "O Senado aprovou na noite de 2 de dezembro, em votação simbólica, o PL 4.606/2019, que proíbe alterações, adaptações, edições, supressões ou acréscimos nos textos publicados como Bíblia Sagrada. A Câmara havia aprovado a versão original em 2022. O projeto aguarda a decisão do presidente Lula, que tem até 24 de dezembro para sancionar ou vetar, segundo a Gazeta do Povo. A reportagem não informa nenhuma manifestação do governo.",
+        "O autor é o deputado Pastor Sargento Isidório (Avante-BA), que apresentou o projeto em 2019. Ele disse à Folha, segundo o Estado de Minas, que a ideia nasceu do receio de grupos tentarem modificar passagens como os mandamentos contra roubo e adultério. Afirmou que o texto não impede outras versões e protege a edição tradicional usada por católicos e evangélicos. O senador Magno Malta (PL-ES), relator na Comissão de Direitos Humanos, apoiou a proposta. Na CCJ, o relator Otto Alencar (PSD-BA) acrescentou um parágrafo que garante a liberdade de tradução a partir de manuscritos reconhecidos pelas igrejas cristãs. O texto não prevê punição nem órgão fiscalizador.",
+        "A Associação Nacional de Juristas Evangélicos (Anajure) recomendou, em nota técnica, o veto integral. Segundo a entidade, a expressão incluída exige que o Estado defina quais igrejas são cristãs e quais manuscritos são válidos, e o Judiciário poderia passar a decidir quais traduções valem. A Anajure aponta ainda um vício na tramitação: o parágrafo novo alterou o mérito do texto, o que exigiria o retorno à Câmara. O Instituto Brasileiro de Direito e Religião também pediu o veto, segundo a Região Noroeste.",
+        "O Estado de Minas registra críticas de católicos e de evangélicos. O padre Cássio Murilo Dias da Silva, representante da CNBB, questionou se escolher uma tradução daria ao Congresso direitos sobre as Escrituras. A Sociedade Bíblica do Brasil apontou o risco de o Estado arbitrar disputas religiosas, e seu diretor-presidente, Erní Walter Seibert, disse que a proteção do texto não é necessariamente atribuição estatal. O pastor luterano Walter Altmann afirmou que a proposta não é exequível, porque não existem manuscritos originais, e o pastor presbiteriano Victor Fontana perguntou qual versão o Parlamento deveria preservar. O pastor Israel Alves Ferreira, da Assembleia de Deus, viu pontos positivos.",
+        "Na revista O Estandarte, da Igreja Presbiteriana Independente do Brasil, o reverendo Paulo Câmara Marques Pereira Júnior, pastor em Curitiba, publicou em 10 de dezembro o artigo A Bíblia precisa de uma lei? Ele reconhece o zelo do projeto, mas defende que a proteção da Escritura cabe a Deus e à igreja, e não ao Estado. Cita, de Calvino, a ideia de que a certeza de que a Escritura é de Deus vem do testemunho interior do Espírito, e lembra a Confissão de Westminster (capítulo 1, seção 8) e a Bíblia de Genebra, de 1560.",
+        "O autor lembra que a fé cristã se traduz desde Pentecostes, com a Septuaginta, Jerônimo, Lutero e João Ferreira de Almeida, e que revisar uma tradução é atualizar a linguagem com fidelidade. Pergunta ainda que igrejas definiriam o cânon e se a Bíblia teria 66 ou 73 livros. Para ele, a Palavra não corre risco real de desaparecer e o maior perigo é a Bíblia ficar fechada. Ele convida os leitores a ler todos os dias, comparar boas traduções e orar pelos tradutores."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/ideias/juristas-evangelicos-projeto-biblia/"
+        },
+        {
+          "nome": "Estado de Minas",
+          "url": "https://www.em.com.br/politica/2026/12/7549764-congresso-aprova-pl-da-biblia-em-meio-a-critica-de-catolicos-e-evangelicos.html"
+        },
+        {
+          "nome": "Região Noroeste",
+          "url": "https://regiaonoroeste.com/juristas-evangelicos-pedem-veto-ao-pl-da-biblia-e-alertam-para-riscos-a-liberdade-religiosa/"
+        },
+        {
+          "nome": "O Estandarte (IPI do Brasil)",
+          "url": "https://oestandarte.vidaecaminho.com.br/a-biblia-precisa-de-uma-lei/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-11-filosofia-3.jpg",
+        "legenda": "Ilustração gerada por IA",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ]
+}
