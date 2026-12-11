@@ -1001,6 +1001,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     var id = "coluna-" + c.id, ac = {id:id, titulo:c.titulo, fina:c.linhaFina, texto:c.texto, voz:c.voz||"Antonio"};
     var NOME_C = c.secao || NOME_COLUNA, AUTOR_C = c.autor || AUTOR;
     var h = '<article class="artigo-pag coluna-pag"><p class="migalha"><a href="#hoje">Capa</a> › <a href="#opiniao">Opinião</a> › '+NOME_C+'</p>'+
+    '<p class="sala-voltar" style="margin:0 0 16px"><a href="#sala-'+(c.autor==="Hil Zapf"?"hil":"doido")+'">← Voltar à sala do colunista</a></p>'+
       '<div class="selo azul"><span>Coluna</span><em>'+NOME_C+'</em></div><h1>'+esc(c.titulo)+'</h1>'+(c.linhaFina?'<p class="fina">'+esc(c.linhaFina)+'</p>':'')+
       '<div class="autor"><img src="'+(c.foto||'img/autor/doido-neves-rosto.jpg')+'" alt="'+AUTOR_C+'" width="56" height="56" loading="lazy"><p class="assinatura">Por <strong>'+AUTOR_C+'</strong> · '+dataBR(c.data)+'</p></div>'+ouvirHTML(ac)+'<div class="corpo">'+ps(c.texto)+'</div>'+
       '<p class="nota">Textos assinados expressam a opinião de quem assina. '+NOME_C+' · '+EPIGRAFE+'</p>'+share(id, c.titulo+" — "+AUTOR_C)+comente(id)+'</article>';
@@ -1213,7 +1214,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
       var foto = hil ? ((lista[0] && lista[0].foto) || "img/autor/hil-zapf.png") : "img/autor/doido-neves-quadrado.jpg";
       var bio = hil ? "Desenvolvedor de software, escreve sobre IA e tecnologia. Criador do Devotio e do Neon Maze." : "Publicitário, designer e gamer. Metaleiro aposentado e fã de Tolkien. Editor-chefe e CEO do A Nevasca.";
       var itens = lista.map(function(c){ return '<li><span>'+dataBR(c.data)+'</span><a href="#coluna-'+esc(c.id)+'">'+esc(c.titulo)+'</a></li>'; }).join("");
-      document.getElementById("conteudo").innerHTML = '<header class="cab-secao"><h1>'+nome+'</h1><p>'+kicker+'</p></header>' +
+      document.getElementById("conteudo").innerHTML = '<header class="cab-secao"><h1>'+nome+'</h1><p>'+kicker+'</p></header><p class="sala-voltar" style="margin:0 0 8px"><a href="#colunistas">← Voltar aos colunistas</a></p>' +
         '<style>.sala-topo{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:center;margin:24px 0 32px;background:var(--azul);color:#f5f1e6;padding:18px}.sala-topo img{width:100%;aspect-ratio:4/5;object-fit:cover;border:2px solid #d9d6cc;display:block}.sala-topo p{font-size:17px;margin:0 0 10px}.sala-topo .sala-kicker{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.14em;color:#e6c995}@media(max-width:640px){.sala-topo{grid-template-columns:1fr}}</style>' +
         '<section class="sala"><div class="sala-topo"><img src="'+foto+'" alt="'+nome+'"><div><p class="sala-kicker">'+kicker+'</p><h2 style="font-family:var(--titulo);font-size:28px;margin:4px 0 8px;color:#fff">'+nome+'</h2><p>'+bio+'</p></div></div>' +
         '<h3>Artigos</h3><ul class="lista-ed">'+(itens || '<li>Nenhum artigo publicado ainda.</li>')+'</ul></section>';
