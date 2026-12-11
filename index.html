@@ -781,8 +781,8 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     if(aba === "opiniao"){
       var e = ed.editorial, id = "ed-"+ed.data+"-editorial";
       h += '<article class="artigo-pag editorial-pag"><div class="selo"><span>Editorial</span><em>Opinião do jornal</em></div><h1><a href="#'+id+'">'+esc(e.titulo)+'</a></h1><div class="corpo">'+ps(e.texto.slice(0,1))+'</div><p><a class="leia" href="#'+id+'">Ler editorial completo →</a></p>'+fontes(e.fontes)+'<p class="nota">Este texto expressa a posição editorial de A Nevasca.</p>'+share(id, "Editorial: "+e.titulo)+'</article>';
-      h += '<section class="secao bloco-coluna"><h3>'+NOME_COLUNA+' <small>a coluna de '+AUTOR+'</small></h3><p class="epigrafe">'+EPIGRAFE+'</p><div id="lista-col"></div></section>';
       h += '<section class="secao" id="bloco-especiais" hidden><h3>Matérias especiais d\'A Nevasca</h3><div id="lista-especiais"></div></section>';
+      h += '<section class="secao bloco-coluna"><h3>'+NOME_COLUNA+' <small>a coluna de '+AUTOR+'</small></h3><p class="epigrafe">'+EPIGRAFE+'</p><div id="lista-col"></div></section>';
       h += '<section class="secao"><h3>Editoriais anteriores</h3><ul class="lista-ed" id="lista-ed"><li>Carregando…</li></ul></section>';
       document.getElementById("conteudo").innerHTML = h;
       getColunas().then(function(l){ document.getElementById("lista-col").innerHTML = listaColunasHTML(l, null); });
