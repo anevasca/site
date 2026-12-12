@@ -74,15 +74,19 @@ def _quebra(draw, texto, fonte, largura):
     return linhas
 
 
-def _fundo_coluna(W, H):
+def _fundo_coluna(W, H, foto_autor="img/autor/doido-neves-quadrado.jpg"):
     """Foto do autor (quadrada) à direita e o fundo/mesa prolongados para a esquerda, sem emenda visível."""
     import numpy as np
     from PIL import Image, ImageFilter
-    foto = Image.open("img/autor/doido-neves-quadrado.jpg").convert("RGB").resize((H, H), Image.LANCZOS)
+    foto = Image.open(foto_autor).convert("RGB").resize((H, H), Image.LANCZOS)
     px = W - H
     arr = np.zeros((H, W, 3), np.float32)
     arr[:, px:] = np.asarray(foto, np.float32)
     borda = np.asarray(foto, np.float32)[:, :6].mean(axis=1)          # coluna média da borda esquerda
+    if foto_autor != "img/autor/doido-neves-quadrado.jpg":
+        k = max(3, H // 12)
+        ker = np.ones(k, np.float32) / k
+        borda = np.stack([np.convolve(np.pad(borda[:, c], k, mode="edge"), ker, "same")[k:-k] for c in range(3)], axis=1)
     arr[:, :px] = borda[:, None, :]
     base = Image.fromarray(arr.astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2))
     # grão leve para casar com a foto
@@ -92,7 +96,7 @@ def _fundo_coluna(W, H):
     return Image.fromarray(np.clip(out, 0, 255).astype(np.uint8))
 
 
-def cartao_coluna(pid, titulo, rotulo, data, H=630, destino=None):
+def cartao_coluna(pid, titulo, rotulo, data, H=630, destino=None, autor="Doido Neves", secao="O Doido Sensato", foto="img/autor/doido-neves-quadrado.jpg"):
     """Cartão da coluna: foto expandida de ponta a ponta, sem molduras, e a tipografia ao lado.
     H=630 -> cartão do link (1200x630); H=900 -> arte para o X (1600x900)."""
     from PIL import Image, ImageDraw, ImageFont
@@ -100,7 +104,7 @@ def cartao_coluna(pid, titulo, rotulo, data, H=630, destino=None):
     s = H / 630
     W = 1200 if H == 630 else 1600
     F = lambda nome, tam: ImageFont.truetype(f"fontes/{nome}", int(tam * s))
-    im = _fundo_coluna(W, H)
+    im = _fundo_coluna(W, H, foto)
     sombra = Image.new("L", (W, H), 0)
     sd = ImageDraw.Draw(sombra)
     for yy in range(H):
@@ -113,8 +117,8 @@ def cartao_coluna(pid, titulo, rotulo, data, H=630, destino=None):
     d.text((x0, int(48 * s)), "A Nevasca", font=F("PlayfairDisplay-ExtraBold.ttf", 46), fill=BRANCO)
     d.rectangle([x0, int(112 * s), x1, int(113 * s)], fill=FINA)
     fk = F("LibreFranklin-Bold.ttf", 19)
-    d.text((x0, int(132 * s)), "O DOIDO SENSATO", font=fk, fill=OURO)
-    d.text((x0, int(160 * s)), "A COLUNA DE DOIDO NEVES", font=fk, fill=OURO)
+    d.text((x0, int(132 * s)), secao.upper(), font=fk, fill=OURO)
+    d.text((x0, int(160 * s)), "A COLUNA DE " + autor.upper(), font=fk, fill=OURO)
     y0, y1 = int(200 * s), int(500 * s)
     for tam in range(84, 33, -2):
         ft = F("PlayfairDisplay-ExtraBold.ttf", tam)
@@ -131,21 +135,21 @@ def cartao_coluna(pid, titulo, rotulo, data, H=630, destino=None):
         quando = f"{int(dd):02d}/{int(mth):02d}/{a_}"
     except Exception:
         quando = ""
-    d.text((x0, H - int(78 * s)), "POR DOIDO NEVES · " + quando, font=F("LibreFranklin-Medium.ttf", 18), fill=FINA)
+    d.text((x0, H - int(78 * s)), "POR " + autor.upper() + " · " + quando, font=F("LibreFranklin-Medium.ttf", 18), fill=FINA)
     d.text((x0, H - int(50 * s)), "ANEVASCA.COM.BR", font=F("LibreFranklin-Bold.ttf", 18), fill=OURO)
     os.makedirs("cartoes", exist_ok=True)
     im.save(destino, "JPEG", quality=92, optimize=True)
     return destino
 
 
-def cartao_coluna_quadrado(pid, titulo, rotulo, data, destino, L=1080):
+def cartao_coluna_quadrado(pid, titulo, rotulo, data, destino, L=1080, autor="Doido Neves", secao="O Doido Sensato", foto="img/autor/doido-neves-quadrado.jpg"):
     """Arte 1:1 da coluna (WhatsApp/Instagram): foto expandida de ponta a ponta, sem molduras,
     com a tipografia no espaço vazio à esquerda."""
     from PIL import Image, ImageDraw, ImageFont
     OURO, BRANCO, FINA = (230, 201, 149), (255, 255, 255), (200, 208, 220)
     s = L / 1080
     F = lambda nome, tam: ImageFont.truetype(f"fontes/{nome}", int(tam * s))
-    im = Image.open("img/autor/doido-neves-quadrado.jpg").convert("RGB").resize((L, L), Image.LANCZOS)
+    im = Image.open(foto).convert("RGB").resize((L, L), Image.LANCZOS)
     # escurece de leve a base (onde fica a mesa) para o texto ler bem
     sombra = Image.new("L", (L, L), 0)
     sd = ImageDraw.Draw(sombra)
@@ -159,8 +163,8 @@ def cartao_coluna_quadrado(pid, titulo, rotulo, data, destino, L=1080):
     d.text((x0, int(64 * s)), "A Nevasca", font=F("PlayfairDisplay-ExtraBold.ttf", 56), fill=BRANCO)
     d.rectangle([x0, int(140 * s), x1, int(141 * s)], fill=FINA)
     fk = F("LibreFranklin-Bold.ttf", 21)
-    d.text((x0, int(164 * s)), "O DOIDO SENSATO", font=fk, fill=OURO)
-    d.text((x0, int(196 * s)), "A COLUNA DE DOIDO NEVES", font=fk, fill=OURO)
+    d.text((x0, int(164 * s)), secao.upper(), font=fk, fill=OURO)
+    d.text((x0, int(196 * s)), "A COLUNA DE " + autor.upper(), font=fk, fill=OURO)
     y0, y1 = int(250 * s), int(700 * s)
     for tam in range(92, 39, -2):
         ft = F("PlayfairDisplay-ExtraBold.ttf", tam)
@@ -177,17 +181,20 @@ def cartao_coluna_quadrado(pid, titulo, rotulo, data, destino, L=1080):
         quando = f"{int(dd):02d}/{int(mth):02d}/{a_}"
     except Exception:
         quando = ""
-    d.text((x0, L - int(104 * s)), "POR DOIDO NEVES · " + quando, font=F("LibreFranklin-Medium.ttf", 21), fill=FINA)
+    d.text((x0, L - int(104 * s)), "POR " + autor.upper() + " · " + quando, font=F("LibreFranklin-Medium.ttf", 21), fill=FINA)
     d.text((x0, L - int(70 * s)), "ANEVASCA.COM.BR", font=F("LibreFranklin-Bold.ttf", 21), fill=OURO)
     im.save(destino, "JPEG", quality=92, optimize=True)
     return destino
 
 
-def cartao(pid, titulo, rotulo, data):
+def cartao(pid, titulo, rotulo, data, autor="Doido Neves", secao="O Doido Sensato", foto=None):
     """Desenha cartoes/<pid>.jpg. Devolve o caminho, ou None se o Pillow não estiver instalado."""
     # O nome leva um código do título: se o título for corrigido, nasce um cartão novo.
     coluna = pid.startswith("coluna-")
-    cod = hashlib.sha1(f"{titulo}|{rotulo}|{data}{'|expandida' if coluna else ''}".encode("utf-8")).hexdigest()[:8]
+    extra = "" if autor == "Doido Neves" else f"|{autor}|{secao}"
+    cod = hashlib.sha1(f"{titulo}|{rotulo}|{data}{'|expandida' if coluna else ''}{extra}".encode("utf-8")).hexdigest()[:8]
+    foto = foto or "img/autor/doido-neves-quadrado.jpg"
+    kw = dict(autor=autor, secao=secao, foto=foto)
     destino = f"cartoes/{pid}-{cod}.jpg"
     USADOS.add(destino)
     if coluna:
@@ -196,13 +203,13 @@ def cartao(pid, titulo, rotulo, data):
         USADOS.add(arte)
         try:
             if not os.path.exists(arte):
-                cartao_coluna(pid, titulo, rotulo, data, 900, arte)
+                cartao_coluna(pid, titulo, rotulo, data, 900, arte, **kw)
             if not os.path.exists(destino):
-                cartao_coluna(pid, titulo, rotulo, data, 630, destino)
+                cartao_coluna(pid, titulo, rotulo, data, 630, destino, **kw)
             quad = f"cartoes/q-{pid}-{cod}-v3.jpg"
             USADOS.add(quad)
             if not os.path.exists(quad):
-                cartao_coluna_quadrado(pid, titulo, rotulo, data, quad)
+                cartao_coluna_quadrado(pid, titulo, rotulo, data, quad, **kw)
         except ImportError:
             return None
         return destino
@@ -361,7 +368,7 @@ def pagina(template, pid, titulo, desc, img, artigo, rotulo, data):
     url = f"{BASE}/m/{pid}.html"
     imagem = f"{BASE}/{(img or 'og.png').lstrip('/')}"
     deck = artigo.get("linhaFina")
-    noticia = not rotulo.startswith(("Editorial", "O Doido Sensato"))
+    noticia = not (rotulo.startswith(("Editorial", "O Doido Sensato")) or pid.startswith("coluna-"))
     autoria = artigo.get("autor")
     if not autoria and pid.startswith("coluna-"):
         autoria = "Doido Neves"
@@ -372,7 +379,7 @@ def pagina(template, pid, titulo, desc, img, artigo, rotulo, data):
     if autoria:
         schema["author"] = {"@type": "Person", "name": autoria}
         if pid.startswith("coluna-"):
-            schema["author"]["image"] = f"{BASE}/img/autor/doido-neves.jpg"
+            schema["author"]["image"] = f"{BASE}/{artigo.get('foto') or 'img/autor/doido-neves.jpg'}"
     jsonld = json.dumps(schema, ensure_ascii=False).replace("<", "\\u003c")
     meta = f"""<title>{e(titulo)} — A Nevasca</title>
 <meta name="description" content="{e(resumo(desc))}">
@@ -404,7 +411,7 @@ def pagina(template, pid, titulo, desc, img, artigo, rotulo, data):
     linha_fina = f'<p class="fina">{e(deck)}</p>' if deck else ""
     texto_assinatura = f'<p class="assinatura">{e(autoria or "Da redação")} · {e(data)}</p>'
     if pid.startswith("coluna-"):
-        assinatura = (f'<div class="autor"><img src="/img/autor/doido-neves-rosto.jpg" alt="Doido Neves" '
+        assinatura = (f'<div class="autor"><img src="/{e(artigo.get("foto") or "img/autor/doido-neves-rosto.jpg")}" alt="{e(autoria or "Doido Neves")}" '
                       f'width="56" height="56">{texto_assinatura}</div>')
     else:
         assinatura = texto_assinatura
@@ -576,10 +583,13 @@ def main():
     if os.path.exists("colunas.json"):
         for c in json.load(open("colunas.json", encoding="utf-8")):
             pid = "coluna-" + c["id"]
-            t = f"{c['titulo']} — Doido Neves"
+            autor_c = c.get("autor") or "Doido Neves"
+            secao_c = c.get("secao") or "O Doido Sensato"
+            t = f"{c['titulo']} — {autor_c}"
             d = c.get("linhaFina") or (c.get("texto") or [""])[0]
-            img = cartao(pid, c["titulo"], "O Doido Sensato · Doido Neves", c.get("data", ""))
-            open(f"m/{pid}.html", "w", encoding="utf-8").write(pagina(template, pid, t, d, img, c, "O Doido Sensato · Opinião", c.get("data", "")))
+            foto_c = c.get("foto") if autor_c != "Doido Neves" else None
+            img = cartao(pid, c["titulo"], f"{secao_c} · {autor_c}", c.get("data", ""), autor_c, secao_c, foto_c)
+            open(f"m/{pid}.html", "w", encoding="utf-8").write(pagina(template, pid, t, d, img, c, f"{secao_c} · Opinião", c.get("data", "")))
             urls.append((f"{BASE}/m/{pid}.html", c.get("data", hoje_iso))); n += 1
     # Apaga cartões que nenhuma página usa mais (títulos corrigidos)
     for f in glob.glob("cartoes/*.jpg"):
