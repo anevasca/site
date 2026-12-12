@@ -178,6 +178,12 @@
     "observacao": "Confirmado ao vivo em 04/12/2026 (rodando no Actions)."
   },
   {
+    "nome": "Tribunal Superior Eleitoral (TSE)",
+    "url": "https://www.tse.jus.br/rss",
+    "prioridade": 2,
+    "observacao": "Indicado pelo Junior em 12/12/2026 como fonte oficial. A confirmar ao vivo no Actions: a página pode ser um índice de feeds; se for, trocar pela URL do feed de notícias."
+  },
+  {
     "nome": "Flow Games",
     "url": "https://flowgames.gg/feed/",
     "prioridade": 1,
