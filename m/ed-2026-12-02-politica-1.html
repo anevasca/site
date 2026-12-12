@@ -215,6 +215,37 @@
   .resumo-bt span{font-weight:400;margin-left:6px}
   .resumo-txt{border:1px solid var(--acento);border-top:0;padding:4px 18px;background:#fff}
   .resumo-txt p{font-size:18px;line-height:1.55}
+  .pn{max-width:860px;margin:0 auto;padding:8px 0 40px;font-family:var(--sans)}
+  .pn h1{font-family:var(--titulo);font-size:40px;margin:2px 0}
+  .pn-topo{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+  .pn-sub{color:#666;margin:0;font-size:15px}
+  .pn-cal{display:flex;flex-direction:column;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#666;gap:4px}
+  .pn-cal input{font:inherit;font-size:16px;text-transform:none;padding:8px 10px;border:1px solid var(--linha);border-radius:8px;background:#fff}
+  .pn-dias{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+  .pn-dia{padding:6px 12px;border:1px solid var(--linha);border-radius:999px;font-size:14px;color:#111;text-decoration:none}
+  .pn-dia.on{background:var(--azul);color:#fff;border-color:var(--azul)}
+  .pn-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:8px 0 26px}
+  .pn-card{background:#fff;border:1px solid var(--linha);border-radius:14px;padding:16px 18px;font-size:14px;color:#555;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+  .pn-card span{display:block;font-family:var(--titulo);font-size:40px;font-weight:800;color:#111;line-height:1.1}
+  .pn-campea{background:var(--azul);color:#cfd6e2;border:0}
+  .pn-campea em{font-style:normal;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#e6c995}
+  .pn-campea b{display:block;font-family:var(--titulo);font-size:19px;line-height:1.25;color:#fff;margin:6px 0}
+  .pn-campea small{font-size:13px}
+  .pn-h{font-family:var(--titulo);font-size:22px;margin:26px 0 10px;border-bottom:2px solid #111;padding-bottom:6px}
+  .pn-sec{display:grid;grid-template-columns:150px 1fr 60px;align-items:center;gap:10px;padding:6px 0;font-size:14px}
+  .pn-sec b,.pn-n{text-align:right;font-weight:800}
+  .pn-trilho{display:block;height:10px;background:#ece8dd;border-radius:6px;overflow:hidden}
+  .pn-trilho i{display:block;height:100%;border-radius:6px}
+  .pn-rank{list-style:none;margin:0;padding:0}
+  .pn-rank li{display:grid;grid-template-columns:34px 1fr 64px;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid var(--linha)}
+  .pn-pos{font-family:var(--titulo);font-size:22px;font-weight:800;color:#999;text-align:center}
+  .pn-rank li:nth-child(-n+3) .pn-pos{color:var(--acento)}
+  .pn-info a{font-family:var(--titulo);font-size:17px;font-weight:700;color:#111;text-decoration:none;line-height:1.25}
+  .pn-info small{display:flex;align-items:center;gap:6px;color:#777;font-size:12px;margin:4px 0 6px}
+  .pn-ponto{width:8px;height:8px;border-radius:50%;display:inline-block}
+  .pn-n{font-size:18px}
+  .pn-nota{font-size:13px;color:#777;margin-top:22px;line-height:1.5}
+  @media(max-width:600px){.pn h1{font-size:30px}.pn-sec{grid-template-columns:110px 1fr 48px}.pn-card span{font-size:32px}}
   .painel-nota{font-family:var(--sans);font-size:14px;color:#666}
   .painel-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
   .painel-cards div{border:1px solid var(--linha);border-top:3px solid var(--acento);padding:14px;font-family:var(--sans);font-size:14px;color:#555}
@@ -1208,29 +1239,54 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     alvo.innerHTML = '<div class="carregando">Contando as leituras…</div>';
     data = data || hoje;
     carregar(data).then(function(ed){
-      return getUltimas(ed.data).catch(function(){ return []; }).then(function(lista){
+      return Promise.all([getUltimas(ed.data).catch(function(){ return []; }), getColunas()]).then(function(r){
+        var lista = r[0];
         var itens = artigos(ed).concat(ultimasArtigos(ed, lista || []));
+        (r[1] || []).filter(function(c){ return c.data === ed.data; }).forEach(function(c){
+          itens.push({titulo:c.titulo, secao:"Coluna · " + (c.secao || NOME_COLUNA) + " · " + (c.autor || AUTOR), caminho:"#coluna-" + c.id, extras:["/#coluna-" + c.id, "/m/coluna-" + c.id + ".html"]});
+        });
         if(ed.data === "2026-11-26") itens.push({titulo:"Dia de Ação de Graças: onde vive, o que come e por que agradece", secao:"Especial", caminho:"/especial-acao-de-gracas.html"});
 
-        return Promise.all([contagem("TOTAL")].concat(itens.map(function(a){ return contagem(a.caminho || "/#" + a.id); }))).then(function(n){
+        itens.forEach(function(a){ if(!a.extras && !a.caminho) a.extras = ["/#" + a.id, "/m/" + a.id + ".html"]; });
+        var soma1 = function(v){ return v.reduce(function(x,y){ return x+y; }, 0); };
+        return Promise.all([contagem("TOTAL")].concat(itens.map(function(a){ return a.extras ? Promise.all(a.extras.map(contagem)).then(soma1) : contagem(a.caminho || "/#" + a.id); }))).then(function(n){
           var total = n.shift(), soma = 0;
           itens.forEach(function(a, i){ a.n = n[i]; soma += n[i]; });
           itens.sort(function(x, y){ return y.n - x.n; });
+          var max = itens.length ? Math.max(1, itens[0].n) : 1;
+          var COR = {"Política":"#7a1f1f","Economia":"#1f4e79","Mundo":"#2e6b4f","Cultura & Games":"#6b3fa0","Tecnologia":"#0f6e7a","Negócios":"#8a5a00","Marketing & Publicidade":"#b0466e","Moda":"#a0522d","Editorial":"#121212","Coluna":"#1b2a41","Especial":"#555"};
+          var grupo = function(a){ var g = String(a.secao || "").split(" · ")[0]; return COR[g] ? g : (a.editorial ? "Editorial" : (g || "Outras")); };
+          var porSec = {};
+          itens.forEach(function(a){ var g = grupo(a); porSec[g] = (porSec[g] || 0) + a.n; });
+          var secs = Object.keys(porSec).sort(function(x,y){ return porSec[y] - porSec[x]; });
+          var maxS = secs.length ? Math.max(1, porSec[secs[0]]) : 1;
+          var fmt = function(v){ return v.toLocaleString("pt-BR"); };
+          var campea = itens[0];
           var datas = (listaArquivo || []).slice(0, 7).map(function(x){
             var d = x.data.split("-"), r = d[2] + "/" + d[1];
-            return x.data === ed.data ? "<strong>" + r + "</strong>" : '<a href="#redacao-' + x.data + '">' + r + "</a>";
-          }).join(" · ");
-          var h = '<article class="criterios painel"><p class="kicker">Só para a redação</p><h1>Painel de leituras</h1>' +
-            '<p class="painel-nota">Página oculta: não aparece no menu e não entra na contagem. Os números vêm do GoatCounter e podem levar alguns minutos para atualizar; quem usa bloqueador de anúncios não é contado.</p>' +
-            '<div class="painel-cards"><div><span>' + total.toLocaleString("pt-BR") + '</span>leituras no site desde o início</div>' +
-            '<div><span>' + soma.toLocaleString("pt-BR") + '</span>leituras das matérias de ' + esc(ed.dataExtenso) + '</div></div>' +
-            '<p class="painel-datas">Edição: ' + datas + '</p>' +
-            '<table class="painel-tab"><thead><tr><th>#</th><th>Matéria</th><th>Leituras</th></tr></thead><tbody>' +
-            itens.map(function(a, i){
-              return '<tr><td>' + (i + 1) + '</td><td><a href="' + esc(a.caminho || ("#" + a.id)) + '">' + esc(a.titulo) + '</a><small>' + esc(a.secao || "") + (a.hora ? " · " + esc(a.hora) : "") + '</small></td><td>' + a.n.toLocaleString("pt-BR") + '</td></tr>';
-            }).join("") + '</tbody></table>' +
-            '<p class="painel-nota">Painel completo (origem dos leitores, celular ou computador, dias e horários): <a href="https://anevasca.goatcounter.com" target="_blank" rel="noopener">anevasca.goatcounter.com</a></p></article>';
+            return '<a class="pn-dia' + (x.data === ed.data ? ' on' : '') + '" href="#redacao-' + x.data + '">' + r + '</a>';
+          }).join("");
+          var menor = (listaArquivo || []).length ? listaArquivo[listaArquivo.length - 1].data : ed.data;
+          var h = '<article class="pn"><div class="pn-topo"><div><p class="kicker">Só para a redação</p><h1>Painel de leituras</h1><p class="pn-sub">' + esc(ed.dataExtenso) + ' · edição nº ' + esc(String(ed.numero || "")) + '</p></div>' +
+            '<label class="pn-cal">Abrir outro dia<input type="date" id="pn-data" value="' + ed.data + '" min="' + menor + '" max="' + hoje + '"></label></div>' +
+            '<nav class="pn-dias">' + datas + '</nav>' +
+            '<div class="pn-cards">' +
+              '<div class="pn-card"><span>' + fmt(soma) + '</span>leituras desta edição</div>' +
+              '<div class="pn-card"><span>' + fmt(total) + '</span>leituras no site desde o início</div>' +
+              '<div class="pn-card pn-campea"><em>Mais lida</em><b>' + (campea ? esc(campea.titulo) : "—") + '</b>' + (campea ? '<small>' + fmt(campea.n) + ' leituras · ' + esc(grupo(campea)) + '</small>' : '') + '</div>' +
+            '</div>' +
+            '<h2 class="pn-h">Por seção</h2><div class="pn-secs">' + secs.map(function(g){
+              return '<div class="pn-sec"><span class="pn-nome">' + esc(g) + '</span><span class="pn-trilho"><i style="width:' + Math.max(2, Math.round(porSec[g] / maxS * 100)) + '%;background:' + (COR[g] || "#888") + '"></i></span><b>' + fmt(porSec[g]) + '</b></div>';
+            }).join("") + '</div>' +
+            '<h2 class="pn-h">Ranking das matérias</h2><ol class="pn-rank">' + itens.map(function(a, i){
+              var g = grupo(a);
+              return '<li><span class="pn-pos">' + (i + 1) + '</span><div class="pn-info"><a href="' + esc(a.caminho || ("#" + a.id)) + '">' + esc(a.titulo) + '</a>' +
+                '<small><i class="pn-ponto" style="background:' + (COR[g] || "#888") + '"></i>' + esc(a.secao || g) + (a.hora ? " · " + esc(a.hora) : "") + '</small>' +
+                '<span class="pn-trilho"><i style="width:' + Math.max(a.n ? 2 : 0, Math.round(a.n / max * 100)) + '%;background:' + (COR[g] || "#888") + '"></i></span></div><b class="pn-n">' + fmt(a.n) + '</b></li>';
+            }).join("") + '</ol>' +
+            '<p class="pn-nota">Conta quem leu no site e quem abriu pelo link compartilhado (WhatsApp, X). Página oculta: não aparece no menu e suas visitas não entram na conta. Os números vêm do GoatCounter, podem levar alguns minutos para atualizar, e quem usa bloqueador de anúncios não é contado. Origem dos leitores, aparelho e horários: <a href="https://anevasca.goatcounter.com" target="_blank" rel="noopener">anevasca.goatcounter.com</a> (com login).</p></article>';
           alvo.innerHTML = h; window.scrollTo(0, 0);
+          var cal = document.getElementById("pn-data"); if(cal) cal.addEventListener("change", function(){ if(cal.value) location.hash = "redacao-" + cal.value; });
         });
       });
     }).catch(function(){ alvo.innerHTML = '<div class="carregando">Não foi possível carregar o painel.</div>'; });
