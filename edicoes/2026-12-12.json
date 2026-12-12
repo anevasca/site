@@ -105,6 +105,8 @@
     }
   },
   "editorial": {
+    "secao": "Editorial",
+    "linhaFina": "Opinião",
     "titulo": "A mesma régua para todos os ministros",
     "texto": [
       "O caso Banco Master deixou de ser só a história de um banco que quebrou. Virou um teste para o Supremo Tribunal Federal. Na quinta-feira, o presidente da Corte, Edson Fachin, devolveu a investigação principal ao ministro André Mendonça. Na sexta, o ministro Flávio Dino mandou a Fachin o pedido da Procuradoria-Geral da República para investigar o Instituto Iter, fundado por Mendonça. E sobre a mesa da PGR estão relatórios da Polícia Federal que apontam indícios de possíveis crimes envolvendo os ministros Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques.",
@@ -630,6 +632,146 @@
         "nome": "Euronews",
         "url": "https://www.euronews.com/video/2026/12/11/fresh-earthquake-sends-residents-into-the-streets-of-venezuelas-capital"
       }
+    }
+  ],
+  "paraEntender": {
+    "titulo": "Como ler o caso Master no Supremo",
+    "itens": [
+      "Relator. É o ministro que conduz o processo no STF: decide pedidos urgentes, autoriza diligências e leva o caso a julgamento. Desde quinta (10), a investigação principal do Master voltou a ser relatada por André Mendonça.",
+      "Juiz natural. É o princípio de que cada caso fica com o juiz definido pelas regras de distribuição, e não com quem se escolhe depois. Fachin citou esse princípio ao devolver o caso.",
+      "PET. É a sigla de petição, o tipo de processo usado no STF para investigações. A apuração principal do Master tramita como PET 15.556.",
+      "PGR. É a Procuradoria-Geral da República, chefiada por Paulo Gonet. Só ela pode pedir a abertura de inquérito contra ministros do Supremo.",
+      "Indício. É um sinal que justifica investigar, não uma prova nem uma condenação. Os relatórios da PF apontam indícios de possíveis crimes envolvendo três ministros; a decisão de investigar cabe à PGR."
+    ]
+  },
+  "tecnologia": [
+    {
+      "secao": "Tecnologia",
+      "titulo": "Nvidia corta salário de Jensen Huang para US$ 1, e ele pede desculpas ao Congresso",
+      "linhaFina": "Conselho da fabricante de chips reduziu o salário do executivo até 2028; empresa admite investigações federais",
+      "resumo": "A Nvidia reduziu o salário anual do presidente-executivo, Jensen Huang, para US$ 1 até o fim do ano fiscal de 2028. Na quinta-feira (10), Huang pediu desculpas a deputados da Comissão de Inteligência da Câmara dos EUA.",
+      "texto": [
+        "A Nvidia, maior fabricante de chips para inteligência artificial do mundo, reduziu o salário anual do presidente-executivo, Jensen Huang, para US$ 1 até o fim do ano fiscal de 2028. A decisão foi tomada pelo comitê de remuneração do conselho em 7 de dezembro e informada à SEC, a comissão de valores mobiliários dos EUA, na quarta-feira (9), segundo o The National e a TRT World.",
+        "Pelo documento, Huang concordou com o corte e também não vai participar de nenhum plano de bônus em dinheiro no período. O salário-base dele no ano fiscal de 2026 era de US$ 1,5 milhão, segundo o FourWeekMBA, com base no relatório anual da empresa.",
+        "Huang tinha renunciado em 11 de novembro, por violações ao código de conduta e à política de conflito de interesses da Nvidia, e perdeu ações ainda não liberadas avaliadas em cerca de US$ 189 milhões. O conselho o reconduziu ao cargo dias depois. Segundo o The National, o presidente Donald Trump e o vice JD Vance pressionaram pela volta dele.",
+        "Na quinta-feira (10), em depoimento a portas fechadas à Comissão de Inteligência da Câmara dos Representantes, Huang pediu desculpas pelo que chamou de falta de juízo sobre segurança, segundo o Democracy Now. O caso envolve o relacionamento dele com uma executiva da Megaspeed, empresa suspeita de ligação com a inteligência chinesa e de desviar chips de venda restrita para a China. Deputados dos dois partidos criticaram o depoimento.",
+        "No mesmo dia do corte de salário, a Nvidia entregou à SEC seu relatório trimestral, com atraso, no último dia do prazo estendido. O documento informa que a empresa enfrenta investigações de órgãos federais, segundo o Democracy Now e a TRT World."
+      ],
+      "fontes": [
+        {
+          "nome": "The National",
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/09/jensen-huang-salary-1-dollar-10q-8k/"
+        },
+        {
+          "nome": "TRT World",
+          "url": "https://www.trtworld.com/article/af7489b55df4"
+        },
+        {
+          "nome": "Democracy Now",
+          "url": "https://www.democracynow.org/2026/12/11/headlines"
+        },
+        {
+          "nome": "FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-nvidia-board-cuts-huang-salary-to-1-8-k-shows/"
+        }
+      ]
+    }
+  ],
+  "negocios": [
+    {
+      "secao": "Negócios",
+      "titulo": "Ex-empresas de Odebrecht e Queiroz Galvão se fundem e criam 3ª maior operadora de sondas do mundo",
+      "linhaFina": "Constellation incorpora a Foresea numa troca de ações; carteira de contratos somada chega a US$ 4 bilhões",
+      "resumo": "A Constellation e a Foresea, empresas brasileiras de perfuração de petróleo em alto-mar, anunciaram a fusão das operações. A nova companhia terá 12 sondas próprias e será a terceira maior do mundo em sondas flutuantes.",
+      "texto": [
+        "A Constellation e a Foresea, empresas brasileiras de perfuração de poços de petróleo em alto-mar, anunciaram na quinta-feira (10) um acordo definitivo para unir suas operações, segundo o InvestNews e a Agência Eixos. As duas nasceram das antigas divisões de óleo e gás dos grupos Queiroz Galvão e Odebrecht.",
+        "A operação será feita inteiramente por troca de ações. A Foresea será incorporada pela Constellation, que continua como a empresa final. Cada ação da Foresea vale 2,314 ações da Constellation. Os acionistas atuais da Constellation ficarão com 56% da nova companhia, e os da Foresea, com 44%, segundo o InvestNews.",
+        "A empresa combinada terá 12 sondas próprias, sete navios-sonda de águas ultraprofundas e cinco plataformas semissubmersíveis, além de sondas e plataformas fixas que opera para terceiros. A carteira de contratos somada é de US$ 4 bilhões, cerca de R$ 23 bilhões. Com isso, passa a ser a terceira maior operadora de sondas flutuantes do mundo, segundo as duas empresas.",
+        "O presidente da Constellation, Rodrigo Ribeiro, disse em comunicado que a fusão deve gerar US$ 50 milhões por ano em sinergias, o ganho esperado com a união das estruturas, segundo o Repórter Diário. A Constellation tem ações negociadas na Bolsa de Oslo, na Noruega.",
+        "A conclusão do negócio está prevista para o segundo semestre de 2027. Até lá, as duas companhias continuam operando de forma independente, informa a Agência Eixos."
+      ],
+      "fontes": [
+        {
+          "nome": "InvestNews",
+          "url": "https://investnews.com.br/negocios/fusao-de-ex-empresas-de-queiroz-galvao-e-odebrecht-cria-terceira-maior-operadora-de-sondas-do-mundo/"
+        },
+        {
+          "nome": "Agência Eixos",
+          "url": "https://eixos.com.br/petroleo-e-gas/constellation-e-foresea-anunciam-fusao-e-criam-terceira-maior-empresa-global-de-perfuracao-offshore/"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/empresas-e-negocios/constellation-e-foresea-anunciam-fusao/"
+        },
+        {
+          "nome": "Repórter Diário",
+          "url": "https://www.reporterdiario.com.br/noticia/3942656/fusao-entre-constellation-e-foresea-cria-3%C2%AA-maior-operadora-global-de-sondas-offshore-no-og/"
+        }
+      ]
+    }
+  ],
+  "marketing": [
+    {
+      "secao": "Marketing & Publicidade",
+      "titulo": "Bradesco aposta em Seu Jorge e em Drummond para fechar o ano",
+      "linhaFina": "Banco traz o cantor e a filha Flor numa música inédita; a seguradora põe Antonio Fagundes para declamar poemas",
+      "resumo": "O Bradesco lançou duas campanhas de fim de ano: uma com Seu Jorge e a filha Flor, criada pela Lovely, e outra do Grupo Bradesco Seguros com Antonio Fagundes lendo Carlos Drummond de Andrade, criada pela AlmapBBDO.",
+      "texto": [
+        "O Bradesco entrou na temporada de fim de ano com duas campanhas assinadas por agências diferentes. As duas apareceram na seleção de campanhas da semana do Meio & Mensagem, publicada na sexta-feira (11).",
+        "A do banco tem Seu Jorge e a filha Flor como protagonistas, com o conceito \"O seu melhor primeiro\", segundo o Propmark e o Grandes Nomes da Propaganda. No filme principal, o cantor conduz uma conversa intimista sobre as surpresas de um novo ano. A trilha é \"Pra melhorar\", composta por Seu Jorge, Flor e Marisa Monte e cantada por pai e filha para a campanha. A criação é da agência Lovely, e a peça reforça o lema \"Você primeiro\", usado pelo banco.",
+        "A do Grupo Bradesco Seguros, lançada em 7 de dezembro, põe o ator Antonio Fagundes para declamar trechos de poemas de Carlos Drummond de Andrade, segundo o Propmark e o ABC da Comunicação. A primeira cena foi gravada no Real Gabinete Português de Leitura, no Rio de Janeiro. A campanha se chama \"Uma história de Ano Novo em poemas de Drummond\" e é criada pela AlmapBBDO, com o conceito \"Por uma vida com mais poesia\".",
+        "Os filmes podem ser vistos separadamente e vão para TV, streaming, internet e mídia impressa. A campanha sai às vésperas dos 40 anos da morte do poeta, completados em 2027. O diretor de Marketing do grupo, Alexandre Nogueira, disse que a empresa quer que a campanha seja também um convite à leitura, segundo o ABC da Comunicação."
+      ],
+      "fontes": [
+        {
+          "nome": "Propmark (Seu Jorge)",
+          "url": "https://propmark.com.br/anunciantes/bradesco-aposta-em-seu-jorge-e-sua-filha-para-campanha-de-fim-de-ano/"
+        },
+        {
+          "nome": "Grandes Nomes da Propaganda",
+          "url": "https://grandesnomesdapropaganda.com.br/anunciantes/bradesco-reune-seu-jorge-e-a-filha-flor-em-campanha-de-fim-de-ano/"
+        },
+        {
+          "nome": "Propmark (Fagundes)",
+          "url": "https://propmark.com.br/anunciantes/antonio-fagundes-recita-poemas-de-drummond-para-bradesco-seguros/"
+        },
+        {
+          "nome": "ABC da Comunicação",
+          "url": "https://www.abcdacomunicacao.com.br/antonio-fagundes-da-voz-a-drummond-em-filmes-de-ano-novo-do-grupo-bradesco-seguros/"
+        },
+        {
+          "nome": "Meio & Mensagem",
+          "url": "https://meioemensagem.com.br/comunicacao/campanhas-da-semana-musica-desejos-e-celebracoes"
+        }
+      ]
+    }
+  ],
+  "moda": [
+    {
+      "secao": "Moda",
+      "titulo": "H&M abre loja no Shopping Tijuca e fecha 2026 com 12 unidades no Brasil",
+      "linhaFina": "Terceira loja da rede sueca no Rio tem cerca de 1.300 metros quadrados; marca chegou ao país em agosto de 2025",
+      "resumo": "A H&M inaugurou na quinta-feira (10) sua terceira loja no Rio de Janeiro, no Shopping Tijuca, na Zona Norte. Com ela, a rede sueca chega a 12 lojas no país, pouco mais de um ano depois de estrear no Brasil.",
+      "texto": [
+        "A H&M abriu na quinta-feira (10) sua terceira loja no Rio de Janeiro, no Shopping Tijuca, na Zona Norte da cidade, segundo o Diário do Rio e o ABC da Comunicação. A unidade tem cerca de 1.300 metros quadrados.",
+        "Com a inauguração, a varejista sueca chega a 12 lojas no Brasil, pouco mais de um ano depois de estrear no país, em agosto de 2025, com uma loja no Shopping Iguatemi, em São Paulo, e o lançamento do comércio eletrônico. No Rio, a marca abriu primeiro no RioSul, em Botafogo, e depois no NorteShopping, no Cachambi. A expansão também chegou ao Nordeste, com lojas em Recife e Fortaleza.",
+        "Para a inauguração, a fila começou às 6h, e os 150 primeiros clientes receberam vale-compras. Até domingo (13), artigos selecionados têm até 30% de desconto, segundo o ABC da Comunicação e o Diário do Rio.",
+        "Fundada em 1947 em Västerås, na Suécia, a H&M somava 3.579 lojas da marca em 82 mercados em agosto de 2026, segundo o Diário do Rio. Desde que chegou, a rede ampliou a presença física em diferentes estados."
+      ],
+      "fontes": [
+        {
+          "nome": "Diário do Rio",
+          "url": "https://diariodorio.com/economia/2026/12/07/h-m-inaugura-loja-de-13-mil-m-no-shopping-tijuca-nesta-quinta-feira.html"
+        },
+        {
+          "nome": "ABC da Comunicação",
+          "url": "https://www.abcdacomunicacao.com.br/hm-chega-ao-shopping-tijuca-e-encerra-2026-com-12-lojas-no-brasil/"
+        },
+        {
+          "nome": "Gironews",
+          "url": "https://gironews.com/redes-shopping/hm-chega-a-12-lojas-no-brasil-com-inauguracao-no-rio-de-janeiro/"
+        }
+      ]
     }
   ]
 }
