@@ -359,6 +359,9 @@
 .arquivo-usaid-trecho a{color:#772327;font-size:.82rem;margin-top:auto}
 @media(max-width:600px){.arquivo-usaid-grade{grid-template-columns:1fr}}
 #colunas-capa .destaque-coluna{margin-bottom:6px}
+.sob-manchete{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:28px;padding-top:22px;border-top:1px solid var(--linha,#ddd)}
+.sob-colunas{margin-top:24px;padding-top:20px;border-top:1px solid var(--linha,#ddd)}
+@media(max-width:700px){.sob-manchete{grid-template-columns:1fr}}
 .abaixo-editorial{margin-top:28px;padding-top:22px;border-top:1px solid var(--linha,#ddd)}
 </style>
 
@@ -694,13 +697,24 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
       return '<article class="destaque">'+(x.imagem&&x.imagem.arquivo?'<a href="#'+id+'"><img class="thumb" src="'+esc(x.imagem.arquivo)+'" alt="'+esc(x.imagem.legenda)+'" loading="lazy"></a>':'')+'<p class="kicker azul">Mundo</p><h2><a href="#'+id+'">'+esc(x.titulo)+'</a></h2><p>'+esc(x.resumo)+'</p></article>';
     })(ed.mundo[0]) : '') + '<a class="mais-secao" href="'+linkSecao(ed,"economia")+'">Mais em Economia →</a>';
     var colDest = '<div class="col">' + destInner + '</div>';
+    var ARTS = [];
+    if(lay2){
+      ARTS = (ed.destaques||[]).map(function(x, i){
+        var id = pre + "destaque-" + (i+1);
+        return '<article class="destaque">'+(x.imagem&&x.imagem.arquivo?'<a href="#'+id+'"><img class="thumb" src="'+esc(x.imagem.arquivo)+'" alt="'+esc(x.imagem.legenda)+'" loading="lazy"></a>':'')+'<p class="kicker azul">'+esc(x.secao)+'</p><h2><a href="#'+id+'">'+esc(x.titulo)+'</a></h2><p>'+esc(x.resumo)+'</p>'+grafico(x.grafico, true)+fontes(x.fontes)+'</article>';
+      });
+      if(ed.mundo && ed.mundo.length){ var xm = ed.mundo[0], idm = pre + "mundo-1";
+        ARTS.push('<article class="destaque">'+(xm.imagem&&xm.imagem.arquivo?'<a href="#'+idm+'"><img class="thumb" src="'+esc(xm.imagem.arquivo)+'" alt="'+esc(xm.imagem.legenda)+'" loading="lazy"></a>':'')+'<p class="kicker azul">Mundo</p><h2><a href="#'+idm+'">'+esc(xm.titulo)+'</a></h2><p>'+esc(xm.resumo)+'</p></article>'); }
+      // distribuição: 2 sob o editorial, 2 sob a manchete, o resto sob os colunistas
+      destInner = ARTS.slice(0,2).join("") + '<a class="mais-secao" href="'+linkSecao(ed,"economia")+'">Mais em Economia →</a>';
+    }
     var resumoEd = e.texto[0];
     var colEd = '<div class="col"><aside class="editorial"><div class="selo"><span>Editorial</span><em>Opinião do jornal</em></div><h2><a href="#'+pre+'editorial">'+esc(e.titulo)+'</a></h2><p>'+esc(resumoEd)+'</p>'+
          '<a class="leia" href="#'+pre+'editorial">Ler o editorial completo →</a></aside>'+(lay2?'<div class="abaixo-editorial">'+destInner+'</div>':'<div id="destaque-coluna"></div>')+'</div>';
     h += '<section class="capa">' + (lay2 ? colEd : colDest);
     h += '<div class="col centro"><article class="manchete"><p class="kicker">'+esc(m.secao)+'</p><h1><a href="#'+pre+'manchete">'+esc(m.titulo)+'</a></h1><p class="fina">'+esc(m.linhaFina)+'</p><p class="assinatura">Da redação · '+esc(ed.dataExtenso)+'</p>'+(m.imagem&&m.imagem.arquivo?'<figure class="foto"><a href="#'+pre+'manchete"><img src="'+esc(m.imagem.arquivo)+'" alt="'+esc(m.imagem.legenda||m.titulo)+'"></a><figcaption>'+esc(m.imagem.legenda||"")+creditoFoto(m.imagem)+'</figcaption></figure>':'')+'<div class="texto">'+
-         ps(m.texto.slice(0,nPar)) + '</div>' + grafico(m.grafico) + (m.texto.length>nPar?'<p class="leia"><a href="#'+pre+'manchete">Leia a matéria completa →</a></p>':'') + fontes(m.fontes) + share(pre+"manchete", m.titulo) + '</article></div>';
-    h += (lay2 ? '<div class="col"><div id="colunas-capa"></div></div>' : colEd);
+         ps(m.texto.slice(0,nPar)) + '</div>' + grafico(m.grafico) + (m.texto.length>nPar?'<p class="leia"><a href="#'+pre+'manchete">Leia a matéria completa →</a></p>':'') + fontes(m.fontes) + share(pre+"manchete", m.titulo) + '</article>' + (lay2 && ARTS.length>2 ? '<div class="sob-manchete">'+ARTS.slice(2,4).join("")+'</div>' : '') + '</div>';
+    h += (lay2 ? '<div class="col"><div id="colunas-capa"></div>'+(ARTS.length>4?'<div class="sob-colunas">'+ARTS.slice(4).join("")+'</div>':'')+'</div>' : colEd);
     h += '</section>';
     h += '<div id="podcast-capa"></div>';
     h += '<div id="ultimas-capa"></div>';
