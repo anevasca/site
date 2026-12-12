@@ -489,7 +489,14 @@
           "nome": "TVT News",
           "url": "https://tvtnews.com.br/lula-cupula-g20-miami-dezembro-eua/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-12-politica-3.jpg",
+        "legenda": "Lula discursa no Tribunal Superior Eleitoral, em Brasília, em imagem da transmissão do tribunal.",
+        "credito": "Reprodução/TSE",
+        "origem": "https://www.tse.jus.br/",
+        "rotuloLicenca": "Reprodução de transmissão oficial"
+      }
     }
   ],
   "mundo": [

@@ -3,7 +3,28 @@
   "dataExtenso": "Sábado, 12 de dezembro de 2026",
   "numero": 25,
   "atualizadoEm": "11/12/2026 21:00",
-  "indicadores": [],
+  "indicadores": [
+    {
+      "rotulo": "Dólar",
+      "valor": "R$ 5,7503",
+      "nota": "-0,54% em 11/12; +0,74% na semana (Agência Brasil)"
+    },
+    {
+      "rotulo": "Ibovespa",
+      "valor": "165.174,38 pontos",
+      "nota": "-0,24% em 11/12; -3% na semana (Agência Brasil)"
+    },
+    {
+      "rotulo": "IPCA em 12 meses",
+      "valor": "4,82%",
+      "nota": "Novembro: 0,36% (IBGE, Agência Brasil)"
+    },
+    {
+      "rotulo": "Emenda do ajuste",
+      "valor": "EC 143/2026",
+      "nota": "Promulgada em 11/12 (Agência Senado)"
+    }
+  ],
   "manchete": {
     "secao": "Política",
     "titulo": "Caso Master volta a Mendonça, e PGR pede investigação de instituto fundado por ele",
@@ -293,6 +314,82 @@
   "politica": [
     {
       "secao": "Política",
+      "titulo": "Congresso promulga emenda do ajuste fiscal após aprovação em dois turnos na Câmara",
+      "linhaFina": "Emenda Constitucional 143 limita o aumento de despesas quando a dívida cresce; três trechos saíram antes da votação final",
+      "resumo": "O Congresso promulgou nesta sexta-feira (11) a Emenda Constitucional 143, do ajuste fiscal, depois de a Câmara aprovar o texto em segundo turno por 362 a 121. A regra limita a 1,8% o aumento real das despesas quando a dívida cresce.",
+      "texto": [
+        "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143, nascida da PEC 26/2026, a proposta de ajuste fiscal do governo Lula. A cerimônia foi uma sessão solene no Congresso, segundo a Agência Senado e a Agência Câmara. Por ser uma mudança na Constituição, o texto não depende de sanção e não pode ser vetado pelo presidente da República.",
+        "A PEC é de autoria do senador Jaques Wagner (PT-BA), líder do governo no Senado. O relator no Senado foi Camilo Santana (PT-CE); na Câmara, Mauro Benevides Filho (União-CE). Segundo a SpaceMoney, a proposta foi apensada a uma PEC da reforma da Previdência de 2016, do governo Michel Temer, o que permitiu que ela fosse direto ao plenário da Câmara, sem passar pelas comissões.",
+        "A sessão foi presidida pelo presidente do Congresso, senador Davi Alcolumbre (União-AP). Estavam à Mesa o presidente da Câmara, Hugo Motta (Republicanos-PB), e os ministros Bruno Moretti (Planejamento), Miriam Belchior (Casa Civil) e Wolney Queiroz (Previdência), segundo a Agência Senado e O Povo. Coube a Benevides Filho ler o autógrafo da emenda.",
+        "## Dois dias de votação na Câmara",
+        "A votação na Câmara se estendeu por dois dias. Na noite de quinta-feira (10), o texto-base passou em primeiro turno por 356 votos a 116, com 3 abstenções. Motta adiou o segundo turno e a análise dos destaques para sexta, segundo a Gazeta do Povo. Na tarde de sexta, o segundo turno terminou com 362 votos a favor, 121 contra e 2 abstenções. O Senado tinha aprovado a PEC na própria quinta, por 66 votos a 8 no segundo turno.",
+        "Os deputados retiraram três trechos do texto que veio do Senado, segundo a Agência Brasil. O primeiro limitava, até 2030, os repasses da União ao Fundo de Participação dos Estados (FPE), ao Fundo de Participação dos Municípios (FPM) e a complementação federal ao Fundeb aos valores previstos no Orçamento de cada ano. A retirada teve 446 votos a 10. A Gazeta do Povo registra que prefeitos e governadores tinham criticado com força essa limitação.",
+        "O segundo trecho retirado fixava um teto para doações de empresas a campanhas: o total não poderia passar de 30% do Fundo Especial de Financiamento de Campanha de 2026, corrigido pela inflação. Para manter o limite eram necessários 308 votos, e ele teve 212, contra 174 e 1 abstenção, segundo a Agência Brasil. O destaque foi apresentado pelo PP, informa a Agência Câmara.",
+        "O terceiro trecho submetia decisões judiciais já transitadas em julgado a uma futura câmara de conciliação de precatórios. Caiu por 418 votos a 14. Como todas as mudanças foram supressões, a proposta não precisou voltar ao Senado.",
+        "## O gatilho de gastos",
+        "O centro da emenda é um gatilho. Se a dívida pública crescer em relação ao PIB, o crescimento real das despesas primárias federais fica limitado a 1,8% ao ano, segundo a Agência Senado. Pela regra atual do arcabouço fiscal, a Lei Complementar 200/2023, o teto de crescimento real é de 2,5%, compara a Agência Câmara. Para o Orçamento de 2027, vale a variação da dívida bruta de 2025 para 2026. O Povo informa que, pelas contas já conhecidas, o gatilho nasce acionado.",
+        "Quando o gatilho dispara, entram em vigor outras medidas. A Agência Senado lista quatro: corte de 30% no custeio administrativo, preservados os gastos mínimos com saúde e educação; corte de 30% no Fundo Eleitoral; corte de 20% nos benefícios tributários, ressalvados os previstos na Constituição; e corte de 10% nas emendas parlamentares, com exceções. Os cortes no custeio e no Fundo Eleitoral têm como base o Orçamento de 2026, corrigido pela inflação.",
+        "O custeio administrativo inclui gastos como limpeza, vigilância, material de consumo, contas de água, luz e telefone, passagens e diárias, exemplifica a Agência Câmara. Em 2027, o corte pode ser feito por bloqueio de dotações. Entre os benefícios tributários, ficam fora do corte o Simples Nacional e a Zona Franca de Manaus, que têm proteção constitucional.",
+        "O corte nas emendas parlamentares chegou a ser de 30% na versão inicial e foi reduzido para 10% nas negociações no Senado, segundo a Agência Câmara. A redução vale só para o ano em que for aplicada e não diminui o valor global das emendas nos anos seguintes. As bancadas estaduais e as comissões permanentes poderão indicar ao Executivo investimentos prioritários, pagos com recursos de um novo fundo.",
+        "Os gastos com pessoal também passam a ter limite: cada Poder ou órgão autônomo só pode gastar o mesmo valor do ano anterior, corrigido pela inflação. Ficam de fora a reposição de servidores para manter o quadro, as condenações judiciais e os valores já garantidos por lei antes da emenda, como reajustes e adicionais de carreira. O limite é global: uma carreira pode ter reajuste e outra não, explica a Agência Câmara.",
+        "## Doações de empresas e Fundo Eleitoral",
+        "A emenda volta a permitir que empresas financiem campanhas eleitorais, nos termos de uma lei que ainda será aprovada. Esse tipo de doação foi proibido pelo Supremo Tribunal Federal em 2015, e o Fundo Eleitoral foi criado em 2017 para ocupar o espaço, lembra a Agência Câmara. Com a queda do teto de 30% na Câmara, a Constituição não fixa limite para essas doações. Segundo a SpaceMoney, o único limite em vigor passa a ser o teto de gastos de campanha definido pelo TSE, até que a nova lei trate do assunto.",
+        "O corte de 30% no Fundo Eleitoral tem como base o valor de 2026, de cerca de R$ 5 bilhões, e vale para o Orçamento de 2028, ano de eleições municipais, segundo a Agência Câmara. O Fundo Partidário não foi alterado, informa a SpaceMoney.",
+        "## Outras mudanças",
+        "A emenda leva para a Constituição regras da Lei de Responsabilidade Fiscal. Propostas que criem ou ampliem despesas obrigatórias permanentes, benefícios tributários ou renúncias de receita terão de trazer estimativa de impacto e medida de compensação; normas que não cumprirem a exigência serão nulas, segundo a Agência Senado. Até 2030, fica restrita a criação de novas vinculações de receita e de pisos de despesa. O texto também cria o Conselho Federal de Governança Fiscal, com representantes dos três Poderes.",
+        "Nos precatórios, as dívidas da União reconhecidas pela Justiça, a emenda cria uma revisão dos valores antes da inclusão no Orçamento, com verificação no Conselho Nacional de Justiça. Precatórios de valor alto passarão por uma câmara de conciliação, que poderá negociar descontos e prazos. O texto determina ainda que a União institua uma Cide sobre serviços digitais de grandes empresas, com alíquota a ser definida depois, independentemente da evolução da dívida.",
+        "A partir de 2027, ao menos 8% dos recursos do Fundeb deverão financiar matrículas em tempo integral, até que as metas do Plano Nacional de Educação sejam atingidas. A regra anterior, de 2024, previa 4%. A emenda também cria um programa permanente contra fraudes e pagamentos indevidos de benefícios sociais e previdenciários, e um fundo de investimentos estruturantes.",
+        "Esse fundo terá natureza privada e patrimônio separado do da União. Só poderá aplicar em despesas de capital, como infraestrutura, desenvolvimento tecnológico, transição energética e inteligência artificial, e poderá garantir empréstimos e pagar aportes em parcerias público-privadas. Depende de lei complementar, e os recursos serão auditados pelo TCU, segundo a Agência Câmara.",
+        "## O debate no plenário",
+        "O líder da oposição, deputado Cabo Gilberto Silva (PL-PB), chamou a PEC de estelionato eleitoral do governo Lula e disse que ela trouxe mais impostos, segundo a Agência Câmara. O líder do Novo, Gilson Marques (SC), criticou o fundo estruturante: para ele, o fundo usará dinheiro público para gerar lucro privado e reduzirá a fiscalização.",
+        "Houve críticas também na base do governo. O vice-líder Lindbergh Farias (PT-RJ) disse que a medida pode levar a economia à recessão e que pôr um teto de gastos na Constituição tira autonomia de um presidente eleito. Fernanda Melchionna (PSOL-RS) classificou o pacote como fórmula de austericídio.",
+        "A favor, Hildo Rocha (MDB-MA) disse que a mudança permite cortar despesas, e não apenas aumentar receitas. Túlio Gadêlha (PSD-PE), ao orientar pelo governo, afirmou que aquele era o melhor texto possível dentro da realidade, segundo a Agência Câmara.",
+        "## Quanto o ajuste economiza",
+        "Os números variam conforme a fonte. O governo estima que o conjunto das medidas gere economia de cerca de R$ 78 bilhões por ano a partir de 2027, segundo a Agência Brasil. A SpaceMoney diz que a economia esperada com a limitação de despesas caiu de R$ 78,4 bilhões para R$ 70 bilhões depois das mudanças no Congresso. O governo federal espera economia de até R$ 70 bilhões, segundo a Jovem Pan.",
+        "O ministro Bruno Moretti disse na quinta-feira que o pacote perderia cerca de R$ 8 bilhões com as alterações, e que o ganho previsto para 2027 cairia de R$ 100 bilhões para perto de R$ 92 bilhões, segundo O Povo. Ele afirmou que a perda se concentra na despesa, não na receita. Técnicos do Congresso, citados pelo mesmo jornal, calculam um corte de despesas de R$ 45 bilhões a R$ 50 bilhões e ganho de receita de R$ 17 bilhões em 2027, o que daria até R$ 67 bilhões.",
+        "O relator na Câmara, Mauro Benevides Filho, fala em impacto de até R$ 1 trilhão em dez anos, segundo a Agência Senado; trata-se de projeção. Por acordo entre governo e Congresso, o que for poupado vai para o resultado primário e não abre espaço para novos gastos, informa a SpaceMoney.",
+        "A PEC é uma das duas peças do pacote fiscal enviado pelo governo no início da semana. A outra, o PL 6155/2026, que eleva tributos de bancos e cria contribuição sobre big techs, foi aprovada pela Câmara na quarta-feira (9). O cumprimento das novas regras será acompanhado por relatórios bimestrais a partir de março de cada ano, e a lei orçamentária terá de mostrar quanto a despesa foi reduzida."
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos"
+        },
+        {
+          "nome": "Agência Câmara",
+          "url": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-proposta-foi-promulgada-nesta-sexta-feira"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/camara-aprova-pec-ajuste-fiscal-segundo-turno-texto-segue-promulgacao/"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/limite-de-repasse-para-estados-e-municipios-fica-fora-do-ajuste-fiscal"
+        },
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/12/11/congresso-conclui-promulgacao-de-pec-do-ajuste-fiscal.html"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/economia/macroeconomia/pec-ajuste-fiscal-promulgada-congresso"
+        },
+        {
+          "nome": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/congresso-promulga-pec-do-ajuste-fiscal-do-governo-lula/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-12-politica-1.jpg",
+        "legenda": "Davi Alcolumbre e Hugo Motta à Mesa do Congresso na promulgação da Emenda Constitucional 143, em 11 de dezembro de 2026.",
+        "credito": "Waldemir Barreto/Senado Federal",
+        "origem": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos",
+        "rotuloLicenca": "Reprodução autorizada com crédito"
+      }
+    },
+    {
+      "secao": "Política",
       "titulo": "Frentes católica e evangélica pedem retirada do PL da Misoginia da pauta da Câmara",
       "linhaFina": "Texto inclui a misoginia na Lei do Racismo; bancadas religiosas dizem que a definição vaga pode alcançar pregações",
       "resumo": "As frentes parlamentares Católica e Evangélica se posicionaram contra o PL 896/2023, que inclui a misoginia na Lei do Racismo. A Frente Católica pediu a retirada do projeto da pauta do plenário, alegando risco à liberdade religiosa.",
@@ -333,14 +430,7 @@
           "nome": "Metrópoles",
           "url": "https://metropoles.com/colunas/gustavo-zucchi/motta-quer-votar-pl-da-misoginia-e-pec-da-maioridade-antes-do-recesso"
         }
-      ],
-      "imagem": {
-        "arquivo": "img/2026-12-12-politica-1.jpg",
-        "legenda": "Davi Alcolumbre e Hugo Motta à Mesa do Congresso na promulgação da Emenda Constitucional 143, em 11 de dezembro de 2026.",
-        "credito": "Waldemir Barreto/Senado Federal",
-        "origem": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos",
-        "rotuloLicenca": "Reprodução autorizada com crédito"
-      }
+      ]
     },
     {
       "secao": "Política",
@@ -399,7 +489,14 @@
           "nome": "TVT News",
           "url": "https://tvtnews.com.br/lula-cupula-g20-miami-dezembro-eua/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-12-politica-3.jpg",
+        "legenda": "Lula discursa no Tribunal Superior Eleitoral, em Brasília, em imagem da transmissão do tribunal.",
+        "credito": "Reprodução/TSE",
+        "origem": "https://www.tse.jus.br/",
+        "rotuloLicenca": "Reprodução de transmissão oficial"
+      }
     }
   ],
   "mundo": [
