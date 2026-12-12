@@ -179,6 +179,30 @@ Se você é uma IA que só conversa com o Junior (sem acesso ao repositório), s
 continua sendo só entregar o JSON certo — quem abre o Pull Request é sempre o mesmo
 processo separado, como já dizia a seção 4.
 
+### Campo opcional `porQueImporta` (a análise própria da redação)
+
+Em `manchete`, `destaques`, `politica` e `mundo` (e em qualquer outro item, quando houver o que
+dizer), `"porQueImporta": "texto"` mostra, no fim da matéria e antes das fontes, um bloco
+"Por que importa". É onde o jornal acrescenta algo que não está pronto em nenhuma das fontes.
+
+Regras:
+- **De 30 a 70 palavras**, em 2 ou 3 frases, texto puro (sem HTML, sem markdown, sem o rótulo
+  "Por que importa" no começo).
+- **É análise, não opinião.** A opinião do jornal continua só no Editorial. Aqui entram
+  contexto e consequência: o que muda e para quem, o que vem a seguir (com data, se houver),
+  ou o que o fato revela quando comparado com o histórico. Nada de adjetivo de torcida.
+- **Não repita o primeiro parágrafo.** Se o bloco só reescreve o lide, apague-o.
+- **Só use fato que esteja nas fontes da matéria** ou em número oficial citado. Dado novo
+  precisa entrar no texto e nas `fontes`, não aparecer só aqui.
+- **Pode faltar.** Se não houver o que acrescentar de verdade, deixe sem o campo. Melhor um
+  bom por dia do que um em cada matéria só para preencher.
+- Vale só para a edição em que foi escrito: matéria já publicada não ganha o campo depois
+  (regra 1).
+
+Exemplo: "O IPCA mede a inflação que chega ao bolso e orienta o Banco Central. Se o número
+de novembro vier acima do esperado, o juro alto dura mais e o crédito segue caro. O próximo
+marco é a reunião do Copom."
+
 ### Campo opcional `video` (matéria com filme ou vídeo no YouTube)
 
 Em qualquer matéria, `"video": {"youtubeId": "11caracteres", "legenda": "...", "credito": "Reprodução/YouTube"}`

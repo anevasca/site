@@ -323,6 +323,9 @@ def corpo(artigo):
             blocos.extend(figura(foto) for foto in extra.get("fotos", []))
             if extra.get("intertitulo"):
                 blocos.append(f'<h3>{e(extra["intertitulo"])}</h3>')
+    pqi = (artigo.get("porQueImporta") or "").strip()
+    if pqi:
+        blocos.append(f'<aside class="pqi"><h2>Por que importa</h2><p>{e(pqi)}</p></aside>')
     fontes = [f'<a href="{e(fonte["url"])}">{e(fonte["nome"])}</a>'
               for fonte in artigo.get("fontes", []) if fonte.get("url")]
     if fontes:
