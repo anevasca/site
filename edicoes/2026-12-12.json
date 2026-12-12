@@ -74,7 +74,14 @@
         "nome": "Revista Oeste",
         "url": "https://revistaoeste.com/no-ponto/pf-indicia-vorcaro-paulo-henrique-costa-e-mais-13-no-caso-master/"
       }
-    ]
+    ],
+    "imagem": {
+      "arquivo": "img/2026-12-12-manchete.jpg",
+      "legenda": "André Mendonça durante sessão plenária extraordinária do STF em 15 de setembro de 2026, em foto de arquivo.",
+      "credito": "Alejandro Zambrana/STF",
+      "origem": "https://www.flickr.com/photos/supremotribunalfederal/55530621830/",
+      "rotuloLicenca": "Reprodução autorizada com crédito"
+    }
   },
   "editorial": {
     "titulo": "A mesma régua para todos os ministros",
@@ -132,7 +139,12 @@
           "nome": "InfoMoney (Reuters)",
           "url": "https://www.infomoney.com.br/economia/ipca-inflacao-novembro-2026-dados-ibge/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-12-destaque-1.jpg",
+        "legenda": "Ilustração gerada por IA de tomates maduros em caixas de madeira numa banca de feira livre.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
     },
     {
       "secao": "Economia",
@@ -174,7 +186,12 @@
           "nome": "O Povo",
           "url": "https://www.opovo.com.br/noticias/economia/2026/12/11/cmn-amplia-limite-de-credito-a-estados-e-municipios-em-rs-1-bilhao.html"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-12-destaque-2.jpg",
+        "legenda": "Ilustração gerada por IA de pastas, calculadora e cédulas sobre uma mesa de reunião.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
     },
     {
       "secao": "Economia",
@@ -215,7 +232,12 @@
           "nome": "Diário do Nordeste",
           "url": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/mariana-lemos/aneel-aprova-tarifa-hora-certa-com-alivio-para-quem-produz-a-propria-energia-veja-o-que-muda-1.3811359"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-12-destaque-3.jpg",
+        "legenda": "Ilustração gerada por IA de medidor de energia na parede de um comércio ao anoitecer.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
     },
     {
       "secao": "Economia",
@@ -260,7 +282,12 @@
           "nome": "O Tempo",
           "url": "https://www.otempo.com.br/politica/governo/2026/12/11/apos-proibicao-das-bets-governo-bloqueia-mais-de-87-mil-sites-em-pouco-mais-de-dois-meses"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-12-destaque-4.jpg",
+        "legenda": "Ilustração gerada por IA de celular com ícone de bloqueio ao lado de fichas de cassino.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
     }
   ],
   "politica": [
@@ -306,7 +333,14 @@
           "nome": "Metrópoles",
           "url": "https://metropoles.com/colunas/gustavo-zucchi/motta-quer-votar-pl-da-misoginia-e-pec-da-maioridade-antes-do-recesso"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-12-politica-1.jpg",
+        "legenda": "Davi Alcolumbre e Hugo Motta à Mesa do Congresso na promulgação da Emenda Constitucional 143, em 11 de dezembro de 2026.",
+        "credito": "Waldemir Barreto/Senado Federal",
+        "origem": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos",
+        "rotuloLicenca": "Reprodução autorizada com crédito"
+      }
     },
     {
       "secao": "Política",
