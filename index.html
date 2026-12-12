@@ -359,6 +359,7 @@
 .arquivo-usaid-trecho a{color:#772327;font-size:.82rem;margin-top:auto}
 @media(max-width:600px){.arquivo-usaid-grade{grid-template-columns:1fr}}
 #colunas-capa .destaque-coluna{margin-bottom:6px}
+.abaixo-editorial{margin-top:28px;padding-top:22px;border-top:1px solid var(--linha,#ddd)}
 </style>
 
 <style>.chamada-especial{margin:1.25rem 0;padding:1rem 1.2rem;border-block:1px solid #77302d}.chamada-especial h2{margin:.3rem 0}</style><!-- Contador de visitas (GoatCounter, sem cookies) -->
@@ -685,27 +686,22 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     var h = aviso(ed) + '<div id="urgente"></div>' + indicadores(ed);
     if(ed.data === "2026-11-26") h += '<aside class="chamada-especial"><p class="kicker">Especial · Por Junior Neves</p><h2><a href="especial-acao-de-gracas.html">Dia de Ação de Graças: onde vive, o que come e por que agradece</a></h2><p>Das mesas dos Estados Unidos a uma igreja em Tupã, uma reportagem sobre as origens da celebração e suas raízes na fé cristã.</p></aside>';
     var lay2 = ed.data >= "2026-12-12";
-    var colDest = '<div class="col">' + (ed.destaques||[]).map(function(x, i){
+    var destInner = (ed.destaques||[]).map(function(x, i){
       var id = pre + "destaque-" + (i+1);
       return '<article class="destaque">'+(x.imagem&&x.imagem.arquivo?'<a href="#'+id+'"><img class="thumb" src="'+esc(x.imagem.arquivo)+'" alt="'+esc(x.imagem.legenda)+'" loading="lazy"></a>':'')+'<p class="kicker azul">'+esc(x.secao)+'</p><h2><a href="#'+id+'">'+esc(x.titulo)+'</a></h2><p>'+esc(x.resumo)+'</p>'+grafico(x.grafico, true)+fontes(x.fontes)+'</article>';
     }).join("") + (novo && ed.mundo && ed.mundo.length ? (function(x){
       var id = pre + "mundo-1";
       return '<article class="destaque">'+(x.imagem&&x.imagem.arquivo?'<a href="#'+id+'"><img class="thumb" src="'+esc(x.imagem.arquivo)+'" alt="'+esc(x.imagem.legenda)+'" loading="lazy"></a>':'')+'<p class="kicker azul">Mundo</p><h2><a href="#'+id+'">'+esc(x.titulo)+'</a></h2><p>'+esc(x.resumo)+'</p></article>';
-    })(ed.mundo[0]) : '') + '<a class="mais-secao" href="'+linkSecao(ed,"economia")+'">Mais em Economia →</a></div>';
+    })(ed.mundo[0]) : '') + '<a class="mais-secao" href="'+linkSecao(ed,"economia")+'">Mais em Economia →</a>';
+    var colDest = '<div class="col">' + destInner + '</div>';
     var resumoEd = e.texto[0];
     var colEd = '<div class="col"><aside class="editorial"><div class="selo"><span>Editorial</span><em>Opinião do jornal</em></div><h2><a href="#'+pre+'editorial">'+esc(e.titulo)+'</a></h2><p>'+esc(resumoEd)+'</p>'+
-         '<a class="leia" href="#'+pre+'editorial">Ler o editorial completo →</a></aside>'+(lay2?'':'<div id="destaque-coluna"></div>')+'</div>';
+         '<a class="leia" href="#'+pre+'editorial">Ler o editorial completo →</a></aside>'+(lay2?'<div class="abaixo-editorial">'+destInner+'</div>':'<div id="destaque-coluna"></div>')+'</div>';
     h += '<section class="capa">' + (lay2 ? colEd : colDest);
     h += '<div class="col centro"><article class="manchete"><p class="kicker">'+esc(m.secao)+'</p><h1><a href="#'+pre+'manchete">'+esc(m.titulo)+'</a></h1><p class="fina">'+esc(m.linhaFina)+'</p><p class="assinatura">Da redação · '+esc(ed.dataExtenso)+'</p>'+(m.imagem&&m.imagem.arquivo?'<figure class="foto"><a href="#'+pre+'manchete"><img src="'+esc(m.imagem.arquivo)+'" alt="'+esc(m.imagem.legenda||m.titulo)+'"></a><figcaption>'+esc(m.imagem.legenda||"")+creditoFoto(m.imagem)+'</figcaption></figure>':'')+'<div class="texto">'+
          ps(m.texto.slice(0,nPar)) + '</div>' + grafico(m.grafico) + (m.texto.length>nPar?'<p class="leia"><a href="#'+pre+'manchete">Leia a matéria completa →</a></p>':'') + fontes(m.fontes) + share(pre+"manchete", m.titulo) + '</article></div>';
     h += (lay2 ? '<div class="col"><div id="colunas-capa"></div></div>' : colEd);
     h += '</section>';
-    if(lay2){
-      var eco = (ed.destaques||[]).map(function(x,i){ return {a:x, id:pre+"destaque-"+(i+1)}; });
-      if(eco.length) h += '<section class="secao"><h3><a href="'+linkSecao(ed,"economia")+'">Economia →</a> <small>Destaques do dia</small></h3><div class="grade4 n'+Math.min(eco.length,4)+'">' + eco.map(function(o){
-        var x=o.a; return '<article'+((!x.imagem||!x.imagem.arquivo)?' class="sem-foto"':'')+'>'+chamadaFoto(x.imagem,o.id)+'<p class="kicker azul">'+esc(o.k||x.secao)+'</p><h4><a href="#'+o.id+'">'+esc(x.titulo)+'</a></h4><p>'+esc(x.resumo)+'</p></article>';
-      }).join("") + '</div></section>';
-    }
     h += '<div id="podcast-capa"></div>';
     h += '<div id="ultimas-capa"></div>';
     if(ed.politica && ed.politica.length){
@@ -715,7 +711,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
       }).join("") + '</div></section>';
     }
     h += '<div class="wrap"><div class="anuncio" id="anuncio-1"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2999691612248366" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true"></ins></div></div>';
-    var mundoOff = (novo && !lay2) ? 1 : 0, mundoRest = (ed.mundo || []).slice(mundoOff);
+    var mundoOff = novo ? 1 : 0, mundoRest = (ed.mundo || []).slice(mundoOff);
     if(mundoRest.length){
       h += '<section class="secao"><h3><a href="'+linkSecao(ed,"mundo")+'">Mundo →</a> <small>O que mexe com o Ocidente</small></h3><div class="grade4 n'+Math.min(mundoRest.length,4)+'">' + mundoRest.map(function(a, i){
         var id = pre + "mundo-" + (i+1+mundoOff);
