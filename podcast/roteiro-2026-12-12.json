@@ -1,0 +1,160 @@
+[
+ {
+  "quem": "maressa",
+  "n": 1,
+  "texto": "Oi, eu sou Maressa Neves.",
+  "secao": "Abertura"
+ },
+ {
+  "quem": "junior",
+  "n": 1,
+  "texto": "E eu sou Junior Neves.",
+  "antes": "Maressa: Oi, eu sou Maressa Neves."
+ },
+ {
+  "quem": "maressa",
+  "n": 2,
+  "texto": "Hoje é sábado, 12 de dezembro, e está no ar A Nevasca em 10 Minutos. O caso do Banco Master volta para as mãos do ministro André Mendonça, no Supremo. O Congresso transforma em lei o freio nos gastos do governo. A inflação sobe puxada pelo tomate. Israel tem um novo primeiro-ministro depois de anos de Netanyahu. E a Lady Gaga vira vilã de videogame. No fim, o editorial, com o Neves.",
+  "antes": "Junior: E eu sou Junior Neves."
+ },
+ {
+  "quem": "junior",
+  "n": 2,
+  "texto": "O presidente do Supremo, o ministro Edson Fachin, devolveu na quinta-feira a investigação principal do caso Banco Master para o ministro André Mendonça. O caso estava com o Fachin desde setembro. Ele tinha marcado um prazo de 90 dias, e esse prazo acabava ontem.",
+  "secao": "Manchete",
+  "antes": "Maressa: … No fim, o editorial, com o Neves."
+ },
+ {
+  "quem": "maressa",
+  "n": 3,
+  "texto": "O Banco Master quebrou em novembro do ano passado. A Polícia Federal investiga fraudes de cerca de 12 bilhões de reais, e parte desse prejuízo caiu em fundos de aposentadoria de servidores públicos. O ex-dono do banco é o Daniel Vorcaro.",
+  "antes": "Junior: … Ele tinha marcado um prazo de 90 dias, e esse prazo acabava ontem."
+ },
+ {
+  "quem": "junior",
+  "n": 3,
+  "texto": "Por que o caso voltou? O Fachin disse que nenhuma decisão tinha tirado o Mendonça da relatoria, e que não havia outro caminho a não ser devolver. Na quarta, a Polícia Federal entregou relatórios novos e concluiu que não há indício de crime nas menções ao Mendonça. Sobre os ministros Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques, os relatórios apontam indícios de possíveis crimes. Agora é a Procuradoria-Geral da República que decide se pede investigação contra algum deles.",
+  "antes": "Maressa: … O ex-dono do banco é o Daniel Vorcaro."
+ },
+ {
+  "quem": "maressa",
+  "n": 4,
+  "texto": "E teve mais. Ontem, o ministro Flávio Dino mandou para o Fachin um pedido do procurador-geral, Paulo Gonet, para investigar o Instituto Iter, que foi fundado pelo Mendonça. A suspeita é de venda de influência em tribunais. Segundo a Polícia Federal, um deputado investigado negociou comprar uma parte do instituto quando o Mendonça ainda era sócio, e teria marcado um encontro dele com o Vorcaro.",
+  "antes": "Junior: … Agora é a Procuradoria-Geral da República que decide se pede investigação contra algum deles."
+ },
+ {
+  "quem": "junior",
+  "n": 4,
+  "texto": "O pedido não acusa o Mendonça. Ele já disse que recebeu o Vorcaro uma vez só, em março do ano passado, e que só ouviu. Depois, ele saiu da sociedade. O Fachin disse que vai ouvir a Procuradoria e levar o assunto para todos os ministros decidirem. A matéria completa, com a linha do tempo do caso, está no site.",
+  "antes": "Maressa: … Segundo a Polícia Federal, um deputado investigado negociou comprar uma parte do instituto quando o Mendonça ainda era sócio, e teria marcado um encontro dele com o Vorcaro."
+ },
+ {
+  "quem": "maressa",
+  "n": 5,
+  "texto": "Agora, o freio nos gastos. O Congresso promulgou ontem a emenda do ajuste fiscal do governo. Promulgar é o último passo: como é uma mudança na Constituição, não precisa da assinatura do presidente. Na Câmara, a votação final teve 362 votos a favor e 121 contra.",
+  "secao": "Política",
+  "antes": "Junior: … A matéria completa, com a linha do tempo do caso, está no site."
+ },
+ {
+  "quem": "junior",
+  "n": 5,
+  "texto": "Funciona assim: quando a dívida do país cresce, o gasto do governo só pode subir 1,8% acima da inflação por ano. E aí vêm os cortes: 30% nas despesas da máquina, como limpeza, passagens e diárias, sem mexer em saúde e educação. 30% no fundo eleitoral, 20% nos benefícios de imposto e 10% nas emendas dos parlamentares.",
+  "antes": "Maressa: … Na Câmara, a votação final teve 362 votos a favor e 121 contra."
+ },
+ {
+  "quem": "maressa",
+  "n": 6,
+  "texto": "A emenda também volta a permitir que empresas doem dinheiro para campanhas eleitorais, coisa que estava proibida desde 2015. Os deputados tiraram o limite que o Senado tinha colocado, e as regras vão ser definidas numa lei. Quanto o ajuste vai economizar? O governo fala em 78 bilhões de reais por ano, e técnicos do Congresso calculam até 67 bilhões.",
+  "antes": "Junior: … 30% no fundo eleitoral, 20% nos benefícios de imposto e 10% nas emendas dos parlamentares."
+ },
+ {
+  "quem": "junior",
+  "n": 6,
+  "texto": "Ainda em Brasília, as frentes católica e evangélica da Câmara pediram para tirar da pauta o projeto que coloca a misoginia, que é o ódio ou o desprezo contra a mulher, na mesma lei do crime de racismo. Os deputados dizem que defendem as mulheres, mas que o texto é vago e pode levar padre e pastor ao banco dos réus por pregar sobre família e casamento. A relatora, a deputada Tabata Amaral, diz que o projeto é um avanço e que aceita deixar a liberdade religiosa mais clara no texto. Até ontem, não tinha votação.",
+  "antes": "Maressa: … O governo fala em 78 bilhões de reais por ano, e técnicos do Congresso calculam até 67 bilhões."
+ },
+ {
+  "quem": "maressa",
+  "n": 7,
+  "texto": "E o presidente Lula viaja amanhã para Miami, nos Estados Unidos, para a reunião do G20, o grupo das maiores economias do mundo. Ele recebeu uns 10 pedidos de conversa com outros líderes, mas até quinta não tinha nenhum encontro marcado com o Donald Trump. O Brasil espera respostas dos americanos sobre as tarifas em cima dos produtos brasileiros.",
+  "antes": "Junior: … Até ontem, não tinha votação."
+ },
+ {
+  "quem": "junior",
+  "n": 7,
+  "texto": "No seu bolso. A inflação de novembro foi de 0,36%, segundo o IBGE. Em 12 meses, chegou a 4,82%. Quem puxou foi a comida, e o vilão foi o tomate: subiu 43% só em novembro e já acumula alta de 172% no ano. O IBGE explica que o clima atrasou a colheita e faltou tomate na feira. A carne e a cebola também subiram. A gasolina e as passagens de avião caíram.",
+  "secao": "Economia",
+  "antes": "Maressa: … O Brasil espera respostas dos americanos sobre as tarifas em cima dos produtos brasileiros."
+ },
+ {
+  "quem": "maressa",
+  "n": 8,
+  "texto": "Na conta de luz, a Aneel aprovou a Tarifa Hora Certa. O preço da energia vai mudar conforme a hora do dia: mais caro no começo da noite e mais barato no resto do tempo. Calma, que a maioria das casas não entra. A regra vale a partir de 2028, e só para quem gasta 500 quilowatts-hora por mês ou mais, como comércios, mercados e casas de consumo alto.",
+  "antes": "Junior: … A gasolina e as passagens de avião caíram."
+ },
+ {
+  "quem": "junior",
+  "n": 8,
+  "texto": "O Conselho Monetário Nacional liberou mais 1 bilhão de reais para estados e municípios pegarem emprestado até o fim do ano, com o governo federal como garantia. E o governo diz que bloqueou mais de 126 mil sites de apostas ilegais em 2026, quase 88 mil deles depois da proibição das bets, em setembro.",
+  "antes": "Maressa: … A regra vale a partir de 2028, e só para quem gasta 500 quilowatts-hora por mês ou mais, como comércios, mercados e casas de consumo alto."
+ },
+ {
+  "quem": "maressa",
+  "n": 9,
+  "texto": "No mundo, Israel tem um novo primeiro-ministro. O ex-chefe do Exército Gadi Eisenkot tomou posse na quinta, com 58 votos a 50 no Parlamento. Ele perdeu um filho na guerra em Gaza e promete reconstruir um país dividido. O Benjamin Netanyahu, que governou por muitos anos, saiu do plenário antes do juramento e prometeu fazer oposição todos os dias para derrubar o novo governo.",
+  "secao": "Mundo",
+  "antes": "Junior: … E o governo diz que bloqueou mais de 126 mil sites de apostas ilegais em 2026, quase 88 mil deles depois da proibição das bets, em setembro."
+ },
+ {
+  "quem": "junior",
+  "n": 9,
+  "texto": "No futebol, a Copa do Mundo feminina de 2027 vai ser aqui no Brasil, e o sorteio de ontem colocou a seleção no Grupo A, com Nova Zelândia e Coreia do Norte. A estreia é em 24 de junho, no Maracanã. E a Venezuela tremeu de novo: um tremor de magnitude 4,3 assustou Caracas, mas sem vítimas.",
+  "antes": "Maressa: … O Benjamin Netanyahu, que governou por muitos anos, saiu do plenário antes do juramento e prometeu fazer oposição todos os dias para derrubar o novo governo."
+ },
+ {
+  "quem": "junior",
+  "n": 10,
+  "texto": "Agora, os games. Depois da festa do The Game Awards, ficaram os anúncios, quase 60. O maior foi The Witcher 4: o jogo sai em 2028, o Geralt está de volta e a Lady Gaga vai fazer uma vilã. O Persona 6 apareceu pela primeira vez, a série BioShock ganhou um jogo novo e um remake, e vem aí uma série de desenho do Cyberpunk na Netflix. A lista completa está no site.",
+  "secao": "Games",
+  "antes": "Junior: … E a Venezuela tremeu de novo: um tremor de magnitude 4,3 assustou Caracas, mas sem vítimas."
+ },
+ {
+  "quem": "maressa",
+  "n": 10,
+  "texto": "E hoje estreia uma coluna nova n'A Nevasca: Além do Código, do Hil Zapf, que trabalha com software e escreve uma vez por mês sobre tecnologia. A estreia começa com uma pergunta: se a inteligência artificial devolvesse 10 horas da sua semana, o que você faria com elas?",
+  "secao": "Coluna",
+  "antes": "Junior: … A lista completa está no site."
+ },
+ {
+  "quem": "junior",
+  "n": 11,
+  "texto": "O Hil foi atrás de 3 pesquisas brasileiras deste ano e descobriu que o tempo poupado pela IA nem sempre chega. E, quando chega, ninguém sabe para onde ele vai. A resposta completa, que é de fazer pensar, você lê na coluna dele, no site.",
+  "antes": "Maressa: … A estreia começa com uma pergunta: se a inteligência artificial devolvesse 10 horas da sua semana, o que você faria com elas?"
+ },
+ {
+  "quem": "maressa",
+  "n": 11,
+  "texto": "No editorial de hoje: a mesma régua para todos os ministros. Com o Neves.",
+  "secao": "Editorial",
+  "antes": "Junior: … A resposta completa, que é de fazer pensar, você lê na coluna dele, no site."
+ },
+ {
+  "quem": "junior",
+  "n": 12,
+  "texto": "O caso Master virou um teste para o Supremo. Indício não é condenação, e A Nevasca não condena ninguém antes do processo. Mas indício também não é nada. Quando o nome de juízes da mais alta Corte aparece nas conversas de quem é investigado por uma fraude bilionária, a única resposta é investigar até o fim, com o mesmo rigor de qualquer cidadão. A devolução do caso ao Mendonça foi correta. Mas os casos dos ministros com indícios precisam andar com a mesma pressa, e o instituto do próprio Mendonça também tem que ser apurado às claras. A Bíblia, em Levítico 19, manda não favorecer o pobre nem honrar o poderoso, e julgar com justiça. Um tribunal que protege os seus perde a autoridade para julgar os outros. O editorial completo está no site.",
+  "antes": "Maressa: … Com o Neves."
+ },
+ {
+  "quem": "junior",
+  "n": 13,
+  "texto": "A Nevasca é feita com ajuda de inteligência artificial, e o passo a passo está na página Como fazemos, no site. Lá você lê cada matéria inteira, com todas as fontes. Siga o jornal no X e no canal do WhatsApp, e procure este programa no Spotify, para começar o dia sabendo do que importa.",
+  "secao": "Encerramento",
+  "antes": "Junior: … O editorial completo está no site."
+ },
+ {
+  "quem": "maressa",
+  "n": 12,
+  "texto": "Obrigada pela companhia e até amanhã!",
+  "antes": "Junior: … Siga o jornal no X e no canal do WhatsApp, e procure este programa no Spotify, para começar o dia sabendo do que importa."
+ }
+]
