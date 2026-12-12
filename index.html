@@ -358,11 +358,6 @@
 .arquivo-usaid-traducao{font-style:italic}
 .arquivo-usaid-trecho a{color:#772327;font-size:.82rem;margin-top:auto}
 @media(max-width:600px){.arquivo-usaid-grade{grid-template-columns:1fr}}
-.col-mini{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #ddd;color:inherit;text-decoration:none}
-.col-mini img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 15%;flex:none}
-.col-mini small{display:block;font-family:var(--sans);font-size:11px;font-weight:600;line-height:1.3;letter-spacing:.06em;text-transform:uppercase;color:#7a1f1f;margin-bottom:3px}
-.col-mini b{font-family:var(--serif);font-size:17px;font-weight:700;line-height:1.25}
-.col-mini:hover b{text-decoration:underline}
 #colunas-capa .destaque-coluna{margin-bottom:6px}
 </style>
 
@@ -771,10 +766,10 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
       var cc = document.getElementById("colunas-capa");
       if(cc){
         var L = l.filter(function(x){ return x.data <= ed.data; }).map(function(x,i){ return [x,i]; })
-          .sort(function(p,q){ return p[0].data < q[0].data ? 1 : p[0].data > q[0].data ? -1 : p[1]-q[1]; }).map(function(p){ return p[0]; }).slice(0,4);
+          .sort(function(p,q){ return p[0].data < q[0].data ? 1 : p[0].data > q[0].data ? -1 : p[1]-q[1]; }).map(function(p){ return p[0]; });
+        var vistos = {}; L = L.filter(function(x){ var k = x.autor || AUTOR; if(vistos[k]) return false; vistos[k] = 1; return true; }).slice(0,4);
         cc.innerHTML = '<p class="kicker">Colunistas</p>' + L.map(function(c, i){
           var u = '#coluna-'+esc(c.id);
-          if(i > 0) return '<a class="col-mini" href="'+u+'"><img src="'+(c.foto||'img/autor/doido-neves.jpg')+'" alt="" loading="lazy"><span><small>'+(c.secao||NOME_COLUNA)+' · '+(c.autor||AUTOR)+' · '+dataBR(c.data)+'</small><b>'+esc(c.titulo)+'</b></span></a>';
           return '<aside class="destaque-coluna"><a class="retrato" href="'+u+'"><img src="'+(c.foto||'img/autor/doido-neves.jpg')+'" alt="'+(c.autor||AUTOR)+', autor da coluna" loading="lazy"></a>'+
             '<div><p class="kicker">'+(c.secao||NOME_COLUNA)+' · '+(c.autor||AUTOR)+'</p><h2><a href="'+u+'">'+esc(c.titulo)+'</a></h2>'+
             '<p class="por">'+dataBR(c.data)+'</p><a class="ler" href="'+u+'">Ler a coluna →</a></div></aside>';
