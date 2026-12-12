@@ -1195,11 +1195,15 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     alvo.innerHTML = '<div class="carregando">Contando as leituras…</div>';
     data = data || hoje;
     carregar(data).then(function(ed){
-      return getUltimas(ed.data).catch(function(){ return []; }).then(function(lista){
+      return Promise.all([getUltimas(ed.data).catch(function(){ return []; }), getColunas()]).then(function(r){
+        var lista = r[0];
         var itens = artigos(ed).concat(ultimasArtigos(ed, lista || []));
+        (r[1] || []).filter(function(c){ return c.data === ed.data; }).forEach(function(c){
+          itens.push({titulo:c.titulo, secao:"Coluna · " + (c.secao || NOME_COLUNA) + " · " + (c.autor || AUTOR), caminho:"#coluna-" + c.id, extras:["/#coluna-" + c.id, "/m/coluna-" + c.id + ".html"]});
+        });
         if(ed.data === "2026-11-26") itens.push({titulo:"Dia de Ação de Graças: onde vive, o que come e por que agradece", secao:"Especial", caminho:"/especial-acao-de-gracas.html"});
 
-        return Promise.all([contagem("TOTAL")].concat(itens.map(function(a){ return contagem(a.caminho || "/#" + a.id); }))).then(function(n){
+        return Promise.all([contagem("TOTAL")].concat(itens.map(function(a){ return a.extras ? Promise.all(a.extras.map(contagem)).then(function(v){ return v.reduce(function(x,y){ return x+y; }, 0); }) : contagem(a.caminho || "/#" + a.id); }))).then(function(n){
           var total = n.shift(), soma = 0;
           itens.forEach(function(a, i){ a.n = n[i]; soma += n[i]; });
           itens.sort(function(x, y){ return y.n - x.n; });
