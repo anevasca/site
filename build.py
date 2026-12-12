@@ -541,6 +541,8 @@ def main():
         (BASE + "/", hoje_iso),
         (BASE + "/privacidade.html", "2026-12-04"),
         (BASE + "/termos.html", "2026-12-04"),
+        (BASE + "/sobre.html", "2026-12-12"),
+        (BASE + "/contato.html", "2026-12-12"),
     ]
     n = 0
     index = Path("index.html")
