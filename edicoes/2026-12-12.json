@@ -1,0 +1,777 @@
+{
+  "data": "2026-12-12",
+  "dataExtenso": "Sábado, 12 de dezembro de 2026",
+  "numero": 25,
+  "atualizadoEm": "11/12/2026 21:00",
+  "indicadores": [
+    {
+      "rotulo": "Dólar",
+      "valor": "R$ 5,7503",
+      "nota": "-0,54% em 11/12; +0,74% na semana (Agência Brasil)"
+    },
+    {
+      "rotulo": "Ibovespa",
+      "valor": "165.174,38 pontos",
+      "nota": "-0,24% em 11/12; -3% na semana (Agência Brasil)"
+    },
+    {
+      "rotulo": "IPCA em 12 meses",
+      "valor": "4,82%",
+      "nota": "Novembro: 0,36% (IBGE, Agência Brasil)"
+    },
+    {
+      "rotulo": "Emenda do ajuste",
+      "valor": "EC 143/2026",
+      "nota": "Promulgada em 11/12 (Agência Senado)"
+    }
+  ],
+  "manchete": {
+    "secao": "Política",
+    "titulo": "Caso Master volta a Mendonça, e PGR pede investigação de instituto fundado por ele",
+    "linhaFina": "Fachin devolve a relatoria depois que a PF não viu indício de crime do ministro; Dino envia ao STF o pedido de Gonet sobre o Instituto Iter",
+    "resumo": "Edson Fachin devolveu a André Mendonça a investigação principal do caso Banco Master na quinta-feira (10). Nesta sexta (11), Flávio Dino enviou a Fachin o pedido da PGR para investigar o Instituto Iter, fundado por Mendonça, por suspeita de venda de influência. O pedido não acusa o ministro.",
+    "texto": [
+      "O presidente do Supremo Tribunal Federal, Edson Fachin, devolveu na quinta-feira (10) ao ministro André Mendonça a relatoria da investigação principal do caso Banco Master. Um dia depois, nesta sexta-feira (11), o ministro Flávio Dino enviou a Fachin o pedido da Procuradoria-Geral da República para que a Polícia Federal investigue o Instituto Iter, fundado por Mendonça, por suspeita de venda de influência em tribunais superiores. As duas decisões foram noticiadas pela Agência Brasil, pela Gazeta do Povo, por O Tempo e por O Povo.",
+      "O despacho de Fachin determina a devolução dos autos da PET 15.556/DF e dos incidentes ligados a ela, segundo a Gazeta do Povo. É a investigação principal da Operação Compliance Zero, que apura fraudes atribuídas ao Banco Master e ao seu ex-controlador, Daniel Vorcaro. Os procedimentos que tratam das relações de ministros do STF com Vorcaro continuam com a Presidência da Corte, segundo O Povo.",
+      "## Por que o caso voltou",
+      "O processo estava com Fachin desde 12 de setembro, quando o presidente do STF chamou para si, em caráter provisório, os casos do Master e dos descontos ilegais do INSS. A remessa ocorreu depois que o ministro Alexandre de Moraes apontou supostas irregularidades na condução dos inquéritos, segundo a Gazeta do Povo. Em 29 de outubro, Fachin devolveu a Mendonça o caso do INSS, mas manteve o do Master por no máximo 90 dias. O prazo terminaria nesta sexta. A decisão saiu na véspera, informa a Agência Brasil.",
+      "Na decisão, Fachin escreveu que a excepcionalidade que justificou a remessa dos autos à Presidência não autoriza mais mantê-los lá. Citou os princípios do juiz natural, da segurança jurídica e da duração razoável do processo. Disse ainda que o envio provisório não desfez a relatoria original e que a separação dos procedimentos permite que o caso volte ao curso normal, segundo a Agência Brasil.",
+      "O presidente do STF fez uma ressalva: a volta da investigação ao relator original não significa juízo sobre as provas nem antecipa conclusões. Em outubro, ele tinha dito que reavaliaria a relatoria quando um de três fatos ocorresse: a conclusão do julgamento sobre Moraes no plenário, o fim do prazo do pedido de vista de Dino ou a entrega do relatório da PF sobre as menções a ministros nas conversas de Vorcaro, segundo a Gazeta do Povo. O relatório chegou na quarta-feira (9).",
+      "Nesta sexta, em São Paulo, Fachin falou sobre a decisão a jornalistas na Faculdade de Direito da USP, depois de um seminário do Conselho Nacional de Justiça. Disse que não havia outro caminho senão devolver o processo ao ministro que era o relator originário, e que nenhuma decisão tinha afastado Mendonça da relatoria durante o período em que o caso ficou na Presidência, segundo O Povo.",
+      "## O que dizem os relatórios da PF",
+      "Os delegados da Operação Compliance Zero entregaram a Fachin, na quarta-feira (9), relatórios complementares sobre as menções a ministros do STF nas conversas de Vorcaro, como A Nevasca registrou na edição de ontem. Segundo O Tempo e o ND Mais, os investigadores reverteram a posição do diretor-geral da PF, Andrei Rodrigues, e concluíram que as referências a Mendonça não apresentam elementos suficientes de prática de crime. O relatório pode levar ao arquivamento das apurações preliminares sobre ele.",
+      "Sobre Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques, os relatórios apontam indícios de possíveis crimes, segundo O Povo e a Gazeta do Povo. A Gazeta afirma, em editorial, que sua reportagem confirmou a volta, nos novos documentos, de informações que haviam sido suprimidas da versão entregue antes por Rodrigues. Entre elas, segundo o jornal, estão um contrato de R$ 131 milhões entre o Banco Master e o escritório da esposa de Moraes, mensagens em que Vorcaro tratava Moraes como conselheiro e negociações sobre o resort Tayayá entre um fundo ligado a Vorcaro e a empresa da família de Toffoli.",
+      "Os relatórios não são acusação formal. Caberá à Procuradoria-Geral da República decidir se pede a abertura de inquérito contra algum ministro. Segundo a Gazeta do Povo, Fachin enviou à PGR os quatro relatórios, inclusive o que trata de Mendonça. Toffoli já tinha classificado como ilações o pedido de suspeição baseado no relatório anterior da PF, e os demais ministros, em sessão fechada, descartaram a suspeição e o defenderam em nota conjunta.",
+      "## O pedido sobre o Instituto Iter",
+      "No mesmo dia em que o caso voltou a Mendonça, outro processo chegou à Presidência do STF. O ministro Flávio Dino acolheu um parecer do procurador-geral da República, Paulo Gonet, assinado em 2 de dezembro, e enviou a Fachin o pedido para que o Instituto Iter seja investigado, segundo O Tempo, o ND Mais e a Revista Fórum. O Iter foi fundado por Mendonça em 2024.",
+      "O pedido nasceu de outra investigação, conduzida por Dino, que apura suposta venda de influência junto a ministros de tribunais superiores. Os investigados nesse inquérito são o deputado federal Cezinha de Madureira (PL-SP) e Mariângela Fialek, conhecida como Tuca, servidora da Câmara e ex-assessora do deputado Arthur Lira (PP-AL), segundo O Tempo e o ND Mais.",
+      "A PF encontrou no e-mail de Cezinha uma mensagem de 17 de abril de 2025 sobre a opção de compra de 4% das ações do Iter pelo deputado. Na época, a maior acionista do instituto era uma empresa da esposa de Mendonça, segundo a PF. A Revista Fórum informa que o negócio não foi concluído, mas foi negociado enquanto Mendonça ainda era sócio.",
+      "Segundo a PF, Cezinha teria articulado, em março de 2025, um encontro entre Mendonça e Vorcaro na sede do Iter, em São Paulo, cerca de um mês antes da mensagem sobre as ações. O encontro veio a público em setembro.",
+      "No parecer, Gonet afirma que, ao tempo dos fatos relevantes, Mendonça era sócio do Iter. Por causa do potencial de exposição do ministro, recomendou que Dino observasse os cuidados previstos na Lei Orgânica da Magistratura, segundo O Tempo. Dino acolheu o parecer, separou esse núcleo da investigação principal sobre o deputado e citou a lei e o Regimento Interno do STF, que preveem tratamento próprio quando surgem fatos ligados a integrantes da Corte. O inquérito segue sob sigilo, mas Dino tornou público o despacho, segundo a Revista Fórum.",
+      "O pedido trata da atuação do instituto e não acusa Mendonça, segundo a Revista Fórum e o Diário do Centro do Mundo. Em nota de setembro, o ministro disse ter recebido Vorcaro uma única vez, em março de 2025, por iniciativa do empresário, e que apenas o ouviu. Depois, anunciou que deixaria a sociedade e que o Iter se tornaria uma entidade sem fins lucrativos. A Revista Fórum informa que ele deixou o instituto em setembro. Até a publicação das reportagens, nem Mendonça nem o Iter tinham se manifestado sobre o novo encaminhamento.",
+      "Fachin disse nesta sexta que recebeu o material e que vai seguir o rito de sempre: reunir os documentos necessários, ouvir a PGR e levar a questão ao plenário. Segundo O Povo, ele afirmou que, até essa decisão, não se cogita mudar a relatoria do caso Master, e que o plenário poderá manter ou não Mendonça à frente dele.",
+      "## O primeiro efeito da devolução",
+      "A mudança de relatoria já teve efeito prático. O STF retirou de pauta o julgamento, no plenário virtual, sobre a manutenção da prisão preventiva do empresário Augusto Ferreira Lima, ex-sócio de Vorcaro no Master, segundo o Brasil 247. O julgamento estava marcado até 18 de dezembro. Fachin o havia agendado em 2 de dezembro para que os colegas avaliassem a ordem de prisão que ele mesmo tinha dado.",
+      "Com a devolução, a nova data cabe a Mendonça, segundo a assessoria do STF, e o caso sai do plenário para a Segunda Turma, formada por Mendonça, Gilmar Mendes, Dias Toffoli, Luiz Fux e Kassio Nunes Marques. Lima foi preso pela PF em 28 de novembro, na 11ª fase da operação. A PF afirma que ele descumpriu medidas cautelares fixadas pelo TRF-1. A defesa diz repudiar as ilações da PF e afirma que a acusação se baseia em diálogos de 2024.",
+      "## O caso desde o início",
+      "O Banco Central decretou a liquidação do Banco Master em 18 de novembro de 2025. Vorcaro tinha sido preso pela PF na véspera. A investigação apura fraudes de cerca de R$ 12,2 bilhões contra o sistema financeiro, segundo o Brasil 247. Parte do prejuízo recaiu sobre o Banco de Brasília (BRB), que negociava a compra do Master, e sobre regimes próprios de previdência de servidores, que investiram R$ 4,49 bilhões em títulos do banco, segundo a Gazeta do Povo.",
+      "No STF, o caso foi relatado primeiro por Dias Toffoli. Em fevereiro de 2026, depois que Toffoli deixou a condução do inquérito, a relatoria passou a Mendonça. Em setembro, Mendonça retirou o sigilo de um relatório da PF com mensagens de Vorcaro a Moraes. Moraes reagiu pedindo a inclusão de Mendonça no inquérito das fake news, e Fachin afastou os dois dos respectivos casos, segundo a Gazeta do Povo. Em 15 de setembro, o plenário começou a analisar as menções a Moraes, mas o julgamento parou com um pedido de vista de Dino.",
+      "Em outubro, a PF indiciou Vorcaro, o ex-presidente do BRB Paulo Henrique Costa e outras 13 pessoas pela venda de carteiras de crédito sem lastro ao banco estatal, segundo a Revista Oeste. Agora, com a relatoria de volta, os próximos passos da investigação principal, como novos pedidos da PF e decisões sobre prisões, passam pelo gabinete de Mendonça. As questões sobre os ministros seguem com Fachin e com a PGR, e o pedido sobre o Iter vai ao plenário."
+    ],
+    "fontes": [
+      {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-devolve-andre-mendonca-relatoria-do-caso-master-no-stf"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/fachin-devolve-caso-master-para-andre-mendonca/"
+      },
+      {
+        "nome": "O Povo",
+        "url": "https://www.opovo.com.br/noticias/politica/2026/12/11/nao-havia-outro-caminho-senao-devolver-investigacao-do-master-a-mendonca-diz-fachin.html"
+      },
+      {
+        "nome": "O Tempo",
+        "url": "https://www.otempo.com.br/politica/judiciario/2026/12/11/dino-envia-a-fachin-pedido-da-pgr-para-investigar-instituto-fundado-por-andre-mendonca"
+      },
+      {
+        "nome": "ND Mais",
+        "url": "https://ndmais.com.br/justica/instituto-fundado-por-mendonca-iter-dino-stf-pgr/"
+      },
+      {
+        "nome": "Revista Fórum",
+        "url": "https://revistaforum.com.br/politica/dino-fachin-instituto-mendonca"
+      },
+      {
+        "nome": "Brasil 247",
+        "url": "https://www.brasil247.com/brasil/stf-suspende-julgamento-sobre-prisao-de-ex-socio-de-vorcaro-apos-relatoria-voltar-para-mendonca/"
+      },
+      {
+        "nome": "Gazeta do Povo (editorial)",
+        "url": "https://www.gazetadopovo.com.br/opiniao/editoriais/edson-fachin-caso-master-andre-mendonca-relatorios/"
+      },
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/no-ponto/pf-indicia-vorcaro-paulo-henrique-costa-e-mais-13-no-caso-master/"
+      }
+    ],
+    "imagem": {
+      "arquivo": "img/2026-12-12-manchete.jpg",
+      "legenda": "André Mendonça durante sessão plenária extraordinária do STF em 15 de setembro de 2026, em foto de arquivo.",
+      "credito": "Alejandro Zambrana/STF",
+      "origem": "https://www.flickr.com/photos/supremotribunalfederal/55530621830/",
+      "rotuloLicenca": "Reprodução autorizada com crédito"
+    }
+  },
+  "editorial": {
+    "secao": "Editorial",
+    "linhaFina": "Opinião",
+    "titulo": "A mesma régua para todos os ministros",
+    "texto": [
+      "O caso Banco Master deixou de ser só a história de um banco que quebrou. Virou um teste para o Supremo Tribunal Federal. Na quinta-feira, o presidente da Corte, Edson Fachin, devolveu a investigação principal ao ministro André Mendonça. Na sexta, o ministro Flávio Dino mandou a Fachin o pedido da Procuradoria-Geral da República para investigar o Instituto Iter, fundado por Mendonça. E sobre a mesa da PGR estão relatórios da Polícia Federal que apontam indícios de possíveis crimes envolvendo os ministros Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques.",
+      "Indício não é condenação, e A Nevasca não condena ninguém antes do processo. Mas indício também não é nada. Quando a polícia que investiga uma fraude de bilhões encontra o nome de juízes da mais alta Corte nas conversas do investigado, a única resposta aceitável é a investigação completa, com o mesmo rigor que se exige de qualquer cidadão. O que não pode acontecer é o que se viu nos últimos meses: relatórios refeitos, trechos que, segundo a Gazeta do Povo, foram suprimidos e depois voltaram, prazos que se arrastam e notas conjuntas em defesa de colegas.",
+      "A decisão de Fachin de devolver o caso a Mendonça foi correta no procedimento. A relatoria nunca tinha sido retirada dele, o prazo de 90 dias acabou, e os delegados da própria PF concluíram que não havia elementos de crime nas menções ao ministro. Juiz natural é garantia do cidadão, não favor ao magistrado. Mas a mesma lógica que devolve a relatoria a quem não tem indício contra si exige que os casos dos ministros com indícios andem com a mesma pressa. Não pode haver uma régua para um e outra régua para os outros.",
+      "O pedido sobre o Instituto Iter mostra que essa régua tem de valer também para Mendonça. Segundo a PF, um deputado investigado por venda de influência negociou a compra de parte do instituto quando o ministro ainda era sócio e articulou o encontro dele com Daniel Vorcaro. Mendonça diz que recebeu Vorcaro uma única vez e apenas o ouviu, e deixou a sociedade. O próprio pedido da PGR não o acusa. Ainda assim, o caso precisa ser apurado às claras, como Dino fez ao tornar público o despacho. Quem defende a investigação dos outros não pode temer a investigação do próprio entorno.",
+      "O problema de fundo é mais antigo que o Master. Ministros do Supremo mantêm institutos que promovem eventos e cursos, parentes com escritórios de advocacia que atuam em causas bilionárias e relações sociais com empresários que têm processos na Corte. Nada disso é crime por si só. Mas tudo isso fere a confiança de quem precisa acreditar que o juiz decide pela lei, e não pela amizade. O Congresso deveria aprovar regras claras: transparência total sobre institutos e empresas ligados a ministros e a seus familiares, impedimento automático em causas de clientes de parentes e registro público das audiências com partes interessadas.",
+      "Há também uma conta que ninguém pode esquecer. A quebra do Master deixou prejuízo no Banco de Brasília e em fundos de previdência de servidores públicos, que aplicaram bilhões em títulos do banco. São aposentados, professores, policiais e funcionários de prefeituras que podem pagar por uma fraude que não cometeram. Para essas pessoas, cada mês de demora na investigação é um mês a mais de incerteza sobre o próprio futuro.",
+      "A Escritura é clara sobre a justiça nos tribunais. Em Levítico 19:15, a lei manda não fazer injustiça no juízo, não favorecer o pobre nem honrar o poderoso, mas julgar o próximo com justiça. O princípio vale para o réu comum e vale, ainda mais, para os juízes. Um tribunal que protege os seus perde a autoridade para julgar os outros.",
+      "Cabe agora à PGR decidir sobre os relatórios dos ministros e ao plenário do STF decidir sobre o Iter. O país vai acompanhar cada passo. A Nevasca também. Pedimos o que qualquer cidadão pediria: investigação completa, prazos cumpridos, decisões públicas e a mesma régua para todos, do banqueiro ao ministro."
+    ],
+    "resumo": "O caso Banco Master deixou de ser só a história de um banco que quebrou. Virou um teste para o Supremo Tribunal Federal. Na quinta-feira, o presidente da Corte, Edson Fachin, devolveu a investigação principal ao ministro André Mendonça. Na sexta, o ministro Flávio Dino mandou a Fachin o pedido da Procuradoria-Geral da República para investigar o Instituto Iter, fundado por Mendonça. E sobre a mesa da PGR estão relatórios da Polícia Federal que apontam indícios de possíveis crimes envolvendo os ministros Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques."
+  },
+  "destaques": [
+    {
+      "secao": "Economia",
+      "titulo": "IPCA de novembro sobe 0,36% e acumulado em 12 meses chega a 4,82%",
+      "linhaFina": "Alimentação e bebidas subiram 1,70%, a maior alta do grupo desde abril de 2022; o tomate acumula 172% no ano",
+      "resumo": "A inflação oficial acelerou de 0,14% em outubro para 0,36% em novembro, segundo o IBGE. No ano, o IPCA soma 4,47%; em 12 meses, 4,82%. Alimentação e bebidas puxaram o índice.",
+      "texto": [
+        "O IPCA, índice oficial de inflação do país, foi de 0,36% em novembro, informou o IBGE nesta sexta-feira (11). A taxa de outubro tinha sido de 0,14%, e a de novembro de 2025, de 0,18%. Com o resultado, a inflação acumula 4,47% no ano e 4,82% em 12 meses.",
+        "O dado ficou perto do que o mercado esperava. Pesquisa da Reuters, citada pelo InfoMoney, projetava 0,35% no mês e 4,80% em 12 meses. Segundo a agência, a taxa em 12 meses chegou ao maior nível em mais de um ano. No mês anterior, ela estava em 4,63%.",
+        "## A comida puxou o índice",
+        "O grupo Alimentação e bebidas subiu 1,70% e respondeu sozinho por 0,36 ponto percentual do índice, ou seja, por praticamente toda a alta do mês, segundo o IBGE. Foi a maior variação do grupo desde abril de 2022, quando ele subiu 2,06%.",
+        "A alimentação em casa acelerou de 1,31% em outubro para 2,01% em novembro. A alimentação fora de casa passou de 0,36% para 0,91%: a refeição foi de 0,39% para 0,83%, e o lanche, de 0,32% para 1,15%.",
+        "O tomate subiu 43,36% no mês e foi o item de maior impacto individual no índice, com 0,16 ponto percentual. Em 2026, o produto acumula alta de 172,04%. Também subiram a cebola (18,40%) e as carnes (3,54%). No sentido contrário, caíram o leite longa vida (-2,81%) e o café moído (-1,82%).",
+        "O gerente do IPCA, Fernando Gonçalves, explicou que o clima atrasou a maturação do tomate e reduziu a oferta, e que nas carnes também houve menos oferta, segundo o IBGE e a Agência Brasil. Ele atribuiu a alta da refeição fora de casa a uma combinação de feriados e preço dos alimentos.",
+        "## O que subiu e o que caiu",
+        "Dos nove grupos pesquisados, os que mais pesaram depois da alimentação foram Despesas pessoais, com alta de 0,63%, e Habitação, com 0,31%. Em despesas pessoais, o pacote turístico subiu 3,79% e o empregado doméstico, 0,62%. Em habitação, a energia elétrica residencial passou de queda de 1,92% em outubro para alta de 0,49% em novembro.",
+        "Três grupos tiveram queda. Transportes recuou 0,37%, puxado pelas passagens aéreas (-9,57%) e pela gasolina (-0,65%). Gonçalves atribuiu a queda da gasolina à liberação de estoques de reserva de outros países e aos subsídios do governo. Entre os combustíveis, porém, o etanol subiu 3,34% e o gás veicular, 4,05%.",
+        "Saúde e cuidados pessoais caiu 0,31%, com recuo em produtos de higiene como maquiagem (-6,33%) e perfume (-2,47%). Segundo o gerente da pesquisa, promoções da Black Friday podem ter influenciado. Artigos de residência caíram 0,61%, com eletrodomésticos (-1,61%) e TV, som e informática (-1,04%).",
+        "## Difusão e regiões",
+        "A difusão, que mede a proporção de itens com alta de preço, caiu de 61% em outubro para 58% em novembro. Entre os alimentos, subiu de 68% para 69%; nos demais produtos, caiu de 56% para 50%, segundo o IBGE. Os serviços aceleraram de 0,11% para 0,37%, e os preços monitorados passaram de -0,44% para 0,06%.",
+        "Entre as regiões pesquisadas, a maior alta foi em Goiânia, com 0,97%, por causa do tomate (31,06%) e da energia elétrica (6,68%). A menor foi em Recife, com 0,02%, onde a gasolina caiu 2,13%. Em São Paulo, o índice foi de 0,22%; no Rio de Janeiro, de 0,40%; em Curitiba, de 0,13%.",
+        "O INPC, que mede a inflação das famílias com renda de até cinco salários mínimos e serve de referência para reajustes, subiu 0,41% em novembro, acima dos 0,22% de outubro. O índice acumula 4,67% no ano e 4,89% em 12 meses. Como essas famílias gastam uma parte maior da renda com comida, a alta dos alimentos pesou mais: os produtos alimentícios do INPC subiram 1,73%.",
+        "O INPC subiu 0,22% em outubro e 0,03% em novembro de 2025, e o acumulado de 12 meses estava em 4,49% um ano atrás. Assim como no IPCA, a maior alta regional do INPC foi em Goiânia (1,01%), com energia elétrica (6,61%) e carnes (3,90%), e a menor, em Recife (0,02%), segundo o IBGE.",
+        "## Outras capitais",
+        "O IBGE pesquisa preços em 16 áreas. Além de Goiânia e Recife, as altas mais fortes do IPCA em novembro foram em Campo Grande (0,86%), Salvador (0,80%), Porto Alegre (0,60%) e Belo Horizonte (0,55%). As mais fracas, depois de Recife, foram em Curitiba (0,13%), Brasília (0,14%) e Belém (0,16%). Fortaleza e São Paulo registraram 0,22%.",
+        "## Como o índice é feito",
+        "O IPCA mede a variação de preços de produtos e serviços comprados por famílias com rendimento de 1 a 40 salários mínimos, qualquer que seja a fonte da renda, segundo o IBGE. Os preços de novembro foram coletados de 1º a 30 do mês. O índice é a referência oficial da inflação no país e serve de base para a meta perseguida pelo Banco Central.",
+        "Nos combustíveis como um todo, a variação foi de -0,15%, com o óleo diesel em alta de 0,21%. Na habitação, além da energia, o gás encanado subiu 0,65%, e a taxa de água e esgoto teve leve queda, de 0,05%."
+      ],
+      "fontes": [
+        {
+          "nome": "IBGE — Agência de Notícias",
+          "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/ipca-inflacao-de-novembro-fica-em-036-puxada-por-alta-de-alimentos"
+        },
+        {
+          "nome": "InfoMoney (Reuters)",
+          "url": "https://www.infomoney.com.br/economia/ipca-inflacao-novembro-2026-dados-ibge/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-12-destaque-1.jpg",
+        "legenda": "Ilustração gerada por IA de tomates maduros em caixas de madeira numa banca de feira livre.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    },
+    {
+      "secao": "Economia",
+      "titulo": "CMN libera mais R$ 1 bilhão em crédito para estados e municípios",
+      "linhaFina": "Teto anual sobe de R$ 31,625 bilhões para R$ 32,625 bilhões; a Fazenda diz que os limites estavam praticamente esgotados",
+      "resumo": "O Conselho Monetário Nacional ampliou em R$ 1 bilhão o limite de crédito de estados, municípios e do Distrito Federal para 2026. O valor vai para empréstimos com garantia da União.",
+      "texto": [
+        "O Conselho Monetário Nacional aprovou nesta sexta-feira (11), em reunião extraordinária, a ampliação em R$ 1 bilhão do limite de crédito de estados, municípios e do Distrito Federal para 2026. Com a mudança, o teto anual de empréstimos passa de R$ 31,625 bilhões para R$ 32,625 bilhões, segundo a Agência Brasil e o Diário do Grande ABC. A resolução entra em vigor na data de publicação.",
+        "Todo o acréscimo foi para uma única faixa: as operações de estados, municípios e DF com garantia da União. Esse sublimite sobe de R$ 11 bilhões para R$ 12 bilhões.",
+        "## Por que o governo ampliou",
+        "Segundo o Ministério da Fazenda, os sublimites de crédito previstos pelo CMN para os governos locais estavam praticamente esgotados. Em nota, a pasta descreveu a medida como um novo remanejamento de espaço fiscal já programado para o ano, sem criação de recursos novos, informa o Diário do Grande ABC.",
+        "O espaço veio de um levantamento feito pela Secretaria do Tesouro Nacional em novembro. A consulta foi feita junto aos entes que participam de dois programas federais: o Programa de Reestruturação e de Ajuste Fiscal e o Programa de Acompanhamento e Transparência Fiscal. O Tesouro identificou cerca de R$ 7,49 bilhões de espaço fiscal disponível até o fim de 2026 e considerou viável remanejar até R$ 2 bilhões para os limites do CMN.",
+        "Metade desse valor, R$ 1 bilhão, já tinha sido realocada no fim de novembro. A resolução desta sexta transfere o bilhão restante. Na prática, segundo a Fazenda, a margem reservada aos programas de ajuste diminui, e o limite da resolução do CMN aumenta na mesma medida.",
+        "## O que é a garantia da União",
+        "Nas operações com garantia da União, o Tesouro Nacional cobre a dívida se o estado ou o município deixar de pagar. Isso reduz o risco para os bancos e pode facilitar a contratação dos empréstimos, explica a Agência Brasil. A operação continua sujeita às regras e condições que já se aplicam a esse tipo de crédito.",
+        "Em troca da garantia, a União pode reter repasses constitucionais do ente que der calote, como as parcelas do FPE e do FPM, para recuperar o que pagou. Por isso, esses empréstimos costumam ter juros menores que os sem garantia.",
+        "## Como fica a divisão do limite",
+        "Os demais sublimites ficaram como estavam, segundo a Agência Brasil e o Diário do Grande ABC. O Novo PAC tem R$ 2,8 bilhões em operações com garantia da União e R$ 2,2 bilhões sem garantia. Estados, municípios e DF têm R$ 7 bilhões para operações sem garantia. Os Correios têm R$ 8 bilhões, e os órgãos e entidades da União, R$ 625 milhões. Somados ao sublimite de R$ 12 bilhões, os valores fecham o teto de R$ 32,625 bilhões.",
+        "## Quem decide",
+        "O Conselho Monetário Nacional é o órgão que fixa as diretrizes das políticas monetária e de crédito do país. É presidido pelo ministro da Fazenda, Dario Durigan, e reúne o presidente do Banco Central, Gabriel Galípolo, e o ministro do Planejamento e Orçamento, Bruno Moretti. Os limites de crédito para o setor público são definidos todo ano por resolução do conselho, para controlar o endividamento de estados e municípios.",
+        "A ampliação foi aprovada no mesmo dia em que o Congresso promulgou a emenda constitucional do ajuste fiscal, que trata das contas da União. A resolução do CMN não altera as regras da emenda: ela muda apenas quanto os governos locais podem tomar emprestado até o fim deste ano. As reportagens não informam quais estados ou municípios devem usar o novo espaço nem o número da resolução.",
+        "## O peso da mudança",
+        "Em termos proporcionais, o teto global sobe cerca de 3%, de R$ 31,625 bilhões para R$ 32,625 bilhões. O sublimite com garantia da União, onde o dinheiro foi colocado, cresce cerca de 9%, de R$ 11 bilhões para R$ 12 bilhões. Somadas as duas resoluções de novembro e de dezembro, o espaço para operações garantidas de estados e municípios aumentou R$ 2 bilhões em menos de um mês.",
+        "Os Correios têm o segundo maior sublimite da resolução, de R$ 8 bilhões, abaixo apenas dos governos locais com garantia. O valor não foi mexido nesta sexta, segundo a Agência Brasil.",
+        "## Os programas de origem",
+        "O Programa de Reestruturação e de Ajuste Fiscal reúne estados que renegociaram dívidas com a União e assumiram metas fiscais em troca. O Programa de Acompanhamento e Transparência Fiscal, criado em 2021, acompanha entes que aderem a compromissos de controle de gastos. Cada programa reserva uma margem de endividamento para os participantes. Foi dessa margem, não usada até agora, que o Tesouro tirou o espaço transferido para a resolução do CMN, segundo o Diário do Grande ABC.",
+        "Para tomar o empréstimo, o estado ou o município ainda precisa cumprir as exigências da Lei de Responsabilidade Fiscal e dos limites de endividamento fixados pelo Senado, e passar pela análise do Tesouro. A ampliação do CMN aumenta o teto disponível, mas não aprova nenhuma operação específica. Os novos limites valem para operações contratadas até o fim de 2026."
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao"
+        },
+        {
+          "nome": "Diário do Grande ABC",
+          "url": "https://www.dgabc.com.br/Noticia/4373882/cmn-amplia-limites-de-credito-para-estados-distrito-federal-e-municipios-em-2026"
+        },
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/12/11/cmn-amplia-limite-de-credito-a-estados-e-municipios-em-rs-1-bilhao.html"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-12-destaque-2.jpg",
+        "legenda": "Ilustração gerada por IA de pastas, calculadora e cédulas sobre uma mesa de reunião.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    },
+    {
+      "secao": "Economia",
+      "titulo": "Aneel aprova tarifa por horário para grandes consumidores de baixa tensão",
+      "linhaFina": "Tarifa Hora Certa começa em abril de 2028 para quem consome a partir de 1.800 kWh por mês e chega a 500 kWh em 2031",
+      "resumo": "A Aneel aprovou a Tarifa Hora Certa, em que o preço da energia muda conforme o horário do dia. A regra vale para comércios, indústrias e residências de consumo alto; quem gasta menos de 500 kWh por mês fica na tarifa atual.",
+      "texto": [
+        "A diretoria da Agência Nacional de Energia Elétrica aprovou nesta sexta-feira (11) a Tarifa Hora Certa, modelo em que o preço da energia muda conforme o horário do consumo, segundo a Agência Brasil e o InfoMoney. A relatora do processo foi a diretora Ludimila Lima da Silva.",
+        "A nova tarifa vale para consumidores atendidos em baixa tensão que gastam, em média, a partir de 500 kWh por mês. Entram residências de consumo alto (subgrupo B1), unidades rurais (B2) e comércios, indústrias e outras atividades (B3), como bares, mercados e frigoríficos. São cerca de 5,7 milhões de unidades, o equivalente a 5,45% dos consumidores de baixa tensão, segundo o InfoMoney.",
+        "O Diário do Nordeste também calcula em cerca de 5,7 milhões as unidades que devem migrar até 2031.",
+        "A maioria das casas não será atingida. O consumo residencial médio no país é de cerca de 160 kWh por mês, segundo a Aneel. Quem consome menos de 500 kWh continua na tarifa convencional, com preço único o dia todo.",
+        "## Como será a entrada",
+        "A mudança será gradual, segundo a Agência Brasil. Em abril de 2028 entram as unidades com consumo médio a partir de 1.800 kWh por mês, cerca de 1 milhão. Em abril de 2029, as que consomem a partir de 1.000 kWh, cerca de 1,1 milhão. Em abril de 2031, as que consomem a partir de 500 kWh, cerca de 3,6 milhões.",
+        "Antes da mudança, a distribuidora avisa o consumidor e envia três contas informativas, sem cobrança, mostrando quanto ele pagaria em cada modelo. Depois das três contas, a unidade é enquadrada. Ficam de fora os beneficiários da Tarifa Social e do Desconto Social, a iluminação pública e as unidades pré-pagas.",
+        "Quem não quiser a Hora Certa pode sair provisoriamente, mas vai para a chamada Tarifa Plana, de 3% a 5% mais cara que a convencional, segundo simulações preliminares citadas pelo InfoMoney. Esse período de adaptação termina em abril de 2034.",
+        "## Três faixas de preço",
+        "A tarifa terá três períodos. A ponta, com o preço mais alto, cobre três horas seguidas, em geral no início da noite. O intermediário corresponde à hora anterior e à hora seguinte à ponta. O restante do dia é fora de ponta, com o preço mais baixo. Sábados, domingos e feriados nacionais têm o preço fora de ponta o dia inteiro. Os horários e valores variam conforme a distribuidora.",
+        "A Aneel usou dados da Cemig, de Minas Gerais, como exemplo: cerca de R$ 0,75 por kWh fora de ponta e R$ 1,73 na ponta, contra R$ 0,90 na tarifa convencional, segundo a Agência Brasil. Numa simulação com consumo de 600 kWh por mês, quem concentrar o uso fora do pico pagaria R$ 490, 9,5% menos que hoje; quem concentrar no pico pagaria R$ 591, 9,1% mais, informa o InfoMoney.",
+        "## Painéis solares",
+        "As mesmas regras valem para quem tem micro e minigeração distribuída, como painéis solares no telhado. Unidades que consomem ou injetam na rede, em média, 500 kWh por mês ou mais são enquadradas automaticamente. A relatora propôs que sistemas pedidos até 7 de janeiro de 2023 possam ficar numa tarifa sem variação por horário até 31 de dezembro de 2045, segundo a Agência Brasil. Novos sistemas com pedido de conexão feito depois de 90 dias da publicação da norma entram sem opção de saída, independentemente do consumo, segundo o InfoMoney.",
+        "## Por que a Aneel mudou",
+        "A agência argumenta que a tarifa única não reflete o custo real da energia. A geração distribuída, principalmente solar, saltou de 3,01 GW em 2020 para mais de 55 GW em 2026. Usinas solares e eólicas aumentaram a oferta durante o dia, mas o consumo cresce no início da noite, quando é preciso acionar usinas térmicas, mais caras. Em alguns momentos, energia renovável chega a ser desperdiçada, segundo a Agência Brasil.",
+        "O superintendente de Gestão Tarifária da Aneel, Leandro Caixeta, disse que o modelo pode reduzir os cortes de geração que afetam as renováveis ao tirar consumo do horário de pico, segundo o InfoMoney. A Hora Certa substitui a Tarifa Branca, opcional desde 2018, que teve apenas 69 mil adesões, menos de 0,1% da baixa tensão.",
+        "## Carros elétricos",
+        "A tarifa também mira a recarga de veículos elétricos. Uma simulação com base na distribuidora RGE Sul, sem tributos, indica economia de R$ 32 a R$ 211 por mês para quem carregar o carro fora do horário de pico, segundo o InfoMoney. Novos pontos comerciais de recarga devem seguir o mesmo sinal de preço e evitar a ponta desde o início, segundo a Agência Brasil.",
+        "A Aneel prevê 90 dias entre a publicação da norma e a aplicação das regras para novas instalações, para que geradores e eletropostos possam planejar o uso fora do pico. O horário de ponta costuma ir até cerca de 21h, conforme a distribuidora. Técnicos da agência avaliam que consumidores que já usam energia fora do pico dificilmente pedirão para sair do novo modelo, segundo o InfoMoney. Caixeta afirmou que não há solução única para os problemas do setor."
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://infomoney.com.br/minhas-financas/aneel-aprova-tarifa-de-luz-que-varia-conforme-o-horario-para-57-milhoes-de-unidades"
+        },
+        {
+          "nome": "Diário do Nordeste",
+          "url": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/mariana-lemos/aneel-aprova-tarifa-hora-certa-com-alivio-para-quem-produz-a-propria-energia-veja-o-que-muda-1.3811359"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-12-destaque-3.jpg",
+        "legenda": "Ilustração gerada por IA de medidor de energia na parede de um comércio ao anoitecer.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    },
+    {
+      "secao": "Economia",
+      "titulo": "Governo bloqueou mais de 126 mil sites de apostas ilegais em 2026",
+      "linhaFina": "Quase 88 mil endereços saíram do ar depois da medida provisória que proibiu as bets, em setembro",
+      "resumo": "O Ministério da Justiça bloqueou mais de 126 mil sites de apostas e removeu 383 aplicativos em 2026, segundo balanço do governo. A maior parte dos bloqueios veio depois da proibição das bets.",
+      "texto": [
+        "O Ministério da Justiça e Segurança Pública bloqueou mais de 126 mil sites irregulares de apostas e removeu 383 aplicativos ao longo de 2026, segundo balanço divulgado nesta sexta-feira (11) pela Secretaria de Comunicação Social da Presidência. Os números foram confirmados pela Agência Brasil e por O Tempo.",
+        "A maior parte dos bloqueios veio depois de setembro, quando a Medida Provisória 1.394/2026 proibiu as apostas de quota fixa no país. De 25 de setembro a 7 de dezembro, foram bloqueados 87.692 endereços eletrônicos e excluídos 183 aplicativos. Antes da proibição, quando o alvo eram só as empresas sem autorização, haviam sido bloqueados mais de 39 mil sites e retirados mais de 200 aplicativos, segundo a Secom.",
+        "A proibição entrou em vigor em 25 de setembro, data a partir da qual a Secom passa a contar os bloqueios da nova fase. Nos meses anteriores, a fiscalização mirava apenas as empresas que operavam sem a autorização da Fazenda.",
+        "## O que a MP proibiu",
+        "Apostas de quota fixa são aquelas em que o apostador sabe, no momento da aposta, quanto vai receber se acertar. A modalidade foi liberada por lei em 2018 e regulamentada nos anos seguintes, e ficou conhecida como bets. A MP 1.394 proíbe a exploração, a oferta, a intermediação e a publicidade dessas apostas em todo o território nacional, segundo a Secom.",
+        "A medida também mira o dinheiro. Bancos e instituições de pagamento ficam proibidos de processar transações destinadas a apostas de quota fixa. A fiscalização passou a alcançar plataformas sediadas no exterior que ofereçam ou facilitem o acesso às bets, informa O Tempo.",
+        "## Como funciona o bloqueio",
+        "Os ministérios da Fazenda e da Justiça podem pedir que sites sejam tirados do ar ou redirecionados. A Anatel recebe as ordens e as repassa às operadoras de telecomunicações, que bloqueiam o acesso, segundo a Secom e a Agência Brasil.",
+        "No sistema financeiro, o governo enviou cerca de 1,6 mil notificações a bancos e instituições de pagamento sobre operações suspeitas. Centenas de contas bancárias ligadas a operações irregulares foram encerradas. Em novembro, o Ministério da Justiça pediu ainda a remoção de 348 perfis de influenciadores que somavam mais de 150 milhões de seguidores, em plataformas como Facebook, Instagram, TikTok, Telegram, WhatsApp e Discord, segundo O Tempo.",
+        "## A investigação da PF",
+        "A Polícia Federal conduz a Operação Véu de Maia, que investiga um suposto esquema de lavagem de dinheiro e evasão de divisas ligado à exploração ilegal de apostas. A investigação começou em julho, com informações da Secretaria de Prêmios e Apostas do Ministério da Fazenda, segundo a Agência Brasil.",
+        "Foram cumpridos nove mandados de busca e apreensão em Goiás, São Paulo e Rio Grande do Sul. Ao todo, 87 empresas são suspeitas de movimentar dinheiro de operadores irregulares. A PF também apura remessas ao exterior por meio de criptoativos.",
+        "## Regras para anúncios",
+        "O balanço cita ainda uma portaria conjunta da Secretaria Nacional do Consumidor e de secretarias de políticas digitais. Ela exige que plataformas com mais de 1 milhão de usuários ativos por mês no Brasil mantenham repositórios públicos, gratuitos e pesquisáveis com os anúncios exibidos e os anunciantes, por pelo menos um ano após o fim de cada campanha.",
+        "As plataformas também terão de verificar a identidade de quem anuncia produtos e serviços financeiros e conferir se a empresa tem autorização para operar. A intenção, segundo a Secom, é dificultar a publicidade de operadores clandestinos.",
+        "## O que o balanço não informa",
+        "O balanço não traz declarações de autoridades nem informa como está a tramitação da medida provisória no Congresso, que precisa aprová-la para que ela não perca a validade. As reportagens também não informam quantas empresas tinham autorização para operar antes da proibição nem o que aconteceu com elas. A Agência Brasil lembra, em matérias relacionadas, que o setor de serviços teve queda de 0,3% em outubro, associada ao fim da publicidade das bets.",
+        "## Da liberação à proibição",
+        "As apostas de quota fixa foram criadas por lei em 2018 e regulamentadas em 2023, pela Lei 14.790, que fixou regras de autorização, tributação e publicidade para as empresas. A Secretaria de Prêmios e Apostas, do Ministério da Fazenda, passou a autorizar e fiscalizar as operadoras. Com a MP de setembro, o mercado legalizado também foi fechado, e o trabalho do governo passou a ser tirar as plataformas do ar e cortar o fluxo de dinheiro.",
+        "Quem tenta acessar um endereço bloqueado é redirecionado para uma página do governo que informa o bloqueio, como mostra a Agência Brasil. As operadoras de telecomunicações cumprem as ordens distribuídas pela Anatel.",
+        "## O prazo da MP",
+        "Medidas provisórias têm força de lei assim que publicadas, mas valem por 60 dias, prorrogáveis por mais 60, e perdem a validade se não forem aprovadas pelo Congresso nesse prazo. A contagem é suspensa durante o recesso parlamentar. O balanço da Secom não informa em que fase está a tramitação da MP 1.394.",
+        "Entre as matérias relacionadas ao balanço, a Agência Brasil lista uma cobrança de R$ 30 milhões feita pela AGU a influenciadores que divulgavam apostas e uma pesquisa em que 67% dos entrevistados apoiam o fim das bets. As reportagens sobre o balanço não detalham esses casos."
+      ],
+      "fontes": [
+        {
+          "nome": "Secom — Presidência da República",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/governo-federal-bloqueia-mais-de-126-mil-sites-de-apostas-em-2026"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-bloqueou-mais-de-126-mil-sites-de-apostas-ilegais-em-2026"
+        },
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/governo/2026/12/11/apos-proibicao-das-bets-governo-bloqueia-mais-de-87-mil-sites-em-pouco-mais-de-dois-meses"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-12-destaque-4.jpg",
+        "legenda": "Ilustração gerada por IA de celular com ícone de bloqueio ao lado de fichas de cassino.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "politica": [
+    {
+      "secao": "Política",
+      "titulo": "Congresso promulga emenda do ajuste fiscal após aprovação em dois turnos na Câmara",
+      "linhaFina": "Emenda Constitucional 143 limita o aumento de despesas quando a dívida cresce; três trechos saíram antes da votação final",
+      "resumo": "O Congresso promulgou nesta sexta-feira (11) a Emenda Constitucional 143, do ajuste fiscal, depois de a Câmara aprovar o texto em segundo turno por 362 a 121. A regra limita a 1,8% o aumento real das despesas quando a dívida cresce.",
+      "texto": [
+        "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143, nascida da PEC 26/2026, a proposta de ajuste fiscal do governo Lula. A cerimônia foi uma sessão solene no Congresso, segundo a Agência Senado e a Agência Câmara. Por ser uma mudança na Constituição, o texto não depende de sanção e não pode ser vetado pelo presidente da República.",
+        "A PEC é de autoria do senador Jaques Wagner (PT-BA), líder do governo no Senado. O relator no Senado foi Camilo Santana (PT-CE); na Câmara, Mauro Benevides Filho (União-CE). Segundo a SpaceMoney, a proposta foi apensada a uma PEC da reforma da Previdência de 2016, do governo Michel Temer, o que permitiu que ela fosse direto ao plenário da Câmara, sem passar pelas comissões.",
+        "A sessão foi presidida pelo presidente do Congresso, senador Davi Alcolumbre (União-AP). Estavam à Mesa o presidente da Câmara, Hugo Motta (Republicanos-PB), e os ministros Bruno Moretti (Planejamento), Miriam Belchior (Casa Civil) e Wolney Queiroz (Previdência), segundo a Agência Senado e O Povo. Coube a Benevides Filho ler o autógrafo da emenda.",
+        "## Dois dias de votação na Câmara",
+        "A votação na Câmara se estendeu por dois dias. Na noite de quinta-feira (10), o texto-base passou em primeiro turno por 356 votos a 116, com 3 abstenções. Motta adiou o segundo turno e a análise dos destaques para sexta, segundo a Gazeta do Povo. Na tarde de sexta, o segundo turno terminou com 362 votos a favor, 121 contra e 2 abstenções. O Senado tinha aprovado a PEC na própria quinta, por 66 votos a 8 no segundo turno.",
+        "Os deputados retiraram três trechos do texto que veio do Senado, segundo a Agência Brasil. O primeiro limitava, até 2030, os repasses da União ao Fundo de Participação dos Estados (FPE), ao Fundo de Participação dos Municípios (FPM) e a complementação federal ao Fundeb aos valores previstos no Orçamento de cada ano. A retirada teve 446 votos a 10. A Gazeta do Povo registra que prefeitos e governadores tinham criticado com força essa limitação.",
+        "O segundo trecho retirado fixava um teto para doações de empresas a campanhas: o total não poderia passar de 30% do Fundo Especial de Financiamento de Campanha de 2026, corrigido pela inflação. Para manter o limite eram necessários 308 votos, e ele teve 212, contra 174 e 1 abstenção, segundo a Agência Brasil. O destaque foi apresentado pelo PP, informa a Agência Câmara.",
+        "O terceiro trecho submetia decisões judiciais já transitadas em julgado a uma futura câmara de conciliação de precatórios. Caiu por 418 votos a 14. Como todas as mudanças foram supressões, a proposta não precisou voltar ao Senado.",
+        "## O gatilho de gastos",
+        "O centro da emenda é um gatilho. Se a dívida pública crescer em relação ao PIB, o crescimento real das despesas primárias federais fica limitado a 1,8% ao ano, segundo a Agência Senado. Pela regra atual do arcabouço fiscal, a Lei Complementar 200/2023, o teto de crescimento real é de 2,5%, compara a Agência Câmara. Para o Orçamento de 2027, vale a variação da dívida bruta de 2025 para 2026. O Povo informa que, pelas contas já conhecidas, o gatilho nasce acionado.",
+        "Quando o gatilho dispara, entram em vigor outras medidas. A Agência Senado lista quatro: corte de 30% no custeio administrativo, preservados os gastos mínimos com saúde e educação; corte de 30% no Fundo Eleitoral; corte de 20% nos benefícios tributários, ressalvados os previstos na Constituição; e corte de 10% nas emendas parlamentares, com exceções. Os cortes no custeio e no Fundo Eleitoral têm como base o Orçamento de 2026, corrigido pela inflação.",
+        "O custeio administrativo inclui gastos como limpeza, vigilância, material de consumo, contas de água, luz e telefone, passagens e diárias, exemplifica a Agência Câmara. Em 2027, o corte pode ser feito por bloqueio de dotações. Entre os benefícios tributários, ficam fora do corte o Simples Nacional e a Zona Franca de Manaus, que têm proteção constitucional.",
+        "O corte nas emendas parlamentares chegou a ser de 30% na versão inicial e foi reduzido para 10% nas negociações no Senado, segundo a Agência Câmara. A redução vale só para o ano em que for aplicada e não diminui o valor global das emendas nos anos seguintes. As bancadas estaduais e as comissões permanentes poderão indicar ao Executivo investimentos prioritários, pagos com recursos de um novo fundo.",
+        "Os gastos com pessoal também passam a ter limite: cada Poder ou órgão autônomo só pode gastar o mesmo valor do ano anterior, corrigido pela inflação. Ficam de fora a reposição de servidores para manter o quadro, as condenações judiciais e os valores já garantidos por lei antes da emenda, como reajustes e adicionais de carreira. O limite é global: uma carreira pode ter reajuste e outra não, explica a Agência Câmara.",
+        "## Doações de empresas e Fundo Eleitoral",
+        "A emenda volta a permitir que empresas financiem campanhas eleitorais, nos termos de uma lei que ainda será aprovada. Esse tipo de doação foi proibido pelo Supremo Tribunal Federal em 2015, e o Fundo Eleitoral foi criado em 2017 para ocupar o espaço, lembra a Agência Câmara. Com a queda do teto de 30% na Câmara, a Constituição não fixa limite para essas doações. Segundo a SpaceMoney, o único limite em vigor passa a ser o teto de gastos de campanha definido pelo TSE, até que a nova lei trate do assunto.",
+        "O corte de 30% no Fundo Eleitoral tem como base o valor de 2026, de cerca de R$ 5 bilhões, e vale para o Orçamento de 2028, ano de eleições municipais, segundo a Agência Câmara. O Fundo Partidário não foi alterado, informa a SpaceMoney.",
+        "## Outras mudanças",
+        "A emenda leva para a Constituição regras da Lei de Responsabilidade Fiscal. Propostas que criem ou ampliem despesas obrigatórias permanentes, benefícios tributários ou renúncias de receita terão de trazer estimativa de impacto e medida de compensação; normas que não cumprirem a exigência serão nulas, segundo a Agência Senado. Até 2030, fica restrita a criação de novas vinculações de receita e de pisos de despesa. O texto também cria o Conselho Federal de Governança Fiscal, com representantes dos três Poderes.",
+        "Nos precatórios, as dívidas da União reconhecidas pela Justiça, a emenda cria uma revisão dos valores antes da inclusão no Orçamento, com verificação no Conselho Nacional de Justiça. Precatórios de valor alto passarão por uma câmara de conciliação, que poderá negociar descontos e prazos. O texto determina ainda que a União institua uma Cide sobre serviços digitais de grandes empresas, com alíquota a ser definida depois, independentemente da evolução da dívida.",
+        "A partir de 2027, ao menos 8% dos recursos do Fundeb deverão financiar matrículas em tempo integral, até que as metas do Plano Nacional de Educação sejam atingidas. A regra anterior, de 2024, previa 4%. A emenda também cria um programa permanente contra fraudes e pagamentos indevidos de benefícios sociais e previdenciários, e um fundo de investimentos estruturantes.",
+        "Esse fundo terá natureza privada e patrimônio separado do da União. Só poderá aplicar em despesas de capital, como infraestrutura, desenvolvimento tecnológico, transição energética e inteligência artificial, e poderá garantir empréstimos e pagar aportes em parcerias público-privadas. Depende de lei complementar, e os recursos serão auditados pelo TCU, segundo a Agência Câmara.",
+        "## O debate no plenário",
+        "O líder da oposição, deputado Cabo Gilberto Silva (PL-PB), chamou a PEC de estelionato eleitoral do governo Lula e disse que ela trouxe mais impostos, segundo a Agência Câmara. O líder do Novo, Gilson Marques (SC), criticou o fundo estruturante: para ele, o fundo usará dinheiro público para gerar lucro privado e reduzirá a fiscalização.",
+        "Houve críticas também na base do governo. O vice-líder Lindbergh Farias (PT-RJ) disse que a medida pode levar a economia à recessão e que pôr um teto de gastos na Constituição tira autonomia de um presidente eleito. Fernanda Melchionna (PSOL-RS) classificou o pacote como fórmula de austericídio.",
+        "A favor, Hildo Rocha (MDB-MA) disse que a mudança permite cortar despesas, e não apenas aumentar receitas. Túlio Gadêlha (PSD-PE), ao orientar pelo governo, afirmou que aquele era o melhor texto possível dentro da realidade, segundo a Agência Câmara.",
+        "## Quanto o ajuste economiza",
+        "Os números variam conforme a fonte. O governo estima que o conjunto das medidas gere economia de cerca de R$ 78 bilhões por ano a partir de 2027, segundo a Agência Brasil. A SpaceMoney diz que a economia esperada com a limitação de despesas caiu de R$ 78,4 bilhões para R$ 70 bilhões depois das mudanças no Congresso. O governo federal espera economia de até R$ 70 bilhões, segundo a Jovem Pan.",
+        "O ministro Bruno Moretti disse na quinta-feira que o pacote perderia cerca de R$ 8 bilhões com as alterações, e que o ganho previsto para 2027 cairia de R$ 100 bilhões para perto de R$ 92 bilhões, segundo O Povo. Ele afirmou que a perda se concentra na despesa, não na receita. Técnicos do Congresso, citados pelo mesmo jornal, calculam um corte de despesas de R$ 45 bilhões a R$ 50 bilhões e ganho de receita de R$ 17 bilhões em 2027, o que daria até R$ 67 bilhões.",
+        "O relator na Câmara, Mauro Benevides Filho, fala em impacto de até R$ 1 trilhão em dez anos, segundo a Agência Senado; trata-se de projeção. Por acordo entre governo e Congresso, o que for poupado vai para o resultado primário e não abre espaço para novos gastos, informa a SpaceMoney.",
+        "A PEC é uma das duas peças do pacote fiscal enviado pelo governo no início da semana. A outra, o PL 6155/2026, que eleva tributos de bancos e cria contribuição sobre big techs, foi aprovada pela Câmara na quarta-feira (9). O cumprimento das novas regras será acompanhado por relatórios bimestrais a partir de março de cada ano, e a lei orçamentária terá de mostrar quanto a despesa foi reduzida."
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos"
+        },
+        {
+          "nome": "Agência Câmara",
+          "url": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-proposta-foi-promulgada-nesta-sexta-feira"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/camara-aprova-pec-ajuste-fiscal-segundo-turno-texto-segue-promulgacao/"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/limite-de-repasse-para-estados-e-municipios-fica-fora-do-ajuste-fiscal"
+        },
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/12/11/congresso-conclui-promulgacao-de-pec-do-ajuste-fiscal.html"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/economia/macroeconomia/pec-ajuste-fiscal-promulgada-congresso"
+        },
+        {
+          "nome": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/congresso-promulga-pec-do-ajuste-fiscal-do-governo-lula/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-12-politica-1.jpg",
+        "legenda": "Davi Alcolumbre e Hugo Motta à Mesa do Congresso na promulgação da Emenda Constitucional 143, em 11 de dezembro de 2026.",
+        "credito": "Waldemir Barreto/Senado Federal",
+        "origem": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos",
+        "rotuloLicenca": "Reprodução autorizada com crédito"
+      }
+    },
+    {
+      "secao": "Política",
+      "titulo": "Frentes católica e evangélica pedem retirada do PL da Misoginia da pauta da Câmara",
+      "linhaFina": "Texto inclui a misoginia na Lei do Racismo; bancadas religiosas dizem que a definição vaga pode alcançar pregações",
+      "resumo": "As frentes parlamentares Católica e Evangélica se posicionaram contra o PL 896/2023, que inclui a misoginia na Lei do Racismo. A Frente Católica pediu a retirada do projeto da pauta do plenário, alegando risco à liberdade religiosa.",
+      "texto": [
+        "As frentes parlamentares Católica e Evangélica da Câmara dos Deputados se posicionaram contra o Projeto de Lei 896/2023, conhecido como PL da Misoginia, que inclui os crimes motivados por misoginia na Lei do Racismo. Em nota divulgada na quarta-feira (9), a Frente Católica pediu a retirada do texto da pauta do plenário, segundo a Gazeta do Povo, O Povo e a ACI Digital.",
+        "O projeto é de autoria da senadora Ana Paula Lobato (PSB-MA). Foi aprovado pelo Senado em 24 de março e tramita na Câmara em regime de urgência desde 1º de julho, segundo a ACI Digital. A relatora na Câmara, deputada Tabata Amaral (PSB-SP), apresentou um novo parecer em 2 de dezembro.",
+        "## O que diz o texto",
+        "O projeto define misoginia como prática de menosprezo ou discriminação contra mulheres em razão do gênero, segundo O Povo. Ao entrar na Lei do Racismo (Lei 7.716/1989), o crime passa a ser inafiançável e imprescritível. Segundo a Gazeta do Povo, a pena prevista é de 1 a 3 anos de reclusão e multa, e sobe para 2 a 5 anos quando o crime é cometido pela internet, por redes sociais ou por outros meios de ampla divulgação. O texto prevê ainda suspensão temporária de perfis que publiquem conteúdo ilícito e agravante quando a vítima for criança, adolescente, idosa ou pessoa com deficiência.",
+        "As reportagens divergem sobre a pena. A Gazeta do Povo descreve uma pena-base de 1 a 3 anos, que sobe para 2 a 5 anos quando o crime é cometido pela internet. O Povo e o Instituto Isabel falam em 2 a 5 anos de reclusão. A versão final só será conhecida se o substitutivo for votado.",
+        "No novo parecer, Tabata trocou a expressão ofensa à dignidade da mulher por hostilidade degradante à mulher. Também retirou agravantes para influenciadores, revisou o conceito de misoginia e incluiu um artigo sobre liberdade religiosa, segundo O Povo.",
+        "## O ponto da discórdia",
+        "O artigo 4º do substitutivo afirma que a liberdade de consciência e de crença e o livre exercício dos cultos permanecem assegurados. Um parágrafo único, porém, diz que essa proteção não exclui a punição de condutas que constituam infração penal, segundo a Gazeta do Povo e a ACI Digital.",
+        "Para os críticos, a ressalva esvazia a garantia. O advogado Rafael Durand, do Instituto Brasileiro de Direito e Religião, chamou o dispositivo de salvaguarda de papel, em entrevista à Gazeta do Povo, e considerou prudente retirar o projeto de pauta para reformulação. A diretora jurídica do Instituto Isabel, Camila Flores, descreveu a ressalva como circular: ela protege a manifestação religiosa desde que não seja crime, mas a definição do crime continua aberta, segundo a ACI Digital.",
+        "## A posição das frentes",
+        "A Frente Católica é presidida pelo deputado Luiz Gastão (PSD-CE). Na nota, o grupo diz ter compromisso com a dignidade da mulher e repudia toda forma de violência contra ela. Afirma, porém, que a falta de critérios objetivos pode expor a questionamentos penais homilias, catequeses, aconselhamentos espirituais, ensinamentos sobre casamento e família e aspectos da organização das igrejas. A frente cita a liberdade religiosa prevista no artigo 5º, inciso VI, da Constituição.",
+        "A presidente eleita da Frente Evangélica, deputada Greyce Elias (PL-MG), criticou a subjetividade do texto e disse que a proteção às mulheres não pode servir para restringir a liberdade de expressão, segundo O Povo. A deputada Priscila Costa (PL-CE) disse que o projeto abre brechas para perseguir cristãos.",
+        "Em nota técnica de 8 de dezembro, o Instituto Isabel recomendou a rejeição do projeto. Segundo a entidade, a redação não protege expressamente a catequese, a pregação fora dos templos, as publicações confessionais e as manifestações públicas de fiéis. Camila Flores deu exemplos: um padre que fala sobre família numa transmissão ao vivo ou um fiel que publica posição contra o aborto nas redes poderiam ser questionados, segundo a ACI Digital.",
+        "Em entrevista de junho, antes do parecer atual, a presidente executiva do Instituto Isabel, Andrea Hoffmann, já classificava o projeto como um risco muito grande para a liberdade religiosa e dizia que os conceitos abertos deixariam a definição de misoginia nas mãos do Judiciário, segundo a ACI Digital.",
+        "## A defesa da relatora",
+        "Tabata Amaral diz que a aprovação seria um avanço civilizatório essencial e que a misoginia é um fenômeno estrutural, segundo O Povo. Ela cita o crescimento de comunidades online da chamada machosfera, que estimulam a radicalização de jovens. A relatora aceita deixar explícita a garantia à liberdade religiosa, mas rejeita tratamento diferente para crimes cometidos em contexto religioso. Disse temer que, em 2027, o Congresso seja mais difícil e que o projeto fique parado por anos.",
+        "## Quando vota",
+        "O presidente da Câmara, Hugo Motta (Republicanos-PB), indicou que pretendia votar o projeto antes do recesso parlamentar, segundo o Metrópoles. O texto estava na pauta do plenário de quinta-feira (10). As reportagens publicadas nesta sexta-feira (11) não registram a votação. Em julho, a votação do mesmo projeto já tinha sido adiada por falta de acordo."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/frente-catolica-pede-retirada-pl-misoginia-criminalizar-padres-pastores/"
+        },
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/politica/2026/12/11/bancadas-religiosas-se-unem-contra-pl-da-misoginia-entenda.html"
+        },
+        {
+          "nome": "ACI Digital",
+          "url": "https://www.acidigital.com/noticia/71445/frente-parlamentar-catolica-pede-retirada-do-pl-da-misoginia-e-alerta-para-risco-a-liberdade"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://metropoles.com/colunas/gustavo-zucchi/motta-quer-votar-pl-da-misoginia-e-pec-da-maioridade-antes-do-recesso"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-12-politica-2.jpg",
+        "legenda": "Ilustração gerada por IA de uma Bíblia aberta ao lado de um microfone em um plenário vazio.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    },
+    {
+      "secao": "Política",
+      "titulo": "Lula vai ao G20 em Miami sem encontro marcado com Trump",
+      "linhaFina": "Presidente recebeu cerca de dez pedidos de bilaterais; diplomatas veem pouca chance de declaração final",
+      "resumo": "Lula viaja no domingo (13) para a cúpula do G20 em Miami, nos dias 14 e 15. Até quinta-feira não havia reunião prevista com Donald Trump, segundo a CNN Brasil. O Diário Oficial desta sexta autorizou a viagem da comitiva.",
+      "texto": [
+        "O presidente Luiz Inácio Lula da Silva viaja no domingo (13) para Miami, nos Estados Unidos, onde participa da cúpula de líderes do G20 nos dias 14 e 15 de dezembro. O encontro será no Trump National Doral, resort da Trump Organization em Doral, na região de Miami. Os Estados Unidos presidem o grupo em 2026, e a cúpula será conduzida por Donald Trump.",
+        "O Diário Oficial da União desta sexta-feira (11) autorizou servidores da Assessoria Especial do Presidente da República a acompanhá-lo de 13 a 16 de dezembro, contando o trânsito, segundo o Francês News. Lula volta ao Brasil na noite de terça-feira (15), ao fim da cúpula.",
+        "## Pedidos de reunião, mas não com Trump",
+        "Lula recebeu cerca de dez pedidos de reuniões bilaterais com outros líderes, segundo a CNN Brasil. Até quinta-feira (10), porém, não havia previsão de encontro com Trump. Um interlocutor disse ao canal que nenhum dos dois governos fez convite para uma conversa a sós.",
+        "Segundo uma fonte diplomática ouvida pela CNN, o Brasil espera respostas dos Estados Unidos em dois temas: a negociação das tarifas sobre produtos brasileiros e a cooperação no combate ao crime organizado. Um diplomata afirmou que o Brasil está aberto a um diálogo amplo, desde que ele seja franco, respeitoso e traga resultados concretos.",
+        "Lula e Trump se reuniram em maio, na Casa Branca. Em setembro, os dois estiveram na Assembleia Geral da ONU sem conversar. Miami será o primeiro evento com os dois presidentes desde a reeleição de Lula, em outubro, segundo a CNN Brasil.",
+        "## O contexto comercial",
+        "A viagem acontece em meio a tensão comercial. Em novembro, os Estados Unidos vetaram um painel na Organização Mundial do Comércio pedido pelo Brasil contra o tarifaço americano, que chegou a 37,5% sobre produtos brasileiros, segundo a TV Sim Brasil. No mesmo mês, em 20 de novembro, Trump assinou uma ordem executiva que retirou a tarifa de 40% sobre café, carne bovina e outros produtos agrícolas, segundo a Agência Brasil, citada pela emissora.",
+        "Em novembro, o assessor especial da Presidência Celso Amorim disse que um encontro entre os dois presidentes não era impossível, e relatos da época apontavam dezembro como a janela mais provável. O ministro do Desenvolvimento, Márcio Elias Rosa, chegou a classificar o encontro em Miami como muito provável, segundo a TV Sim Brasil.",
+        "## Pouca chance de consenso",
+        "Diplomatas brasileiros estão pessimistas sobre a aprovação de uma declaração final conjunta. As posições do governo Trump sobre comércio, inovação e energia divergem das do Brasil e de outros membros do grupo, segundo a TV Sim Brasil. De acordo com a CNN, o Brasil pode recusar um texto incompatível com suas posições; a informação foi publicada primeiro pelo UOL.",
+        "A África do Sul, membro original do G20, que presidiu o grupo em 2025, não foi convidada para a cúpula por decisão de Trump. Diplomatas brasileiros lamentam a ausência do país, segundo a CNN Brasil.",
+        "## Agenda brasileira",
+        "Antes da viagem, Lula disse que pretende levar ao G20 os conflitos internacionais e os gastos com armamentos, segundo o Mix Vale. Em transmissão ao vivo de Florianópolis, em 6 de dezembro, ele criticou a falta de liderança global e disse esperar a presença dos presidentes da França, Emmanuel Macron, e da China, Xi Jinping.",
+        "Na mesma transmissão, Lula disse que Trump tem adotado uma postura semelhante à de um imperador, segundo o Mix Vale. Esta é uma das primeiras viagens internacionais do presidente desde a reeleição, observa o Francês News.",
+        "Outros líderes também ajustam a agenda. O príncipe herdeiro da Arábia Saudita, Mohammed bin Salman, cancelou a viagem a Miami para acompanhar a segurança do país, segundo a agência EFE. Miami será a 21ª cúpula de líderes do G20, que costuma terminar com uma declaração conjunta negociada pelos diplomatas ao longo do ano.",
+        "O Itamaraty fez um briefing à imprensa sobre a viagem na terça-feira (8), conduzido pela diretora-geral de Negociações Comerciais e Governança Econômica, embaixadora Paula Barboza. A viagem ocorre na mesma semana em que Lula e o vice Geraldo Alckmin foram diplomados pelo TSE. A posse do novo mandato está marcada para 5 de janeiro.",
+        "## O grupo",
+        "O G20 reúne as 19 maiores economias do mundo, a União Europeia e a União Africana. O Brasil presidiu o grupo em 2024, com cúpula no Rio de Janeiro, e a África do Sul o presidiu em 2025. A exclusão sul-africana da cúpula de Miami foi anunciada por Trump ainda em novembro de 2025.",
+        "A relação entre os dois presidentes ficou mais tensa depois da eleição brasileira de outubro. Trump pôs em dúvida o resultado da votação, segundo a TVT News e a TV Sim Brasil, e os dois não se falaram desde a reeleição de Lula. Mesmo assim, o governo brasileiro manteve a participação na cúpula.",
+        "Para o Brasil, as reuniões bilaterais costumam ser a parte mais concreta dessas cúpulas: é nelas que se negociam acordos comerciais, investimentos e posições comuns em fóruns internacionais. O governo não divulgou com quais líderes Lula deve se reunir em Miami."
+      ],
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/blogs/priscila-yazbek/internacional/lula-recebe-dez-pedidos-de-reunioes-no-g20-mas-ainda-sem-encontro-com-eua/"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/11/lula-recebe-dez-pedidos-reuniao-g20-sem-encontro-eua"
+        },
+        {
+          "nome": "Itamaraty",
+          "url": "https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/aviso-as-redacoes/briefing-sobre-a-participacao-do-presidente-da-republica-na-cupula-do-g20"
+        },
+        {
+          "nome": "Francês News",
+          "url": "https://francesnews.com.br/post/2026/12/11/49180-lula-vai-a-miami-para-cupula-do-g20-presidida-por-trump-diario-oficial-autoriza-viagem-da-comitiva"
+        },
+        {
+          "nome": "Mix Vale",
+          "url": "https://www.mixvale.com.br/2026/12/06/lula-diz-que-levara-guerras-e-gastos-com-armas-a-pauta-do-g20-em-miami/"
+        },
+        {
+          "nome": "Infobae (EFE)",
+          "url": "https://www.infobae.com/america/agencias/2026/12/11/viernes-11-de-diciembre-de-2026-0800-gmt/"
+        },
+        {
+          "nome": "TVT News",
+          "url": "https://tvtnews.com.br/lula-cupula-g20-miami-dezembro-eua/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-12-politica-3.jpg",
+        "legenda": "Lula discursa na solenidade de diplomação do presidente e do vice-presidente eleitos, no Tribunal Superior Eleitoral, em 10 de dezembro de 2026.",
+        "credito": "Leobark Rodrigues/TSE",
+        "origem": "https://www.flickr.com/photo.gne?id=55700630307",
+        "rotuloLicenca": "Reprodução autorizada com crédito"
+      }
+    }
+  ],
+  "mundo": [
+    {
+      "secao": "Mundo",
+      "titulo": "Gadi Eisenkot toma posse em Israel e encerra a era Netanyahu",
+      "linhaFina": "Ex-chefe do Exército forma governo de minoria aprovado por 58 a 50; Netanyahu promete oposição diária",
+      "resumo": "O ex-chefe do Estado-Maior Gadi Eisenkot tomou posse como primeiro-ministro de Israel na quinta-feira (10), depois de o Parlamento aprovar seu governo por 58 votos a 50. Benjamin Netanyahu deixa o cargo e promete liderar a oposição.",
+      "texto": [
+        "Gadi Eisenkot, ex-chefe do Estado-Maior das Forças de Defesa de Israel, tomou posse como primeiro-ministro na noite de quinta-feira (10). O Knesset, o Parlamento israelense, aprovou o novo governo por 58 votos a 50, com abstenções e ausências, segundo a RFI e a AFP, reproduzidas pelo Terra, e o Brasil 247. A posse encerra o longo período de Benjamin Netanyahu à frente do governo.",
+        "Eisenkot é o 15º primeiro-ministro de Israel e comanda o 38º governo do país, segundo o Brasil 247. O gabinete tem 24 ministros, dez deles mulheres, número recorde segundo a RFI.",
+        "## Um governo de minoria",
+        "O novo governo não tem maioria formal entre as 120 cadeiras do Knesset. Os cinco partidos da coalizão somam 54 assentos, segundo a Deutsche Welle, republicada pela CartaCapital. Fazem parte o Yashar, partido de Eisenkot; o Yesh Atid, de Yair Lapid; os Democratas; o Yisrael Beytenu, de Avigdor Liberman; e o Judaísmo Unido da Torá, ultraortodoxo. O partido árabe Ra'am deu apoio de fora do governo, segundo o Brasil 247.",
+        "O gabinete de segurança tem oito integrantes. Lapid assume as Relações Exteriores, Liberman a Defesa e Yair Golan a Segurança Nacional. Yoram Cohen aparece como vice no gabinete, segundo o Brasil 247. As diretrizes do governo incluem uma comissão de inquérito sobre os ataques de 7 de outubro de 2023, um projeto sobre o serviço militar dos ultraortodoxos, limite de mandatos para o primeiro-ministro, revisão da Lei do Estado-Nação e medidas contra colonos violentos na Cisjordânia.",
+        "Na formação do governo, o Yashar ficou com 21 cadeiras, o Yesh Atid com 5, os Democratas com 8 e o Yisrael Beytenu com 7. Seis dissidentes do partido B'Yachad passaram para o Yashar. O Judaísmo Unido da Torá tem 7 deputados, dos quais 5 votaram a favor do governo, segundo o Brasil 247. Cinco ministros deixaram suas cadeiras no Knesset para que suplentes assumissem, pela chamada Lei Norueguesa.",
+        "A aliança com os ultraortodoxos é um ponto sensível. Eisenkot já defendeu o fim das amplas isenções de serviço militar para esse grupo, o que conflita com a posição do Judaísmo Unido da Torá, necessário à coalizão, segundo a Deutsche Welle. Durante a campanha, ele disse que os eleitores escolheriam entre a verdade e a mentira, e foi alvo de ataques sobre sua origem étnica.",
+        "## Quem é Eisenkot",
+        "Eisenkot tem 66 anos e é filho de imigrantes marroquinos. Cresceu em Eilat, no sul de Israel. Serviu no Exército de 1978 a 2019 e foi chefe do Estado-Maior de 2015 a 2019, segundo a Deutsche Welle. Como militar, foi associado à chamada Doutrina Dahiya, de uso de força desproporcional contra a infraestrutura de inimigos, nome que vem de um subúrbio de Beirute destruído na guerra de 2006 contra o Hezbollah.",
+        "Em 2022, elegeu-se para o Knesset pela aliança Unidade Nacional, ao lado de Benny Gantz. Depois de 7 de outubro de 2023, entrou como ministro sem pasta no gabinete de guerra de Netanyahu, mas saiu em 2024 e passou a defender a troca do governo. Deixou o Parlamento em julho de 2025 e, em setembro, fundou o Yashar, palavra que em hebraico significa honesto ou reto.",
+        "Tem cinco filhos. Um deles, Gal, de 25 anos, morreu em combate em Gaza na guerra contra o Hamas. No discurso de posse, Eisenkot lembrou o filho e disse que a sociedade israelense está dividida e ferida, prometendo um capítulo de reconstrução, segundo a RFI.",
+        "## Irã, Gaza e Cisjordânia",
+        "Sobre o Irã, as diretrizes do governo falam em impedir que o regime obtenha capacidade nuclear e em eliminar as ameaças estratégicas de Teerã e de seus aliados, segundo a RFI. Netanyahu defendia publicamente a derrubada do regime. Trump, porém, disse que Eisenkot tem posição muito semelhante à de Netanyahu sobre o Irã, segundo a Deutsche Welle.",
+        "Eisenkot se opõe à anexação formal da Cisjordânia e chamou de terrorismo judaico uma série de ataques incendiários de colonos no mês passado. Em agosto, disse que não existe Estado palestino e que nenhum será criado sob o governo que ele formasse. Criticou a estratégia de Netanyahu em Gaza, mas, segundo a Deutsche Welle, sua chegada não muda a posição de Israel sobre o tema.",
+        "## A reação de Netanyahu",
+        "Netanyahu deixou o plenário antes do juramento do novo governo. Depois, da tribuna, acusou Eisenkot de trair compromissos e de dar a partidos árabes influência sobre o Estado. Prometeu fazer oposição diária para derrubar o que chamou de governo de esquerda perigoso, segundo o Brasil 247.",
+        "## Repercussão",
+        "Trump disse que Eisenkot será um ótimo primeiro-ministro, e o secretário de Estado, Marco Rubio, reafirmou o compromisso americano com a segurança de Israel. A presidente da Comissão Europeia, Ursula von der Leyen, viu oportunidade para relançar as relações entre a União Europeia e Israel. Emmanuel Macron e Friedrich Merz enviaram felicitações, segundo a RFI.",
+        "O vice-presidente da Autoridade Palestina, Husein al Sheikh, disse esperar um aliado para uma paz baseada em dois Estados. O Hamas afirmou que a troca de governo não muda sua realidade e que a resistência continuará. No Irã, Mohsen Rezai, do Conselho Supremo de Segurança Nacional, comemorou a saída de Netanyahu, segundo a RFI."
+      ],
+      "fontes": [
+        {
+          "nome": "Terra (RFI/AFP)",
+          "url": "https://www.terra.com.br/noticias/mundo/israel-gadi-eisenkot-toma-posse-como-primeiro-ministro-e-promete-mudanca-na-politica-para-o-ira,c40d12b41add3d225e52805114eb43a9k01fr312.html"
+        },
+        {
+          "nome": "Brasil 247",
+          "url": "https://www.brasil247.com/mundo/eisenkot-toma-posse-como-premie-de-israel-e-encerra-ciclo-de-netanyahu/"
+        },
+        {
+          "nome": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/mundo/quem-e-o-ex-general-que-se-tornou-o-novo-primeiro-ministro-de-israel/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-12-mundo-1.jpg",
+        "legenda": "Gadi Eisenkot em retrato divulgado por sua assessoria, em foto de arquivo de 7 de junho de 2026.",
+        "credito": "Yahav Trudler – Yahav Studio",
+        "origem": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "rotuloLicenca": "CC BY-SA 3.0"
+      }
+    }
+  ],
+  "cultura": [
+    {
+      "secao": "Cultura & Games",
+      "titulo": "The Witcher 4 fica para 2028 e terá Lady Gaga como vilã; veja os anúncios do The Game Awards",
+      "linhaFina": "Cerimônia teve quase 60 anúncios, com Persona 6, dois BioShock, novos Resident Evil e Dead Rising e séries de Fallout e Cyberpunk",
+      "resumo": "Além de premiar GTA VI, o The Game Awards 2026 teve quase 60 anúncios. The Witcher 4 sai em 2028, com Geralt de volta e Lady Gaga como vilã. Persona 6 apareceu pela primeira vez, e a série BioShock ganhou um quarto jogo e um remake.",
+      "texto": [
+        "A cerimônia do The Game Awards 2026, em Los Angeles, não foi só de premiação. Além de dar a Grand Theft Auto VI o título de Jogo do Ano, a noite de quinta-feira (10) teve quase 60 anúncios: jogos inéditos, novos trailers, datas de lançamento e adaptações para TV e cinema, segundo o VGC e o TudoCelular. O destaque foi The Witcher 4, que ganhou data e uma vilã famosa.",
+        "A edição de ontem de A Nevasca trouxe os premiados. GTA VI venceu como Melhor Jogo e levou outros sete prêmios, oito no total, segundo o VGC. Esta matéria trata do que foi anunciado para os próximos anos.",
+        "## The Witcher 4 em 2028, com Lady Gaga",
+        "A CD Projekt Red mostrou um novo trailer de The Witcher 4, chamado World on the Brink, e confirmou o lançamento para 2028, segundo o VGC e o TudoCelular. Ciri continua como protagonista, e o trailer confirmou a volta de Geralt de Rívia, personagem principal dos jogos anteriores.",
+        "A surpresa foi a participação da cantora e atriz Lady Gaga, que fará uma vilã na história, segundo o VGC e o TudoCelular. O site Gaming Amigos informa que a personagem se chama Aurelia Vanderhoff e que a cantora esteve no palco da cerimônia. O jogo está previsto para PlayStation 5, Xbox Series X|S e PC, segundo o mesmo site. O games.gg informa que os atores Travis Fimmel e Matthew Lewis também subiram ao palco na apresentação.",
+        "The Witcher 4 foi revelado no The Game Awards de 2024, com um trailer feito em computação gráfica. Agora o estúdio mostrou também cenas de jogo, segundo as reportagens.",
+        "## Persona 6, enfim",
+        "A Atlus deu ao público o primeiro vislumbre de Persona 6, durante uma apresentação orquestral que celebrou os 30 anos da série, segundo o games.gg e o VGC. O trecho foi muito curto e mostrou a primeira música do jogo e um relance do novo protagonista, segundo o Gaming Amigos. Não há data de lançamento, informa o TheGamer.",
+        "## Dois BioShock e um novo Ken Levine",
+        "A série BioShock teve dois anúncios, segundo o VGC. BioShock: Memento Mori será o quarto jogo da franquia, ainda sem estúdio, plataformas ou data divulgados. Também foi anunciado um remake do primeiro BioShock, feito pelo estúdio Certain Affinity, para 2028. Ken Levine, criador da série, mostrou um novo trailer de Judas, seu próximo jogo, previsto para 2027.",
+        "## Os retornos da Capcom",
+        "A Capcom mostrou um novo trailer do remake de Resident Evil Code Veronica, com Claire Redfield na ilha Rockfort, para o segundo semestre de 2027, segundo o VGC. A empresa também anunciou Dead Rising Wreckoning, ambientado num estúdio de cinema infernal, segundo a descrição do próprio anúncio, para 2028. O TheGamer informa que o jogo marca a volta do protagonista Frank West.",
+        "A série Ace Attorney também volta. Um novo jogo de Phoenix Wright está em desenvolvimento, criado por Shu Takumi, autor da série original, que anunciou os atores de três personagens. Não há data, segundo o VGC.",
+        "## Outros anúncios",
+        "A Crystal Dynamics mostrou um teaser muito curto de The Lord of the Rings: Legolas, jogo baseado na obra de Tolkien e no personagem élfico da Sociedade do Anel. A NetherRealm anunciou Injustice 3 para 27 de abril de 2027. O estúdio Hazelight, de It Takes Two, mostrou um teaser da continuação, It Takes Another Two, prevista para 2028, segundo o VGC.",
+        "Entre os remakes, o de Star Wars: Knights of the Old Republic foi confirmado para 2027, com lançamento no primeiro dia no Xbox Game Pass. The Simpsons: Hit & Run, jogo de 2003, vai ganhar um remake, anunciado num trailer que parodia o próprio The Game Awards. Spyro: A Realm Beyond chega em 2 de abril, e Tomb Raider: Legacy of Atlantis mostrou novo trailer, segundo o VGC.",
+        "A FromSoftware anunciou Armored Core: Prisoner's Vigil para 2027. God of War Laufey ganhou trailer de história e mantém o lançamento em 20 de maio. Back 4 Blood 2 sai em 27 de maio, Lords of the Fallen 2 em 29 de abril e Metro 2039 em 4 de fevereiro de 2027. Exodus, da Wizards of the Coast, já tem demonstração disponível.",
+        "## Da tela do jogo para a TV",
+        "Houve também anúncios para TV e cinema. A terceira temporada da série Fallout ganhou um teaser e está prevista para o meio de 2027. Night City Stories, série animada em episódios independentes ambientada no mundo de Cyberpunk 2077, com Keanu Reeves, chega à Netflix em 2027. Resident Evil Fragments será uma série animada de nove episódios que percorre a história da franquia, segundo o VGC. Operation Nightfall, filme animado de Valorant, está previsto para janeiro.",
+        "## O que dá para jogar logo",
+        "Alguns anúncios têm data próxima. Silver Palace sai em 14 de dezembro. Até 15 de dezembro, Marathon tem uma semana de jogo aberto. Until Dawn 2 chega em 28 de janeiro, e o Doutor Destino fica jogável em Marvel Rivals em 8 de janeiro. Street Fighter 6 recebe Tifa, de Final Fantasy, como personagem extra em 26 de janeiro, segundo o TheGamer.",
+        "Como em todo ano, a maior parte do que foi mostrado ainda está longe das lojas. Dos 57 anúncios listados pelo VGC, boa parte só chega em 2027 ou 2028, e vários não têm data."
+      ],
+      "fontes": [
+        {
+          "nome": "VGC",
+          "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026/"
+        },
+        {
+          "nome": "TudoCelular",
+          "url": "https://www.tudocelular.com/eventos/noticias/n269318/the-game-awards-2026-todos-anuncios-trailers.html"
+        },
+        {
+          "nome": "TheGamer",
+          "url": "https://www.thegamer.com/everything-announced-the-game-awards-2026/"
+        },
+        {
+          "nome": "Gaming Amigos",
+          "url": "https://www.gamingamigos.com/post/the-game-awards-2026-trailers"
+        },
+        {
+          "nome": "games.gg",
+          "url": "https://games.gg/news/everything-announced-at-the-game-awards-2026/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-12-cultura-1.jpg",
+        "legenda": "Lady Gaga como a vilã Aurelia Vanderhoff no trailer World on the Brink, de The Witcher 4, exibido no The Game Awards 2026.",
+        "credito": "Reprodução/CD Projekt Red",
+        "origem": "https://www.thecdprojekt.com/",
+        "rotuloLicenca": "Material promocional oficial"
+      }
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Copa feminina. O sorteio da Copa do Mundo Feminina de 2027, feito nesta sexta-feira (11) no Rio, pôs o Brasil no Grupo A, com Nova Zelândia, Coreia do Norte e o vencedor de Áustria x El Salvador. A estreia é em 24 de junho, no Maracanã, onde também será a final, em 25 de julho. Também noticiaram Jovem Pan e CartaCapital.",
+      "fonte": {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/copa-do-mundo-feminina-2027-veja-os-grupos-definidos-no-sorteio-da-fifa/"
+      }
+    },
+    {
+      "texto": "Venezuela. Um tremor de magnitude 4,3, segundo a Funvisis (4,6 pelo Serviço Geológico dos EUA), levou moradores de Caracas às ruas na quinta-feira (10). O epicentro foi perto de Naiguatá, em La Guaira. Não houve vítimas nem danos graves, segundo a presidente interina Delcy Rodríguez. Em junho, dois terremotos mataram mais de 6.500 pessoas no país. Também noticiou o El País (Bolívia).",
+      "fonte": {
+        "nome": "Euronews",
+        "url": "https://www.euronews.com/video/2026/12/11/fresh-earthquake-sends-residents-into-the-streets-of-venezuelas-capital"
+      }
+    }
+  ],
+  "paraEntender": {
+    "titulo": "Como ler o caso Master no Supremo",
+    "itens": [
+      "Relator. É o ministro que conduz o processo no STF: decide pedidos urgentes, autoriza diligências e leva o caso a julgamento. Desde quinta (10), a investigação principal do Master voltou a ser relatada por André Mendonça.",
+      "Juiz natural. É o princípio de que cada caso fica com o juiz definido pelas regras de distribuição, e não com quem se escolhe depois. Fachin citou esse princípio ao devolver o caso.",
+      "PET. É a sigla de petição, o tipo de processo usado no STF para investigações. A apuração principal do Master tramita como PET 15.556.",
+      "PGR. É a Procuradoria-Geral da República, chefiada por Paulo Gonet. Só ela pode pedir a abertura de inquérito contra ministros do Supremo.",
+      "Indício. É um sinal que justifica investigar, não uma prova nem uma condenação. Os relatórios da PF apontam indícios de possíveis crimes envolvendo três ministros; a decisão de investigar cabe à PGR."
+    ]
+  },
+  "tecnologia": [
+    {
+      "secao": "Tecnologia",
+      "titulo": "Nvidia corta salário de Jensen Huang para US$ 1, e ele pede desculpas ao Congresso",
+      "linhaFina": "Conselho da fabricante de chips reduziu o salário do executivo até 2028; empresa admite investigações federais",
+      "resumo": "A Nvidia reduziu o salário anual do presidente-executivo, Jensen Huang, para US$ 1 até o fim do ano fiscal de 2028. Na quinta-feira (10), Huang pediu desculpas a deputados da Comissão de Inteligência da Câmara dos EUA.",
+      "texto": [
+        "A Nvidia, maior fabricante de chips para inteligência artificial do mundo, reduziu o salário anual do presidente-executivo, Jensen Huang, para US$ 1 até o fim do ano fiscal de 2028. A decisão foi tomada pelo comitê de remuneração do conselho em 7 de dezembro e informada à SEC, a comissão de valores mobiliários dos EUA, na quarta-feira (9), segundo o The National e a TRT World.",
+        "Pelo documento, Huang concordou com o corte e também não vai participar de nenhum plano de bônus em dinheiro no período. O salário-base dele no ano fiscal de 2026 era de US$ 1,5 milhão, segundo o FourWeekMBA, com base no relatório anual da empresa.",
+        "Huang tinha renunciado em 11 de novembro, por violações ao código de conduta e à política de conflito de interesses da Nvidia, e perdeu ações ainda não liberadas avaliadas em cerca de US$ 189 milhões. O conselho o reconduziu ao cargo dias depois. Segundo o The National, o presidente Donald Trump e o vice JD Vance pressionaram pela volta dele.",
+        "Na quinta-feira (10), em depoimento a portas fechadas à Comissão de Inteligência da Câmara dos Representantes, Huang pediu desculpas pelo que chamou de falta de juízo sobre segurança, segundo o Democracy Now. O caso envolve o relacionamento dele com uma executiva da Megaspeed, empresa suspeita de ligação com a inteligência chinesa e de desviar chips de venda restrita para a China. Deputados dos dois partidos criticaram o depoimento.",
+        "No mesmo dia do corte de salário, a Nvidia entregou à SEC seu relatório trimestral, com atraso, no último dia do prazo estendido. O documento informa que a empresa enfrenta investigações de órgãos federais, segundo o Democracy Now e a TRT World."
+      ],
+      "fontes": [
+        {
+          "nome": "The National",
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/09/jensen-huang-salary-1-dollar-10q-8k/"
+        },
+        {
+          "nome": "TRT World",
+          "url": "https://www.trtworld.com/article/af7489b55df4"
+        },
+        {
+          "nome": "Democracy Now",
+          "url": "https://www.democracynow.org/2026/12/11/headlines"
+        },
+        {
+          "nome": "FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-nvidia-board-cuts-huang-salary-to-1-8-k-shows/"
+        }
+      ]
+    }
+  ],
+  "negocios": [
+    {
+      "secao": "Negócios",
+      "titulo": "Ex-empresas de Odebrecht e Queiroz Galvão se fundem e criam 3ª maior operadora de sondas do mundo",
+      "linhaFina": "Constellation incorpora a Foresea numa troca de ações; carteira de contratos somada chega a US$ 4 bilhões",
+      "resumo": "A Constellation e a Foresea, empresas brasileiras de perfuração de petróleo em alto-mar, anunciaram a fusão das operações. A nova companhia terá 12 sondas próprias e será a terceira maior do mundo em sondas flutuantes.",
+      "texto": [
+        "A Constellation e a Foresea, empresas brasileiras de perfuração de poços de petróleo em alto-mar, anunciaram na quinta-feira (10) um acordo definitivo para unir suas operações, segundo o InvestNews e a Agência Eixos. As duas nasceram das antigas divisões de óleo e gás dos grupos Queiroz Galvão e Odebrecht.",
+        "A operação será feita inteiramente por troca de ações. A Foresea será incorporada pela Constellation, que continua como a empresa final. Cada ação da Foresea vale 2,314 ações da Constellation. Os acionistas atuais da Constellation ficarão com 56% da nova companhia, e os da Foresea, com 44%, segundo o InvestNews.",
+        "A empresa combinada terá 12 sondas próprias, sete navios-sonda de águas ultraprofundas e cinco plataformas semissubmersíveis, além de sondas e plataformas fixas que opera para terceiros. A carteira de contratos somada é de US$ 4 bilhões, cerca de R$ 23 bilhões. Com isso, passa a ser a terceira maior operadora de sondas flutuantes do mundo, segundo as duas empresas.",
+        "O presidente da Constellation, Rodrigo Ribeiro, disse em comunicado que a fusão deve gerar US$ 50 milhões por ano em sinergias, o ganho esperado com a união das estruturas, segundo o Repórter Diário. A Constellation tem ações negociadas na Bolsa de Oslo, na Noruega.",
+        "A conclusão do negócio está prevista para o segundo semestre de 2027. Até lá, as duas companhias continuam operando de forma independente, informa a Agência Eixos."
+      ],
+      "fontes": [
+        {
+          "nome": "InvestNews",
+          "url": "https://investnews.com.br/negocios/fusao-de-ex-empresas-de-queiroz-galvao-e-odebrecht-cria-terceira-maior-operadora-de-sondas-do-mundo/"
+        },
+        {
+          "nome": "Agência Eixos",
+          "url": "https://eixos.com.br/petroleo-e-gas/constellation-e-foresea-anunciam-fusao-e-criam-terceira-maior-empresa-global-de-perfuracao-offshore/"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/empresas-e-negocios/constellation-e-foresea-anunciam-fusao/"
+        },
+        {
+          "nome": "Repórter Diário",
+          "url": "https://www.reporterdiario.com.br/noticia/3942656/fusao-entre-constellation-e-foresea-cria-3%C2%AA-maior-operadora-global-de-sondas-offshore-no-og/"
+        }
+      ]
+    }
+  ],
+  "marketing": [
+    {
+      "secao": "Marketing & Publicidade",
+      "titulo": "Bradesco aposta em Seu Jorge e em Drummond para fechar o ano",
+      "linhaFina": "Banco traz o cantor e a filha Flor numa música inédita; a seguradora põe Antonio Fagundes para declamar poemas",
+      "resumo": "O Bradesco lançou duas campanhas de fim de ano: uma com Seu Jorge e a filha Flor, criada pela Lovely, e outra do Grupo Bradesco Seguros com Antonio Fagundes lendo Carlos Drummond de Andrade, criada pela AlmapBBDO.",
+      "texto": [
+        "O Bradesco entrou na temporada de fim de ano com duas campanhas assinadas por agências diferentes. As duas apareceram na seleção de campanhas da semana do Meio & Mensagem, publicada na sexta-feira (11).",
+        "A do banco tem Seu Jorge e a filha Flor como protagonistas, com o conceito \"O seu melhor primeiro\", segundo o Propmark e o Grandes Nomes da Propaganda. No filme principal, o cantor conduz uma conversa intimista sobre as surpresas de um novo ano. A trilha é \"Pra melhorar\", composta por Seu Jorge, Flor e Marisa Monte e cantada por pai e filha para a campanha. A criação é da agência Lovely, e a peça reforça o lema \"Você primeiro\", usado pelo banco.",
+        "A do Grupo Bradesco Seguros, lançada em 7 de dezembro, põe o ator Antonio Fagundes para declamar trechos de poemas de Carlos Drummond de Andrade, segundo o Propmark e o ABC da Comunicação. A primeira cena foi gravada no Real Gabinete Português de Leitura, no Rio de Janeiro. A campanha se chama \"Uma história de Ano Novo em poemas de Drummond\" e é criada pela AlmapBBDO, com o conceito \"Por uma vida com mais poesia\".",
+        "Os filmes podem ser vistos separadamente e vão para TV, streaming, internet e mídia impressa. A campanha sai às vésperas dos 40 anos da morte do poeta, completados em 2027. O diretor de Marketing do grupo, Alexandre Nogueira, disse que a empresa quer que a campanha seja também um convite à leitura, segundo o ABC da Comunicação."
+      ],
+      "fontes": [
+        {
+          "nome": "Propmark (Seu Jorge)",
+          "url": "https://propmark.com.br/anunciantes/bradesco-aposta-em-seu-jorge-e-sua-filha-para-campanha-de-fim-de-ano/"
+        },
+        {
+          "nome": "Grandes Nomes da Propaganda",
+          "url": "https://grandesnomesdapropaganda.com.br/anunciantes/bradesco-reune-seu-jorge-e-a-filha-flor-em-campanha-de-fim-de-ano/"
+        },
+        {
+          "nome": "Propmark (Fagundes)",
+          "url": "https://propmark.com.br/anunciantes/antonio-fagundes-recita-poemas-de-drummond-para-bradesco-seguros/"
+        },
+        {
+          "nome": "ABC da Comunicação",
+          "url": "https://www.abcdacomunicacao.com.br/antonio-fagundes-da-voz-a-drummond-em-filmes-de-ano-novo-do-grupo-bradesco-seguros/"
+        },
+        {
+          "nome": "Meio & Mensagem",
+          "url": "https://meioemensagem.com.br/comunicacao/campanhas-da-semana-musica-desejos-e-celebracoes"
+        }
+      ]
+    }
+  ],
+  "moda": [
+    {
+      "secao": "Moda",
+      "titulo": "H&M abre loja no Shopping Tijuca e fecha 2026 com 12 unidades no Brasil",
+      "linhaFina": "Terceira loja da rede sueca no Rio tem cerca de 1.300 metros quadrados; marca chegou ao país em agosto de 2025",
+      "resumo": "A H&M inaugurou na quinta-feira (10) sua terceira loja no Rio de Janeiro, no Shopping Tijuca, na Zona Norte. Com ela, a rede sueca chega a 12 lojas no país, pouco mais de um ano depois de estrear no Brasil.",
+      "texto": [
+        "A H&M abriu na quinta-feira (10) sua terceira loja no Rio de Janeiro, no Shopping Tijuca, na Zona Norte da cidade, segundo o Diário do Rio e o ABC da Comunicação. A unidade tem cerca de 1.300 metros quadrados.",
+        "Com a inauguração, a varejista sueca chega a 12 lojas no Brasil, pouco mais de um ano depois de estrear no país, em agosto de 2025, com uma loja no Shopping Iguatemi, em São Paulo, e o lançamento do comércio eletrônico. No Rio, a marca abriu primeiro no RioSul, em Botafogo, e depois no NorteShopping, no Cachambi. A expansão também chegou ao Nordeste, com lojas em Recife e Fortaleza.",
+        "Para a inauguração, a fila começou às 6h, e os 150 primeiros clientes receberam vale-compras. Até domingo (13), artigos selecionados têm até 30% de desconto, segundo o ABC da Comunicação e o Diário do Rio.",
+        "Fundada em 1947 em Västerås, na Suécia, a H&M somava 3.579 lojas da marca em 82 mercados em agosto de 2026, segundo o Diário do Rio. Desde que chegou, a rede ampliou a presença física em diferentes estados."
+      ],
+      "fontes": [
+        {
+          "nome": "Diário do Rio",
+          "url": "https://diariodorio.com/economia/2026/12/07/h-m-inaugura-loja-de-13-mil-m-no-shopping-tijuca-nesta-quinta-feira.html"
+        },
+        {
+          "nome": "ABC da Comunicação",
+          "url": "https://www.abcdacomunicacao.com.br/hm-chega-ao-shopping-tijuca-e-encerra-2026-com-12-lojas-no-brasil/"
+        },
+        {
+          "nome": "Gironews",
+          "url": "https://gironews.com/redes-shopping/hm-chega-a-12-lojas-no-brasil-com-inauguracao-no-rio-de-janeiro/"
+        }
+      ]
+    }
+  ]
+}
