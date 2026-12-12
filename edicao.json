@@ -430,7 +430,12 @@
           "nome": "Metrópoles",
           "url": "https://metropoles.com/colunas/gustavo-zucchi/motta-quer-votar-pl-da-misoginia-e-pec-da-maioridade-antes-do-recesso"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-12-politica-2.jpg",
+        "legenda": "Ilustração gerada por IA de uma Bíblia aberta ao lado de um microfone em um plenário vazio.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
     },
     {
       "secao": "Política",
@@ -539,7 +544,15 @@
           "nome": "CartaCapital",
           "url": "https://www.cartacapital.com.br/mundo/quem-e-o-ex-general-que-se-tornou-o-novo-primeiro-ministro-de-israel/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/2026-12-12-mundo-1.jpg",
+        "legenda": "Gadi Eisenkot em retrato divulgado por sua assessoria, em foto de arquivo de 7 de junho de 2026.",
+        "credito": "Yahav Trudler – Yahav Studio",
+        "origem": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "rotuloLicenca": "CC BY-SA 3.0"
+      }
     }
   ],
   "cultura": [
