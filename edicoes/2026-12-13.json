@@ -1033,7 +1033,15 @@
      "nome": "Startups",
      "url": "https://startups.com.br/negocios/inteligencia-artificial/meta-bloqueia-instinct-no-whatsapp-enquanto-expande-o-proprio-agente-de-ia/"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-12-13/tecnologia-1.jpg",
+    "legenda": "Placa na entrada da sede da Meta, em Menlo Park, na Califórnia, em foto de arquivo.",
+    "credito": "Nokia621/Wikimedia Commons",
+    "origem": "https://commons.wikimedia.org/wiki/File:Meta_Headquarters_Sign.jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rotuloLicenca": "CC BY-SA 4.0"
+   }
   }
  ],
  "negocios": [
@@ -1057,7 +1065,15 @@
      "nome": "Forbes",
      "url": "https://www.forbes.com/sites/clementelisi/2026/12/11/netflix-wins-world-cup-broadcast-rights-what-it-means-for-viewers/"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-12-13/negocios-1.jpg",
+    "legenda": "MetLife Stadium durante Argentina e Canadá pela Copa América de 2024, em foto de arquivo.",
+    "credito": "Sebas/Wikimedia Commons",
+    "origem": "https://commons.wikimedia.org/wiki/File:Interior_view_of_the_MetLife_Stadium_-_ARG_v_CAN_-_2024-07-09.jpg",
+    "licenca": "https://creativecommons.org/licenses/by/3.0/",
+    "rotuloLicenca": "CC BY 3.0"
+   }
   }
  ],
  "marketing": [
@@ -1085,7 +1101,15 @@
      "nome": "Ypê",
      "url": "https://www.ype.ind.br/ype/na-midia/tixan-se-consolida-como-marca-no1-em-vendas-no-brasil-e-convida-publico-a-compartilhar-historias"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-12-13/marketing-1.jpg",
+    "legenda": "Embalagem histórica de Omo do acervo do Museum Rotterdam, em foto de arquivo.",
+    "credito": "Museum Rotterdam/Wikimedia Commons",
+    "origem": "https://commons.wikimedia.org/wiki/File:Klein_rechthoekig_pak_%E2%80%9COmo%E2%80%9D_wasmiddel,_rood,_wit_en_blauw,_objectnr_72668.JPG",
+    "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "rotuloLicenca": "CC BY-SA 3.0"
+   }
   }
  ],
  "moda": [
@@ -1113,7 +1137,15 @@
      "nome": "Seu Dinheiro",
      "url": "https://www.seudinheiro.com/2026/lifestyle/quem-e-o-herdeiro-envolvido-em-briga-familiar-milionaria-comprador-do-vestido-de-lady-di-por-r-41-milhoes-sama/"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-12-13/moda-1.jpg",
+    "legenda": "Diana na sede da Cruz Vermelha Americana em Washington, em junho de 1997, em foto de arquivo.",
+    "credito": "John Mathew Smith & www.celebrity-photos.com/Wikimedia Commons",
+    "origem": "https://commons.wikimedia.org/wiki/File:Diana,_Princess_of_Wales_1997_(2).jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "rotuloLicenca": "CC BY-SA 2.0"
+   }
   }
  ]
 }
