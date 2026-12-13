@@ -524,9 +524,8 @@
    ],
    "imagem": {
     "arquivo": "img/ed-2026-12-13/politica-3.jpg",
-    "legenda": "André Mendonça durante sessão plenária extraordinária do STF em 15 de setembro de 2026, em foto de arquivo.",
-    "credito": "Alejandro Zambrana/STF",
-    "origem": "https://www.flickr.com/photos/supremotribunalfederal/55530621830/",
+    "legenda": "Flávio Dino durante sessão plenária do STF em 11 de junho de 2026, em foto de arquivo.",
+    "credito": "Victor Piemonte/STF",
     "rotuloLicenca": "Reprodução autorizada com crédito"
    }
   },
@@ -703,7 +702,14 @@
      "nome": "Reuters (via The Star)",
      "url": "https://www.thestar.com.my/news/world/2026/12/01/escalating-ukrainian-drone-attacks-shrink-traffic-at-moscow-airports"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-12-13/mundo-2.jpg",
+    "legenda": "Drone ucraniano Liutyi exposto na feira MSPO 2026, em Kielce, na Polônia, em foto de arquivo.",
+    "credito": "Krzysztof Popławski/Wikimedia Commons",
+    "licenca": "https://creativecommons.org/licenses/by/4.0/",
+    "rotuloLicenca": "CC BY 4.0"
+   }
   },
   {
    "secao": "América Latina",
@@ -844,6 +850,12 @@
      "nome": "Gazeta do Povo (EFE)",
      "url": "https://gazetadopovo.com.br/mundo/trump-sanciona-verba-provisoria-e-evita-paralisacao-do-governo-americano-ate-19-de-marco"
     }
+   },
+   "imagem": {
+    "arquivo": "img/ed-2026-12-13/mundo-4.jpg",
+    "legenda": "Fachada oeste do Capitólio dos Estados Unidos, em Washington, em foto de arquivo.",
+    "credito": "Architect of the Capitol/Wikimedia Commons",
+    "rotuloLicenca": "Domínio público"
    }
   }
  ],
@@ -931,6 +943,11 @@
      "nome": "Tech Times",
      "url": "https://www.techtimes.com/articles/332467/20261210/dune-part-three-reviews-split-over-story-not-craft-77-rotten-tomatoes.htm"
     }
+   },
+   "imagem": {
+    "arquivo": "img/ed-2026-12-13/cultura-1.jpg",
+    "legenda": "Cartaz oficial de Duna: Parte Três.",
+    "credito": "Divulgação/Warner Bros. Pictures"
    }
   }
  ],
