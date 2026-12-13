@@ -397,6 +397,8 @@
 .sob-colunas{margin-top:24px;padding-top:20px;border-top:1px solid var(--linha,#ddd)}
 @media(max-width:700px){.sob-manchete{grid-template-columns:1fr}}
 .abaixo-editorial{margin-top:28px;padding-top:22px;border-top:1px solid var(--linha,#ddd)}
+/* Colunistas no celular: cartão compacto (foto redonda ao lado do título), para não ocupar várias telas */
+@media (max-width:640px){#colunas-capa.colunas-mobile{margin-top:22px;padding-top:16px;border-top:3px double var(--tinta)}#colunas-capa .destaque-coluna{display:grid;grid-template-columns:76px 1fr;gap:12px;align-items:start;padding:12px 12px 14px;margin:10px 0 0}#colunas-capa .destaque-coluna .retrato{aspect-ratio:1/1;max-width:none;width:76px;border-radius:50%;margin:0;border-width:2px}#colunas-capa .destaque-coluna h2{font-size:19px;line-height:1.2;margin:0 0 6px}#colunas-capa .destaque-coluna .kicker{font-size:10px;margin:0 0 4px}#colunas-capa .destaque-coluna .por{margin:0 0 8px}#colunas-capa .destaque-coluna .ler{display:inline-block;padding:7px 12px;font-size:12.5px}}
 </style>
 
 <style>.chamada-especial{margin:1.25rem 0;padding:1rem 1.2rem;border-block:1px solid #77302d}.chamada-especial h2{margin:.3rem 0}</style><!-- Contador de visitas (GoatCounter, sem cookies) -->
@@ -818,6 +820,9 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
             '<div><p class="kicker">'+(c.secao||NOME_COLUNA)+' · '+(c.autor||AUTOR)+'</p><h2><a href="'+u+'">'+esc(c.titulo)+'</a></h2>'+
             '<p class="por">'+dataBR(c.data)+'</p><a class="ler" href="'+u+'">Ler a coluna →</a></div></aside>';
         }).join("") + '<a class="mais-secao" href="#colunistas">Todos os colunistas →</a>';
+        // No celular, os colunistas sobem para logo depois da manchete (antes ficavam várias telas abaixo)
+        try { var sm = document.querySelector(".capa .col.centro .manchete");
+          if(sm && window.matchMedia && window.matchMedia("(max-width:640px)").matches){ cc.classList.add("colunas-mobile"); sm.parentNode.insertBefore(cc, sm.nextSibling); } } catch(e){}
         return;
       }
       var c = l.filter(function(x){ return x.data === ed.data; })[0] || (ed.data === hoje ? l[0] : null);
