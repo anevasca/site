@@ -465,6 +465,11 @@
   html[data-tema="preto"] .destaque-coluna .kicker, html[data-tema="preto"] .pn-campea em{color:#d0d0d0}
   html[data-tema="preto"] .destaque-coluna .fina, html[data-tema="preto"] .pn-campea{color:#d9d9d9}
   html[data-tema="preto"] .destaque-coluna .por{color:#a3a3a3}
+  .g-eixo{stroke:#d9d6cc} .g-area{fill:#1b2a41;opacity:.08} .g-linha{stroke:#1b2a41} .g-barra{fill:#1b2a41} .g-dest{fill:#7a1f1f} .g-txt{fill:#121212} .g-rot{fill:#5a5a5a}
+  html[data-tema] .g-eixo{stroke:var(--linha)} html[data-tema] .g-area{fill:var(--tinta);opacity:.12} html[data-tema] .g-linha{stroke:var(--tinta)}
+  html[data-tema] .g-barra{fill:#8fb0e6} html[data-tema] .g-dest{fill:#ff8a80} html[data-tema] .g-txt{fill:var(--tinta)} html[data-tema] .g-rot{fill:var(--cinza)}
+  html[data-tema="preto"] .g-barra{fill:#d4d4d4} html[data-tema="preto"] .g-dest{fill:#ff6b6b}
+  html[data-tema] .grafico{border-top-color:var(--tinta)}
   html[data-tema] img{filter:brightness(.9)}
   html[data-tema] .tema-bt svg, html[data-tema] .ico-play{filter:none}
 </style>
@@ -619,15 +624,15 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
       var X = function(i){ return pl + i * (W - pl - pr) / (d.length - 1); };
       var Y = function(v){ return pt + (mx - v) * (H - pt - pb) / (mx - mn); };
       var pts = d.map(function(x, i){ return X(i).toFixed(1) + "," + Y(x.valor).toFixed(1); }).join(" ");
-      svg += '<line x1="'+pl+'" y1="'+(H-pb)+'" x2="'+(W-pr)+'" y2="'+(H-pb)+'" stroke="#d9d6cc"/>';
-      svg += '<polygon points="'+X(0).toFixed(1)+','+(H-pb)+' '+pts+' '+X(d.length-1).toFixed(1)+','+(H-pb)+'" fill="#1b2a41" opacity=".08"/>';
-      svg += '<polyline points="'+pts+'" fill="none" stroke="#1b2a41" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>';
+      svg += '<line x1="'+pl+'" y1="'+(H-pb)+'" x2="'+(W-pr)+'" y2="'+(H-pb)+'" class="g-eixo"/>';
+      svg += '<polygon points="'+X(0).toFixed(1)+','+(H-pb)+' '+pts+' '+X(d.length-1).toFixed(1)+','+(H-pb)+'" class="g-area"/>';
+      svg += '<polyline points="'+pts+'" class="g-linha" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>';
       var passo = Math.ceil(d.length / (compacto ? 4 : 7));
       d.forEach(function(x, i){
         var ult = i === d.length - 1, mostra = ult || i === 0 || d.length <= 8;
-        svg += '<circle cx="'+X(i).toFixed(1)+'" cy="'+Y(x.valor).toFixed(1)+'" r="'+(ult?5:3.5)+'" fill="'+(ult?"#7a1f1f":"#1b2a41")+'"/>';
-        if(mostra) svg += '<text x="'+X(i).toFixed(1)+'" y="'+(Y(x.valor)-10).toFixed(1)+'" font-size="'+(ult?14:12)+'" font-weight="'+(ult?800:600)+'" fill="'+(ult?"#7a1f1f":"#121212")+'" text-anchor="'+(i===0?"start":(ult?"end":"middle"))+'">'+esc(fmt(x.valor, g))+'</text>';
-        if(i % passo === 0 || ult) svg += '<text x="'+X(i).toFixed(1)+'" y="'+(H-12)+'" font-size="12" fill="#5a5a5a" text-anchor="'+(i===0?"start":(ult?"end":"middle"))+'">'+esc(x.rotulo)+'</text>';
+        svg += '<circle cx="'+X(i).toFixed(1)+'" cy="'+Y(x.valor).toFixed(1)+'" r="'+(ult?5:3.5)+'" class="'+(ult?"g-dest":"g-barra")+'"/>';
+        if(mostra) svg += '<text x="'+X(i).toFixed(1)+'" y="'+(Y(x.valor)-10).toFixed(1)+'" font-size="'+(ult?14:12)+'" font-weight="'+(ult?800:600)+'" class="'+(ult?"g-dest":"g-txt")+'" text-anchor="'+(i===0?"start":(ult?"end":"middle"))+'">'+esc(fmt(x.valor, g))+'</text>';
+        if(i % passo === 0 || ult) svg += '<text x="'+X(i).toFixed(1)+'" y="'+(H-12)+'" font-size="12" class="g-rot" text-anchor="'+(i===0?"start":(ult?"end":"middle"))+'">'+esc(x.rotulo)+'</text>';
       });
       svg = '<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(g.titulo||"Gráfico")+'">'+svg+'</svg>';
     } else {
@@ -636,10 +641,10 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
       var area = W - lab - (compacto ? 70 : 80);
       d.forEach(function(x, i){
         var y = i * linha + 4, w = Math.max(2, Math.abs(x.valor) / max * area);
-        var cor = x.destaque ? "#7a1f1f" : "#1b2a41";
-        svg += '<text x="'+(lab-10)+'" y="'+(y+19)+'" font-size="13" fill="#121212" text-anchor="end">'+esc(x.rotulo)+'</text>';
-        svg += '<rect x="'+lab+'" y="'+(y+4)+'" width="'+w.toFixed(1)+'" height="22" fill="'+cor+'" rx="2"/>';
-        svg += '<text x="'+(lab+w+8).toFixed(1)+'" y="'+(y+20)+'" font-size="13" font-weight="700" fill="'+cor+'">'+esc(fmt(x.valor, g))+'</text>';
+        var cor = x.destaque ? "g-dest" : "g-barra";
+        svg += '<text x="'+(lab-10)+'" y="'+(y+19)+'" font-size="13" class="g-txt" text-anchor="end">'+esc(x.rotulo)+'</text>';
+        svg += '<rect x="'+lab+'" y="'+(y+4)+'" width="'+w.toFixed(1)+'" height="22" class="'+cor+'" rx="2"/>';
+        svg += '<text x="'+(lab+w+8).toFixed(1)+'" y="'+(y+20)+'" font-size="13" font-weight="700" class="'+cor+'">'+esc(fmt(x.valor, g))+'</text>';
       });
       svg = '<svg viewBox="0 0 '+W+' '+H2+'" role="img" aria-label="'+esc(g.titulo||"Gráfico")+'">'+svg+'</svg>';
     }
