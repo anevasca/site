@@ -402,6 +402,71 @@
 .sob-colunas{margin-top:24px;padding-top:20px;border-top:1px solid var(--linha,#ddd)}
 @media(max-width:700px){.sob-manchete{grid-template-columns:1fr}}
 .abaixo-editorial{margin-top:28px;padding-top:22px;border-top:1px solid var(--linha,#ddd)}
+
+  /* ---------- MODO NOTURNO (2 versões) + botão de tema ---------- */
+  .tema-sel{display:inline-flex;gap:6px;align-items:center;margin-left:auto}
+  .tema-bt{width:30px;height:30px;padding:0;border-radius:50%;border:2px solid transparent;background:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;line-height:0}
+  .tema-bt svg{width:30px;height:30px;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(128,128,128,.55)}
+  .tema-bt:hover svg{box-shadow:0 0 0 2px var(--cinza)}
+  .tema-bt[aria-pressed="true"]{border-color:var(--acento)}
+  .tema-bt:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+  a.marca-link{display:block;color:inherit;text-decoration:none}
+  a.marca-link:hover{text-decoration:none}
+
+  html[data-tema="azul"],html[data-tema="preto"]{color-scheme:dark}
+  html[data-tema="azul"]{
+    --papel:#1b2a41; --tinta:#fbfaf6; --cinza:#aeb8c9; --linha:#364a66; --linha-forte:#e9e5d8;
+    --acento:#e6c995; --azul:#a9c4f0; --caixa:#2b4468; --fundo-box:#22344f; --acento-bg:#a3292f; --acento-fg:#fff;
+  }
+  html[data-tema="preto"]{
+    --papel:#000; --tinta:#f4f4f4; --cinza:#a3a3a3; --linha:#2b2b2b; --linha-forte:#f4f4f4;
+    --acento:#e2e2e2; --azul:#d4d4d4; --caixa:#1c1c1c; --fundo-box:#0f0f0f; --acento-bg:#f4f4f4; --acento-fg:#000;
+  }
+  /* textos que tinham cor fixa */
+  html[data-tema] .manchete .fina, html[data-tema] .destaque p, html[data-tema] .grade4 p, html[data-tema] .arq-editorial,
+  html[data-tema] .criterios .fina, html[data-tema] .fina-c, html[data-tema] .artigo-pag .fina, html[data-tema] .ultimas-lista p,
+  html[data-tema] .comente p{color:var(--tinta)}
+  html[data-tema] .pn-card, html[data-tema] .painel-cards div, html[data-tema] .pn-sub, html[data-tema] .pn-cal, html[data-tema] .painel-nota,
+  html[data-tema] .pn-info small, html[data-tema] .pn-nota, html[data-tema] .painel-tab small, html[data-tema] .pn-pos{color:var(--cinza)}
+  html[data-tema] .pn-card span, html[data-tema] .painel-cards span, html[data-tema] .pn-info a, html[data-tema] .pn-dia{color:var(--tinta)}
+  html[data-tema] .pn-h, html[data-tema] .painel-tab th{border-bottom-color:var(--tinta)}
+  /* fundos que eram brancos */
+  html[data-tema] .grafico, html[data-tema] .resumo-txt, html[data-tema] .pn-card, html[data-tema] .pn-cal input,
+  html[data-tema] .arquivo-pag .busca input, html[data-tema] .share .link-manual{background:var(--fundo-box);color:var(--tinta)}
+  html[data-tema] .em-foco{background:var(--fundo-box);box-shadow:0 0 0 12px var(--fundo-box)}
+  html[data-tema] .pn-trilho{background:var(--linha)}
+  html[data-tema] .comente{border-top-color:var(--linha)}
+  html[data-tema] .comente a{background:var(--tinta);color:var(--papel)}
+  html[data-tema] .arquivo-usaid{background:var(--fundo-box);color:var(--tinta);border-top-color:var(--acento)}
+  html[data-tema] .arquivo-usaid-trecho{background:var(--papel);border-color:var(--linha)}
+  /* rótulos e botões que usavam o acento como fundo */
+  html[data-tema] .editorial .selo span, html[data-tema] .artigo-pag .selo span, html[data-tema] .arq-editorial span,
+  html[data-tema] .ouvir-vel, html[data-tema] .resumo-bt, html[data-tema] .urgente, html[data-tema] .selo-urg,
+  html[data-tema] .ouvir-play, html[data-tema] .ouvir-ondas i.on{background:var(--acento-bg);color:var(--acento-fg)}
+  html[data-tema] .ico-play{border-left-color:var(--acento-fg)}
+  html[data-tema] .ico-pausa{border-left-color:var(--acento-fg);border-right-color:var(--acento-fg)}
+  html[data-tema] .urgente a{color:var(--acento-fg)}
+  html[data-tema] .urgente b{background:var(--acento-fg);color:var(--acento-bg)}
+  html[data-tema] .resumo-txt{border-color:var(--acento)}
+  html[data-tema] .baixar-pdf a{background:var(--tinta);color:var(--papel)}
+  /* faixas azuis do site: aviso, coluna em destaque, painel */
+  html[data-tema] .aviso-edicao, html[data-tema] .destaque-coluna, html[data-tema] .pn-campea, html[data-tema] .pn-dia.on{background:var(--caixa);color:var(--tinta);border-color:var(--linha)}
+  html[data-tema="azul"] .destaque-coluna, html[data-tema="azul"] .aviso-edicao{border:1px solid var(--linha)}
+  html[data-tema="preto"] .destaque-coluna, html[data-tema="preto"] .aviso-edicao{border:1px solid var(--linha)}
+  html[data-tema] .destaque-coluna h2 a, html[data-tema] .aviso-edicao a, html[data-tema] .pn-campea b{color:var(--tinta)}
+  html[data-tema] .destaque-coluna .ler{background:var(--tinta);color:var(--papel)}
+  html[data-tema] .rodape-podcast{color:var(--tinta)}
+  /* setas do menu: o degradê acompanha o fundo */
+  html[data-tema] .menu-seta{color:var(--tinta);background:linear-gradient(to right,var(--papel) 55%,transparent)}
+  html[data-tema] .menu-seta.dir{background:linear-gradient(to left,var(--papel) 55%,transparent)}
+  html[data-tema] .colp-card, html[data-tema] .sala-topo, html[data-tema] .artigo-pag .selo.azul span{background:var(--caixa);color:var(--tinta)}
+  html[data-tema] .colp-card, html[data-tema] .sala-topo{border:1px solid var(--linha)}
+  html[data-tema="preto"] .sala-kicker, html[data-tema="preto"] .colp-card .kicker{color:#d0d0d0}
+  html[data-tema="preto"] .destaque-coluna .kicker, html[data-tema="preto"] .pn-campea em{color:#d0d0d0}
+  html[data-tema="preto"] .destaque-coluna .fina, html[data-tema="preto"] .pn-campea{color:#d9d9d9}
+  html[data-tema="preto"] .destaque-coluna .por{color:#a3a3a3}
+  html[data-tema] img{filter:brightness(.9)}
+  html[data-tema] .tema-bt svg, html[data-tema] .ico-play{filter:none}
 </style>
 
 <style>.chamada-especial{margin:1.25rem 0;padding:1rem 1.2rem;border-block:1px solid #77302d}.chamada-especial h2{margin:.3rem 0}</style><!-- Contador de visitas (GoatCounter, sem cookies) -->
@@ -425,16 +490,22 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": "A Nevasca", "url": "https://anevasca.com.br", "logo": "https://anevasca.com.br/og.png", "sameAs": ["https://x.com/anevasca_br"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "A Nevasca", "url": "https://anevasca.com.br"}</script>
+<script>(function(){try{var t=localStorage.getItem("nevasca-tema");if(t==="azul"||t==="preto"){document.documentElement.setAttribute("data-tema",t);}}catch(e){}})();</script>
 </head>
 <body>
 <div class="wrap">
   <div class="topo">
     <span id="topo-data"></span>
     <span><span class="ao-vivo">● Edição do dia</span><span id="topo-atual"></span></span>
+    <div class="tema-sel" role="group" aria-label="Aparência do site">
+      <button type="button" class="tema-bt" data-tema="claro" aria-label="Modo claro (padrão)" title="Modo claro"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#fbfaf6"/><circle cx="16" cy="16" r="5.2" fill="#f2a900"/><g stroke="#f2a900" stroke-width="2" stroke-linecap="round"><path d="M16 5v3M16 24v3M5 16h3M24 16h3M8.2 8.2l2.1 2.1M21.7 21.7l2.1 2.1M8.2 23.8l2.1-2.1M21.7 10.3l2.1-2.1"/></g></svg></button>
+      <button type="button" class="tema-bt" data-tema="azul" aria-label="Modo noturno azul" title="Modo noturno azul"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#1b2a41"/><path d="M20.5 22.6A8.4 8.4 0 0 1 12.1 8.4a7 7 0 1 0 11.5 10.1 8.4 8.4 0 0 1-3.1 4.1z" fill="#f4f1e6"/></svg></button>
+      <button type="button" class="tema-bt" data-tema="preto" aria-label="Modo noturno preto e branco" title="Modo noturno preto"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#000000"/><path d="M20.5 22.6A8.4 8.4 0 0 1 12.1 8.4a7 7 0 1 0 11.5 10.1 8.4 8.4 0 0 1-3.1 4.1z" fill="#f4f1e6"/></svg></button>
+    </div>
   </div>
 
   <header class="masthead">
-    <div class="marca">A Nevasca</div>
+    <a class="marca-link" href="/#hoje" aria-label="A Nevasca: voltar à capa"><div class="marca">A Nevasca</div></a>
     <p class="lema">Verdade · Liberdade · Soli Deo Gloria</p>
   </header>
   <div class="faixa-data">
@@ -448,7 +519,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   <main id="conteudo"><section class="capa"><div class="col"><article class="destaque"><p class="kicker azul">Economia</p><h2><a href="/m/ed-2026-12-13-destaque-1.html">Itaú vê 50% de chance de a economia encolher em 2027, e Trabuco começa com PIB em queda de 0,4% no trimestre</a></h2><p>A chance de a economia brasileira encolher em 2027 chegou a 50%, segundo o Itaú. O PIB caiu 0,4% no terceiro trimestre, o mercado prevê crescimento de só 0,71% no ano que vem e inflação acima do teto da meta. É o primeiro teste de Luiz Carlos Trabuco na Fazenda.</p></article><article class="destaque"><p class="kicker azul">Trabalho</p><h2><a href="/m/ed-2026-12-13-destaque-2.html">Gonet pede ao STF que adie a semana de 42 horas, prevista para começar na quarta</a></h2><p>O procurador-geral da República, Paulo Gonet, pediu ao Supremo que adie a primeira etapa do fim da escala seis por um. A jornada de 42 horas e a segunda folga semanal começam na quarta-feira. O tribunal julga as ações das empresas na segunda e na terça, com placar parcial de 4 a 0.</p></article><article class="destaque"><p class="kicker azul">Impostos</p><h2><a href="/m/ed-2026-12-13-destaque-3.html">Taxa da internet vai à sanção de Lula, e estudo do setor prevê que serviço de R$ 114 passe a custar R$ 125</a></h2><p>Está nas mãos de Lula a chamada taxa da internet, uma contribuição de 5% sobre a receita das grandes plataformas digitais. Estudo encomendado pelo setor prevê que serviços como entrega e transporte por aplicativo fiquem perto de 9% a 10% mais caros em 2027. A cobrança começa em abril.</p></article></div><div class="col centro"><article class="manchete"><p class="kicker">Planalto</p><h1><a href="/m/ed-2026-12-13-manchete.html">Lula segura anúncio de ministros até voltar do G20 e chama o MDB para a articulação política</a></h1><p class="fina">Isnaldo Bulhões é convidado para as Relações Institucionais e Kassab para as Cidades; mapa do Planalto reserva até 11 pastas ao centrão, mas só Trabuco e Alckmin estão oficializados</p><figure class="foto"><img src="/img/ed-2026-12-13/manchete.jpg" alt="Luiz Inácio Lula da Silva durante pronunciamento no Palácio do Planalto, em foto de arquivo."><figcaption>Luiz Inácio Lula da Silva durante pronunciamento no Palácio do Planalto, em foto de arquivo. <span>Ricardo Stuckert/PR</span></figcaption></figure><div class="texto"><p>O presidente Lula (PT) adiou neste sábado (12) o anúncio dos ministros do seu quarto mandato para depois da cúpula do G20, nos Estados Unidos. A decisão foi comunicada numa transmissão ao vivo nas redes sociais conduzida pelo deputado André Janones (Rede-MG), na qual a expectativa era a divulgação de cerca de dez nomes, segundo a Revista Oeste. Nenhum nome foi revelado. Na véspera, em reuniões no Palácio da Alvorada, Lula já tinha convidado o líder do MDB na Câmara, Isnaldo Bulhões (AL), para a Secretaria de Relações Institucionais, a pasta que cuida da articulação com o Congresso, e o presidente do PSD, Gilberto Kassab, para o Ministério das Cidades, segundo a Gazeta do Povo, a CNN Brasil e a Folha de S.Paulo. Mesmo assim, só dois nomes do primeiro escalão de 2027 estão oficializados: o banqueiro Luiz Carlos Trabuco, na Fazenda, e o vice-presidente Geraldo Alckmin (PSB), no novo Ministério da Segurança Pública. O restante depende de conversas que o próprio presidente admitiu não ter terminado, inclusive dentro do PT. &quot;E também vou começar a discutir no PT&quot;, disse Lula na live, segundo a Gazeta do Povo.</p><p>Na transmissão, Lula explicou o adiamento com o argumento de que anunciar agora deixaria insatisfeitos os que não fossem escolhidos, e disse que não queria anunciar e logo em seguida viajar, o que chamou de algo muito ruim da parte dele, segundo a Gazeta do Povo. Afirmou que já conversou com vários partidos e que alguns nomes estão certos, enquanto outros ainda precisam ser discutidos com as legendas. Segundo o Estadão, ele disse que, ao voltar, termina de montar o governo e anuncia de uma vez os partidos aliados e os ministros do PT. &quot;Gente que vai entrar fica feliz, gente que vai sair fica triste&quot;, afirmou, de acordo com o BPMoney. O presidente embarca neste domingo (13) para Doral, na região de Miami, onde ocorre o encontro de líderes do G20 na segunda-feira (14) e na terça-feira (15). A volta ao Brasil está prevista para a madrugada de quarta-feira (16), segundo a Revista Oeste. Para esse mesmo dia, segundo a Folha de S.Paulo, Lula marcou a reunião em que receberá os indicados do MDB para formalizar os convites. A ideia, repetida por ele na live, é fechar a equipe na semana do retorno. A posse do novo mandato está marcada para 5 de janeiro de 2027.</p><p>O que já se sabe sobre a nova Esplanada saiu, em boa parte, das reuniões de sexta-feira (11) no Alvorada. Lula recebeu a cúpula do MDB, com o presidente do partido, Baleia Rossi, Isnaldo Bulhões e os senadores Eduardo Braga (AM) e Marcelo Castro (PI), e indicou aceitar o nome de Isnaldo para as Relações Institucionais, segundo a Folha. A CNN Brasil afirma que o convite foi oficializado no mesmo dia. O MDB também indicou Renan Filho (AL), derrotado na disputa pelo governo de Alagoas, para os Transportes, e o deputado eleito Jader Filho (PA) para as Comunicações; a Revista Oeste registra que Lula sinalizou concordância com os três nomes. Na mesma rodada, Kassab chegou acompanhado do senador Otto Alencar (PSD-BA) e do deputado Domingos Neto (PSD-CE). Segundo a Folha, os convites foram aceitos ali: Kassab para as Cidades e Domingos Neto, segundo aliados, para a Agricultura. A Gazeta do Povo atribui o convite a Kassab a aliados do presidente, e a Oeste diz que os dois aceitaram. Do lado do PT, Lula também convidou o deputado Reginaldo Lopes (MG), amigo de Janones, para a Secretaria de Comunicação Social, a Secom, segundo a CNN Brasil e a Gazeta do Povo. Nenhum desses nomes foi anunciado oficialmente. Os únicos oficializados até aqui são Trabuco, cuja aceitação o Planalto informou em 26 de novembro, e Alckmin.</p></div></article></div><div class="col"><aside class="editorial"><div class="selo"><span>Editorial</span><em>Opinião do jornal</em></div><h2><a href="/m/ed-2026-12-13-editorial.html">Editorial: Ninguém pode servir a dois senhores</a></h2><p>Na transmissão deste sábado, o presidente Lula não anunciou nenhum ministro, mas deixou uma frase que vale mais do que a lista inteira. Aos partidos que vão ocupar a Esplanada a partir de janeiro, avisou que terão de entregar os votos de toda a bancada: se não vai entregar, não participa. Ninguém pode acusar o presidente de falta de franqueza. Ele está montando, com cargos, uma maioria no Congresso, e disse o preço em voz alta. A conta, segundo as reportagens da semana, fica em torno de 40 ministérios, acima do recorde de 39 do segundo governo Dilma, com até 11 pastas reservadas a cinco partidos do centrão. Três deles, União Brasil, Progressistas e Republicanos, pediram voto para Flávio Bolsonaro no segundo turno de outubro. Dois meses depois, estão na fila do Alvorada. A pergunta que o eleitor desses partidos tem direito de fazer é simples: em nome de quem, afinal, eles vão votar em Brasília?</p></aside></div></section><section class="secao"><h3>Política</h3><div class="grade4"><article><p class="kicker azul">Senado</p><h4><a href="/m/ed-2026-12-13-politica-1.html">Alcolumbre declara o Senado instituição científica e tenta tirar gastos do limite do arcabouço</a></h4><p>Davi Alcolumbre assinou em novembro um ato que classifica o Senado como instituição científica, como a Fiocruz e a Embrapa. Com isso, a Casa quer tirar do limite do arcabouço fiscal gastos pagos com dinheiro que ela mesma arrecada. O pedido já está com o relator do Orçamento de 2027.</p></article><article><p class="kicker azul">STF</p><h4><a href="/m/ed-2026-12-13-politica-2.html">Moraes vota por 11 anos de prisão para Tagliaferro, e defesa leva o caso de novo à OEA</a></h4><p>Alexandre de Moraes votou para condenar Eduardo Tagliaferro, ex-assessor do TSE, a 11 anos e 4 meses de prisão. O julgamento virtual vai até a próxima sexta. Neste sábado, a defesa pediu à OEA que barre o anúncio da pena enquanto não se analisa a parcialidade do ministro.</p></article><article><p class="kicker azul">STF</p><h4><a href="/m/ed-2026-12-13-politica-3.html">Mendonça acusa Dino de &quot;mais uma tentativa de intimidação&quot; e se emociona ao falar em enfrentar poderosos</a></h4><p>O ministro André Mendonça chamou de tentativa de intimidação o pedido de Flávio Dino para investigar o Instituto Iter, que ele fundou. Num evento em São Paulo, se emocionou ao falar em enfrentar poderosos. Agora cabe a Edson Fachin decidir se o caso vai ao plenário do Supremo.</p></article><article><p class="kicker azul">Câmara</p><h4><a href="/m/ed-2026-12-13-politica-4.html">Hugo Motta abre 11 pontos sobre Luiz Philippe em pesquisa com eleitores sobre o comando da Câmara</a></h4><p>Pesquisa do Grupo Gerp mostra Hugo Motta com 39% e Luiz Philippe de Orleans e Bragança, do PL, com 28% na disputa pela presidência da Câmara. Foram ouvidos eleitores, mas quem vota são os 513 deputados, em 1º de fevereiro. Na rodada anterior, Nikolas Ferreira liderava.</p></article></div></section><div class="wrap"><div class="anuncio"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2999691612248366" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true"></ins></div></div><section class="secao"><h3>Mundo</h3><div class="grade4"><article><p class="kicker azul">G20</p><h4><a href="/m/ed-2026-12-13-mundo-1.html">Trump recebe o G20 no próprio resort, sem a África do Sul e com Lavrov no lugar de Putin</a></h4><p>Donald Trump abre na segunda-feira, em seu resort de golfe perto de Miami, a cúpula do G20. A África do Sul ficou de fora, Putin mandou o chanceler Lavrov e a Ucrânia não foi convidada. Diplomatas e analistas esperam acordos bilaterais, mas não uma declaração final assinada por todos.</p></article><article><p class="kicker azul">Ucrânia</p><h4><a href="/m/ed-2026-12-13-mundo-2.html">Rússia diz ter derrubado 892 drones ucranianos em uma noite; Moscou relata mais de 600 rumo à capital</a></h4><p>A Rússia afirma ter abatido 892 drones ucranianos entre sexta e sábado. Segundo o prefeito de Moscou, mais de 600 voaram em direção à capital. Aeroportos da capital fecharam por algumas horas. O ataque ocorreu um dia depois de Trump anunciar tréguas de fim de ano e uma troca de mais de 3 mil prisioneiros.</p></article><article><p class="kicker azul">América Latina</p><h4><a href="/m/ed-2026-12-13-mundo-3.html">Londres estuda confiscar bens argentinos para compensar petroleiras punidas por Milei nas Malvinas</a></h4><p>O governo britânico estuda proibir empresas de cumprir as sanções argentinas e permitir o confisco de bens da Argentina no Reino Unido. A disputa é pelo petróleo do campo Sea Lion, ao norte das Malvinas. Milei já denunciou 32 executivos de petroleiras e pressiona o Congresso a endurecer as punições.</p></article><article><p class="kicker azul">EUA</p><h4><a href="/m/ed-2026-12-13-mundo-4.html">Trump sanciona verba até 19 de março e deixa a briga do orçamento para um Congresso de maioria democrata</a></h4><p>Trump sancionou neste sábado a lei que mantém o governo americano funcionando até 19 de março. O Senado aprovou o texto horas antes do prazo, depois que um pacote maior caiu. A próxima rodada será com os democratas no comando do Congresso, que querem usar a verba para frear a guerra com o Irã.</p></article></div></section><div class="wrap"><div class="anuncio"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2999691612248366" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true"></ins></div></div><section class="secao"><h3>Cultura &amp; Games</h3><div class="grade4"><article><p class="kicker azul">Cinema</p><h4><a href="/m/ed-2026-12-13-cultura-1.html">Duna: Parte Três chega aos cinemas com a pior nota da trilogia e pega Vingadores na mesma semana</a></h4><p>Duna: Parte Três estreia no Brasil na quinta-feira com a nota mais baixa da trilogia. Um dia antes chega Vingadores: Doutor Destino, que ainda não foi visto pela crítica. Analistas americanos preveem o melhor dezembro nos cinemas em anos.</p></article></div></section><section class="secao"><h3>Tecnologia</h3><div class="grade4"><article><p class="kicker azul">Tecnologia</p><h4><a href="/m/ed-2026-12-13-tecnologia-1.html">Meta tira do WhatsApp assistente de startup avaliada em US$ 10 bilhões, mas poupa o Brasil</a></h4><p>A Meta vai retirar do WhatsApp, na segunda-feira, o assistente de inteligência artificial da startup Instinct. O corte vale para quase todo o mundo. Brasil, Europa e Turquia ficam de fora.</p></article></div></section><section class="secao"><h3>Negócios</h3><div class="grade4"><article><p class="kicker azul">Negócios</p><h4><a href="/m/ed-2026-12-13-negocios-1.html">Netflix tira a Copa da Fox e leva os Mundiais de 2030 e 2034 nos EUA por mais de US$ 3,7 bilhões</a></h4><p>A Netflix ficou com os direitos das Copas do Mundo de 2030 e 2034 nos Estados Unidos. O valor estimado vai de 3,75 a 4 bilhões de dólares. A Fox perdeu o torneio e reclamou da assinatura paga.</p></article></div></section><section class="secao"><h3>Marketing &amp; Publicidade</h3><div class="grade4"><article><p class="kicker azul">Marketing &amp; Publicidade</p><h4><a href="/m/ed-2026-12-13-marketing-1.html">Conar manda Omo explicar o &quot;nº 1 do Brasil&quot; depois de queixa da Ypê</a></h4><p>O Conar mandou a Unilever alterar um anúncio de Omo que diz ser o lava-roupas número 1 do Brasil. A queixa veio da Ypê, dona do Tixan. O Conar não mandou tirar a campanha do ar, mas exigiu que o critério fique claro.</p></article></div></section><section class="secao"><h3>Moda</h3><div class="grade4"><article><p class="kicker azul">Moda</p><h4><a href="/m/ed-2026-12-13-moda-1.html">Museu chileno paga US$ 7,2 milhões pelo &quot;vestido da vingança&quot; de Diana e bate recorde</a></h4><p>Um museu de moda de Santiago comprou por 7,2 milhões de dólares o vestido preto que a princesa Diana usou em 1994. É a roupa mais cara já vendida em leilão. A Sotheby&#x27;s esperava no máximo 300 mil dólares.</p></article></div></section><div class="wrap"><div class="anuncio"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2999691612248366" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true"></ins></div></div></main>
 
   <footer>
-    <div class="marca">A Nevasca</div>
+    <a class="marca-link" href="/#hoje" aria-label="A Nevasca: voltar à capa"><div class="marca">A Nevasca</div></a>
     <div class="rodape">
       <div>
         <h5>Linha editorial</h5>
@@ -1419,6 +1490,36 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     try { navigator.clipboard.writeText(url).then(ok, falha); } catch(e){ falha(); }
   });
   document.getElementById("ano").textContent = new Date().getFullYear();
+
+  // ---------- tema (claro / noturno azul / noturno preto) ----------
+  (function(){
+    var COR = {claro:"#fbfaf6", azul:"#1b2a41", preto:"#000000"};
+    function aplicar(t, gravar){
+      if(t === "claro") document.documentElement.removeAttribute("data-tema"); else document.documentElement.setAttribute("data-tema", t);
+      var m = document.querySelector('meta[name="theme-color"]');
+      if(!m){ m = document.createElement("meta"); m.name = "theme-color"; document.head.appendChild(m); }
+      m.content = COR[t];
+      Array.prototype.forEach.call(document.querySelectorAll(".tema-bt"), function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-tema") === t ? "true" : "false"); });
+      if(gravar){ try{ localStorage.setItem("nevasca-tema", t); }catch(e){} }
+    }
+    var atual = document.documentElement.getAttribute("data-tema") || "claro";
+    aplicar(atual, false);
+    document.addEventListener("click", function(ev){
+      var b = ev.target.closest && ev.target.closest(".tema-bt");
+      if(b) aplicar(b.getAttribute("data-tema"), true);
+    });
+  })();
+  // logo: sempre volta para a capa (e sobe ao topo se já estiver nela)
+  document.addEventListener("click", function(ev){
+    var a = ev.target.closest && ev.target.closest("a.marca-link");
+    if(!a) return;
+    var naHome = (location.pathname === "/" || /\/index\.html$/.test(location.pathname)) && !document.body.dataset.artigo;
+    if(naHome){
+      ev.preventDefault();
+      if(location.hash !== "#hoje") location.hash = "#hoje"; else window.scrollTo({top:0, behavior:"smooth"});
+      window.scrollTo(0,0);
+    }
+  });
   window.addEventListener("hashchange", rota);
   rota();
 })();
