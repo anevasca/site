@@ -279,6 +279,8 @@
   .cartao{padding:18px 0;border-bottom:1px solid var(--linha)}
   .cartao h2{font-family:var(--titulo);font-size:26px;line-height:1.15;margin:0 0 8px}
   .cartao.grande{grid-column:1 / -1}
+  .cartao .thumb{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;margin:0 0 10px;background:var(--linha)}
+  .cartao.grande .thumb{aspect-ratio:21/9}
   .cartao.grande h2{font-size:clamp(30px,3.6vw,42px)}
   .fina-c{font-style:italic;font-size:18px;color:#2b2b2b}
   .artigo-pag{max-width:720px;margin:0 auto;padding:28px 0 30px}
@@ -368,6 +370,9 @@
   .ultimas-lista{list-style:none;margin:0;padding:0}
   .ultimas-lista li{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:12px 0;border-bottom:1px solid var(--linha)}
   .ultimas-lista li:last-child{border-bottom:0}
+  .ultimas-lista li.com-foto{grid-template-columns:64px 1fr 112px}
+  .ultimas-lista .ult-foto img{display:block;width:112px;height:76px;object-fit:cover}
+  @media (max-width:520px){ .ultimas-lista li.com-foto{grid-template-columns:52px 1fr 84px} .ultimas-lista .ult-foto img{width:84px;height:60px} }
   .ultimas-lista .hora{font-family:var(--sans);font-weight:800;font-size:15px;color:var(--acento)}
   .ultimas-lista h4{font-family:var(--titulo);font-size:21px;line-height:1.2;margin:0 0 4px;font-weight:700}
   .ultimas-lista p{margin:0;font-size:15.5px;color:#2b2b2b}
@@ -600,7 +605,8 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   }
   function ultimasListaHTML(L){
     return '<ul class="ultimas-lista">' + L.map(function(u){
-      return '<li><span class="hora">'+esc(u.hora||"")+'</span><div><h4>'+(u.urgente?'<span class="selo-urg">Urgente</span>':'')+'<a href="#'+u.id+'">'+esc(u.titulo)+'</a></h4><p>'+esc(u.resumo||u.fina||"")+'</p></div></li>';
+      var ft = u.img && u.img.arquivo ? '<a class="ult-foto" href="#'+u.id+'"><img src="'+esc(u.img.arquivo)+'" alt="'+esc(u.img.legenda||"")+'" loading="lazy"></a>' : '';
+      return '<li'+(ft?' class="com-foto"':'')+'><span class="hora">'+esc(u.hora||"")+'</span><div><h4>'+(u.urgente?'<span class="selo-urg">Urgente</span>':'')+'<a href="#'+u.id+'">'+esc(u.titulo)+'</a></h4><p>'+esc(u.resumo||u.fina||"")+'</p></div>'+ft+'</li>';
     }).join("") + '</ul>';
   }
 
@@ -706,7 +712,8 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     }).join("") + '</section>';
   }
   function cartao(a, grande){
-    return '<article class="cartao'+(grande?" grande":"")+'"><p class="kicker'+(a.editorial?"":" azul")+'">'+esc(a.secao)+'</p><h2><a href="#'+a.id+'">'+esc(a.titulo)+'</a></h2>'+
+    var tem = a.img && a.img.arquivo;
+    return '<article class="cartao'+(grande?" grande":"")+(tem?" com-foto":"")+'">'+(tem?chamadaFoto(a.img, a.id):'')+'<p class="kicker'+(a.editorial?"":" azul")+'">'+esc(a.secao)+'</p><h2><a href="#'+a.id+'">'+esc(a.titulo)+'</a></h2>'+
       (a.fina?'<p class="fina-c">'+esc(a.fina)+'</p>':'')+'<p>'+esc(grande? a.texto[0] : a.texto[0])+'</p>'+
       '<a class="leia" href="#'+a.id+'">Ler matéria completa →</a>'+fontes(a.fontes)+share(a.id, a.titulo)+'</article>';
   }
