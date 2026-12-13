@@ -31,6 +31,7 @@ Regras que só avisam (não travam):
 
 import datetime
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -104,6 +105,18 @@ def validar_materia(item, contexto, checar_fontes=True):
         if n < 2:
             aviso(f"{nome}: tem {n} fonte(s). Confirme se é caso de fonte única "
                   f"permitida (Oeste, Gazeta, grande veículo, fonte oficial, ou pauta própria).")
+    pqi = item.get("porQueImporta")
+    if pqi is not None:
+        if not isinstance(pqi, str) or not pqi.strip():
+            erro(f"{nome}: 'porQueImporta' precisa ser texto não vazio (ou remova o campo)")
+        else:
+            if re.search(r"<[^>]+>|\*\*|\[[^\]]+\]\(", pqi):
+                erro(f"{nome}: 'porQueImporta' deve ser texto puro, sem HTML nem markdown")
+            palavras = len(pqi.split())
+            if palavras < 15 or palavras > 90:
+                aviso(f"{nome}: 'porQueImporta' tem {palavras} palavras (o ideal é de 30 a 70)")
+            if pqi.strip().lower().startswith(("o que isso significa", "por que importa")):
+                aviso(f"{nome}: 'porQueImporta' não precisa repetir o rótulo (O que isso significa); o site já o coloca")
     img = item.get("imagem")
     if isinstance(img, dict):
         arq = img.get("arquivo")

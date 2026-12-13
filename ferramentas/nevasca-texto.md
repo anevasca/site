@@ -69,6 +69,7 @@ Não cortar: citações, nomes próprios, números, ressalvas e o outro lado.
 - Título: regra 1 em uma linha; sem pergunta, sem adjetivo de torcida.
 - Linha fina: o dado ou a tensão que não coube no título.
 - Resumo: 2 a 3 frases, até ~60 palavras, passa no teste do podcast.
+- O que isso significa (campo `porQueImporta`, opcional; o rótulo que o leitor vê é "O que isso significa"): 30 a 70 palavras, análise e não opinião: o que muda e para quem, o que vem a seguir, ou o que o fato revela ao lado do histórico. Não repete o lide, não traz fato fora das fontes e pode faltar quando não houver o que acrescentar.
 - Editorial e coluna: escreva 2 aberturas diferentes (cena real, dado que surpreende ou contradição) e escolha a que faz querer ler a 2ª frase. Firme, simpático, uma tirada no máximo, sem relativizar no final.
 - Posts do X e do WhatsApp: 1ª linha com o fato mais forte; sem pergunta para engajar; no máximo uma hashtag no X; nenhuma no WhatsApp.
 

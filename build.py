@@ -323,6 +323,9 @@ def corpo(artigo):
             blocos.extend(figura(foto) for foto in extra.get("fotos", []))
             if extra.get("intertitulo"):
                 blocos.append(f'<h3>{e(extra["intertitulo"])}</h3>')
+    pqi = (artigo.get("porQueImporta") or "").strip()
+    if pqi:
+        blocos.append(f'<aside class="pqi"><h2>O que isso significa</h2><p>{e(pqi)}</p></aside>')
     fontes = [f'<a href="{e(fonte["url"])}">{e(fonte["nome"])}</a>'
               for fonte in artigo.get("fontes", []) if fonte.get("url")]
     if fontes:
@@ -541,6 +544,8 @@ def main():
         (BASE + "/", hoje_iso),
         (BASE + "/privacidade.html", "2026-12-04"),
         (BASE + "/termos.html", "2026-12-04"),
+        (BASE + "/sobre.html", "2026-12-12"),
+        (BASE + "/contato.html", "2026-12-12"),
     ]
     n = 0
     index = Path("index.html")
