@@ -405,6 +405,71 @@
 .sob-colunas{margin-top:24px;padding-top:20px;border-top:1px solid var(--linha,#ddd)}
 @media(max-width:700px){.sob-manchete{grid-template-columns:1fr}}
 .abaixo-editorial{margin-top:28px;padding-top:22px;border-top:1px solid var(--linha,#ddd)}
+
+  /* ---------- MODO NOTURNO (2 versões) + botão de tema ---------- */
+  .tema-sel{display:inline-flex;gap:6px;align-items:center;margin-left:auto}
+  .tema-bt{width:30px;height:30px;padding:0;border-radius:50%;border:2px solid transparent;background:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;line-height:0}
+  .tema-bt svg{width:30px;height:30px;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(128,128,128,.55)}
+  .tema-bt:hover svg{box-shadow:0 0 0 2px var(--cinza)}
+  .tema-bt[aria-pressed="true"]{border-color:var(--acento)}
+  .tema-bt:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+  a.marca-link{display:block;color:inherit;text-decoration:none}
+  a.marca-link:hover{text-decoration:none}
+
+  html[data-tema="azul"],html[data-tema="preto"]{color-scheme:dark}
+  html[data-tema="azul"]{
+    --papel:#1b2a41; --tinta:#fbfaf6; --cinza:#aeb8c9; --linha:#364a66; --linha-forte:#e9e5d8;
+    --acento:#e6c995; --azul:#a9c4f0; --caixa:#2b4468; --fundo-box:#22344f; --acento-bg:#a3292f; --acento-fg:#fff;
+  }
+  html[data-tema="preto"]{
+    --papel:#000; --tinta:#f4f4f4; --cinza:#a3a3a3; --linha:#2b2b2b; --linha-forte:#f4f4f4;
+    --acento:#e2e2e2; --azul:#d4d4d4; --caixa:#1c1c1c; --fundo-box:#0f0f0f; --acento-bg:#f4f4f4; --acento-fg:#000;
+  }
+  /* textos que tinham cor fixa */
+  html[data-tema] .manchete .fina, html[data-tema] .destaque p, html[data-tema] .grade4 p, html[data-tema] .arq-editorial,
+  html[data-tema] .criterios .fina, html[data-tema] .fina-c, html[data-tema] .artigo-pag .fina, html[data-tema] .ultimas-lista p,
+  html[data-tema] .comente p{color:var(--tinta)}
+  html[data-tema] .pn-card, html[data-tema] .painel-cards div, html[data-tema] .pn-sub, html[data-tema] .pn-cal, html[data-tema] .painel-nota,
+  html[data-tema] .pn-info small, html[data-tema] .pn-nota, html[data-tema] .painel-tab small, html[data-tema] .pn-pos{color:var(--cinza)}
+  html[data-tema] .pn-card span, html[data-tema] .painel-cards span, html[data-tema] .pn-info a, html[data-tema] .pn-dia{color:var(--tinta)}
+  html[data-tema] .pn-h, html[data-tema] .painel-tab th{border-bottom-color:var(--tinta)}
+  /* fundos que eram brancos */
+  html[data-tema] .grafico, html[data-tema] .resumo-txt, html[data-tema] .pn-card, html[data-tema] .pn-cal input,
+  html[data-tema] .arquivo-pag .busca input, html[data-tema] .share .link-manual{background:var(--fundo-box);color:var(--tinta)}
+  html[data-tema] .em-foco{background:var(--fundo-box);box-shadow:0 0 0 12px var(--fundo-box)}
+  html[data-tema] .pn-trilho{background:var(--linha)}
+  html[data-tema] .comente{border-top-color:var(--linha)}
+  html[data-tema] .comente a{background:var(--tinta);color:var(--papel)}
+  html[data-tema] .arquivo-usaid{background:var(--fundo-box);color:var(--tinta);border-top-color:var(--acento)}
+  html[data-tema] .arquivo-usaid-trecho{background:var(--papel);border-color:var(--linha)}
+  /* rótulos e botões que usavam o acento como fundo */
+  html[data-tema] .editorial .selo span, html[data-tema] .artigo-pag .selo span, html[data-tema] .arq-editorial span,
+  html[data-tema] .ouvir-vel, html[data-tema] .resumo-bt, html[data-tema] .urgente, html[data-tema] .selo-urg,
+  html[data-tema] .ouvir-play, html[data-tema] .ouvir-ondas i.on{background:var(--acento-bg);color:var(--acento-fg)}
+  html[data-tema] .ico-play{border-left-color:var(--acento-fg)}
+  html[data-tema] .ico-pausa{border-left-color:var(--acento-fg);border-right-color:var(--acento-fg)}
+  html[data-tema] .urgente a{color:var(--acento-fg)}
+  html[data-tema] .urgente b{background:var(--acento-fg);color:var(--acento-bg)}
+  html[data-tema] .resumo-txt{border-color:var(--acento)}
+  html[data-tema] .baixar-pdf a{background:var(--tinta);color:var(--papel)}
+  /* faixas azuis do site: aviso, coluna em destaque, painel */
+  html[data-tema] .aviso-edicao, html[data-tema] .destaque-coluna, html[data-tema] .pn-campea, html[data-tema] .pn-dia.on{background:var(--caixa);color:var(--tinta);border-color:var(--linha)}
+  html[data-tema="azul"] .destaque-coluna, html[data-tema="azul"] .aviso-edicao{border:1px solid var(--linha)}
+  html[data-tema="preto"] .destaque-coluna, html[data-tema="preto"] .aviso-edicao{border:1px solid var(--linha)}
+  html[data-tema] .destaque-coluna h2 a, html[data-tema] .aviso-edicao a, html[data-tema] .pn-campea b{color:var(--tinta)}
+  html[data-tema] .destaque-coluna .ler{background:var(--tinta);color:var(--papel)}
+  html[data-tema] .rodape-podcast{color:var(--tinta)}
+  /* setas do menu: o degradê acompanha o fundo */
+  html[data-tema] .menu-seta{color:var(--tinta);background:linear-gradient(to right,var(--papel) 55%,transparent)}
+  html[data-tema] .menu-seta.dir{background:linear-gradient(to left,var(--papel) 55%,transparent)}
+  html[data-tema] .colp-card, html[data-tema] .sala-topo, html[data-tema] .artigo-pag .selo.azul span{background:var(--caixa);color:var(--tinta)}
+  html[data-tema] .colp-card, html[data-tema] .sala-topo{border:1px solid var(--linha)}
+  html[data-tema="preto"] .sala-kicker, html[data-tema="preto"] .colp-card .kicker{color:#d0d0d0}
+  html[data-tema="preto"] .destaque-coluna .kicker, html[data-tema="preto"] .pn-campea em{color:#d0d0d0}
+  html[data-tema="preto"] .destaque-coluna .fina, html[data-tema="preto"] .pn-campea{color:#d9d9d9}
+  html[data-tema="preto"] .destaque-coluna .por{color:#a3a3a3}
+  html[data-tema] img{filter:brightness(.9)}
+  html[data-tema] .tema-bt svg, html[data-tema] .ico-play{filter:none}
 </style>
 
 <style>.chamada-especial{margin:1.25rem 0;padding:1rem 1.2rem;border-block:1px solid #77302d}.chamada-especial h2{margin:.3rem 0}</style><!-- Contador de visitas (GoatCounter, sem cookies) -->
@@ -425,6 +490,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     });
   });
 </script>
+<script>(function(){try{var t=localStorage.getItem("nevasca-tema");if(t==="azul"||t==="preto"){document.documentElement.setAttribute("data-tema",t);}}catch(e){}})();</script>
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2999691612248366" crossorigin="anonymous"></script>
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
@@ -444,10 +510,15 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   <div class="topo">
     <span id="topo-data"></span>
     <span><span class="ao-vivo">● Edição do dia</span><span id="topo-atual"></span></span>
+    <div class="tema-sel" role="group" aria-label="Aparência do site">
+      <button type="button" class="tema-bt" data-tema="claro" aria-label="Modo claro (padrão)" title="Modo claro"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#fbfaf6"/><circle cx="16" cy="16" r="5.2" fill="#f2a900"/><g stroke="#f2a900" stroke-width="2" stroke-linecap="round"><path d="M16 5v3M16 24v3M5 16h3M24 16h3M8.2 8.2l2.1 2.1M21.7 21.7l2.1 2.1M8.2 23.8l2.1-2.1M21.7 10.3l2.1-2.1"/></g></svg></button>
+      <button type="button" class="tema-bt" data-tema="azul" aria-label="Modo noturno azul" title="Modo noturno azul"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#1b2a41"/><path d="M20.5 22.6A8.4 8.4 0 0 1 12.1 8.4a7 7 0 1 0 11.5 10.1 8.4 8.4 0 0 1-3.1 4.1z" fill="#f4f1e6"/></svg></button>
+      <button type="button" class="tema-bt" data-tema="preto" aria-label="Modo noturno preto e branco" title="Modo noturno preto"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#000000"/><path d="M20.5 22.6A8.4 8.4 0 0 1 12.1 8.4a7 7 0 1 0 11.5 10.1 8.4 8.4 0 0 1-3.1 4.1z" fill="#f4f1e6"/></svg></button>
+    </div>
   </div>
 
   <header class="masthead">
-    <div class="marca">A Nevasca</div>
+    <a class="marca-link" href="/#hoje" aria-label="A Nevasca: voltar à capa"><div class="marca">A Nevasca</div></a>
     <p class="lema">Verdade · Liberdade · Soli Deo Gloria</p>
   </header>
   <div class="faixa-data">
@@ -461,7 +532,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Manchete · Planalto</p><h1>Lula segura anúncio de ministros até voltar do G20 e chama o MDB para a articulação política</h1><p class="fina">Isnaldo Bulhões é convidado para as Relações Institucionais e Kassab para as Cidades; mapa do Planalto reserva até 11 pastas ao centrão, mas só Trabuco e Alckmin estão oficializados</p><p class="assinatura">Da redação · 2026-12-13</p><figure class="foto"><img src="/img/ed-2026-12-13/manchete.jpg" alt="Luiz Inácio Lula da Silva durante pronunciamento no Palácio do Planalto, em foto de arquivo."><figcaption>Luiz Inácio Lula da Silva durante pronunciamento no Palácio do Planalto, em foto de arquivo. <span>Ricardo Stuckert/PR</span></figcaption></figure><div class="corpo"><p>O presidente Lula (PT) adiou neste sábado (12) o anúncio dos ministros do seu quarto mandato para depois da cúpula do G20, nos Estados Unidos. A decisão foi comunicada numa transmissão ao vivo nas redes sociais conduzida pelo deputado André Janones (Rede-MG), na qual a expectativa era a divulgação de cerca de dez nomes, segundo a Revista Oeste. Nenhum nome foi revelado. Na véspera, em reuniões no Palácio da Alvorada, Lula já tinha convidado o líder do MDB na Câmara, Isnaldo Bulhões (AL), para a Secretaria de Relações Institucionais, a pasta que cuida da articulação com o Congresso, e o presidente do PSD, Gilberto Kassab, para o Ministério das Cidades, segundo a Gazeta do Povo, a CNN Brasil e a Folha de S.Paulo. Mesmo assim, só dois nomes do primeiro escalão de 2027 estão oficializados: o banqueiro Luiz Carlos Trabuco, na Fazenda, e o vice-presidente Geraldo Alckmin (PSB), no novo Ministério da Segurança Pública. O restante depende de conversas que o próprio presidente admitiu não ter terminado, inclusive dentro do PT. &quot;E também vou começar a discutir no PT&quot;, disse Lula na live, segundo a Gazeta do Povo.</p><p>Na transmissão, Lula explicou o adiamento com o argumento de que anunciar agora deixaria insatisfeitos os que não fossem escolhidos, e disse que não queria anunciar e logo em seguida viajar, o que chamou de algo muito ruim da parte dele, segundo a Gazeta do Povo. Afirmou que já conversou com vários partidos e que alguns nomes estão certos, enquanto outros ainda precisam ser discutidos com as legendas. Segundo o Estadão, ele disse que, ao voltar, termina de montar o governo e anuncia de uma vez os partidos aliados e os ministros do PT. &quot;Gente que vai entrar fica feliz, gente que vai sair fica triste&quot;, afirmou, de acordo com o BPMoney. O presidente embarca neste domingo (13) para Doral, na região de Miami, onde ocorre o encontro de líderes do G20 na segunda-feira (14) e na terça-feira (15). A volta ao Brasil está prevista para a madrugada de quarta-feira (16), segundo a Revista Oeste. Para esse mesmo dia, segundo a Folha de S.Paulo, Lula marcou a reunião em que receberá os indicados do MDB para formalizar os convites. A ideia, repetida por ele na live, é fechar a equipe na semana do retorno. A posse do novo mandato está marcada para 5 de janeiro de 2027.</p><p>O que já se sabe sobre a nova Esplanada saiu, em boa parte, das reuniões de sexta-feira (11) no Alvorada. Lula recebeu a cúpula do MDB, com o presidente do partido, Baleia Rossi, Isnaldo Bulhões e os senadores Eduardo Braga (AM) e Marcelo Castro (PI), e indicou aceitar o nome de Isnaldo para as Relações Institucionais, segundo a Folha. A CNN Brasil afirma que o convite foi oficializado no mesmo dia. O MDB também indicou Renan Filho (AL), derrotado na disputa pelo governo de Alagoas, para os Transportes, e o deputado eleito Jader Filho (PA) para as Comunicações; a Revista Oeste registra que Lula sinalizou concordância com os três nomes. Na mesma rodada, Kassab chegou acompanhado do senador Otto Alencar (PSD-BA) e do deputado Domingos Neto (PSD-CE). Segundo a Folha, os convites foram aceitos ali: Kassab para as Cidades e Domingos Neto, segundo aliados, para a Agricultura. A Gazeta do Povo atribui o convite a Kassab a aliados do presidente, e a Oeste diz que os dois aceitaram. Do lado do PT, Lula também convidou o deputado Reginaldo Lopes (MG), amigo de Janones, para a Secretaria de Comunicação Social, a Secom, segundo a CNN Brasil e a Gazeta do Povo. Nenhum desses nomes foi anunciado oficialmente. Os únicos oficializados até aqui são Trabuco, cuja aceitação o Planalto informou em 26 de novembro, e Alckmin.</p><p>Os convites seguem um mapa que o Planalto fechou com o centrão no início do mês. Segundo apuração da CNN Brasil publicada em 2 de dezembro e retomada pela InfoMoney, cinco partidos devem comandar até 11 ministérios: três para o MDB e dois para cada um dos outros quatro, PSD, União Brasil, Progressistas e Republicanos. Três deles, União Brasil, PP e Republicanos, apoiaram Flávio Bolsonaro (PL) no segundo turno da eleição presidencial, lembra a InfoMoney. Na live, Lula defendeu as alianças com antigos adversários. Disse que o PT elegeu 70 deputados federais e nove senadores, número que pode chegar a dez, o que não basta para governar, e que &quot;a aliança tem que ser feita com os contrários&quot;, segundo a Revista Oeste. Também cobrou fidelidade dos partidos que entrarem no governo: eles terão de entregar os votos de toda a bancada. &quot;Se não vai entregar, não participa&quot;, afirmou, de acordo com o Estadão. Lula ainda disse que, no governo dele, ministro não tem política própria, qualquer que seja o partido, e que demitirá imediatamente quem passar a responder por acusação de corrupção, inclusive indicados para empresas públicas, segundo o BPMoney e a Oeste. Com a criação das pastas da Segurança Pública e dos Idosos, a Esplanada deve chegar a 40 ministérios em 2027, acima do recorde de 39 do segundo governo Dilma Rousseff, segundo a Revista Oeste e a Gazeta do Povo. O PT ficaria com cerca de um quarto das pastas, calcula a Oeste.</p><h3 class="subsecao">Quem está cotado</h3><p>Fora o MDB e o PSD, os nomes do centrão ainda aparecem como cotados. Pela União Brasil, o líder na Câmara, Pedro Lucas Fernandes (MA), é o nome para a Integração e Desenvolvimento Regional, e o deputado Moses Rodrigues (CE), para o Turismo; a CNN Brasil informou que Lula sinalizou concordância depois de reunião com o presidente do partido, Antonio Rueda. Pedro Lucas recusou o Ministério das Comunicações no terceiro mandato. O PP deve ficar com o Esporte, com Cláudio Cajado (BA), relator do arcabouço fiscal, e com o Desenvolvimento, Indústria, Comércio e Serviços, com Aguinaldo Ribeiro (PB), próximo do presidente da Câmara, Hugo Motta (Republicanos-PB). O Republicanos quer manter Portos e Aeroportos e ganhar a Pesca: a CNN apontou disputa pela primeira entre o atual ministro, Silvio Costa Filho (PE), e Anderson Pomini, presidente da Autoridade Portuária de Santos, e o Estadão lista Pomini para Portos e Murilo Galdino para a Pesca. O presidente do Senado, Davi Alcolumbre (União-AP), abriu mão de indicar ministros em troca de indicações na Embratur, na Codevasf e no Banco do Brasil, segundo a CNN. A InfoMoney relata ainda a discussão do modelo de &quot;porteira fechada&quot;, em que o partido indica também secretários e órgãos vinculados à pasta, e a regra de que ministros não ficam se a bancada votar sistematicamente contra o governo. Nada disso foi oficializado.</p><p>No PT, o quadro também é de nomes acertados, mas não anunciados. Camilo Santana (CE), líder do partido no Senado, está acertado para a Casa Civil, e Benedita da Silva (RJ), para a nova pasta da pessoa idosa, segundo a Folha; a Oeste chama a pasta de Ministério dos Idosos, e o Estadão, de Longevidade. A Oeste e o Estadão apontam Rui Costa (BA) para Minas e Energia e listam como cotados Gleisi Hoffmann (PR) para o Desenvolvimento Social, Marcelo Freixo (RJ) para os Direitos Humanos e o governador reeleito do Piauí, Rafael Fonteles, para a Educação; ele teria de renunciar ao cargo. O Estadão inclui ainda Alexandre Padilha na Saúde e Guilherme Boulos (PSOL) na Secretaria-Geral. Janones não será ministro: segundo Lula, ele prefere seguir na Câmara e comandar o chamado Exército de Lula, a rede de apoiadores nas redes sociais, que Janones diz começar a funcionar plenamente em 6 de janeiro. A entrega da articulação política ao MDB enfrentou resistência petista. Em reunião na terça-feira (8), deputados do PT criticaram a perda da pasta e defenderam a permanência do atual ministro, José Guimarães (PT-CE), segundo a IstoÉ; a InfoMoney relata críticas internas ao presidente do partido, Edinho Silva, que conduziu as negociações. Segundo a Folha, a resistência foi superada principalmente pela atuação de Edinho. Guimarães, que desistiu de disputar o Senado pelo Ceará a pedido de Lula, pode ficar sem mandato, observa a CNN. O PT também disputava com o PSD o Ministério das Cidades, que abriga o Minha Casa, Minha Vida. A líder do governo no Senado, Teresa Leitão (PT-PE), disse ao jornal O Globo que os ministros do centrão terão de seguir o programa de Lula: &quot;O ministro não tem vida própria&quot;, segundo a Revista Oeste.</p><h3 class="subsecao">O que muda no Congresso</h3><p>Se confirmada, a escolha de Isnaldo será a primeira vez em 17 anos que Lula entrega a articulação política a um partido que não é o PT, segundo a CNN Brasil; o último caso foi o do PTB, entre 2007 e 2009, com Walfrido dos Mares Guia e José Múcio Monteiro. O Estadão observa que o MDB não ocupava essa função desde o governo Dilma. O deputado alagoano tem o apoio de Hugo Motta e de Davi Alcolumbre, segundo a CNN e a InfoMoney. Na live, Lula agradeceu aos dois presidentes do Congresso e disse que, sem eles, o ajuste fiscal não teria sido aprovado, segundo o Estadão; o Congresso promulgou a emenda do ajuste na sexta-feira (11), como A Nevasca registrou na edição de ontem. A nova legislatura começa com a eleição da Mesa da Câmara em 1º de fevereiro de 2027, por voto secreto. Motta busca a reeleição com o apoio de 15 partidos que somam 361 deputados, PT incluído, segundo a Gazeta do Povo; são precisos 257 votos para vencer no primeiro turno. O PL, que terá a maior bancada, com 121 deputados, ainda não decidiu se entra no bloco de Motta. O deputado Luiz Philippe de Orleans e Bragança (PL-SP) anunciou em novembro candidatura própria com aval, segundo ele, do presidente do partido, Valdemar Costa Neto, e o senador Flávio Bolsonaro disse que não apoiará a permanência de Motta, segundo a Gazeta. No Senado, o PL lançou Rogério Marinho (RN) contra a reeleição de Alcolumbre, segundo o Jornal de Brasília. Para o analista Caio Junqueira, da CNN Brasil, a aproximação do centrão com o governo tem como objetivo conter o avanço do PL no Congresso.</p><p>A oposição critica o tamanho da Esplanada desde que a previsão de 40 ministérios veio a público, em novembro. O líder do PL na Câmara, Sóstenes Cavalcante (RJ), disse que Lula &quot;confundiu o Palácio do Planalto com o palácio de um sultão&quot; e lembrou que Jair Bolsonaro governou com no máximo 23 ministérios, segundo a Gazeta do Povo. Rogério Marinho, líder da oposição no Senado, publicou uma sátira inspirada em Ali Babá e os 40 ladrões. Até o fechamento desta edição, as fontes consultadas não registravam reação de líderes da oposição ao adiamento anunciado neste sábado. A criação das novas pastas ainda depende do Congresso: o Executivo terá de editar medida provisória ou enviar projeto de lei, e a Segurança Pública depende da promulgação da PEC da Segurança, segundo a Gazeta do Povo. Antes disso, Lula cumpre a agenda em Doral, onde estão previstas reuniões bilaterais com os presidentes da China, do Canadá e do México, além de um encontro com cerca de 15 dirigentes sindicais americanos, segundo a Revista Oeste. A edição de ontem já registrou que ele viaja sem encontro marcado com Donald Trump. Na volta, a lista de nomes que ficou na gaveta neste sábado terá de passar pela reunião com o MDB de quarta-feira (16) e pelas conversas internas do PT, que o próprio presidente disse ainda não ter começado.</p><p class="fontes">Fontes: <a href="https://www.gazetadopovo.com.br/republica/lula-deixa-anuncio-de-novos-ministros-para-depois-da-cupula-do-g20/">Gazeta do Povo</a>, <a href="https://revistaoeste.com/politica/lula-adia-anuncio-de-novos-ministros-para-depois-do-g-20-nos-eua/">Revista Oeste</a>, <a href="https://revistaoeste.com/politica/lula-deve-anunciar-cerca-de-10-ministros-neste-sabado/">Revista Oeste</a>, <a href="https://www.terra.com.br/noticias/brasil/politica/lula-adia-anuncios-de-ministros-e-diz-que-so-confirmara-nomes-apos-retornar-de-viagem-aos-eua,f8c4beb32beb8e0ae7bd4f77bfce80b8nn8ccrlt.html">Estadão (via Terra)</a>, <a href="https://www.em.com.br/politica/2026/12/7553462-lula-convida-kassab-para-o-ministerio-das-cidades-e-acerta-espaco-do-mdb-e-psd-no-governo.html">Folha de S.Paulo (via Estado de Minas)</a>, <a href="https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/lula-convida-isnaldo-para-sri-e-reginaldo-lopes-para-secom-dizem-aliados/">CNN Brasil</a>, <a href="https://www.cnnbrasil.com.br/politica/planalto-fecha-mapa-de-ministerios-com-centrao-que-deve-comandar-11-pastas/">CNN Brasil</a>, <a href="https://www.infomoney.com.br/politica/lula-enfrenta-pressao-do-pt-mas-centrao-deve-ficar-com-11-ministerios-em-2027/">InfoMoney</a>, <a href="https://bpmoney.com.br/politica/lula-termina-live-sem-anuncio-ministros-definicao-proxima-semana/">BPMoney</a>, <a href="https://istoe.com.br/lula-mdb-articulacao-politica-isnaldo-bulhoes-2026">IstoÉ</a>, <a href="https://revistaoeste.com/politica/ministro-do-centrao-nao-vai-ter-vida-propria-diz-lider-do-governo-no-senado/">Revista Oeste</a>, <a href="https://www.gazetadopovo.com.br/republica/deputado-do-pl-lanca-candidatura-propria-para-disputar-comando-da-camara-em-2027/">Gazeta do Povo</a>, <a href="https://www.gazetadopovo.com.br/republica/lideres-da-oposicao-criticam-esplanada-com-40-ministerios-no-lula-4/">Gazeta do Povo</a>, <a href="https://jornaldebrasilia.com.br/noticias/politica-e-poder/pl-mantem-indefinicao-sobre-presidencia-da-camara-em-meio-a-racha-sobre-apoio-a-motta/">Jornal de Brasília</a>, <a href="https://www.cnnbrasil.com.br/politica/analise-lula-atrai-centrao-para-tentar-isolar-pl/">CNN Brasil</a></p></div></article></main>
 
   <footer>
-    <div class="marca">A Nevasca</div>
+    <a class="marca-link" href="/#hoje" aria-label="A Nevasca: voltar à capa"><div class="marca">A Nevasca</div></a>
     <div class="rodape">
       <div>
         <h5>Linha editorial</h5>
@@ -1432,6 +1503,36 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     try { navigator.clipboard.writeText(url).then(ok, falha); } catch(e){ falha(); }
   });
   document.getElementById("ano").textContent = new Date().getFullYear();
+
+  // ---------- tema (claro / noturno azul / noturno preto) ----------
+  (function(){
+    var COR = {claro:"#fbfaf6", azul:"#1b2a41", preto:"#000000"};
+    function aplicar(t, gravar){
+      if(t === "claro") document.documentElement.removeAttribute("data-tema"); else document.documentElement.setAttribute("data-tema", t);
+      var m = document.querySelector('meta[name="theme-color"]');
+      if(!m){ m = document.createElement("meta"); m.name = "theme-color"; document.head.appendChild(m); }
+      m.content = COR[t];
+      Array.prototype.forEach.call(document.querySelectorAll(".tema-bt"), function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-tema") === t ? "true" : "false"); });
+      if(gravar){ try{ localStorage.setItem("nevasca-tema", t); }catch(e){} }
+    }
+    var atual = document.documentElement.getAttribute("data-tema") || "claro";
+    aplicar(atual, false);
+    document.addEventListener("click", function(ev){
+      var b = ev.target.closest && ev.target.closest(".tema-bt");
+      if(b) aplicar(b.getAttribute("data-tema"), true);
+    });
+  })();
+  // logo: sempre volta para a capa (e sobe ao topo se já estiver nela)
+  document.addEventListener("click", function(ev){
+    var a = ev.target.closest && ev.target.closest("a.marca-link");
+    if(!a) return;
+    var naHome = (location.pathname === "/" || /\/index\.html$/.test(location.pathname)) && !document.body.dataset.artigo;
+    if(naHome){
+      ev.preventDefault();
+      if(location.hash !== "#hoje") location.hash = "#hoje"; else window.scrollTo({top:0, behavior:"smooth"});
+      window.scrollTo(0,0);
+    }
+  });
   window.addEventListener("hashchange", rota);
   rota();
 })();

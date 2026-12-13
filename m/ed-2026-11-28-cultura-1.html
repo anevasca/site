@@ -405,6 +405,71 @@
 .sob-colunas{margin-top:24px;padding-top:20px;border-top:1px solid var(--linha,#ddd)}
 @media(max-width:700px){.sob-manchete{grid-template-columns:1fr}}
 .abaixo-editorial{margin-top:28px;padding-top:22px;border-top:1px solid var(--linha,#ddd)}
+
+  /* ---------- MODO NOTURNO (2 versões) + botão de tema ---------- */
+  .tema-sel{display:inline-flex;gap:6px;align-items:center;margin-left:auto}
+  .tema-bt{width:30px;height:30px;padding:0;border-radius:50%;border:2px solid transparent;background:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;line-height:0}
+  .tema-bt svg{width:30px;height:30px;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(128,128,128,.55)}
+  .tema-bt:hover svg{box-shadow:0 0 0 2px var(--cinza)}
+  .tema-bt[aria-pressed="true"]{border-color:var(--acento)}
+  .tema-bt:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+  a.marca-link{display:block;color:inherit;text-decoration:none}
+  a.marca-link:hover{text-decoration:none}
+
+  html[data-tema="azul"],html[data-tema="preto"]{color-scheme:dark}
+  html[data-tema="azul"]{
+    --papel:#1b2a41; --tinta:#fbfaf6; --cinza:#aeb8c9; --linha:#364a66; --linha-forte:#e9e5d8;
+    --acento:#e6c995; --azul:#a9c4f0; --caixa:#2b4468; --fundo-box:#22344f; --acento-bg:#a3292f; --acento-fg:#fff;
+  }
+  html[data-tema="preto"]{
+    --papel:#000; --tinta:#f4f4f4; --cinza:#a3a3a3; --linha:#2b2b2b; --linha-forte:#f4f4f4;
+    --acento:#e2e2e2; --azul:#d4d4d4; --caixa:#1c1c1c; --fundo-box:#0f0f0f; --acento-bg:#f4f4f4; --acento-fg:#000;
+  }
+  /* textos que tinham cor fixa */
+  html[data-tema] .manchete .fina, html[data-tema] .destaque p, html[data-tema] .grade4 p, html[data-tema] .arq-editorial,
+  html[data-tema] .criterios .fina, html[data-tema] .fina-c, html[data-tema] .artigo-pag .fina, html[data-tema] .ultimas-lista p,
+  html[data-tema] .comente p{color:var(--tinta)}
+  html[data-tema] .pn-card, html[data-tema] .painel-cards div, html[data-tema] .pn-sub, html[data-tema] .pn-cal, html[data-tema] .painel-nota,
+  html[data-tema] .pn-info small, html[data-tema] .pn-nota, html[data-tema] .painel-tab small, html[data-tema] .pn-pos{color:var(--cinza)}
+  html[data-tema] .pn-card span, html[data-tema] .painel-cards span, html[data-tema] .pn-info a, html[data-tema] .pn-dia{color:var(--tinta)}
+  html[data-tema] .pn-h, html[data-tema] .painel-tab th{border-bottom-color:var(--tinta)}
+  /* fundos que eram brancos */
+  html[data-tema] .grafico, html[data-tema] .resumo-txt, html[data-tema] .pn-card, html[data-tema] .pn-cal input,
+  html[data-tema] .arquivo-pag .busca input, html[data-tema] .share .link-manual{background:var(--fundo-box);color:var(--tinta)}
+  html[data-tema] .em-foco{background:var(--fundo-box);box-shadow:0 0 0 12px var(--fundo-box)}
+  html[data-tema] .pn-trilho{background:var(--linha)}
+  html[data-tema] .comente{border-top-color:var(--linha)}
+  html[data-tema] .comente a{background:var(--tinta);color:var(--papel)}
+  html[data-tema] .arquivo-usaid{background:var(--fundo-box);color:var(--tinta);border-top-color:var(--acento)}
+  html[data-tema] .arquivo-usaid-trecho{background:var(--papel);border-color:var(--linha)}
+  /* rótulos e botões que usavam o acento como fundo */
+  html[data-tema] .editorial .selo span, html[data-tema] .artigo-pag .selo span, html[data-tema] .arq-editorial span,
+  html[data-tema] .ouvir-vel, html[data-tema] .resumo-bt, html[data-tema] .urgente, html[data-tema] .selo-urg,
+  html[data-tema] .ouvir-play, html[data-tema] .ouvir-ondas i.on{background:var(--acento-bg);color:var(--acento-fg)}
+  html[data-tema] .ico-play{border-left-color:var(--acento-fg)}
+  html[data-tema] .ico-pausa{border-left-color:var(--acento-fg);border-right-color:var(--acento-fg)}
+  html[data-tema] .urgente a{color:var(--acento-fg)}
+  html[data-tema] .urgente b{background:var(--acento-fg);color:var(--acento-bg)}
+  html[data-tema] .resumo-txt{border-color:var(--acento)}
+  html[data-tema] .baixar-pdf a{background:var(--tinta);color:var(--papel)}
+  /* faixas azuis do site: aviso, coluna em destaque, painel */
+  html[data-tema] .aviso-edicao, html[data-tema] .destaque-coluna, html[data-tema] .pn-campea, html[data-tema] .pn-dia.on{background:var(--caixa);color:var(--tinta);border-color:var(--linha)}
+  html[data-tema="azul"] .destaque-coluna, html[data-tema="azul"] .aviso-edicao{border:1px solid var(--linha)}
+  html[data-tema="preto"] .destaque-coluna, html[data-tema="preto"] .aviso-edicao{border:1px solid var(--linha)}
+  html[data-tema] .destaque-coluna h2 a, html[data-tema] .aviso-edicao a, html[data-tema] .pn-campea b{color:var(--tinta)}
+  html[data-tema] .destaque-coluna .ler{background:var(--tinta);color:var(--papel)}
+  html[data-tema] .rodape-podcast{color:var(--tinta)}
+  /* setas do menu: o degradê acompanha o fundo */
+  html[data-tema] .menu-seta{color:var(--tinta);background:linear-gradient(to right,var(--papel) 55%,transparent)}
+  html[data-tema] .menu-seta.dir{background:linear-gradient(to left,var(--papel) 55%,transparent)}
+  html[data-tema] .colp-card, html[data-tema] .sala-topo, html[data-tema] .artigo-pag .selo.azul span{background:var(--caixa);color:var(--tinta)}
+  html[data-tema] .colp-card, html[data-tema] .sala-topo{border:1px solid var(--linha)}
+  html[data-tema="preto"] .sala-kicker, html[data-tema="preto"] .colp-card .kicker{color:#d0d0d0}
+  html[data-tema="preto"] .destaque-coluna .kicker, html[data-tema="preto"] .pn-campea em{color:#d0d0d0}
+  html[data-tema="preto"] .destaque-coluna .fina, html[data-tema="preto"] .pn-campea{color:#d9d9d9}
+  html[data-tema="preto"] .destaque-coluna .por{color:#a3a3a3}
+  html[data-tema] img{filter:brightness(.9)}
+  html[data-tema] .tema-bt svg, html[data-tema] .ico-play{filter:none}
 </style>
 
 <style>.chamada-especial{margin:1.25rem 0;padding:1rem 1.2rem;border-block:1px solid #77302d}.chamada-especial h2{margin:.3rem 0}</style><!-- Contador de visitas (GoatCounter, sem cookies) -->
@@ -425,6 +490,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     });
   });
 </script>
+<script>(function(){try{var t=localStorage.getItem("nevasca-tema");if(t==="azul"||t==="preto"){document.documentElement.setAttribute("data-tema",t);}}catch(e){}})();</script>
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2999691612248366" crossorigin="anonymous"></script>
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
@@ -444,10 +510,15 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   <div class="topo">
     <span id="topo-data"></span>
     <span><span class="ao-vivo">● Edição do dia</span><span id="topo-atual"></span></span>
+    <div class="tema-sel" role="group" aria-label="Aparência do site">
+      <button type="button" class="tema-bt" data-tema="claro" aria-label="Modo claro (padrão)" title="Modo claro"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#fbfaf6"/><circle cx="16" cy="16" r="5.2" fill="#f2a900"/><g stroke="#f2a900" stroke-width="2" stroke-linecap="round"><path d="M16 5v3M16 24v3M5 16h3M24 16h3M8.2 8.2l2.1 2.1M21.7 21.7l2.1 2.1M8.2 23.8l2.1-2.1M21.7 10.3l2.1-2.1"/></g></svg></button>
+      <button type="button" class="tema-bt" data-tema="azul" aria-label="Modo noturno azul" title="Modo noturno azul"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#1b2a41"/><path d="M20.5 22.6A8.4 8.4 0 0 1 12.1 8.4a7 7 0 1 0 11.5 10.1 8.4 8.4 0 0 1-3.1 4.1z" fill="#f4f1e6"/></svg></button>
+      <button type="button" class="tema-bt" data-tema="preto" aria-label="Modo noturno preto e branco" title="Modo noturno preto"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#000000"/><path d="M20.5 22.6A8.4 8.4 0 0 1 12.1 8.4a7 7 0 1 0 11.5 10.1 8.4 8.4 0 0 1-3.1 4.1z" fill="#f4f1e6"/></svg></button>
+    </div>
   </div>
 
   <header class="masthead">
-    <div class="marca">A Nevasca</div>
+    <a class="marca-link" href="/#hoje" aria-label="A Nevasca: voltar à capa"><div class="marca">A Nevasca</div></a>
     <p class="lema">Verdade · Liberdade · Soli Deo Gloria</p>
   </header>
   <div class="faixa-data">
@@ -461,7 +532,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Cultura &amp; Games · Entrevista</p><h1>Reverendo Jeferson, de Tupã: “Nós, cristãos, temos um sério problema de memória”</h1><p class="fina">A entrevista completa do pastor da Igreja Presbiteriana de Tupã, gravada antes do culto de Ação de Graças: da origem bíblica da data ao recado final ao leitor.</p><p class="assinatura">Da redação · 2026-11-28</p><figure class="foto"><img src="/img/ed-2026-11-28/pastor-entrevista.jpg" alt="O Reverendo Jeferson Alfredo Pereira, pastor da Igreja Presbiteriana de Tupã, no púlpito da igreja."><figcaption>O Reverendo Jeferson Alfredo Pereira, pastor da Igreja Presbiteriana de Tupã, no púlpito da igreja. <span>Foto: Junior Neves</span></figcaption></figure><div class="corpo"><p>O Reverendo Jeferson Alfredo Pereira, pastor da Igreja Presbiteriana de Tupã, conversou com Junior Neves, editor do A Nevasca, em 24 de novembro, dois dias antes do culto de Ação de Graças da igreja. A reportagem especial de 26 de novembro usou trechos dessa conversa. Esta é a entrevista completa, editada para leitura: cortamos repetições e digressões, sem mudar o sentido das respostas.</p><p><strong>Junior Neves:</strong> Qual é a origem bíblica de separar um dia para dar graças a Deus?</p><p><strong>Reverendo Jeferson:</strong> A origem bíblica para agradecer ao Senhor por todas as coisas não nasce no Novo Testamento, vem do Antigo. O povo de Israel tinha festas solenes, como a Festa dos Tabernáculos. Eram celebrações de gratidão, e o Salmo 100 já fala disso: “Entrai por suas portas com ações de graças”. No Novo Testamento, o apóstolo Paulo escreve, em 1 Tessalonicenses 5.18: “Em tudo dai graças, porque esta é a vontade de Deus em Cristo Jesus para convosco”. Então a origem bíblica é dupla: cerimonial no Antigo Testamento e, na Nova Aliança, um mandamento ético do Senhor para vivermos em constante gratidão.</p><p><strong>Reverendo Jeferson:</strong> Gosto de pensar no sétimo dia, quando Deus descansa: o próprio Deus, olhando tudo o que fez, e tudo era muito bom. Nós separamos um dia específico no ano para agradecer, para tentar, naquele dia, ter uma cosmovisão diferente: não reclamar, não murmurar. É estar preparado para uma celebração de agradecimento, e isso faz muito bem ao cristão.</p><p><strong>Junior Neves:</strong> Os peregrinos que celebraram a primeira Ação de Graças nos Estados Unidos, em 1621, vinham da tradição puritana e calvinista. O que essa herança tem a ver com a Igreja Presbiteriana do Brasil hoje?</p><p><strong>Reverendo Jeferson:</strong> Tem tudo a ver, porque a gente é uma cepa da mesma raiz. Os peregrinos de 1621 eram herdeiros da Reforma calvinista. Eles entendiam que toda a vida era vivida sob um lema: coram Deo, “diante de Deus”. As bênçãos, materiais ou espirituais, vinham sempre da mão soberana de Deus. Aquela celebração não era simplesmente um festival de colheita. Era o reconhecimento de que, mesmo depois de um inverno devastador, a sobrevivência e a provisão eram dádivas imerecidas do Criador.</p><p><strong>Reverendo Jeferson:</strong> Para nós, hoje, isso é herança, porque é a nossa cosmovisão. A teologia do pacto, que nós seguimos, está baseada na soberania de Deus e nos ensina que não somos donos do nosso destino nem daquilo que possuímos. O Senhor é soberano e dono de tudo, e somos agradecidos por Ele colocar as coisas em nossas mãos, como bons mordomos. Celebrar a Ação de Graças é, portanto, um ato de resistência contra a autossuficiência, aquele “cara, olha como eu sou bom, olha como eu conquistei, olha tudo isso que eu tenho”. A gente faz o contrário: agradece ao Senhor, como aqueles peregrinos agradeceram, e depende dele dia após dia, como eles dependiam.</p><p><strong>Junior Neves:</strong> O senhor mencionou o carpe diem. Ele não seria simplesmente curtir a vida?</p><p><strong>Reverendo Jeferson:</strong> Se a gente o divorciar do coram Deo, sim. Pense na faca com que você passa manteiga no pão: se você a divorcia da sua ética, do seu cristianismo, pode matar alguém com ela. Então o carpe diem, divorciado do coram Deo, dessa dependência e dessa gratidão ao Senhor por tudo, se torna libertinagem. A linha entre liberdade e libertinagem é muito tênue, e é o Espírito Santo de Deus, na nossa vida, que nos faz discernir. Cada dia é uma nova oportunidade de fazer, para a glória de Deus, o que eu não fiz ontem. Outra coisa importante da Igreja Presbiteriana do Brasil: quer comamos, quer bebamos, quer façamos qualquer outra coisa, tudo se faça para a glória de Deus. Coram Deo.</p><p><strong>Junior Neves:</strong> Os puritanos não guardavam o Natal, mas guardavam dias de ação de graças. Como a Igreja Reformada separa uma coisa da outra?</p><p><strong>Reverendo Jeferson:</strong> Quando falamos dos puritanos, não podemos nos basear só no que aquele povo fazia naquela época. Eles são um bom exemplo, são nossos peregrinos e antepassados, mas não é só isso que forma a Igreja. A Igreja é constituída da Palavra de Deus, da cultura e da história através dos tempos. Hoje o Natal não é apenas a celebração do nascimento de Cristo: virou luzes, música e comércio. Os puritanos não guardavam o Natal, primeiro, porque não tinham informações exatas sobre o nascimento de Cristo. E eu penso que preferiam agradecer em um dia específico do ano e viver todos os dias o nascimento de Cristo, em vez de agradecer em um só dia e não ter um coração grato nos outros. Essa é a grande diferença entre a Ação de Graças e o Natal.</p><p><strong>Reverendo Jeferson:</strong> Para nós, hoje, é mais comum porque há uma certa liberdade cultural. Temos irmãos que têm árvore de Natal, presentes e decoração, e outros que, como os puritanos do passado, não celebram o Natal. Estão todos em comunhão. Lembro como se fosse ontem: cheguei à igreja depois do Natal, olhei para uma criança e perguntei o que ela tinha dado de presente. A mãe puxou a criança, olhou nos meus olhos e disse: “Pastor, nós não celebramos o Natal lá em casa”. Fiquei constrangido, mas é uma liberdade da pessoa não trocar presentes nesse dia. Nós trocamos porque, de novo, eu penso que a ação de graças em novembro ecoa no Natal, em 25 de dezembro: temos um coração grato porque lembramos o nascimento do nosso Salvador.</p><p><strong>Reverendo Jeferson:</strong> Hoje temos um Natal muito comercial e um Dia de Ação de Graças muito familiar. Mesmo quem não vai à igreja na quinta-feira, de alguma maneira lembra da data e, no almoço, no jantar ou no fim de semana seguinte, agradece a Deus.</p><p><strong>Junior Neves:</strong> Quem não guarda o Natal não estaria adotando um pensamento judaizante?</p><p><strong>Reverendo Jeferson:</strong> Na minha visão, bem pequena, e deixe-me fazer um comparativo perigoso: os fariseus eram um partido judeu que guardava as leis de Deus. No afã de guardar, criaram inúmeras outras leis sobre leis, e hoje, quando se fala em fariseu, não se lembra de alguém que quer defender a Palavra de Deus, mas de alguém religioso. Os puritanos também foram mal interpretados durante muitos anos. No afã de fazer tudo para Deus, buscavam base concreta na Palavra, e para a comemoração do Natal não havia nada ali. Por isso eu não acho que seja judaizante. Judaizante seria, por exemplo, quem hoje, na Páscoa, come ervas amargas e assa o cordeiro, algo do Antigo Testamento que, na Nova Aliança, não existe mais.</p><p><strong>Reverendo Jeferson:</strong> A interpretação puritana era que a Ação de Graças não estava acima do nascimento de Cristo, mas era um dia que se podia separar sem a consciência pesada de perguntar se foi naquele dia que Jesus nasceu ou se é certo trocar presentes. Os puritanos tinham muito esse pensamento de comunhão e, de novo, o coram Deo: glorificar o Senhor em tudo o que se faz.</p><p><strong>Junior Neves:</strong> O Catecismo de Heidelberg chama a vida cristã de vida de gratidão. Por que ter um dia especial, se agradecer deveria ser todos os dias?</p><p><strong>Reverendo Jeferson:</strong> Quando Zacarias Ursino escreveu o Catecismo de Heidelberg, ele propôs que a nossa vida inteira fosse de gratidão, lembrada todos os dias. O Dia de Ação de Graças nada mais é do que a ênfase, o ápice dessa vida de gratidão. Nesse dia a gente para e lembra de todos os outros dias do ano em que já viveu em gratidão, comendo, bebendo e trabalhando para a glória de Deus, e agradece. O catecismo é uma orientação para que a gente não esqueça. Nós, cristãos, temos um sério problema de memória: a gente esquece muito rápido das bênçãos de Deus e lembra constantemente das dificuldades. Mas não podemos deixar de lado esse dia, porque nele a gente, solenemente, de modo muito cuidadoso com esse termo, para e lembra, em comunhão, como igreja.</p><p><strong>Junior Neves:</strong> Então o dia tem um efeito simbólico?</p><p><strong>Reverendo Jeferson:</strong> Tem um efeito de apontar: olha, nossa vida deve ser assim. Nem todo dia a gente acorda agradecendo. Tem dia que acorda apressado, tem dia que acorda doente, e nem todos sabem ser gratos em tudo. Dar graças a Deus por todas as coisas é algo que o Espírito Santo faz no coração de cada um. E, quanto mais velho a gente vai ficando, e aqui cuidado com o termo, quanto mais vovô eu vou ficando, mais crítico eu fico. Isso é complicado. Por isso o catecismo nos lembra de ter uma vida inteira de gratidão.</p><p><strong>Junior Neves:</strong> Há quanto tempo a Igreja Presbiteriana de Tupã realiza o culto de Ação de Graças? Tem alguma história marcante dessa celebração?</p><p><strong>Reverendo Jeferson:</strong> Nossa igreja celebra o culto de Ação de Graças há, no mínimo, quatro anos, que é o tempo em que eu estou pastoreando aqui. Não sei se, nos 77 anos da igreja, houve outra época com esse bom costume, mas, desde que cheguei a Tupã, o conselho deliberou celebrar o dia de maneira especial. O momento mais marcante é o da famosa Mesa da Comunhão, que ecoa várias vezes durante o ano e nasceu da Ação de Graças. A cada ano temos a oportunidade de testemunhar, e os irmãos ficam esperando uns dos outros o que cada um tem para contar.</p><p><strong>Reverendo Jeferson:</strong> Neste ano tivemos algo muito grande: um irmão que enfrentou um câncer. Foram mais de 30 dias de tratamento, indo e voltando, com a igreja e os irmãos orando por ele. Quando ele chegou e testemunhou que estava curado, foi tremendo. Fica a gratidão a Deus, que permite uma doença grave dessas e cura por meio do tratamento, da constância e da disposição de seguir o tratamento. A gente sabe que é a mão do Senhor fazendo. Não temos uma única história do culto de Ação de Graças, mas a cada celebração anual temos ótimas histórias marcantes, que guardamos no coração.</p><p><strong>Junior Neves:</strong> Ou seja, o culto celebra as bênçãos que Deus fez na vida da igreja?</p><p><strong>Reverendo Jeferson:</strong> Isso. Ele celebra a gratidão, e não só a do ano: são 77 anos em que a gente entende que Deus mantém as nossas portas abertas. Nos últimos quatro anos, separamos um dia e um culto para dizer ao Senhor que Ele tem sido muito bom conosco.</p><p><strong>Junior Neves:</strong> Como vai ser o culto de quinta-feira? (Pergunta feita antes do culto, realizado em 26 de novembro.)</p><p><strong>Reverendo Jeferson:</strong> Começa às 19h30. Não temos um tema específico. O culto reúne toda a nossa Igreja Presbiteriana do Brasil em Tupã, hoje com aproximadamente 26 famílias convidadas. O texto base provavelmente será 1 Tessalonicenses 5.18, “Em tudo dai graças”, que é a convocação de Paulo ao povo de Deus, com coração grato. Logo após o culto temos a Mesa da Comunhão: cada família traz um prato, e as famílias que não podem contribuir são abençoadas pelas demais. É um momento de sorriso, de felicidade. O culto é mais enxuto, menor que o culto solene de domingo, para haver tempo da celebração depois e dos testemunhos que sempre compartilhamos durante a mesa.</p><p><strong>Junior Neves:</strong> Num ano difícil para muitas famílias, o que significa agradecer a Deus mesmo assim?</p><p><strong>Reverendo Jeferson:</strong> A Igreja Presbiteriana do Brasil em Tupã tem pregado constantemente, nos 52 domingos do ano, a respeito da fé em Deus. Não temos escondido o que a Palavra do Senhor nos promete: dias ainda mais difíceis. Os dias são difíceis, o amor tem esfriado. A nossa esperança é que celebrações como essa reanimem a nossa fé, fortaleçam os joelhos trôpegos e as mãos fracas. Esse é um dia especial para olharmos de novo para o Senhor, e não para os problemas.</p><p><strong>Reverendo Jeferson:</strong> Não é fazer de conta, do tipo “deixa eu fazer de conta aqui, porque daqui a pouco volto para casa, e lá é de verdade”. Às vezes o culto é tão bom que a gente não quer voltar para casa, porque lá em casa a louça ainda está na pia do domingo ao meio-dia. Mas, quando celebramos a Ação de Graças, celebramos na fé de que o Senhor vai cuidar do seu povo. O pão nosso de cada dia Ele nos dá hoje, cuida do seu povo, abraça o seu povo. Ainda que os dias sejam difíceis e possam ficar mais difíceis antes da volta de Cristo, a nossa esperança é que o Senhor guardará o seu povo até aquele grande dia.</p><p><strong>Junior Neves:</strong> Para uma pessoa que não é cristã e vê esse dia como uma festa americana, o que o senhor diria?</p><p><strong>Reverendo Jeferson:</strong> Eu diria que a gente não importa dos americanos somente coisas ruins, e que o que celebramos aqui não vem deles. A Ação de Graças vem da Palavra de Deus, das Sagradas Escrituras. Não vem somente do povo puritano. É o nosso respirar de todos os dias, porque, como diz o Catecismo de Heidelberg, a nossa vida é uma vida de gratidão. Por isso eu convido quem talvez não compreenda, ou não concorde com essa festa americana, a estar conosco no culto, às 19h30, a ouvir a Palavra de Deus e, quem sabe, o Espírito Santo o convença de que agradecer é muito melhor do que reclamar.</p><p><strong>Junior Neves:</strong> Que mensagem o senhor deixaria para o leitor do A Nevasca?</p><p><strong>Reverendo Jeferson:</strong> Existe um Deus todo-poderoso, eterno e misericordioso, que merece a nossa gratidão. Merece que a gente pare e diga: “Senhor, muito obrigado”. Mesmo que a gente não O conheça profundamente, mesmo que não O conheça o suficiente, e para alguns leitores pode ser assim, precisamos parar e dizer: “Senhor, muito obrigado, de verdade, por todas as bênçãos que o Senhor tem nos dado”.</p><p>A Nevasca agradece ao Reverendo Jeferson pela entrevista e pela generosidade com que recebeu o jornal.</p></div></article></main>
 
   <footer>
-    <div class="marca">A Nevasca</div>
+    <a class="marca-link" href="/#hoje" aria-label="A Nevasca: voltar à capa"><div class="marca">A Nevasca</div></a>
     <div class="rodape">
       <div>
         <h5>Linha editorial</h5>
@@ -1432,6 +1503,36 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     try { navigator.clipboard.writeText(url).then(ok, falha); } catch(e){ falha(); }
   });
   document.getElementById("ano").textContent = new Date().getFullYear();
+
+  // ---------- tema (claro / noturno azul / noturno preto) ----------
+  (function(){
+    var COR = {claro:"#fbfaf6", azul:"#1b2a41", preto:"#000000"};
+    function aplicar(t, gravar){
+      if(t === "claro") document.documentElement.removeAttribute("data-tema"); else document.documentElement.setAttribute("data-tema", t);
+      var m = document.querySelector('meta[name="theme-color"]');
+      if(!m){ m = document.createElement("meta"); m.name = "theme-color"; document.head.appendChild(m); }
+      m.content = COR[t];
+      Array.prototype.forEach.call(document.querySelectorAll(".tema-bt"), function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-tema") === t ? "true" : "false"); });
+      if(gravar){ try{ localStorage.setItem("nevasca-tema", t); }catch(e){} }
+    }
+    var atual = document.documentElement.getAttribute("data-tema") || "claro";
+    aplicar(atual, false);
+    document.addEventListener("click", function(ev){
+      var b = ev.target.closest && ev.target.closest(".tema-bt");
+      if(b) aplicar(b.getAttribute("data-tema"), true);
+    });
+  })();
+  // logo: sempre volta para a capa (e sobe ao topo se já estiver nela)
+  document.addEventListener("click", function(ev){
+    var a = ev.target.closest && ev.target.closest("a.marca-link");
+    if(!a) return;
+    var naHome = (location.pathname === "/" || /\/index\.html$/.test(location.pathname)) && !document.body.dataset.artigo;
+    if(naHome){
+      ev.preventDefault();
+      if(location.hash !== "#hoje") location.hash = "#hoje"; else window.scrollTo({top:0, behavior:"smooth"});
+      window.scrollTo(0,0);
+    }
+  });
   window.addEventListener("hashchange", rota);
   rota();
 })();

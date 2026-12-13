@@ -405,6 +405,71 @@
 .sob-colunas{margin-top:24px;padding-top:20px;border-top:1px solid var(--linha,#ddd)}
 @media(max-width:700px){.sob-manchete{grid-template-columns:1fr}}
 .abaixo-editorial{margin-top:28px;padding-top:22px;border-top:1px solid var(--linha,#ddd)}
+
+  /* ---------- MODO NOTURNO (2 versões) + botão de tema ---------- */
+  .tema-sel{display:inline-flex;gap:6px;align-items:center;margin-left:auto}
+  .tema-bt{width:30px;height:30px;padding:0;border-radius:50%;border:2px solid transparent;background:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;line-height:0}
+  .tema-bt svg{width:30px;height:30px;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(128,128,128,.55)}
+  .tema-bt:hover svg{box-shadow:0 0 0 2px var(--cinza)}
+  .tema-bt[aria-pressed="true"]{border-color:var(--acento)}
+  .tema-bt:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+  a.marca-link{display:block;color:inherit;text-decoration:none}
+  a.marca-link:hover{text-decoration:none}
+
+  html[data-tema="azul"],html[data-tema="preto"]{color-scheme:dark}
+  html[data-tema="azul"]{
+    --papel:#1b2a41; --tinta:#fbfaf6; --cinza:#aeb8c9; --linha:#364a66; --linha-forte:#e9e5d8;
+    --acento:#e6c995; --azul:#a9c4f0; --caixa:#2b4468; --fundo-box:#22344f; --acento-bg:#a3292f; --acento-fg:#fff;
+  }
+  html[data-tema="preto"]{
+    --papel:#000; --tinta:#f4f4f4; --cinza:#a3a3a3; --linha:#2b2b2b; --linha-forte:#f4f4f4;
+    --acento:#e2e2e2; --azul:#d4d4d4; --caixa:#1c1c1c; --fundo-box:#0f0f0f; --acento-bg:#f4f4f4; --acento-fg:#000;
+  }
+  /* textos que tinham cor fixa */
+  html[data-tema] .manchete .fina, html[data-tema] .destaque p, html[data-tema] .grade4 p, html[data-tema] .arq-editorial,
+  html[data-tema] .criterios .fina, html[data-tema] .fina-c, html[data-tema] .artigo-pag .fina, html[data-tema] .ultimas-lista p,
+  html[data-tema] .comente p{color:var(--tinta)}
+  html[data-tema] .pn-card, html[data-tema] .painel-cards div, html[data-tema] .pn-sub, html[data-tema] .pn-cal, html[data-tema] .painel-nota,
+  html[data-tema] .pn-info small, html[data-tema] .pn-nota, html[data-tema] .painel-tab small, html[data-tema] .pn-pos{color:var(--cinza)}
+  html[data-tema] .pn-card span, html[data-tema] .painel-cards span, html[data-tema] .pn-info a, html[data-tema] .pn-dia{color:var(--tinta)}
+  html[data-tema] .pn-h, html[data-tema] .painel-tab th{border-bottom-color:var(--tinta)}
+  /* fundos que eram brancos */
+  html[data-tema] .grafico, html[data-tema] .resumo-txt, html[data-tema] .pn-card, html[data-tema] .pn-cal input,
+  html[data-tema] .arquivo-pag .busca input, html[data-tema] .share .link-manual{background:var(--fundo-box);color:var(--tinta)}
+  html[data-tema] .em-foco{background:var(--fundo-box);box-shadow:0 0 0 12px var(--fundo-box)}
+  html[data-tema] .pn-trilho{background:var(--linha)}
+  html[data-tema] .comente{border-top-color:var(--linha)}
+  html[data-tema] .comente a{background:var(--tinta);color:var(--papel)}
+  html[data-tema] .arquivo-usaid{background:var(--fundo-box);color:var(--tinta);border-top-color:var(--acento)}
+  html[data-tema] .arquivo-usaid-trecho{background:var(--papel);border-color:var(--linha)}
+  /* rótulos e botões que usavam o acento como fundo */
+  html[data-tema] .editorial .selo span, html[data-tema] .artigo-pag .selo span, html[data-tema] .arq-editorial span,
+  html[data-tema] .ouvir-vel, html[data-tema] .resumo-bt, html[data-tema] .urgente, html[data-tema] .selo-urg,
+  html[data-tema] .ouvir-play, html[data-tema] .ouvir-ondas i.on{background:var(--acento-bg);color:var(--acento-fg)}
+  html[data-tema] .ico-play{border-left-color:var(--acento-fg)}
+  html[data-tema] .ico-pausa{border-left-color:var(--acento-fg);border-right-color:var(--acento-fg)}
+  html[data-tema] .urgente a{color:var(--acento-fg)}
+  html[data-tema] .urgente b{background:var(--acento-fg);color:var(--acento-bg)}
+  html[data-tema] .resumo-txt{border-color:var(--acento)}
+  html[data-tema] .baixar-pdf a{background:var(--tinta);color:var(--papel)}
+  /* faixas azuis do site: aviso, coluna em destaque, painel */
+  html[data-tema] .aviso-edicao, html[data-tema] .destaque-coluna, html[data-tema] .pn-campea, html[data-tema] .pn-dia.on{background:var(--caixa);color:var(--tinta);border-color:var(--linha)}
+  html[data-tema="azul"] .destaque-coluna, html[data-tema="azul"] .aviso-edicao{border:1px solid var(--linha)}
+  html[data-tema="preto"] .destaque-coluna, html[data-tema="preto"] .aviso-edicao{border:1px solid var(--linha)}
+  html[data-tema] .destaque-coluna h2 a, html[data-tema] .aviso-edicao a, html[data-tema] .pn-campea b{color:var(--tinta)}
+  html[data-tema] .destaque-coluna .ler{background:var(--tinta);color:var(--papel)}
+  html[data-tema] .rodape-podcast{color:var(--tinta)}
+  /* setas do menu: o degradê acompanha o fundo */
+  html[data-tema] .menu-seta{color:var(--tinta);background:linear-gradient(to right,var(--papel) 55%,transparent)}
+  html[data-tema] .menu-seta.dir{background:linear-gradient(to left,var(--papel) 55%,transparent)}
+  html[data-tema] .colp-card, html[data-tema] .sala-topo, html[data-tema] .artigo-pag .selo.azul span{background:var(--caixa);color:var(--tinta)}
+  html[data-tema] .colp-card, html[data-tema] .sala-topo{border:1px solid var(--linha)}
+  html[data-tema="preto"] .sala-kicker, html[data-tema="preto"] .colp-card .kicker{color:#d0d0d0}
+  html[data-tema="preto"] .destaque-coluna .kicker, html[data-tema="preto"] .pn-campea em{color:#d0d0d0}
+  html[data-tema="preto"] .destaque-coluna .fina, html[data-tema="preto"] .pn-campea{color:#d9d9d9}
+  html[data-tema="preto"] .destaque-coluna .por{color:#a3a3a3}
+  html[data-tema] img{filter:brightness(.9)}
+  html[data-tema] .tema-bt svg, html[data-tema] .ico-play{filter:none}
 </style>
 
 <style>.chamada-especial{margin:1.25rem 0;padding:1rem 1.2rem;border-block:1px solid #77302d}.chamada-especial h2{margin:.3rem 0}</style><!-- Contador de visitas (GoatCounter, sem cookies) -->
@@ -425,6 +490,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     });
   });
 </script>
+<script>(function(){try{var t=localStorage.getItem("nevasca-tema");if(t==="azul"||t==="preto"){document.documentElement.setAttribute("data-tema",t);}}catch(e){}})();</script>
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2999691612248366" crossorigin="anonymous"></script>
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
@@ -444,10 +510,15 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   <div class="topo">
     <span id="topo-data"></span>
     <span><span class="ao-vivo">● Edição do dia</span><span id="topo-atual"></span></span>
+    <div class="tema-sel" role="group" aria-label="Aparência do site">
+      <button type="button" class="tema-bt" data-tema="claro" aria-label="Modo claro (padrão)" title="Modo claro"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#fbfaf6"/><circle cx="16" cy="16" r="5.2" fill="#f2a900"/><g stroke="#f2a900" stroke-width="2" stroke-linecap="round"><path d="M16 5v3M16 24v3M5 16h3M24 16h3M8.2 8.2l2.1 2.1M21.7 21.7l2.1 2.1M8.2 23.8l2.1-2.1M21.7 10.3l2.1-2.1"/></g></svg></button>
+      <button type="button" class="tema-bt" data-tema="azul" aria-label="Modo noturno azul" title="Modo noturno azul"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#1b2a41"/><path d="M20.5 22.6A8.4 8.4 0 0 1 12.1 8.4a7 7 0 1 0 11.5 10.1 8.4 8.4 0 0 1-3.1 4.1z" fill="#f4f1e6"/></svg></button>
+      <button type="button" class="tema-bt" data-tema="preto" aria-label="Modo noturno preto e branco" title="Modo noturno preto"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#000000"/><path d="M20.5 22.6A8.4 8.4 0 0 1 12.1 8.4a7 7 0 1 0 11.5 10.1 8.4 8.4 0 0 1-3.1 4.1z" fill="#f4f1e6"/></svg></button>
+    </div>
   </div>
 
   <header class="masthead">
-    <div class="marca">A Nevasca</div>
+    <a class="marca-link" href="/#hoje" aria-label="A Nevasca: voltar à capa"><div class="marca">A Nevasca</div></a>
     <p class="lema">Verdade · Liberdade · Soli Deo Gloria</p>
   </header>
   <div class="faixa-data">
@@ -461,7 +532,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Economia · Economia</p><h1>Itaú vê 50% de chance de a economia encolher em 2027, e Trabuco começa com PIB em queda de 0,4% no trimestre</h1><p class="fina">Mercado corta a previsão de crescimento do ano que vem para 0,71% e eleva a de inflação para 5,32%; com a Selic em 13,75%, economistas falam em risco de estagflação</p><p class="assinatura">Da redação · 2026-12-13</p><figure class="foto"><img src="/img/ed-2026-12-13/destaque-1.jpg" alt="Luiz Carlos Trabuco fala no almoço anual da Febraban de 1º de dezembro de 2026, em foto de arquivo."><figcaption>Luiz Carlos Trabuco fala no almoço anual da Febraban de 1º de dezembro de 2026, em foto de arquivo. <span>Paulo Pinto/Agência Brasil</span></figcaption></figure><div class="corpo"><p>A chance de a economia brasileira encolher em 2027 subiu de 41% para 50%, segundo relatório do Itaú divulgado em novembro e citado pela Gazeta do Povo neste sábado (12). Pela mesma conta, a probabilidade pode chegar a 60% se o Banco Central voltar a subir a Selic, hoje em 13,75% ao ano. O mercado também piorou as projeções: no boletim Focus de segunda-feira (7), a previsão de crescimento do PIB em 2027 caiu de 0,9% para 0,71%, e a de inflação subiu de 5,19% para 5,32%. Atividade fraca com preços em alta é o que os economistas chamam de estagflação, e a palavra voltou às análises de bancos e consultorias. A Gazeta trata o quadro como o primeiro grande teste de Luiz Carlos Trabuco, que assume o Ministério da Fazenda em janeiro, no lugar de Dario Durigan. Em análise publicada também neste sábado, a Revista Oeste ouviu economista que considera real o risco de recessão no país.</p><p>O ponto de partida é o PIB do terceiro trimestre, divulgado pelo IBGE em 2 de dezembro. A economia recuou 0,4% em relação ao trimestre anterior, a primeira queda nessa comparação desde o segundo trimestre de 2021, segundo a Agência Brasil. O peso maior veio dos serviços, que caíram 0,4%, algo que não acontecia desde o segundo trimestre de 2020: o comércio recuou 1,3%, informação e comunicação, 2,3%, e administração pública, 0,4%. A indústria subiu 1% e a agropecuária, 0,6%. Pelo lado de quem gasta, o consumo das famílias caiu 0,1% e o investimento, medido pela formação bruta de capital fixo, 0,7%; o consumo do governo subiu 0,3%. A taxa de investimento ficou em 16,8% do PIB, abaixo dos 17,1% do mesmo período de 2025. Em quatro trimestres, a alta foi de 2%, a menor desde o início de 2021, segundo o IBGE. Na sexta-feira (11), o Banco Central informou que seu índice de atividade, o IBC-Br, considerado uma prévia do PIB, subiu 0,1% em outubro, de acordo com a Agência Brasil.</p><p>Mesmo com a desaceleração, o Copom, o comitê de política monetária do Banco Central, manteve a Selic em 13,75% na quarta-feira (9), por unanimidade e pela segunda reunião seguida. O comunicado citou uma desaceleração da atividade doméstica &quot;mais acentuada&quot; e expectativas de inflação mais altas, pediu &quot;serenidade e cautela&quot; e não sinalizou o próximo passo, segundo a Agência Brasil. A taxa ficou em 15% de junho de 2025 a março de 2026 e caiu em cinco reuniões até chegar ao nível atual. Ouvido pela Oeste, o economista e cientista político Luis Carlos Burbano Zambrano afirmou que o primeiro impacto dos juros altos recai sobre a atividade e o emprego. Ele lembrou que o Caged registrou saldo de apenas 3.271 vagas formais em outubro, o menor para o mês desde o início da série, em 2020. Citou também dados do Banco Central de setembro: o endividamento das famílias com o sistema financeiro chegava perto de 50% da renda de 12 meses, e o pagamento das dívidas consumia cerca de 29% da renda. Segundo ele, os juros nominais do setor público somaram cerca de R$ 1,216 trilhão nos 12 meses até outubro, 9,03% do PIB, e a contenção de R$ 59 bilhões em gastos prevista para 2027 enfrenta dificuldades.</p><p>Os economistas ouvidos pela Gazeta divergem no tamanho do problema, mas não na direção. Para Mônica Araújo, economista-chefe da InvestSmart XP, o risco de estagflação cresce, embora o tamanho do choque e as medidas do início do novo mandato possam suavizá-lo ou revertê-lo. Ela lista cinco fontes de inflação persistente: o El Niño, o custo de energia e combustíveis por causa da geopolítica, o debate sobre o fim da escala 6x1, a oscilação do dólar e a transição para o novo imposto sobre consumo. As economistas do Itaú Natália Cotarelli e Marina Garrido atribuem a queda nas previsões de crescimento a menos estímulo fiscal e ao efeito defasado dos juros altos. Sérgio Samuel dos Santos, do Sistema Ailos, disse que o modelo baseado em crédito, consumo e gasto público chegou ao limite, com famílias e empresas endividadas. Gustavo Sung, da Suno Research, prevê 2027 como um ano de ajustes, com o fim de estímulos, o fim de subsídios a combustíveis e novas regras do ICMS pressionando preços. Gesner de Oliveira, professor da FGV e sócio da Go Associados, resumiu o dilema: a atividade fraca pede juros menores, mas a inflação teimosa limita os cortes. A dívida bruta chegou a 83,7% do PIB em outubro, a maior desde março de 2021, segundo o Banco Central. A Gazeta compara o momento ao fim do governo Dilma Rousseff, em 2015 e 2016.</p><h3 class="subsecao">O que vem agora</h3><p>Trabuco toma posse em janeiro com a meta de inflação descumprida: o Focus prevê IPCA de 5,18% em 2026, acima do teto de 4,5%, e de 5,32% em 2027. O mercado espera que a Selic termine o ano que vem em 13%, só três quartos de ponto abaixo do nível atual. Para 2026, a projeção de crescimento está em 1,7%; o próprio Banco Central reduziu a sua para 1,8% em setembro. Os especialistas ouvidos pela Gazeta dizem que aumentar impostos não resolve e recomendam controle de gastos e revisão de benefícios e isenções fiscais, o que exigirá negociação do novo ministro com o presidente Lula e com o Congresso. Sem esse ajuste, alertam, o país seguirá com juros altos, inflação persistente e estagnação. Gesner de Oliveira disse que uma política fiscal mais responsável e previsível é essencial para ancorar as expectativas. O próximo boletim Focus sai na segunda-feira (14), e a próxima leitura do PIB, referente ao quarto trimestre, só será divulgada pelo IBGE em 2027.</p><p class="fontes">Fontes: <a href="https://www.gazetadopovo.com.br/economia/estagflacao-primeiro-desafio-trabuco-fazenda/">Gazeta do Povo</a>, <a href="https://revistaoeste.com/economia/risco-de-recessao-no-brasil-e-real/">Revista Oeste</a>, <a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge">Agência Brasil (PIB)</a>, <a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-da-inflacao-para-518-em-2026">Agência Brasil (Focus)</a>, <a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida">Agência Brasil (Copom)</a></p></div></article></main>
 
   <footer>
-    <div class="marca">A Nevasca</div>
+    <a class="marca-link" href="/#hoje" aria-label="A Nevasca: voltar à capa"><div class="marca">A Nevasca</div></a>
     <div class="rodape">
       <div>
         <h5>Linha editorial</h5>
@@ -1432,6 +1503,36 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     try { navigator.clipboard.writeText(url).then(ok, falha); } catch(e){ falha(); }
   });
   document.getElementById("ano").textContent = new Date().getFullYear();
+
+  // ---------- tema (claro / noturno azul / noturno preto) ----------
+  (function(){
+    var COR = {claro:"#fbfaf6", azul:"#1b2a41", preto:"#000000"};
+    function aplicar(t, gravar){
+      if(t === "claro") document.documentElement.removeAttribute("data-tema"); else document.documentElement.setAttribute("data-tema", t);
+      var m = document.querySelector('meta[name="theme-color"]');
+      if(!m){ m = document.createElement("meta"); m.name = "theme-color"; document.head.appendChild(m); }
+      m.content = COR[t];
+      Array.prototype.forEach.call(document.querySelectorAll(".tema-bt"), function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-tema") === t ? "true" : "false"); });
+      if(gravar){ try{ localStorage.setItem("nevasca-tema", t); }catch(e){} }
+    }
+    var atual = document.documentElement.getAttribute("data-tema") || "claro";
+    aplicar(atual, false);
+    document.addEventListener("click", function(ev){
+      var b = ev.target.closest && ev.target.closest(".tema-bt");
+      if(b) aplicar(b.getAttribute("data-tema"), true);
+    });
+  })();
+  // logo: sempre volta para a capa (e sobe ao topo se já estiver nela)
+  document.addEventListener("click", function(ev){
+    var a = ev.target.closest && ev.target.closest("a.marca-link");
+    if(!a) return;
+    var naHome = (location.pathname === "/" || /\/index\.html$/.test(location.pathname)) && !document.body.dataset.artigo;
+    if(naHome){
+      ev.preventDefault();
+      if(location.hash !== "#hoje") location.hash = "#hoje"; else window.scrollTo({top:0, behavior:"smooth"});
+      window.scrollTo(0,0);
+    }
+  });
   window.addEventListener("hashchange", rota);
   rota();
 })();

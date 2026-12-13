@@ -405,6 +405,71 @@
 .sob-colunas{margin-top:24px;padding-top:20px;border-top:1px solid var(--linha,#ddd)}
 @media(max-width:700px){.sob-manchete{grid-template-columns:1fr}}
 .abaixo-editorial{margin-top:28px;padding-top:22px;border-top:1px solid var(--linha,#ddd)}
+
+  /* ---------- MODO NOTURNO (2 versões) + botão de tema ---------- */
+  .tema-sel{display:inline-flex;gap:6px;align-items:center;margin-left:auto}
+  .tema-bt{width:30px;height:30px;padding:0;border-radius:50%;border:2px solid transparent;background:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;line-height:0}
+  .tema-bt svg{width:30px;height:30px;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(128,128,128,.55)}
+  .tema-bt:hover svg{box-shadow:0 0 0 2px var(--cinza)}
+  .tema-bt[aria-pressed="true"]{border-color:var(--acento)}
+  .tema-bt:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+  a.marca-link{display:block;color:inherit;text-decoration:none}
+  a.marca-link:hover{text-decoration:none}
+
+  html[data-tema="azul"],html[data-tema="preto"]{color-scheme:dark}
+  html[data-tema="azul"]{
+    --papel:#1b2a41; --tinta:#fbfaf6; --cinza:#aeb8c9; --linha:#364a66; --linha-forte:#e9e5d8;
+    --acento:#e6c995; --azul:#a9c4f0; --caixa:#2b4468; --fundo-box:#22344f; --acento-bg:#a3292f; --acento-fg:#fff;
+  }
+  html[data-tema="preto"]{
+    --papel:#000; --tinta:#f4f4f4; --cinza:#a3a3a3; --linha:#2b2b2b; --linha-forte:#f4f4f4;
+    --acento:#e2e2e2; --azul:#d4d4d4; --caixa:#1c1c1c; --fundo-box:#0f0f0f; --acento-bg:#f4f4f4; --acento-fg:#000;
+  }
+  /* textos que tinham cor fixa */
+  html[data-tema] .manchete .fina, html[data-tema] .destaque p, html[data-tema] .grade4 p, html[data-tema] .arq-editorial,
+  html[data-tema] .criterios .fina, html[data-tema] .fina-c, html[data-tema] .artigo-pag .fina, html[data-tema] .ultimas-lista p,
+  html[data-tema] .comente p{color:var(--tinta)}
+  html[data-tema] .pn-card, html[data-tema] .painel-cards div, html[data-tema] .pn-sub, html[data-tema] .pn-cal, html[data-tema] .painel-nota,
+  html[data-tema] .pn-info small, html[data-tema] .pn-nota, html[data-tema] .painel-tab small, html[data-tema] .pn-pos{color:var(--cinza)}
+  html[data-tema] .pn-card span, html[data-tema] .painel-cards span, html[data-tema] .pn-info a, html[data-tema] .pn-dia{color:var(--tinta)}
+  html[data-tema] .pn-h, html[data-tema] .painel-tab th{border-bottom-color:var(--tinta)}
+  /* fundos que eram brancos */
+  html[data-tema] .grafico, html[data-tema] .resumo-txt, html[data-tema] .pn-card, html[data-tema] .pn-cal input,
+  html[data-tema] .arquivo-pag .busca input, html[data-tema] .share .link-manual{background:var(--fundo-box);color:var(--tinta)}
+  html[data-tema] .em-foco{background:var(--fundo-box);box-shadow:0 0 0 12px var(--fundo-box)}
+  html[data-tema] .pn-trilho{background:var(--linha)}
+  html[data-tema] .comente{border-top-color:var(--linha)}
+  html[data-tema] .comente a{background:var(--tinta);color:var(--papel)}
+  html[data-tema] .arquivo-usaid{background:var(--fundo-box);color:var(--tinta);border-top-color:var(--acento)}
+  html[data-tema] .arquivo-usaid-trecho{background:var(--papel);border-color:var(--linha)}
+  /* rótulos e botões que usavam o acento como fundo */
+  html[data-tema] .editorial .selo span, html[data-tema] .artigo-pag .selo span, html[data-tema] .arq-editorial span,
+  html[data-tema] .ouvir-vel, html[data-tema] .resumo-bt, html[data-tema] .urgente, html[data-tema] .selo-urg,
+  html[data-tema] .ouvir-play, html[data-tema] .ouvir-ondas i.on{background:var(--acento-bg);color:var(--acento-fg)}
+  html[data-tema] .ico-play{border-left-color:var(--acento-fg)}
+  html[data-tema] .ico-pausa{border-left-color:var(--acento-fg);border-right-color:var(--acento-fg)}
+  html[data-tema] .urgente a{color:var(--acento-fg)}
+  html[data-tema] .urgente b{background:var(--acento-fg);color:var(--acento-bg)}
+  html[data-tema] .resumo-txt{border-color:var(--acento)}
+  html[data-tema] .baixar-pdf a{background:var(--tinta);color:var(--papel)}
+  /* faixas azuis do site: aviso, coluna em destaque, painel */
+  html[data-tema] .aviso-edicao, html[data-tema] .destaque-coluna, html[data-tema] .pn-campea, html[data-tema] .pn-dia.on{background:var(--caixa);color:var(--tinta);border-color:var(--linha)}
+  html[data-tema="azul"] .destaque-coluna, html[data-tema="azul"] .aviso-edicao{border:1px solid var(--linha)}
+  html[data-tema="preto"] .destaque-coluna, html[data-tema="preto"] .aviso-edicao{border:1px solid var(--linha)}
+  html[data-tema] .destaque-coluna h2 a, html[data-tema] .aviso-edicao a, html[data-tema] .pn-campea b{color:var(--tinta)}
+  html[data-tema] .destaque-coluna .ler{background:var(--tinta);color:var(--papel)}
+  html[data-tema] .rodape-podcast{color:var(--tinta)}
+  /* setas do menu: o degradê acompanha o fundo */
+  html[data-tema] .menu-seta{color:var(--tinta);background:linear-gradient(to right,var(--papel) 55%,transparent)}
+  html[data-tema] .menu-seta.dir{background:linear-gradient(to left,var(--papel) 55%,transparent)}
+  html[data-tema] .colp-card, html[data-tema] .sala-topo, html[data-tema] .artigo-pag .selo.azul span{background:var(--caixa);color:var(--tinta)}
+  html[data-tema] .colp-card, html[data-tema] .sala-topo{border:1px solid var(--linha)}
+  html[data-tema="preto"] .sala-kicker, html[data-tema="preto"] .colp-card .kicker{color:#d0d0d0}
+  html[data-tema="preto"] .destaque-coluna .kicker, html[data-tema="preto"] .pn-campea em{color:#d0d0d0}
+  html[data-tema="preto"] .destaque-coluna .fina, html[data-tema="preto"] .pn-campea{color:#d9d9d9}
+  html[data-tema="preto"] .destaque-coluna .por{color:#a3a3a3}
+  html[data-tema] img{filter:brightness(.9)}
+  html[data-tema] .tema-bt svg, html[data-tema] .ico-play{filter:none}
 </style>
 
 <style>.chamada-especial{margin:1.25rem 0;padding:1rem 1.2rem;border-block:1px solid #77302d}.chamada-especial h2{margin:.3rem 0}</style><!-- Contador de visitas (GoatCounter, sem cookies) -->
@@ -425,6 +490,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     });
   });
 </script>
+<script>(function(){try{var t=localStorage.getItem("nevasca-tema");if(t==="azul"||t==="preto"){document.documentElement.setAttribute("data-tema",t);}}catch(e){}})();</script>
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2999691612248366" crossorigin="anonymous"></script>
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
@@ -444,10 +510,15 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   <div class="topo">
     <span id="topo-data"></span>
     <span><span class="ao-vivo">● Edição do dia</span><span id="topo-atual"></span></span>
+    <div class="tema-sel" role="group" aria-label="Aparência do site">
+      <button type="button" class="tema-bt" data-tema="claro" aria-label="Modo claro (padrão)" title="Modo claro"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#fbfaf6"/><circle cx="16" cy="16" r="5.2" fill="#f2a900"/><g stroke="#f2a900" stroke-width="2" stroke-linecap="round"><path d="M16 5v3M16 24v3M5 16h3M24 16h3M8.2 8.2l2.1 2.1M21.7 21.7l2.1 2.1M8.2 23.8l2.1-2.1M21.7 10.3l2.1-2.1"/></g></svg></button>
+      <button type="button" class="tema-bt" data-tema="azul" aria-label="Modo noturno azul" title="Modo noturno azul"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#1b2a41"/><path d="M20.5 22.6A8.4 8.4 0 0 1 12.1 8.4a7 7 0 1 0 11.5 10.1 8.4 8.4 0 0 1-3.1 4.1z" fill="#f4f1e6"/></svg></button>
+      <button type="button" class="tema-bt" data-tema="preto" aria-label="Modo noturno preto e branco" title="Modo noturno preto"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#000000"/><path d="M20.5 22.6A8.4 8.4 0 0 1 12.1 8.4a7 7 0 1 0 11.5 10.1 8.4 8.4 0 0 1-3.1 4.1z" fill="#f4f1e6"/></svg></button>
+    </div>
   </div>
 
   <header class="masthead">
-    <div class="marca">A Nevasca</div>
+    <a class="marca-link" href="/#hoje" aria-label="A Nevasca: voltar à capa"><div class="marca">A Nevasca</div></a>
     <p class="lema">Verdade · Liberdade · Soli Deo Gloria</p>
   </header>
   <div class="faixa-data">
@@ -461,7 +532,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Brasília · STF</p><h1>Mendonça acusa Dino de &quot;mais uma tentativa de intimidação&quot; e se emociona ao falar em enfrentar poderosos</h1><p class="fina">Ministro nega ter recebido lucros do Instituto Iter; Fachin ainda não decidiu se leva ao plenário o pedido de investigação</p><p class="assinatura">Da redação · 2026-12-13</p><figure class="foto"><img src="/img/ed-2026-12-13/politica-3.jpg" alt="Flávio Dino durante sessão plenária do STF em 11 de junho de 2026, em foto de arquivo."><figcaption>Flávio Dino durante sessão plenária do STF em 11 de junho de 2026, em foto de arquivo. <span>Victor Piemonte/STF</span></figcaption></figure><div class="corpo"><p>André Mendonça chamou de &quot;mais uma tentativa de intimidação&quot; o pedido de Flávio Dino para investigar o Instituto Iter, que ele fundou. A frase está em nota distribuída à imprensa na sexta-feira (11), segundo a Revista Oeste, e responde ao envio do pedido ao presidente do STF, Edson Fachin. O pedido, baseado em parecer da Procuradoria-Geral da República, foi noticiado por A Nevasca no sábado; o fato novo é a resposta de Mendonça. Fachin ainda não decidiu se leva o tema ao plenário, e ministros avaliam que isso pode virar uma nova sessão explosiva no tribunal, informa a CNN Brasil.</p><p>Na nota, Mendonça disse que a iniciativa &quot;não foi a primeira, nem será a última&quot;, segundo a CNN Brasil. Afirmou estar certo da correção e da seriedade de tudo o que foi feito no Iter e escreveu que, em condições normais, nada disso estaria acontecendo. Sem citar nomes, disse que grande parte da opinião pública já percebeu o que está por trás dos movimentos contra ele. O ministro afirmou que nunca recebeu lucros ou dividendos do instituto, apenas pagamento pelas aulas que deu, e que deixou a sociedade em setembro para preservar a entidade, que passou a ser sem fins lucrativos. Segundo o SBT News, ele lembrou que, desde janeiro, havia se comprometido a destinar eventuais lucros a obras sociais e educacionais. Para O Tempo, Mendonça sugeriu na nota que Dino estaria protegendo poderosos.</p><p>Horas depois, Mendonça falou no 2º Fórum de Tendências Tributárias da Associação Brasileira de Advocacia Tributária, a Abat, em São Paulo. Segundo a Gazeta do Povo, ele afirmou que &quot;insurgir-se contra poderosos implica arriscar a própria vida e a própria imagem&quot;. O SBT News relata que o ministro se emocionou nesse trecho e disse que sempre soube disso e que a tarefa exige renunciar a si mesmo. No fim do discurso, sem mencionar a investigação, declarou ter atuado com correção, independência e imparcialidade, disse não ter preocupação com a própria conduta e definiu como ato de fé fazer o certo e combater o errado. A Gazeta registra que ele não citou Dino nem o procurador-geral, Paulo Gonet.</p><h3 class="subsecao">O que Dino enviou a Fachin</h3><p>Dino encaminhou a Fachin informações da Polícia Federal e da PGR sobre o Iter e escreveu que os fatos dizem respeito a um integrante do Supremo, o que exige deliberação da Presidência, segundo a CNN Brasil. A emissora informa que ele também pediu que o plenário avalie a abertura de inquérito contra Mendonça por suposto tráfico de influência. A PGR, por ora, não aponta participação efetiva do ministro, mas cita possível repercussão sobre um integrante do Judiciário e pede que se sigam os ritos da Lei Orgânica da Magistratura, a Loman. Os veículos divergem sobre a origem do pedido: O Tempo fala em solicitação da PF, enquanto a CNN e a Gazeta destacam o parecer da PGR. No centro da apuração está o deputado federal Cezinha de Madureira (PL-SP). Segundo a CNN, a PF suspeita que ele cobrava para intermediar interesses de terceiros em processos relatados por Mendonça, com pagamentos disfarçados de honorários, e que o escritório da mulher dele recebeu mais de 10 milhões de reais de origem não esclarecida. Os investigadores não apontaram concordância do ministro com o suposto esquema. A Gazeta cita um documento de abril de 2025 que previa a opção de Cezinha comprar 4% do instituto. Cerca de um mês antes, em março de 2025, Mendonça recebeu na sede do Iter Daniel Vorcaro, dono do Banco Master, em reunião intermediada pelo deputado, segundo a CNN e O Tempo. Mendonça diz ter visto Vorcaro uma única vez, para ouvi-lo sobre precatórios. A Agência Brasil acrescenta um contrapeso registrado pela própria PF: o relatório parcial diz que a maior parte das inferências vem de declarações de terceiros e que não há prova de vantagem indevida recebida por integrante do Judiciário.</p><p>O Iter afirmou em nota que não foi notificado formalmente, que não teve acesso ao parecer da PGR, segundo a Oeste, que a integridade de seus atos e contratos está preservada e que prestará esclarecimentos se for chamado. Os veículos consultados não trazem resposta de Dino à nota de Mendonça nem manifestação de Cezinha de Madureira. A troca ocorre um dia depois de Fachin devolver a Mendonça a relatoria da investigação principal do caso Master, com o argumento de que os motivos para tirar o processo do gabinete dele já não existiam, segundo a Agência Brasil. Na quinta-feira (10), a Revista Oeste publicou que Dino e parte do STF preparavam uma ofensiva para ligar Mendonça ao deputado, com apoio de parte da PF e da PGR; as demais reportagens não tratam dessa versão. O próximo passo é de Fachin. Como só o plenário do STF pode julgar um de seus ministros, cabe a ele decidir se o pedido vai aos 11 integrantes da Corte, explica a Agência Brasil. Nenhuma das reportagens consultadas indica prazo para essa decisão nem registra, até agora, manifestação de Fachin sobre o pedido.</p><p class="fontes">Fontes: <a href="https://revistaoeste.com/politica/andre-mendonca-reclama-de-tentativa-de-intimidacao-de-dino/">Revista Oeste</a>, <a href="https://www.cnnbrasil.com.br/politica/mendonca-ve-intimidacao-apos-dino-levar-a-fachin-apuracao-sobre-iter/">CNN Brasil</a>, <a href="https://www.gazetadopovo.com.br/republica/mendonca-rebate-dino-e-se-emociona-ao-falar-sobre-enfrentar-poderosos/">Gazeta do Povo</a>, <a href="https://sbtnews.sbt.com.br/noticia/politica/apos-investigacao-mendonca-se-emociona-ao-falar-sobre-enfrentar-poderosos">SBT News</a>, <a href="https://www.otempo.com.br/politica/judiciario/2026/12/11/mendonca-se-refere-a-pedido-de-dino-para-investigar-iter-como-tentativa-de-intimida-lo">O Tempo</a>, <a href="https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-envia-fachin-pedido-da-pf-para-investigar-instituto-de-mendonca">Agência Brasil</a></p></div></article></main>
 
   <footer>
-    <div class="marca">A Nevasca</div>
+    <a class="marca-link" href="/#hoje" aria-label="A Nevasca: voltar à capa"><div class="marca">A Nevasca</div></a>
     <div class="rodape">
       <div>
         <h5>Linha editorial</h5>
@@ -1432,6 +1503,36 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     try { navigator.clipboard.writeText(url).then(ok, falha); } catch(e){ falha(); }
   });
   document.getElementById("ano").textContent = new Date().getFullYear();
+
+  // ---------- tema (claro / noturno azul / noturno preto) ----------
+  (function(){
+    var COR = {claro:"#fbfaf6", azul:"#1b2a41", preto:"#000000"};
+    function aplicar(t, gravar){
+      if(t === "claro") document.documentElement.removeAttribute("data-tema"); else document.documentElement.setAttribute("data-tema", t);
+      var m = document.querySelector('meta[name="theme-color"]');
+      if(!m){ m = document.createElement("meta"); m.name = "theme-color"; document.head.appendChild(m); }
+      m.content = COR[t];
+      Array.prototype.forEach.call(document.querySelectorAll(".tema-bt"), function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-tema") === t ? "true" : "false"); });
+      if(gravar){ try{ localStorage.setItem("nevasca-tema", t); }catch(e){} }
+    }
+    var atual = document.documentElement.getAttribute("data-tema") || "claro";
+    aplicar(atual, false);
+    document.addEventListener("click", function(ev){
+      var b = ev.target.closest && ev.target.closest(".tema-bt");
+      if(b) aplicar(b.getAttribute("data-tema"), true);
+    });
+  })();
+  // logo: sempre volta para a capa (e sobe ao topo se já estiver nela)
+  document.addEventListener("click", function(ev){
+    var a = ev.target.closest && ev.target.closest("a.marca-link");
+    if(!a) return;
+    var naHome = (location.pathname === "/" || /\/index\.html$/.test(location.pathname)) && !document.body.dataset.artigo;
+    if(naHome){
+      ev.preventDefault();
+      if(location.hash !== "#hoje") location.hash = "#hoje"; else window.scrollTo({top:0, behavior:"smooth"});
+      window.scrollTo(0,0);
+    }
+  });
   window.addEventListener("hashchange", rota);
   rota();
 })();

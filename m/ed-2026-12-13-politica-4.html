@@ -405,6 +405,71 @@
 .sob-colunas{margin-top:24px;padding-top:20px;border-top:1px solid var(--linha,#ddd)}
 @media(max-width:700px){.sob-manchete{grid-template-columns:1fr}}
 .abaixo-editorial{margin-top:28px;padding-top:22px;border-top:1px solid var(--linha,#ddd)}
+
+  /* ---------- MODO NOTURNO (2 versões) + botão de tema ---------- */
+  .tema-sel{display:inline-flex;gap:6px;align-items:center;margin-left:auto}
+  .tema-bt{width:30px;height:30px;padding:0;border-radius:50%;border:2px solid transparent;background:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;line-height:0}
+  .tema-bt svg{width:30px;height:30px;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(128,128,128,.55)}
+  .tema-bt:hover svg{box-shadow:0 0 0 2px var(--cinza)}
+  .tema-bt[aria-pressed="true"]{border-color:var(--acento)}
+  .tema-bt:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+  a.marca-link{display:block;color:inherit;text-decoration:none}
+  a.marca-link:hover{text-decoration:none}
+
+  html[data-tema="azul"],html[data-tema="preto"]{color-scheme:dark}
+  html[data-tema="azul"]{
+    --papel:#1b2a41; --tinta:#fbfaf6; --cinza:#aeb8c9; --linha:#364a66; --linha-forte:#e9e5d8;
+    --acento:#e6c995; --azul:#a9c4f0; --caixa:#2b4468; --fundo-box:#22344f; --acento-bg:#a3292f; --acento-fg:#fff;
+  }
+  html[data-tema="preto"]{
+    --papel:#000; --tinta:#f4f4f4; --cinza:#a3a3a3; --linha:#2b2b2b; --linha-forte:#f4f4f4;
+    --acento:#e2e2e2; --azul:#d4d4d4; --caixa:#1c1c1c; --fundo-box:#0f0f0f; --acento-bg:#f4f4f4; --acento-fg:#000;
+  }
+  /* textos que tinham cor fixa */
+  html[data-tema] .manchete .fina, html[data-tema] .destaque p, html[data-tema] .grade4 p, html[data-tema] .arq-editorial,
+  html[data-tema] .criterios .fina, html[data-tema] .fina-c, html[data-tema] .artigo-pag .fina, html[data-tema] .ultimas-lista p,
+  html[data-tema] .comente p{color:var(--tinta)}
+  html[data-tema] .pn-card, html[data-tema] .painel-cards div, html[data-tema] .pn-sub, html[data-tema] .pn-cal, html[data-tema] .painel-nota,
+  html[data-tema] .pn-info small, html[data-tema] .pn-nota, html[data-tema] .painel-tab small, html[data-tema] .pn-pos{color:var(--cinza)}
+  html[data-tema] .pn-card span, html[data-tema] .painel-cards span, html[data-tema] .pn-info a, html[data-tema] .pn-dia{color:var(--tinta)}
+  html[data-tema] .pn-h, html[data-tema] .painel-tab th{border-bottom-color:var(--tinta)}
+  /* fundos que eram brancos */
+  html[data-tema] .grafico, html[data-tema] .resumo-txt, html[data-tema] .pn-card, html[data-tema] .pn-cal input,
+  html[data-tema] .arquivo-pag .busca input, html[data-tema] .share .link-manual{background:var(--fundo-box);color:var(--tinta)}
+  html[data-tema] .em-foco{background:var(--fundo-box);box-shadow:0 0 0 12px var(--fundo-box)}
+  html[data-tema] .pn-trilho{background:var(--linha)}
+  html[data-tema] .comente{border-top-color:var(--linha)}
+  html[data-tema] .comente a{background:var(--tinta);color:var(--papel)}
+  html[data-tema] .arquivo-usaid{background:var(--fundo-box);color:var(--tinta);border-top-color:var(--acento)}
+  html[data-tema] .arquivo-usaid-trecho{background:var(--papel);border-color:var(--linha)}
+  /* rótulos e botões que usavam o acento como fundo */
+  html[data-tema] .editorial .selo span, html[data-tema] .artigo-pag .selo span, html[data-tema] .arq-editorial span,
+  html[data-tema] .ouvir-vel, html[data-tema] .resumo-bt, html[data-tema] .urgente, html[data-tema] .selo-urg,
+  html[data-tema] .ouvir-play, html[data-tema] .ouvir-ondas i.on{background:var(--acento-bg);color:var(--acento-fg)}
+  html[data-tema] .ico-play{border-left-color:var(--acento-fg)}
+  html[data-tema] .ico-pausa{border-left-color:var(--acento-fg);border-right-color:var(--acento-fg)}
+  html[data-tema] .urgente a{color:var(--acento-fg)}
+  html[data-tema] .urgente b{background:var(--acento-fg);color:var(--acento-bg)}
+  html[data-tema] .resumo-txt{border-color:var(--acento)}
+  html[data-tema] .baixar-pdf a{background:var(--tinta);color:var(--papel)}
+  /* faixas azuis do site: aviso, coluna em destaque, painel */
+  html[data-tema] .aviso-edicao, html[data-tema] .destaque-coluna, html[data-tema] .pn-campea, html[data-tema] .pn-dia.on{background:var(--caixa);color:var(--tinta);border-color:var(--linha)}
+  html[data-tema="azul"] .destaque-coluna, html[data-tema="azul"] .aviso-edicao{border:1px solid var(--linha)}
+  html[data-tema="preto"] .destaque-coluna, html[data-tema="preto"] .aviso-edicao{border:1px solid var(--linha)}
+  html[data-tema] .destaque-coluna h2 a, html[data-tema] .aviso-edicao a, html[data-tema] .pn-campea b{color:var(--tinta)}
+  html[data-tema] .destaque-coluna .ler{background:var(--tinta);color:var(--papel)}
+  html[data-tema] .rodape-podcast{color:var(--tinta)}
+  /* setas do menu: o degradê acompanha o fundo */
+  html[data-tema] .menu-seta{color:var(--tinta);background:linear-gradient(to right,var(--papel) 55%,transparent)}
+  html[data-tema] .menu-seta.dir{background:linear-gradient(to left,var(--papel) 55%,transparent)}
+  html[data-tema] .colp-card, html[data-tema] .sala-topo, html[data-tema] .artigo-pag .selo.azul span{background:var(--caixa);color:var(--tinta)}
+  html[data-tema] .colp-card, html[data-tema] .sala-topo{border:1px solid var(--linha)}
+  html[data-tema="preto"] .sala-kicker, html[data-tema="preto"] .colp-card .kicker{color:#d0d0d0}
+  html[data-tema="preto"] .destaque-coluna .kicker, html[data-tema="preto"] .pn-campea em{color:#d0d0d0}
+  html[data-tema="preto"] .destaque-coluna .fina, html[data-tema="preto"] .pn-campea{color:#d9d9d9}
+  html[data-tema="preto"] .destaque-coluna .por{color:#a3a3a3}
+  html[data-tema] img{filter:brightness(.9)}
+  html[data-tema] .tema-bt svg, html[data-tema] .ico-play{filter:none}
 </style>
 
 <style>.chamada-especial{margin:1.25rem 0;padding:1rem 1.2rem;border-block:1px solid #77302d}.chamada-especial h2{margin:.3rem 0}</style><!-- Contador de visitas (GoatCounter, sem cookies) -->
@@ -425,6 +490,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     });
   });
 </script>
+<script>(function(){try{var t=localStorage.getItem("nevasca-tema");if(t==="azul"||t==="preto"){document.documentElement.setAttribute("data-tema",t);}}catch(e){}})();</script>
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2999691612248366" crossorigin="anonymous"></script>
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
@@ -444,10 +510,15 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   <div class="topo">
     <span id="topo-data"></span>
     <span><span class="ao-vivo">● Edição do dia</span><span id="topo-atual"></span></span>
+    <div class="tema-sel" role="group" aria-label="Aparência do site">
+      <button type="button" class="tema-bt" data-tema="claro" aria-label="Modo claro (padrão)" title="Modo claro"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#fbfaf6"/><circle cx="16" cy="16" r="5.2" fill="#f2a900"/><g stroke="#f2a900" stroke-width="2" stroke-linecap="round"><path d="M16 5v3M16 24v3M5 16h3M24 16h3M8.2 8.2l2.1 2.1M21.7 21.7l2.1 2.1M8.2 23.8l2.1-2.1M21.7 10.3l2.1-2.1"/></g></svg></button>
+      <button type="button" class="tema-bt" data-tema="azul" aria-label="Modo noturno azul" title="Modo noturno azul"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#1b2a41"/><path d="M20.5 22.6A8.4 8.4 0 0 1 12.1 8.4a7 7 0 1 0 11.5 10.1 8.4 8.4 0 0 1-3.1 4.1z" fill="#f4f1e6"/></svg></button>
+      <button type="button" class="tema-bt" data-tema="preto" aria-label="Modo noturno preto e branco" title="Modo noturno preto"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#000000"/><path d="M20.5 22.6A8.4 8.4 0 0 1 12.1 8.4a7 7 0 1 0 11.5 10.1 8.4 8.4 0 0 1-3.1 4.1z" fill="#f4f1e6"/></svg></button>
+    </div>
   </div>
 
   <header class="masthead">
-    <div class="marca">A Nevasca</div>
+    <a class="marca-link" href="/#hoje" aria-label="A Nevasca: voltar à capa"><div class="marca">A Nevasca</div></a>
     <p class="lema">Verdade · Liberdade · Soli Deo Gloria</p>
   </header>
   <div class="faixa-data">
@@ -461,7 +532,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Brasília · Câmara</p><h1>Hugo Motta abre 11 pontos sobre Luiz Philippe em pesquisa com eleitores sobre o comando da Câmara</h1><p class="fina">Levantamento do Grupo Gerp ouviu 2.010 pessoas, não deputados; na rodada anterior, Nikolas Ferreira aparecia à frente de Motta, e o PL segue dividido a menos de dois meses da eleição de 1º de fevereiro</p><p class="assinatura">Da redação · 2026-12-13</p><figure class="foto"><img src="/img/ed-2026-12-13/politica-4.jpg" alt="Hugo Motta preside sessão no plenário da Câmara dos Deputados, em foto de arquivo."><figcaption>Hugo Motta preside sessão no plenário da Câmara dos Deputados, em foto de arquivo. <span>Foto: Kayo Magalhães / Câmara dos Deputados</span></figcaption></figure><div class="corpo"><p>Hugo Motta (Republicanos-PB) tem 39% contra 28% de Luiz Philippe de Orleans e Bragança (PL-SP) em pesquisa do Grupo Gerp sobre a presidência da Câmara. O levantamento perguntou aos eleitores quem eles querem no comando da Casa a partir de 2027. Outros 27% não escolheram nenhum dos dois, e 6% não souberam ou não responderam, segundo a Gazeta do Povo e o site Agenda do Poder. O levantamento mede a opinião do público, mas a eleição é indireta: os 513 deputados votam em segredo no dia 1º de fevereiro de 2027, e é preciso ter 257 votos para vencer no primeiro turno. Em pesquisa divulgada na semana anterior, o deputado Nikolas Ferreira (PL-MG) aparecia com 53%, contra 33% de Motta, segundo a Gazeta.</p><p>A pesquisa ouviu 2.010 pessoas por telefone entre 5 e 8 de dezembro, com margem de erro de 2 pontos percentuais para mais ou para menos e 95% de confiança. Foi divulgada na quarta-feira (9). Pelo critério do instituto, a vantagem de 11 pontos supera o limite estatístico de 4 pontos usado para comparar os dois nomes, informa o Agenda do Poder. Motta lidera entre homens, com 43% a 31%, e entre mulheres, com 32% a 21%; no Centro-Oeste chega a 49%. No Sul há empate técnico, com 30% para Motta e 31% para Luiz Philippe. No Norte, o deputado do PL marca 41%, mas a amostra da região tem só 101 entrevistas. Por idade, Luiz Philippe chega a 33% entre os eleitores de 25 a 44 anos e cai para 21% entre os de 60 anos ou mais. As respostas foram ponderadas por idade, escolaridade, região e renda familiar. O Agenda do Poder diz que esta é a segunda pesquisa do instituto sobre a disputa, mas não informa quem contratou o levantamento.</p><p>O mesmo levantamento perguntou que relação o próximo presidente da Câmara deve ter com o Palácio do Planalto. Para 41%, ele deve ser de oposição ao governo Lula; 37% preferem um aliado e 19%, alguém independente. No Sul, 56% querem um oposicionista, enquanto no Nordeste e no Centro-Oeste a maioria relativa prefere um aliado. Três em cada quatro entrevistados, 75%, dizem que os deputados devem seguir principalmente a vontade dos eleitores na escolha; 12% apontam a orientação do partido. Sobre o impeachment do presidente da República, 81% acham que a abertura do processo deveria ser decidida pela maioria dos deputados, e apenas 12% defendem o modelo atual, em que a decisão cabe ao presidente da Câmara.</p><h3 class="subsecao">A conta dentro da Câmara</h3><p>Entre os deputados, Motta, que comanda a Casa desde fevereiro de 2025, parte com vantagem. Em novembro, ele já tinha o apoio de partidos que somam 361 deputados, e o bloco do centrão reunia 252, segundo o Jornal de Brasília. O PT, com 70 deputados, declarou apoio à recondução, assim como PCdoB, PV, PSB e PDT. O PL terá a maior bancada da próxima legislatura, com 121 deputados, e não fechou posição. Depois de uma reunião sem acordo em 11 de novembro, o presidente do partido, Valdemar Costa Neto, decidiu consultar os deputados de forma reservada, informou a CNN Brasil. Segundo relatos de parlamentares à emissora, a tendência era apoiar Motta para não ficar fora da Mesa Diretora e das principais comissões; Nikolas, defensor de candidatura própria, era cotado para presidir a Comissão de Constituição e Justiça. A CNN registrou ainda que 58 dos 121 deputados do PL estarão no primeiro mandato e que pelo menos 17 integram o chamado centrão do partido. O resultado da consulta não foi divulgado nas reportagens consultadas. Na segunda-feira (7), segundo a Gazeta do Povo, Luiz Philippe reafirmou a candidatura, rejeitou aliança com Motta, a quem chama de aliado do governo, e desafiou a ala pragmática do PL liderada por Valdemar. Ele lançou nas redes a campanha &quot;O Motta Não&quot; e defende anistia aos condenados pelo 8 de janeiro, revisão de gastos e reforma do Judiciário.</p><p>Luiz Philippe não é o único nome da oposição. O Novo lançou em 18 de novembro o deputado eleito Paulo Martins (PR), que citou Zé Trovão (PL-SC) e o próprio Luiz Philippe como parceiros de um projeto conjunto e disse que &quot;não há nada de divisão aqui entre nós&quot;, segundo o Congresso em Foco. Zé Trovão afirmou que será candidato se o PL não lançar nome próprio, e Nikolas sinalizou interesse na disputa em novembro, de acordo com o Jornal de Brasília. Na mesma reunião de novembro, o deputado Lucas Pavanato (PL-SP) avisou que não votará em Motta, e Nikolas disse que a escolha não deveria ser um voto de aliança por comissão. Flávio Bolsonaro (PL) disse em 12 de novembro, numa transmissão ao vivo feita dos Estados Unidos, que não apoiará Motta, a quem acusa de não cumprir a promessa de pautar a anistia. Como o voto é secreto, os dois lados contam apoios até a véspera. A eleição será na abertura da nova legislatura, em 1º de fevereiro.</p><p class="fontes">Fontes: <a href="https://www.gazetadopovo.com.br/republica/motta-supera-deputado-do-pl-em-pesquisa-sobre-comando-da-camara/">Gazeta do Povo</a>, <a href="https://agendadopoder.com.br/pesquisa-gerp-hugo-motta-lidera-disputa-pela-presidencia-da-camara-com-11-pontos-de-vantagem/">Agenda do Poder</a>, <a href="https://www.gazetadopovo.com.br/republica/luiz-philippe-rejeita-alianca-com-hugo-motta-e-sustenta-disputa-na-camara/">Gazeta do Povo</a>, <a href="https://jornaldebrasilia.com.br/noticias/politica-e-poder/pl-mantem-indefinicao-sobre-presidencia-da-camara-em-meio-a-racha-sobre-apoio-a-motta/">Jornal de Brasília</a>, <a href="https://www.cnnbrasil.com.br/politica/sem-consenso-pl-decide-por-voto-secreto-sobre-reeleicao-de-hugo-motta/">CNN Brasil</a>, <a href="https://www.congressoemfoco.com.br/noticia/131704/novo-lanca-paulo-martins-como-nome-da-oposicao-a-presidencia-da-camara">Congresso em Foco</a>, <a href="https://jornaldebrasilia.com.br/noticias/politica-e-poder/pl-adia-decisao-sobre-apoio-a-hugo-motta-e-fara-consulta-aos-121-deputados/">Jornal de Brasília</a></p></div></article></main>
 
   <footer>
-    <div class="marca">A Nevasca</div>
+    <a class="marca-link" href="/#hoje" aria-label="A Nevasca: voltar à capa"><div class="marca">A Nevasca</div></a>
     <div class="rodape">
       <div>
         <h5>Linha editorial</h5>
@@ -1432,6 +1503,36 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     try { navigator.clipboard.writeText(url).then(ok, falha); } catch(e){ falha(); }
   });
   document.getElementById("ano").textContent = new Date().getFullYear();
+
+  // ---------- tema (claro / noturno azul / noturno preto) ----------
+  (function(){
+    var COR = {claro:"#fbfaf6", azul:"#1b2a41", preto:"#000000"};
+    function aplicar(t, gravar){
+      if(t === "claro") document.documentElement.removeAttribute("data-tema"); else document.documentElement.setAttribute("data-tema", t);
+      var m = document.querySelector('meta[name="theme-color"]');
+      if(!m){ m = document.createElement("meta"); m.name = "theme-color"; document.head.appendChild(m); }
+      m.content = COR[t];
+      Array.prototype.forEach.call(document.querySelectorAll(".tema-bt"), function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-tema") === t ? "true" : "false"); });
+      if(gravar){ try{ localStorage.setItem("nevasca-tema", t); }catch(e){} }
+    }
+    var atual = document.documentElement.getAttribute("data-tema") || "claro";
+    aplicar(atual, false);
+    document.addEventListener("click", function(ev){
+      var b = ev.target.closest && ev.target.closest(".tema-bt");
+      if(b) aplicar(b.getAttribute("data-tema"), true);
+    });
+  })();
+  // logo: sempre volta para a capa (e sobe ao topo se já estiver nela)
+  document.addEventListener("click", function(ev){
+    var a = ev.target.closest && ev.target.closest("a.marca-link");
+    if(!a) return;
+    var naHome = (location.pathname === "/" || /\/index\.html$/.test(location.pathname)) && !document.body.dataset.artigo;
+    if(naHome){
+      ev.preventDefault();
+      if(location.hash !== "#hoje") location.hash = "#hoje"; else window.scrollTo({top:0, behavior:"smooth"});
+      window.scrollTo(0,0);
+    }
+  });
   window.addEventListener("hashchange", rota);
   rota();
 })();

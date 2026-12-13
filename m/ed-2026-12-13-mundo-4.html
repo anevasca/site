@@ -405,6 +405,71 @@
 .sob-colunas{margin-top:24px;padding-top:20px;border-top:1px solid var(--linha,#ddd)}
 @media(max-width:700px){.sob-manchete{grid-template-columns:1fr}}
 .abaixo-editorial{margin-top:28px;padding-top:22px;border-top:1px solid var(--linha,#ddd)}
+
+  /* ---------- MODO NOTURNO (2 versões) + botão de tema ---------- */
+  .tema-sel{display:inline-flex;gap:6px;align-items:center;margin-left:auto}
+  .tema-bt{width:30px;height:30px;padding:0;border-radius:50%;border:2px solid transparent;background:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;line-height:0}
+  .tema-bt svg{width:30px;height:30px;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(128,128,128,.55)}
+  .tema-bt:hover svg{box-shadow:0 0 0 2px var(--cinza)}
+  .tema-bt[aria-pressed="true"]{border-color:var(--acento)}
+  .tema-bt:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+  a.marca-link{display:block;color:inherit;text-decoration:none}
+  a.marca-link:hover{text-decoration:none}
+
+  html[data-tema="azul"],html[data-tema="preto"]{color-scheme:dark}
+  html[data-tema="azul"]{
+    --papel:#1b2a41; --tinta:#fbfaf6; --cinza:#aeb8c9; --linha:#364a66; --linha-forte:#e9e5d8;
+    --acento:#e6c995; --azul:#a9c4f0; --caixa:#2b4468; --fundo-box:#22344f; --acento-bg:#a3292f; --acento-fg:#fff;
+  }
+  html[data-tema="preto"]{
+    --papel:#000; --tinta:#f4f4f4; --cinza:#a3a3a3; --linha:#2b2b2b; --linha-forte:#f4f4f4;
+    --acento:#e2e2e2; --azul:#d4d4d4; --caixa:#1c1c1c; --fundo-box:#0f0f0f; --acento-bg:#f4f4f4; --acento-fg:#000;
+  }
+  /* textos que tinham cor fixa */
+  html[data-tema] .manchete .fina, html[data-tema] .destaque p, html[data-tema] .grade4 p, html[data-tema] .arq-editorial,
+  html[data-tema] .criterios .fina, html[data-tema] .fina-c, html[data-tema] .artigo-pag .fina, html[data-tema] .ultimas-lista p,
+  html[data-tema] .comente p{color:var(--tinta)}
+  html[data-tema] .pn-card, html[data-tema] .painel-cards div, html[data-tema] .pn-sub, html[data-tema] .pn-cal, html[data-tema] .painel-nota,
+  html[data-tema] .pn-info small, html[data-tema] .pn-nota, html[data-tema] .painel-tab small, html[data-tema] .pn-pos{color:var(--cinza)}
+  html[data-tema] .pn-card span, html[data-tema] .painel-cards span, html[data-tema] .pn-info a, html[data-tema] .pn-dia{color:var(--tinta)}
+  html[data-tema] .pn-h, html[data-tema] .painel-tab th{border-bottom-color:var(--tinta)}
+  /* fundos que eram brancos */
+  html[data-tema] .grafico, html[data-tema] .resumo-txt, html[data-tema] .pn-card, html[data-tema] .pn-cal input,
+  html[data-tema] .arquivo-pag .busca input, html[data-tema] .share .link-manual{background:var(--fundo-box);color:var(--tinta)}
+  html[data-tema] .em-foco{background:var(--fundo-box);box-shadow:0 0 0 12px var(--fundo-box)}
+  html[data-tema] .pn-trilho{background:var(--linha)}
+  html[data-tema] .comente{border-top-color:var(--linha)}
+  html[data-tema] .comente a{background:var(--tinta);color:var(--papel)}
+  html[data-tema] .arquivo-usaid{background:var(--fundo-box);color:var(--tinta);border-top-color:var(--acento)}
+  html[data-tema] .arquivo-usaid-trecho{background:var(--papel);border-color:var(--linha)}
+  /* rótulos e botões que usavam o acento como fundo */
+  html[data-tema] .editorial .selo span, html[data-tema] .artigo-pag .selo span, html[data-tema] .arq-editorial span,
+  html[data-tema] .ouvir-vel, html[data-tema] .resumo-bt, html[data-tema] .urgente, html[data-tema] .selo-urg,
+  html[data-tema] .ouvir-play, html[data-tema] .ouvir-ondas i.on{background:var(--acento-bg);color:var(--acento-fg)}
+  html[data-tema] .ico-play{border-left-color:var(--acento-fg)}
+  html[data-tema] .ico-pausa{border-left-color:var(--acento-fg);border-right-color:var(--acento-fg)}
+  html[data-tema] .urgente a{color:var(--acento-fg)}
+  html[data-tema] .urgente b{background:var(--acento-fg);color:var(--acento-bg)}
+  html[data-tema] .resumo-txt{border-color:var(--acento)}
+  html[data-tema] .baixar-pdf a{background:var(--tinta);color:var(--papel)}
+  /* faixas azuis do site: aviso, coluna em destaque, painel */
+  html[data-tema] .aviso-edicao, html[data-tema] .destaque-coluna, html[data-tema] .pn-campea, html[data-tema] .pn-dia.on{background:var(--caixa);color:var(--tinta);border-color:var(--linha)}
+  html[data-tema="azul"] .destaque-coluna, html[data-tema="azul"] .aviso-edicao{border:1px solid var(--linha)}
+  html[data-tema="preto"] .destaque-coluna, html[data-tema="preto"] .aviso-edicao{border:1px solid var(--linha)}
+  html[data-tema] .destaque-coluna h2 a, html[data-tema] .aviso-edicao a, html[data-tema] .pn-campea b{color:var(--tinta)}
+  html[data-tema] .destaque-coluna .ler{background:var(--tinta);color:var(--papel)}
+  html[data-tema] .rodape-podcast{color:var(--tinta)}
+  /* setas do menu: o degradê acompanha o fundo */
+  html[data-tema] .menu-seta{color:var(--tinta);background:linear-gradient(to right,var(--papel) 55%,transparent)}
+  html[data-tema] .menu-seta.dir{background:linear-gradient(to left,var(--papel) 55%,transparent)}
+  html[data-tema] .colp-card, html[data-tema] .sala-topo, html[data-tema] .artigo-pag .selo.azul span{background:var(--caixa);color:var(--tinta)}
+  html[data-tema] .colp-card, html[data-tema] .sala-topo{border:1px solid var(--linha)}
+  html[data-tema="preto"] .sala-kicker, html[data-tema="preto"] .colp-card .kicker{color:#d0d0d0}
+  html[data-tema="preto"] .destaque-coluna .kicker, html[data-tema="preto"] .pn-campea em{color:#d0d0d0}
+  html[data-tema="preto"] .destaque-coluna .fina, html[data-tema="preto"] .pn-campea{color:#d9d9d9}
+  html[data-tema="preto"] .destaque-coluna .por{color:#a3a3a3}
+  html[data-tema] img{filter:brightness(.9)}
+  html[data-tema] .tema-bt svg, html[data-tema] .ico-play{filter:none}
 </style>
 
 <style>.chamada-especial{margin:1.25rem 0;padding:1rem 1.2rem;border-block:1px solid #77302d}.chamada-especial h2{margin:.3rem 0}</style><!-- Contador de visitas (GoatCounter, sem cookies) -->
@@ -425,6 +490,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     });
   });
 </script>
+<script>(function(){try{var t=localStorage.getItem("nevasca-tema");if(t==="azul"||t==="preto"){document.documentElement.setAttribute("data-tema",t);}}catch(e){}})();</script>
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2999691612248366" crossorigin="anonymous"></script>
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
@@ -444,10 +510,15 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   <div class="topo">
     <span id="topo-data"></span>
     <span><span class="ao-vivo">● Edição do dia</span><span id="topo-atual"></span></span>
+    <div class="tema-sel" role="group" aria-label="Aparência do site">
+      <button type="button" class="tema-bt" data-tema="claro" aria-label="Modo claro (padrão)" title="Modo claro"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#fbfaf6"/><circle cx="16" cy="16" r="5.2" fill="#f2a900"/><g stroke="#f2a900" stroke-width="2" stroke-linecap="round"><path d="M16 5v3M16 24v3M5 16h3M24 16h3M8.2 8.2l2.1 2.1M21.7 21.7l2.1 2.1M8.2 23.8l2.1-2.1M21.7 10.3l2.1-2.1"/></g></svg></button>
+      <button type="button" class="tema-bt" data-tema="azul" aria-label="Modo noturno azul" title="Modo noturno azul"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#1b2a41"/><path d="M20.5 22.6A8.4 8.4 0 0 1 12.1 8.4a7 7 0 1 0 11.5 10.1 8.4 8.4 0 0 1-3.1 4.1z" fill="#f4f1e6"/></svg></button>
+      <button type="button" class="tema-bt" data-tema="preto" aria-label="Modo noturno preto e branco" title="Modo noturno preto"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#000000"/><path d="M20.5 22.6A8.4 8.4 0 0 1 12.1 8.4a7 7 0 1 0 11.5 10.1 8.4 8.4 0 0 1-3.1 4.1z" fill="#f4f1e6"/></svg></button>
+    </div>
   </div>
 
   <header class="masthead">
-    <div class="marca">A Nevasca</div>
+    <a class="marca-link" href="/#hoje" aria-label="A Nevasca: voltar à capa"><div class="marca">A Nevasca</div></a>
     <p class="lema">Verdade · Liberdade · Soli Deo Gloria</p>
   </header>
   <div class="faixa-data">
@@ -461,7 +532,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Mundo · EUA</p><h1>Trump sanciona verba até 19 de março e deixa a briga do orçamento para um Congresso de maioria democrata</h1><p class="fina">Lei aprovada por 82 a 14 no Senado evita paralisação horas antes do prazo; pacote maior, com orçamento militar e lei agrícola, caiu por divergência sobre a guerra com o Irã</p><p class="assinatura">Da redação · 2026-12-13</p><figure class="foto"><img src="/img/ed-2026-12-13/mundo-4.jpg" alt="Fachada oeste do Capitólio dos Estados Unidos, em Washington, em foto de arquivo."><figcaption>Fachada oeste do Capitólio dos Estados Unidos, em Washington, em foto de arquivo. <span>Architect of the Capitol/Wikimedia Commons</span></figcaption></figure><div class="corpo"><p>Donald Trump sancionou neste sábado (12) a verba provisória que mantém o governo americano funcionando até 19 de março, horas antes do prazo de paralisação. A lei cobre a maior parte das agências federais, cujo dinheiro acabaria à meia-noite. A próxima disputa, porém, será travada num Congresso diferente: segundo a EFE e a rede Sinclair, os democratas, que avançaram nas eleições de meio de mandato de novembro, terão maioria nas duas casas quando o assunto voltar, em março. O Senado aprovou o texto por 82 votos a 14 na noite de sexta-feira (11), e a Câmara já o tinha aprovado na quarta-feira (9) por 344 a 74, segundo a EFE, publicada pela Gazeta do Povo. &quot;Não haverá paralisação&quot;, disse Trump a jornalistas na Casa Branca, antes de viajar para Nova Jersey para assistir ao jogo de futebol americano entre Exército e Marinha. Ele afirmou que republicanos e democratas têm &quot;relações muito boas&quot; e que o Congresso voltará ao assunto em janeiro.</p><p>A lei garante orçamento para o ano inteiro a três áreas: programas de veteranos, obras militares e o próprio Poder Legislativo. Os demais órgãos seguem com as verbas nos níveis atuais até março, segundo a Sinclair e a Roll Call. O texto não inclui as restrições que os democratas queriam impor ao financiamento de operações militares ofensivas contra o Irã, mas também deixou de fora o reforço de verba para o Pentágono pedido pelo governo, ausência criticada por republicanos da Comissão de Orçamento, segundo a Roll Call. O texto da Câmara é praticamente igual à versão provisória que o próprio Senado havia apresentado no início da semana, segundo a Roll Call. Na sexta à tarde, ainda não havia votação final marcada, e sem acordo entre os partidos o Senado só poderia votar no fim da tarde de sábado, o que provocaria uma paralisação breve e quase sem efeito, segundo a ABC News. O ano fiscal americano vai até setembro, de modo que a votação de março definirá o financiamento dos meses restantes.</p><p>A saída provisória só prevaleceu depois que um plano mais ambicioso do líder republicano no Senado, John Thune, desmoronou. Na noite de quarta-feira, o Senado rejeitou por 45 a 50 a abertura de debate de um megapacote que juntava a verba provisória à lei anual de autorização militar, a uma lei agrícola de cinco anos, à renovação de um poder de vigilância de inteligência e a verbas militares suplementares, segundo a Roll Call e a ABC News. Faltaram 15 votos para os 60 necessários. As conversas com o governo, que envolviam um aumento de verba para o Pentágono, emperraram na quarta, segundo a Roll Call. Todos os democratas e cinco republicanos votaram contra, entre eles o próprio Thune, que mudou o voto para poder reapresentar a proposta depois, uma manobra regimental. Segundo a Roll Call, os democratas exigiam cortar recursos para ataques ofensivos no Irã e para o bloqueio naval americano a portos iranianos. A senadora democrata Tammy Duckworth disse que os lados chegaram a um &quot;acordo provisório&quot; na terça-feira à noite, mas que a Casa Branca não deu retorno. &quot;A gente joga com as cartas que tem&quot;, disse Thune depois, segundo a ABC News.</p><h3 class="subsecao">Quem disse o quê</h3><p>Na sexta, o Senado aprovou por 85 a 14 a votação de procedimento que destravou o texto da Câmara, com apoio dos dois partidos, segundo a ABC News. O líder democrata no Senado, Chuck Schumer, atribuiu o impasse à &quot;incapacidade&quot; dos republicanos de se entenderem entre si, segundo a Roll Call. O presidente da Câmara, o republicano Mike Johnson, chamou a aprovação da verba provisória de &quot;um desenvolvimento muito grande e importante&quot;. O líder da minoria democrata na Câmara, Hakeem Jeffries, que deve assumir a presidência da Casa no ano que vem, chamou o texto de &quot;passo importante&quot; e disse que, a partir de janeiro, os democratas terão mais força para encerrar a guerra com o Irã. O senador democrata Brian Schatz, que será o vice-líder da bancada, disse continuar aberto a um acordo mais amplo. Do lado republicano, o senador Jerry Moran avisou que vários colegas &quot;não votarão nada&quot; sem a lei agrícola, que a Câmara pretende votar separadamente; a Comissão de Regras da Casa aprovou na quarta à noite as normas para essa votação, segundo a Roll Call.</p><p>Com a queda do megapacote, vários temas ficaram em suspenso. A lei de autorização militar, a renovação da lei de vigilância de estrangeiros, um projeto de manejo florestal e a prorrogação de programas de saúde serão tratados separadamente, &quot;se forem&quot;, segundo a ABC News. Thune também disse duvidar que as verbas militares suplementares passem antes do Natal. Os democratas assumem a maioria no Senado em 3 de janeiro, e até lá os republicanos tentam confirmar indicações pendentes de Trump, segundo a ABC News. A EFE registra que os republicanos desistiram de aprovar um pacote orçamentário mais amplo antes do fim do ano. O resultado é que a definição do orçamento de 2027, inclusive o dinheiro do Pentágono e a disputa sobre o Irã, ficará para 19 de março, já sob o novo Congresso.</p><p class="fontes">Fontes: <a href="https://gazetadopovo.com.br/mundo/trump-sanciona-verba-provisoria-e-evita-paralisacao-do-governo-americano-ate-19-de-marco">Gazeta do Povo (EFE)</a>, <a href="https://rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill">Roll Call</a>, <a href="https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823">ABC News</a>, <a href="https://wpde.com/news/nation-world/there-will-be-no-shutdown-trump-signs-funding-bill-to-avert-government-shutdown-politics-deadline-politicians-republicans-democrats-senate-house-president-donald-trump">WPDE (Sinclair)</a></p></div></article></main>
 
   <footer>
-    <div class="marca">A Nevasca</div>
+    <a class="marca-link" href="/#hoje" aria-label="A Nevasca: voltar à capa"><div class="marca">A Nevasca</div></a>
     <div class="rodape">
       <div>
         <h5>Linha editorial</h5>
@@ -1432,6 +1503,36 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     try { navigator.clipboard.writeText(url).then(ok, falha); } catch(e){ falha(); }
   });
   document.getElementById("ano").textContent = new Date().getFullYear();
+
+  // ---------- tema (claro / noturno azul / noturno preto) ----------
+  (function(){
+    var COR = {claro:"#fbfaf6", azul:"#1b2a41", preto:"#000000"};
+    function aplicar(t, gravar){
+      if(t === "claro") document.documentElement.removeAttribute("data-tema"); else document.documentElement.setAttribute("data-tema", t);
+      var m = document.querySelector('meta[name="theme-color"]');
+      if(!m){ m = document.createElement("meta"); m.name = "theme-color"; document.head.appendChild(m); }
+      m.content = COR[t];
+      Array.prototype.forEach.call(document.querySelectorAll(".tema-bt"), function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-tema") === t ? "true" : "false"); });
+      if(gravar){ try{ localStorage.setItem("nevasca-tema", t); }catch(e){} }
+    }
+    var atual = document.documentElement.getAttribute("data-tema") || "claro";
+    aplicar(atual, false);
+    document.addEventListener("click", function(ev){
+      var b = ev.target.closest && ev.target.closest(".tema-bt");
+      if(b) aplicar(b.getAttribute("data-tema"), true);
+    });
+  })();
+  // logo: sempre volta para a capa (e sobe ao topo se já estiver nela)
+  document.addEventListener("click", function(ev){
+    var a = ev.target.closest && ev.target.closest("a.marca-link");
+    if(!a) return;
+    var naHome = (location.pathname === "/" || /\/index\.html$/.test(location.pathname)) && !document.body.dataset.artigo;
+    if(naHome){
+      ev.preventDefault();
+      if(location.hash !== "#hoje") location.hash = "#hoje"; else window.scrollTo({top:0, behavior:"smooth"});
+      window.scrollTo(0,0);
+    }
+  });
   window.addEventListener("hashchange", rota);
   rota();
 })();

@@ -405,6 +405,71 @@
 .sob-colunas{margin-top:24px;padding-top:20px;border-top:1px solid var(--linha,#ddd)}
 @media(max-width:700px){.sob-manchete{grid-template-columns:1fr}}
 .abaixo-editorial{margin-top:28px;padding-top:22px;border-top:1px solid var(--linha,#ddd)}
+
+  /* ---------- MODO NOTURNO (2 versões) + botão de tema ---------- */
+  .tema-sel{display:inline-flex;gap:6px;align-items:center;margin-left:auto}
+  .tema-bt{width:30px;height:30px;padding:0;border-radius:50%;border:2px solid transparent;background:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;line-height:0}
+  .tema-bt svg{width:30px;height:30px;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(128,128,128,.55)}
+  .tema-bt:hover svg{box-shadow:0 0 0 2px var(--cinza)}
+  .tema-bt[aria-pressed="true"]{border-color:var(--acento)}
+  .tema-bt:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+  a.marca-link{display:block;color:inherit;text-decoration:none}
+  a.marca-link:hover{text-decoration:none}
+
+  html[data-tema="azul"],html[data-tema="preto"]{color-scheme:dark}
+  html[data-tema="azul"]{
+    --papel:#1b2a41; --tinta:#fbfaf6; --cinza:#aeb8c9; --linha:#364a66; --linha-forte:#e9e5d8;
+    --acento:#e6c995; --azul:#a9c4f0; --caixa:#2b4468; --fundo-box:#22344f; --acento-bg:#a3292f; --acento-fg:#fff;
+  }
+  html[data-tema="preto"]{
+    --papel:#000; --tinta:#f4f4f4; --cinza:#a3a3a3; --linha:#2b2b2b; --linha-forte:#f4f4f4;
+    --acento:#e2e2e2; --azul:#d4d4d4; --caixa:#1c1c1c; --fundo-box:#0f0f0f; --acento-bg:#f4f4f4; --acento-fg:#000;
+  }
+  /* textos que tinham cor fixa */
+  html[data-tema] .manchete .fina, html[data-tema] .destaque p, html[data-tema] .grade4 p, html[data-tema] .arq-editorial,
+  html[data-tema] .criterios .fina, html[data-tema] .fina-c, html[data-tema] .artigo-pag .fina, html[data-tema] .ultimas-lista p,
+  html[data-tema] .comente p{color:var(--tinta)}
+  html[data-tema] .pn-card, html[data-tema] .painel-cards div, html[data-tema] .pn-sub, html[data-tema] .pn-cal, html[data-tema] .painel-nota,
+  html[data-tema] .pn-info small, html[data-tema] .pn-nota, html[data-tema] .painel-tab small, html[data-tema] .pn-pos{color:var(--cinza)}
+  html[data-tema] .pn-card span, html[data-tema] .painel-cards span, html[data-tema] .pn-info a, html[data-tema] .pn-dia{color:var(--tinta)}
+  html[data-tema] .pn-h, html[data-tema] .painel-tab th{border-bottom-color:var(--tinta)}
+  /* fundos que eram brancos */
+  html[data-tema] .grafico, html[data-tema] .resumo-txt, html[data-tema] .pn-card, html[data-tema] .pn-cal input,
+  html[data-tema] .arquivo-pag .busca input, html[data-tema] .share .link-manual{background:var(--fundo-box);color:var(--tinta)}
+  html[data-tema] .em-foco{background:var(--fundo-box);box-shadow:0 0 0 12px var(--fundo-box)}
+  html[data-tema] .pn-trilho{background:var(--linha)}
+  html[data-tema] .comente{border-top-color:var(--linha)}
+  html[data-tema] .comente a{background:var(--tinta);color:var(--papel)}
+  html[data-tema] .arquivo-usaid{background:var(--fundo-box);color:var(--tinta);border-top-color:var(--acento)}
+  html[data-tema] .arquivo-usaid-trecho{background:var(--papel);border-color:var(--linha)}
+  /* rótulos e botões que usavam o acento como fundo */
+  html[data-tema] .editorial .selo span, html[data-tema] .artigo-pag .selo span, html[data-tema] .arq-editorial span,
+  html[data-tema] .ouvir-vel, html[data-tema] .resumo-bt, html[data-tema] .urgente, html[data-tema] .selo-urg,
+  html[data-tema] .ouvir-play, html[data-tema] .ouvir-ondas i.on{background:var(--acento-bg);color:var(--acento-fg)}
+  html[data-tema] .ico-play{border-left-color:var(--acento-fg)}
+  html[data-tema] .ico-pausa{border-left-color:var(--acento-fg);border-right-color:var(--acento-fg)}
+  html[data-tema] .urgente a{color:var(--acento-fg)}
+  html[data-tema] .urgente b{background:var(--acento-fg);color:var(--acento-bg)}
+  html[data-tema] .resumo-txt{border-color:var(--acento)}
+  html[data-tema] .baixar-pdf a{background:var(--tinta);color:var(--papel)}
+  /* faixas azuis do site: aviso, coluna em destaque, painel */
+  html[data-tema] .aviso-edicao, html[data-tema] .destaque-coluna, html[data-tema] .pn-campea, html[data-tema] .pn-dia.on{background:var(--caixa);color:var(--tinta);border-color:var(--linha)}
+  html[data-tema="azul"] .destaque-coluna, html[data-tema="azul"] .aviso-edicao{border:1px solid var(--linha)}
+  html[data-tema="preto"] .destaque-coluna, html[data-tema="preto"] .aviso-edicao{border:1px solid var(--linha)}
+  html[data-tema] .destaque-coluna h2 a, html[data-tema] .aviso-edicao a, html[data-tema] .pn-campea b{color:var(--tinta)}
+  html[data-tema] .destaque-coluna .ler{background:var(--tinta);color:var(--papel)}
+  html[data-tema] .rodape-podcast{color:var(--tinta)}
+  /* setas do menu: o degradê acompanha o fundo */
+  html[data-tema] .menu-seta{color:var(--tinta);background:linear-gradient(to right,var(--papel) 55%,transparent)}
+  html[data-tema] .menu-seta.dir{background:linear-gradient(to left,var(--papel) 55%,transparent)}
+  html[data-tema] .colp-card, html[data-tema] .sala-topo, html[data-tema] .artigo-pag .selo.azul span{background:var(--caixa);color:var(--tinta)}
+  html[data-tema] .colp-card, html[data-tema] .sala-topo{border:1px solid var(--linha)}
+  html[data-tema="preto"] .sala-kicker, html[data-tema="preto"] .colp-card .kicker{color:#d0d0d0}
+  html[data-tema="preto"] .destaque-coluna .kicker, html[data-tema="preto"] .pn-campea em{color:#d0d0d0}
+  html[data-tema="preto"] .destaque-coluna .fina, html[data-tema="preto"] .pn-campea{color:#d9d9d9}
+  html[data-tema="preto"] .destaque-coluna .por{color:#a3a3a3}
+  html[data-tema] img{filter:brightness(.9)}
+  html[data-tema] .tema-bt svg, html[data-tema] .ico-play{filter:none}
 </style>
 
 <style>.chamada-especial{margin:1.25rem 0;padding:1rem 1.2rem;border-block:1px solid #77302d}.chamada-especial h2{margin:.3rem 0}</style><!-- Contador de visitas (GoatCounter, sem cookies) -->
@@ -425,6 +490,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     });
   });
 </script>
+<script>(function(){try{var t=localStorage.getItem("nevasca-tema");if(t==="azul"||t==="preto"){document.documentElement.setAttribute("data-tema",t);}}catch(e){}})();</script>
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2999691612248366" crossorigin="anonymous"></script>
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
@@ -444,10 +510,15 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   <div class="topo">
     <span id="topo-data"></span>
     <span><span class="ao-vivo">● Edição do dia</span><span id="topo-atual"></span></span>
+    <div class="tema-sel" role="group" aria-label="Aparência do site">
+      <button type="button" class="tema-bt" data-tema="claro" aria-label="Modo claro (padrão)" title="Modo claro"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#fbfaf6"/><circle cx="16" cy="16" r="5.2" fill="#f2a900"/><g stroke="#f2a900" stroke-width="2" stroke-linecap="round"><path d="M16 5v3M16 24v3M5 16h3M24 16h3M8.2 8.2l2.1 2.1M21.7 21.7l2.1 2.1M8.2 23.8l2.1-2.1M21.7 10.3l2.1-2.1"/></g></svg></button>
+      <button type="button" class="tema-bt" data-tema="azul" aria-label="Modo noturno azul" title="Modo noturno azul"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#1b2a41"/><path d="M20.5 22.6A8.4 8.4 0 0 1 12.1 8.4a7 7 0 1 0 11.5 10.1 8.4 8.4 0 0 1-3.1 4.1z" fill="#f4f1e6"/></svg></button>
+      <button type="button" class="tema-bt" data-tema="preto" aria-label="Modo noturno preto e branco" title="Modo noturno preto"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#000000"/><path d="M20.5 22.6A8.4 8.4 0 0 1 12.1 8.4a7 7 0 1 0 11.5 10.1 8.4 8.4 0 0 1-3.1 4.1z" fill="#f4f1e6"/></svg></button>
+    </div>
   </div>
 
   <header class="masthead">
-    <div class="marca">A Nevasca</div>
+    <a class="marca-link" href="/#hoje" aria-label="A Nevasca: voltar à capa"><div class="marca">A Nevasca</div></a>
     <p class="lema">Verdade · Liberdade · Soli Deo Gloria</p>
   </header>
   <div class="faixa-data">
@@ -461,7 +532,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Manchete · Política</p><h1>Caso Master volta a Mendonça, e PGR pede investigação de instituto fundado por ele</h1><p class="fina">Fachin devolve a relatoria depois que a PF não viu indício de crime do ministro; Dino envia ao STF o pedido de Gonet sobre o Instituto Iter</p><p class="assinatura">Da redação · 2026-12-12</p><figure class="foto"><img src="/img/2026-12-12-manchete.jpg" alt="André Mendonça durante sessão plenária extraordinária do STF em 15 de setembro de 2026, em foto de arquivo."><figcaption>André Mendonça durante sessão plenária extraordinária do STF em 15 de setembro de 2026, em foto de arquivo. <span>Alejandro Zambrana/STF</span></figcaption></figure><div class="corpo"><p>O presidente do Supremo Tribunal Federal, Edson Fachin, devolveu na quinta-feira (10) ao ministro André Mendonça a relatoria da investigação principal do caso Banco Master. Um dia depois, nesta sexta-feira (11), o ministro Flávio Dino enviou a Fachin o pedido da Procuradoria-Geral da República para que a Polícia Federal investigue o Instituto Iter, fundado por Mendonça, por suspeita de venda de influência em tribunais superiores. As duas decisões foram noticiadas pela Agência Brasil, pela Gazeta do Povo, por O Tempo e por O Povo.</p><p>O despacho de Fachin determina a devolução dos autos da PET 15.556/DF e dos incidentes ligados a ela, segundo a Gazeta do Povo. É a investigação principal da Operação Compliance Zero, que apura fraudes atribuídas ao Banco Master e ao seu ex-controlador, Daniel Vorcaro. Os procedimentos que tratam das relações de ministros do STF com Vorcaro continuam com a Presidência da Corte, segundo O Povo.</p><h3 class="subsecao">Por que o caso voltou</h3><p>O processo estava com Fachin desde 12 de setembro, quando o presidente do STF chamou para si, em caráter provisório, os casos do Master e dos descontos ilegais do INSS. A remessa ocorreu depois que o ministro Alexandre de Moraes apontou supostas irregularidades na condução dos inquéritos, segundo a Gazeta do Povo. Em 29 de outubro, Fachin devolveu a Mendonça o caso do INSS, mas manteve o do Master por no máximo 90 dias. O prazo terminaria nesta sexta. A decisão saiu na véspera, informa a Agência Brasil.</p><p>Na decisão, Fachin escreveu que a excepcionalidade que justificou a remessa dos autos à Presidência não autoriza mais mantê-los lá. Citou os princípios do juiz natural, da segurança jurídica e da duração razoável do processo. Disse ainda que o envio provisório não desfez a relatoria original e que a separação dos procedimentos permite que o caso volte ao curso normal, segundo a Agência Brasil.</p><p>O presidente do STF fez uma ressalva: a volta da investigação ao relator original não significa juízo sobre as provas nem antecipa conclusões. Em outubro, ele tinha dito que reavaliaria a relatoria quando um de três fatos ocorresse: a conclusão do julgamento sobre Moraes no plenário, o fim do prazo do pedido de vista de Dino ou a entrega do relatório da PF sobre as menções a ministros nas conversas de Vorcaro, segundo a Gazeta do Povo. O relatório chegou na quarta-feira (9).</p><p>Nesta sexta, em São Paulo, Fachin falou sobre a decisão a jornalistas na Faculdade de Direito da USP, depois de um seminário do Conselho Nacional de Justiça. Disse que não havia outro caminho senão devolver o processo ao ministro que era o relator originário, e que nenhuma decisão tinha afastado Mendonça da relatoria durante o período em que o caso ficou na Presidência, segundo O Povo.</p><h3 class="subsecao">O que dizem os relatórios da PF</h3><p>Os delegados da Operação Compliance Zero entregaram a Fachin, na quarta-feira (9), relatórios complementares sobre as menções a ministros do STF nas conversas de Vorcaro, como A Nevasca registrou na edição de ontem. Segundo O Tempo e o ND Mais, os investigadores reverteram a posição do diretor-geral da PF, Andrei Rodrigues, e concluíram que as referências a Mendonça não apresentam elementos suficientes de prática de crime. O relatório pode levar ao arquivamento das apurações preliminares sobre ele.</p><p>Sobre Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques, os relatórios apontam indícios de possíveis crimes, segundo O Povo e a Gazeta do Povo. A Gazeta afirma, em editorial, que sua reportagem confirmou a volta, nos novos documentos, de informações que haviam sido suprimidas da versão entregue antes por Rodrigues. Entre elas, segundo o jornal, estão um contrato de R$ 131 milhões entre o Banco Master e o escritório da esposa de Moraes, mensagens em que Vorcaro tratava Moraes como conselheiro e negociações sobre o resort Tayayá entre um fundo ligado a Vorcaro e a empresa da família de Toffoli.</p><p>Os relatórios não são acusação formal. Caberá à Procuradoria-Geral da República decidir se pede a abertura de inquérito contra algum ministro. Segundo a Gazeta do Povo, Fachin enviou à PGR os quatro relatórios, inclusive o que trata de Mendonça. Toffoli já tinha classificado como ilações o pedido de suspeição baseado no relatório anterior da PF, e os demais ministros, em sessão fechada, descartaram a suspeição e o defenderam em nota conjunta.</p><h3 class="subsecao">O pedido sobre o Instituto Iter</h3><p>No mesmo dia em que o caso voltou a Mendonça, outro processo chegou à Presidência do STF. O ministro Flávio Dino acolheu um parecer do procurador-geral da República, Paulo Gonet, assinado em 2 de dezembro, e enviou a Fachin o pedido para que o Instituto Iter seja investigado, segundo O Tempo, o ND Mais e a Revista Fórum. O Iter foi fundado por Mendonça em 2024.</p><p>O pedido nasceu de outra investigação, conduzida por Dino, que apura suposta venda de influência junto a ministros de tribunais superiores. Os investigados nesse inquérito são o deputado federal Cezinha de Madureira (PL-SP) e Mariângela Fialek, conhecida como Tuca, servidora da Câmara e ex-assessora do deputado Arthur Lira (PP-AL), segundo O Tempo e o ND Mais.</p><p>A PF encontrou no e-mail de Cezinha uma mensagem de 17 de abril de 2025 sobre a opção de compra de 4% das ações do Iter pelo deputado. Na época, a maior acionista do instituto era uma empresa da esposa de Mendonça, segundo a PF. A Revista Fórum informa que o negócio não foi concluído, mas foi negociado enquanto Mendonça ainda era sócio.</p><p>Segundo a PF, Cezinha teria articulado, em março de 2025, um encontro entre Mendonça e Vorcaro na sede do Iter, em São Paulo, cerca de um mês antes da mensagem sobre as ações. O encontro veio a público em setembro.</p><p>No parecer, Gonet afirma que, ao tempo dos fatos relevantes, Mendonça era sócio do Iter. Por causa do potencial de exposição do ministro, recomendou que Dino observasse os cuidados previstos na Lei Orgânica da Magistratura, segundo O Tempo. Dino acolheu o parecer, separou esse núcleo da investigação principal sobre o deputado e citou a lei e o Regimento Interno do STF, que preveem tratamento próprio quando surgem fatos ligados a integrantes da Corte. O inquérito segue sob sigilo, mas Dino tornou público o despacho, segundo a Revista Fórum.</p><p>O pedido trata da atuação do instituto e não acusa Mendonça, segundo a Revista Fórum e o Diário do Centro do Mundo. Em nota de setembro, o ministro disse ter recebido Vorcaro uma única vez, em março de 2025, por iniciativa do empresário, e que apenas o ouviu. Depois, anunciou que deixaria a sociedade e que o Iter se tornaria uma entidade sem fins lucrativos. A Revista Fórum informa que ele deixou o instituto em setembro. Até a publicação das reportagens, nem Mendonça nem o Iter tinham se manifestado sobre o novo encaminhamento.</p><p>Fachin disse nesta sexta que recebeu o material e que vai seguir o rito de sempre: reunir os documentos necessários, ouvir a PGR e levar a questão ao plenário. Segundo O Povo, ele afirmou que, até essa decisão, não se cogita mudar a relatoria do caso Master, e que o plenário poderá manter ou não Mendonça à frente dele.</p><h3 class="subsecao">O primeiro efeito da devolução</h3><p>A mudança de relatoria já teve efeito prático. O STF retirou de pauta o julgamento, no plenário virtual, sobre a manutenção da prisão preventiva do empresário Augusto Ferreira Lima, ex-sócio de Vorcaro no Master, segundo o Brasil 247. O julgamento estava marcado até 18 de dezembro. Fachin o havia agendado em 2 de dezembro para que os colegas avaliassem a ordem de prisão que ele mesmo tinha dado.</p><p>Com a devolução, a nova data cabe a Mendonça, segundo a assessoria do STF, e o caso sai do plenário para a Segunda Turma, formada por Mendonça, Gilmar Mendes, Dias Toffoli, Luiz Fux e Kassio Nunes Marques. Lima foi preso pela PF em 28 de novembro, na 11ª fase da operação. A PF afirma que ele descumpriu medidas cautelares fixadas pelo TRF-1. A defesa diz repudiar as ilações da PF e afirma que a acusação se baseia em diálogos de 2024.</p><h3 class="subsecao">O caso desde o início</h3><p>O Banco Central decretou a liquidação do Banco Master em 18 de novembro de 2025. Vorcaro tinha sido preso pela PF na véspera. A investigação apura fraudes de cerca de R$ 12,2 bilhões contra o sistema financeiro, segundo o Brasil 247. Parte do prejuízo recaiu sobre o Banco de Brasília (BRB), que negociava a compra do Master, e sobre regimes próprios de previdência de servidores, que investiram R$ 4,49 bilhões em títulos do banco, segundo a Gazeta do Povo.</p><p>No STF, o caso foi relatado primeiro por Dias Toffoli. Em fevereiro de 2026, depois que Toffoli deixou a condução do inquérito, a relatoria passou a Mendonça. Em setembro, Mendonça retirou o sigilo de um relatório da PF com mensagens de Vorcaro a Moraes. Moraes reagiu pedindo a inclusão de Mendonça no inquérito das fake news, e Fachin afastou os dois dos respectivos casos, segundo a Gazeta do Povo. Em 15 de setembro, o plenário começou a analisar as menções a Moraes, mas o julgamento parou com um pedido de vista de Dino.</p><p>Em outubro, a PF indiciou Vorcaro, o ex-presidente do BRB Paulo Henrique Costa e outras 13 pessoas pela venda de carteiras de crédito sem lastro ao banco estatal, segundo a Revista Oeste. Agora, com a relatoria de volta, os próximos passos da investigação principal, como novos pedidos da PF e decisões sobre prisões, passam pelo gabinete de Mendonça. As questões sobre os ministros seguem com Fachin e com a PGR, e o pedido sobre o Iter vai ao plenário.</p><p class="fontes">Fontes: <a href="https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-devolve-andre-mendonca-relatoria-do-caso-master-no-stf">Agência Brasil</a>, <a href="https://www.gazetadopovo.com.br/republica/fachin-devolve-caso-master-para-andre-mendonca/">Gazeta do Povo</a>, <a href="https://www.opovo.com.br/noticias/politica/2026/12/11/nao-havia-outro-caminho-senao-devolver-investigacao-do-master-a-mendonca-diz-fachin.html">O Povo</a>, <a href="https://www.otempo.com.br/politica/judiciario/2026/12/11/dino-envia-a-fachin-pedido-da-pgr-para-investigar-instituto-fundado-por-andre-mendonca">O Tempo</a>, <a href="https://ndmais.com.br/justica/instituto-fundado-por-mendonca-iter-dino-stf-pgr/">ND Mais</a>, <a href="https://revistaforum.com.br/politica/dino-fachin-instituto-mendonca">Revista Fórum</a>, <a href="https://www.brasil247.com/brasil/stf-suspende-julgamento-sobre-prisao-de-ex-socio-de-vorcaro-apos-relatoria-voltar-para-mendonca/">Brasil 247</a>, <a href="https://www.gazetadopovo.com.br/opiniao/editoriais/edson-fachin-caso-master-andre-mendonca-relatorios/">Gazeta do Povo (editorial)</a>, <a href="https://revistaoeste.com/no-ponto/pf-indicia-vorcaro-paulo-henrique-costa-e-mais-13-no-caso-master/">Revista Oeste</a></p></div></article></main>
 
   <footer>
-    <div class="marca">A Nevasca</div>
+    <a class="marca-link" href="/#hoje" aria-label="A Nevasca: voltar à capa"><div class="marca">A Nevasca</div></a>
     <div class="rodape">
       <div>
         <h5>Linha editorial</h5>
@@ -1432,6 +1503,36 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     try { navigator.clipboard.writeText(url).then(ok, falha); } catch(e){ falha(); }
   });
   document.getElementById("ano").textContent = new Date().getFullYear();
+
+  // ---------- tema (claro / noturno azul / noturno preto) ----------
+  (function(){
+    var COR = {claro:"#fbfaf6", azul:"#1b2a41", preto:"#000000"};
+    function aplicar(t, gravar){
+      if(t === "claro") document.documentElement.removeAttribute("data-tema"); else document.documentElement.setAttribute("data-tema", t);
+      var m = document.querySelector('meta[name="theme-color"]');
+      if(!m){ m = document.createElement("meta"); m.name = "theme-color"; document.head.appendChild(m); }
+      m.content = COR[t];
+      Array.prototype.forEach.call(document.querySelectorAll(".tema-bt"), function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-tema") === t ? "true" : "false"); });
+      if(gravar){ try{ localStorage.setItem("nevasca-tema", t); }catch(e){} }
+    }
+    var atual = document.documentElement.getAttribute("data-tema") || "claro";
+    aplicar(atual, false);
+    document.addEventListener("click", function(ev){
+      var b = ev.target.closest && ev.target.closest(".tema-bt");
+      if(b) aplicar(b.getAttribute("data-tema"), true);
+    });
+  })();
+  // logo: sempre volta para a capa (e sobe ao topo se já estiver nela)
+  document.addEventListener("click", function(ev){
+    var a = ev.target.closest && ev.target.closest("a.marca-link");
+    if(!a) return;
+    var naHome = (location.pathname === "/" || /\/index\.html$/.test(location.pathname)) && !document.body.dataset.artigo;
+    if(naHome){
+      ev.preventDefault();
+      if(location.hash !== "#hoje") location.hash = "#hoje"; else window.scrollTo({top:0, behavior:"smooth"});
+      window.scrollTo(0,0);
+    }
+  });
   window.addEventListener("hashchange", rota);
   rota();
 })();

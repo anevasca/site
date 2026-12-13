@@ -405,6 +405,71 @@
 .sob-colunas{margin-top:24px;padding-top:20px;border-top:1px solid var(--linha,#ddd)}
 @media(max-width:700px){.sob-manchete{grid-template-columns:1fr}}
 .abaixo-editorial{margin-top:28px;padding-top:22px;border-top:1px solid var(--linha,#ddd)}
+
+  /* ---------- MODO NOTURNO (2 versões) + botão de tema ---------- */
+  .tema-sel{display:inline-flex;gap:6px;align-items:center;margin-left:auto}
+  .tema-bt{width:30px;height:30px;padding:0;border-radius:50%;border:2px solid transparent;background:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;line-height:0}
+  .tema-bt svg{width:30px;height:30px;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(128,128,128,.55)}
+  .tema-bt:hover svg{box-shadow:0 0 0 2px var(--cinza)}
+  .tema-bt[aria-pressed="true"]{border-color:var(--acento)}
+  .tema-bt:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+  a.marca-link{display:block;color:inherit;text-decoration:none}
+  a.marca-link:hover{text-decoration:none}
+
+  html[data-tema="azul"],html[data-tema="preto"]{color-scheme:dark}
+  html[data-tema="azul"]{
+    --papel:#1b2a41; --tinta:#fbfaf6; --cinza:#aeb8c9; --linha:#364a66; --linha-forte:#e9e5d8;
+    --acento:#e6c995; --azul:#a9c4f0; --caixa:#2b4468; --fundo-box:#22344f; --acento-bg:#a3292f; --acento-fg:#fff;
+  }
+  html[data-tema="preto"]{
+    --papel:#000; --tinta:#f4f4f4; --cinza:#a3a3a3; --linha:#2b2b2b; --linha-forte:#f4f4f4;
+    --acento:#e2e2e2; --azul:#d4d4d4; --caixa:#1c1c1c; --fundo-box:#0f0f0f; --acento-bg:#f4f4f4; --acento-fg:#000;
+  }
+  /* textos que tinham cor fixa */
+  html[data-tema] .manchete .fina, html[data-tema] .destaque p, html[data-tema] .grade4 p, html[data-tema] .arq-editorial,
+  html[data-tema] .criterios .fina, html[data-tema] .fina-c, html[data-tema] .artigo-pag .fina, html[data-tema] .ultimas-lista p,
+  html[data-tema] .comente p{color:var(--tinta)}
+  html[data-tema] .pn-card, html[data-tema] .painel-cards div, html[data-tema] .pn-sub, html[data-tema] .pn-cal, html[data-tema] .painel-nota,
+  html[data-tema] .pn-info small, html[data-tema] .pn-nota, html[data-tema] .painel-tab small, html[data-tema] .pn-pos{color:var(--cinza)}
+  html[data-tema] .pn-card span, html[data-tema] .painel-cards span, html[data-tema] .pn-info a, html[data-tema] .pn-dia{color:var(--tinta)}
+  html[data-tema] .pn-h, html[data-tema] .painel-tab th{border-bottom-color:var(--tinta)}
+  /* fundos que eram brancos */
+  html[data-tema] .grafico, html[data-tema] .resumo-txt, html[data-tema] .pn-card, html[data-tema] .pn-cal input,
+  html[data-tema] .arquivo-pag .busca input, html[data-tema] .share .link-manual{background:var(--fundo-box);color:var(--tinta)}
+  html[data-tema] .em-foco{background:var(--fundo-box);box-shadow:0 0 0 12px var(--fundo-box)}
+  html[data-tema] .pn-trilho{background:var(--linha)}
+  html[data-tema] .comente{border-top-color:var(--linha)}
+  html[data-tema] .comente a{background:var(--tinta);color:var(--papel)}
+  html[data-tema] .arquivo-usaid{background:var(--fundo-box);color:var(--tinta);border-top-color:var(--acento)}
+  html[data-tema] .arquivo-usaid-trecho{background:var(--papel);border-color:var(--linha)}
+  /* rótulos e botões que usavam o acento como fundo */
+  html[data-tema] .editorial .selo span, html[data-tema] .artigo-pag .selo span, html[data-tema] .arq-editorial span,
+  html[data-tema] .ouvir-vel, html[data-tema] .resumo-bt, html[data-tema] .urgente, html[data-tema] .selo-urg,
+  html[data-tema] .ouvir-play, html[data-tema] .ouvir-ondas i.on{background:var(--acento-bg);color:var(--acento-fg)}
+  html[data-tema] .ico-play{border-left-color:var(--acento-fg)}
+  html[data-tema] .ico-pausa{border-left-color:var(--acento-fg);border-right-color:var(--acento-fg)}
+  html[data-tema] .urgente a{color:var(--acento-fg)}
+  html[data-tema] .urgente b{background:var(--acento-fg);color:var(--acento-bg)}
+  html[data-tema] .resumo-txt{border-color:var(--acento)}
+  html[data-tema] .baixar-pdf a{background:var(--tinta);color:var(--papel)}
+  /* faixas azuis do site: aviso, coluna em destaque, painel */
+  html[data-tema] .aviso-edicao, html[data-tema] .destaque-coluna, html[data-tema] .pn-campea, html[data-tema] .pn-dia.on{background:var(--caixa);color:var(--tinta);border-color:var(--linha)}
+  html[data-tema="azul"] .destaque-coluna, html[data-tema="azul"] .aviso-edicao{border:1px solid var(--linha)}
+  html[data-tema="preto"] .destaque-coluna, html[data-tema="preto"] .aviso-edicao{border:1px solid var(--linha)}
+  html[data-tema] .destaque-coluna h2 a, html[data-tema] .aviso-edicao a, html[data-tema] .pn-campea b{color:var(--tinta)}
+  html[data-tema] .destaque-coluna .ler{background:var(--tinta);color:var(--papel)}
+  html[data-tema] .rodape-podcast{color:var(--tinta)}
+  /* setas do menu: o degradê acompanha o fundo */
+  html[data-tema] .menu-seta{color:var(--tinta);background:linear-gradient(to right,var(--papel) 55%,transparent)}
+  html[data-tema] .menu-seta.dir{background:linear-gradient(to left,var(--papel) 55%,transparent)}
+  html[data-tema] .colp-card, html[data-tema] .sala-topo, html[data-tema] .artigo-pag .selo.azul span{background:var(--caixa);color:var(--tinta)}
+  html[data-tema] .colp-card, html[data-tema] .sala-topo{border:1px solid var(--linha)}
+  html[data-tema="preto"] .sala-kicker, html[data-tema="preto"] .colp-card .kicker{color:#d0d0d0}
+  html[data-tema="preto"] .destaque-coluna .kicker, html[data-tema="preto"] .pn-campea em{color:#d0d0d0}
+  html[data-tema="preto"] .destaque-coluna .fina, html[data-tema="preto"] .pn-campea{color:#d9d9d9}
+  html[data-tema="preto"] .destaque-coluna .por{color:#a3a3a3}
+  html[data-tema] img{filter:brightness(.9)}
+  html[data-tema] .tema-bt svg, html[data-tema] .ico-play{filter:none}
 </style>
 
 <style>.chamada-especial{margin:1.25rem 0;padding:1rem 1.2rem;border-block:1px solid #77302d}.chamada-especial h2{margin:.3rem 0}</style><!-- Contador de visitas (GoatCounter, sem cookies) -->
@@ -425,6 +490,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     });
   });
 </script>
+<script>(function(){try{var t=localStorage.getItem("nevasca-tema");if(t==="azul"||t==="preto"){document.documentElement.setAttribute("data-tema",t);}}catch(e){}})();</script>
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2999691612248366" crossorigin="anonymous"></script>
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
@@ -444,10 +510,15 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   <div class="topo">
     <span id="topo-data"></span>
     <span><span class="ao-vivo">● Edição do dia</span><span id="topo-atual"></span></span>
+    <div class="tema-sel" role="group" aria-label="Aparência do site">
+      <button type="button" class="tema-bt" data-tema="claro" aria-label="Modo claro (padrão)" title="Modo claro"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#fbfaf6"/><circle cx="16" cy="16" r="5.2" fill="#f2a900"/><g stroke="#f2a900" stroke-width="2" stroke-linecap="round"><path d="M16 5v3M16 24v3M5 16h3M24 16h3M8.2 8.2l2.1 2.1M21.7 21.7l2.1 2.1M8.2 23.8l2.1-2.1M21.7 10.3l2.1-2.1"/></g></svg></button>
+      <button type="button" class="tema-bt" data-tema="azul" aria-label="Modo noturno azul" title="Modo noturno azul"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#1b2a41"/><path d="M20.5 22.6A8.4 8.4 0 0 1 12.1 8.4a7 7 0 1 0 11.5 10.1 8.4 8.4 0 0 1-3.1 4.1z" fill="#f4f1e6"/></svg></button>
+      <button type="button" class="tema-bt" data-tema="preto" aria-label="Modo noturno preto e branco" title="Modo noturno preto"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#000000"/><path d="M20.5 22.6A8.4 8.4 0 0 1 12.1 8.4a7 7 0 1 0 11.5 10.1 8.4 8.4 0 0 1-3.1 4.1z" fill="#f4f1e6"/></svg></button>
+    </div>
   </div>
 
   <header class="masthead">
-    <div class="marca">A Nevasca</div>
+    <a class="marca-link" href="/#hoje" aria-label="A Nevasca: voltar à capa"><div class="marca">A Nevasca</div></a>
     <p class="lema">Verdade · Liberdade · Soli Deo Gloria</p>
   </header>
   <div class="faixa-data">
@@ -461,7 +532,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   <main id="conteudo"><article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p><p class="kicker">Mundo · América Latina</p><h1>Londres estuda confiscar bens argentinos para compensar petroleiras punidas por Milei nas Malvinas</h1><p class="fina">Resposta britânica viria por lei de proteção comercial; Buenos Aires denunciou 32 executivos de cinco empresas e quer aprovar lei de soberania até o fim do mês</p><p class="assinatura">Da redação · 2026-12-13</p><figure class="foto"><img src="/img/ed-2026-12-13/mundo-3.jpg" alt="Javier Milei na cerimônia de transmissão da presidência do Mercosul, em Montevidéu, em foto de arquivo."><figcaption>Javier Milei na cerimônia de transmissão da presidência do Mercosul, em Montevidéu, em foto de arquivo. <span>Casa Rosada</span></figcaption></figure><div class="corpo"><p>O Reino Unido estuda confiscar bens argentinos em solo britânico para indenizar petroleiras punidas pela Argentina nas Malvinas, segundo o jornal The Telegraph. As medidas ainda não foram adotadas, e o próprio governo britânico diz que só entrariam em vigor depois que Buenos Aires publicar a versão final de sua nova lei de sanções. A reportagem, publicada na sexta-feira (11) e repercutida pela Gazeta do Povo, pela Infobae e pela Bloomberg Línea, afirma que os ministros redigem uma resposta com base na legislação de Proteção de Interesses Comerciais. Entre as opções estão tornar ilegal que empresas britânicas cumpram as punições argentinas e permitir que as companhias prejudicadas processem na Justiça britânica quem aplicar as sanções. Isso poderia levar à apreensão e venda de bens e de ações de empresas mantidos no Reino Unido. Nenhuma das reportagens informa valores.</p><p>Os detalhes vieram de dois integrantes do governo do premiê Andy Burnham, segundo a Infobae. Em 13 de outubro, o governo britânico já tinha anunciado que preparava medidas contra a Argentina, segundo a Gazeta do Povo. O ministro de Negócios, Blair McDougall, disse que as regras poderiam valer de dois a três meses após a publicação do texto argentino. A subsecretária do Ministério das Relações Exteriores, Uma Kumaran, afirmou na Câmara dos Comuns que Londres considera &quot;todas as medidas disponíveis&quot; e tomará ações &quot;legais, proporcionais e contundentes&quot; se a situação persistir, segundo a Infobae. Kumaran disse que o Reino Unido nunca buscou o confronto, segundo o Telegraph. No início de dezembro, três dias depois da derrota argentina num tribunal internacional, ela já tinha dito que Londres examinava &quot;todos os aspectos&quot; da relação bilateral e havia mobilizado sua rede diplomática. Ela citou as candidaturas argentinas a cargos em organismos internacionais como possível alvo de retaliação, mas descartou levar a disputa à esfera militar, segundo a Gazeta do Povo. A operadora britânica Rockhopper chamou as punições argentinas de &quot;ilegítimas&quot; e disse que seguirá com o projeto, segundo a Bloomberg Línea.</p><p>Do lado argentino, a ofensiva ganhou novo capítulo na quinta-feira (10). Em comunicado da Oficina del Presidente assinado por Javier Milei, o governo anunciou denúncias criminais contra 32 diretores, gerentes e representantes de cinco empresas que operam na bacia ao norte das ilhas sem autorização argentina, com base na lei 26.659, de 2011, segundo o jornal Perfil. A Rockhopper e subsidiárias somam 10 denunciados; a Navitas Petroleum LP, 9; a Borders &amp; Southern, 6; a Navitas Petroleum Development and Production, 4; e a Eco Atlantic, 3. Em setembro, Milei assinou o decreto 868/26 para acelerar as punições e levou o caso à Assembleia Geral da ONU, segundo a Gazeta do Povo e a Bloomberg Línea. Em 3 de dezembro, o governo já havia aberto processos administrativos contra a Subsea 7 e três fundos israelenses acionistas da Navitas. O total de alvos de sanções varia conforme o veículo: a Gazeta fala em 60 pessoas e empresas, a Infobae em 65 e a Bloomberg Línea em quase 70 até 3 de dezembro. Segundo a Bloomberg Línea, as prestadoras de serviço SLB e Baker Hughes disseram que não vão trabalhar no projeto.</p><p>A ofensiva jurídica de Buenos Aires sofreu um revés em 28 de novembro. O Tribunal Internacional do Direito do Mar, com sede na Alemanha, rejeitou por 18 votos a 3 o pedido argentino de medida cautelar para barrar o projeto, por entender que não tem jurisdição sobre disputas de território terrestre, segundo a Bloomberg Línea e o Telegraph. Milei respondeu que a decisão &quot;de modo algum legitima&quot; a exploração unilateral dos recursos argentinos, e o governo destacou, segundo o La Nación citado pela Bloomberg Línea, que os juízes reconheceram a existência de uma disputa de soberania, anunciando a formação de um tribunal arbitral. Agora o presidente pressiona o Congresso pela Lei de Defesa da Soberania Nacional, que endurece penas administrativas e criminais e as estende a outros recursos naturais. O texto tem parecer aprovado na Câmara dos Deputados e pode ser votado por volta de 16 de dezembro; o governo espera aprová-lo no Senado até 30 de dezembro, mas há dúvidas entre aliados, segundo a Bloomberg Línea. Milei disse que a demora &quot;encoraja o governo britânico&quot;. Analistas ouvidos pelo Telegraph afirmam que o tema ajuda o presidente a recompor apoio interno com a queda nas pesquisas antes da eleição do ano que vem.</p><p>No centro da briga está o campo de Sea Lion, cerca de 220 quilômetros ao norte do arquipélago, explorado pela israelense Navitas em parceria com a britânica Rockhopper, com início de produção previsto para março de 2028, segundo a Gazeta do Povo. As estimativas de tamanho divergem: a Gazeta cita avaliação técnica de agosto com 314 milhões de barris em reservas provadas e prováveis e outros 626 milhões potencialmente recuperáveis, enquanto o Telegraph e a Infobae falam em 1,7 bilhão de barris. Navitas e Eco Atlantic confirmaram no início de dezembro planos de perfurar um segundo campo, North Falklands, que pode superar Sea Lion. As ilhas ficam a cerca de 480 quilômetros da costa argentina e estão sob domínio britânico desde 1833. Em 1982, a junta militar argentina ocupou o arquipélago e perdeu a guerra de 74 dias contra o governo de Margaret Thatcher, com a rendição em 14 de junho. Buenos Aires nunca abandonou a reivindicação.</p><p class="fontes">Fontes: <a href="https://www.gazetadopovo.com.br/mundo/disputa-por-petroleo-nas-malvinas-reino-unido-avalia-bloquear-bens-argentinos/">Gazeta do Povo</a>, <a href="https://www.yahoo.com/news/world/articles/britain-draws-falklands-retaliation-plans-115757805.html">The Telegraph (via Yahoo News)</a>, <a href="https://www.infobae.com/politica/2026/12/11/el-reino-unido-evalua-embargar-activos-argentinos-como-represalia-por-las-sanciones-de-milei-a-las-petroleras-en-malvinas-segun-la-prensa-britanica/">Infobae</a>, <a href="https://www.bloomberglinea.com/latinoamerica/argentina/reino-unido-prepara-represalias-contra-argentina-por-las-sanciones-de-milei-en-malvinas/">Bloomberg Línea</a>, <a href="https://www.perfil.com/politica/malvinas-denunciaran-a-32-directivos-de-petroleras-agFm12G2IdaJ">Perfil</a></p></div></article></main>
 
   <footer>
-    <div class="marca">A Nevasca</div>
+    <a class="marca-link" href="/#hoje" aria-label="A Nevasca: voltar à capa"><div class="marca">A Nevasca</div></a>
     <div class="rodape">
       <div>
         <h5>Linha editorial</h5>
@@ -1432,6 +1503,36 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     try { navigator.clipboard.writeText(url).then(ok, falha); } catch(e){ falha(); }
   });
   document.getElementById("ano").textContent = new Date().getFullYear();
+
+  // ---------- tema (claro / noturno azul / noturno preto) ----------
+  (function(){
+    var COR = {claro:"#fbfaf6", azul:"#1b2a41", preto:"#000000"};
+    function aplicar(t, gravar){
+      if(t === "claro") document.documentElement.removeAttribute("data-tema"); else document.documentElement.setAttribute("data-tema", t);
+      var m = document.querySelector('meta[name="theme-color"]');
+      if(!m){ m = document.createElement("meta"); m.name = "theme-color"; document.head.appendChild(m); }
+      m.content = COR[t];
+      Array.prototype.forEach.call(document.querySelectorAll(".tema-bt"), function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-tema") === t ? "true" : "false"); });
+      if(gravar){ try{ localStorage.setItem("nevasca-tema", t); }catch(e){} }
+    }
+    var atual = document.documentElement.getAttribute("data-tema") || "claro";
+    aplicar(atual, false);
+    document.addEventListener("click", function(ev){
+      var b = ev.target.closest && ev.target.closest(".tema-bt");
+      if(b) aplicar(b.getAttribute("data-tema"), true);
+    });
+  })();
+  // logo: sempre volta para a capa (e sobe ao topo se já estiver nela)
+  document.addEventListener("click", function(ev){
+    var a = ev.target.closest && ev.target.closest("a.marca-link");
+    if(!a) return;
+    var naHome = (location.pathname === "/" || /\/index\.html$/.test(location.pathname)) && !document.body.dataset.artigo;
+    if(naHome){
+      ev.preventDefault();
+      if(location.hash !== "#hoje") location.hash = "#hoje"; else window.scrollTo({top:0, behavior:"smooth"});
+      window.scrollTo(0,0);
+    }
+  });
   window.addEventListener("hashchange", rota);
   rota();
 })();
