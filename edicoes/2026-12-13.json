@@ -526,7 +526,8 @@
     "arquivo": "img/ed-2026-12-13/politica-3.jpg",
     "legenda": "Flávio Dino durante sessão plenária do STF em 11 de junho de 2026, em foto de arquivo.",
     "credito": "Victor Piemonte/STF",
-    "rotuloLicenca": "Reprodução autorizada com crédito"
+    "rotuloLicenca": "Reprodução autorizada com crédito",
+    "origem": "https://www.flickr.com/photos/supremotribunalfederal/55329451725/"
    }
   },
   {
@@ -708,7 +709,8 @@
     "legenda": "Drone ucraniano Liutyi exposto na feira MSPO 2026, em Kielce, na Polônia, em foto de arquivo.",
     "credito": "Krzysztof Popławski/Wikimedia Commons",
     "licenca": "https://creativecommons.org/licenses/by/4.0/",
-    "rotuloLicenca": "CC BY 4.0"
+    "rotuloLicenca": "CC BY 4.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Ukrainian_Liutyi_long-range_strike_drone_at_MSPO_2026_in_Kielce.jpg"
    }
   },
   {
@@ -855,7 +857,8 @@
     "arquivo": "img/ed-2026-12-13/mundo-4.jpg",
     "legenda": "Fachada oeste do Capitólio dos Estados Unidos, em Washington, em foto de arquivo.",
     "credito": "Architect of the Capitol/Wikimedia Commons",
-    "rotuloLicenca": "Domínio público"
+    "rotuloLicenca": "Domínio público",
+    "origem": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_West_Front_in_March.jpg"
    }
   }
  ],
@@ -947,7 +950,8 @@
    "imagem": {
     "arquivo": "img/ed-2026-12-13/cultura-1.jpg",
     "legenda": "Cartaz oficial de Duna: Parte Três.",
-    "credito": "Divulgação/Warner Bros. Pictures"
+    "credito": "Divulgação/Warner Bros. Pictures",
+    "origem": "https://www.dunemovie.com/toolkit/"
    }
   }
  ],
