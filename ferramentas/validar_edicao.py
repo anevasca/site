@@ -115,8 +115,8 @@ def validar_materia(item, contexto, checar_fontes=True):
             palavras = len(pqi.split())
             if palavras < 15 or palavras > 90:
                 aviso(f"{nome}: 'porQueImporta' tem {palavras} palavras (o ideal é de 30 a 70)")
-            if pqi.strip().lower().startswith("por que importa"):
-                aviso(f"{nome}: 'porQueImporta' não precisa repetir o rótulo; o site já o coloca")
+            if pqi.strip().lower().startswith(("o que isso significa", "por que importa")):
+                aviso(f"{nome}: 'porQueImporta' não precisa repetir o rótulo (O que isso significa); o site já o coloca")
     img = item.get("imagem")
     if isinstance(img, dict):
         arq = img.get("arquivo")

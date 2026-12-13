@@ -179,15 +179,15 @@ Se você é uma IA que só conversa com o Junior (sem acesso ao repositório), s
 continua sendo só entregar o JSON certo — quem abre o Pull Request é sempre o mesmo
 processo separado, como já dizia a seção 4.
 
-### Campo opcional `porQueImporta` (a análise própria da redação)
+### Campo opcional `porQueImporta` (a análise própria da redação, mostrada ao leitor como "O que isso significa")
 
 Em `manchete`, `destaques`, `politica` e `mundo` (e em qualquer outro item, quando houver o que
 dizer), `"porQueImporta": "texto"` mostra, no fim da matéria e antes das fontes, um bloco
-"Por que importa". É onde o jornal acrescenta algo que não está pronto em nenhuma das fontes.
+"O que isso significa". É onde o jornal acrescenta algo que não está pronto em nenhuma das fontes.
 
 Regras:
 - **De 30 a 70 palavras**, em 2 ou 3 frases, texto puro (sem HTML, sem markdown, sem o rótulo
-  "Por que importa" no começo).
+  "O que isso significa" no começo).
 - **É análise, não opinião.** A opinião do jornal continua só no Editorial. Aqui entram
   contexto e consequência: o que muda e para quem, o que vem a seguir (com data, se houver),
   ou o que o fato revela quando comparado com o histórico. Nada de adjetivo de torcida.
