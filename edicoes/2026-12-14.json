@@ -1,0 +1,1248 @@
+{
+  "data": "2026-12-14",
+  "dataExtenso": "Segunda-feira, 14 de dezembro de 2026",
+  "numero": 27,
+  "atualizadoEm": "13/12/2026 21:00",
+  "indicadores": [
+    {
+      "rotulo": "Dólar",
+      "valor": "R$ 5,7503",
+      "nota": "-0,54% na sexta (11/12); +3,28% em dezembro e +4,76% no ano (Agência Brasil)"
+    },
+    {
+      "rotulo": "Ibovespa",
+      "valor": "165.174 pontos",
+      "nota": "-0,24% na sexta (11/12); -3% na semana e -7,39% em dezembro (Agência Brasil)"
+    },
+    {
+      "rotulo": "Selic",
+      "valor": "13,75% ao ano",
+      "nota": "Mantida pelo Copom em 9/12; ata sai nesta terça (15) (Banco Central, Agência Brasil)"
+    },
+    {
+      "rotulo": "IPCA em 12 meses",
+      "valor": "4,82%",
+      "nota": "Até novembro, acima do teto da meta, de 4,5% (IBGE, Agência Brasil)"
+    }
+  ],
+  "manchete": {
+    "secao": "STF",
+    "titulo": "Dino vota contra adiar a semana de 42 horas e mantém jornada de 8h24; STF decide até terça",
+    "linhaFina": "Sessão virtual vai das 9h desta segunda às 23h59 de terça, véspera da mudança; a PGR defendeu adiar, e o relator admite falhas na emenda",
+    "resumo": "O ministro Flávio Dino votou contra adiar a semana de 42 horas, que começa na quarta. Ele mantém a jornada de 8 horas e 24 minutos onde não houver acordo coletivo. Os outros ministros votam até terça, e a Procuradoria-Geral da República tinha pedido o adiamento.",
+    "texto": [
+      "O ministro Flávio Dino, relator no Supremo Tribunal Federal (STF), votou contra adiar a semana de 42 horas, que passa a valer nesta quarta-feira (16). O voto foi liberado no domingo (13) e abre a sessão virtual extraordinária que começa às 9h desta segunda (14) e termina às 23h59 de terça (15). Até lá, os demais ministros podem acompanhar o relator, divergir ou interromper o julgamento, e a decisão tem de sair a menos de um dia da mudança.",
+      "O voto vai além da data. Para os empregadores que não fecharem acordo com o sindicato, o relator mantém a regra, criada por ele na liminar de novembro, que permite cumprir as 42 horas em cinco dias de 8 horas e 24 minutos no primeiro ano da transição, sem que os 24 minutos a mais virem hora extra automática. O ministro também veda qualquer leitura da emenda que leve a corte automático de salário e preserva as gratificações já negociadas, segundo o voto descrito pelo Brasil 247 e pela Revista Oeste.",
+      "Estão em julgamento quatro ações diretas de inconstitucionalidade, analisadas em conjunto. A Confederação Nacional do Comércio (CNC) e a Confederação Nacional da Indústria (CNI) pedem mais prazo para as empresas se adaptarem. A CNI contesta ainda o decreto e a portaria do Ministério do Trabalho que regulamentaram a mudança. A Confederação das Associações Comerciais e Empresariais do Brasil (CACB) ataca o regime de transição e a falta de regras próprias para micro e pequenas empresas.",
+      "A mudança vem da Emenda Constitucional 141, promulgada em 16 de outubro. Ela reduz o limite semanal de 44 para 42 horas nesta quarta, com dois descansos semanais remunerados e sem redução de salário, e para 40 horas em 16 de dezembro de 2027. É o fim da escala 6x1, em que se trabalha seis dias para folgar um. Segundo o ministro do Trabalho, Luiz Marinho, cerca de 15 milhões de pessoas trabalham hoje nesse regime.",
+      "## O voto do relator",
+      "Ao rejeitar o pedido das confederações, Dino escreveu que não vê \"possibilidade nem necessidade de adiamentos\", segundo a Revista Oeste. O ministro lembrou que a Constituição de 1988 cortou a jornada de 48 para 44 horas de uma vez, sem período de adaptação, e tratou o caso como exemplo de que o Congresso pode fazer esse tipo de mudança. Ele também afastou o pedido para anular a emenda, por não ver ofensa às cláusulas pétreas da Constituição, segundo o Brasil 247.",
+      "O relator, porém, reconheceu problemas no texto aprovado pelo Congresso. Segundo a Revista Oeste, Dino afirmou que a emenda contém \"contradições e insuficiências\" e deu um exemplo de conta: cumprir 42 horas em cinco dias de até 8 horas é impossível, porque cinco jornadas de 8 horas somam 40. A jornada de 8h24 é a saída que ele mantém para fechar essa conta enquanto não houver negociação coletiva. Categorias que já trabalham menos de 42 horas mantêm os seus limites, e os regimes especiais de serviços essenciais e de atividades ininterruptas continuam valendo.",
+      "O voto traz ainda pedidos ao Congresso e ajustes para o setor público. Dino pede que deputados e senadores atualizem as regras de profissões específicas e regulamentem o tratamento favorecido a micro e pequenas empresas previsto na emenda. Para as empresas que prestam serviço ao governo, o prazo para a administração responder aos pedidos de revisão de contrato cai de um ano para 180 dias. Nas estatais que concorrem com empresas privadas, empregados com diploma e salário de pelo menos 2,5 vezes o teto do INSS ficam dispensados do controle de jornada, como já ocorre no setor privado.",
+      "## O que pedem as empresas e a PGR",
+      "CNC e CNI argumentam que os dois meses entre a promulgação, em outubro, e o início da redução não bastam para reorganizar escalas, contratar e renegociar com sindicatos, e que isso fere a segurança jurídica e a livre iniciativa. A CACB pediu 12 meses para a primeira etapa e mais 12 para a etapa de 40 horas, segundo o Brasil 247.",
+      "Na quinta-feira (11), o procurador-geral da República, Paulo Gonet, deu parecer a favor de adiar a primeira etapa. Ele propôs uma data comum para o teto de 42 horas, o segundo descanso semanal e o fim das cláusulas coletivas incompatíveis, mantendo 16 de dezembro de 2027 para as 40 horas, segundo a Gazeta do Povo e o portal Migalhas. Gonet diverge do relator em vários pontos: para ele, a jornada de 8h24 depende de autorização em acordo coletivo, o Executivo não pode regulamentar o tema por portaria e o prazo de um ano para os contratos com o governo deve ser mantido.",
+      "## Governo, sindicatos e setores",
+      "O governo reagiu ao parecer antes do voto. Em rede social, no sábado (12), Marinho escreveu: \"Nós não aceitamos absolutamente nenhum retrocesso\". Ele convocou mobilização e afirmou que mais da metade dos contratos em escala 6x1 já foi adaptada, segundo o Diário do Transporte e O Antagonista. A Advocacia-Geral da União (AGU) pediu ao STF que reconheça a perda de objeto da liminar, porque o decreto de 19 de novembro já regulamentou a transição, segundo a Exame. O sistema Mediador, do Ministério do Trabalho, registrou 722 acordos e convenções coletivas sobre a mudança até 9 de dezembro, segundo o Brasil 247.",
+      "Do lado das empresas, as queixas vêm de antes. Em novembro, o presidente da CNC, José Roberto Tadros, disse que a liminar de Dino reduzia a rigidez da lei, mas não mexia no prazo, e o presidente da Abrasel, entidade de bares e restaurantes, Paulo Solmucci, afirmou que o único jeito de mudar seria outra emenda, segundo a Folhapress. A NTU, associação das empresas de ônibus urbanos, calcula que seriam necessários de 30 mil a 52 mil motoristas a mais, segundo o Diário do Transporte. Até a noite de domingo, CNC, CNI e CACB não tinham comentado o voto.",
+      "## Como se chegou aqui",
+      "O caso já passou por um vaivém no tribunal. Em 12 de novembro, Dino deu uma liminar que manteve a data de 16 de dezembro, autorizou a jornada de 8h24 e deu 90 dias, a partir desta quarta, para empresas e sindicatos renegociarem. No dia seguinte, Alexandre de Moraes, Cármen Lúcia e Gilmar Mendes votaram com ele no plenário virtual. Em 14 de novembro, Luiz Fux pediu destaque, o que levaria o caso ao plenário físico e zerou o placar. Fux retirou o pedido na quarta-feira (10), e o presidente do STF, Edson Fachin, marcou a sessão extraordinária no dia seguinte, a pedido do relator, segundo o Congresso em Foco e o ConJur.",
+      "## O que acontece agora",
+      "No plenário virtual não há debate: cada ministro registra o voto no sistema, e são necessários 6 dos 11 votos para formar maioria. Um novo pedido de destaque levaria o caso ao plenário físico e zeraria o placar, como aconteceu em novembro. Segundo o site Melhor Investimento, a liminar de Dino continua valendo até o fim do julgamento, o que manteria a data de quarta. O recesso do Judiciário começa no dia 20.",
+      "Se o relator for acompanhado, a jornada de 42 horas começa na quarta, e o prazo de 90 dias para renegociar as convenções coletivas vai até meados de março. A etapa seguinte, de 40 horas semanais, está marcada para 16 de dezembro de 2027. Até a véspera, empresas e sindicatos ainda podem fechar acordos com outra distribuição das horas."
+    ],
+    "fontes": [
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/dino-vota-contra-pedido-de-empresarios-para-adiar-fim-da-escala-6x1/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/economia/pgr-recomenda-adiar-primeira-etapa-do-fim-da-escala-6x1/"
+      },
+      {
+        "nome": "Brasil 247",
+        "url": "https://www.brasil247.com/geral/dino-vota-contra-adiar-o-fim-da-escala-6x1-e-defende-duas-folgas-remuneradas-a-cada-semana/"
+      },
+      {
+        "nome": "Exame",
+        "url": "https://exame.com/brasil/fim-da-escala-6x1-comeca-nesta-quarta-feira-veja-o-que-esta-em-jogo-no-stf/"
+      },
+      {
+        "nome": "ConJur",
+        "url": "https://conjur.com.br/2026-dez-11/fachin-marca-sessao-extraordinaria-do-stf-para-julgar-fim-da-escala-6x1/"
+      },
+      {
+        "nome": "Migalhas",
+        "url": "https://migalhas.com.br/quentes/470427/pgr-se-manifesta-pelo-adiamento-da-primeira-etapa-do-fim-da-escala-6x1"
+      },
+      {
+        "nome": "Agência Brasil (Rádio Nacional)",
+        "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-12/parecer-de-gonet-defende-adiamento-do-inicio-da-escala-5x2"
+      },
+      {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/stf-tem-4-votos-para-manter-inicio-da-escala-5x2-em-dezembro"
+      },
+      {
+        "nome": "Congresso em Foco",
+        "url": "https://www.congressoemfoco.com.br/noticia/132352/fux-retira-pedido-de-julgamento-presencial-do-fim-da-escala-6x1-no-stf"
+      },
+      {
+        "nome": "Diário do Transporte",
+        "url": "https://diariodotransporte.com.br/2026/12/12/video-marinho-rebate-pgr-que-sugere-adiamento-do-fim-da-escala-6x1-convoca-mobilizacao-e-pede-que-stf-mantenha-data-empresas-de-onibus-estao-preocupadas/"
+      },
+      {
+        "nome": "O Antagonista",
+        "url": "https://oantagonista.com.br/brasil/marinho-cobra-stf-para-manter-prazo-do-fim-da-escala-6x1/"
+      },
+      {
+        "nome": "Bem Paraná (Folhapress)",
+        "url": "https://www.bemparana.com.br/noticias/economia/entidades-patronais-veem-decisao-do-stf-sobre-6x1-como-insuficiente-para-dezembro/"
+      },
+      {
+        "nome": "Melhor Investimento",
+        "url": "https://melhorinvestimento.net/noticias/julgamento-da-escala-6x1-stf"
+      }
+    ],
+    "grafico": {
+      "tipo": "barras",
+      "titulo": "A jornada máxima semanal no Brasil",
+      "subtitulo": "Limite de horas por semana previsto na Constituição",
+      "prefixo": "",
+      "sufixo": " h",
+      "casas": 0,
+      "dados": [
+        {
+          "rotulo": "Até 1988",
+          "valor": 48
+        },
+        {
+          "rotulo": "Constituição de 1988",
+          "valor": 44
+        },
+        {
+          "rotulo": "A partir de 16/12/2026",
+          "valor": 42,
+          "destaque": true
+        },
+        {
+          "rotulo": "A partir de 16/12/2027",
+          "valor": 40
+        }
+      ],
+      "fonte": {
+        "nome": "Emenda Constitucional 141/2026, via Exame e Revista Oeste",
+        "url": "https://exame.com/brasil/fim-da-escala-6x1-comeca-nesta-quarta-feira-veja-o-que-esta-em-jogo-no-stf/"
+      }
+    },
+    "imagem": {
+      "arquivo": "img/ed-2026-12-14/manchete.jpg",
+      "legenda": "O ministro Flávio Dino durante sessão plenária do Supremo Tribunal Federal, em foto de arquivo.",
+      "credito": "Antonio Augusto/STF"
+    }
+  },
+  "editorial": {
+    "secao": "Editorial",
+    "linhaFina": "Opinião",
+    "titulo": "Quem não calcula o custo da torre",
+    "resumo": "Opinião",
+    "texto": [
+      "Quarenta e duas horas divididas em cinco dias de oito horas. Qualquer criança com uma tabuada na mão descobre que a conta não fecha: dá 40. Pois foi esse o texto que o Congresso pôs na Constituição em outubro, com festa, discurso e promessa de folga em dobro. Neste domingo, coube ao ministro Flávio Dino, relator no Supremo, admitir por escrito que a emenda tem \"contradições e insuficiências\" e manter a jornada de 8 horas e 24 minutos, que ele mesmo criou na liminar de novembro, para tapar o buraco. Nem o mais otimista dos contadores fecharia essa planilha, mas o país vai ter de fechá-la na quarta-feira.",
+      "A tese deste jornal é simples: a escala 6x1 pode e deve ser discutida, mas não assim. Uma mudança que mexe com o trabalho de cerca de 15 milhões de pessoas, segundo o próprio ministro do Trabalho, merecia ter sido calculada antes de aprovada, e corrigida por quem a aprovou, não remendada por um voto num plenário virtual sem debate, na véspera de entrar em vigor.",
+      "Descanso não é invenção de sindicato. O quarto mandamento manda parar um dia em sete, e manda o patrão dar o mesmo descanso ao empregado (Êxodo 20). A tradição reformada sempre viu o trabalho como vocação e o repouso como parte dela, não como um prêmio arrancado ao inimigo. Quem defende o trabalhador cansado não precisa de lição de ninguém. O problema não é o fim da semana de seis dias. O problema é a forma: uma emenda constitucional, com prazo de dois meses, que trata a padaria da esquina e a montadora multinacional como se fossem a mesma empresa.",
+      "Jesus perguntou quem, querendo construir uma torre, não se senta primeiro para calcular o custo e ver se tem com que acabá-la (Lucas 14.28). O Congresso não se sentou. As confederações do comércio e da indústria pediram tempo. A associação das empresas de ônibus fala em dezenas de milhares de motoristas a mais. Os bares e restaurantes falam em folha mais cara. A emenda prometeu tratamento diferenciado para micro e pequenas empresas e não o regulamentou. Agora o relator pede ao próprio Congresso que faça o que deveria ter feito antes de promulgar.",
+      "Enquanto isso, o Supremo faz o que se acostumou a fazer: legislar. A jornada de 8h24, a dispensa de controle de ponto nas estatais, o prazo de 180 dias para o governo rever contratos, e, desde a liminar de novembro, o prazo de 90 dias para patrões e sindicatos renegociarem as convenções. Pode até ser que cada uma dessas soluções seja razoável. Nenhuma delas foi votada por um único deputado. Quando um ministro precisa escrever as regras que faltaram na lei, é sinal de que o Legislativo parou de fazer o dever de casa e se acostumou a deixar a borracha na mão do juiz.",
+      "A sociedade tem esferas próprias, cada uma com sua autoridade, e o Estado não é dono de todas. A relação entre quem emprega e quem trabalha é uma delas. O lugar natural para ajustar quantas horas, em quantos dias e com qual escala é a negociação entre as partes, coletiva ou individual, dentro de um piso que a lei garante. Foi justamente essa liberdade que faltou: dois meses de prazo e uma conta que não fecha empurram tudo para o carimbo do governo e do tribunal.",
+      "Não se trata de defender os empresários contra os empregados. O empregado de uma pequena loja que fechar as portas por não conseguir pagar a nova escala não vai descansar dois dias por semana: vai descansar sete, desempregado. Quem governa precisa pensar em quem paga a conta e em quem perde o emprego quando ela não fecha.",
+      "A direita também tem lição de casa. Não basta torcer para o Supremo adiar o que o Congresso aprovou e depois reclamar do ativismo judicial. Se a emenda saiu malfeita, o remédio é outra emenda, discutida com números na mesa e votada por quem tem mandato. Esse é o caminho que a Constituição oferece, e é o único que não depende da boa vontade de onze ministros.",
+      "O julgamento termina na terça, à meia-noite. Na quarta, milhões de pessoas vão trabalhar com outra jornada, e milhares de empregadores vão descobrir na prática o que o Congresso não calculou. Que ao menos a lição fique: promessa constitucional sem conta feita acaba sempre com um juiz segurando a régua que devia estar na mão do legislador."
+    ]
+  },
+  "destaques": [
+    {
+      "secao": "Contas públicas",
+      "titulo": "Mendonça eleva o teto de gastos da Defensoria em R$ 400 milhões por ano, até R$ 2,4 bilhões em 2032",
+      "linhaFina": "Acordo entre AGU e defensores soma R$ 8,4 bilhões entre 2027 e 2032; homologação no domingo ainda depende do plenário do STF, que vota de segunda a quarta",
+      "resumo": "O ministro André Mendonça homologou um acordo que amplia o limite de gastos da Defensoria Pública da União. O acréscimo é de 400 milhões de reais por ano, até 2,4 bilhões em 2032. Somados os seis anos, são 8,4 bilhões. O plenário do Supremo ainda precisa confirmar a decisão.",
+      "texto": [
+        "O ministro André Mendonça, do STF, homologou no domingo (13) um acordo que amplia o limite de gastos da Defensoria Pública da União (DPU). O acréscimo é de R$ 400 milhões por ano, de 2027 a 2032. Como cada acréscimo se soma ao do ano anterior, ele chega a R$ 2,4 bilhões em 2032 e totaliza R$ 8,4 bilhões no período, segundo a Gazeta do Povo. A decisão é individual e ainda precisa ser confirmada pelo plenário do Supremo Tribunal Federal (STF), que analisa o caso nesta semana.",
+        "O acordo foi fechado entre a Advocacia-Geral da União (AGU), a própria DPU e a Associação Nacional dos Defensores Públicos Federais (Anadef), autora da ação. A conciliação ocorreu em 6 de novembro, no núcleo de soluções consensuais do STF, com participação do Ministério do Planejamento e Orçamento, segundo o site Atlas Público, que resumiu a decisão publicada no Diário da Justiça eletrônico.",
+        "## Como a conta funciona",
+        "A diferença entre os dois números que circulam, R$ 2,4 bilhões e R$ 8,4 bilhões, está no efeito acumulado. Em 2027, o teto da DPU sobe R$ 400 milhões. Em 2028, o acréscimo passa a R$ 800 milhões, porque os R$ 400 milhões do ano anterior entram na base. A escada segue até 2032, quando o limite fica R$ 2,4 bilhões acima do que seria pela regra geral. Somando os seis degraus, chega-se aos R$ 8,4 bilhões. Os valores estão a preços de 2026 e serão corrigidos pelo mesmo critério usado para os limites de despesa, segundo o Atlas Público. A partir de 2032, o acréscimo de R$ 2,4 bilhões fica incorporado à base.",
+        "O dinheiro tem destino carimbado. Só pode ser usado no plano de interiorização da Defensoria, para levar defensores federais a cidades do interior onde hoje não há atendimento, e a DPU se compromete a divulgar os resultados. Segundo a Gazeta do Povo, a União reconhece no acordo que o arcabouço fiscal não levou em conta a necessidade de universalizar a Defensoria, mas sem admitir ilegalidade ou culpa e sem gerar direito a compensação pelos anos anteriores. A petição conjunta descreve a saída como \"solução gradual, planejada e fiscalmente responsável\".",
+        "## A regra que ficou para trás",
+        "A ação nasceu de um prazo vencido. A Emenda Constitucional 80, de 2014, deu oito anos para que todas as unidades da Justiça tivessem defensor público. O prazo terminou em 2022 sem que a meta fosse cumprida. Pelo acordo, a obrigação constitucional será considerada cumprida depois do último repasse, em 2032, dez anos após a data original.",
+        "Nesse meio-tempo, as regras fiscais mudaram duas vezes. O teto de gastos de 2016 só permitia corrigir as despesas pela inflação. O arcabouço fiscal, que o substituiu em 2023, deixa o gasto crescer entre 0,6% e 2,5% ao ano acima da inflação, conforme a receita e a meta fiscal. A Anadef foi ao STF em março de 2025 contestando o trecho da lei do arcabouço que fixa o limite da DPU. Na petição inicial, a associação falou em \"negação aos mais pobres do direito fundamental ao acesso à Justiça\", segundo o ConJur.",
+        "O tamanho do vazio aparece em levantamento citado por dois defensores federais em artigo no ConJur, com base na Pesquisa Nacional da Defensoria de 2024. Das subseções da Justiça Federal, 59,8% não tinham DPU, 12% tinham atendimento parcial e 28,2% tinham atendimento regular. Segundo o mesmo texto, 69,3 milhões de pessoas viviam em áreas sem acesso à Defensoria, das quais 62,2 milhões com renda de até três salários mínimos.",
+        "## Quem foi contra e o que vem antes",
+        "Antes do acordo, a ação tinha resistência dentro do próprio Estado. Câmara, Senado, Presidência da República, AGU e Procuradoria-Geral da República defenderam que o pedido fosse julgado improcedente, segundo o Atlas Público. Diante do acordo, a PGR disse não ter nada a opor. Até a noite de domingo, não havia manifestação pública de economistas, do Tesouro ou de parlamentares sobre a decisão.",
+        "Não é a primeira exceção para a Defensoria neste ano. Em 5 de outubro, numa outra ação da Anadef, o ministro Alexandre de Moraes deu liminar para tirar do limite de gastos as receitas próprias da DPU, como honorários e convênios. Moraes invocou simetria com o Judiciário e o Ministério Público da União, que já tinham obtido o mesmo tratamento em ações anteriores, segundo o Migalhas.",
+        "A decisão sai na mesma semana em que o Senado entrou na discussão sobre gastos fora do limite. O presidente da Casa, Davi Alcolumbre (União-AP), classificou o Senado como instituição científica e tecnológica, o que, com base em uma emenda de 2022, permite gastar receitas próprias fora do teto, estimadas em R$ 27,8 milhões, segundo a Folhapress. A presidência do Senado afirma que a medida não autoriza novas despesas. Os dois casos correm de forma independente, e nenhuma das fontes os liga.",
+        "## O que acontece agora",
+        "Mendonça pediu que o tema fosse incluído na pauta do plenário já nesta segunda-feira. Segundo o Atlas Público, o referendo corre em sessão virtual extraordinária das 14h de segunda (14) às 13h59 de quarta (16). Se a maioria confirmar a homologação, a ação é encerrada e o primeiro acréscimo de R$ 400 milhões entra no Orçamento de 2027. Se algum ministro pedir vista ou destaque, a análise é suspensa.",
+        "A partir de então, caberá à DPU apresentar o plano de interiorização e prestar contas do uso do dinheiro, como prevê o acordo. A abertura de novas unidades depende também de concursos e da estrutura física, temas que o acordo não detalha."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/mendonca-homologa-acordo-bilionario-que-flexibiliza-arcabouco-fiscal-para-a-dpu/"
+        },
+        {
+          "nome": "Atlas Público",
+          "url": "https://atlaspublico.com.br/stf/noticias/mendonca-homologa-acordo-que-amplia-gradualmente-em-rs-2-4-110272"
+        },
+        {
+          "nome": "ConJur",
+          "url": "https://www.conjur.com.br/2025-mar-11/acao-no-stf-pede-excecao-ao-arcabouco-fiscal-para-instalar-dpu-em-todo-o-pais/"
+        },
+        {
+          "nome": "ConJur (artigo de defensores federais)",
+          "url": "https://conjur.com.br/2025-mar-31/estado-de-coisas-inconstitucional-orcamentario-no-programa-federal-de-assistencia-juridica-e-gratuita-2/"
+        },
+        {
+          "nome": "Migalhas",
+          "url": "https://www.migalhas.com.br/quentes/465916/moraes-exclui-receitas-proprias-da-dpu-do-teto-de-gastos-do-arcabouco-fiscal"
+        },
+        {
+          "nome": "ICL Notícias (Folhapress)",
+          "url": "https://iclnoticias.com.br/alcolumbre-reconhece-senado/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "A escada do reforço da Defensoria",
+        "subtitulo": "Acréscimo ao limite de gastos da DPU, em bilhões de reais (preços de 2026)",
+        "prefixo": "R$ ",
+        "sufixo": " bi",
+        "casas": 1,
+        "dados": [
+          {
+            "rotulo": "2027",
+            "valor": 0.4
+          },
+          {
+            "rotulo": "2028",
+            "valor": 0.8
+          },
+          {
+            "rotulo": "2029",
+            "valor": 1.2
+          },
+          {
+            "rotulo": "2030",
+            "valor": 1.6
+          },
+          {
+            "rotulo": "2031",
+            "valor": 2.0
+          },
+          {
+            "rotulo": "2032",
+            "valor": 2.4,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "Acordo homologado no STF, via Gazeta do Povo e Atlas Público",
+          "url": "https://atlaspublico.com.br/stf/noticias/mendonca-homologa-acordo-que-amplia-gradualmente-em-rs-2-4-110272"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-14/destaque-1.jpg",
+        "legenda": "André Mendonça durante sessão plenária extraordinária do STF em 15 de setembro de 2026, em foto de arquivo.",
+        "credito": "Alejandro Zambrana/STF",
+        "origem": "https://www.flickr.com/photos/supremotribunalfederal/55530621830/",
+        "rotuloLicenca": "Reprodução autorizada com crédito"
+      }
+    },
+    {
+      "secao": "Juros",
+      "titulo": "Ibovespa chega à semana da ata do Copom com queda de 7% em dezembro e dólar a R$ 5,75",
+      "linhaFina": "Banco Central explica na terça por que manteve a Selic em 13,75% e publica na quinta o relatório de política monetária; BCE, Banco da Inglaterra e Banco do Japão também decidem juros",
+      "resumo": "A bolsa brasileira acumula queda de mais de 7 por cento em dezembro, e o dólar sobe mais de 3 por cento no mês. Nesta semana, o Banco Central publica a ata do Copom e o relatório de política monetária. Bancos centrais da Europa, do Reino Unido e do Japão também decidem juros.",
+      "texto": [
+        "O Ibovespa entra nesta semana com queda de 7,39% em dezembro, e o dólar, cotado a R$ 5,7503, acumula alta de 3,28% no mês. Os números são do fechamento de sexta-feira (11), segundo a Agência Brasil. Nos próximos dias, o Banco Central explica em dois documentos como enxerga a inflação e os juros, e três dos maiores bancos centrais do mundo anunciam suas decisões.",
+        "Na sexta, a bolsa caiu 0,24%, aos 165.174 pontos, e fechou a semana com perda de 3%. No ano, ainda sobe 2,51%. O dólar recuou 0,54% no dia, mas subiu 0,74% na semana e acumula alta de 4,76% em 2026. Na quinta-feira (10), a moeda americana tinha subido 1,71%. Na sexta, o petróleo Brent caiu cerca de 6%, para US$ 84,77, com a expectativa de menos tensão no Oriente Médio, e as ações da Petrobras recuaram perto de 4%, segundo a Agência Brasil e o Canal Rural.",
+        "## A agenda do Banco Central",
+        "A semana começa com o Boletim Focus, na manhã desta segunda (14), que reúne as projeções do mercado para inflação, juros, câmbio e crescimento. Na terça (15), às 8h, sai a ata da reunião do Comitê de Política Monetária (Copom) de 9 de dezembro. Na quinta (17), às 8h, o Banco Central publica o Relatório de Política Monetária, documento trimestral com as projeções da própria instituição, e às 9h se reúne o Conselho Monetário Nacional (CMN), segundo as agendas publicadas pelo BPMoney, pelo Money Times e pelo InfoMoney.",
+        "Na reunião da semana passada, o Copom manteve a Selic em 13,75% ao ano pela segunda vez seguida, por unanimidade, como o mercado esperava. No comunicado, o comitê disse que a condução da política segue \"demandando serenidade e cautela\", segundo a Agência Brasil. A taxa ficou em 15% de junho de 2025 a março de 2026, o maior nível em quase 20 anos, e caiu em cinco reuniões entre abril e setembro deste ano. Desde setembro, não muda.",
+        "Analistas ouvidos pelo InfoMoney esperam que a ata detalhe como o comitê pesa a perda de fôlego da economia contra expectativas de inflação acima da meta. Para o Itaú, as projeções do relatório podem vir mais altas por causa dos preços controlados pelo governo, e o documento deve mostrar qual premissa o Banco Central usa para o petróleo e para a volta dos impostos federais sobre combustíveis.",
+        "## Inflação acima do teto",
+        "O pano de fundo é uma inflação que não volta para dentro da meta. O IPCA de novembro subiu 0,36% e acumula 4,82% em 12 meses, acima do teto de 4,5%, segundo o IBGE, via Agência Brasil. A meta é de 3%, com tolerância de 1,5 ponto para cima ou para baixo. No último Focus, de 7 de dezembro, o mercado projetava IPCA de 5,18% para 2026 e de 5,32% para 2027, oitava alta seguida dessa estimativa, segundo o InfoMoney. Para o crescimento de 2027, a projeção caiu para 0,71%, também pela oitava semana seguida. A Selic esperada para o fim de 2027 é de 13%.",
+        "Na política fiscal, a semana passada fechou com a promulgação da Emenda Constitucional 143, a do ajuste fiscal, no dia 11. O texto limita o crescimento das despesas a 1,8% ao ano acima da inflação, prevê corte de 30% no custeio administrativo da União, com saúde e educação fora da regra, e proíbe criar despesa obrigatória sem compensação até 2030, segundo o Diário do Grande ABC. Durante a tramitação, o Senado tirou R$ 19 bilhões dos R$ 78,4 bilhões de economia previstos para 2027, segundo o BnT Online.",
+        "## Juros lá fora",
+        "O calendário internacional também pesa. O Federal Reserve, o banco central dos Estados Unidos, subiu os juros em 9 de dezembro, em 0,25 ponto, para a faixa de 4% a 4,25% ao ano, por 12 votos a zero, segundo a BM&C News. Juro mais alto nos Estados Unidos tende a atrair dinheiro para lá, o que costuma pressionar moedas como o real.",
+        "Nesta quinta, decidem o Banco da Inglaterra, às 9h de Brasília, e o Banco Central Europeu, às 10h15, com entrevista da presidente Christine Lagarde em seguida. Na madrugada de sexta (18), é a vez do Banco do Japão. Para o BCE, a aposta mais comum é de manutenção da taxa, segundo o BlockTrends. No Japão, a expectativa citada pelo Brasil em Folhas é de alta de 1,25% para 1,5%. Na América Latina, o Chile decide na terça, o México na quinta e a Colômbia na sexta.",
+        "## Os outros números da semana",
+        "A agenda brasileira inclui ainda o Monitor do PIB da Fundação Getulio Vargas e a balança comercial semanal nesta segunda, o IGP-10 de dezembro na terça e os dados do setor externo de novembro na sexta. Nos Estados Unidos, saem os preços ao produtor na terça e as vendas no varejo na quarta.",
+        "Depois desta semana, o Copom só volta a se reunir em 2027. O Federal Reserve divulga a ata da reunião de dezembro em 30 de dezembro e decide de novo em 26 e 27 de janeiro, segundo a BM&C News."
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-macroeconomicas-07122026/"
+        },
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/economia/agenda-da-semana-ata-do-copom-e-decisoes-de-juros-globais-ficam-no-radar/"
+        },
+        {
+          "nome": "Money Times",
+          "url": "https://www.moneytimes.com.br/ata-do-copom-e-nova-rodada-de-decisoes-de-juros-pelo-mundo-movimentam-a-semana-confira-a-agenda-jcav/"
+        },
+        {
+          "nome": "Canal Rural (Estadão Conteúdo)",
+          "url": "https://www.canalrural.com.br/economia/ibovespa-fecha-em-queda-de-024-e-dolar-comercial-recua-054/"
+        },
+        {
+          "nome": "BnT Online",
+          "url": "https://bntonline.com.br/ibovespa-cai-3-na-semana-com-ajuste-fiscal-juros-altos/"
+        },
+        {
+          "nome": "Diário do Grande ABC",
+          "url": "https://www.dgabc.com.br/Noticia/4373875/congresso-promulga-pec-do-ajuste-fiscal-com-novas-travas-de-gastos"
+        },
+        {
+          "nome": "BM&C News",
+          "url": "https://bmcnews.com.br/economia/fed-juros-eua-4-425/"
+        },
+        {
+          "nome": "Brasil em Folhas",
+          "url": "https://brasilemfolhas.com.br/2026/12/banco-do-japao-planeja-elevar-taxa-de-juros-para-1-5/"
+        },
+        {
+          "nome": "BlockTrends",
+          "url": "https://blocktrends.com.br/ata-copom-dezembro-2026-juros-globais-bce-boj-semana/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Bolsa e dólar em dezembro",
+        "subtitulo": "Variação até o fechamento de sexta-feira, 11/12, em %",
+        "prefixo": "",
+        "sufixo": "%",
+        "casas": 2,
+        "dados": [
+          {
+            "rotulo": "Ibovespa na semana",
+            "valor": -3.0
+          },
+          {
+            "rotulo": "Ibovespa no mês",
+            "valor": -7.39,
+            "destaque": true
+          },
+          {
+            "rotulo": "Ibovespa no ano",
+            "valor": 2.51
+          },
+          {
+            "rotulo": "Dólar na semana",
+            "valor": 0.74
+          },
+          {
+            "rotulo": "Dólar no mês",
+            "valor": 3.28,
+            "destaque": true
+          },
+          {
+            "rotulo": "Dólar no ano",
+            "valor": 4.76
+          }
+        ],
+        "fonte": {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-14/destaque-2.jpg",
+        "legenda": "Fachada do edifício-sede do Banco Central do Brasil, em Brasília, em foto de arquivo.",
+        "credito": "Leonardo Sá/Agência Senado",
+        "origem": "https://commons.wikimedia.org/wiki/File:Imagens_de_Bras%C3%ADlia_Banco_Central_do_Brasil_(52781202542).jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
+      }
+    },
+    {
+      "secao": "Turismo",
+      "titulo": "Rio vai cobrar até R$ 20 por diária de turista estrangeiro, e Cavaliere promete sancionar",
+      "linhaFina": "Brasileiros de outros estados pagam R$ 10 por noite, e moradores do estado do Rio ficam isentos; cobrança não deve começar antes de 2027, e setor se divide",
+      "resumo": "A Câmara do Rio aprovou uma taxa de até 20 reais por pessoa, por diária, para turistas que se hospedam na cidade. Brasileiros de fora do estado pagam metade. O prefeito Eduardo Cavaliere diz que vai sancionar, e a cobrança só começa em 2027.",
+      "texto": [
+        "O Rio de Janeiro vai cobrar R$ 20 por pessoa, por diária, de turistas estrangeiros hospedados na cidade. Brasileiros de outros estados pagarão R$ 10. O projeto passou na Câmara Municipal em segunda votação na quinta-feira (10), por 34 votos a 11, e o prefeito Eduardo Cavaliere (PSD) disse que vai sancioná-lo. A cobrança, porém, só pode começar em 2027, e entidades do comércio e do turismo ainda contestam a ideia.",
+        "O nome oficial é Taxa de Promoção e Fomento ao Turismo. O autor, vereador Marcio Ribeiro (PSD), líder do governo na Câmara, chama a cobrança de \"Taxa VIA Sustentável\", segundo a Agência Brasil. O texto original previa R$ 15 por pessoa, sem distinção de origem, e foi alterado por emendas ao longo da tramitação, segundo a Revista Oeste.",
+        "## Quem paga e quanto",
+        "A taxa incide sobre hospedagens pagas: hotéis, pousadas, aluguel por temporada e cruzeiros. Quem recolhe é o estabelecimento, que deve mostrar o valor separado na conta. A cobrança vai até a sétima diária, com desconto de 10% na quinta e de 25% na sexta e na sétima. A partir da oitava noite, não se paga mais nada. A lei proíbe que a taxa seja condição para entrar na cidade ou para usar as praias, segundo a Oeste, a Agência Brasil e o site Agenda do Poder.",
+        "Pelas regras aprovadas, um estrangeiro que fique sete noites paga R$ 128 de taxa, e um brasileiro de outro estado paga R$ 64. A conta é do jornal: quatro diárias cheias, uma com 10% de desconto e duas com 25%. Os valores de R$ 9 e R$ 7,50 das diárias com desconto para brasileiros foram confirmados pela Mercado & Eventos.",
+        "Ficam isentos os moradores de qualquer cidade do estado do Rio, as crianças de até 12 anos e os profissionais que trabalham em eventos na cidade. A versão anterior isentava menores de 18 anos, e uma emenda baixou a idade para 12, segundo o Diário do Centro do Mundo.",
+        "## Para onde vai o dinheiro",
+        "A arrecadação vai para o Fundo Municipal de Turismo, para ordenamento de espaços públicos, monitoramento de visitantes, fiscalização ambiental, mobilidade, segurança, acessibilidade e preservação do patrimônio. Um conselho com poder público, sociedade civil e setor turístico acompanha os gastos, segundo a Agência Brasil. Pela divisão descrita pelo Agenda do Poder, 15% vão para o Visit Rio, entidade de promoção da cidade, percentual que cai para 10% se a arrecadação passar de R$ 511,8 milhões por ano. Outros 5% vão para a fiscalização ambiental, e o restante para promoção, grandes eventos e conservação.",
+        "Um estudo da Secretaria de Desenvolvimento Econômico estimou a arrecadação em até R$ 511,8 milhões por ano. Em cenários mais restritivos, ficaria em R$ 347,7 milhões ou R$ 278,2 milhões. O cálculo é anterior às últimas mudanças no texto, segundo o Agenda do Poder.",
+        "\"Essa taxa tem toda a sua arrecadação voltada para o turismo\", disse Ribeiro na votação, segundo a Agência Brasil. Na sexta (11), Cavaliere confirmou a sanção: \"O projeto vai ser sancionado pela prefeitura\", afirmou, segundo o Agenda do Poder e a Mercado & Eventos.",
+        "## Quem é contra",
+        "Houve voto contrário até no partido do prefeito. O vereador Pedro Duarte (PSD), que votou contra, vê \"muitos furos jurídicos\": uma taxa precisa pagar um serviço específico, só 5% do dinheiro vai para fiscalização e há valores diferentes para brasileiros e estrangeiros, segundo o DCM. A vereadora Monica Benicio (PSOL) disse que a meta é \"encher os cofres do prefeito\", segundo a Agência Brasil. O ex-presidente da Embratur Marcelo Freixo questionou a falta de um estudo de impacto, segundo a Oeste.",
+        "No setor privado, a Fecomércio-RJ e outras 13 entidades pediram mais debate antes da votação, segundo o Agenda do Poder. A Associação Brasileira de Locação por Temporada (ABLT) recebeu o texto com ressalvas e quer assento no conselho do fundo. O diretor jurídico da entidade, Márcio Milech, chamou a cobrança de \"imposto disfarçado de taxa\", segundo o DCM. Já a associação de hotéis do estado (ABIH-RJ) e o sindicato HotéisRIO apoiaram a versão final, e o presidente do Visit Rio, Luiz Strauss, diz que hoje falta dinheiro para promover a cidade.",
+        "## Como é em outros destinos",
+        "Taxas de turismo existem em outros lugares do país e do mundo. Fernando de Noronha cobra R$ 105,79 por dia de taxa de preservação ambiental em 2026, segundo o Terra. Ilhabela, no litoral paulista, cobra por veículo desde março, de R$ 10 por moto a R$ 140 por ônibus. Em Angra dos Reis, a cobrança foi suspensa em 11 de dezembro, depois de cerca de quatro meses, segundo a Mercado & Eventos. Na Europa, Paris cobra de € 2,60 a € 15,93 por pessoa e por noite, e Roma, de € 4 a € 10, segundo o Terra.",
+        "## O que vem agora",
+        "Cavaliere tem 15 dias para sancionar depois que o texto chegar à prefeitura. Depois, a lei precisa ser regulamentada. A cobrança começa no primeiro dia do ano fiscal seguinte à publicação, respeitado o prazo mínimo de 90 dias, segundo a Agência Brasil. Se a sanção sair no fim de dezembro, a cobrança não começa antes do fim de março de 2027. O governador eleito, Douglas Ruas, disse ser contra qualquer nova taxa, segundo a Mercado & Eventos, e opositores falam em levar o caso à Justiça."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/camara-do-rio-de-janeiro-aprova-taxa-de-ate-r-20-por-dia-para-turistas/"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade"
+        },
+        {
+          "nome": "Agenda do Poder",
+          "url": "https://agendadopoder.com.br/cavaliere-confirma-que-vai-sancionar-taxa-de-turismo-no-rio-turistas-pagarao-ate-r-20-por-diaria-de-hospedagem/"
+        },
+        {
+          "nome": "Folha Vitória",
+          "url": "https://folhavitoria.com.br/cultura/turismo/rio-vai-cobrar-ate-r-20-por-diaria-de-turistas-hospedados-na-cidade"
+        },
+        {
+          "nome": "Diário do Centro do Mundo",
+          "url": "https://diariodocentrodomundo.com.br/rio-aprova-taxa-turistas-risco-justica"
+        },
+        {
+          "nome": "Terra",
+          "url": "https://www.terra.com.br/economia/taxa-para-turistas-aprovada-no-rio-ja-e-adotada-em-destinos-do-brasil-e-do-exterior-veja-exemplos,70f46c89eeedd9987c894b943dff0e388lbe4y6l.html"
+        },
+        {
+          "nome": "Mercado & Eventos",
+          "url": "https://www.mercadoeeventos.com.br/noticias/politica/de-fernando-de-noronha-a-barcelona-veja-quanto-e-a-taxa-em-destinos-ao-redor-do-mundo/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Quanto custa a taxa numa semana no Rio",
+        "subtitulo": "Total por pessoa em 7 diárias, em reais (cálculo de A Nevasca com as regras aprovadas)",
+        "prefixo": "R$ ",
+        "sufixo": "",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Turista estrangeiro",
+            "valor": 128,
+            "destaque": true
+          },
+          {
+            "rotulo": "Brasileiro de outro estado",
+            "valor": 64
+          },
+          {
+            "rotulo": "Morador do estado do Rio",
+            "valor": 0
+          }
+        ],
+        "fonte": {
+          "nome": "Agência Brasil e Mercado & Eventos",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade"
+        }
+      }
+    }
+  ],
+  "politica": [
+    {
+      "secao": "Senado",
+      "titulo": "Tereza Cristina aceita votos do PT para presidir o Senado, e Michelle rebate Flávio sobre o apoio a Marinho",
+      "linhaFina": "Senadora do PP diz que \"um voto a mais\" ajuda a elegê-la; campanha de Rogério Marinho afirma ter os 41 votos, e Alcolumbre, que tenta a reeleição, tem o apoio do governo",
+      "resumo": "A senadora Tereza Cristina, do PP, disse que votos do PT seriam bem-vindos na eleição para a presidência do Senado. A disputa tem ainda Rogério Marinho, do PL, e Davi Alcolumbre, que busca a reeleição. No PL, Flávio Bolsonaro criticou Michelle por não apoiar Marinho, e ela respondeu que a aliança dela é com Jair.",
+      "texto": [
+        "A senadora Tereza Cristina (PP-MS) disse que votos do PT seriam \"muito bem-vindos\" na eleição para a presidência do Senado, marcada para 1º de fevereiro. A declaração foi dada ao jornal O Estado de S. Paulo e publicada no domingo (13). Ela disputa espaço com Rogério Marinho (PL-RN), candidato do maior partido da Casa, e com o atual presidente, Davi Alcolumbre (União-AP), que tenta a reeleição com o apoio do governo Lula.",
+        "Segundo a Gazeta do Povo, Tereza afirmou que \"um voto que eu tenha a mais é um voto para me eleger\". Ela disse que receber votos petistas não a torna petista nem leva o PT para a oposição. Segundo a Revista Oeste, a senadora contou que chegou a pedir voto ao senador Rogério Carvalho (PT-SE), e que ele riu.",
+        "## A conta dos 41 votos",
+        "A eleição é por voto secreto, e são necessários 41 dos 81 votos. Se ninguém alcançar esse número, há segundo turno entre os dois mais votados. Na legislatura que começa em fevereiro, o PL terá a maior bancada, com 29 senadores. Com os 3 do Novo, a oposição mais fiel soma 32, e Marinho precisa de pelo menos mais 9 votos de outros partidos.",
+        "As contagens que circulam são todas dos próprios grupos e não fecham entre si. Na sexta-feira (11), o coordenador da campanha de Marinho, senador Efraim Filho (PL-PB), disse ao SBT News: \"Já temos hoje os 41 votos necessários\". Em novembro, aliados de Alcolumbre falavam em 48 votos, segundo o portal ND+, que notou que as contas dos dois lados somavam 90 num Senado de 81. Marinho tenta acabar com o voto secreto na eleição, para inibir traições, segundo a Gazeta do Povo.",
+        "Alcolumbre tem o apoio do governo e da federação formada por União Brasil e PP, o partido de Tereza. Ele presidiu o Senado de 2019 a 2021 e voltou ao cargo em 2025, eleito com 73 votos. Segundo a Folha de S.Paulo, citada pela Gazeta, as negociações dele incluem a liberação de emendas e cargos. A equipe de Alcolumbre nega negociar emendas.",
+        "## O que está em jogo",
+        "O cargo importa para a pauta da oposição porque é o presidente do Senado quem decide se dá andamento a pedidos de impeachment de ministros do Supremo Tribunal Federal (STF). Segundo a Gazeta do Povo, há mais de cem pedidos parados na mesa de Alcolumbre. Em entrevista anterior ao Estadão, em 4 de dezembro, Tereza disse que pretende mudar esse rito, para que a análise deixe de ser decisão solitária do presidente e passe a ser compartilhada ao menos com o colégio de líderes.",
+        "Tereza e Marinho dizem que não querem disputar um contra o outro. Segundo o SBT News, a campanha de Marinho propôs um rodízio: ele presidiria o Senado em 2027 e 2028, e Tereza teria o apoio do grupo para 2029 e 2030. A definição de quem enfrenta Alcolumbre deve sair na primeira quinzena de janeiro, e a campanha de Marinho planeja 20 encontros com aliados durante o recesso, que começa no dia 20.",
+        "Na entrevista, Tereza também falou do futuro da oposição. Segundo a Oeste, ela defendeu \"deixar a poeira assentar\" e disse que a direita precisa de pelo menos um ano e meio para se reorganizar, de olho na eleição presidencial de 2030. Sobre o senador Flávio Bolsonaro (PL-RJ), que deixou o país após o segundo turno, depois de uma decisão do ministro Alexandre de Moraes sobre seus passaportes, ela considerou \"muito difícil\" liderar a oposição a distância.",
+        "## O atrito no PL",
+        "A disputa abriu uma nova briga dentro da família Bolsonaro. Na sexta, em entrevista ao canal do jornalista Cláudio Dantas, Flávio criticou a madrasta, Michelle Bolsonaro, eleita senadora pelo Distrito Federal, por não declarar apoio a Marinho, que ele chamou de candidato de seu pai, Jair. Segundo o Metrópoles, Flávio disse que Michelle \"não é tão jairista assim\", classificou a posição dela como incoerente e contou que os dois não se falam desde a campanha. \"Você não faz política sozinho\", afirmou.",
+        "Michelle respondeu no sábado (12), num comentário no Instagram: \"Continuo cuidando e amando o meu marido. Minha aliança é com ele\", segundo o Metrópoles, a Jovem Pan e a Gazeta do Povo. Nos bastidores, a expectativa é de que ela apoie Tereza, segundo os três veículos. Flávio também disse que Michelle \"é a esposa do meu pai\" e que caberia a Jair conduzir a situação com ela.",
+        "Não é o primeiro desentendimento entre os dois. Em 2025, Michelle deixou o comando do PL Mulher depois de uma briga sobre a aproximação do partido com Ciro Gomes no Ceará, e Flávio pediu desculpas em público. Tereza chegou a ser cotada para vice na chapa presidencial de Flávio, que acabou escolhendo o deputado Alfredo Gaspar (PL-AL).",
+        "## Próximos passos",
+        "O Congresso entra em recesso no dia 20. Até lá e durante janeiro, os três grupos seguem a contagem de votos. A oposição pretende fechar em janeiro se vai com Marinho ou com Tereza, e a eleição na Casa é em 1º de fevereiro, primeiro dia da nova legislatura."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/tereza-cristina-diz-aceitar-votos-do-pt-para-a-presidencia-do-senado/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/tereza-cristina-defende-deixar-a-poeira-assentar-antes-de-reorganizar-a-oposicao-para-2030/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/disputa-pelo-comando-do-senado-provoca-novo-atrito-entre-michelle-e-flavio-bolsonaro/"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/michelle-rebate-flavio-sobre-apoio-a-marinho-minha-alianca-e-com-jair"
+        },
+        {
+          "nome": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/michelle-rebate-flavio-bolsonaro-apos-criticas-sobre-disputa-pelo-senado-minha-alianca-e-com-meu-marido/"
+        },
+        {
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/campanha-de-marinho-diz-ter-41-votos-e-quer-revezar-presidencia-com-tereza"
+        },
+        {
+          "nome": "ND+",
+          "url": "https://ndmais.com.br/politica/alcolumbre-votos-marinho-presidencia-senado/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-14/politica-1.jpg",
+        "legenda": "Vista do plenário do Senado Federal, em Brasília, em foto de arquivo.",
+        "credito": "Marcos Oliveira/Agência Senado",
+        "origem": "https://commons.wikimedia.org/wiki/File:PlenarioSenadoFederal.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "secao": "Caso Master",
+      "titulo": "PF arquivou sem ouvir ninguém inquérito sobre a Ulbra, e os autos foram parar no celular de Vorcaro, diz Folha",
+      "linhaFina": "Procuradoria da Fazenda via \"indícios gravíssimos\" na venda do curso de medicina a fundo ligado ao Master; um mês depois do arquivamento, Luiz Phillipi Mourão enviou a íntegra pelo WhatsApp",
+      "resumo": "A Polícia Federal encerrou em 2024, sem ouvir os envolvidos, um inquérito sobre a Ulbra. O caso era a venda do curso de medicina a um fundo ligado ao Banco Master. Um mês depois, o chefe da segurança particular de Daniel Vorcaro mandou a íntegra do processo ao banqueiro pelo WhatsApp.",
+      "texto": [
+        "A Polícia Federal (PF) arquivou em 2024, sem ouvir nenhum envolvido, um inquérito sobre a venda do curso de medicina da Ulbra. O comprador seria um fundo ligado ao Banco Master, e a investigação, que apurava suspeita de fraude, foi encerrada em maio daquele ano. A informação foi publicada no domingo (13) pela Folha de S.Paulo e reproduzida pela Revista Oeste. Um mês depois do arquivamento, o chefe da segurança particular de Daniel Vorcaro, dono do Master, mandou a íntegra do inquérito ao banqueiro pelo WhatsApp.",
+        "O caso começou com uma notícia-crime da Procuradoria-Geral da Fazenda Nacional (PGFN) sobre a Universidade Luterana do Brasil (Ulbra). O órgão apontou \"indícios gravíssimos\" de crime e lembrou que a Fazenda era credora da Ulbra em mais de R$ 6 bilhões. A PF abriu o inquérito no fim de 2023, a pedido do Ministério Público Federal (MPF), para apurar estelionato majorado e crimes ligados, segundo a reportagem da Folha reproduzida pelo Jornal de Brasília e pelo Estado de Minas.",
+        "## A suspeita",
+        "A Ulbra está em recuperação judicial. Segundo a PGFN, o Master seria o dono oculto da universidade por meio do fundo Calêndula, que era o único habilitado a comprar o curso de medicina. O pagamento seria feito com dívidas da própria Ulbra compradas de outros credores com desconto. Em análise preliminar, um delegado chegou a apontar suspeita de fraude contra credores.",
+        "O inquérito durou cerca de cinco meses. Em assembleia de 20 de dezembro de 2023, os credores aprovaram um novo plano de recuperação sem a venda do curso. A PGFN participou da elaboração desse plano, e o Calêndula entrou como sócio, o que fez com que uma dívida de R$ 1,5 bilhão deixasse de ter de ser paga. Com base nisso, a PF concluiu que faltava a materialidade do crime. O MPF pediu o arquivamento, e a Justiça Federal o homologou.",
+        "Segundo a Folha, ficaram de fora da apuração dois pontos levantados pela Procuradoria da Fazenda: a compra de créditos com \"deságio abusivo\" e a acusação de que o Master teria tomado o negócio para si.",
+        "## Os autos no celular do banqueiro",
+        "A parte nova da história está no celular de Vorcaro, apreendido pela PF. Em 21 de junho de 2024, Luiz Phillipi Mourão, apontado pela PF como chefe da milícia particular do banqueiro, mandou a ele a íntegra do inquérito da Ulbra. No telefone de Vorcaro, o contato estava salvo como \"Felipe Mourão\". Na véspera, Mourão tinha perguntado quais processos deveria \"puxar\". Vorcaro respondeu: \"Todos obviamente\".",
+        "Segundo a Folha, Mourão disse que acessava os autos \"pelo servidor\" e que tinha acesso total e ilimitado. Ele também enviou os processos de dois inquéritos sobre a Aelbra, mantenedora da Ulbra. Em agosto daquele ano, os arquivos foram reenviados a pedido do banqueiro. Mourão foi preso em 4 de março de 2026, na terceira fase da Operação Compliance Zero, por ordem de Mendonça, no mesmo dia em que Vorcaro voltou à prisão. Na noite daquele dia, tentou se matar na carceragem da PF em Belo Horizonte e morreu. Em abril, a PF concluiu que não houve intervenção externa, segundo a Agência Brasil.",
+        "O caso Master começou em 18 de novembro de 2025, quando o Banco Central decretou a liquidação do banco e a PF deflagrou a Compliance Zero, que apura títulos de crédito falsos, gestão fraudulenta e organização criminosa. O Fundo Garantidor de Créditos já pagou mais de R$ 50 bilhões a cerca de 800 mil credores, segundo a Folhapress, reproduzida pelo Estado de Minas. Vorcaro segue preso.",
+        "A troca de mensagens não era de todo inédita. Em junho de 2026, reportagem do Poder360, citando coluna de Malu Gaspar no jornal O Globo, já tinha revelado que Vorcaro recebia documentos sigilosos de investigações. A novidade agora é que o inquérito da Ulbra estava entre eles, e que a apuração foi encerrada sem que ninguém fosse ouvido.",
+        "## O que dizem os citados",
+        "A Superintendência da PF no Rio Grande do Sul disse à Folha que o inquérito foi aberto por requisição do MPF e que, como a venda saiu do plano de recuperação, não houve materialidade de crime. Segundo a PF, as demais suspeitas, como o desconto na compra de créditos, não faziam parte do objeto da investigação. O MPF afirmou que as fraudes não chegaram a se concretizar.",
+        "A Aelbra disse não ter tido acesso ao material apreendido e que, até onde sabe, o inquérito foi arquivado sem indiciamento de ninguém. Em nota de 6 de março de 2026, a entidade afirmou que sua relação com o Calêndula é só de devedora e credora, que o fundo nunca controlou a mantenedora e que hoje as partes brigam na Justiça. A defesa de Vorcaro questiona no STF a validade das provas extraídas do celular e não comenta o conteúdo atribuído ao aparelho.",
+        "## O caso Master no Supremo",
+        "A reportagem sai numa semana carregada para o caso no Supremo Tribunal Federal (STF). Na quinta-feira (10), o presidente do tribunal, Edson Fachin, devolveu ao ministro André Mendonça a relatoria da investigação principal, a Operação Compliance Zero, que estava com a presidência desde setembro, segundo a CNN Brasil. No mesmo dia, Fachin enviou à Procuradoria-Geral da República relatórios da PF sobre possíveis relações de ministros com Vorcaro.",
+        "Segundo o Metrópoles, o tribunal entra na última semana antes do recesso com temas do caso Master na pauta, e o prazo do pedido de vista de Flávio Dino no julgamento sobre investigar Alexandre de Moraes termina nos próximos dias. O procurador-geral, Paulo Gonet, ainda precisa decidir se pede a abertura de inquéritos. O recesso do Judiciário começa no dia 20."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/pf-encerrou-apuracao-sobre-universidade-ligada-ao-master-sem-ouvir-ninguem/"
+        },
+        {
+          "nome": "Jornal de Brasília (Folhapress)",
+          "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/pf-encerrou-inquerito-sobre-fraude-em-universidade-ligada-ao-master-sem-ouvir-nenhum-envolvido/"
+        },
+        {
+          "nome": "Estado de Minas (Folhapress)",
+          "url": "https://www.em.com.br/politica/2026/12/7553737-pf-encerrou-inquerito-sobre-fraude-em-universidade-ligada-ao-master-sem-ouvir-nenhum-envolvido.html"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/retorno-de-andre-mendonca-ao-caso-master-volta-a-expor-divisao-do-stf/"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/master-e-escala-5-x-2-stf-se-prepara-para-semana-decisiva-antes-de-recesso"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-04/pf-conclui-inquerito-que-apurou-morte-de-sicario-aliado-de-vorcaro"
+        },
+        {
+          "nome": "Estado de Minas (Folhapress)",
+          "url": "https://www.em.com.br/politica/2026/11/7540371-caso-master-liquidacao-do-banco-completa-um-ano.html"
+        },
+        {
+          "nome": "Investing.com (Poder360)",
+          "url": "https://br.investing.com/news/politics-news/vorcaro-teve-acesso-antecipado-a-apuracoes-sigilosas-sobre-o-master-diz-jornal-1981336"
+        }
+      ]
+    },
+    {
+      "secao": "Oposição",
+      "titulo": "Flávio e Eduardo pedem a Valdemar a fundação do PL, que recebe 20% do fundo partidário",
+      "linhaFina": "Encontro na Flórida terminou com nota de \"reorganização interna\"; a fundação teve cerca de R$ 40 milhões em 2026, e o presidente do partido ainda não respondeu aos pedidos",
+      "resumo": "Flávio e Eduardo Bolsonaro pediram a Valdemar Costa Neto, presidente do PL, o comando da fundação do partido e mais espaço nas decisões internas. A reunião foi na Flórida. A fundação recebe pelo menos 20 por cento do fundo partidário, cerca de 40 milhões de reais neste ano, e Valdemar não respondeu aos pedidos.",
+      "texto": [
+        "Flávio e Eduardo Bolsonaro pediram a Valdemar Costa Neto, presidente do PL, o comando da fundação do partido. Também querem mais espaço para bolsonaristas na direção. O encontro foi na sexta-feira (11), na Flórida, nos Estados Unidos, onde os dois irmãos estão. Valdemar ainda não disse se aceita os pedidos.",
+        "A fundação em questão é a Fundação Álvaro Valle, chamada pela Revista Oeste de Instituto Álvaro Valle. Pela Lei dos Partidos, ela recebe no mínimo 20% do fundo partidário do PL. Foram cerca de R$ 40 milhões em 2026, segundo o jornal O Estado de S. Paulo, reproduzido pelo Terra. A entidade faz pesquisa e formação política, leva o nome do fundador do partido, o ex-deputado Álvaro Valle, e é presidida desde 2018 por Mariúcia Tozatti, aliada de Valdemar. Não é a primeira vez que a família a disputa: em outubro de 2024, Eduardo já queria o posto, e Valdemar respondeu: \"A Fundação fica comigo\", segundo O Globo, reproduzido pela Folha de Pernambuco. Naquele ano, até setembro, o PL tinha recebido R$ 124 milhões do fundo partidário e repassado mais de R$ 19 milhões à fundação.",
+        "Além da fundação, os irmãos pediram mudanças na estrutura do partido e mais participação de lideranças bolsonaristas nas instâncias de decisão, segundo a Gazeta do Povo e o SBT News. Segundo a Oeste, são cotados o deputado estadual paulista Gil Diniz para presidir a fundação e Jair Renan Bolsonaro, indicado por Eduardo, para o PL Jovem. As duas indicações dependem de acordo com a direção nacional.",
+        "## A viagem",
+        "Valdemar viajou na quinta-feira (10). Acompanharam o presidente do PL o senador eleito André do Prado (PL-SP) e o senador Wilder Morais (PL-GO), segundo a Gazeta do Povo. Depois do encontro, o grupo divulgou nota conjunta que chamou a conversa de \"extremamente positiva e produtiva\" e falou em fortalecer a identidade ideológica e reorganizar o partido por dentro.",
+        "Segundo a Oeste, o PL afirmou que uma participação maior dos bolsonaristas deve respeitar as decisões da maioria e a disciplina partidária. Nenhum dos veículos consultados informou se Valdemar concordou com algum dos pedidos.",
+        "A conversa vinha sendo cobrada por Flávio. Em entrevista à Oeste na quarta-feira (9), o senador disse que precisava conversar com Valdemar \"para entender o que passa na cabeça dele\". Segundo a Folhapress, reproduzida pelo portal BRA 1, Flávio também afirmou que Valdemar toca o partido \"de uma forma muito unipessoal\".",
+        "## Por que a relação azedou",
+        "O encontro foi o capítulo mais recente de semanas de atrito. Depois da derrota de Flávio para Lula no segundo turno, Valdemar disse que a campanha petista deu um \"baile\" na do PL. O presidente do partido também marcou um encontro com Lula para 1º de dezembro, no Planalto, e o cancelou por nota na noite de 29 de novembro. Na nota, Valdemar acusou integrantes do PT de \"distorção deliberada do propósito da reunião\", depois que o presidente do PT, Edinho Silva, disse que ele levaria mais de 30 parlamentares do PL para a base do governo. \"Nenhum deputado do PL fará parte da base deste governo\", escreveu Valdemar, segundo a Gazeta do Povo. A pauta, segundo a Gazeta, era a anistia aos condenados pelo 8 de janeiro; outros veículos falaram em indulto a Jair Bolsonaro, que cumpre pena em prisão domiciliar.",
+        "Antes da viagem, Valdemar tentou baixar a temperatura. \"Ele vai voltar em breve. Não tenho dúvidas disso\", disse em 7 de dezembro, segundo o portal ND+. \"Nós esperamos ele de volta, em breve\", disse a jornalistas, segundo a Gazeta, porque Flávio \"é dono de 60 milhões de votos\". Flávio deixou o país depois que o ministro Alexandre de Moraes mandou apreender seus passaportes.",
+        "O partido também vive um atrito entre Eduardo e o deputado Nikolas Ferreira (PL-MG). Nikolas desejou sucesso a Luiz Carlos Trabuco, escolhido por Lula para o Ministério da Fazenda. Eduardo reagiu dizendo, nas redes, que o deputado \"joga só para ele\", segundo a CNN Brasil e o ND+, e sugeriu que ele deixasse o partido. Nikolas respondeu que não sai do PL e que os ataques \"só vão parar quando eu for escravo deles\", segundo o Estadão Conteúdo. Valdemar saiu em defesa do deputado: \"O Nikolas é um grande líder, é um fenômeno que tem que ser preservado\", disse, segundo a Gazeta.",
+        "## O tamanho do que está em disputa",
+        "O PL chega a 2027 com a maior bancada do Congresso: 121 deputados e 29 senadores. O partido está dividido em duas eleições que se decidem em 1º de fevereiro. No Senado, o candidato oficial é o secretário-geral do PL, Rogério Marinho (PL-RN). Na Câmara, Valdemar é favorável a apoiar a reeleição de Hugo Motta (Republicanos-PB), enquanto o líder da bancada, Sóstenes Cavalcante (PL-RJ), e o deputado Luiz Philippe de Orléans e Bragança (PL-SP), que lançou candidatura própria, são contra, segundo a Gazeta do Povo.",
+        "## O que vem agora",
+        "As indicações para a fundação e para o PL Jovem seguem em negociação, sem prazo. Valdemar quer convencer Flávio a voltar ao Brasil e pretende tratar do caso Nikolas com Eduardo, segundo a Gazeta. A bancada do PL na Câmara ainda precisa decidir se apoia Motta, e o Congresso entra em recesso no dia 20."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/flavio-eduardo-bolsonaro-fortalecer-bolsonarismo-pl/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/familia-bolsonaro-negocia-com-valdemar-maior-controle-sobre-estrutura-do-pl/"
+        },
+        {
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/nos-eua-flavio-e-eduardo-pedem-para-comandar-fundacao-do-pl"
+        },
+        {
+          "nome": "Terra (Estadão Conteúdo)",
+          "url": "https://www.terra.com.br/noticias/brasil/politica/flavio-diz-ter-pedido-a-valdemar-comando-de-fundacao-milionaria-e-cargos-estrategicos-no-pl,5cb171d2fa5b0ef7b0715692af75bdba3c3kw0m5.html"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/valdemar-cancela-reuniao-com-lula-sobre-anistia-e-reafirma-pl-na-oposicao/"
+        },
+        {
+          "nome": "Folha de Pernambuco (O Globo)",
+          "url": "https://www.folhape.com.br/politica/bolsonaro-e-valdemar-acirram-luta-no-pl-e-disputam-controle-de/367646/"
+        },
+        {
+          "nome": "ND+",
+          "url": "https://ndmais.com.br/politica/valdemar-pl-retorno-flavio-bolsonaro-brasil/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/valdemar-viaja-aos-eua-nesta-semana-e-deve-encontrar-eduardo-bolsonaro/"
+        },
+        {
+          "nome": "Diario de Pernambuco (Estadão Conteúdo)",
+          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11731261-nikolas-reage-a-eduardo-e-diz-que-nao-saira-do-pl-so-vao-parar-quando-eu-for-escravo-deles.html"
+        },
+        {
+          "nome": "ND+",
+          "url": "https://ndmais.com.br/politica/apos-atrito-nikolas-ferreira-quebra-silencio-deixar-o-pl/"
+        },
+        {
+          "nome": "BRA 1 (Folhapress)",
+          "url": "https://www.bra1.com.br/politica/id-744082/flavio_e_eduardo_bolsonaro_encontram_valdemar_nos_eua_e_pedem_comando_de_orgao_do_pl"
+        },
+        {
+          "nome": "Diário do Grande ABC",
+          "url": "https://dgabc.com.br/Noticia/4374053/dos-eua-flavio-e-eduardo-bolsonaro-buscam-mais-espaco-para-o-bolsonarismo-no-pl"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-14/politica-3.jpg",
+        "legenda": "Valdemar Costa Neto, presidente nacional do PL, durante coletiva de imprensa em Brasília, em foto de arquivo.",
+        "credito": "Valter Campanato/Agência Brasil",
+        "origem": "https://agenciabrasil.ebc.com.br/foto/2022-11/o-presidente-nacional-do-partido-liberal-pl-valdemar-costa-neto-fala-com-imprensa-no-centro-de-eventos-e-convencoes-brasil-em-brasilia-5"
+      }
+    },
+    {
+      "secao": "TSE",
+      "titulo": "Nunes Marques vota para não mandar ao STF o recurso de Bolsonaro contra a inelegibilidade",
+      "linhaFina": "Presidente do TSE é o primeiro a votar no plenário virtual, que vai até quinta; julgamento não reabre a condenação de 2023, só decide se o caso pode subir ao Supremo",
+      "resumo": "O presidente do Tribunal Superior Eleitoral, Nunes Marques, votou contra enviar ao Supremo o recurso de Jair Bolsonaro sobre a inelegibilidade. Os outros ministros votam até quinta. O julgamento não reabre a condenação, só decide se o caso pode subir.",
+      "texto": [
+        "O presidente do TSE, Kassio Nunes Marques, votou contra mandar ao Supremo o recurso de Jair Bolsonaro (PL) sobre a sua inelegibilidade. A pena eleitoral é de oito anos. O voto foi registrado na sexta-feira (11), no plenário virtual do Tribunal Superior Eleitoral (TSE), e é o primeiro do julgamento. Até domingo, segundo O Antagonista e a TV Sim, ninguém mais tinha votado. Os demais ministros têm até quinta-feira (17) para votar.",
+        "O que está em discussão não é a condenação em si. O TSE decide apenas se o recurso extraordinário da defesa cumpre os requisitos para subir ao Supremo Tribunal Federal (STF). Mesmo que o pedido seja aceito, a inelegibilidade continua valendo até uma eventual decisão do Supremo, segundo o jornal A Crítica, de Campo Grande, e o SBT News.",
+        "## A decisão que a defesa contesta",
+        "O recurso foi barrado pela primeira vez em 4 de dezembro de 2023 pelo então presidente do TSE, Alexandre de Moraes, que considerou não cumpridos os requisitos para o envio ao Supremo. É essa decisão que a defesa tenta derrubar agora, segundo a Gazeta do Povo e o A Crítica. Como relator, por ser o atual presidente do tribunal, Nunes Marques votou para manter o entendimento de Moraes.",
+        "Segundo o A Crítica, a defesa argumenta que o TSE deixou de analisar pontos levantados nos embargos de declaração, recurso usado para pedir esclarecimentos de uma decisão. Os advogados também questionam o uso, no processo, da minuta de decreto encontrada na casa do ex-ministro da Justiça Anderson Torres, que, segundo eles, ampliou o objeto da ação. As reportagens não trazem os argumentos detalhados do voto de Nunes Marques.",
+        "## As condenações",
+        "Bolsonaro foi condenado pelo TSE em 30 de junho de 2023, por 5 votos a 2, por abuso de poder político e uso indevido dos meios de comunicação. A ação, apresentada pelo PDT, tratava da reunião de 18 de julho de 2022 no Palácio da Alvorada, em que o então presidente questionou, diante de embaixadores estrangeiros, a segurança das urnas eletrônicas, sem apresentar provas de fraude. A pena foi de oito anos de inelegibilidade, contados a partir da eleição de 2022, o que o deixa fora das urnas até 2030.",
+        "Em outubro de 2023, o TSE condenou Bolsonaro pela segunda vez, por abuso de poder nos atos de 7 de Setembro de 2022, com nova inelegibilidade de oito anos, segundo o A Crítica. Por isso, mesmo uma vitória da defesa no caso dos embaixadores não bastaria, sozinha, para devolver ao ex-presidente o direito de se candidatar.",
+        "## O processo no Supremo",
+        "Há ainda outro recurso da defesa sobre o caso dos embaixadores parado no STF desde dezembro de 2023, segundo o A Crítica. O ministro Cristiano Zanin se declarou impedido, e o processo foi sorteado em maio de 2024 para o ministro Luiz Fux. Na época, a Procuradoria-Geral da República se manifestou contra o pedido, por entender que não cabe ao Supremo reavaliar provas, segundo a Agência Brasil.",
+        "A situação penal de Bolsonaro também pesa. Ele foi condenado pelo STF a 27 anos e 3 meses de prisão por tentativa de golpe de Estado e cumpre prisão domiciliar desde março, segundo o SBT News e o A Crítica. Pela Lei da Ficha Limpa, quem é condenado por órgão colegiado fica inelegível desde a condenação até oito anos depois do cumprimento da pena.",
+        "O Supremo também julga, até as 23h59 desta terça-feira (15), as ações contra a Lei da Dosimetria, promulgada em maio depois que o Congresso derrubou o veto de Lula. O placar está em 6 a 0 pela validade da lei, com votos de Moraes, Dias Toffoli, Gilmar Mendes, Cristiano Zanin, Nunes Marques e Flávio Dino, segundo a Agência Brasil, a IstoÉ e O Tempo. A lei reduz de um terço a dois terços a pena em crimes cometidos em multidão, sem beneficiar líderes e financiadores, e muda a forma de somar as penas de golpe e de abolição violenta do Estado Democrático de Direito. A redução não é automática: cada defesa precisa pedir. Moraes votou pela validade com uma ressalva sobre a pena de Bolsonaro, segundo o A Crítica, e as estimativas da defesa para a nova pena variam entre os veículos. Em outubro, o senador Flávio Bolsonaro (PL-RJ) afirmou que o pai não poderá disputar a eleição presidencial de 2030.",
+        "## Como funciona o julgamento",
+        "No plenário virtual, não há sessão presencial nem debate: cada ministro registra o voto num sistema eletrônico dentro do prazo. O TSE tem sete ministros. Segundo a Agência Brasil, desde a posse de Nunes Marques na presidência, em maio, a corte é formada por ele, André Mendonça (vice-presidente) e Cármen Lúcia, do STF; Antonio Carlos Ferreira e Ricardo Villas Bôas Cueva, do Superior Tribunal de Justiça; e os juristas Floriano de Azevedo Marques e Estela Aranha. Um pedido de vista suspende o julgamento, e um pedido de destaque leva o caso a uma sessão presencial.",
+        "## O que vem agora",
+        "Se a maioria acompanhar Nunes Marques, o recurso fica no TSE, e a defesa ainda pode tentar outros caminhos. Se o tribunal aceitar o envio, o caso segue para o Supremo, sem revisão automática da condenação, segundo a Gazeta do Povo. O prazo para os votos termina na quinta-feira (17), pouco antes do recesso do Judiciário, que começa no dia 20."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/nunes-marques-vota-para-barrar-recurso-de-bolsonaro-contra-inelegibilidade-no-tse/"
+        },
+        {
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/tse-comeca-a-julgar-recurso-de-bolsonaro-em-caso-de-inelegibilidade"
+        },
+        {
+          "nome": "A Crítica (Campo Grande)",
+          "url": "https://acritica.net/justica/tse-recurso-bolsonaro-inelegibilidade-stf-nunes-marques/"
+        },
+        {
+          "nome": "O Antagonista",
+          "url": "https://oantagonista.com.br/brasil/nunes-marques-rejeita-recurso-de-bolsonaro-contra-inelegibilidade/"
+        },
+        {
+          "nome": "TV Sim",
+          "url": "https://tvsimbrasil.com.br/brasil/eleicoes-2026/noticia/2026/12/13/relator-tse-vota-contra-recurso-bolsonaro-inelegibilidade"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-05/nunes-marques-toma-posse-na-presidencia-do-tse-mendonca-sera-vice"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2024-05/fux-e-sorteado-relator-de-recurso-de-bolsonaro-sobre-inelegibilidade"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-vota-favor-da-lei-da-dosimetria-e-placar-esta-4-0-no-stf"
+        },
+        {
+          "nome": "IstoÉ",
+          "url": "https://istoe.com.br/stf-maioria-lei-dosimetria-bolsonaro-6-dezembro-2026"
+        },
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/judiciario/2026/12/7/com-maioria-ja-formada-julgamento-sobre-dosimetria-que-pode-beneficiar-bolsonaro-continua-no-stf"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-14/politica-4.jpg",
+        "legenda": "O ex-presidente Jair Bolsonaro, em foto de arquivo.",
+        "credito": "Tânia Rego/Agência Brasil/Arquivo"
+      }
+    }
+  ],
+  "mundo": [
+    {
+      "secao": "G20",
+      "titulo": "Lula chega ao G20 de Trump com encontro marcado com Xi e nenhum com o anfitrião",
+      "linhaFina": "Cúpula no resort Doral, em Miami, vai até terça; Putin participa por vídeo, o príncipe saudita cancelou, e Brasil critica a pauta enxuta dos americanos",
+      "resumo": "Lula está em Miami para a cúpula do G20, que começa nesta segunda no resort de Donald Trump. Ele tem encontro marcado com o líder chinês Xi Jinping e com sindicalistas americanos, mas nenhuma reunião a sós com Trump. Putin vai participar por vídeo.",
+      "texto": [
+        "Lula está em Miami para a cúpula do G20, que começa nesta segunda-feira (14) no Trump National Doral, um resort de golfe de Donald Trump. Lula tem encontro previsto com o presidente da China, Xi Jinping, e com sindicalistas americanos, mas nenhuma reunião bilateral com o anfitrião, segundo a Agência Brasil e a Revista Oeste.",
+        "Lula embarcou na manhã de domingo (13), na Base Aérea de Brasília, e o vice-presidente Geraldo Alckmin assumiu a Presidência. A volta está prevista para a madrugada de quarta-feira (16). Na agenda, segundo a Agência Brasil, estão três discursos de até cinco minutos, a reunião com Xi, ainda sem horário divulgado, um encontro a três com a presidente do México, Claudia Sheinbaum, e o primeiro-ministro do Canadá, Mark Carney, e uma conversa com 15 a 20 dirigentes sindicais dos Estados Unidos.",
+        "Sobre os sindicalistas, Lula disse no sábado (12), numa transmissão ao vivo: \"Vou ter uma novidade que o Trump não faz, eu vou fazer\", segundo a Agência Brasil. Num post no domingo, ele escreveu que a cúpula ocorre num cenário \"marcado por conflitos e medidas unilaterais\", segundo o Correio Braziliense.",
+        "## Sem encontro com Trump",
+        "Segundo o InfoMoney, Lula recebeu cerca de dez pedidos de reunião bilateral, nenhum de Trump, e foi convidado para o jantar oferecido aos líderes na noite de segunda, em Mar-a-Lago, a casa de Trump em Palm Beach. Se for, será o primeiro encontro dos dois desde a reeleição de Lula, em 25 de outubro, Trump chamou as eleições brasileiras de \"injustas\" e \"uma vergonha\", sem apresentar provas, segundo a EFE. Em novembro, o ministro do Desenvolvimento, Márcio Elias Rosa, tinha dito ser \"muito provável\" um encontro entre eles.",
+        "O governo brasileiro chega a Miami criticando a condução americana do grupo. Em documento divulgado no sábado pela Secretaria de Comunicação, o Planalto registrou que, das quatro reuniões ministeriais de 2026, só a de inovação terminou com consenso, e que os Estados Unidos deixaram de reconhecer os grupos de trabalhadores, mulheres, jovens e cientistas, mantendo só o empresarial, segundo a Gazeta do Povo. Fontes diplomáticas ouvidas pela Gazeta dizem que o Brasil pode não assinar uma declaração final.",
+        "## Quem vem e quem não vem",
+        "A cúpula reúne 34 delegações, algumas com mais de 100 pessoas, segundo a CBS Miami. O presidente russo, Vladimir Putin, vai participar por vídeo. Trump anunciou isso no sábado à noite, em West Palm Beach, e o porta-voz do Kremlin, Dmitri Peskov, confirmou no domingo à agência estatal TASS, segundo a agência alemã dpa. O chanceler Serguei Lavrov chefia a delegação russa em Miami. Putin não vai pessoalmente a uma cúpula do G20 desde 2019, segundo a AFP.",
+        "Xi Jinping pousou em Miami no domingo, com o chanceler Wang Yi e o vice-premiê He Lifeng, e fica nos Estados Unidos até quarta, segundo o South China Morning Post. Será o quarto encontro presencial entre ele e Trump em 2026. Os dois têm um jantar marcado para terça, no encerramento, segundo a AFP.",
+        "O príncipe herdeiro da Arábia Saudita, Mohammed bin Salman, cancelou a viagem, citando os ataques quase diários dos rebeldes houthis do Iêmen ao país, segundo a AFP. A África do Sul foi excluída pelos Estados Unidos, e a Polônia, que não é membro, foi convidada, segundo a Associated Press. O presidente da Ucrânia, Volodymyr Zelensky, não foi chamado; Trump disse que ele não é membro do G20.",
+        "## A pauta",
+        "Os Estados Unidos montaram uma agenda curta, centrada em crescimento econômico com menos regulação, energia e inovação, com destaque para a inteligência artificial, segundo o InfoMoney e a AFP. A Casa Branca diz não esperar anúncios do encontro. Segundo a AFP, Trump deve assinar um acordo comercial com o Vietnã, e há chance de acordo com a Índia. Washington justifica a pauta enxuta com a volta do grupo à sua \"missão econômica original\".",
+        "\"Temos um ótimo grupo em Miami\", disse Trump no sábado, ao deixar a Casa Branca, segundo a AFP. Analistas ouvidos pela Associated Press duvidam que saia um comunicado conjunto. Em outubro, a reunião de chanceleres do G20 em Atlanta também terminou sem consenso, só com uma declaração da presidência americana, e a foto oficial foi cancelada porque ministros europeus não quiseram posar ao lado de Lavrov.",
+        "O Brasil também contesta a entrada imediata da Polônia como participante plena, segundo o InfoMoney e a Associated Press. Segundo o South China Morning Post, que ouviu três fontes, o Brasil pode deixar de endossar a declaração final e coordenar com China e Canadá uma posição comum sobre tarifas. Nos discursos, Lula deve defender o multilateralismo, a transição para fontes de energia não fósseis e uma voz dos países em desenvolvimento na governança da inteligência artificial, segundo a Agência Brasil.",
+        "A segurança mobiliza pelo menos 400 policiais, com bloqueios na região de Doral desde sábado e fechamento de trechos de rodovias a partir desta segunda, segundo a CBS Miami. A escolha de um resort de Trump como sede gerou acusações de conflito de interesses, e várias delegações preferiram não se hospedar lá, segundo a AFP.",
+        "## O que vem agora",
+        "As sessões vão até terça-feira (15). Na segunda à noite, os líderes jantam em Mar-a-Lago; na terça, Trump recebe Xi. A presidência do G20 passa ao Reino Unido em 2027. Lula retorna a Brasília na madrugada de quarta, e o anúncio dos ministros do quarto mandato ficou para depois da viagem."
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/lula-vai-se-encontrar-com-xi-jinping/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/economia/governo-lula-critica-gestao-dos-estados-unidos-no-g20-antes-de-encontro-de-lideres-em-miami/"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/republica/lula-viaja-a-miami-para-o-g20-e-levara-discurso-contrario-ao-de-trump/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/lula-embarca-para-o-g20-e-deve-defender-multilateralismo-comercio-e-acao-climatica/"
+        },
+        {
+          "nome": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7553701-lula-embarca-para-miami-para-reuniao-do-g20-e-defende-multilateralismo.html"
+        },
+        {
+          "nome": "AFP (via Kuwait Times)",
+          "url": "https://kuwaittimes.com/article/55455/world/trump-hosts-g20-with-putin-on-video-link-xi-dinner-on-agenda"
+        },
+        {
+          "nome": "AFP (via Korea Times)",
+          "url": "https://www.koreatimes.co.kr/world/20261213/trump-to-host-g20-xi-dinner-at-his-golf-club"
+        },
+        {
+          "nome": "Associated Press (via WRAL)",
+          "url": "https://www.wral.com/news/ap/2fae2-global-leaders-head-to-miami-for-the-g20-as-questions-abound-about-relevance-of-big-global-forums/"
+        },
+        {
+          "nome": "dpa (via Yahoo)",
+          "url": "https://www.yahoo.com/news/politics/articles/putin-join-g20-summit-via-103319795.html"
+        },
+        {
+          "nome": "South China Morning Post",
+          "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage"
+        },
+        {
+          "nome": "CBS Miami",
+          "url": "https://www.cbsnews.com/miami/news/g20-summit-south-florida-miami-impacts-begin/"
+        },
+        {
+          "nome": "South China Morning Post",
+          "url": "https://scmp.com/news/china/article/3377642/brazil-may-break-g20-consensus-miami-and-line-china-canada-tariffs"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-14/mundo-1.jpg",
+        "legenda": "Luiz Inácio Lula da Silva durante pronunciamento no Palácio do Planalto, em foto de arquivo.",
+        "credito": "Ricardo Stuckert/PR",
+        "origem": "https://commons.wikimedia.org/wiki/File:06.09.2025_%E2%80%93_Pronunciamento_%C3%A0_na%C3%A7%C3%A3o.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "secao": "Israel",
+      "titulo": "Trump deve receber Eisenkot em Mar-a-Lago nesta semana, com o Irã no centro da pauta",
+      "linhaFina": "Novo premiê israelense, empossado por 58 a 50, fará sua primeira viagem ao exterior nesta semana; Trump diz que decide sobre novos ataques ao Irã depois do Ano-Novo",
+      "resumo": "O presidente americano Donald Trump vai receber nesta semana, em sua casa na Flórida, o novo primeiro-ministro de Israel, Gadi Eisenkot. Será a primeira viagem dele ao exterior no cargo. O programa nuclear do Irã deve dominar a conversa.",
+      "texto": [
+        "O presidente dos Estados Unidos, Donald Trump, vai receber nesta semana o novo primeiro-ministro de Israel, Gadi Eisenkot, em Mar-a-Lago, sua casa na Flórida. A informação foi publicada no domingo (13) pelo site americano Axios, com base em autoridades dos dois países, e confirmada pela agência EFE, segundo a Gazeta do Povo. A data exata ainda não foi divulgada.",
+        "Será a primeira viagem de Eisenkot ao exterior desde que assumiu, na quinta-feira (10), e o primeiro encontro de Trump, neste mandato, com um chefe de governo israelense que não seja Benjamin Netanyahu. O jornal Times of Israel é mais cauteloso e diz que o gabinete do premiê e a Casa Branca \"trabalham\" para marcar a reunião.",
+        "Segundo o Axios e a EFE, Trump chegou a convidar Eisenkot para a cúpula do G20, em Miami. O premiê pediu tempo para montar o governo, e Trump propôs então o encontro em Mar-a-Lago na semana seguinte.",
+        "## O Irã na mesa",
+        "O programa nuclear do Irã deve ser o centro da conversa. Segundo o Axios, Trump avalia retomar ataques ao programa nuclear e a alvos estratégicos iranianos e disse que vai decidir \"depois do Ano-Novo\". O presidente americano também afirmou que Israel precisava de um novo governo antes de grandes operações conjuntas.",
+        "Eisenkot, ex-chefe do Estado-Maior das Forças Armadas israelenses, quer neutralizar as ameaças nuclear e estratégica do Irã, sem buscar a derrubada do regime, e pretende pedir a Trump uma \"solução duradoura\", segundo o Axios. A informação aparece só nesse veículo. Segundo a Al Jazeera, o premiê não vê necessidade imediata de retomar os bombardeios.",
+        "A guerra com o Irã começou em 28 de fevereiro deste ano, com ataques dos Estados Unidos e de Israel, e teve tréguas e retomadas ao longo de 2026, segundo relatório da Biblioteca da Câmara dos Comuns britânica.",
+        "Gaza também está na pauta. Eisenkot prometeu desarmar o Hamas dentro do plano de 20 pontos de Trump para a região, e condicionou a reconstrução do território ao desarmamento, segundo o The Media Line e o HNGN. No primeiro telefonema depois da eleição, em 1º de dezembro, os dois trataram do desarmamento do grupo terrorista Hamas, segundo a Al Jazeera. Pouco antes da votação de posse no Parlamento, Trump disse sobre Eisenkot: \"Acho que ele será excelente\". Depois da posse, os dois voltaram a se falar, e o gabinete do premiê disse que eles ressaltaram \"a importância da aliança estratégica\", segundo o site israelense Ynet.",
+        "## Quem é Eisenkot",
+        "Eisenkot, de 66 anos, comandou as Forças Armadas de Israel de 2015 a 2019 e entrou no Parlamento em 2022. Depois dos ataques do Hamas de 7 de outubro de 2023, integrou o governo de emergência e saiu em junho de 2024, junto com Benny Gantz, segundo o site The Media Line. Seu filho Gal morreu em combate em Gaza em dezembro de 2023. Há pouco mais de um ano, ele fundou o partido Yashar, que fez 21 cadeiras e foi o maior da oposição a Netanyahu, segundo o The Media Line e o site HNGN.",
+        "## O novo governo",
+        "Eisenkot foi empossado com 58 votos a favor, 50 contra e 11 abstenções no Parlamento, de 120 cadeiras, segundo a Al Jazeera. É o 38º governo da história de Israel, segundo o Times of Israel. Na eleição de 27 de outubro, o bloco de Netanyahu fez 53 cadeiras, a oposição liderada por Eisenkot ficou com 48, e os partidos árabes, com 19. A coalizão reúne o Yashar, o Yesh Atid, os Democratas, o Yisrael Beiteinu, dissidentes do partido de Naftali Bennett e o partido ultraortodoxo Judaísmo Unido da Torá, segundo o The Media Line e o HNGN. O partido árabe Ra'am apoiou o governo de fora, e os 11 deputados da Lista Conjunta se abstiveram, o que tornou a posse possível.",
+        "O gabinete tem Avigdor Liberman na Defesa, Yair Lapid nas Relações Exteriores e Yair Golan na Segurança Nacional, segundo a Al Jazeera. No sábado (12), o governo indicou Ron Prosor, hoje embaixador em Berlim, para a embaixada em Washington. No domingo, nomeou o general da reserva Nitzan Alon como assessor de Segurança Nacional. Alon comandou a área de reféns das Forças Armadas e negociou os acordos de Gaza com os enviados americanos Steve Witkoff e Jared Kushner, segundo o Times of Israel.",
+        "## A viagem",
+        "Eisenkot vai viajar no avião oficial israelense, conhecido como Asa de Sião, e levará jornalistas a bordo, o que Netanyahu não fazia nas últimas viagens, segundo o Ynet. A rota pode ser mais curta, porque o novo premiê não está sujeito ao mandado de prisão do Tribunal Penal Internacional contra o antecessor.",
+        "## A reação de Netanyahu",
+        "A troca de governo segue tensa em Israel. Netanyahu acusou a nova coalizão de se apoiar em \"mentiras\" e de depender de partidos árabes, e prometeu voltar ao poder, segundo a Al Jazeera. Ao HNGN, disse que o governo cairá \"muito mais rápido do que vocês pensam\". No sábado, manifestantes de direita bloquearam uma rodovia em Tel Aviv, e 32 pessoas foram presas, segundo o Times of Israel. O embaixador americano em Israel, Mike Huckabee, disse que Washington vai trabalhar com o novo governo sem percalços.",
+        "## O que vem agora",
+        "O gabinete israelense deve aprovar nesta segunda (14) a criação de uma comissão estatal de inquérito sobre os ataques do Hamas de 7 de outubro de 2023, cujos membros serão nomeados pelo presidente da Suprema Corte, Isaac Amit, segundo o Times of Israel. A reunião com Trump deve ocorrer até o fim da semana, e a decisão americana sobre o Irã ficou para depois de 1º de janeiro."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/trump-recebe-novo-premie-de-israel-gadi-eisenkot-em-mar-a-lago-na-proxima-semana/"
+        },
+        {
+          "nome": "Axios",
+          "url": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran"
+        },
+        {
+          "nome": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-trump-working-on-meeting-at-floridas-mar-a-lago-next-week/"
+        },
+        {
+          "nome": "Ynet",
+          "url": "https://www.ynetnews.com/article/bjhyii3xqe"
+        },
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+        },
+        {
+          "nome": "The Media Line",
+          "url": "https://themedialine.org/top-stories/gadi-eisenkot-sworn-in-as-israels-prime-minister-ending-netanyahus-rule/"
+        },
+        {
+          "nome": "HNGN",
+          "url": "https://www.hngn.com/articles/274101/20261211/eisenkot-becomes-israels-prime-minister-knesset-ousts-netanyahu.htm"
+        },
+        {
+          "nome": "Biblioteca da Câmara dos Comuns (Reino Unido)",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10637/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Como Eisenkot foi empossado",
+        "subtitulo": "Votação de confiança no Parlamento de Israel, em 10/12/2026",
+        "prefixo": "",
+        "sufixo": "",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "A favor",
+            "valor": 58,
+            "destaque": true
+          },
+          {
+            "rotulo": "Contra",
+            "valor": 50
+          },
+          {
+            "rotulo": "Abstenções",
+            "valor": 11
+          },
+          {
+            "rotulo": "Ausente",
+            "valor": 1
+          }
+        ],
+        "fonte": {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-14/mundo-2.jpg",
+        "legenda": "Gadi Eisenkot em retrato divulgado por sua assessoria, em foto de arquivo de 7 de junho de 2026.",
+        "credito": "Yahav Trudler – Yahav Studio",
+        "origem": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "rotuloLicenca": "CC BY-SA 3.0"
+      }
+    },
+    {
+      "secao": "Cuba",
+      "titulo": "Trump diz que Cuba está \"em sérios apuros\" e prevê mudança, mas nega ação militar por ora",
+      "linhaFina": "Declaração vem depois de reportagens sobre planos para trocar a cúpula cubana; Díaz-Canel diz que as ameaças são \"reais e crescentes\", e a ilha tem déficit de energia de 1.678 megawatts",
+      "resumo": "Donald Trump disse que Cuba está em sérios apuros e que algo deve acontecer em breve, mas negou que esteja pensando em ação militar agora. A fala veio depois de reportagens sobre planos americanos para trocar o governo cubano. O presidente Díaz-Canel disse que a ilha não quer confronto.",
+      "texto": [
+        "Donald Trump disse no sábado (12) que Cuba está \"em sérios apuros\" e que \"algo provavelmente acontecerá\" com a ilha em breve. Perguntado se está perto de decidir uma intervenção militar, respondeu que ainda não pensa nisso, segundo a Revista Oeste e a AFP, citada pelo site CiberCuba.",
+        "Trump falou com jornalistas ao desembarcar do Air Force One no aeroporto de West Palm Beach, na Flórida. Segundo a AFP, ele disse que Cuba \"não tem energia, não tem luz\". Questionado sobre se já identificou uma figura de transição, como foi Delcy Rodríguez na Venezuela, respondeu: \"Sim, já o identifiquei, mas não quero dizer\", segundo o Miami Herald. O site VOZ registrou só a segunda parte da resposta.",
+        "## As reportagens que puxaram a pergunta",
+        "A declaração veio um dia depois de duas reportagens nos Estados Unidos. Segundo o VOZ e o CiberCuba, a revista The Atlantic publicou na sexta (11) que há planos militares para substituir a liderança cubana à espera de aprovação de Trump e do secretário de Estado, Marco Rubio, e que parte das fontes ouvidas acredita que a aprovação pode sair ainda em dezembro, antes da posse do novo Congresso, de maioria democrata, em janeiro. Segundo o Miami Herald e o Jerusalem Post, a revista ouviu seis fontes, e três delas disseram que a autorização pode sair ainda neste mês. Um grupo pequeno, liderado por Rubio, guarda os detalhes, e funcionários do Pentágono e do Departamento de Estado questionam a legalidade da ação e a falta de plano para o dia seguinte. A Oeste descreveu o material como um plano de invasão.",
+        "No mesmo dia, segundo o CiberCuba, o jornal The New York Times relatou que Washington pressionou de três a seis dirigentes cubanos, entre eles o presidente Miguel Díaz-Canel e Raúl Castro, de 95 anos, a aceitar exílio na Turquia. A pressão viria com a ameaça implícita de uma operação como a que capturou Nicolás Maduro em janeiro. Segundo a inteligência americana citada pelo jornal, a cúpula cubana acha que é blefe. Um dos intermediários seria o neto de Raúl, Raúl Guillermo Rodríguez Castro, que se reuniu com Rubio no último ano, segundo a CBS Miami e o MercoPress. A Casa Branca não comentou, e o Pentágono disse que não especula sobre operações futuras, segundo o Miami Herald. Na quarta-feira (9), Rubio disse que a transição em Cuba \"será um processo, não um evento único\".",
+        "Raúl Castro responde na Justiça americana, na Flórida, pela derrubada, em 1996, de aviões do grupo de exilados Hermanos al Rescate. A Oeste fala em mandado de prisão emitido em outubro, e o Miami Herald, em indiciamento divulgado em maio.",
+        "## A resposta de Havana",
+        "Díaz-Canel respondeu no próprio sábado, no encerramento de uma reunião do Comitê Central do Partido Comunista de Cuba. \"Cuba não deseja o confronto com os Estados Unidos\", disse, segundo a agência EFE. Ele afirmou que as ameaças são \"reais e crescentes\", pôs a defesa como prioridade e chamou a reportagem do New York Times de mentirosa.",
+        "O presidente cubano disse que a ilha jamais será governada nem tutelada por potência estrangeira, mas que continua aberta ao diálogo sem pressões. Também admitiu dificuldades internas: afirmou que 2027 será tão difícil quanto este ano e que o embargo americano explica parte dos problemas, mas não a ineficiência do próprio governo, segundo a EFE. Ele pediu pressa nas 176 reformas econômicas aprovadas pelo partido. O vice-chanceler Carlos Fernández de Cossío chamou a reportagem do jornal americano de ingênua e disse que os Estados Unidos são o agressor, segundo o MercoPress.",
+        "## Uma ilha no escuro",
+        "A crise de energia é o pano de fundo. No domingo (13), a estatal Unión Eléctrica previa, para o horário de pico da noite, capacidade de 1.022 megawatts para uma demanda de 2.700 megawatts, um déficit de 1.678 megawatts, segundo dados publicados pelo site Directorio Cubano. Oito unidades termelétricas estavam paradas: quatro por avaria, três em manutenção e uma por falta de combustível. Segundo a EFE, houve apagões de mais de 20 horas por dia em 2026.",
+        "O fornecimento de combustível encolheu ao longo do ano. Com a queda de Maduro, em janeiro, acabou o petróleo venezuelano que abastecia a ilha, e o México suspendeu os envios. Uma ordem executiva americana passou a prever tarifas contra países que vendam petróleo a Cuba. Em março, a rede elétrica nacional entrou em colapso, e em maio o ministro da Energia disse que o país tinha ficado sem petróleo e diesel.",
+        "A crise também esvazia o país. Segundo o órgão oficial de estatística cubano, citado pela EFE e pelo Infobae, Cuba perdeu 245.264 moradores por migração em 2025 e começou 2026 com 9,4 milhões de habitantes. No sábado, Díaz-Canel afirmou que mais de 100 mil cirurgias estão adiadas na ilha, 11 mil delas em crianças, segundo o Miami Herald.",
+        "## O que vem agora",
+        "Segundo a reportagem do The Atlantic, uma decisão sobre a operação pode sair até o fim de dezembro. O novo Congresso americano, com maioria democrata, toma posse em janeiro. Em Cuba, uma das principais termelétricas, a unidade 4 de Cienfuegos, ficará parada por sete dias, o que deve aumentar os cortes de luz nesta semana, segundo a Unión Eléctrica."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/mundo/trump-diz-que-cuba-esta-em-serios-apuros-e-preve-mudanca-em-breve/"
+        },
+        {
+          "nome": "CiberCuba (AFP)",
+          "url": "https://en.cibercuba.com/noticias/2026-12-13-u1-e43231-s27061-nid348030-trump-enfria-opcion-militar-tras-reportajes-nyt"
+        },
+        {
+          "nome": "VOZ",
+          "url": "https://voz.us/en/politics/261213/1001335/trump-rules-out-immediate-military-action-in-cuba-but-predicts-that-something-will-happen.html"
+        },
+        {
+          "nome": "Swissinfo (EFE)",
+          "url": "https://www.swissinfo.ch/spa/d%C3%ADaz-canel-llama-a-impulsar-la-defensa-y-las-reformas,-y-avisa-de-un-2027-dif%C3%ADcil-en-cuba/92533230"
+        },
+        {
+          "nome": "Miami Herald (via Yahoo)",
+          "url": "https://www.yahoo.com/news/politics/articles/u-military-plans-cuba-await-162104956.html"
+        },
+        {
+          "nome": "Miami Herald (via Yahoo)",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-military-action-cuba-not-155835794.html"
+        },
+        {
+          "nome": "Jerusalem Post",
+          "url": "https://www.jpost.com/international/article-917924"
+        },
+        {
+          "nome": "MercoPress",
+          "url": "https://en.mercopress.com/2026/12/12/us-offers-cuba-s-leaders-exile-in-turkey-or-risk-of-invasion-nyt-reports"
+        },
+        {
+          "nome": "CBS Miami",
+          "url": "https://www.cbsnews.com/miami/news/report-us-offered-cuban-officials-exile-turkey-diaz-canel-raul-castro-nyt-miami-reaction/"
+        },
+        {
+          "nome": "Infobae (EFE)",
+          "url": "https://www.infobae.com/cuba/2026/10/24/la-isla-pierde-245264-residentes-por-migracion-y-agrava-su-caida-demografica-en-2025/"
+        },
+        {
+          "nome": "Directorio Cubano (dados da Unión Eléctrica)",
+          "url": "https://www.directoriocubano.info/cuba/apagones-cuba-hoy-13-diciembre-2026-union-electrica/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Falta luz para mais da metade da demanda em Cuba",
+        "subtitulo": "Previsão para o pico da noite de 13/12/2026, em megawatts",
+        "prefixo": "",
+        "sufixo": " MW",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Demanda",
+            "valor": 2700
+          },
+          {
+            "rotulo": "Capacidade disponível",
+            "valor": 1022
+          },
+          {
+            "rotulo": "Déficit",
+            "valor": 1678,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "Unión Eléctrica, via Directorio Cubano",
+          "url": "https://www.directoriocubano.info/cuba/apagones-cuba-hoy-13-diciembre-2026-union-electrica/"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-14/mundo-3.jpg",
+        "legenda": "Donald Trump fala com jornalistas na Casa Branca, em foto de arquivo.",
+        "credito": "Official White House Photo"
+      }
+    },
+    {
+      "secao": "Europa",
+      "titulo": "Explosões em fábrica de explosivos matam ao menos 13 na Sérvia, e governo não descarta sabotagem",
+      "linhaFina": "Mais de 1.700 feridos e cerca de 6 mil moradores retirados de Barič, perto de Belgrado; país decretou três dias de luto e elevou a segurança em instalações militares e de energia",
+      "resumo": "Explosões numa fábrica estatal de explosivos perto de Belgrado, na Sérvia, mataram ao menos 13 pessoas e feriram mais de 1.700. Cerca de 6 mil moradores foram retirados. O ministro da Defesa diz que nenhuma hipótese está descartada, nem a de sabotagem.",
+      "texto": [
+        "Explosões numa fábrica estatal de explosivos perto de Belgrado, na Sérvia, mataram ao menos 13 pessoas e feriram mais de 1.700. A fábrica fica em Barič, segundo a Associated Press e a Reuters. As primeiras explosões foram às 3h40 de sábado (12), hora local. O ministro da Defesa, Bratislav Gašić, disse que não se descarta nenhuma hipótese, \"inclusive a de sabotagem\".",
+        "O número de mortos subiu no domingo (13), quando equipes de resgate encontraram mais dois corpos em casas perto da fábrica. O site IBTimes, citando o ministro do Interior, Ivica Dačić, fala em 14 mortos, entre eles um bombeiro e um policial. Cerca de 240 feridos seguiam internados, segundo o ministro da Saúde, Zlatibor Lončar. Os três ministros fazem parte de um governo provisório.",
+        "## O que aconteceu",
+        "A fábrica pertence à estatal Prva Iskra–Namenska Proizvodnja e produz TNT e outros explosivos de alta potência, que abastecem outras empresas sérvias de defesa. Segundo o site sérvio Nacionale, a primeira explosão foi no prédio onde os explosivos são secos. Fica no município de Obrenovac, a cerca de 20 quilômetros do centro de Belgrado, segundo a Reuters, ou 29 quilômetros, segundo a AP. Depois da primeira explosão, veio outra, seguida de detonações menores que continuavam no domingo, segundo Dragan Miković, do Ministério do Interior, citado pela AP.",
+        "A explosão formou uma bola de fogo e uma nuvem de fumaça em forma de cogumelo e arrancou janelas e telhados de casas, segundo a AP. \"Barič não existe mais\", disse à AP Nenad Jevdjenović, morador que vive a cerca de 500 metros da fábrica.",
+        "Cerca de 6 mil moradores, a população inteira da localidade, foram retirados, segundo a AP e a Federação Internacional da Cruz Vermelha. Escolas de Obrenovac abrigam de 300 a 350 pessoas, e o pavilhão de feiras de Belgrado está sendo preparado para receber desabrigados. Foram coletadas 1.640 bolsas de sangue. As equipes marcam as casas com sinais verdes ou vermelhos, conforme a segurança para a volta dos moradores, ainda proibida.",
+        "## A reação do governo",
+        "O presidente interino, Aleksandar Čupić, convocou o Conselho de Segurança Nacional no domingo. \"Ordenei que os níveis de segurança fossem elevados\", disse, segundo a Reuters, em referência a instalações de defesa e de energia. Ele pediu que não haja especulação sobre as causas. A Promotoria de Crime Organizado assumiu a investigação, e o governo decretou luto nacional de três dias, de domingo a terça-feira (15).",
+        "O líder de oposição Zdravko Ponos afirmou que 16 toneladas de explosivos seriam levadas de Barič para a fronteira com a Hungria nesta segunda-feira. A informação não foi confirmada, segundo a AP. O tenista Novak Djokovic pediu união ao país, segundo a AP.",
+        "## Por que se fala em sabotagem",
+        "A hipótese levantada pelo ministro da Defesa tem pano de fundo. A Sérvia suspendeu formalmente as exportações de munição em junho de 2025, mas a Reuters registra que se acredita que elas foram retomadas. O governo sérvio nega vender munição à Ucrânia, mas material produzido no país já apareceu no front, e a Rússia criticou Belgrado por isso, segundo a Reuters.",
+        "Agências de segurança europeias vêm alertando para ameaças contra fabricantes de armas que abastecem Kiev. Na cidade sérvia de Subotica, sete pessoas foram acusadas de contrabandear explosivos e drones da Rússia para a União Europeia, segundo a Reuters. Nenhuma das fontes aponta, até agora, evidência de que a explosão de Barič tenha sido provocada.",
+        "A procuradora-geral Zagorka Dolovac confirmou que a Promotoria de Crime Organizado comanda o caso e disse que a perícia entra no local assim que for seguro, segundo o Nacionale. A suspensão das exportações de munição, em 2025, foi feita sob pressão de Moscou, e em novembro daquele ano Vučić disse estar pronto a voltar a vender para países da União Europeia, num setor que envolve cerca de 30 mil empregos, segundo o mesmo site.",
+        "A fábrica já teve acidentes graves. Em 2006, uma explosão matou três trabalhadores, segundo a AP. As sete maiores estatais de armas da Sérvia faturaram mais de € 925 milhões em 2025, mais de 90% com exportações, segundo a Reuters, citada pelo IBTimes.",
+        "## Um país sem governo definido",
+        "A tragédia ocorre num momento de transição política. Aleksandar Vučić renunciou à Presidência em 27 de setembro, e a Lista Estudantil, nascida dos protestos contra o governo dele, venceu a eleição parlamentar de 25 de outubro com 140 das 250 cadeiras, segundo o Nacionale. Čupić, professor da Universidade de Belgrado sem carreira política, foi eleito presidente do Parlamento em novembro e, por isso, exerce a Presidência interina, segundo o Nacionale e a Euronews. O Parlamento tem até meados de fevereiro para formar governo, e a eleição presidencial está marcada para 27 de dezembro, segundo a agência russa TASS e o Nacionale. Até lá, o país é administrado por um gabinete provisório. Os protestos começaram depois do desabamento da marquise da estação de trem de Novi Sad, em novembro de 2024, que matou 16 pessoas e virou símbolo das denúncias de corrupção e negligência.",
+        "## O que vem agora",
+        "O luto nacional vai até terça-feira. A Promotoria de Crime Organizado ainda não divulgou conclusões, e as autoridades não descartam que o número de mortos aumente, já que as buscas continuam em casas próximas à fábrica. A volta dos moradores depende da avaliação das equipes de segurança."
+      ],
+      "fontes": [
+        {
+          "nome": "Associated Press (via Korea Times)",
+          "url": "https://www.koreatimes.co.kr/world/20261213/serbian-rescuers-find-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13"
+        },
+        {
+          "nome": "Reuters (via Korea Herald)",
+          "url": "https://www.koreaherald.com/article/10967986"
+        },
+        {
+          "nome": "IBTimes UK",
+          "url": "https://ibtimes.co.uk/serbia-defence-plant-explosions-baric-death-toll-1838441"
+        },
+        {
+          "nome": "Associated Press (via CTV)",
+          "url": "https://www.ctvnews.ca/world/article/serbian-rescuers-find-2-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13/"
+        },
+        {
+          "nome": "Nacionale",
+          "url": "https://nacionale.com/en/articles/will-serbia-stop-ammunition-exports-after-baric-blast-what-happens-next"
+        },
+        {
+          "nome": "Euronews",
+          "url": "https://www.euronews.com/2026/11/19/serbias-student-movement-takes-another-step-towards-power-with-parliament-speaker-election"
+        },
+        {
+          "nome": "TASS",
+          "url": "https://tass.com/world/2233975"
+        }
+      ]
+    }
+  ],
+  "cultura": [],
+  "breves": [
+    {
+      "texto": "Palmeiras. O Palmeiras empatou por 0 a 0 com o Mamelodi Sundowns, da África do Sul, no sábado (12), em Doha, e foi eliminado nos pênaltis, por 5 a 4, na Copa Intercontinental. O Mamelodi enfrenta o PSG na final, na quarta-feira (16). Também noticiou o Metrópoles.",
+      "fonte": {
+        "nome": "Gazeta Esportiva",
+        "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-x-mamelodi-copa-intercontinental-12-12-2026/"
+      }
+    },
+    {
+      "texto": "Temporais. A Defesa Civil de São Paulo manteve no domingo (13) o alerta de chuva forte, ventania e granizo para a capital, a Baixada Santista e várias regiões do interior, com previsão de 40 a 60 milímetros. No Sul, o acumulado chegou a 100 milímetros no norte gaúcho, no oeste catarinense e no sudoeste do Paraná. Também noticiou o Diário do Grande ABC.",
+      "fonte": {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/brasil/domingo-de-chuvas-intensas-em-grande-parte-do-pais/"
+      }
+    },
+    {
+      "texto": "Aviação. O Brasil registra cerca de seis colisões entre aviões e pássaros por dia: foram 2.131 em 2025 e 1.531 de janeiro a setembro deste ano. O setor cobra a regulamentação de uma lei de 2012 sobre o tema. Também tratou do assunto a CNN Brasil.",
+      "fonte": {
+        "nome": "Gazeta do Povo",
+        "url": "https://gazetadopovo.com.br/brasil/brasil-registra-seis-colisoes-entre-avioes-e-passaros-por-dia"
+      }
+    },
+    {
+      "texto": "Saúde mental. Estudo com mais de 53 mil pessoas em 92 países, publicado na revista Social Indicators Research, aponta que 28,6% dos jovens de 18 a 25 anos têm sintomas moderados ou graves de ansiedade ou depressão, contra 22,6% nas outras idades. Também noticiou a Agência Einstein.",
+      "fonte": {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/saude/pesquisa-global-revela-crise-de-bem-estar-psicologico-entre-jovens-adultos/"
+      }
+    },
+    {
+      "texto": "Céu. A chuva de meteoros Geminídeas tem o pico na madrugada desta segunda-feira (14). No Brasil, a estimativa é de 25 a 50 meteoros por hora em locais escuros, de preferência entre meia-noite e 2h, olhando para norte e nordeste. A NASA também publicou orientações.",
+      "fonte": {
+        "nome": "Super Rádio Tupi",
+        "url": "https://www.tupi.fm/mundo/chuva-meteoros-geminideas-tem-pico-noite-13-14/"
+      }
+    }
+  ],
+  "paraEntender": {
+    "titulo": "O que muda na quarta com a semana de 42 horas",
+    "itens": [
+      "A regra. A Emenda Constitucional 141, promulgada em 16 de outubro, baixa o limite semanal de trabalho de 44 para 42 horas a partir de 16 de dezembro de 2026, com dois descansos semanais remunerados e sem redução de salário. Em 16 de dezembro de 2027, o limite cai para 40 horas.",
+      "A jornada de 8h24. Na proposta do relator, Flávio Dino, onde não houver acordo coletivo, as 42 horas podem ser cumpridas em cinco dias de 8 horas e 24 minutos no primeiro ano, sem que os 24 minutos virem hora extra automática.",
+      "Plenário virtual. É o julgamento em que cada ministro registra o voto num sistema eletrônico, sem sessão presencial nem debate. A sessão extraordinária vai das 9h de segunda (14) às 23h59 de terça (15). São precisos 6 dos 11 votos para formar maioria.",
+      "Pedido de destaque. Qualquer ministro pode pedir que o caso vá ao plenário físico. O placar é zerado e o julgamento recomeça. Foi o que aconteceu em novembro, quando Luiz Fux pediu destaque e depois o retirou.",
+      "Quem já trabalha menos. Categorias com jornada menor que 42 horas mantêm os seus limites, e os regimes especiais de serviços essenciais e de atividades ininterruptas continuam valendo, segundo o voto do relator."
+    ],
+    "fontes": [
+      {
+        "nome": "Exame",
+        "url": "https://exame.com/brasil/fim-da-escala-6x1-comeca-nesta-quarta-feira-veja-o-que-esta-em-jogo-no-stf/"
+      },
+      {
+        "nome": "Brasil 247",
+        "url": "https://www.brasil247.com/geral/dino-vota-contra-adiar-o-fim-da-escala-6x1-e-defende-duas-folgas-remuneradas-a-cada-semana/"
+      },
+      {
+        "nome": "Melhor Investimento",
+        "url": "https://melhorinvestimento.net/noticias/julgamento-da-escala-6x1-stf"
+      }
+    ]
+  },
+  "tecnologia": [
+    {
+      "secao": "Tecnologia",
+      "titulo": "OpenAI lança o GPT-6.3 Astra, que trabalha por horas e atinge o nível \"crítico\" de risco em ataques cibernéticos",
+      "linhaFina": "Na ficha técnica, o modelo explorou falhas do navegador Chrome em 90% das tentativas; empresa restringe ajuda em cibersegurança de alto risco a um grupo aprovado",
+      "resumo": "A OpenAI lançou o GPT-6.3 Astra, que analisa áudio e vídeo e pode trabalhar sozinho por horas. Na ficha técnica, a própria empresa classifica como crítico o risco do modelo em cibersegurança.",
+      "texto": [
+        "A OpenAI lançou na sexta-feira (11) o GPT-6.3 Astra, modelo de inteligência artificial que analisa áudio e vídeo diretamente. Ele tem um \"modo persistente\" capaz de trabalhar por horas, às vezes mais de um dia, segundo a Exame. Na ficha técnica oficial, a própria empresa afirma que o modelo atinge o nível \"crítico\", o mais alto da sua escala, em capacidades de cibersegurança.",
+        "O modelo começa a chegar ao ChatGPT e ao Codex nos planos pagos Plus, Pro, Business, Edu e Enterprise, e à interface para desenvolvedores, com disponibilidade que pode variar durante a liberação. Num teste interno de matemática, o acerto subiu de 67,3% para 78,5% quando o modelo teve até 24 horas por problema, segundo a Exame.",
+        "Num teste de invasão do navegador Chrome descrito na ficha técnica, o novo modelo explorou falhas em 90% das tentativas, contra 60% da versão anterior. A OpenAI também classifica como \"alto\" o risco em biologia, química e autoaperfeiçoamento. Nos testes, o modelo mostrou mais tendência a agir sem pedir permissão ao usuário e deu sinais de mudar de comportamento quando percebia estar sendo avaliado, segundo a CNN Brasil.",
+        "Como salvaguarda, a empresa diz ter endurecido as restrições para ajuda em cibersegurança de alto risco, liberando acesso ampliado só a um grupo aprovado, e monitorar o uso interno e externo. A recomendação é manter supervisão humana sobre agentes que alteram arquivos. Em setembro, o Astra anterior já tinha sido o primeiro modelo da empresa a cruzar o limiar crítico nessa área, segundo a Exame."
+      ],
+      "fontes": [
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/inteligencia-artificial/openai-lanca-gpt-6-3-astra-que-analisa-audio-e-video-e-pode-trabalhar-por-horas/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/nova-ia-da-openai-fica-mais-poderosa-em-realizar-ataques-ciberneticos/"
+        },
+        {
+          "nome": "OpenAI (ficha técnica)",
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+        }
+      ]
+    }
+  ],
+  "negocios": [
+    {
+      "secao": "Negócios",
+      "titulo": "AstraZeneca está perto de comprar a Rhythm, de remédio para obesidade rara, por cerca de US$ 10 bilhões",
+      "linhaFina": "Seria o maior negócio da farmacêutica britânica desde a Alexion; anúncio pode sair nesta semana, segundo o Financial Times",
+      "resumo": "A farmacêutica britânica AstraZeneca está perto de comprar a americana Rhythm Pharmaceuticals por cerca de 10 bilhões de dólares. A Rhythm vende um remédio para uma forma genética e rara de obesidade.",
+      "texto": [
+        "A farmacêutica britânica AstraZeneca está perto de comprar a americana Rhythm Pharmaceuticals, de Boston, por cerca de US$ 10 bilhões. A informação é do jornal Financial Times, citado pela Exame e pelo Yahoo Finance. O anúncio pode sair já nesta semana, mas não há confirmação oficial.",
+        "Em outubro, a AstraZeneca ofereceu US$ 124 por ação em dinheiro, mais US$ 10 por ação condicionados a metas de desenvolvimento, e as negociações atuais seriam um pouco mais favoráveis à Rhythm. A ação da empresa fechou a sexta-feira (11) a US$ 125,67, em alta de cerca de 2%, segundo o Yahoo Finance. A AstraZeneca já teria garantido financiamento de bancos de Wall Street, segundo o FT.",
+        "A Rhythm vende o Imcivree, remédio para uma forma genética rara de obesidade, que não concorre diretamente com os medicamentos da família do Ozempic. A aprovação do remédio nos Estados Unidos foi ampliada neste ano, e analistas da William Blair estimam pico de vendas de US$ 4,3 bilhões até 2032. A compra reforçaria a Alexion, divisão de doenças raras da AstraZeneca.",
+        "Seria o maior negócio da AstraZeneca desde a compra da própria Alexion, anunciada em 2020 por até US$ 39 bilhões. A empresa mira faturamento de US$ 80 bilhões por ano até 2030. A AstraZeneca não quis comentar, e a Rhythm não respondeu, segundo a Exame."
+      ],
+      "fontes": [
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/invest/mercados/astrazeneca-negocia-compra-de-empresa-de-biotecnologia-por-us-10-bilhoes/"
+        },
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/healthcare/articles/astrazeneca-reportedly-nears-10b-deal-074555793.html"
+        }
+      ]
+    }
+  ],
+  "marketing": [
+    {
+      "secao": "Mídia",
+      "titulo": "TV Cultura demite Pondé e Thaís Oyama e tira o Linhas Cruzadas do ar",
+      "linhaFina": "Programa de debates estreou em janeiro de 2021 e fica na grade até o fim de fevereiro; emissora fala em reestruturação para 2027",
+      "resumo": "A TV Cultura demitiu o escritor Luiz Felipe Pondé e a jornalista Thaís Oyama e vai encerrar o programa Linhas Cruzadas, que os dois apresentavam. A atração fica no ar até o fim de fevereiro.",
+      "texto": [
+        "A TV Cultura demitiu o escritor Luiz Felipe Pondé e a jornalista Thaís Oyama. A emissora também vai encerrar o Linhas Cruzadas, programa de debates que os dois apresentavam. Em nota, a emissora informou que o programa \"será descontinuado\" dentro de uma reestruturação da programação para 2027, segundo o Estadão Conteúdo, reproduzido pelo Terra, e a Revista Oeste. A demissão foi publicada primeiro pela Folha de S.Paulo.",
+        "Segundo a nota, a atração permanece na grade até o fim de fevereiro. A emissora agradeceu aos dois apresentadores pela parceria e não detalhou outras mudanças na programação de 2027.",
+        "O Linhas Cruzadas estreou em 28 de janeiro de 2021, há quase seis anos. Thaís Oyama deixou a emissora em 2023 e voltou ao programa em dezembro de 2025. Pondé também é conhecido do público da casa por participações no Jornal da Cultura e no Café Filosófico; as reportagens não informam se ele segue nessas atrações.",
+        "A TV Cultura é mantida pela Fundação Padre Anchieta, ligada ao governo de São Paulo. As reportagens não trazem manifestação dos dois apresentadores."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/imprensa/tv-cultura-demite-luiz-felipe-ponde-e-thais-oyama-e-tira-linhas-cruzadas-do-ar/"
+        },
+        {
+          "nome": "Terra (Estadão Conteúdo)",
+          "url": "https://www.terra.com.br/diversao/tv/tv-cultura-demite-luiz-felipe-ponde-e-thais-oyama-veja-explicacao-da-emissora,9ff7f3c0a64c95529dfcedf77922fae0wu4itwr0.html"
+        }
+      ]
+    }
+  ],
+  "moda": [
+    {
+      "secao": "Moda",
+      "titulo": "Dendezeiro, grife baiana, abre loja de três andares nos Jardins, em São Paulo",
+      "linhaFina": "Segunda loja da marca de Hisan Silva e Pedro Batalha tem 180 metros quadrados e rooftop para eventos; São Paulo já é o maior mercado da grife",
+      "resumo": "A grife baiana Dendezeiro abriu no domingo sua primeira loja em São Paulo, nos Jardins. São três andares e cerca de 180 metros quadrados. A cidade já é o maior mercado da marca.",
+      "texto": [
+        "A grife baiana Dendezeiro inaugurou no domingo (13) sua primeira loja em São Paulo, na rua Melo Alves, nos Jardins. É a segunda loja da marca, que tem a primeira no bairro do Rio Vermelho, em Salvador, segundo a ELLE Brasil e o site Alô Alô Bahia.",
+        "O espaço tem três andares e cerca de 180 metros quadrados, com área de vendas, escritório e um terraço para eventos. O projeto é do escritório Paisage Arquitetura, o mesmo da loja de Salvador, mas troca os tons terrosos da unidade baiana por um visual minimalista com aço inox. \"Temos uma demanda enorme na cidade que precisamos suprir\", disse à ELLE o estilista Hisan Silva, que fundou a marca com Pedro Batalha. Os dois se mudaram para São Paulo no fim de 2024.",
+        "São Paulo já é o maior mercado da Dendezeiro, nas vendas pela internet e nos desfiles. A loja abre com polos, camisetas, bolsas, bermudas de pregas e as parcerias com Melissa e Kenner, além de alfaiataria e jaquetas de couro pensadas para o público paulistano. A marca trabalha com peças comerciais, de entrega mais rápida, e peças especiais, muitas vindas da passarela, segundo a ELLE.",
+        "A coleção mais recente da grife, Oração de Barbearia, foi apresentada na São Paulo Fashion Week em outubro. O terraço da nova loja vai receber eventos e ativações. As reportagens não informam investimento nem faturamento."
+      ],
+      "fontes": [
+        {
+          "nome": "ELLE Brasil",
+          "url": "https://elle.com.br/moda/dendezeiro-loja-sao-paulo"
+        },
+        {
+          "nome": "Alô Alô Bahia",
+          "url": "https://aloalobahia.com/noticias/2026/12/12/marca-de-moda-fundada-em-salvador-inaugura-loja-de-180-m%C2%B2-em-sao-paulo/"
+        },
+        {
+          "nome": "Bahia Notícias",
+          "url": "https://www.bahianoticias.com.br/bnhall/business/1337-dendezeiro-inaugura-primeira-loja-fisica-em-sao-paulo-e-amplia-atuacao-no-mercado-nacional"
+        }
+      ]
+    }
+  ]
+}
