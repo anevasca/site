@@ -1,108 +1,25 @@
-{
- "data": "2026-12-13",
- "blocos": [
-  {
-   "quem": "maressa",
-   "secao": "Abertura",
-   "texto": "Bom dia. Hoje é domingo, 13 de dezembro. Este é o Nevasca em 10 minutos, o podcast do jornal A Nevasca. Eu sou Maressa Neves."
-  },
-  {
-   "quem": "junior",
-   "texto": "E eu sou Junior Neves. Hoje a gente fala do ministério que o Lula está montando para o novo mandato, e da mudança na jornada de trabalho que está marcada para começar nesta quarta."
-  },
-  {
-   "quem": "maressa",
-   "secao": "Escalada",
-   "texto": "A expectativa era que o Lula anunciasse uns dez ministros ontem, numa live. Ele não anunciou nenhum."
-  },
-  {
-   "quem": "junior",
-   "texto": "E o Supremo decide, segunda e terça, se a semana de 42 horas começa mesmo agora ou fica para depois."
-  },
-  {
-   "quem": "maressa",
-   "texto": "Lá fora, o Trump recebe o G20 no resort de golfe dele, perto de Miami, a partir de amanhã."
-  },
-  {
-   "quem": "maressa",
-   "secao": "Para entender: o novo ministério",
-   "texto": "Vamos ao primeiro Para entender. Ontem à tarde, numa transmissão ao vivo com o deputado André Janones, o presidente Lula disse que só vai anunciar o novo ministério depois de voltar do G20, nos Estados Unidos. Ele viaja hoje e volta na quarta. Neves, por que ele segurou os nomes?"
-  },
-  {
-   "quem": "junior",
-   "texto": "Segundo o próprio Lula, por dois motivos. O primeiro: quem fica de fora sai triste, e ele não queria anunciar e viajar logo em seguida. O segundo: ainda falta conversar com alguns partidos, e até com o próprio PT, que ainda vai discutir os seus nomes. Até agora, só dois ministros do novo mandato estão oficializados: o banqueiro Luiz Carlos Trabuco, na Fazenda, e o vice Geraldo Alckmin, num ministério novo, o da Segurança Pública. O resto são convites. Na sexta, o Lula chamou o líder do MDB na Câmara, Isnaldo Bulhões, para cuidar da conversa com o Congresso, e o Gilberto Kassab, do PSD, para o Ministério das Cidades."
-  },
-  {
-   "quem": "maressa",
-   "texto": "E quem leva o quê nessa divisão? Fala-se muito em centrão."
-  },
-  {
-   "quem": "junior",
-   "texto": "O mapa negociado pelo Planalto, que ainda não é oficial, reserva até 11 ministérios para cinco partidos: três para o MDB e dois para cada um destes, PSD, União Brasil, Progressistas e Republicanos. União Brasil, Progressistas e Republicanos apoiaram o Flávio Bolsonaro no segundo turno e agora devem entrar no governo. Com as pastas novas, a Esplanada pode chegar a 40 ministérios, um a mais que o recorde do segundo governo Dilma. O PT ficaria com mais ou menos um quarto delas."
-  },
-  {
-   "quem": "maressa",
-   "texto": "E o que o Lula pede em troca desses cargos?"
-  },
-  {
-   "quem": "junior",
-   "texto": "Ele foi direto. Disse que o partido que entrar no governo tem de entregar os votos da bancada inteira, e que, se não entregar, não participa. Disse também que ministro dele não tem política própria, seja de que partido for, e que demite na hora quem passar a responder por acusação de corrupção. O argumento do presidente é de conta: o PT elegeu 70 deputados e nove ou dez senadores, e isso não basta para aprovar nada sozinho. Por isso, nas palavras dele, a aliança tem de ser feita com os contrários."
-  },
-  {
-   "quem": "maressa",
-   "texto": "E agora, o que vem pela frente?"
-  },
-  {
-   "quem": "junior",
-   "texto": "Na quarta-feira, quando voltar, o Lula recebe os indicados do MDB para formalizar os convites, e a ideia é fechar a equipe naquela mesma semana. Os ministérios novos ainda precisam passar pelo Congresso, por medida provisória ou projeto de lei. E tem uma eleição importante no caminho: em 1º de fevereiro, a Câmara escolhe o novo presidente. O Hugo Motta quer a reeleição e diz ter o apoio de 15 partidos. O PL, que vai ter a maior bancada, ainda não decidiu se fica com ele. A posse do Lula é em 5 de janeiro."
-  },
-  {
-   "quem": "maressa",
-   "secao": "Para entender: a semana de 42 horas",
-   "texto": "Segundo Para entender. Nesta quarta-feira está marcada a primeira etapa do fim da escala seis por um, aquela em que a pessoa trabalha seis dias e folga um. Só que o procurador-geral da República, Paulo Gonet, pediu ao Supremo para adiar. Neves, o que muda na quarta?"
-  },
-  {
-   "quem": "junior",
-   "texto": "Pela emenda à Constituição aprovada neste ano, a jornada máxima cai de 44 para 42 horas por semana, e o trabalhador ganha uma segunda folga semanal. Depois vem uma segunda etapa, que leva a jornada a 40 horas. Entidades de empresas, como a do comércio e a da indústria, entraram com ações no Supremo dizendo que a mudança aumenta o custo de quem emprega. O Gonet disse que os dois meses dados às empresas são pouco tempo e pediu que a primeira etapa seja adiada, sem propor uma nova data."
-  },
-  {
-   "quem": "maressa",
-   "texto": "Então, para quem trabalha no sábado, ainda não dá para contar com a folga?"
-  },
-  {
-   "quem": "junior",
-   "texto": "Ainda não dá para cravar. O julgamento é virtual, na segunda e na terça, e já tem quatro votos a zero para manter o calendário, seguindo a decisão provisória do relator, o ministro Flávio Dino. Se isso se confirmar, a regra vale na quarta. Se alguém pedir mais tempo para analisar, ou se a maioria virar, o quadro pode mudar até a véspera. Quem é empregado com carteira assinada deve acompanhar o resultado na terça à noite."
-  },
-  {
-   "quem": "maressa",
-   "secao": "Comentário do Doido",
-   "texto": "E agora, o comentário do Doido sobre os partidos que pediram voto para a oposição e vão ganhar ministério. Isto é opinião."
-  },
-  {
-   "quem": "junior",
-   "tipo": "comentario",
-   "tema": "Partidos que apoiaram a oposição e agora entram no governo Lula",
-   "pontos": [
-    "O fato: União Brasil, Progressistas e Republicanos apoiaram Flávio Bolsonaro no segundo turno e devem ganhar dois ministérios cada no governo Lula.",
-    "O número: a Esplanada pode chegar a 40 ministérios, acima do recorde de 39 do segundo governo Dilma.",
-    "O argumento do editorial de hoje: ninguém pode servir a dois senhores (Mateus 6). O partido que entra no governo vai ter de votar com o governo, como o próprio Lula exigiu: 'se não vai entregar, não participa'.",
-    "O outro lado, honesto: governar exige aliança, o PT sozinho tem 70 deputados, e negociar não é pecado. O problema é negociar cargo, e não programa.",
-    "Pergunta para provocar: se você votou num deputado desses partidos para fazer oposição, o que você espera que ele faça em fevereiro?"
-   ]
-  },
-  {
-   "quem": "maressa",
-   "secao": "Rapidinhas",
-   "texto": "Rapidinhas. O presidente do Senado, Davi Alcolumbre, assinou um ato que classifica o Senado como instituição científica, para tentar tirar alguns gastos do limite do arcabouço fiscal. O ministro Alexandre de Moraes votou para condenar a 11 anos e 4 meses de prisão o ex-assessor do TSE Eduardo Tagliaferro, e a defesa recorreu à OEA. A Rússia diz ter derrubado 892 drones ucranianos numa só noite; segundo o prefeito de Moscou, mais de 600 voaram em direção à capital. E nesta semana chegam aos cinemas Vingadores: Doutor Destino, na quarta, e Duna: Parte Três, na quinta."
-  },
-  {
-   "quem": "junior",
-   "secao": "Encerramento",
-   "texto": "Este foi o Nevasca em 10 minutos. As matérias completas, com todas as fontes, estão em anevasca.com.br."
-  },
-  {
-   "quem": "maressa",
-   "texto": "Até amanhã."
-  }
- ]
-}
+{"data":"2026-12-13","blocos":[
+{"quem":"maressa","secao":"Abertura","texto":"Oi, eu sou Maressa Neves."},
+{"quem":"junior","texto":"E eu sou Junior Neves."},
+{"quem":"maressa","texto":"Hoje é domingo, 13 de dezembro, e está no ar A Nevasca em 10 Minutos. O presidente Lula deixa para depois do G20 o anúncio do novo ministério. O procurador-geral pede ao Supremo para adiar a semana de 42 horas. O Senado vira instituição científica no papel. O Trump recebe o G20 no resort de golfe dele. E Duna e Vingadores chegam juntos aos cinemas. No fim, o editorial, com o Neves."},
+{"quem":"junior","secao":"Manchete","texto":"A expectativa em Brasília era que o presidente Lula anunciasse uns dez ministros ontem, numa transmissão ao vivo com o deputado André Janones. Ele não anunciou nenhum. Disse que só monta o novo governo depois de voltar do G20, nos Estados Unidos. Ele viaja hoje e volta na quarta. Segundo o Lula, quem fica de fora sai triste, e ele não queria anunciar e logo em seguida viajar."},
+{"quem":"maressa","texto":"Mesmo sem anúncio, alguns convites já foram feitos. Na sexta, o Lula chamou o líder do MDB na Câmara, Isnaldo Bulhões, para a Secretaria de Relações Institucionais, que é quem negocia com o Congresso. E o Gilberto Kassab, presidente do PSD, para o Ministério das Cidades. Oficializados mesmo, para o mandato que começa em 5 de janeiro, só dois: o Luiz Carlos Trabuco, na Fazenda, e o vice Geraldo Alckmin, no novo Ministério da Segurança Pública."},
+{"quem":"junior","texto":"O mapa negociado pelo Planalto, que ainda não é oficial, reserva até 11 ministérios para cinco partidos do centrão: três para o MDB e dois para cada um destes, PSD, União Brasil, Progressistas e Republicanos. União Brasil, Progressistas e Republicanos apoiaram o Flávio Bolsonaro no segundo turno. Com as pastas novas, a Esplanada pode chegar a 40 ministérios, um a mais que o recorde do segundo governo Dilma."},
+{"quem":"maressa","texto":"E o Lula deixou claro o que espera desses partidos. O partido que entrar no governo tem de entregar os votos da bancada inteira. Nas palavras dele: se não vai entregar, não participa. O presidente lembrou que o PT elegeu 70 deputados, e que isso não basta para aprovar nada sozinho. A oposição critica o tamanho da Esplanada desde novembro. A ideia do Lula é fechar a equipe na semana em que voltar."},
+{"quem":"junior","secao":"Política","texto":"Ainda em Brasília, uma novidade no Senado. O presidente da Casa, Davi Alcolumbre, assinou em novembro um ato que classifica o Senado como instituição científica, na mesma categoria da Fiocruz e da Embrapa. Por que isso importa? A lei que limita os gastos do governo deixa de fora o dinheiro que essas instituições arrecadam por conta própria. Na sexta, o Senado pediu ao relator do Orçamento de 2027 para ajustar o limite de gastos da Casa. Ainda não se sabe quanto dinheiro está em jogo."},
+{"quem":"maressa","texto":"No Supremo, o ministro Alexandre de Moraes votou para condenar o ex-assessor do TSE Eduardo Tagliaferro a 11 anos e 4 meses de prisão. O julgamento é virtual e vai até a próxima sexta. Ontem, a defesa recorreu de novo à Comissão Interamericana de Direitos Humanos, da OEA, e pediu que a pena não seja anunciada enquanto não se analisa se o Moraes foi parcial."},
+{"quem":"junior","texto":"Também no Supremo, o ministro André Mendonça chamou de mais uma tentativa de intimidação o pedido do ministro Flávio Dino para investigar o Instituto Iter, que o Mendonça fundou e do qual já saiu. Num evento em São Paulo, o Mendonça se emocionou ao falar em enfrentar gente poderosa. Agora cabe ao presidente do Supremo, Edson Fachin, decidir se o caso vai para todos os ministros."},
+{"quem":"maressa","texto":"E a disputa pela presidência da Câmara, que é em 1º de fevereiro. Uma pesquisa feita com eleitores, e não com deputados, mostra o atual presidente, Hugo Motta, com 39%, contra 28% do Luiz Philippe de Orleans e Bragança, do PL. Na rodada anterior, quem aparecia na frente era o Nikolas Ferreira. Mas lembre: quem vota mesmo são os 513 deputados, e o PL ainda não decidiu se apoia o Motta."},
+{"quem":"junior","secao":"Economia","texto":"No seu bolso. Começa pela jornada de trabalho. Está marcada para esta quarta a primeira etapa do fim da escala seis por um: a semana máxima cai de 44 para 42 horas, com duas folgas e o mesmo salário. Mas o procurador-geral da República, Paulo Gonet, pediu ao Supremo para adiar, dizendo que as empresas tiveram pouco tempo para se adaptar. O julgamento é amanhã e terça, e o placar já está em 4 a 0 para manter o calendário."},
+{"quem":"maressa","texto":"A chamada taxa da internet está na mesa do Lula para sanção. É uma cobrança de 5% sobre a receita das grandes plataformas digitais, e começa em abril. Um estudo encomendado pelas próprias empresas do setor calcula que um serviço de entrega ou de transporte por aplicativo que hoje sai por 114 reais pode passar a custar 125 reais em 2027."},
+{"quem":"junior","texto":"E a economia preocupa. O PIB, que é a soma de tudo o que o país produz, caiu 0,4% no terceiro trimestre, segundo o IBGE. O mercado espera crescimento de só 0,71% no ano que vem, segundo o boletim Focus, do Banco Central. E os economistas do Itaú veem uma chance de 50% de a economia encolher em 2027. É o primeiro teste do Trabuco na Fazenda. Os juros básicos seguem em 13,75% ao ano."},
+{"quem":"maressa","secao":"Mundo","texto":"No mundo, o Donald Trump recebe a partir de amanhã a reunião do G20 num resort de golfe dele, perto de Miami. A África do Sul ficou de fora, o Vladimir Putin mandou o chanceler Serguei Lavrov no lugar dele e a Ucrânia não foi convidada. A expectativa é de acordos entre países, mas não de uma declaração final assinada por todos."},
+{"quem":"junior","texto":"Na guerra da Ucrânia, a Rússia diz ter derrubado 892 drones ucranianos numa só noite. Segundo o prefeito de Moscou, mais de 600 voaram em direção à capital, e aeroportos fecharam por algumas horas. Isso um dia depois de o Trump anunciar tréguas de fim de ano e uma troca de prisioneiros."},
+{"quem":"maressa","texto":"O governo britânico estuda confiscar bens da Argentina no Reino Unido, numa briga por petróleo perto das Malvinas. O presidente Javier Milei denunciou 32 executivos de petroleiras que exploram a região. E nos Estados Unidos, o Trump sancionou ontem a verba que mantém o governo funcionando até 19 de março. A próxima briga do orçamento vai ser com os democratas em maioria no Congresso."},
+{"quem":"junior","secao":"Negócios","texto":"Nos negócios, a Netflix ficou com os direitos das Copas do Mundo de 2030 e 2034 nos Estados Unidos, por mais de 3 bilhões e 700 milhões de dólares, segundo fontes ouvidas pela imprensa americana. A Fifa e a Netflix ainda não anunciaram o acordo oficialmente. A Fox, que transmitia as Copas por lá, criticou: disse que pôr o futebol atrás de uma assinatura reduz o acesso do público."},
+{"quem":"maressa","secao":"Cinema","texto":"No cinema, a semana é cheia. Na quarta, estreia Vingadores: Doutor Destino, que a crítica ainda não pôde ver. Na quinta, chega Duna: Parte Três, que fecha a trilogia do diretor Denis Villeneuve com a nota mais baixa dos três filmes entre os críticos. O visual é elogiado quase por todos. A história é que divide opiniões. E fique tranquilo: a matéria no site não tem spoiler."},
+{"quem":"maressa","secao":"Editorial","texto":"No editorial de hoje: ninguém pode servir a dois senhores. Com o Neves."},
+{"quem":"junior","texto":"O Lula não anunciou ministro nenhum, mas disse em voz alta o preço da vaga: o partido entrega a bancada inteira, ou não participa. Três partidos que pediram voto para a oposição em outubro estão na fila do ministério em dezembro. Eles precisam explicar ao eleitor o que mudou. Jesus avisou que ninguém pode servir a dois senhores. Negociar não é pecado, mas aliança honesta se faz em torno de programa, não de cargo. O editorial completo está no site."},
+{"quem":"junior","secao":"Encerramento","texto":"A Nevasca é feita com ajuda de inteligência artificial, e o passo a passo está na página Como fazemos, no site. Lá você lê cada matéria inteira, com todas as fontes. Siga o jornal no X e no canal do WhatsApp, e procure este programa no Spotify, pra começar o dia muito mais informado!"},
+{"quem":"maressa","texto":"Obrigada pela companhia e até amanhã!"}
+]}
