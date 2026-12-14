@@ -1,7 +1,7 @@
 """Gera _site/podcast.xml (feed RSS do podcast "Nevasca em 10 minutos") a partir dos
 episódios pod-AAAA-MM-DD.mp3 que já estão em _site/audio/. Cadastre este feed uma vez
 no Spotify e no Apple Podcasts: https://anevasca.com.br/podcast.xml"""
-import datetime, email.utils, glob, html, json, os, subprocess, sys
+import datetime, email.utils, glob, html, json, os, re, subprocess, sys
 
 BASE = "https://anevasca.com.br"
 site = sys.argv[1] if len(sys.argv) > 1 else "_site"
@@ -22,6 +22,67 @@ def edicao(data):
     return None
 
 
+NOMES_CAP = {"Abertura": "Abertura", "Manchete": "Manchete do dia", "Política": "Brasília", "Economia": "Economia",
+             "Negócios": "Negócios", "Mundo": "Mundo", "Tecnologia": "Tecnologia", "Cinema": "Cinema",
+             "Cultura": "Cultura e games", "Editorial": "Editorial", "Coluna": "Coluna", "Encerramento": "Encerramento"}
+
+
+def segundos(arq):
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", arq],
+                       capture_output=True, text=True)
+    return float(r.stdout.strip() or 0)
+
+
+def pausas(arq):
+    """Pontos (s) onde termina uma pausa de fala: ali começa um bloco novo."""
+    r = subprocess.run(["ffmpeg", "-nostats", "-i", arq, "-af", "silencedetect=noise=-35dB:d=0.3", "-f", "null", "-"],
+                       capture_output=True, text=True)
+    return [float(x) for x in re.findall(r"silence_end: ([0-9.]+)", r.stderr)]
+
+
+def capitulos(data, arq):
+    """Capítulos do Spotify (marcas de tempo na descrição): o roteiro diz quantas palavras vêm antes de cada seção;
+    o instante estimado é ajustado para a pausa de fala mais próxima. Se algo não bater, não gera (melhor sem que errado)."""
+    caminho = next((c for c in (f"podcast/roteiro-{data}.json", f"{site}/podcast/roteiro-{data}.json") if os.path.exists(c)), None)
+    if not caminho:
+        return ""
+    try:
+        blocos = json.load(open(caminho, encoding="utf-8"))["blocos"]
+        total = segundos(arq)
+        palavras = [len(b["texto"].split()) for b in blocos]
+        soma = sum(palavras)
+        if not soma or total < 120:
+            return ""
+        # abertura/encerramento musicais: a fala ocupa o miolo do arquivo
+        t0 = min(12.0, total * 0.03)
+        t1 = total - min(10.0, total * 0.03)
+        marcas, acum = [], 0
+        for b, n in zip(blocos, palavras):
+            if b.get("secao"):
+                marcas.append((b["secao"], t0 + (t1 - t0) * acum / soma))
+            acum += n
+        fins = pausas(arq)
+        out, ultimo = [], -999.0
+        for i, (nome, est) in enumerate(marcas):
+            if i == 0:
+                t = 0.0
+            else:
+                perto = [f for f in fins if abs(f - est) <= 12]
+                t = min(perto, key=lambda f: abs(f - est)) - 0.15 if perto else est
+            if t - ultimo < 35 and out:          # o Spotify exige 30 s entre capítulos
+                continue
+            if total - t < 20:
+                continue
+            out.append((t, NOMES_CAP.get(nome, nome)))
+            ultimo = t
+        if len(out) < 3:
+            return ""
+        return "\n".join(f"{int(t) // 60:02d}:{int(t) % 60:02d} {nome}" for t, nome in out)
+    except Exception as ex:                        # nunca derruba o feed por causa dos capítulos
+        print("capítulos de", data, "não gerados:", ex)
+        return ""
+
+
 e = lambda t: html.escape(str(t or ""), quote=True)
 itens = []
 for arq in sorted(glob.glob(f"{site}/audio/pod-*.mp3"), reverse=True)[:120]:
@@ -33,6 +94,9 @@ for arq in sorted(glob.glob(f"{site}/audio/pod-*.mp3"), reverse=True)[:120]:
     desc = (f"Manchete: {man}. " if man else "") + ("Também: " + "; ".join(outros) + ". " if outros else "") + \
            f"Matérias completas, com fontes: {BASE}/#ed-{data}" + \
            (" Este episódio usou vozes sintéticas, geradas por computador." if data <= "2026-11-23" else "")
+    cap = capitulos(data, arq)
+    if cap:
+        desc += "\n\nCapítulos:\n" + cap
     quando = email.utils.format_datetime(datetime.datetime(d.year, d.month, d.day, 5, 0,
                                                            tzinfo=datetime.timezone(datetime.timedelta(hours=-3))))
     titulo = f"{DIAS[d.weekday()]}, {d.day:02d}/{d.month:02d}/{d.year}" + (f" — {man}" if man else "")
