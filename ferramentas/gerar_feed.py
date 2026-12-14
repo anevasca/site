@@ -94,6 +94,8 @@ for arq in sorted(glob.glob(f"{site}/audio/pod-*.mp3"), reverse=True)[:120]:
     desc = (f"Manchete: {man}. " if man else "") + ("Também: " + "; ".join(outros) + ". " if outros else "") + \
            f"Matérias completas, com fontes: {BASE}/#ed-{data}" + \
            (" Este episódio usou vozes sintéticas, geradas por computador." if data <= "2026-11-23" else "")
+    if data > "2026-11-23":
+        desc += "\n\nQuem fala neste episódio:\nMaressa Neves, apresentadora\nJunior Neves, editor do jornal e apresentador"
     cap = capitulos(data, arq)
     if cap:
         desc += "\n\nCapítulos:\n" + cap
