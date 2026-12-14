@@ -91,20 +91,27 @@ for arq in sorted(glob.glob(f"{site}/audio/pod-*.mp3"), reverse=True)[:120]:
     ed = edicao(data) or {}
     man = (ed.get("manchete") or {}).get("titulo", "")
     outros = [x["titulo"] for k in ("politica", "destaques", "mundo", "negocios", "tecnologia", "cultura", "marketing", "moda", "filosofia") for x in ed.get(k, [])][:5]
-    desc = (f"Manchete: {man}. " if man else "") + ("Também: " + "; ".join(outros) + ". " if outros else "") + \
-           f"Matérias completas, com fontes: {BASE}/#ed-{data}" + \
-           (" Este episódio usou vozes sintéticas, geradas por computador." if data <= "2026-11-23" else "")
-    if data > "2026-11-23":
-        desc += "\n\nQuem fala neste episódio:\nMaressa Neves, apresentadora\nJunior Neves, editor do jornal e apresentador"
+    resumo = (f"Manchete: {man}. " if man else "") + ("Também: " + "; ".join(outros) + ". " if outros else "")
+    sintetico = " Este episódio usou vozes sintéticas, geradas por computador." if data <= "2026-11-23" else ""
     cap = capitulos(data, arq)
+    # texto puro (itunes:summary) e HTML organizado (description): blocos separados, como nos programas grandes
+    partes_txt = [resumo.strip(), f"Matérias completas, com fontes: {BASE}/#ed-{data}" + sintetico]
+    partes_html = [f"<p>{e(resumo.strip())}</p>", f'<p>Matérias completas, com fontes: <a href="{BASE}/#ed-{data}">{BASE}/#ed-{data}</a>{e(sintetico)}</p>']
+    if data > "2026-11-23":
+        partes_txt.append("Quem fala neste episódio:\nMaressa Neves, apresentadora\nJunior Neves, editor do jornal e apresentador")
+        partes_html.append("<p><b>Quem fala neste episódio:</b><br>🎙️ Maressa Neves, apresentadora<br>🎙️ Junior Neves, editor do jornal e apresentador</p>")
     if cap:
-        desc += "\n\nCapítulos:\n" + cap
+        partes_txt.append("Capítulos:\n" + cap)
+        partes_html.append("<p><b>Capítulos:</b><br>" + "<br>".join(e(l) for l in cap.split("\n")) + "</p>")
+    desc = "\n\n".join(partes_txt)
+    desc_html = "".join(partes_html)
     quando = email.utils.format_datetime(datetime.datetime(d.year, d.month, d.day, 5, 0,
                                                            tzinfo=datetime.timezone(datetime.timedelta(hours=-3))))
     titulo = f"{DIAS[d.weekday()]}, {d.day:02d}/{d.month:02d}/{d.year}" + (f" — {man}" if man else "")
     itens.append(f"""    <item>
       <title>{e(titulo)}</title>
-      <description>{e(desc)}</description>
+      <description><![CDATA[{desc_html}]]></description>
+      <itunes:summary>{e(desc)}</itunes:summary>
       <link>{BASE}/#ed-{data}</link>
       <guid isPermaLink="false">anevasca-pod-{data}</guid>
       <pubDate>{quando}</pubDate>
