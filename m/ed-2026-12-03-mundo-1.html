@@ -835,12 +835,16 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
       });
       if(ed.mundo && ed.mundo.length){ var xm = ed.mundo[0], idm = pre + "mundo-1";
         ARTS.push('<article class="destaque">'+(xm.imagem&&xm.imagem.arquivo?'<a href="#'+idm+'"><img class="thumb" src="'+esc(xm.imagem.arquivo)+'" alt="'+esc(xm.imagem.legenda)+'" loading="lazy"></a>':'')+'<p class="kicker azul">Mundo</p><h2><a href="#'+idm+'">'+esc(xm.titulo)+'</a></h2><p>'+esc(xm.resumo)+'</p></article>'); }
+      // capaOrdem (opcional): ordem dos destaques da capa definida na edição, com ids como "mundo-1"
+      if(ed.capaOrdem && ed.capaOrdem.length) ARTS = ed.capaOrdem.map(function(c){ return byId[pre+c]; }).filter(Boolean).map(function(x){
+        return '<article class="destaque">'+(x.img&&x.img.arquivo?'<a href="#'+x.id+'"><img class="thumb" src="'+esc(x.img.arquivo)+'" alt="'+esc(x.img.legenda)+'" loading="lazy"></a>':'')+'<p class="kicker azul">'+esc(x.secao)+'</p><h2><a href="#'+x.id+'">'+esc(x.titulo)+'</a></h2><p>'+esc(x.resumo)+'</p>'+grafico(x.graf, true)+fontes(x.fontes)+'</article>'; });
       // distribuição: 2 sob o editorial, 2 sob a manchete, o resto sob os colunistas
       destInner = ARTS.slice(0,2).join("") + '<a class="mais-secao" href="'+linkSecao(ed,"economia")+'">Mais em Economia →</a>';
     }
     var resumoEd = e.texto[0];
     var colEd = '<div class="col"><aside class="editorial"><div class="selo"><span>Editorial</span><em>Opinião do jornal</em></div><h2><a href="#'+pre+'editorial">'+esc(e.titulo)+'</a></h2><p>'+esc(resumoEd)+'</p>'+
          '<a class="leia" href="#'+pre+'editorial">Ler o editorial completo →</a></aside>'+(lay2?'<div class="abaixo-editorial">'+destInner+'</div>':'<div id="destaque-coluna"></div>')+'</div>';
+    var naCapa = function(c){ return !!(ed.capaOrdem && ed.capaOrdem.indexOf(c) >= 0); };
     h += '<section class="capa">' + (lay2 ? colEd : colDest);
     h += '<div class="col centro"><article class="manchete"><p class="kicker">'+esc(m.secao)+'</p><h1><a href="#'+pre+'manchete">'+esc(m.titulo)+'</a></h1><p class="fina">'+esc(m.linhaFina)+'</p><p class="assinatura">Da redação · '+esc(ed.dataExtenso)+'</p>'+(m.imagem&&m.imagem.arquivo?'<figure class="foto"><a href="#'+pre+'manchete"><img src="'+esc(m.imagem.arquivo)+'" alt="'+esc(m.imagem.legenda||m.titulo)+'"></a><figcaption>'+esc(m.imagem.legenda||"")+creditoFoto(m.imagem)+'</figcaption></figure>':'')+'<div class="texto">'+
          ps(m.texto.slice(0,nPar)) + '</div>' + grafico(m.grafico) + (m.texto.length>nPar?'<p class="leia"><a href="#'+pre+'manchete">Leia a matéria completa →</a></p>':'') + fontes(m.fontes) + share(pre+"manchete", m.titulo) + '</article>' + (lay2 && ARTS.length>2 ? '<div class="sob-manchete">'+ARTS.slice(2,4).join("")+'</div>' : '') + '</div>';
@@ -849,16 +853,18 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     h += '<div id="podcast-capa"></div>';
     h += '<div id="ultimas-capa"></div>';
     if(ed.politica && ed.politica.length){
-      h += '<section class="secao"><h3><a href="'+linkSecao(ed,"politica")+'">Brasília →</a> <small>Congresso, STF e partidos</small></h3><div class="grade4 n'+Math.min(ed.politica.length,4)+'">' + ed.politica.map(function(a, i){
+      h += '<section class="secao"><h3><a href="'+linkSecao(ed,"politica")+'">Brasília →</a> <small>Congresso, STF e partidos</small></h3><div class="grade4 n'+Math.min(ed.politica.filter(function(a,i){ return !naCapa("politica-"+(i+1)); }).length,4)+'">' + ed.politica.map(function(a, i){
         var id = pre + "politica-" + (i+1);
+        if(naCapa("politica-"+(i+1))) return "";
         return '<article'+((!a.imagem||!a.imagem.arquivo)?' class="sem-foto"':'')+'>'+chamadaFoto(a.imagem,id)+'<p class="kicker">'+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
       }).join("") + '</div></section>';
     }
     h += '<div class="wrap"><div class="anuncio" id="anuncio-1"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2999691612248366" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true"></ins></div></div>';
-    var mundoOff = novo ? 1 : 0, mundoRest = (ed.mundo || []).slice(mundoOff);
+    var mundoOff = novo && !ed.capaOrdem ? 1 : 0, mundoRest = (ed.mundo || []).slice(mundoOff);
     if(mundoRest.length){
-      h += '<section class="secao"><h3><a href="'+linkSecao(ed,"mundo")+'">Mundo →</a> <small>O que mexe com o Ocidente</small></h3><div class="grade4 n'+Math.min(mundoRest.length,4)+'">' + mundoRest.map(function(a, i){
+      h += '<section class="secao"><h3><a href="'+linkSecao(ed,"mundo")+'">Mundo →</a> <small>O que mexe com o Ocidente</small></h3><div class="grade4 n'+Math.min(mundoRest.filter(function(a,i){ return !naCapa("mundo-"+(i+1+mundoOff)); }).length,4)+'">' + mundoRest.map(function(a, i){
         var id = pre + "mundo-" + (i+1+mundoOff);
+        if(naCapa("mundo-"+(i+1+mundoOff))) return "";
         return '<article'+((!a.imagem||!a.imagem.arquivo)?' class="sem-foto"':'')+'>'+chamadaFoto(a.imagem,id)+'<p class="kicker azul">'+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
       }).join("") + '</div></section>';
       h += '<div class="wrap"><div class="anuncio" id="anuncio-2"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2999691612248366" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true"></ins></div></div>';
@@ -972,6 +978,12 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     document.getElementById("conteudo").innerHTML = h;
   }
 
+  // relacionadas (opcional em qualquer matéria): ids da mesma edição, como "manchete" ou "mundo-1"
+  function relacionadasDe(ed, a){
+    var c = a.id.slice(("ed-"+ed.data+"-").length), m = /^(.+)-(\d+)$/.exec(c), x;
+    if(m) x = (ed[m[1]==="destaque" ? "destaques" : m[1]] || [])[m[2]-1]; else x = ed[c];
+    return x && x.relacionadas;
+  }
   // ---------- PÁGINA DA MATÉRIA ----------
   function materia(ed, a){
     topo(ed); nav(ed, a.aba);
@@ -1003,6 +1015,8 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     if(a.video && /^[A-Za-z0-9_-]{11}$/.test(a.video.youtubeId||"")) h += '<figure class="video"><div class="video-quadro"><iframe src="https://www.youtube-nocookie.com/embed/'+a.video.youtubeId+'" title="'+esc(a.video.legenda||a.titulo)+'" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>'+esc(a.video.legenda||"")+(a.video.credito?' <span>'+esc(a.video.credito)+'</span>':'')+'</figcaption></figure>';
     if(a.editorial) h += '<p class="nota">Este texto expressa a posição editorial de A Nevasca.</p>';
     if(a.pqi) h += '<aside class="pqi"><h2>O que isso significa</h2><p>'+esc(a.pqi)+'</p></aside>';
+    var rel = (relacionadasDe(ed, a) || []).map(function(c){ return artigos(ed).filter(function(x){ return x.id === "ed-"+ed.data+"-"+c; })[0]; }).filter(Boolean);
+    if(rel.length) h += '<div class="fontes">Leia também nesta edição: ' + rel.map(function(x){ return '<a href="#'+x.id+'">'+esc(x.titulo)+'</a>'; }).join("; ") + '</div>';
     h += fontes(a.fontes) + share(a.id, (a.editorial?"Editorial: ":"")+a.titulo) + comente(a.id) + '</article>';
     var outras = artigos(ed).filter(function(x){ return x.id !== a.id; });
     h += '<section class="secao mais-edicao"><h3>Mais nesta edição</h3><ul>' + outras.map(function(x){

@@ -367,6 +367,21 @@ def outras_colunas(pid):
     return saida
 
 
+def relacionadas(artigo, pid):
+    """Links para matérias da mesma edição (campo opcional "relacionadas": ["manchete", "mundo-1"])."""
+    ids = artigo.get("relacionadas") or []
+    if not ids or not pid.startswith("ed-"):
+        return ""
+    data = pid[3:13]
+    ed = json.load(open(f"edicoes/{data}.json", encoding="utf-8"))
+    links = []
+    for c in ids:
+        base, _, n = c.rpartition("-")
+        x = ed[{"destaque": "destaques"}.get(base, base)][int(n) - 1] if base else ed[c]
+        links.append(f'<a href="/m/ed-{data}-{c}.html">{e(x["titulo"])}</a>')
+    return f'<div class="fontes">Leia também nesta edição: {"; ".join(links)}</div>'
+
+
 def pagina(template, pid, titulo, desc, img, artigo, rotulo, data):
     url = f"{BASE}/m/{pid}.html"
     imagem = f"{BASE}/{(img or 'og.png').lstrip('/')}"
@@ -421,7 +436,7 @@ def pagina(template, pid, titulo, desc, img, artigo, rotulo, data):
     conteudo = (f'<article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p>'
                 f'<p class="kicker">{e(rotulo)}</p><h1>{e(titulo)}</h1>{linha_fina}'
                 f'{assinatura}'
-                f'{figura(artigo.get("imagem"))}<div class="corpo">{corpo(artigo)}</div>{video(artigo.get("video"))}</article>')
+                f'{figura(artigo.get("imagem"))}<div class="corpo">{corpo(artigo)}</div>{video(artigo.get("video"))}{relacionadas(artigo, pid)}</article>')
     if pid.startswith("coluna-"):
         conteudo += outras_colunas(pid)
     return substituir_conteudo(html_pagina, conteudo)
