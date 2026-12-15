@@ -2,7 +2,7 @@
   "data": "2026-12-16",
   "dataExtenso": "Quarta-feira, 16 de dezembro de 2026",
   "numero": 29,
-  "atualizadoEm": "15/12/2026 18:00",
+  "atualizadoEm": "15/12/2026 18:02",
   "indicadores": [
     {
       "rotulo": "Dólar",
@@ -116,26 +116,26 @@
     "grafico": {
       "tipo": "barras",
       "titulo": "Quem está na Declaração de Doral",
-      "subtitulo": "Número de países e blocos, segundo a lista da Casa Branca",
+      "subtitulo": "Número de países e blocos que endossaram o texto; a África do Sul não foi convidada",
       "prefixo": "",
       "sufixo": "",
       "casas": 0,
       "dados": [
         {
-          "rotulo": "Membros do G20 que endossaram",
+          "rotulo": "Membros a favor",
           "valor": 19
         },
         {
-          "rotulo": "Convidados que endossaram",
+          "rotulo": "Convidados a favor",
           "valor": 17
         },
         {
-          "rotulo": "Membro presente que ficou fora (Brasil)",
+          "rotulo": "Fora: Brasil",
           "valor": 1,
           "destaque": true
         },
         {
-          "rotulo": "Membro não convidado (África do Sul)",
+          "rotulo": "Fora: África do Sul",
           "valor": 1
         }
       ],
@@ -240,17 +240,17 @@
             "valor": 4.5
           },
           {
-            "rotulo": "Projeção para 2026",
+            "rotulo": "2026",
             "valor": 5.2,
             "destaque": true
           },
           {
-            "rotulo": "Projeção para 2027",
+            "rotulo": "2027",
             "valor": 5.32,
             "destaque": true
           },
           {
-            "rotulo": "Projeção para 2028",
+            "rotulo": "2028",
             "valor": 4.02
           }
         ],
@@ -343,12 +343,12 @@
             "valor": 44
           },
           {
-            "rotulo": "A partir de 16/12/2026",
+            "rotulo": "Desde 16/12/26",
             "valor": 42,
             "destaque": true
           },
           {
-            "rotulo": "A partir de 16/12/2027",
+            "rotulo": "Em 16/12/2027",
             "valor": 40
           }
         ],
@@ -453,11 +453,11 @@
         "casas": 2,
         "dados": [
           {
-            "rotulo": "Previsão usada na LDO",
+            "rotulo": "LDO",
             "valor": 2.46
           },
           {
-            "rotulo": "Boletim Focus de 14/12",
+            "rotulo": "Focus",
             "valor": 0.7,
             "destaque": true
           }
@@ -537,16 +537,16 @@
         "casas": 1,
         "dados": [
           {
-            "rotulo": "Pena atual (27 anos e 3 meses)",
+            "rotulo": "Pena atual",
             "valor": 27.3,
             "destaque": true
           },
           {
-            "rotulo": "Estimativa mais alta (24 anos e 10 meses)",
+            "rotulo": "Estimativa alta",
             "valor": 24.8
           },
           {
-            "rotulo": "Estimativa mais baixa (22 anos e 1 mês)",
+            "rotulo": "Estimativa baixa",
             "valor": 22.1
           }
         ],
@@ -916,11 +916,11 @@
         "casas": 1,
         "dados": [
           {
-            "rotulo": "4º trimestre de 2025",
+            "rotulo": "4º tri de 2025",
             "valor": 21.6
           },
           {
-            "rotulo": "2º trimestre de 2026",
+            "rotulo": "2º tri de 2026",
             "valor": 4.9,
             "destaque": true
           }
@@ -1074,21 +1074,21 @@
       "grafico": {
         "tipo": "barras",
         "titulo": "O alcance do indulto",
-        "subtitulo": "Número de pessoas",
+        "subtitulo": "Pessoas: alcance aproximado anunciado, presos políticos na conta do Foro Penal e solturas confirmadas",
         "prefixo": "",
         "sufixo": "",
         "casas": 0,
         "dados": [
           {
-            "rotulo": "Alcance total, com o programa paralelo (cerca de)",
+            "rotulo": "Alcance total",
             "valor": 1200
           },
           {
-            "rotulo": "Presos políticos, segundo o Foro Penal",
+            "rotulo": "Presos políticos",
             "valor": 319
           },
           {
-            "rotulo": "Libertações confirmadas até terça de manhã",
+            "rotulo": "Já libertados",
             "valor": 141,
             "destaque": true
           }
@@ -1176,16 +1176,16 @@
         "casas": 0,
         "dados": [
           {
-            "rotulo": "Barbie e Oppenheimer (2023)",
+            "rotulo": "Barbenheimer",
             "valor": 244
           },
           {
-            "rotulo": "Dunesday, previsão mais baixa",
+            "rotulo": "Dunesday (piso)",
             "valor": 345,
             "destaque": true
           },
           {
-            "rotulo": "Recorde do fim de semana (31/7 a 2/8/2026)",
+            "rotulo": "Recorde (2026)",
             "valor": 437
           }
         ],
