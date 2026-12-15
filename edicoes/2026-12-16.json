@@ -1,0 +1,1377 @@
+{
+  "data": "2026-12-16",
+  "dataExtenso": "Quarta-feira, 16 de dezembro de 2026",
+  "numero": 29,
+  "atualizadoEm": "15/12/2026 18:00",
+  "indicadores": [
+    {
+      "rotulo": "Dólar",
+      "valor": "R$ 5,77",
+      "nota": "-0,03% na terça (15); chegou a R$ 5,81 durante o dia (BPMoney)"
+    },
+    {
+      "rotulo": "Ibovespa",
+      "valor": "163.550 pontos",
+      "nota": "Fechamento de segunda (14), -0,98%; na manhã de terça, o índice oscilava perto da estabilidade (Jornal do Comércio)"
+    },
+    {
+      "rotulo": "Selic",
+      "valor": "13,75% ao ano",
+      "nota": "Ata do Copom indica juro parado por período prolongado (Jornal do Comércio, TradeMap)"
+    },
+    {
+      "rotulo": "IGP-10 de dezembro",
+      "valor": "+0,65%",
+      "nota": "Abaixo dos 0,90% esperados; 6,27% no ano (Jornal do Comércio)"
+    }
+  ],
+  "manchete": {
+    "secao": "G20",
+    "titulo": "Brasil fica sozinho no G20 e não assina a declaração que China, Rússia e outros 17 membros endossaram",
+    "linhaFina": "Diplomatas brasileiros dizem, sem se identificar, que o texto divulgado pela Casa Branca não vale como declaração final porque faltou consenso",
+    "resumo": "O Brasil foi o único membro presente à cúpula do G20 que não assinou a Declaração de Doral, divulgada pela Casa Branca nesta terça. China, Rússia e União Europeia endossaram o texto. Clima, energia e comércio foram os pontos de atrito.",
+    "texto": [
+      "O Brasil foi o único membro presente à cúpula do G20, em Miami, que não assinou a declaração publicada nesta terça-feira (15) pela Casa Branca. O governo brasileiro não reconhece o texto como o comunicado final do encontro, segundo fontes da diplomacia ouvidas sem identificação.",
+      "O argumento é que uma declaração do G20 exige consenso, e ele não existiu, informou a Gazeta Brasil. Até o fechamento desta edição, nenhuma autoridade brasileira havia explicado a decisão em público. A expectativa era que Lula falasse do assunto em entrevista antes de voltar ao país.",
+      "A lista dos que endossaram a Declaração de Doral tem 19 nomes: União Africana, Argentina, Austrália, Canadá, China, União Europeia, França, Alemanha, Índia, Indonésia, Itália, Japão, México, Coreia do Sul, Rússia, Arábia Saudita, Turquia, Reino Unido e Estados Unidos. Outros 17 países convidados também deram apoio, entre eles Espanha, Noruega, Polônia, Emirados Árabes Unidos e Vietnã.",
+      "A África do Sul também não aparece, mas por outro motivo: o governo Trump não a convidou para a cúpula. Dos membros que estavam na sala, só o Brasil ficou fora, segundo a CNN Brasil e o Bahia Notícias.",
+      "O documento troca a agenda do clima pela da energia. Ele defende que cada país escolha a própria matriz, pede menos regras e menos burocracia e não menciona mudança climática, transição energética nem o Acordo de Paris, segundo a Jovem Pan. Ainda de acordo com a emissora, uma ressalva brasileira sobre esses pontos constava de um rascunho divulgado horas antes e sumiu da versão final. A Gazeta Brasil, que cita a Reuters, descreve a ressalva como uma nota de rodapé.",
+      "## Como foi o anúncio",
+      "Trump anunciou que havia acordo às 14h30 no horário de Miami, 16h30 em Brasília, durante o almoço de trabalho que encerrou a cúpula, no Trump National Doral, o resort da empresa dele. Falou pouco e passou a palavra a líderes que ainda não tinham discursado. Xi Jinping, Javier Milei e Claudia Sheinbaum falaram antes de Lula, segundo a Jovem Pan. A sessão terminou 14 minutos depois.",
+      "Na sua vez, Lula reclamou da ausência do clima e da transição energética na agenda. Disse que o Brasil, mesmo sendo grande produtor de petróleo, decidiu investir na mudança de matriz, e que cerca de 90% da eletricidade do país vem de fontes limpas.",
+      "Pouco antes do anúncio, o secretário de Energia dos Estados Unidos, Chris Wright, havia resumido a posição americana. \"Precisamos ampliar a oferta de energia de todos os tipos\", disse, segundo a Jovem Pan.",
+      "## O que diz a declaração",
+      "No trecho sobre economia, os líderes prometem simplificar regras consideradas pesadas demais, baratear o capital e manter sistemas de impostos que favoreçam o crescimento. O texto registra que os desequilíbrios entre países que vendem muito e países que compram muito persistem e trazem risco, e pede ao Fundo Monetário Internacional uma análise mais equilibrada desse problema.",
+      "Na energia, a declaração afirma o \"direito soberano\" de cada membro de escolher a combinação de fontes que melhor atenda aos seus cidadãos. Pede investimento em redes e licenças mais rápidas, e inclui gás natural e gás de cozinha no programa de substituição da lenha. Também defende a navegação livre e segura, com menção ao Estreito de Ormuz, rota do petróleo afetada pela guerra com o Irã, e ao Mar Negro.",
+      "No comércio, os signatários condenam o uso de alimentos como arma e dizem que o trabalho forçado viola os direitos humanos e não tem lugar nas cadeias de produção. O excesso de capacidade industrial e a cláusula da nação mais favorecida, regra que proíbe tratar um parceiro pior que outro, ficaram apenas como temas para a continuidade do diálogo.",
+      "A inteligência artificial aparece com outro nome. O texto adota a sigla SI, de superinteligência, e explica que alguns países preferem o termo IA. A orientação é que novas regras se limitem ao que as leis atuais não conseguem resolver. As guerras na Ucrânia e no Irã não são citadas pelo nome. O texto fala só na \"resolução das guerras e conflitos em curso\", segundo a Gazeta do Povo, com a agência EFE.",
+      "## Onde o acordo emperrou",
+      "O impasse vinha de antes. Na segunda-feira (14), a CNN Brasil informou que Brasil e China resistiam a um trecho que admitia tarifas por critérios como o trabalho forçado e a mudanças na cláusula da nação mais favorecida. No clima, segundo a emissora, o Brasil já estava isolado. \"O Brasil não será arrastado para algo em que não acredita\", havia dito um diplomata brasileiro à agência Reuters.",
+      "A China acabou assinando. No comércio, os Estados Unidos não conseguiram o compromisso de flexibilizar a regra da nação mais favorecida: o documento só registra discussões construtivas, segundo o portal De Olho no Acre, que cita o UOL. O mesmo relato afirma que o governo brasileiro rompeu o consenso depois de uma madrugada de negociação, porque queria uma posição mais firme contra tarifas unilaterais.",
+      "O portal Agenda do Poder atribui a decisão a divergências em energia, clima, comércio e inovação, campo em que o Brasil defende regras de governança para a inteligência artificial. Segundo o site, o governo avaliou que os Estados Unidos mostraram pouca disposição para construir consensos ao longo do ano. Nenhuma autoridade é citada nominalmente.",
+      "## Lula não se reuniu com Trump",
+      "Lula chegou a Miami sem encontro marcado com o anfitrião. Os dois conversaram na Casa Branca em maio e não se falaram desde a reeleição do brasileiro, em outubro, cujo resultado Trump pôs em dúvida sem apresentar provas. O Brasil ainda espera respostas de Washington sobre as tarifas e sobre a cooperação contra o crime organizado, segundo a CNN Brasil.",
+      "Horas antes do fim da cúpula, Lula anunciou com Sheinbaum e com o primeiro-ministro do Canadá, Mark Carney, um marco de cooperação em comércio, minerais críticos e combate ao crime. Na declaração dos três, há defesa da ação climática e da Organização Mundial do Comércio. México e Canadá, porém, assinaram também a Declaração de Doral.",
+      "O presidente levou a Miami um discurso contrário ao americano. Na segunda, chamou a desregulamentação de \"receita para catástrofe\", protestou contra a exclusão da África do Sul e criticou o aumento de tarifas sem citar Trump. O presidente argentino, Javier Milei, republicou depois um post que dizia que ele havia \"aniquilado\" Lula no debate, segundo o Poder360.",
+      "## O peso de ficar fora",
+      "O documento é uma declaração de líderes, com compromissos políticos, e não um tratado. O próprio texto de Doral define o grupo como um fórum baseado em consenso. Pela tradição, quando falta unanimidade, o país anfitrião pode divulgar uma declaração da presidência, que reflete só a sua posição, lembrou a Gazeta Brasil. Essa saída chegou a ser debatida. A Casa Branca publicou o documento só com os nomes de quem endossou, sem registrar a posição do Brasil, que tinha a presidência do grupo há dois anos, na cúpula do Rio de Janeiro.",
+      "## O que vem agora",
+      "Trump passou o comando do G20 ao primeiro-ministro britânico, Andy Burnham. A próxima cúpula será em Manchester, em novembro de 2027, e depois o grupo será presidido por Coreia do Sul, México e Arábia Saudita, nessa ordem.",
+      "Para o Brasil, seguem em aberto a negociação das tarifas com os Estados Unidos e a explicação pública sobre a ausência na lista. Também não há definição formal sobre como os demais membros vão tratar o documento. A volta de Lula estava prevista para a noite desta terça."
+    ],
+    "fontes": [
+      {
+        "nome": "Gazeta do Povo (EFE)",
+        "url": "https://www.gazetadopovo.com.br/mundo/ucrania-ira-e-clima-ficam-de-fora-da-declaracao-do-g20-que-o-brasil-nao-assinou/"
+      },
+      {
+        "nome": "Casa Branca (Declaração de Doral)",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/internacional/casa-branca-divulga-comunicado-do-g20-brasil-nao-assina/"
+      },
+      {
+        "nome": "Jovem Pan",
+        "url": "https://jovempan.com.br/colunistas/eliseu-caetano/trump-anuncia-declaracao-de-doral-no-fim-do-g20-e-brasil-fica-fora-da-lista-de-endossos"
+      },
+      {
+        "nome": "Gazeta Brasil (com Reuters)",
+        "url": "https://gazetabrasil.com.br/mundo/2026/12/15/brasil-fica-fora-de-declaracao-do-g20-divulgada-pela-casa-branca-apos-impasses-com-os-eua/"
+      },
+      {
+        "nome": "Bahia Notícias",
+        "url": "https://www.bahianoticias.com.br/noticia/324719-g20-brasil-e-o-unico-pais-presente-a-nao-assinar-a-declaracao-de-doral"
+      },
+      {
+        "nome": "Agenda do Poder",
+        "url": "https://agendadopoder.com.br/brasil-nao-assina-declaracao-final-do-g20-organizado-por-trump-nos-eua/"
+      },
+      {
+        "nome": "De Olho no Acre (com UOL)",
+        "url": "https://www.deolhonoacre.com.br/post/brasil-fica-fora-da-declara%C3%A7%C3%A3o-final-do-g20-ap%C3%B3s-romper-consenso-sobre-tarifas"
+      },
+      {
+        "nome": "CNN Brasil (Priscila Yazbek)",
+        "url": "https://www.cnnbrasil.com.br/blogs/priscila-yazbek/internacional/brasil-e-china-resistem-a-trecho-sobre-comercio-em-declaracao-do-g20/"
+      },
+      {
+        "nome": "Forbes Brasil (Reuters)",
+        "url": "https://forbes.com.br/forbes-money/2026/12/brasil-lidera-oposicao-a-propostas-dos-eua-sobre-energia-e-comercio-no-g20/"
+      },
+      {
+        "nome": "Agência Gov",
+        "url": "https://agenciagov.ebc.com.br/noticias/202612/declaracao-conjunta-dos-lideres-do-brasil-canada-e-mexico"
+      },
+      {
+        "nome": "Poder360",
+        "url": "https://www.poder360.com.br/poder-internacional/milei-republica-post-que-diz-que-aniquilou-lula-em-critica-no-g20/"
+      },
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/mundo/lula-no-g20-globalizacao-neoliberal/"
+      }
+    ],
+    "grafico": {
+      "tipo": "barras",
+      "titulo": "Quem está na Declaração de Doral",
+      "subtitulo": "Número de países e blocos, segundo a lista da Casa Branca",
+      "prefixo": "",
+      "sufixo": "",
+      "casas": 0,
+      "dados": [
+        {
+          "rotulo": "Membros do G20 que endossaram",
+          "valor": 19
+        },
+        {
+          "rotulo": "Convidados que endossaram",
+          "valor": 17
+        },
+        {
+          "rotulo": "Membro presente que ficou fora (Brasil)",
+          "valor": 1,
+          "destaque": true
+        },
+        {
+          "rotulo": "Membro não convidado (África do Sul)",
+          "valor": 1
+        }
+      ],
+      "fonte": {
+        "nome": "Casa Branca",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+      }
+    },
+    "porQueImporta": "A declaração não obriga ninguém, mas mostra com quem cada país conta na mesa. Na segunda, o Brasil dividia com a China a resistência ao trecho de comércio. Na terça, Pequim endossou o texto, e o isolamento que era só no clima passou a valer para o documento inteiro. As tarifas americanas continuam sem data para negociação.",
+    "imagem": {
+      "arquivo": "img/ed-2026-12-16/manchete.jpg",
+      "legenda": "Lula discursa no Tribunal Superior Eleitoral, na diplomação de 10 de dezembro de 2026, em foto de arquivo.",
+      "credito": "Leobark Rodrigues/TSE",
+      "origem": "https://www.flickr.com/photo.gne?id=55700630307",
+      "rotuloLicenca": "Reprodução autorizada com crédito"
+    }
+  },
+  "editorial": {
+    "secao": "Editorial",
+    "linhaFina": "Opinião",
+    "titulo": "Quem fica sozinho deve explicar por quê",
+    "resumo": "Opinião",
+    "texto": [
+      "Houve um dia em que quatrocentos profetas disseram ao rei Acabe o que ele queria ouvir, e um só disse o contrário. Chamava-se Micaías. Ficou sozinho, levou um tapa no rosto e foi parar na prisão. Mas ninguém naquela sala saiu sem saber o motivo da discordância, porque ele a disse em voz alta, na cara do rei.",
+      "O Brasil ficou sozinho em Miami. Dezenove membros do G20 endossaram a declaração da cúpula, e o nosso nome não está lá. A solidão de Micaías foi virtude. A nossa, até aqui, é só silêncio, e quem paga a conta tem direito a mais do que isso. A Nevasca sustenta que o governo Lula deve essa explicação, em público e com assinatura embaixo. Diplomatas sem nome dizem que o documento nem vale, porque faltou consenso. Faltou mesmo. Mas o consenso que faltou foi o nosso.",
+      "Comecemos pelo que é justo reconhecer. Nenhum país é obrigado a assinar o que não aceita. Soberania serve para isso, e um conservador que reclamasse do princípio estaria reclamando da própria casa. Se amanhã um fórum internacional pedir ao Brasil que assine algo contra a família, a fé ou a vida, vamos querer um presidente com coragem de deixar a caneta na mesa.",
+      "O problema está no que ficou sem assinatura. O texto de Doral diz que cada nação tem o direito de escolher a própria matriz energética. Condena o trabalho forçado e o uso da comida como arma. Pede menos burocracia para quem produz e navegação segura no Estreito de Ormuz. Um país que vive de vender alimento e petróleo, e que sofre com papelada como poucos, teria bons motivos para assinar cada uma dessas linhas.",
+      "Há omissões no documento, e o governo pode apontá-las. A falta do clima incomoda o Planalto. A linguagem sobre comércio é mole, e quem apanha de tarifa americana tem o direito de querer palavra mais dura. Só que a União Europeia, dona do discurso ambiental mais exigente do planeta, assinou. O Canadá e o México, que também apanham de tarifa e fizeram no mesmo dia uma declaração conjunta com Lula, assinaram. A China, que reclamava do mesmo trecho que nós, assinou. Quando até os companheiros de queixa guardam a queixa no bolso e pegam a caneta, convém perguntar se a nossa posição era princípio ou palanque.",
+      "A diferença importa. Princípio é aquilo que se defende mesmo com prejuízo, e por isso se explica com paciência. Palanque dispensa explicação, porque a plateia já veio convencida. O presidente fez discursos fortes em Miami e trouxe na mala um acordo de intenções com México e Canadá, que é bom e ainda está por escrever. Faltou a parte mais difícil do ofício, que é voltar para casa com alguma resposta sobre as tarifas.",
+      "O apóstolo Paulo ensina que o magistrado é servo de Deus para o nosso bem. Servo presta contas. O bem, nesse caso, tem endereço: o produtor rural, o metalúrgico, o dono da pequena fábrica que exporta para os Estados Unidos e espera uma resposta sobre tarifas. Para eles, o assunto de Miami nunca foi a foto oficial. Era saber se alguém sentou para negociar. E o presidente do Brasil e o dos Estados Unidos passaram dois dias na mesma cúpula sem uma reunião entre os dois.",
+      "A conta não é só de Lula. Trump fez do encontro uma extensão da sua sala de estar, deixou um membro do grupo do lado de fora e conduziu o texto à sua maneira. Quem recebe visitas também tem deveres, e a direita brasileira faria bem em não aplaudir tudo o que vem de Washington. Tarifa contra trabalhador brasileiro continua sendo ruim quando quem assina é um conservador.",
+      "Mas a cobrança maior cabe a quem governa aqui. O Itamaraty construiu ao longo de um século a fama de conversar com todos e sair de cada sala com a porta aberta. Essa reputação é patrimônio do país. Não pertence ao partido que ocupa o Planalto, e o zelo pelo que é público vale para o dinheiro e vale para o crédito diplomático, que também acaba.",
+      "Por isso, o que se espera é simples. O chanceler Mauro Vieira deve vir a público, de preferência ao Congresso, e dizer que linhas da declaração o Brasil recusou, o que propôs no lugar e o que ganhou ou perdeu com a recusa. Se a razão for boa, o país saberá respeitá-la, inclusive quem não votou neste governo. Se não houver razão que se possa dizer em voz alta, teremos a resposta assim mesmo.",
+      "Micaías ficou só, mas deixou o recado completo. O governo, até aqui, ficou só e deixou o recado pela metade."
+    ]
+  },
+  "destaques": [
+    {
+      "secao": "Juros",
+      "titulo": "Banco Central sinaliza juro alto por mais tempo, e dólar toca R$ 5,81 antes de fechar a R$ 5,77",
+      "linhaFina": "Ata do Copom lista quatro choques sobre os preços, do petróleo ao fim da escala 6x1; analista vê porta fechada para cortes no início de 2027",
+      "resumo": "A ata do Copom, o comitê que define os juros, indica que a Selic deve ficar em 13,75% por um período prolongado. O Banco Central promete reagir se a alta de custos se espalhar. O dólar fechou estável, a 5 reais e 77 centavos.",
+      "texto": [
+        "O Banco Central indicou que a taxa básica de juros, a Selic, deve ficar parada em 13,75% ao ano por um período prolongado. O recado está na ata do Copom, divulgada nesta terça-feira (15).",
+        "O documento explica a decisão de 9 de dezembro, quando o comitê manteve a taxa pela segunda reunião seguida. Para o mercado, a ata esfriou a esperança de corte. \"O mercado leu que não há espaço para cortes no início de 2027\", disse Emerson Junior, da Convexa Investimentos, ao BPMoney.",
+        "O comitê diz que o momento exige \"serenidade e cautela\". A inflação segue pressionada pela demanda, e a projeção do Banco Central para o segundo trimestre de 2028, o prazo que ele mira hoje, subiu para 3,6%, segundo o TradeMap. O centro da meta é 3%.",
+        "## Os quatro choques",
+        "A ata lista quatro pressões que vêm do lado da oferta, isto é, do custo de produzir. A primeira é o petróleo, que subiu com os conflitos no Oriente Médio. A segunda é o El Niño, que afeta a agricultura e a energia.",
+        "A terceira é o fim da escala 6x1, que começa nesta quarta (16) e, para o comitê, aumenta o custo do trabalho. A quarta é a desvalorização do real ligada às incertezas da política interna, segundo o TradeMap e o Jornal do Comércio.",
+        "O Copom diz que não vai reagir ao primeiro efeito desses choques, o aumento direto de alguns preços. O que preocupa é a etapa seguinte, quando a alta passa para salários, serviços e contratos. Nesse caso, o comitê promete \"reagir com firmeza\".",
+        "Há um alívio possível. Com a economia crescendo abaixo do potencial, as empresas têm menos espaço para repassar custos. A ata também retirou a menção de que a resistência da inflação de serviços vinha de uma economia aquecida demais, observou o Jornal do Comércio.",
+        "## O dia do dólar",
+        "O dólar à vista fechou a R$ 5,7724, com queda de 0,03%. Durante o dia, porém, chegou a R$ 5,8087, alta de 0,60%, e só devolveu os ganhos nos minutos finais, segundo o BPMoney.",
+        "Parte da pressão veio dos Estados Unidos. O índice de preços ao produtor americano caiu 0,1% em novembro, menos do que os 0,2% esperados. O dado reforçou a aposta de que o banco central de lá, o Fed, volte a subir os juros.",
+        "Pela ferramenta FedWatch, da Bolsa de Chicago, a chance de alta de 0,25 ponto em janeiro era de 82,7%. Para James Knightley, economista-chefe do banco ING, o resultado é \"consistente\" com esse aumento. Juro mais alto nos Estados Unidos atrai dinheiro para lá e tende a encarecer o dólar aqui.",
+        "Emerson Junior citou ainda a falta de sinais concretos de melhora nas contas públicas do Brasil.",
+        "## A Bolsa no menor nível desde janeiro",
+        "O Ibovespa, principal índice da Bolsa, passou a manhã oscilando ao redor dos 163,5 mil pontos. Na segunda-feira (14), havia caído 0,98%, para 163.550 pontos, terceira queda seguida e nível que não se via desde a segunda quinzena de janeiro, segundo o Jornal do Comércio. O fechamento desta terça não constava das reportagens consultadas.",
+        "Silvio Campos Neto, da Tendências Consultoria, lembrou que o índice está abaixo do nível anterior à indicação de Luiz Carlos Trabuco para o Ministério da Fazenda. Anunciada no fim de novembro, a escolha chegou a levar a Bolsa à faixa dos 178 mil pontos.",
+        "Nesta terça, a queda do petróleo pesou sobre a Petrobras, que recuava cerca de 1% pela manhã. A Vale subia 0,11%, depois das perdas recentes.",
+        "Eduardo Gonçalves, gestor da Aurum, vê investidores na defensiva por causa das contas públicas e da expectativa de juro alto por um período longo. \"A ata do Copom reforça essa ideia\", disse ao Jornal do Comércio.",
+        "## Uma notícia melhor nos preços",
+        "O IGP-10, índice da Fundação Getulio Vargas usado em contratos, subiu 0,65% em dezembro, menos que os 0,76% de novembro e que os 0,90% esperados pelo mercado. No ano, acumula 6,27%.",
+        "Já as projeções para o índice oficial, o IPCA, pioraram. Os economistas ouvidos pelo Banco Central esperam 5,20% em 2026, acima do teto da meta, de 4,5%, e 5,32% em 2027, segundo o boletim Focus de segunda-feira.",
+        "## No bolso",
+        "A Selic estava em 15% até março, quando começou a série de cinco cortes que a trouxe para 13,75%. A pausa mantém o Brasil com juro alto mesmo com a atividade fraca: no terceiro trimestre, o Produto Interno Bruto encolheu 0,4% em relação ao segundo, segundo o Sou Brasília.",
+        "Para quem deve no cartão ou no cheque especial, a ata significa que o crédito continua caro. Para quem tem dinheiro em renda fixa ligada ao CDI, o rendimento segue alto.",
+        "A próxima reunião do Copom está marcada para 26 e 27 de janeiro. Juliana Daitx, da Unicred Porto Alegre, projeta a Selic em 13,75% durante todo o primeiro semestre de 2027. No Focus, a previsão dos economistas é de 13% no fim do ano que vem."
+      ],
+      "fontes": [
+        {
+          "nome": "TradeMap",
+          "url": "https://trademap.com.br/noticias/news-8708567"
+        },
+        {
+          "nome": "Jornal do Comércio",
+          "url": "https://www.jornaldocomercio.com/economia/2026/12/1274113-queda-do-petroleo-impede-ibovespa-de-subir-com-ny-e-vale-em-dia-de-ata-do-copom.html"
+        },
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/mercado/cambio/dolar-fecha-577-ata-copom-inflacao-eua-15-12/"
+        },
+        {
+          "nome": "IstoÉ Dinheiro (Focus)",
+          "url": "https://istoedinheiro.com.br/focus-inflacao-2026-520-pib-dolar-selic-14-dezembro"
+        },
+        {
+          "nome": "Sou Brasília (Focus)",
+          "url": "https://soubrasilia.com/focus-14-dezembro-2026-ipca-5-20-dezembro-precisa-0-70/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "O que o mercado espera para a inflação",
+        "subtitulo": "IPCA, em %, segundo o boletim Focus de 14 de dezembro",
+        "prefixo": "",
+        "sufixo": "%",
+        "casas": 2,
+        "dados": [
+          {
+            "rotulo": "Teto da meta",
+            "valor": 4.5
+          },
+          {
+            "rotulo": "Projeção para 2026",
+            "valor": 5.2,
+            "destaque": true
+          },
+          {
+            "rotulo": "Projeção para 2027",
+            "valor": 5.32,
+            "destaque": true
+          },
+          {
+            "rotulo": "Projeção para 2028",
+            "valor": 4.02
+          }
+        ],
+        "fonte": {
+          "nome": "Banco Central (Focus), via IstoÉ Dinheiro",
+          "url": "https://istoedinheiro.com.br/focus-inflacao-2026-520-pib-dolar-selic-14-dezembro"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-16/destaque-1.jpg",
+        "legenda": "Fachada do edifício-sede do Banco Central do Brasil, em Brasília, em foto de arquivo",
+        "credito": "Leonardo Sá/Agência Senado",
+        "origem": "https://commons.wikimedia.org/wiki/File:Imagens_de_Bras%C3%ADlia_Banco_Central_do_Brasil_(52781202542).jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
+      }
+    },
+    {
+      "secao": "Trabalho",
+      "titulo": "Semana de 42 horas começa hoje: STF forma maioria de 6 a 0 contra o adiamento pedido por empresas",
+      "linhaFina": "Sem acordo coletivo, empresa pode distribuir a jornada em cinco dias de até 8h24 sem hora extra; limite cai para 40 horas em um ano",
+      "resumo": "O Supremo formou maioria contra adiar a redução da jornada, e o limite semanal cai de 44 para 42 horas nesta quarta. O trabalhador passa a ter dois descansos pagos por semana, sem corte de salário.",
+      "texto": [
+        "A jornada máxima de trabalho no Brasil cai de 44 para 42 horas semanais nesta quarta-feira (16). Na véspera, o Supremo formou maioria de 6 votos a 0 contra o adiamento pedido por entidades de empresas.",
+        "O sexto voto foi de Dias Toffoli, na tarde de terça (15). Ele seguiu o relator, Flávio Dino, como já tinham feito Alexandre de Moraes, Cármen Lúcia, Gilmar Mendes e Cristiano Zanin. Outros quatro ministros podiam votar até as 23h59, depois do fechamento desta edição, e os votos ainda podiam ser alterados, segundo a Exame.",
+        "Além da carga menor, o trabalhador passa a ter direito a dois descansos remunerados por semana, sem redução de salário. Na prática, é o fim da escala 6x1, em que se trabalha seis dias para folgar um.",
+        "## O que vale a partir de hoje",
+        "Cinco jornadas de oito horas somam 40, e não 42. Para fechar essa conta, Dino manteve a regra que tinha criado em novembro. Onde não houver acordo coletivo, a empresa pode distribuir as 42 horas em cinco dias de até 8 horas e 24 minutos. Nesta primeira etapa, os 24 minutos a mais não contam como hora extra.",
+        "As duas folgas devem cair na mesma semana, uma delas de preferência no domingo, mas não precisam ser dias seguidos. Por negociação coletiva, e em caráter excepcional, a empresa pode compensar folgas em outro período, desde que o empregado tenha oito dias de repouso no mês.",
+        "O salário não pode diminuir, nem os pisos das categorias. Quem ganha por hora, por dia ou por peça também está protegido: uma portaria do Ministério do Trabalho manda reajustar o valor da unidade para que a renda do mês não caia, segundo o portal Sul21.",
+        "## Os prazos que começam a correr",
+        "Empresas e sindicatos têm 90 dias para renegociar os acordos que precisem de ajuste, o que leva o prazo a meados de março. Dino também pediu que o Congresso regulamente, em até 180 dias, a situação das micro e pequenas empresas e dos regimes especiais de trabalho.",
+        "A segunda etapa já tem data. Em 16 de dezembro de 2027, o limite semanal cai para 40 horas.",
+        "## Quem é atingido",
+        "Cerca de 14,8 milhões de pessoas trabalham hoje na escala 6x1, segundo números do Ministério do Trabalho publicados pela Folha de Pernambuco. Outras 21,7 milhões já trabalham cinco dias por semana, mas cumprem 44 horas, e também terão a carga reduzida.",
+        "Nem todos partem do zero. O ministro do Trabalho, Luiz Marinho, disse no sábado (12) que mais da metade dos contratos na escala 6x1 já tinha sido adaptada. Até 9 de dezembro, o sistema do ministério registrava 722 acordos e convenções sobre o tema, segundo o Brasil 247.",
+        "## O que dizem as empresas",
+        "O Supremo analisa quatro ações de entidades como a Confederação Nacional do Comércio, a CNC, e a Confederação Nacional da Indústria, a CNI. Elas argumentam que 60 dias entre a promulgação da emenda e o início da regra são pouco para reorganizar escalas, contratar e negociar com sindicatos.",
+        "A CNC queria empurrar as 42 horas para outubro de 2027 e as 40 horas para outubro de 2028, segundo a Exame. A associação das empresas de ônibus urbanos calculou que o setor precisaria de 30 mil a 52 mil motoristas a mais, informou o Diário do Transporte.",
+        "As empresas tiveram um aliado de peso. O procurador-geral da República, Paulo Gonet, também considerou o prazo insuficiente e defendeu adiar a primeira etapa, mantendo as 40 horas em dezembro de 2027.",
+        "## O argumento do relator",
+        "Dino respondeu que não há fundamento na Constituição para mudar um calendário aprovado pelo Congresso. Dificuldades de adaptação, para ele, devem ser analisadas caso a caso, segundo a Gazeta do Povo.",
+        "O relator lembrou que, em 1988, a jornada caiu de 48 para 44 horas de uma só vez, sem transição. Mas reconheceu que o texto aprovado tem \"contradições e insuficiências\", informou a Revista Oeste.",
+        "Gilmar Mendes acompanhou o voto e fez um alerta. Algumas categorias têm regime próprio, e a reforma \"não comporta solução linear\" para elas, disse, segundo a Gazeta.",
+        "## O custo também está na conta do Banco Central",
+        "No mesmo dia do julgamento, a ata do Copom citou o fim da escala 6x1 como um dos quatro choques que podem pressionar os preços, pelo aumento do custo do trabalho. O Banco Central não divulgou estimativa de quanto isso pesa na inflação, pelos resumos consultados.",
+        "## O que fazer",
+        "Para o trabalhador, o primeiro passo é conferir a nova escala e as regras do sindicato da categoria. Quem já trabalhava menos de 42 horas mantém o limite que tinha. Para o empregador sem acordo coletivo, a jornada de 8h24 é a alternativa prevista no voto do relator. A 12x36, comum em hospitais e na vigilância, continua existindo, desde que respeite os novos limites, segundo o ministério."
+      ],
+      "fontes": [
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/brasil/fim-da-escala-6x1-stf-forma-maioria-para-manter-reducao-da-jornada-nesta-quarta/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/escala-5x2-moraes-acompanha-dino-contra-adiamento-acompanhe-o-placar/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/dino-vota-contra-pedido-de-empresarios-para-adiar-fim-da-escala-6x1/"
+        },
+        {
+          "nome": "Folha de Pernambuco",
+          "url": "https://www.folhape.com.br/economia/escala-5x2-governo-ainda-ira-detalhar-nova-jornada-em-categorias/525184/"
+        },
+        {
+          "nome": "Sul21",
+          "url": "https://sul21.com.br/noticias/economia/2026/12/escala-5x2-portaria-estende-compensacao-de-folgas-a-mais-categorias/"
+        },
+        {
+          "nome": "Brasil 247",
+          "url": "https://www.brasil247.com/geral/dino-vota-contra-adiar-o-fim-da-escala-6x1-e-defende-duas-folgas-remuneradas-a-cada-semana/"
+        },
+        {
+          "nome": "Diário do Transporte",
+          "url": "https://diariodotransporte.com.br/2026/12/12/video-marinho-rebate-pgr-que-sugere-adiamento-do-fim-da-escala-6x1-convoca-mobilizacao-e-pede-que-stf-mantenha-data-empresas-de-onibus-estao-preocupadas/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Como cai a jornada máxima",
+        "subtitulo": "Limite semanal, em horas",
+        "prefixo": "",
+        "sufixo": " h",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Até 15/12/2026",
+            "valor": 44
+          },
+          {
+            "rotulo": "A partir de 16/12/2026",
+            "valor": 42,
+            "destaque": true
+          },
+          {
+            "rotulo": "A partir de 16/12/2027",
+            "valor": 40
+          }
+        ],
+        "fonte": {
+          "nome": "Exame",
+          "url": "https://exame.com/brasil/fim-da-escala-6x1-stf-forma-maioria-para-manter-reducao-da-jornada-nesta-quarta/"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-16/destaque-2.jpg",
+        "legenda": "Vista da Praça dos Três Poderes a partir do STF, em Brasília, em foto de arquivo",
+        "credito": "Pedro França/Agência Senado",
+        "origem": "https://commons.wikimedia.org/wiki/File:Fachada_do_Supremo_Tribunal_Federal_(STF)_(54334331921).jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
+      }
+    },
+    {
+      "secao": "Orçamento",
+      "titulo": "Congresso adia de novo a LDO e empilha na quinta as regras de 2027, o Orçamento e 36 vetos de Lula",
+      "linhaFina": "Alckmin chamou Motta e Alcolumbre para destravar a votação; relatório do Orçamento é esperado para esta quarta na comissão",
+      "resumo": "A sessão do Congresso marcada para esta terça passou para quinta. Deputados e senadores terão de votar, no mesmo dia, as regras do Orçamento de 2027, o próprio Orçamento e 36 vetos do presidente Lula.",
+      "texto": [
+        "O Congresso adiou mais uma vez a votação das regras do Orçamento de 2027, que estava marcada para esta terça-feira (15). A sessão conjunta passou para quinta (17), na véspera do dia em que os parlamentares querem encerrar o ano.",
+        "Com isso, tudo foi para o mesmo dia. A agenda oficial de quinta traz a Lei de Diretrizes Orçamentárias, a LDO, o Orçamento de 2027 e vetos do presidente Lula, segundo o portal Hora MS. A TV Senado, citada pelo mesmo portal, fala em 36 vetos. O motivo do novo adiamento não foi divulgado.",
+        "A LDO já tinha escapado de outra data. A votação estava prevista para a quinta-feira passada (10) e foi transferida por causa das negociações do pacote fiscal, segundo coluna do Metrópoles reproduzida pelo A Notícia do Vale.",
+        "## A reunião com Alckmin",
+        "No exercício da Presidência enquanto Lula estava em Miami, Geraldo Alckmin entrou na negociação. Na noite de segunda-feira (14), ele recebeu os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União-AP), para tentar destravar o Orçamento até quinta, informou o Poder360.",
+        "Líderes do governo negaram ao site a possibilidade de convocação extraordinária, que obrigaria o Congresso a trabalhar durante o recesso. Nesta terça, Alckmin voltou a se reunir com Alcolumbre para tratar das prioridades da semana.",
+        "Na conversa de segunda, também entrou o projeto contra os supersalários do serviço público. O governo ainda avalia quando mandar o texto ao Congresso, segundo a CNN Brasil.",
+        "## O que a LDO decide",
+        "A LDO é a lei que fixa as metas e as regras para montar o Orçamento. A de 2027 prevê que o governo economize R$ 73,22 bilhões antes de pagar os juros da dívida, o equivalente a 0,5% do Produto Interno Bruto.",
+        "Há uma folga. A margem de tolerância é de R$ 36,61 bilhões, o que permite fechar o ano com metade desse resultado sem descumprir a meta. Alguns gastos ficam fora da conta: dívidas da União reconhecidas pela Justiça, projetos de defesa e despesas temporárias de saúde e educação pagas pelo Fundo Social.",
+        "O teto para as despesas primárias, as que não incluem juros, é de R$ 2,56 trilhões. As estatais federais podem ter déficit de até R$ 7,56 bilhões. O texto elege como prioridades o Novo PAC e os objetivos do plano plurianual.",
+        "O relator é o senador Eduardo Gomes (PL-TO), da oposição. O parecer dele passou na Comissão Mista de Orçamento em 9 de dezembro.",
+        "## As emendas protegidas",
+        "Um dos pontos que mais interessam aos parlamentares é a proteção das emendas, o dinheiro que deputados e senadores indicam para suas bases. O relatório impede que as individuais e as de bancada sofram bloqueio extra para que o governo alcance o centro da meta, segundo o A Crítica e a Revista Oeste.",
+        "Esses dois tipos somam R$ 44,8 bilhões no projeto de Orçamento. O Congresso quer acrescentar até R$ 12,7 bilhões em emendas de comissão, informou a Band. Pela LDO, o governo ainda poderia bloquear emendas se precisasse garantir o piso da meta.",
+        "## O Orçamento vem no mesmo embalo",
+        "O relatório final do Orçamento, do senador Eduardo Braga (MDB-AM), deve ser apresentado à comissão nesta quarta-feira (16). Só depois ele vai a plenário.",
+        "A proposta prevê receitas e despesas de R$ 7,45 trilhões e salário mínimo de R$ 1.741, segundo o Congresso em Foco. Na segunda, a comissão elevou em R$ 15,1 bilhões a previsão de receitas, depois do pacote fiscal. O valor fica abaixo dos R$ 22 bilhões que o governo espera arrecadar com um dos projetos do pacote, segundo o InfoMoney.",
+        "As contas têm um ponto frágil. O governo trabalha com crescimento de 2,46% em 2027, mas os economistas ouvidos pelo Banco Central esperam 0,70%. Se a economia crescer menos, a arrecadação também tende a ser menor, e o próprio relator da LDO tratou a distância entre as projeções como risco para a meta.",
+        "## Os vetos na fila",
+        "A lista de vetos de terça tinha 34 itens, segundo a Agência Senado, e subiu para 36 na pauta de quinta. Entre eles estão trechos do Estatuto Digital da Criança e do Adolescente, da Lei Geral do Esporte e do marco do transporte público, além de temas como o Pé-de-Meia e o Gás do Povo.",
+        "Vetos derrubados viram lei; mantidos, o trecho cai de vez. O Congresso também pode decidir sobre o veto total à lei que fixa idade máxima para entrar nas polícias militares e nos corpos de bombeiros.",
+        "## Por que a data importa",
+        "Pela Constituição, os parlamentares só podem interromper os trabalhos depois de aprovar a LDO. O recesso oficial começa em 23 de dezembro, mas a intenção é encerrar o ano na sexta (18), segundo a CNN.",
+        "Se a LDO não passar, o Orçamento também espera, porque é ela que dá as regras para votá-lo. Depois da aprovação, os dois textos seguem para a sanção do presidente."
+      ],
+      "fontes": [
+        {
+          "nome": "Hora MS",
+          "url": "https://horams.com.br/congresso-vota-ldo-2027-vetos-sessao-terca-15/"
+        },
+        {
+          "nome": "Poder360",
+          "url": "https://www.poder360.com.br/poder-congresso/alckmin-reune-motta-e-alcolumbre-para-destravar-orcamento-ate-5a-feira/"
+        },
+        {
+          "nome": "A Notícia do Vale (com Metrópoles)",
+          "url": "https://anoticiadovale.com/2026/12/15/alckmin-e-alcolumbre-se-reunem-por-votacao-do-orcamento-de-2027/"
+        },
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ldo-de-2027-e-vetos-presidenciais-estao-na-pauta-do-congresso-na-terca"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/camara-busca-consenso-para-definir-ultimas-pautas-do-ano/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/comissao-eleva-em-r-151-bi-receita-do-orcamento-de-2027-apos-pacote-fiscal/"
+        },
+        {
+          "nome": "A Crítica",
+          "url": "https://acritica.net/economia/relatorio-da-ldo-protege-emendas-parlamentares-de-congelamento-extra-de-gastos-em-2027/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/comissao-do-congresso-aprova-diretrizes-para-o-orcamento-de-2027/"
+        },
+        {
+          "nome": "IstoÉ Dinheiro (Focus)",
+          "url": "https://istoedinheiro.com.br/focus-inflacao-2026-520-pib-dolar-selic-14-dezembro"
+        },
+        {
+          "nome": "Band",
+          "url": "https://www.band.com.br/economia/cmo-aprova-relatorio-do-orcamento-de-2027-com-corte-de-r-209-bilhoes"
+        },
+        {
+          "nome": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132012/congresso-entra-no-ultimo-mes-de-votacoes-veja-as-pendencias"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Quanto a economia deve crescer em 2027",
+        "subtitulo": "Em %, nas contas do governo e na mediana do mercado",
+        "prefixo": "",
+        "sufixo": "%",
+        "casas": 2,
+        "dados": [
+          {
+            "rotulo": "Previsão usada na LDO",
+            "valor": 2.46
+          },
+          {
+            "rotulo": "Boletim Focus de 14/12",
+            "valor": 0.7,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "Congresso em Foco e IstoÉ Dinheiro (Focus)",
+          "url": "https://www.congressoemfoco.com.br/noticia/132332/comissao-aprova-texto-base-da-ldo-com-superavit-previsto-de-r-73-2-bi"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-16/destaque-3.jpg",
+        "legenda": "Davi Alcolumbre e Hugo Motta à Mesa do Congresso na promulgação da Emenda Constitucional 143, em 11 de dezembro de 2026, em foto de arquivo.",
+        "credito": "Waldemir Barreto/Senado Federal",
+        "origem": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos",
+        "rotuloLicenca": "Reprodução autorizada com crédito"
+      }
+    }
+  ],
+  "politica": [
+    {
+      "secao": "STF",
+      "titulo": "STF chega a 7 a 0 pela Lei da Dosimetria, e recálculo da pena de Bolsonaro deve ficar com Moraes",
+      "linhaFina": "Prazo do julgamento virtual acabava às 23h59 desta terça; redução não é automática, e estimativas vão de 22 a quase 25 anos",
+      "resumo": "Cármen Lúcia deu o sétimo voto pela validade da Lei da Dosimetria, sem nenhum contrário. A norma pode beneficiar Jair Bolsonaro e outros condenados do 8 de janeiro, mas cada pena terá de ser recalculada pelo Supremo.",
+      "texto": [
+        "O Supremo Tribunal Federal tem 7 votos a 0 pela validade da Lei da Dosimetria, que pode reduzir a pena do ex-presidente Jair Bolsonaro. Cármen Lúcia deu o sétimo voto no início da tarde desta terça-feira (15).",
+        "O julgamento no plenário virtual terminava às 23h59 desta terça, depois do fechamento desta edição. Até lá, um pedido de vista ou de destaque ainda poderia suspender a decisão e manter a lei parada, lembrou a CNN Brasil. Faltavam os votos de Edson Fachin, Luiz Fux e André Mendonça.",
+        "Antes de Cármen, já tinham votado pela lei o relator, Alexandre de Moraes, e os ministros Dias Toffoli, Gilmar Mendes, Cristiano Zanin, Kassio Nunes Marques e Flávio Dino. A maioria de seis votos estava formada desde o domingo, 6 de dezembro, segundo a Gazeta do Povo.",
+        "## O que muda na conta da pena",
+        "A lei trata de dois crimes que pesaram nas condenações da trama golpista: golpe de Estado e abolição violenta do Estado Democrático de Direito. Quando os dois acontecem no mesmo contexto, as penas deixam de ser somadas. Vale a do crime mais grave, com acréscimo de um sexto até a metade, segundo a CNN Brasil.",
+        "Há um desconto maior para quem agiu no meio da multidão. Nesse caso, a pena cai de um terço a dois terços, desde que a pessoa não tenha liderado nem financiado os atos. A lei também baixa para um sexto a parte da pena que precisa ser cumprida antes da passagem a um regime mais brando. Hoje, a fração para o semiaberto é de um quarto, segundo a Gazeta.",
+        "## O caso de Bolsonaro",
+        "Bolsonaro foi condenado a 27 anos e três meses e cumpre a pena em prisão domiciliar. Advogados estimam, reservadamente, que o total caia para algo em torno de 22 anos, segundo o Correio Braziliense. Cálculos citados pela Revista Oeste vão de 22 anos e um mês a 24 anos e dez meses.",
+        "Na projeção mais otimista de aliados, o tempo em regime fechado cairia de cinco anos e 11 meses para três anos e três meses, informou a Oeste. A defesa espera que ele possa passar ao semiaberto em 2028, segundo a Gazeta. Todos esses números são estimativas, e nenhum juiz os confirmou.",
+        "O pedido de recálculo deve ir para Moraes. Além de relator das quatro ações contra a lei, ele é o relator da execução da pena do ex-presidente, lembrou a Oeste. A Procuradoria-Geral da República deve esperar que os advogados acionem o Supremo e, se for consultada, tende a concordar com os novos critérios, segundo o Correio.",
+        "## As ressalvas dos ministros",
+        "O placar é unânime, mas os votos impõem limites. Cármen Lúcia admitiu que a soma das penas seja mantida em alguns casos. Para ela, cabe ao julgador dizer se os crimes ocorreram no mesmo contexto ou nasceram de ações independentes, olhando o intervalo entre os atos e os objetivos de cada um, segundo o Metrópoles.",
+        "A ministra rejeitou a tese de que a lei foi feita sob medida para os condenados. \"A lei impugnada não individualiza beneficiários\", escreveu. Advertiu, porém, que a norma não pode funcionar como anistia disfarçada.",
+        "Moraes foi na mesma direção. Reconheceu que o Congresso pode mudar as regras penais e disse que a lei não equivale a perdão, mas registrou que considera inconstitucionais a anistia e o indulto para crimes contra a democracia. Dino chamou o texto de \"repleto de falhas científicas e técnicas\", na descrição do Metrópoles, votou a favor e pediu que o Congresso revise alguns pontos.",
+        "## Sete meses de espera",
+        "O Congresso aprovou a lei em dezembro de 2025, como alternativa ao projeto de anistia defendido pela oposição. Lula vetou o texto em 8 de janeiro, e o veto foi derrubado em 30 de abril. Davi Alcolumbre (União-AP), presidente do Congresso, promulgou a norma em 8 de maio, segundo a Gazeta.",
+        "No dia seguinte, Moraes suspendeu a aplicação até o plenário decidir. As ações contra a lei são da Associação Brasileira de Imprensa, do PDT e das federações PSOL-Rede e Brasil da Esperança, formada por PT, PCdoB e PV. A Advocacia-Geral da União também se posicionou contra a lei. O Congresso e a Procuradoria-Geral da República defenderam a validade, informou a CNN.",
+        "O caso entrou na pauta depois que Alcolumbre e o presidente da Câmara, Hugo Motta (Republicanos-PB), pediram a Moraes que o julgamento começasse ainda em 2026.",
+        "## Quantos podem ser beneficiados",
+        "A CNN e o Correio falam em cerca de 455 condenados pelos atos contra a democracia, contando Bolsonaro. A associação de familiares e vítimas do 8 de janeiro estima 426 pessoas, segundo a Oeste. Entre os casos citados está o da cabeleireira Débora Rodrigues dos Santos, condenada a 14 anos.",
+        "## O que vem agora",
+        "Se o resultado se confirmar, a suspensão imposta em maio perde a razão de existir, e as defesas podem pedir a revisão. Cada condenação será analisada separadamente, com novo cálculo da pena e dos prazos para mudança de regime. O Judiciário entra em recesso em 20 de dezembro, e as reportagens consultadas não trazem prazo para as primeiras decisões."
+      ],
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/stf-resultado-lei-da-dosimetria/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/stf-maioria-lei-dosimetria-reducao-pena-bolsonaro/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/moraes-decidira-sobre-recalculo-da-pena-de-bolsonaro-se-stf-validar-dosimetria/"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/manoela-alcantara/carmen-vota-a-favor-da-lei-da-dosimetria-mas-admite-manter-soma-de-penas"
+        },
+        {
+          "nome": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7554689-stf-caminha-para-confirmar-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro.html"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "A pena de Bolsonaro, hoje e nas estimativas",
+        "subtitulo": "Em anos (conversão da Nevasca a partir de anos e meses); as reduções são projeções, não decisões",
+        "prefixo": "",
+        "sufixo": " anos",
+        "casas": 1,
+        "dados": [
+          {
+            "rotulo": "Pena atual (27 anos e 3 meses)",
+            "valor": 27.3,
+            "destaque": true
+          },
+          {
+            "rotulo": "Estimativa mais alta (24 anos e 10 meses)",
+            "valor": 24.8
+          },
+          {
+            "rotulo": "Estimativa mais baixa (22 anos e 1 mês)",
+            "valor": 22.1
+          }
+        ],
+        "fonte": {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/moraes-decidira-sobre-recalculo-da-pena-de-bolsonaro-se-stf-validar-dosimetria/"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-16/politica-1.jpg",
+        "legenda": "Alexandre de Moraes, relator das ações sobre a Lei da Dosimetria, em sessão plenária do STF em 15 de setembro de 2026, em foto de arquivo.",
+        "credito": "Rosinei Coutinho/STF",
+        "origem": "https://www.flickr.com/photos/supremotribunalfederal/55530502380/",
+        "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rotuloLicenca": "Domínio público"
+      }
+    },
+    {
+      "secao": "Oposição",
+      "titulo": "Moraes volta a chamar Flávio de foragido, nega parar o caso de calúnia contra Lula e manda PGR avaliar acordo",
+      "linhaFina": "Acordo evitaria o processo, mas a lei exige que o investigado confesse; defesa queria que o senador fosse notificado em Miami",
+      "resumo": "Alexandre de Moraes rejeitou três pedidos da defesa de Flávio Bolsonaro e manteve o andamento da denúncia por calúnia contra Lula. O ministro mandou a Procuradoria-Geral da República dizer se oferece um acordo ao senador.",
+      "texto": [
+        "O ministro Alexandre de Moraes negou a suspensão do caso em que Flávio Bolsonaro (PL-RJ) é acusado de calúnia contra Lula. Na decisão, assinada na segunda-feira (14), mandou a Procuradoria-Geral da República avaliar um acordo com o senador.",
+        "A proposta, se vier, tem condições. Entre os requisitos está a confissão do crime, além do cumprimento de condições fixadas pela Justiça, segundo a Revista Oeste. Em troca, o investigado pode evitar a continuidade do processo e uma eventual condenação.",
+        "Moraes escreveu que o senador está \"deliberadamente na condição de foragido da Justiça brasileira\", informou a Oeste. É a segunda vez que ele usa o termo neste caso. Em novembro, a Gazeta do Povo apontou que não havia mandado de prisão contra Flávio e lembrou que a própria Polícia Federal, em nota, disse que restrição de passaporte não torna alguém foragido.",
+        "## O que a defesa pediu",
+        "Os advogados fizeram três pedidos, e os três foram rejeitados. O primeiro era anular a notificação por edital, publicada em 24 de novembro. O segundo, fazer a comunicação pessoalmente, num escritório de advocacia em Miami, por carta rogatória, o instrumento de cooperação entre a Justiça de dois países. O terceiro, parar o processo até o fim das conversas com a Procuradoria, segundo a Oeste e a CartaCapital.",
+        "Para Moraes, a possibilidade de acordo não justifica interromper o caso, e a tramitação não prejudica a defesa. Ele afirmou que a saída do país não pode servir de \"instrumento de paralisação da persecução penal\", segundo a CartaCapital.",
+        "O ministro entende que Flávio conhece as acusações. Por isso manteve a notificação por edital e mandou a secretaria do tribunal certificar o fim do prazo para a resposta.",
+        "## A origem do caso",
+        "A denúncia foi apresentada em 18 de novembro. Ela trata de uma publicação de Flávio nas redes sociais em 3 de janeiro, dia em que forças dos Estados Unidos capturaram o então presidente da Venezuela, Nicolás Maduro.",
+        "No texto, o senador associou Lula a crimes como tráfico internacional de drogas e de armas e lavagem de dinheiro, segundo a CartaCapital. A publicação mencionava uma eventual delação envolvendo Maduro, informou a Oeste. A Polícia Federal concluiu a investigação em junho, segundo O Tempo.",
+        "Flávio já disse que a investigação cerceia a sua liberdade de expressão. As reportagens desta terça não trazem manifestação dele nem dos advogados sobre a nova decisão. A publicação foi feita meses antes da campanha em que o senador enfrentou Lula e perdeu a Presidência no segundo turno.",
+        "## Por que ele está fora do país",
+        "A saída do Brasil tem relação com outro processo. Horas depois da proclamação do resultado da eleição, em outubro, a Polícia Federal pediu medidas contra o senador numa apuração sobre suspeita de lavagem de dinheiro e evasão de divisas. Ela envolve o advogado Willer Tomaz e empresas de apostas, segundo a Gazeta do Povo e o Metrópoles.",
+        "Moraes mandou cancelar os passaportes e proibiu o senador de deixar o país. Na noite de 27 de outubro, Flávio cruzou a fronteira. Passou pela Argentina e seguiu para Miami, segundo o Diário do Grande ABC.",
+        "A defesa contesta essas medidas. Os advogados citam uma resposta do banco Santander de que Flávio não era sócio, titular nem usuário das contas investigadas, e pediram o afastamento de Moraes. Tomaz nega irregularidades. Em 1º de dezembro, porém, a Primeira Turma já tinha formado maioria de 4 a 0 para manter as restrições, com os votos de Moraes, Cristiano Zanin, Cármen Lúcia e Flávio Dino, segundo o Diário do Nordeste.",
+        "## O que está em jogo na política",
+        "Mesmo a distância, Flávio segue ativo na disputa interna da oposição. Ele defende o nome de Rogério Marinho (PL-RN) para a presidência do Senado e, com o irmão Eduardo, pediu a Valdemar Costa Neto o comando da fundação do PL, que recebe 20% do fundo partidário.",
+        "Valdemar, presidente do partido, disse na semana passada esperar o senador de volta em breve. A senadora Tereza Cristina (PP-MS), que também disputa o comando da Casa, considerou \"muito difícil\" liderar a oposição de fora do país, segundo a Oeste.",
+        "O mandato também está sob pressão. No fim de novembro, o ministro Flávio Dino congelou R$ 79,3 milhões em emendas que o senador havia indicado ao Orçamento de 2027.",
+        "## O que vem agora",
+        "O próximo passo é da Procuradoria-Geral da República, que precisa dizer se oferece o acordo. A reportagem da Oeste registra que não há prazo conhecido para isso. Se a proposta vier, ainda dependerá da concordância de Flávio e da homologação pela Justiça, segundo a CartaCapital.",
+        "Sem acordo, a Primeira Turma do Supremo decide se recebe a denúncia. Se receber, Flávio vira réu e responde a uma ação penal, com direito de defesa e novo julgamento ao fim. Com o recesso do Judiciário a partir do dia 20, o caso deve avançar pouco antes de 2027."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/moraes-diz-que-flavio-esta-foragido-e-manda-pgr-avaliar-acordo/"
+        },
+        {
+          "nome": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/justica/moraes-mantem-acao-contra-flavio-por-calunia-a-lula-e-manda-pgr-avaliar-acordo/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/moraes-volta-a-dispensar-carta-aos-eua-e-intima-flavio-por-edital-em-acao-por-critica-a-lula/"
+        },
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/judiciario/2026/11/23/moraes-chama-flavio-de-foragido-e-da-15-dias-para-responder-a-denuncia-contra-lula"
+        },
+        {
+          "nome": "Gazeta do Povo (passaportes)",
+          "url": "https://www.gazetadopovo.com.br/republica/moraes-vota-para-manter-passaportes-cancelados-e-restricoes-a-flavio-bolsonaro/"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/manoela-alcantara/moraes-vota-para-negar-recurso-e-manter-flavio-bolsonaro-sem-passaportes"
+        },
+        {
+          "nome": "Diário do Nordeste",
+          "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/stf-forma-maioria-para-manutencao-de-medidas-cautelares-contra-flavio-bolsonaro-1.3809277"
+        },
+        {
+          "nome": "Diário do Grande ABC",
+          "url": "https://www.dgabc.com.br/Noticia/4371216/dino-bloqueia-emendas-individuais-de-flavio-bolsonaro"
+        },
+        {
+          "nome": "Revista Oeste (PL)",
+          "url": "https://revistaoeste.com/politica/flavio-eduardo-bolsonaro-fortalecer-bolsonarismo-pl/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-16/politica-2.jpg",
+        "legenda": "Flávio Bolsonaro fala durante sessão deliberativa do Senado, em foto de arquivo.",
+        "credito": "Carlos Moura/Agência Senado",
+        "origem": "https://www.flickr.com/photos/agenciasenado/55210334305/",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "secao": "STF",
+      "titulo": "STF tira da pauta o caso Van Hattem, e julgamento que pode torná-lo réu deve ficar para 2027",
+      "linhaFina": "Retirada veio depois de pedido de Motta e Alcolumbre a Cármen Lúcia, segundo a Folha; placar parcial é de 2 a 0 contra o deputado",
+      "resumo": "A Primeira Turma do Supremo retirou da pauta desta terça a denúncia contra Marcel van Hattem por discursos na tribuna da Câmara. Dois ministros já votaram para torná-lo réu. Com o recesso, a retomada é esperada para 2027.",
+      "texto": [
+        "A Primeira Turma do Supremo Tribunal Federal retirou da pauta desta terça-feira (15) a denúncia contra o deputado Marcel van Hattem (Novo-RS). O julgamento pode torná-lo réu por declarações feitas na tribuna da Câmara.",
+        "Não há nova data. O tribunal entra em recesso em 20 de dezembro, e a expectativa é que o caso só volte em 2027, segundo a Gazeta do Povo e a Revista Oeste. Até lá, Van Hattem já deve ter trocado de Casa: eleito senador em outubro, ele assume a cadeira em fevereiro.",
+        "## Quem pediu",
+        "O tribunal não explicou a retirada. A Gazeta procurou o Supremo e não teve resposta até a publicação da reportagem.",
+        "A coluna Painel, da Folha de S.Paulo, informou que o recuo veio depois de um pedido da cúpula do Congresso, sem que haja confirmação do tribunal. Segundo a coluna, reproduzida pelo Brasil 247, os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União-AP), conversaram nos dias anteriores com a ministra Cármen Lúcia, que preside a Turma. O objetivo seria reduzir o atrito entre os Poderes. O conteúdo das conversas não foi detalhado.",
+        "Parte desse relato bate com o que disse o próprio deputado. Em entrevista à Gazeta na sexta-feira (11), Van Hattem contou que Alcolumbre havia se comprometido, dois dias antes, a procurar a ministra.",
+        "Depois da retirada, ele atribuiu o adiamento à pressão popular. Em publicação citada pela Oeste, escreveu que o \"julgamento absurdo continuará após o recesso\".",
+        "## Do que ele é acusado",
+        "A Procuradoria-Geral da República denunciou Van Hattem por calúnia e injúria contra o delegado da Polícia Federal Fábio Shor. A acusação se baseia em falas de 2024, em que o deputado criticou a atuação de Shor nas investigações sobre Filipe Martins, ex-assessor de Jair Bolsonaro.",
+        "Na tribuna, ele acusou o delegado de produzir relatórios fraudulentos. A Procuradoria diz que a crítica foi feita de forma abusiva. Somadas, as penas máximas dos crimes chegam a quatro anos, segundo a BBC News Brasil.",
+        "Van Hattem afirma que fez uma denúncia legítima, parte do dever de parlamentar, sobre um abuso que teria levado Martins à prisão. Sustenta que o caso nem deveria estar no Supremo.",
+        "## O placar até aqui",
+        "O julgamento começou em 20 de novembro no plenário virtual, em que os ministros só registram o voto no sistema. Flávio Dino, o relator, e Alexandre de Moraes votaram por receber a denúncia.",
+        "Cristiano Zanin, então, pediu destaque, e o caso passou para uma sessão presencial. Faltam os votos dele e de Cármen Lúcia. Na sessão presencial, os votos já dados podem ser refeitos, e a defesa terá direito de falar, informou a CartaCapital em novembro.",
+        "Dino e Moraes são alvo de críticas do deputado, que cobra que os dois se declarem suspeitos. O argumento sobre Moraes é que Shor trabalha no gabinete dele, fato registrado pela Oeste. Van Hattem disse que, como senador, pretende trabalhar pelo impeachment dos dois.",
+        "## O que diz a Constituição",
+        "O centro da discussão é o artigo 53 da Constituição, que torna deputados e senadores invioláveis por suas opiniões, palavras e votos. A defesa do parlamentar entende que a regra cobre qualquer discurso na tribuna.",
+        "Moraes pensa diferente. No voto de novembro, escreveu que a imunidade não pode servir de \"verdadeiro escudo protetivo para a prática de atividades ilícitas\", segundo a BBC.",
+        "O Senado entrou na briga em 24 de novembro, quando Alcolumbre determinou que os advogados da Casa atuassem no Supremo em defesa da imunidade. A cobrança tinha vindo do líder da oposição, Rogério Marinho (PL-RN), para quem eventuais excessos devem ser julgados pelos conselhos de ética.",
+        "## Apoio fora do Congresso",
+        "A mobilização cresceu na véspera da sessão. Mais de 170 instituições, de 13 estados e do Distrito Federal, já manifestaram apoio ao deputado, segundo a Gazeta. A Lexum, associação de juristas, comparou o caso às restrições da ditadura militar em nota divulgada pelo jornal.",
+        "Na segunda-feira (14), ao receber a Medalha do Mérito Farroupilha, da Assembleia Legislativa do Rio Grande do Sul, Van Hattem voltou ao tema. \"Povo sem parlamento livre e independente é povo escravo\", disse.",
+        "## Um caso entre outros",
+        "O adiamento ocorre na mesma semana em que o Supremo discute os limites dos próprios gabinetes. Na segunda, seis ministros votaram para proibir policiais de atuar em investigações dentro deles. Luiz Fux divergiu, e André Mendonça pediu vista, informou o Jornal GGN. Shor é um dos delegados cedidos ao tribunal, segundo a Oeste.",
+        "## O que vem agora",
+        "A nova data depende da presidente da Turma. Se Zanin ou Cármen acompanhar o relator, a denúncia será recebida por pelo menos três votos em quatro, e Van Hattem responderá a uma ação penal.",
+        "Receber a denúncia não significa condenar: o processo ainda teria fase de provas, defesa e novo julgamento. Se os dois votarem contra, o placar fica empatado em 2 a 2, hipótese que as reportagens consultadas não detalham. A Oeste afirma que ao menos outros três senadores eleitos correm risco parecido."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/stf-retira-de-pauta-julgamento-que-pode-tornar-marcel-van-hattem-reu/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/julgamento-que-pode-tornar-van-hattem-reu-sai-da-pauta-do-stf/"
+        },
+        {
+          "nome": "Brasil 247 (com a Folha de S.Paulo)",
+          "url": "https://brasil247.com/brasil/primeira-turma-do-stf-suspende-julgamento-contra-van-hattem-apos-apelo-do-congresso"
+        },
+        {
+          "nome": "BBC News Brasil, via O Povo",
+          "url": "https://www.opovo.com.br/agencia/bbc/2026/11/25/julgamento-de-van-hattem-no-stf-e-o-primeiro-round-da-guerra-entre-senado-e-supremo-em-2027.html"
+        },
+        {
+          "nome": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/justica/zanin-suspende-julgamento-virtual-e-leva-caso-de-van-hattem-a-sessao-presencial/"
+        },
+        {
+          "nome": "Jornal GGN",
+          "url": "https://jornalggn.com.br/justica-2/stf-forma-maioria-para-barrar-delegados-e-policiais-em-gabinete-mendonca-pede-vista/"
+        },
+        {
+          "nome": "Gazeta do Povo (apoios)",
+          "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/mais-de-170-instituicoes-ja-manifestaram-apoio-a-marcel-van-hattem-veja-quais-sao/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-16/politica-3.jpg",
+        "legenda": "O deputado Marcel van Hattem (Novo-RS) discursa no plenário da Câmara, em foto de arquivo.",
+        "credito": "Mário Agra/Câmara dos Deputados",
+        "origem": "https://www.camara.leg.br/noticias/1129612-van-hattem-defende-combate-a-corrupcao-e-diz-que-camara-esta-rebaixada-na-relacao-entre-poderes"
+      }
+    },
+    {
+      "secao": "Câmara",
+      "titulo": "Motta deixa a maioridade penal fora da pauta, admite \"pressão para votar\" e vai ouvir líderes um a um",
+      "linhaFina": "Presidente da comissão contava com votação nesta terça; PEC precisa de 308 votos, e deputados querem encerrar o ano na sexta",
+      "resumo": "Hugo Motta não pautou nesta terça a proposta que reduz a maioridade penal para 16 anos. Ele disse que vai consultar os líderes antes de decidir. O projeto que criminaliza a misoginia, também sem acordo, continuou na pauta.",
+      "texto": [
+        "O presidente da Câmara, Hugo Motta (Republicanos-PB), deixou fora da pauta desta terça-feira (15) a proposta que reduz a maioridade penal para 16 anos. Ele disse que vai ouvir os líderes dos partidos antes de decidir.",
+        "\"Não entrou na pauta\", afirmou Motta, segundo O Tempo. Ele contou que pretende conversar com os líderes individualmente, \"porque tem também uma pressão para votar\". Não há reunião marcada sobre o assunto.",
+        "A decisão contraria a previsão do presidente da comissão especial, Aluísio Mendes (Republicanos-MA), que dava como certa a votação no plenário nesta terça. O tempo é curto. O recesso oficial começa em 23 de dezembro, mas os deputados querem encerrar os trabalhos na sexta-feira (18), depois do Orçamento, informou a CNN Brasil.",
+        "## O que diz a proposta",
+        "A PEC, sigla de proposta de emenda à Constituição, foi aprovada na comissão especial em 8 de dezembro, por 22 votos a 7. O relator é Mendonça Filho (PL-PE). O texto faz com que jovens de 16 e 17 anos respondam criminalmente por qualquer crime, e não só pelos hediondos.",
+        "Eles cumpririam a pena em unidades separadas das dos adultos, e o juiz poderia aplicar tratamento menos severo. Estados e Distrito Federal teriam de adaptar o sistema e poderiam usar a estrutura que hoje atende adolescentes infratores, segundo a CNN.",
+        "A mudança não valeria de imediato. Depois da promulgação, o Congresso teria 180 dias para votar uma lei com os detalhes, e até lá o Estatuto da Criança e do Adolescente continuaria valendo, segundo a Gazeta do Povo. Para pagar a conta, o texto reserva parte da arrecadação com loterias e apostas aos fundos de segurança pública e penitenciário.",
+        "## A conta dos votos",
+        "Para passar, a proposta precisa de 308 dos 513 deputados, em dois turnos. No Senado, seriam 49 dos 81 votos. A CNN informou que não há previsão de votação no Senado em 2026, embora o presidente da Casa, Davi Alcolumbre (União-AP), apoie a ideia. Em novembro, ele disse que pautaria o tema se a Câmara aprovasse.",
+        "O assunto divide o governo. Segundo a CNN, a medida tem amplo apoio popular e conta até com a simpatia de Lula, mas enfrenta resistência da ala mais ideológica da base, que a considera uma punição voltada a jovens pobres e negros da periferia. O relato contrasta com o do SBT News, que registrou em junho que o governo era contra a proposta.",
+        "PT, PSOL, PCdoB e Rede votaram contra na comissão. O deputado Orlando Silva (PCdoB-SP) já avisou que, se aprovada, a mudança será contestada na Justiça. A oposição, liderada pelo PL, defende o texto como resposta à impunidade.",
+        "## A misoginia também espera",
+        "Outro projeto difícil continuou na pauta desta terça: o que inclui a misoginia entre os crimes de preconceito e a equipara ao racismo. Ele estava previsto para segunda-feira, mas não foi discutido por falta de acordo entre os líderes, segundo a CNN.",
+        "O projeto define a conduta como praticar, induzir ou incitar violência, restrição de direitos ou \"hostilidade degradante à mulher, em razão da condição de mulher\". A pena vai de um a três anos de prisão para discriminação e de dois a cinco anos para injúria, sempre com multa.",
+        "A relatora, Tabata Amaral (PSB-SP), prometeu novas mudanças antes da votação. Ela já tinha incluído um trecho que garante a liberdade de crença e de culto, para tentar convencer a bancada evangélica.",
+        "As frentes católica e evangélica pedem a retirada do projeto e dizem que a definição é aberta demais e pode atingir padres, pastores e fiéis. As duas bancadas se articulam para derrubar o texto, informou a Revista Oeste. Tabata afirma que a aprovação protege as mulheres e teme que o projeto fique parado em 2027.",
+        "Até o fechamento desta edição, as reportagens consultadas não registravam votação da misoginia no plenário.",
+        "## A fila de fim de ano",
+        "A terceira pendência é o marco da inteligência artificial, aprovado pelo Senado em dezembro de 2024. O texto classifica os sistemas por risco, proíbe os considerados excessivos, como armas autônomas, e prevê multa de até R$ 50 milhões por infração, com teto de 2% do faturamento da empresa no Brasil.",
+        "O relator na Câmara, Aguinaldo Ribeiro (PP-PB), deve apresentar nova versão. Se houver mudança, o projeto volta ao Senado, segundo a CNN.",
+        "O governo também avalia mandar um projeto contra os supersalários do serviço público. Na noite de segunda-feira, Geraldo Alckmin, no exercício da Presidência durante a viagem de Lula, tratou do assunto com Motta e Alcolumbre. Não ficou definida a data de envio.",
+        "## O que está em jogo para Motta",
+        "A escolha da pauta acontece a um mês e meio da eleição para a presidência da Câmara, em 1º de fevereiro. Motta tenta a reeleição com o apoio declarado de 15 partidos, do PT ao Republicanos, que elegeram 361 deputados. Enfrenta Paulo Martins (Novo-PR) e Luiz Philippe de Orléans e Bragança (PL-SP).",
+        "O PL, maior bancada eleita, cobra a votação de temas da direita. Se a PEC não for a plenário até o fim dos trabalhos, a votação só pode ocorrer em 2027."
+      ],
+      "fontes": [
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/12/15/motta-diz-que-tem-que-conversar-com-liderancas-antes-de-pautar-pec-da-reducao-da-maioridade-penal"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/camara-busca-consenso-para-definir-ultimas-pautas-do-ano/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/motta-pode-pautar-reducao-da-maioridade-penal-na-ultima-semana-de-votacoes-da-camara/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/no-ponto/pl-da-misoginia-bancadas-retirada-de-pauta/"
+        },
+        {
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/colunas/coluna-da-victoria/maioridade-penal-poe-motta-em-saia-justa-perto-de-eleicoes"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-16/politica-4.jpg",
+        "legenda": "Hugo Motta preside sessão no plenário da Câmara dos Deputados, em foto de arquivo.",
+        "credito": "Kayo Magalhães/Câmara dos Deputados",
+        "origem": "https://www.camara.leg.br/noticias/1325930-motta-comemora-aprovacao-do-projeto-de-lei-dos-mercados-digitais",
+        "licenca": "https://www.camara.leg.br/noticias/59026-agencia-camara-inaugura-banco-de-imagens",
+        "rotuloLicenca": "Reprodução autorizada com crédito"
+      }
+    }
+  ],
+  "mundo": [
+    {
+      "secao": "Américas",
+      "titulo": "Lula, Sheinbaum e Carney criam frente de cooperação à margem do G20 de Trump e marcam reunião para 2027",
+      "linhaFina": "Brasil, México e Canadá, atingidos por tarifas americanas, prometem atuar juntos em minerais críticos, comércio e crime organizado; plano de trabalho ainda será escrito",
+      "resumo": "Os líderes de Brasil, México e Canadá lançaram em Miami um marco de cooperação em seis áreas, do comércio ao crime organizado. Os três países enfrentam tarifas dos Estados Unidos. O plano de trabalho ainda será escrito.",
+      "texto": [
+        "Lula, a presidente do México, Claudia Sheinbaum, e o primeiro-ministro do Canadá, Mark Carney, lançaram um marco de cooperação entre os três países. O anúncio foi nesta terça-feira (15), em Miami, em paralelo à cúpula do G20.",
+        "Os três governos têm em comum as tarifas de Donald Trump. O documento lista intenções, mas o texto publicado pela Agência Gov não detalha valores de comércio ou de investimento. O que existe de concreto é o compromisso de os ministros escreverem um plano de trabalho antes de nova reunião dos líderes, em 2027.",
+        "\"Não devemos ficar presos a um único país, a um único parceiro comercial\", disse Lula, segundo o Metrópoles. Ele afirmou que o encontro mostra que os três estão \"nos mexendo\", em vez de chorar pelas perdas, e voltou a dizer que o tarifaço contra o Brasil foi \"baseado em inverdades\".",
+        "## As seis áreas",
+        "A declaração conjunta, publicada pela Agência Gov, começa pelo comércio. Os três defendem um ambiente \"aberto, justo, previsível e transparente\", com a Organização Mundial do Comércio no centro. Prometem coordenar posições na reforma da entidade, inclusive para devolver a ela um tribunal de disputas que funcione.",
+        "O segundo ponto são os minerais críticos, usados em baterias, chips e equipamentos de defesa. Brasil, Canadá e México falam em cadeias de fornecimento que deixem valor nos países produtores, em mineração responsável e em cooperação técnica para fechar minas e recuperar áreas degradadas.",
+        "O terceiro é a comida. O texto prevê apoio à Aliança Global contra a Fome e a Pobreza, lançada na presidência brasileira do G20, e facilidades para o comércio de insumos agrícolas, entre eles fertilizantes. Uma pesquisa conjunta sobre a saúde dos solos será estudada.",
+        "No clima, os três listam prevenção de incêndios florestais, redução de metano, combustíveis sustentáveis e apoio ao fundo criado para financiar florestas tropicais. É o tema que ficou fora da declaração do G20.",
+        "## Crime e democracia",
+        "O quinto capítulo trata do crime organizado. \"Nenhum país pode combater efetivamente o crime organizado transnacional sozinho\", diz o texto. A cooperação inclui tráfico de armas, de drogas e de produtos químicos usados para fabricá-las, além de crimes ambientais.",
+        "A declaração faz questão de registrar que essa ação deve respeitar o direito internacional e a soberania de cada país.",
+        "O sexto ponto reúne democracia e direitos humanos, com menções ao combate à desinformação, ao discurso de ódio e ao feminicídio. O México vai sediar em setembro de 2027 a quinta reunião de alto nível do foro Democracia Sempre.",
+        "## O peso das tarifas",
+        "Os três chegaram a Miami com contas abertas em Washington. O Canadá paga sobretaxa desde agosto e respondeu com tarifa de 50% sobre aço e alumínio americanos. O México paga 10% desde julho e manda mais de 80% das exportações para os Estados Unidos, segundo a CNN Brasil.",
+        "No caso brasileiro, a sobretaxa chegou a 37,5%. Em novembro, Trump retirou a cobrança adicional sobre café, carne bovina e outros produtos agrícolas. No mesmo mês, os Estados Unidos vetaram um painel pedido pelo Brasil na Organização Mundial do Comércio, informou a TV Sim Brasil.",
+        "Sheinbaum também saiu da cúpula sem acordo. Ela não teve reunião com Trump e admitiu que não há entendimento sobre as tarifas, segundo a Gazeta do Povo. Um porta-voz do Departamento de Estado disse que o G20 não é lugar para disputas bilaterais.",
+        "Outros países conseguiram mais. A Índia fechou um acordo comercial provisório com os Estados Unidos durante a cúpula, e a Argentina de Javier Milei fechou um memorando na área de tecnologia.",
+        "## Juntos, mas nem tanto",
+        "A sintonia dos três não se repetiu horas depois. México e Canadá endossaram a Declaração de Doral, o texto da cúpula conduzido pelo governo Trump. O Brasil não assinou e foi o único membro presente a ficar fora.",
+        "Há interesse mútuo em outra frente. O Brasil quer fechar em até seis meses um acordo comercial com o Canadá, que seria o primeiro negociado sem o Mercosul, segundo a CNN Brasil, citada pela Itatiaia. \"Quero melhorar a relação comercial com México e Canadá. Há espaço pra isso\", disse Lula no sábado (12).",
+        "A diversificação tem um concorrente de peso. A China já recebe mais de 30% das exportações brasileiras, segundo a mesma reportagem.",
+        "## O que disseram Carney e Sheinbaum",
+        "Carney pediu que os países trabalhem juntos em comércio mundial, clima, minerais críticos e segurança alimentar. Sheinbaum disse que o México compartilha valores com Brasil e Canadá e defendeu acordos que favoreçam as três economias, informou o Metrópoles.",
+        "## O que vem agora",
+        "Lula disse que os ministros \"vão preparar um plano de trabalho\" e que os três voltam a se reunir em 2027. No mesmo ano, os três países devem se encontrar na conferência Nosso Oceano, em Halifax, no Canadá, e numa conferência da Década dos Oceanos, no Rio de Janeiro.",
+        "Brasil e Canadá também declararam apoio à presidência mexicana do G20, marcada para 2029. O local e a data da próxima reunião dos três líderes não foram informados."
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Gov",
+          "url": "https://agenciagov.ebc.com.br/noticias/202612/declaracao-conjunta-dos-lideres-do-brasil-canada-e-mexico"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/mundo/lula-defende-alianca-com-canada-e-mexico-nao-devemos-ficar-presos"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/lula-anuncia-parceria-com-mexico-e-canada-apos-encontrar-sheinbaum-e-carney/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/mundo/sem-encontro-com-trump-sheinbaum-fica-sem-acordo-tarifario-enquanto-a-argentina-sai-do-g20-com-pacto-tecnologico/"
+        },
+        {
+          "nome": "Itatiaia (CNN Brasil)",
+          "url": "https://www.itatiaia.com.br/politica/lula-reunioes-rivais-trump-g20-miami/"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/11/lula-recebe-dez-pedidos-reuniao-g20-sem-encontro-eua"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-16/mundo-1.jpg",
+        "legenda": "Luiz Inácio Lula da Silva durante pronunciamento no Palácio do Planalto, em foto de arquivo.",
+        "credito": "Ricardo Stuckert/PR",
+        "origem": "https://commons.wikimedia.org/wiki/File:06.09.2025_%E2%80%93_Pronunciamento_%C3%A0_na%C3%A7%C3%A3o.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "secao": "Oriente Médio",
+      "titulo": "Trump diz que vai decidir o rumo da guerra com o Irã em encontro com Eisenkot na semana que vem",
+      "linhaFina": "Presidente elogia o novo premiê de Israel e vê política \"não muito diferente\" da de Netanyahu; Teerã exige garantia por escrito para negociar",
+      "resumo": "Donald Trump disse no G20 que deve definir o caminho da guerra com o Irã quando receber o primeiro-ministro de Israel, na semana que vem. O Irã diz que a diplomacia está aberta, mas cobra garantias por escrito.",
+      "texto": [
+        "Donald Trump espera decidir o rumo da guerra com o Irã na próxima semana, quando receber o primeiro-ministro de Israel, Gadi Eisenkot. Nesta terça-feira (15), perguntado se a decisão sairia da reunião, respondeu: \"Eu diria que sim\".",
+        "A fala, feita durante a cúpula do G20, na Flórida, antecipa o prazo conhecido até aqui. No domingo, o site Axios havia informado que Trump só pretendia decidir sobre novos ataques depois do Ano-Novo. O dia do encontro não foi divulgado.",
+        "O presidente americano chamou Eisenkot de \"grande guerreiro\" e \"homem muito respeitado\", segundo a Reuters, em texto da Al Arabiya, e o site Breitbart. Disse que teve ótima relação com Benjamin Netanyahu, que o estilo dos dois é bem diferente, mas que a política \"não é muito diferente\".",
+        "## As opções na mesa",
+        "O governo americano avalia retomar a ação militar e, ao mesmo tempo, aperta o cerco econômico, que inclui um bloqueio naval. No domingo (13), Trump disse que cabe a Israel decidir se volta a bombardear o Irã e apontou o enfraquecimento militar e econômico do país.",
+        "Na sessão de energia do G20, ele condenou os ataques iranianos a países vizinhos e a navios no Estreito de Ormuz. Afirmou que as exportações de petróleo do Irã por mar caíram de cerca de 2 milhões de barris por dia para \"absolutamente zero\".",
+        "Teerã contesta. O Irã diz que continua vendendo petróleo apesar do bloqueio, segundo manchete da Al Arabiya desta terça. O secretário do Tesouro americano, Scott Bessent, previu na semana passada que o país perderia toda a receita do petróleo até o fim de dezembro.",
+        "## O que pensa Eisenkot",
+        "O novo premiê defende neutralizar de forma duradoura as ameaças nuclear e estratégica do Irã, sem buscar a queda do regime, segundo o Axios. É uma diferença em relação a Netanyahu, que pregava o fim do governo dos aiatolás.",
+        "Uma fonte do governo israelense disse à Al Arabiya que Eisenkot apoia um ataque de grande porte, se for necessário, contra o desenvolvimento de armas químicas e nucleares. Ele preferiria, porém, consolidar primeiro o próprio governo, a menos que o Irã dê passos importantes nessa direção.",
+        "O premiê reuniria o gabinete de segurança pela primeira vez nesta terça, com o Irã entre os temas principais, informou o Breitbart. O ministro da Defesa, Avigdor Liberman, conversou na segunda com o enviado americano Steve Witkoff sobre Irã e Gaza.",
+        "## A posição do Irã",
+        "O secretário do Conselho Supremo de Segurança Nacional do Irã, Mohsen Rezaei, disse que não descarta uma ação militar de Israel sob Eisenkot. Afirmou que o caminho diplomático com os Estados Unidos segue aberto, mas que o país não entra em nova negociação sem garantias americanas por escrito.",
+        "A crise também aparece dentro de casa. As autoridades iranianas têm fechado repartições e órgãos públicos repetidas vezes para economizar energia, por causa da falta de gás natural, segundo a Reuters.",
+        "## Uma guerra de quase dez meses",
+        "O conflito começou em 28 de fevereiro, com ataques dos Estados Unidos e de Israel, e teve tréguas e retomadas. Na madrugada de segunda-feira (14), a Guarda Revolucionária iraniana disse ter atacado com drones uma base usada por americanos no Kuwait, que classificou o episódio como escalada perigosa.",
+        "O Estreito de Ormuz é o ponto mais sensível para a economia. Pelos dados da agência de energia americana citados pela Gulf News em outubro, a passagem de petróleo caiu de 21,6 milhões de barris por dia, no fim de 2025, para 4,9 milhões no segundo trimestre de 2026.",
+        "O tema chegou à declaração do G20, que pede navegação \"livre, segura e previsível\" no estreito. O documento não cita a guerra com o Irã pelo nome. No Brasil, a ata do Copom divulgada nesta terça incluiu o petróleo entre os choques que pressionam a inflação.",
+        "## Um premiê sem maioria",
+        "Eisenkot tomou posse em 10 de dezembro, com 58 votos a favor, 50 contra e 11 abstenções, num Parlamento de 120 cadeiras. Ex-chefe das Forças Armadas, ele governa em minoria. A viagem será a primeira como primeiro-ministro, segundo a Al Jazeera.",
+        "Trump tinha apoiado Netanyahu na eleição israelense de outubro. Depois da posse do adversário, mudou de tom. \"Estamos todos na mesma sintonia\", disse após o primeiro telefonema entre os dois.",
+        "Há um ponto de atrito pendente: em 3 de novembro, Trump anunciou a intenção de encerrar a ajuda militar de US$ 4 bilhões por ano a Israel, com o argumento de que o país não precisa mais dela.",
+        "## A pressão em Washington",
+        "A guerra é impopular entre os eleitores americanos, segundo a Al Jazeera. O partido de Trump perdeu o controle das duas Casas do Congresso nas eleições de 3 de novembro, e os democratas assumem em 3 de janeiro.",
+        "No domingo, o presidente ameaçou vetar a lei do orçamento militar se ela limitar a ação contra o Irã. O encontro com Eisenkot deve ocorrer nas últimas semanas em que Trump ainda tem maioria republicana no Congresso.",
+        "## O que vem agora",
+        "A Associated Press informou que a reunião ocorrerá na semana de 20 de dezembro, em Mar-a-Lago, a casa de Trump na Flórida. A futura situação de Gaza, onde Israel exige o desarmamento do grupo terrorista Hamas, também está na pauta."
+      ],
+      "fontes": [
+        {
+          "nome": "Al Arabiya (Reuters)",
+          "url": "https://english.alarabiya.net/News/world/2026/12/15/trump-says-new-israel-pm-eisenkot-due-in-us-next-week"
+        },
+        {
+          "nome": "Breitbart",
+          "url": "https://www.breitbart.com/politics/2026/12/15/trump-signals-iran-decision-in-talks-with-gadi-eisenkot-says-his-policy-not-much-different-from-netanyahus/"
+        },
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week"
+        },
+        {
+          "nome": "Axios",
+          "url": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran"
+        },
+        {
+          "nome": "AP (via PBS)",
+          "url": "https://www.pbs.org/newshour/world/ap-sources-trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida"
+        },
+        {
+          "nome": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/us-military-rejects-iranian-mine-strike-claims-says-hormuz-transit-lanes-remain-clear-1.500727648"
+        },
+        {
+          "nome": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/kuwait-calls-iranian-drone-attack-dangerous-escalation-3016381"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "O petróleo que passa por Ormuz",
+        "subtitulo": "Em milhões de barris por dia",
+        "prefixo": "",
+        "sufixo": " mi",
+        "casas": 1,
+        "dados": [
+          {
+            "rotulo": "4º trimestre de 2025",
+            "valor": 21.6
+          },
+          {
+            "rotulo": "2º trimestre de 2026",
+            "valor": 4.9,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "EIA, via Gulf News",
+          "url": "https://gulfnews.com/world/mena/us-military-rejects-iranian-mine-strike-claims-says-hormuz-transit-lanes-remain-clear-1.500727648"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-16/mundo-2.jpg",
+        "legenda": "Gadi Eisenkot em retrato divulgado por sua assessoria, em foto de arquivo de 7 de junho de 2026.",
+        "credito": "Yahav Trudler – Yahav Studio",
+        "origem": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "rotuloLicenca": "CC BY-SA 3.0"
+      }
+    },
+    {
+      "secao": "Comércio",
+      "titulo": "EUA e Índia fecham acordo com tarifa de 17%, abaixo dos 25% ameaçados, e meta de US$ 500 bilhões",
+      "linhaFina": "Pacto ainda é provisório e não tem texto público; Índia promete zerar ou reduzir tarifas sobre todos os produtos industriais americanos",
+      "resumo": "Estados Unidos e Índia fecharam um acordo comercial provisório durante o G20. Produtos indianos pagarão tarifa básica de 17%, e não os 25% que Washington ameaçava. O texto final ainda não existe, e a análise jurídica deve levar de dois a dois meses e meio.",
+      "texto": [
+        "Estados Unidos e Índia fecharam um acordo comercial provisório que prevê tarifa básica americana de 17% sobre produtos indianos. Sem o pacto, Washington dizia que cobraria 25%.",
+        "O anúncio foi feito na segunda-feira (14), na Flórida, durante a cúpula do G20, diante de Donald Trump e do primeiro-ministro indiano, Narendra Modi. A meta é dobrar o comércio entre os dois países, para US$ 500 bilhões por ano até 2030. Mas não há texto público, calendário de cortes nem lista de produtos.",
+        "A cerimônia de assinatura reuniu o ministro do Comércio da Índia, Piyush Goyal, e o representante comercial americano, Jamieson Greer. Mas falta o texto definitivo, que os dois países ainda terão de assinar. Os governos descreveram a negociação como de \"conclusão substancial\", segundo a Reuters, em texto publicado pela Forbes Brasil.",
+        "## O que cada lado promete",
+        "A Índia vai reduzir ou eliminar as tarifas sobre todos os produtos industriais americanos e sobre uma lista ampla de alimentos. Também se compromete a comprar US$ 500 bilhões em cinco anos, em energia, aviões e motores, processadores, equipamentos para centros de dados e carvão para siderurgia.",
+        "Trump citou os aviões da Boeing. Ele disse que o acordo está entre os maiores já firmados, e Modi afirmou que o pacto \"fará história\", informou a Gazeta do Povo, com a agência EFE.",
+        "Do outro lado, os smartphones e os remédios genéricos indianos continuam entrando sem tarifa nos Estados Unidos. Tecidos, roupas, couro, calçados, pedras preciosas e joias pagarão menos que os de concorrentes, segundo a Forbes Brasil. Há ainda uma entrada livre para certos tecidos feitos com matéria-prima americana.",
+        "O entendimento inclui cooperação em chips, processadores de inteligência artificial e comércio digital. A Índia diz que protegeu os setores que considera sensíveis.",
+        "## A dúvida sobre os números",
+        "Os US$ 500 bilhões aparecem de dois jeitos nas reportagens, e convém separá-los. Um é a meta de comércio anual em 2030, somando o que os dois vendem. O outro é o compromisso indiano de compras ao longo de cinco anos.",
+        "A Gazeta do Povo observou que o governo americano não divulgou, na cerimônia, valores nem alíquotas, e que a cifra foi citada por Trump. Os detalhes da tarifa de 17% foram publicados depois, pela Reuters.",
+        "Para dar a dimensão do salto: em 2025, o comércio de bens e serviços entre os dois países somou US$ 239,8 bilhões, segundo o escritório comercial americano. Os Estados Unidos tiveram déficit de US$ 58,4 bilhões em bens.",
+        "## Quem ganha",
+        "Os analistas se dividem. Para Shilan Shah, da consultoria Capital Economics, os 17% ficam um pouco abaixo da tarifa cobrada de várias economias da Ásia, o que ajuda a Índia a competir.",
+        "O banco Citi calcula que a tarifa efetiva média, depois das isenções, será de 11,9%, perto da do Vietnã e menor que a da China. Além dos 17%, as exportações indianas continuam sujeitas às tarifas normais de importação, de 2% a 5%, mas cerca de metade delas está isenta.",
+        "Ajay Srivastava, do centro de estudos indiano GTRI, discorda do otimismo. Para ele, o acordo parece \"fortemente unilateral\", e a Índia ainda pagará mais do que 52 economias.",
+        "## Um ano de idas e vindas",
+        "A relação passou por várias tarifas. Em 2025, Trump impôs 50% à Índia. Depois baixou para 18% e para 10%, após uma decisão da Suprema Corte americana, segundo a Gazeta. Em novembro deste ano, o governo propôs até 25%, com a acusação de práticas comerciais desleais.",
+        "Uma das queixas era a compra de petróleo russo pela Índia, que Washington associa ao financiamento da guerra na Ucrânia. A proposta de 25% foi suspensa \"por enquanto\", informou a Forbes Brasil.",
+        "## Modi aposta em vários acordos",
+        "O acordo com Trump é só um dos que Modi fecha neste mês. No sábado (12), ele anunciou um tratado de livre comércio com o Canadá, que reduz ou elimina tarifas sobre mais de 95% das trocas entre os dois países.",
+        "Nesta quarta e na quinta, o primeiro-ministro estará em Bruxelas para assinar o acordo com a União Europeia, que abre cerca de 90% do comércio entre os blocos, segundo a Gazeta.",
+        "## E o Brasil",
+        "O Brasil também negocia tarifas com Washington. Lula esteve na mesma cúpula sem reunião com Trump, e o governo ainda espera resposta sobre a negociação das tarifas, segundo a CNN Brasil. A sobretaxa sobre produtos brasileiros chegou a 37,5%, informou a TV Sim Brasil. Em novembro, os americanos retiraram a cobrança adicional sobre café, carne bovina e outros itens agrícolas.",
+        "## O que vem agora",
+        "O acordo só passa a valer depois da assinatura do texto final e da aprovação interna em cada país. Goyal estimou que a análise jurídica leve de dois a dois meses e meio. Até lá, ficam sem resposta as perguntas mais práticas para os exportadores: que produtos entram na lista, em que data a tarifa cai e quais setores continuam protegidos."
+      ],
+      "fontes": [
+        {
+          "nome": "Forbes Brasil (Reuters)",
+          "url": "https://forbes.com.br/forbes-money/2026/12/india-e-eua-fecham-acordo-comercial-para-dobrar-trocas-ate-2030/"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/acordo-de-us-500-bi-entre-eua-e-india-sai-sem-numeros-e-com-modi-a-caminho-de-bruxelas/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/blogs/priscila-yazbek/internacional/lula-recebe-dez-pedidos-de-reunioes-no-g20-mas-ainda-sem-encontro-com-eua/"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/11/lula-recebe-dez-pedidos-reuniao-g20-sem-encontro-eua"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Comércio entre Estados Unidos e Índia",
+        "subtitulo": "Bens e serviços, em bilhões de dólares por ano",
+        "prefixo": "US$ ",
+        "sufixo": " bi",
+        "casas": 1,
+        "dados": [
+          {
+            "rotulo": "2025",
+            "valor": 239.8
+          },
+          {
+            "rotulo": "Meta para 2030",
+            "valor": 500,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "Forbes Brasil (Reuters)",
+          "url": "https://forbes.com.br/forbes-money/2026/12/india-e-eua-fecham-acordo-comercial-para-dobrar-trocas-ate-2030/"
+        }
+      }
+    },
+    {
+      "secao": "Venezuela",
+      "titulo": "Venezuela anuncia indulto para mais de mil pessoas, e 141 presos já saíram; lista oficial não foi publicada",
+      "linhaFina": "Advogado de María Corina Machado recupera a liberdade plena; ONG conta 319 presos políticos, número que o governo contesta",
+      "resumo": "A presidente interina da Venezuela, Delcy Rodríguez, assinou um indulto para mais de mil pessoas, mais de 300 delas presas. Até a manhã de terça, uma ONG havia confirmado 141 solturas. O governo ainda não divulgou os nomes.",
+      "texto": [
+        "A presidente interina da Venezuela, Delcy Rodríguez, assinou na segunda-feira (14) um indulto para mais de mil pessoas envolvidas em conflitos políticos. Até a manhã de terça (15), a ONG Foro Penal havia confirmado 141 libertações.",
+        "A maior parte dos beneficiados não está na cadeia. Pouco mais de 300 estão presos, e os demais cumprem medidas cautelares ou penas alternativas, segundo o Mais Goiás. O governo não publicou a lista de nomes nem disse quando terminam as solturas.",
+        "Outras 200 pessoas podem receber medidas judiciais mais leves por meio de um programa chamado Paz e Convivência Democrática. Somadas as duas iniciativas, o número chega a cerca de 1.200, informou a Euronews.",
+        "## O que disse Delcy",
+        "Em pronunciamento na TV estatal, ela chamou a medida de maior indulto da história do país e disse querer que as famílias se reencontrem antes do Natal. \"Este indulto é um ato de clemência constitucional\", afirmou, segundo a Euronews.",
+        "A presidente interina reconheceu que a Justiça venezuelana não tratou todos da mesma forma e que moradores de comunidades pobres foram criminalizados. Pediu que os órgãos judiciais avaliem, até o fim do ano, alternativas à prisão para quem ficou fora do decreto.",
+        "Há exclusões. O indulto não alcança condenados por corrupção, homicídio, tráfico de drogas, violações graves de direitos humanos e rebelião militar.",
+        "## Quem saiu",
+        "Os primeiros a sair, ainda na segunda, foram cerca de 50 detentos da prisão de El Rodeo, no estado de Miranda, a maioria militares, segundo o El País, citado pelo Mais Goiás.",
+        "Entre eles está Josnars Baduel, preso em 2020 sob a acusação de participar da Operação Gedeón, tentativa de invasão por mar contra o governo de Nicolás Maduro. Ele é filho do general Raúl Baduel, que rompeu com o chavismo e morreu na prisão em 2021.",
+        "Também foi beneficiado o capitão Juan Carlos Caguaripano, detido em 2017 depois de uma ação contra uma instalação militar em Carabobo.",
+        "O nome de maior peso político é o do advogado Perkins Rocha, da equipe da líder opositora María Corina Machado. Ele passou mais de um ano no El Helicoide, prisão de Caracas associada a dissidentes, e depois dez meses em casa. Agora teve a tornozeleira retirada e recuperou a liberdade plena.",
+        "## A briga pelos números",
+        "Antes do anúncio, o Foro Penal contava 319 presos políticos. O governo rejeita essa classificação e diz que os detidos cometeram crimes previstos em lei.",
+        "O presidente da entidade, Alfredo Romero, afirmou que ainda há pessoas presas por motivos políticos. O Foro Penal cobra a publicação do decreto, para que se saiba quem está na lista.",
+        "Há um precedente recente. Em fevereiro, o Parlamento aprovou uma lei de anistia. O governo afirma que ela libertou mais de 1.500 pessoas e encerrou quase 9 mil processos. Organizações de direitos humanos contestam os dados e dizem que houve demora e exclusão de gente que tinha direito.",
+        "## Como a Venezuela chegou aqui",
+        "Delcy era a vice de Maduro e assumiu de forma interina depois que forças dos Estados Unidos capturaram o então presidente, em 3 de janeiro. Maduro foi levado para o território americano, onde está preso.",
+        "Desde então, Caracas se reaproximou de Washington. No fim de novembro, os dois países fecharam um acordo militar, durante visita do secretário de Defesa americano, Pete Hegseth, a Caracas. Na semana passada, Delcy defendeu o diálogo com os Estados Unidos, mas evitou dar prazo para novas eleições, segundo a Gazeta do Povo.",
+        "Com o Brasil, as relações também foram retomadas. Lula e Delcy combinaram em novembro, durante a COP31, na Turquia, restabelecer plenamente os laços, abalados desde que o governo brasileiro deixou de reconhecer a vitória declarada por Maduro em 2024.",
+        "## As reações",
+        "O secretário de Estado americano, Marco Rubio, falou em \"passo importante rumo a uma paz duradoura\". María Corina, vencedora do Nobel da Paz, agradeceu aos Estados Unidos e a outros líderes e comemorou a libertação de Rocha.",
+        "Dinorah Figuera, que integra a equipe de diálogo da oposição com o chavismo, recebeu bem o anúncio e defendeu que as negociações continuem.",
+        "## As sanções europeias",
+        "O indulto saiu enquanto a União Europeia discute se retira sanções aplicadas a Delcy. A chefe da diplomacia do bloco, Kaja Kallas, havia defendido, um dia antes, que aliviar parte das punições facilitaria a conversa sobre a soltura de mais presos.",
+        "A votação sobre o assunto não foi concluída, segundo a Euronews. A Espanha está dividida: o governo que está de saída apoia a posição de Kallas, mas a provável coalizão seguinte, de PP e Vox, quer manter as sanções.",
+        "## O que vem agora",
+        "Dois prazos ajudam a medir o alcance da medida. O primeiro é a publicação do decreto, sem data. O segundo é o fim do ano, limite dado por Delcy para que a Justiça reveja outros casos. Até lá, a contagem de quem sai continua dependendo do Foro Penal e das famílias."
+      ],
+      "fontes": [
+        {
+          "nome": "Euronews",
+          "url": "https://pt.euronews.com/2026/12/15/presidente-interina-da-venezuela-amnistia-mais-de-mil-presos-politicos"
+        },
+        {
+          "nome": "Mais Goiás",
+          "url": "https://www.maisgoias.com.br/mundo/venezuela-anuncia-maior-indulto-da-historia-e-comeca-a-libertar-presos-politicos-veja-lista/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/mundo/regime-da-venezuela-anuncia-indulto-para-mais-de-mil-pessoas/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/mundo/delcy-rodriguez-chama-captura-de-maduro-de-inicio-de-transformacao-na-venezuela/"
+        },
+        {
+          "nome": "Brasil de Fato",
+          "url": "https://www.brasildefato.com.br/2026/12/14/venezuela-inicia-libertacao-de-mais-de-mil-presos-politicos-e-vitimas-da-criminalizacao-da-pobreza/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "O alcance do indulto",
+        "subtitulo": "Número de pessoas",
+        "prefixo": "",
+        "sufixo": "",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Alcance total, com o programa paralelo (cerca de)",
+            "valor": 1200
+          },
+          {
+            "rotulo": "Presos políticos, segundo o Foro Penal",
+            "valor": 319
+          },
+          {
+            "rotulo": "Libertações confirmadas até terça de manhã",
+            "valor": 141,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "Mais Goiás",
+          "url": "https://www.maisgoias.com.br/mundo/venezuela-anuncia-maior-indulto-da-historia-e-comeca-a-libertar-presos-politicos-veja-lista/"
+        }
+      }
+    }
+  ],
+  "cultura": [
+    {
+      "secao": "Cinema",
+      "titulo": "Vingadores estreia hoje e Duna chega amanhã; analistas esperam abertura maior que a de \"Barbenheimer\"",
+      "linhaFina": "Previsões somadas para os EUA partem de US$ 345 milhões; cinemas preparam maratona de 36 horas e concurso de fantasias",
+      "resumo": "\"Vingadores: Doutor Destino\" entra em cartaz no Brasil nesta quarta, um dia antes de \"Duna: Parte Três\". Nos Estados Unidos, analistas preveem que a dupla supere os 244 milhões de dólares da estreia de \"Barbie\" e \"Oppenheimer\", em 2023.",
+      "texto": [
+        "\"Vingadores: Doutor Destino\" estreia nos cinemas brasileiros nesta quarta-feira (16), um dia antes de \"Duna: Parte Três\". A dupla ganhou dos fãs o apelido de \"Dunesday\", e analistas preveem um dos fins de semana mais fortes da história das bilheterias.",
+        "Nos Estados Unidos, os dois filmes entram em cartaz no mesmo dia, a sexta-feira (18). Analistas ouvidos pela Forbes calculam que eles arrecadem, juntos, mais de US$ 400 milhões no primeiro fim de semana nos Estados Unidos e no Canadá. Nenhum dos números está garantido: são projeções feitas antes da estreia.",
+        "A comparação mais citada é com \"Barbenheimer\", o encontro de \"Barbie\" e \"Oppenheimer\" em julho de 2023, que rendeu cerca de US$ 244 milhões na abertura. Nas estimativas publicadas até aqui, a dupla nova fica acima disso.",
+        "## Quanto cada um pode fazer",
+        "O peso maior está com a Marvel. Uma pesquisa da empresa National Research Group, citada pela Forbes no começo do mês, apontava abertura acima de US$ 270 milhões para \"Vingadores\" e de US$ 75 milhões para \"Duna\". A soma dá US$ 345 milhões, conta feita pela Nevasca.",
+        "O portal SpaceMoney trabalha com estimativas mais altas: até US$ 400 milhões para o filme dos super-heróis e US$ 100 milhões para o de Denis Villeneuve. Executivos de redes de cinema acreditam que cerca de 10% das vendas do ano se concentrem nesses dias.",
+        "O recorde a bater é recente. Entre 31 de julho e 2 de agosto deste ano, \"Homem-Aranha: Um Novo Dia\" e \"A Odisseia\" levaram o fim de semana a US$ 437 milhões, a maior marca já registrada, segundo a Forbes.",
+        "Para o mercado mundial, a rádio Alpha FM fala em mais de US$ 1 bilhão nos primeiros dias.",
+        "## A rivalidade que ajuda os dois",
+        "Alicia Reese, analista da Wedbush Securities, lembra que \"Barbenheimer\" mostrou que uma disputa bem explorada na divulgação beneficia os dois lados. Um executivo da rede Regal disse nunca ter visto nada parecido e admitiu que o resultado pode passar das previsões, segundo o SpaceMoney.",
+        "As salas entraram na brincadeira. Um cinema de Nova York fará um concurso de fantasias, e outro, em Ohio, vai exibir os filmes por 36 horas seguidas, informou a Forbes.",
+        "A disputa também é por espaço. A Warner Bros. e a Legendary garantiram para \"Duna\" três semanas de exclusividade nas salas IMAX americanas, segundo o site Tech Times. O formato tem ingresso mais caro e pesa na receita.",
+        "## O que esperar de \"Vingadores\"",
+        "O filme é dirigido pelos irmãos Anthony e Joe Russo, os mesmos de \"Ultimato\", de 2019. Traz de volta Robert Downey Jr., agora como o vilão Doutor Destino, e Chris Evans.",
+        "Os diretores pediram aos fãs, em carta publicada no Instagram, que não revelem a trama. Este texto segue o pedido. Joe Russo havia dito em novembro que a versão final teria cerca de duas horas e meia.",
+        "Para a Marvel, o teste é grande. Em 2024, o então presidente da Disney, Bob Iger, prometeu reduzir a produção e cuidar mais da qualidade. Alicia Reese atribui a queda recente do estúdio à \"diluição\" causada pelo excesso de filmes e séries.",
+        "## O que esperar de \"Duna\"",
+        "\"Duna: Parte Três\" encerra a trilogia de Villeneuve e adapta \"O Messias de Duna\", de Frank Herbert. O elenco tem Timothée Chalamet, Zendaya, Rebecca Ferguson, Florence Pugh e Robert Pattinson. São 151 minutos, segundo a classificação da Irlanda.",
+        "A crítica elogiou a imagem e o som, mas se dividiu sobre a história. Na quarta-feira da semana passada (9), o filme tinha 77% de resenhas positivas no agregador Rotten Tomatoes, contra 92% do segundo e 83% do primeiro, segundo o Gold Derby e o Tech Times. O número muda conforme entram novos textos.",
+        "## Um ano bom para o cinema",
+        "A dupla chega num ano de recuperação. As bilheterias da América do Norte somaram US$ 9,3 bilhões até 6 de dezembro, 17% a mais que no mesmo período do ano passado, segundo a empresa de medição Rentrak, citada pela Forbes. É o melhor resultado desde a pandemia.",
+        "Com a ajuda dos dois lançamentos, a marca de US$ 10 bilhões parece ao alcance. O patamar anterior à pandemia, de mais de US$ 11 bilhões, provavelmente fica para depois. Para o analista Paul Dergarabedian, da Rentrak, 2026 provou que o hábito de ir ao cinema não morreu, como se temia.",
+        "## Para quem vai comprar ingresso",
+        "No Brasil, \"Vingadores\" abriu sessões já na madrugada desta quarta em algumas redes, segundo o ND Mais. \"Duna\" teve sessões antecipadas em salas selecionadas e estreia oficialmente na quinta (17), de acordo com a Ingresso.com.",
+        "Os primeiros números da bilheteria americana costumam sair no domingo, e é aí que se saberá se o apelido rendeu. Dezembro de 2027 já tem outra dupla marcada: \"Vingadores: Guerras Secretas\" e \"O Senhor dos Anéis: A Caçada a Gollum\"."
+      ],
+      "fontes": [
+        {
+          "nome": "Forbes Brasil",
+          "url": "https://forbes.com.br/forbes-life/2026/12/novo-barbenheimer-estreia-de-duna-3e-vingadores-doomsday-pode-superar-bilheteria-historica/"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/cultura-e-entretenimento/filmes/vingadores-duna-3-estreiam-juntos-cinemas-recorde"
+        },
+        {
+          "nome": "Forbes",
+          "url": "https://www.forbes.com/sites/conormurray/2026/12/01/amc-ceo-projects-highest-grossing-december-in-years-as-new-avengers-dune-movies-release-this-month/"
+        },
+        {
+          "nome": "Alpha FM",
+          "url": "https://www.alphafm.com.br/noticia/duna-x-vingadores-como-a-rivalidade-entre-os-filmes-pode-quebrar-recordes-nos-cinemas-mundo-afora"
+        },
+        {
+          "nome": "Tech Times",
+          "url": "https://www.techtimes.com/articles/332467/20261210/dune-part-three-reviews-split-over-story-not-craft-77-rotten-tomatoes.htm"
+        },
+        {
+          "nome": "Yahoo / Gold Derby",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/dune-part-three-spice-denis-230500187.html"
+        },
+        {
+          "nome": "ND Mais",
+          "url": "https://ndmais.com.br/cinema/vingadores-doutor-destino-estreia-quando-no-brasil-veja-datas-horarios-e-pre-venda-de-doomsday/"
+        },
+        {
+          "nome": "Ingresso.com",
+          "url": "https://www.ingresso.com/noticias/filme-duna-parte-3-data-de-inicio-pre-venda-ingressos-sessoes-antecipadas"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "As grandes duplas do cinema",
+        "subtitulo": "Abertura nos EUA e no Canadá, em milhões de dólares; \"Dunesday\" é projeção",
+        "prefixo": "US$ ",
+        "sufixo": " mi",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Barbie e Oppenheimer (2023)",
+            "valor": 244
+          },
+          {
+            "rotulo": "Dunesday, previsão mais baixa",
+            "valor": 345,
+            "destaque": true
+          },
+          {
+            "rotulo": "Recorde do fim de semana (31/7 a 2/8/2026)",
+            "valor": 437
+          }
+        ],
+        "fonte": {
+          "nome": "Forbes e Forbes Brasil",
+          "url": "https://forbes.com.br/forbes-life/2026/12/novo-barbenheimer-estreia-de-duna-3e-vingadores-doomsday-pode-superar-bilheteria-historica/"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-16/cultura-1.jpg",
+        "legenda": "Cartaz oficial de Duna: Parte Três.",
+        "credito": "Divulgação/Warner Bros. Pictures",
+        "origem": "https://www.dunemovie.com/toolkit/"
+      }
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Luto. O cacique Raoni Metuktire, líder do povo Kayapó e voz da defesa da Amazônia por décadas, morreu na segunda (14), aos 94 anos, em Mato Grosso. Ele tratava um câncer. Lula decretou luto oficial de três dias. Também noticiou a Agência Brasil.",
+      "fonte": {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/brasil/cacique-raoni-morre-94-anos-mato-grosso/"
+      }
+    },
+    {
+      "texto": "Caso Master. A Polícia Federal cancelou o depoimento de Daniel Vorcaro sobre a relação dele com o senador Jaques Wagner (PT-BA), previsto para esta terça (15). O motivo e a nova data não foram divulgados. O SBT News e o Metrópoles também noticiaram.",
+      "fonte": {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/policia-federal-cancela-depoimento-de-vorcaro-sobre-jaques-wagner/"
+      }
+    },
+    {
+      "texto": "Senado. O plenário tinha na pauta desta terça (15) o projeto que proíbe bancos de recusar conta a políticos só pelo cargo. O relator, Cid Gomes (PSB-CE), tirou a pena de prisão e a proteção a investigados e réus. Cinco entidades, entre elas a Transparência Brasil, criticaram a votação. Também noticiou o ND Mais. O resultado não havia sido noticiado até o fechamento.",
+      "fonte": {
+        "nome": "O Povo",
+        "url": "https://www.opovo.com.br/noticias/politica/2026/12/15/senado-vota-projeto-que-pune-banco-que-recusar-conta-a-politicos.html"
+      }
+    },
+    {
+      "texto": "China. Um terremoto de magnitude 5,8 matou pelo menos 61 pessoas e feriu mais de 100 em Gansu, no noroeste do país, na segunda (14). Mais de 6.300 casas foram danificadas ou destruídas, segundo levantamento preliminar citado pela Forbes Brasil.",
+      "fonte": {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas"
+      }
+    },
+    {
+      "texto": "Concorrência. O Cade, órgão que protege a concorrência, abriu processo administrativo contra a Meta para apurar se a empresa barra assistentes de inteligência artificial de terceiros no WhatsApp. A decisão é da superintendência-geral, na sexta (11). A Nevasca noticiou no domingo que a empresa poupou o Brasil do bloqueio a um desses assistentes.",
+      "fonte": {
+        "nome": "Meio & Mensagem",
+        "url": "https://www.meioemensagem.com.br/midia/cade-processa-meta-por-coibir-ia-de-terceiros-no-whatsapp"
+      }
+    }
+  ],
+  "paraEntender": {
+    "titulo": "O que é a Declaração de Doral, que o Brasil não assinou",
+    "itens": [
+      "O que é. O documento da cúpula do G20 de 2026, batizado com o nome da cidade da Flórida onde os líderes se reuniram. Foi publicado pela Casa Branca na terça (15).",
+      "Quem endossou. Dezenove dos 21 membros do grupo, que reúne 19 países, a União Europeia e a União Africana, além de 17 países convidados.",
+      "Quem ficou fora. O Brasil, único membro presente que não assinou, e a África do Sul, que não foi convidada pelo governo Trump.",
+      "O que diz. Defende menos regras para a economia, mais oferta de energia de todos os tipos e liberdade de cada país para escolher sua matriz. Condena o trabalho forçado e o uso de alimentos como arma.",
+      "O que não diz. Não cita mudança do clima, transição energética nem o Acordo de Paris, segundo a Jovem Pan. As guerras na Ucrânia e no Irã também não são citadas pelo nome, segundo a Gazeta do Povo.",
+      "O que acontece com quem não assina. O texto reúne compromissos políticos e não é um tratado. Diplomatas brasileiros dizem, sob reserva, que ele não vale como comunicado final, por falta de consenso, segundo a Gazeta Brasil. O Brasil continua no G20, que será presidido pelo Reino Unido em 2027."
+    ],
+    "fontes": [
+      {
+        "nome": "Gazeta Brasil (com Reuters)",
+        "url": "https://gazetabrasil.com.br/mundo/2026/12/15/brasil-fica-fora-de-declaracao-do-g20-divulgada-pela-casa-branca-apos-impasses-com-os-eua/"
+      },
+      {
+        "nome": "Casa Branca",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/internacional/casa-branca-divulga-comunicado-do-g20-brasil-nao-assina/"
+      },
+      {
+        "nome": "Jovem Pan",
+        "url": "https://jovempan.com.br/colunistas/eliseu-caetano/trump-anuncia-declaracao-de-doral-no-fim-do-g20-e-brasil-fica-fora-da-lista-de-endossos"
+      }
+    ]
+  },
+  "tecnologia": [
+    {
+      "secao": "Tecnologia",
+      "titulo": "Caminhões sem motorista já levam carga da Ikea todo dia entre Dallas e Houston",
+      "linhaFina": "Kodiak tirou o operador da cabine em 5 de dezembro, depois de quatro anos de testes acompanhados numa rodovia do Texas",
+      "resumo": "A americana Kodiak começou a transportar produtos da Ikea em caminhões sem ninguém na cabine, em viagens diárias numa rodovia do Texas. A empresa diz que a tecnologia vai complementar o trabalho dos motoristas.",
+      "texto": [
+        "A americana Kodiak passou a levar produtos da Ikea em caminhões sem ninguém na cabine, todos os dias, entre Dallas e Houston, no Texas. A primeira viagem foi em 5 de dezembro, segundo o The Verge.",
+        "O trecho autônomo tem 219 milhas, cerca de 350 quilômetros, quase todo na rodovia Interestadual 45. Ele faz parte de uma rota entre um centro de distribuição em Baytown e a loja de Frisco, segundo a Fox News. A empresa fez o percurso por quatro anos com um observador a bordo.",
+        "Uma central ao sul de Dallas orienta os veículos quando necessário, mas não dirige à distância. Se houver uma falha grave, o caminhão deve parar sozinho e em segurança, mesmo sem conexão. Freios, direção e energia têm sistemas de reserva.",
+        "O TechCrunch tratou o serviço como a chegada da empresa ao transporte comercial sem motorista em rodovias públicas. Antes, a Kodiak operava caminhões assim só para uma companhia de energia na Bacia Permiana, com 35 veículos e mais de 40 mil horas pagas até junho.",
+        "O fundador, Don Burnette, disse à Fox News que os caminhões vão complementar os motoristas nas viagens longas e repetitivas, sem eliminar a profissão. Sobre a responsabilidade em caso de acidente, afirmou que depende das circunstâncias. A expansão para outras rotas está prevista a partir de 2027."
+      ],
+      "fontes": [
+        {
+          "nome": "The Verge",
+          "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+        },
+        {
+          "nome": "Fox News",
+          "url": "https://www.foxnews.com/tech/ikea-turns-driverless-semis-nobody-cab.amp"
+        },
+        {
+          "nome": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+        }
+      ]
+    }
+  ],
+  "negocios": [
+    {
+      "secao": "Negócios",
+      "titulo": "TotalEnergies sobe para 49% da Casa dos Ventos e mira a energia dos centros de dados no Brasil",
+      "linhaFina": "Fundador Mário Araripe mantém 51%; petroleira francesa não divulgou quanto pagou pela fatia de 15%",
+      "resumo": "A francesa TotalEnergies comprou mais 15% da Casa dos Ventos e agora tem 49% da maior empresa de energia eólica do país, segundo a companhia. O fundador, Mário Araripe, continua com 51%.",
+      "texto": [
+        "A petroleira francesa TotalEnergies elevou de 34% para 49% a sua participação na brasileira Casa dos Ventos. O anúncio foi feito na segunda-feira (14), e a empresa não informou o valor do negócio.",
+        "Os outros 51% seguem com o fundador, Mário Araripe, por meio do fundo Salus. A compra usou uma opção prevista no acordo de quatro anos atrás, quando os franceses entraram na companhia.",
+        "Como parte da operação, a TotalEnergies vai transferir para a Casa dos Ventos um conjunto de 300 megawatts em usinas renováveis que já funcionam no país, informou a Forbes Brasil.",
+        "A Casa dos Ventos tem 7,5 gigawatts em operação ou em construção e quer chegar a 12 gigawatts até 2030. Mais de 3 gigawatts desses projetos são voltados a centros de dados, os grandes consumidores de energia da inteligência artificial.",
+        "\"Estamos bem posicionados para capturar o crescimento da demanda\", disse o presidente da TotalEnergies, Patrick Pouyanné, em nota traduzida pela Nevasca. Araripe afirmou que o reforço vai acelerar o plano de expansão. O projeto eólico Sento Sé, de 870 megawatts, acaba de receber a decisão final de investimento."
+      ],
+      "fontes": [
+        {
+          "nome": "TotalEnergies",
+          "url": "https://totalenergies.com/newsroom/brazil-totalenergies-increases-its-stake-from-34-to-49-in-casa-dos-ventos-brazils-no1-wind-power-company/?lang=eng"
+        },
+        {
+          "nome": "Forbes Brasil",
+          "url": "https://forbes.com.br/forbes-money/2026/12/francesa-totalenergies-passa-a-deter-49-da-casa-dos-ventos/"
+        }
+      ]
+    }
+  ],
+  "marketing": [
+    {
+      "secao": "Publicidade",
+      "titulo": "Terry Crews canta \"van, van, van, van\" na Quinta de Beethoven para vender a primeira van da Volkswagen Caminhões",
+      "linhaFina": "Campanha da AlmapBBDO chega ao digital, às redes e ao cinema antes de o veículo estar à venda, em janeiro",
+      "resumo": "A Volkswagen Caminhões e Ônibus escalou o ator Terry Crews para apresentar a Tempest, sua primeira linha de vans. No filme, as quatro notas da Quinta Sinfonia viram a palavra \"van\". As vendas começam na segunda metade de janeiro.",
+      "texto": [
+        "O ator americano Terry Crews estrela a campanha da primeira linha de vans da Volkswagen Caminhões e Ônibus, a VW Tempest. No filme, ele canta a Quinta Sinfonia de Beethoven trocando as quatro notas mais famosas pela palavra \"van\".",
+        "A criação é da agência AlmapBBDO, com o conceito \"É Van. É Volkswagen.\", segundo o Meio & Mensagem. Um coro acompanha o ator e canta as qualidades do veículo. A direção é de Iron Brito, informou o Propmark.",
+        "O plano de mídia reúne internet, redes sociais e cinema. Além do filme principal, há vídeos de 15 segundos sobre segurança, conforto, desenho e tecnologia.",
+        "A propaganda chega antes do produto. A Tempest foi mostrada em novembro na Fenatran, a feira do transporte de cargas, e as vendas devem começar na segunda metade de janeiro de 2027. A marca promete novas etapas da campanha nessa data. O lançamento marca a entrada da empresa no mercado de vans e utilitários."
+      ],
+      "fontes": [
+        {
+          "nome": "Propmark",
+          "url": "https://propmark.com.br/anunciantes/terry-crews-estrela-campanha-da-volkswagen-caminhoes-e-onibus-criada-pela-almapbbdo/"
+        },
+        {
+          "nome": "Meio & Mensagem",
+          "url": "https://www.meioemensagem.com.br/comunicacao/terry-crews-apresenta-nova-linha-de-vans-da-volkswagen"
+        }
+      ]
+    }
+  ],
+  "moda": [
+    {
+      "secao": "Moda",
+      "titulo": "Milão abre a temporada masculina em 15 de janeiro com Ralph Lauren, Prada e Armani na passarela",
+      "linhaFina": "Calendário prevê 18 desfiles presenciais em quatro dias e reserva o quinto para apresentações digitais",
+      "resumo": "A Semana de Moda Masculina de Milão será de 15 a 19 de janeiro, com as coleções de outono e inverno. Zegna e Ralph Lauren desfilam no primeiro dia, Prada no domingo e Giorgio Armani na segunda.",
+      "texto": [
+        "A Semana de Moda Masculina de Milão volta de 15 a 19 de janeiro de 2027, com as coleções de outono e inverno 2027/2028. O calendário foi anunciado pela Câmara Nacional da Moda Italiana, segundo a Harper's Bazaar Brasil.",
+        "A programação tem 18 desfiles presenciais, pela contagem da Nevasca sobre a lista publicada pela Design Scene. Zegna, Saul Nash, Ralph Lauren e Dsquared2 abrem a semana na sexta-feira.",
+        "No sábado, a passarela recebe Dolce&Gabbana, Setchu e Woolrich, entre outros. A Prada desfila no domingo, e Giorgio Armani fecha a parte presencial na segunda. A terça-feira fica para as apresentações digitais.",
+        "Fora das passarelas, dezenas de marcas fazem apresentações, entre elas Brunello Cucinelli, Tod's, Brioni e Stone Island. A Vogue descreveu a agenda como enxuta, mas disputada, puxada pelos nomes de sempre. A Harper's Bazaar destaca estreias, retornos e iniciativas para revelar novos talentos."
+      ],
+      "fontes": [
+        {
+          "nome": "Design Scene",
+          "url": "https://www.designscene.net/2026/12/milan-mens-fashion-week-fw27-calendar.html"
+        },
+        {
+          "nome": "Harper's Bazaar Brasil",
+          "url": "https://harpersbazaar.uol.com.br/bazaar-man/semana-de-moda-masculina-de-milao-revela-novidades-para-2027/"
+        },
+        {
+          "nome": "Vogue",
+          "url": "https://www.vogue.com/article/whos-showing-at-milan-fashion-week-mens-fall-winter-2027"
+        }
+      ]
+    }
+  ]
+}
