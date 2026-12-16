@@ -100,10 +100,13 @@ def _fundo_coluna(W, H, foto_autor="img/autor/doido-neves-quadrado.jpg", lado="d
     if lado == "esquerda":
         # O fundo prolongado escurece aos poucos e a borda da foto se funde nele,
         # para a roupa não virar uma faixa nem aparecer emenda.
-        fe = min(pw // 4, 160)
+        quadrado = pw != H  # na arte quadrada o texto fica sobre a emenda: degradê mais longo e mais escuro
+        fe = pw // 2 if quadrado else min(pw // 4, 160)
+        t0 = 0.8 if quadrado else 0.55
         t = np.zeros(W, np.float32)
-        t[:px] = 0.55 + 0.35 * np.linspace(1.0, 0.0, px) ** 1.2
-        t[px:px + fe] = 0.55 * np.linspace(1.0, 0.0, fe) ** 1.5
+        t[:px] = t0 + (0.9 - t0) * np.linspace(1.0, 0.0, px) ** 1.2
+        u = np.linspace(0.0, 1.0, fe)
+        t[px:px + fe] = t0 * (1 - u * u * (3 - 2 * u))  # some suave (smoothstep) para dentro da foto
         t = t[None, :, None]
         out = out * (1 - t) + np.array([10, 10, 12], np.float32) * t
     im = Image.fromarray(np.clip(out, 0, 255).astype(np.uint8))
