@@ -93,6 +93,10 @@ def _fundo_coluna(W, H, foto_autor="img/autor/doido-neves-quadrado.jpg", lado="d
         borda = np.stack([np.convolve(np.pad(borda[:, c], k, mode="edge"), ker, "same")[k:-k] for c in range(3)], axis=1)
     arr[:, :px] = borda[:, None, :]
     base = Image.fromarray(arr.astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2))
+    if lado == "esquerda":  # o desfoque é só para o fundo prolongado: a foto volta nítida
+        b_ = np.asarray(base).copy()
+        b_[:, px + 2:] = arr[:, px + 2:].astype(np.uint8)
+        base = Image.fromarray(b_)
     # grão leve para casar com a foto
     out = np.asarray(base, np.float32)
     ruido = np.random.RandomState(7).normal(0, 2.2, (H, px, 1)).astype(np.float32)
