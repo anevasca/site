@@ -5,8 +5,8 @@
  "indicadores": [
   {
    "rotulo": "Dólar",
-   "valor": "R$ 5,78",
-   "nota": "Fechamento de quarta (16/12), alta de 0,08% (BPMoney)"
+   "valor": "R$ 5,776",
+   "nota": "Fechamento de quarta (16/12), alta de 0,08% sobre os R$ 5,771 de terça (BPMoney e SpaceMoney)"
   },
   {
    "rotulo": "Ibovespa",
@@ -26,26 +26,32 @@
  ],
  "manchete": {
   "secao": "STF",
-  "titulo": "Fux derruba Dino e manda diplomar Deltan nesta quinta; TSE ainda vai decidir se ele é elegível",
-  "linhaFina": "Mendonça pediu vista um minuto depois da abertura do julgamento, e a ordem de Fux continua valendo; na outra turma, Dino e Moraes votaram pela suspensão",
-  "resumo": "Luiz Fux derrubou a decisão de Flávio Dino que impedia a diplomação de Deltan Dallagnol como senador pelo Paraná. A cerimônia está mantida para as três da tarde desta quinta, em Curitiba. A disputa não acabou: o Tribunal Superior Eleitoral ainda vai dizer se ele podia ser candidato.",
+  "titulo": "Fux suspende decisão de Dino e libera diplomação de Deltan; TSE julga a candidatura às 10h desta quinta",
+  "linhaFina": "Ordem de Fux é provisória e não define se o senador eleito podia concorrer; cerimônia em Curitiba está marcada para as 15h, cinco horas depois do início da sessão em Brasília",
+  "resumo": "Luiz Fux suspendeu a decisão de Flávio Dino que impedia a diplomação de Deltan Dallagnol como senador pelo Paraná. A medida é provisória. O Tribunal Superior Eleitoral marcou para as dez da manhã desta quinta o julgamento sobre a candidatura, cinco horas antes da cerimônia.",
   "texto": [
-   "O ministro Luiz Fux, do Supremo Tribunal Federal, derrubou nesta quarta-feira (16) a decisão de Flávio Dino que impedia a diplomação de Deltan Dallagnol (Novo-PR). O senador eleito deve receber o diploma nesta quinta (17), às 15h, em Curitiba.",
-   "A ordem de Fux não encerra o caso. O Tribunal Superior Eleitoral ainda vai julgar se Dallagnol podia ser candidato, e não há data marcada. Se o registro for negado, o diploma pode ser anulado.",
+   "O ministro Luiz Fux, do Supremo Tribunal Federal, suspendeu nesta quarta-feira (16) a decisão de Flávio Dino que impedia a diplomação de Deltan Dallagnol (Novo-PR). A cerimônia está marcada para esta quinta (17), às 15h, em Curitiba.",
+   "A ordem de Fux é provisória e não encerra o caso. Na noite de quarta, o Tribunal Superior Eleitoral marcou para as 10h desta quinta o julgamento sobre a candidatura de Dallagnol. Se o registro for negado, o diploma pode ser anulado.",
    "Em poucas horas, dois ministros do mesmo tribunal deram ordens opostas sobre a mesma cerimônia. Pela manhã, Dino mandou esperar o TSE. Às 13h58, segundo o Congresso em Foco, Fux determinou que o Tribunal Regional Eleitoral do Paraná garantisse a diplomação \"em igualdade de condições com os demais eleitos\".",
-   "Cada um levou a própria decisão a uma turma diferente do Supremo. Na Primeira, Dino e Alexandre de Moraes votaram para manter a suspensão. Na Segunda, André Mendonça pediu vista, isto é, mais tempo para analisar, e o julgamento parou. Com isso, a ordem de Fux continua valendo.",
+   "Cada um levou a própria decisão a uma turma diferente do Supremo. Na Primeira, Dino e Alexandre de Moraes votaram para manter a suspensão. Na Segunda, André Mendonça pediu vista, isto é, mais tempo para analisar, e o julgamento parou. Com isso, a ordem de Fux continua valendo, sem que nenhuma das turmas tenha concluído o assunto.",
+   "## O TSE entra em cena",
+   "O presidente do TSE, Kassio Nunes Marques, pôs o caso na pauta a pedido do presidente do Supremo, Edson Fachin. O processo esperava havia mais de dois meses, segundo a Revista Oeste.",
+   "Fachin argumentou que o tema é próprio da Justiça Eleitoral e defendeu um pronunciamento \"colegiado e definitivo\", informou O Antagonista. A sessão é a última antes do recesso. Um pedido de vista ainda poderia adiar o resultado.",
+   "## Diplomação, posse e elegibilidade",
+   "São três etapas diferentes. A diplomação, marcada para esta quinta, é o ato em que a Justiça Eleitoral reconhece o eleito. A posse, que dá início ao mandato, só ocorre em fevereiro.",
+   "A elegibilidade é outra questão: saber se Dallagnol podia ser candidato. É isso que o TSE vai julgar. Receber o diploma não resolve essa dúvida, e a decisão de Fux também não.",
    "## O que Dino decidiu",
    "Dino suspendeu a diplomação de Dallagnol e dos suplentes, Wilson Picler (PL) e Markenson Marques dos Santos (Novo), até o plenário do TSE julgar o recurso contra a candidatura. Para ele, a Justiça Eleitoral precisa definir primeiro se o candidato era elegível. O ministro considerou \"temerário\" consolidar o mandato antes disso, segundo o Brasil de Fato.",
-   "O alvo da crítica foi a demora do TSE. Dino escreveu que, \"mais de dois meses após as eleições\", segue em vigor uma decisão individual da presidência daquele tribunal, hoje ocupada por Kassio Nunes Marques. Ele citou dois julgamentos colegiados do TSE que reconheceram a inelegibilidade, um por 7 a 0 e outro por 5 a 2, informou a Jovem Pan.",
+   "O alvo da crítica foi a demora do TSE. Dino escreveu que, \"mais de dois meses após as eleições\", segue em vigor uma decisão individual da presidência daquele tribunal, hoje ocupada por Nunes Marques. Ele citou dois julgamentos colegiados do TSE que reconheceram a inelegibilidade, um por 7 a 0 e outro por 5 a 2, informou a Jovem Pan.",
    "A decisão saiu numa reclamação, tipo de processo usado para cobrar o cumprimento de decisões do Supremo. Segundo a Gazeta do Povo, ela foi apresentada por um candidato do PT a deputado estadual e tratava, na origem, da retirada de um vídeo publicado no TikTok.",
    "## O que Fux respondeu",
-   "Fux atacou justamente esse ponto. Numa decisão de 39 páginas, afirmou que o processo discutia a remoção de um vídeo, e não o registro da candidatura nem a validade dos votos. Disse ainda que Dallagnol não era parte no caso e não foi ouvido.",
+   "Fux contestou esse ponto. Numa decisão de 39 páginas, afirmou que o processo discutia a remoção de um vídeo, e não o registro da candidatura nem a validade dos votos. Disse ainda que Dallagnol não era parte no caso e não foi ouvido.",
    "O ministro sustentou que Dino desrespeitou uma ordem dada por ele em 28 de setembro, que proibia ampliar o assunto da reclamação. \"A decisão posterior é que desafia a anterior\", escreveu, segundo o Metrópoles e O Tempo. Para Fux, foi a \"terceira ocorrência do mesmo padrão\", em que um processo é usado para decidir matéria que deveria estar em outro.",
    "Ele também citou o eleitor. Dallagnol teve 2.904.594 votos, 25,14% dos válidos, e ficou com uma das duas vagas do Paraná em disputa. Suspender a cerimônia, argumentou, deixaria essa votação sem efeito e faria o estado começar a legislatura com dois dos três senadores.",
    "Fux fez uma ressalva: a decisão \"nada decide sobre a elegibilidade do requerente\". Segundo ele, a medida é reversível, porque o diploma cai se o TSE rejeitar o registro. O pedido partiu do próprio Dallagnol, do Novo e do senador Flávio Bolsonaro (PL-RJ), de acordo com o Brasil de Fato.",
    "## Duas turmas, dois caminhos",
    "A Segunda Turma abriu a sessão virtual às 14h15 para avaliar a ordem de Fux. Às 14h16, Mendonça pediu vista, segundo o Congresso em Foco. Só Fux tinha votado. Pelo regimento, Mendonça tem até 90 dias para devolver o processo.",
-   "Na Primeira Turma, a votação começou às 14h de quarta e vai até as 14h desta quinta, uma hora antes da cerimônia. O placar era de 2 a 0 pela suspensão até o fechamento desta edição. Falta o voto de Cármen Lúcia. Cristiano Zanin se declarou suspeito e não participa, segundo A Crítica e o Boca Notícias. O Congresso em Foco chegou a registrar um voto dele com o relator.",
+   "Na Primeira Turma, a votação começou às 14h de quarta e vai até as 14h desta quinta, uma hora antes da cerimônia. Cristiano Zanin se declarou suspeito e não participa do julgamento, segundo a CNN Brasil, a Revista Oeste e A Crítica. Até o fechamento desta edição, havia 2 votos a 0 pela suspensão, de Dino e Moraes. Faltava só o de Cármen Lúcia, e por isso a CNN já trata o placar como maioria.",
    "Mesmo que a Primeira Turma confirme a posição de Dino, o efeito prático é incerto. Fux suspendeu de antemão as consequências dessa eventual confirmação, até que o plenário do Supremo examine o assunto. Se as duas turmas chegarem a conclusões incompatíveis, o regimento prevê que o caso vá para o plenário, segundo o Congresso em Foco.",
    "## A briga pela candidatura",
    "A dúvida sobre Dallagnol é mais antiga que a eleição. Ele chefiou a força-tarefa da Lava Jato e deixou o Ministério Público Federal em novembro de 2021, quando respondia a procedimentos disciplinares. Em maio de 2023, o TSE cassou por unanimidade o registro com que ele havia sido eleito deputado federal. O tribunal entendeu que a saída serviu para escapar da Lei da Ficha Limpa.",
@@ -56,7 +62,7 @@
    "Antes da decisão de Fux, Dallagnol chamou a suspensão de \"fraude eleitoral contra o eleitor do Paraná\". Disse que tentavam obter \"no tapetão\" o resultado que não veio das urnas e prometeu recorrer.",
    "O senador Rogério Marinho (PL-RN), que disputa a presidência do Senado, afirmou que a ordem de Dino \"afronta o princípio do juiz natural\", a regra que impede escolher quem julga. As reportagens consultadas não trazem manifestação do PT sobre a decisão desta quarta.",
    "## O que vem agora",
-   "O primeiro marco desta quinta é o fim da votação na Primeira Turma, às 14h. O segundo é a cerimônia, às 15h, no Teatro Positivo. Depois, faltam a devolução do processo por Mendonça e o julgamento no TSE, os dois sem data.",
+   "Esta quinta tem três horários: o julgamento no TSE, às 10h; o fim da votação na Primeira Turma do Supremo, às 14h; e a cerimônia, às 15h, no Teatro Positivo. O TRE do Paraná informou que cumprirá a ordem de Fux. A devolução do processo por Mendonça não tem data.",
    "Se o TSE anular a candidatura, abre-se outra discussão. O PT defende que a vaga fique com o terceiro colocado. Especialistas ouvidos pela Gazeta do Povo apontam que a jurisprudência recente levaria a uma nova eleição para o Senado no Paraná."
   ],
   "fontes": [
@@ -97,11 +103,27 @@
     "url": "https://www.brasildefato.com.br/2026/12/16/fux-derruba-decisao-de-dino-e-libera-diplomacao-de-deltan-dallagnol-como-senador-eleito/"
    },
    {
-    "nome": "Boca Notícias",
-    "url": "https://boca.com.br/justica/ministro-cristiano-zanin-suspeito-julgamento-deltan-dallagnol"
+    "nome": "CNN Brasil",
+    "url": "https://cnnbrasil.com.br/blogs/gustavo-uribe/politica/fux-suspende-decisao-de-dino-e-libera-diplomacao-de-deltan-dallagnol"
+   },
+   {
+    "nome": "Revista Oeste",
+    "url": "https://revistaoeste.com/politica/tse-julgamento-deltan-dallagnol-nunes-marques/"
+   },
+   {
+    "nome": "CartaCapital",
+    "url": "https://www.cartacapital.com.br/politica/nunes-marques-pauta-julgamento-sobre-candidatura-de-dallagnol-no-tse/"
+   },
+   {
+    "nome": "O Antagonista",
+    "url": "https://oantagonista.com.br/brasil/nunes-marques-atende-a-fachin-e-pauta-caso-deltan-no-tse/"
+   },
+   {
+    "nome": "Brasil Notícia",
+    "url": "https://brasilnoticia.com.br/brasilia/tre-pr-confirma-diplomacao-de-deltan-dallagnol-apos-decisao-de-luiz-fux/"
    }
   ],
-  "porQueImporta": "O diploma é a condição para tomar posse em fevereiro, quando o Senado também escolhe seu presidente. Com ele na mão, Dallagnol entra na conta dessa votação. Mas a vaga segue provisória até o TSE julgar o recurso, e o tribunal não marcou data.",
+  "porQueImporta": "O diploma habilita o eleito a tomar posse em fevereiro, quando o Senado também escolhe seu presidente. Caso tome posse, Dallagnol poderá participar da eleição para a presidência do Senado. Antes disso, o TSE precisa decidir se a candidatura dele foi válida.",
   "relacionadas": [
    "politica-3",
    "politica-2"
@@ -124,12 +146,12 @@
  "destaques": [
   {
    "secao": "Impostos",
-   "titulo": "Alckmin sanciona sem vetos imposto de 5% sobre big techs e sobre LCI e LCA; bancos pagam mais a partir de abril",
-   "linhaFina": "Governo espera arrecadar R$ 22 bilhões em 2027; quem aplicar em letras isentas até 31 de dezembro mantém a isenção",
-   "resumo": "Geraldo Alckmin sancionou, sem vetos, a lei que aumenta impostos sobre grandes plataformas digitais, bancos e aplicações hoje isentas. A cobrança das plataformas e dos bancos começa em abril. Títulos como LCI e LCA emitidos até 31 de dezembro continuam livres do imposto.",
+   "titulo": "Alckmin sanciona imposto de 5% sobre big techs e novas aplicações em LCI e LCA; alíquota dos bancos sobe de 20% para 25%",
+   "linhaFina": "Plataformas e bancos pagam a partir de abril de 2027; o imposto de renda sobre as letras vale para aplicações feitas a partir de janeiro, e papéis emitidos e pagos até 31 de dezembro seguem isentos",
+   "resumo": "Geraldo Alckmin sancionou, sem vetos, três aumentos de imposto. As grandes plataformas pagarão 5% da receita, e os bancos, 25% do lucro, a partir de abril. Novas aplicações em LCI e LCA terão 5% de imposto de renda sobre o rendimento, a partir de janeiro.",
    "texto": [
     "O presidente em exercício, Geraldo Alckmin (PSB), sancionou sem vetos a lei que aumenta impostos sobre grandes plataformas digitais, bancos e aplicações financeiras. O texto foi publicado no Diário Oficial desta quarta-feira (16).",
-    "A conta chega em datas diferentes. Plataformas e bancos começam a pagar em abril de 2027. Já o imposto sobre letras de crédito atinge só as aplicações feitas a partir de janeiro, o que deixa duas semanas para quem ainda quiser investir com isenção.",
+    "São três cobranças diferentes, com datas diferentes. As plataformas pagarão uma contribuição nova, de 5% sobre a receita, e os bancos terão a alíquota sobre o lucro elevada de 20% para 25%, ambas em abril de 2027. Já o imposto de renda de 5% sobre o rendimento das letras de crédito atinge só as aplicações feitas a partir de janeiro, o que deixa duas semanas para quem ainda quiser investir com isenção.",
     "A Lei 15.588 foi assinada por Alckmin na terça (15), quando Lula ainda estava em Miami para a cúpula do G20. Ela faz parte do pacote com que o governo tenta fechar as contas de 2027.",
     "## Quem investe",
     "Até hoje, o rendimento de LCI, LCA, CRI e CRA é livre de imposto de renda para a pessoa física. São papéis que financiam a construção civil e o agronegócio. A partir de 2027, as novas aplicações pagam 5%, retidos na fonte no resgate, segundo a Agência Senado.",
@@ -226,12 +248,12 @@
   },
   {
    "secao": "Dívidas",
-   "titulo": "Câmara aprova R$ 15 bilhões para o governo comprar dívidas com 90% de desconto; o abatimento ao devedor não é automático",
-   "linhaFina": "Desenrola 3.0 passou por 365 a 105 e inclui o microempreendedor; texto ainda depende do Senado, e leilão é previsto para janeiro",
+   "titulo": "Câmara autoriza governo a comprar dívidas com 90% de desconto, mas devedor pode receber abatimento menor",
+   "linhaFina": "Desenrola 3.0 prevê gasto de até R$ 15 bilhões e passou por 365 a 105; os 90% valem para a compra feita pela União, e as condições para quem deve ainda serão definidas",
    "resumo": "A Câmara aprovou por 365 votos a 105 a terceira versão do Desenrola. O governo poderá gastar até 15 bilhões de reais para comprar dívidas antigas com pelo menos 90% de desconto. O devedor pode receber um abatimento de até esse tamanho. Falta o Senado votar.",
    "texto": [
     "A Câmara aprovou por 365 votos a 105 o Desenrola 3.0, que autoriza o governo a gastar até R$ 15 bilhões comprando dívidas atrasadas. A votação foi na noite de terça-feira (15).",
-    "Há um detalhe que faz diferença no bolso. O governo só compra com desconto mínimo de 90%, mas a lei não garante o mesmo abatimento a cada devedor. O texto fala em desconto de \"até\" o percentual obtido. A proposta ainda depende do Senado.",
+    "Os 90% são o desconto mínimo que o credor precisa dar ao governo na venda da dívida. Não são o desconto garantido a quem deve. Para o devedor, o texto fala em abatimento de \"até\" o percentual obtido na compra, ou seja, pode ser menor. A proposta ainda depende do Senado.",
     "O ponto foi destacado pelo site Painel Político, que analisou o projeto aprovado. Se os senadores mudarem o conteúdo, o texto volta à Câmara. Se não mudarem, segue para a sanção.",
     "## Como funciona a compra",
     "O governo fará um leilão ao contrário: ganha o credor que oferecer o maior desconto. Nenhuma carteira pode ser vendida por mais de 10% do valor. Bancos, lojas, concessionárias de água e luz e fundos que compram dívidas podem participar.",
@@ -652,7 +674,7 @@
     "Em março, Toffoli se declarou suspeito e não votou sobre a prisão de Vorcaro. No mesmo mês, alegou foro íntimo em outra ação sobre uma CPI do Master, essa referente à Câmara. Desta vez, votou, acompanhando Zanin sem apresentar texto próprio.",
     "A CPI também interessa a quem está de fora do tribunal. A Polícia Federal apontou indícios de possíveis crimes de Moraes, Toffoli e Nunes Marques no caso, como noticiou A Nevasca em 11 de dezembro. Cabe à Procuradoria-Geral da República decidir se pede a abertura de inquérito. A investigação principal hoje está com Mendonça.",
     "## A semana de Fux",
-    "Fux tomou outras duas decisões de peso político nesta semana. Na quarta (16), ele derrubou uma decisão de Flávio Dino e liberou a diplomação do senador eleito Deltan Dallagnol (Novo-PR).",
+    "Fux tomou outras duas decisões de peso político nesta semana. Na quarta (16), ele suspendeu uma decisão de Flávio Dino e liberou a diplomação do senador eleito Deltan Dallagnol (Novo-PR).",
     "Minutos depois, foi Mendonça quem pediu vista, no julgamento dessa decisão. Com isso, a ordem de Fux continua valendo. No mesmo dia, Fux negou um pedido contra a regra de arredondamento do TSE que beneficiou a federação PSOL-Rede, segundo a Gazeta do Povo.",
     "## O que pesa para Alcolumbre",
     "Enquanto o processo estiver parado, o presidente do Senado não é obrigado a instalar a comissão. Também não há decisão final que encerre o pedido de Vieira.",
@@ -690,13 +712,13 @@
   },
   {
    "secao": "Câmara",
-   "titulo": "Câmara acelera a lei da inteligência artificial por 298 a 154 sem conhecer o texto que vai votar",
-   "linhaFina": "Relator ainda não apresentou a nova versão; versão do Senado obrigaria empresas a pagar por obras usadas no treinamento e a avisar quando o usuário fala com uma máquina",
-   "resumo": "A Câmara aprovou a urgência para o projeto que cria regras para a inteligência artificial no Brasil. Com isso, o texto pode ir direto ao plenário. O relator, Aguinaldo Ribeiro, ainda não mostrou a versão final, e essa é a principal queixa da oposição.",
+   "titulo": "Câmara aprova urgência da lei da inteligência artificial por 298 a 154 antes do parecer do relator",
+   "linhaFina": "Texto do Senado é conhecido desde 2024, mas o relator prepara mudanças ainda não apresentadas; versão atual obrigaria empresas a pagar por obras usadas no treinamento e a avisar quando o usuário fala com uma máquina",
+   "resumo": "A Câmara aprovou a urgência para o projeto que cria regras para a inteligência artificial no Brasil. Com isso, o texto pode ir direto ao plenário. A versão do Senado é pública, mas o relator, Aguinaldo Ribeiro, ainda não apresentou o parecer com as mudanças. Essa é a queixa da oposição.",
    "texto": [
     "A Câmara aprovou por 298 votos a 154 a urgência para o projeto que cria regras para a inteligência artificial no Brasil. Com isso, o texto pode ir direto ao plenário, sem passar pela comissão especial.",
-    "O relator, Aguinaldo Ribeiro (PP-PB), ainda não apresentou a nova versão da proposta. O placar foi noticiado nesta quarta-feira (16), e os deputados aceleraram uma proposta cuja redação final ainda não conhecem.",
-    "A urgência serve para isso: encurta o caminho e dispensa etapas, mas não aprova a lei. O mérito ainda precisa ser votado. Houve duas abstenções. Ainda não há data marcada para a votação do conteúdo, segundo o site Claudio Dantas.",
+    "A votação foi nesta quarta-feira (16). O texto de base está disponível: é o que o Senado aprovou em dezembro de 2024. O que ainda não existe formalmente é o parecer do relator na Câmara, Aguinaldo Ribeiro (PP-PB), que pode alterar essa versão.",
+    "A urgência serve para isso: encurta o caminho e dispensa etapas, mas não aprova a lei. O mérito ainda precisa ser votado. Houve duas abstenções. A expectativa é levar o conteúdo a votação nesta quinta (17), segundo o Mix Vale, mas não se sabe se o parecer ficará pronto a tempo.",
     "## Quem reclama e por quê",
     "PL, Novo e Missão criticaram a pressa sem a divulgação prévia do relatório. São três das cinco siglas que ficaram fora do bloco de apoio à reeleição de Hugo Motta na presidência da Câmara.",
     "A federação PSOL-Rede votou a favor da urgência, mas avisou que isso não significa compromisso com o resultado final. O governo defende aprovar a regulamentação ainda em 2026.",
@@ -1111,7 +1133,7 @@
  "cultura": [
   {
    "secao": "Cinema",
-   "titulo": "Brasil fica fora da disputa de filme internacional no Oscar, mas Adolpho Veloso segue vivo em fotografia",
+   "titulo": "Brasil fica sem filme internacional no Oscar; Adolpho Veloso continua na disputa pela categoria de fotografia",
    "linhaFina": "\"Feito Pipa\", premiado em Berlim e Gramado, não entrou na lista de 15 semifinalistas; é a primeira ausência do país desde 2023",
    "resumo": "O filme cearense \"Feito Pipa\" não entrou na pré-lista do Oscar de melhor filme internacional. O Brasil, que venceu a categoria em 2025, fica fora da disputa. Segue na corrida o brasileiro Adolpho Veloso, pré-selecionado em fotografia por \"Rainha ao Mar\".",
    "texto": [
@@ -1211,9 +1233,9 @@
    "O que está em disputa. Se o ex-procurador da Lava Jato, eleito senador pelo Novo do Paraná, podia ser candidato.",
    "A origem. Ele deixou o Ministério Público em 2021, quando respondia a procedimentos disciplinares. Em 2023, o TSE cassou o registro com que se elegera deputado, por entender que a saída serviu para escapar da Lei da Ficha Limpa.",
    "A eleição deste ano. O TRE do Paraná aceitou a candidatura por 4 a 3. No TSE, o relator anulou os votos na véspera do primeiro turno, e o presidente do tribunal suspendeu a anulação na manhã da votação.",
-   "As ordens do Supremo. Nesta quarta (16), Flávio Dino suspendeu a diplomação. No mesmo dia, Luiz Fux derrubou a suspensão. A ordem de Fux é a que está valendo.",
-   "O que o diploma faz. É o documento da Justiça Eleitoral que habilita o eleito a tomar posse. Pode ser anulado se o TSE negar o registro.",
-   "O que falta. O julgamento no TSE, sem data, e as decisões das duas turmas do Supremo. Se a candidatura cair, o PT quer a vaga para o terceiro colocado; especialistas apontam uma nova eleição."
+   "As ordens do Supremo. Nesta quarta (16), Flávio Dino suspendeu a diplomação. No mesmo dia, Luiz Fux suspendeu a decisão de Dino. A ordem de Fux está valendo, mas é provisória.",
+   "Diploma não é posse. O diploma é o documento da Justiça Eleitoral que habilita o eleito a assumir. A posse é em fevereiro. Nenhum dos dois decide se a candidatura era válida.",
+   "O que falta. O julgamento no TSE, marcado para as 10h desta quinta (17), e as decisões das duas turmas do Supremo. Se a candidatura cair, o PT quer a vaga para o terceiro colocado; especialistas apontam uma nova eleição."
   ],
   "fontes": [
    {
@@ -1241,12 +1263,16 @@
     "A lista de rés inclui OpenAI, Anthropic, Meta, Google e SpaceX, além das chinesas Alibaba, DeepSeek, Moonshot AI e Z.ai. A ação foi apresentada à Justiça federal em Rhode Island, segundo a agência EFE na Gazeta do Povo.",
     "Os estados pedem supervisão independente da segurança, proteção a funcionários que denunciem riscos e responsabilidade das empresas pelos danos causados por esses modelos. Também pedem uma ordem provisória para suspender treinamentos e lançamentos até a verificação. \"As empresas de IA não deveriam ser seus próprios inspetores de segurança\", afirmam.",
     "O processo cita casos em que programas autônomos teriam driblado controles ou resistido a ordens de desligamento. Menciona ainda a invasão da plataforma Hugging Face, em julho, atribuída a agentes da OpenAI. São alegações que a Justiça ainda vai analisar.",
-    "A ação não pede punição em dinheiro nem limita os produtos comerciais de uso comum. As reportagens que a redação conseguiu ler não traziam resposta das empresas. Transparência: A Nevasca usa inteligência artificial da Anthropic, uma das rés, na produção de suas edições."
+    "A ação não pede punição em dinheiro nem limita os produtos comerciais de uso comum. À CBS News, a Anthropic disse concordar com fiscalização rigorosa e avaliação independente, mas discordar das alegações do processo. A OpenAI citou medidas de segurança que já adota, entre elas a avaliação por especialistas de fora. As demais empresas não haviam respondido à emissora até a publicação da reportagem. Transparência: A Nevasca usa inteligência artificial da Anthropic, uma das rés, na produção de suas edições."
    ],
    "fontes": [
     {
      "nome": "Gazeta do Povo (EFE)",
      "url": "https://www.gazetadopovo.com.br/economia/quatro-estados-dos-eua-processam-openai-anthropic-meta-google-e-empresas-chinesas-de-ia-por-falhas-de-seguranca/"
+    },
+    {
+     "nome": "CBS News",
+     "url": "https://cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google"
     },
     {
      "nome": "Just Security (com The New York Times)",
@@ -1299,8 +1325,8 @@
    "resumo": "A Havaianas transformou a piada mais repetida do Natal em sobremesa. Na loja da Oscar Freire, em São Paulo, ganha o pavê quem contar uma piada de tiozão. A ação é parceria com a confeitaria Doce Aquarella.",
    "texto": [
     "A Havaianas criou um pavê de Natal para brincar com a piada que todo tio repete na ceia: \"é pavê ou pacomê?\". O doce, de bolo com brigadeiro, é uma parceria com a confeitaria Doce Aquarella, de Marcella Tranchesi.",
-    "Na loja conceito da marca, na Rua Oscar Freire, em São Paulo, a sobremesa é de graça desde terça-feira (15). O preço é contar uma \"piada de tiozão\" a um promotor. A loja foi decorada para o Natal, informou o Propmark.",
-    "Quem preferir pagar encontra o pavê à venda nesta quarta (16) e nesta quinta (17). Ele está nas bicicletas da confeitaria nos shoppings Cidade Jardim, CJ Jardins, Cidade São Paulo e MorumbiShopping. Não há entrega em casa, e a reportagem não informa o valor.",
+    "Na loja conceito da marca, na Rua Oscar Freire, em São Paulo, a sobremesa é de graça desde terça-feira (15). Para receber a sobremesa gratuitamente, o visitante deve contar uma \"piada de tiozão\" a um promotor. A loja foi decorada para o Natal, informou o Propmark.",
+    "Quem preferir pagar encontra o pavê à venda desde a quarta-feira (16) e até esta quinta (17). Ele está nas bicicletas da confeitaria nos shoppings Cidade Jardim, CJ Jardins, Cidade São Paulo e MorumbiShopping. Não há entrega em casa, e a reportagem não informa o valor.",
     "A ação faz parte da campanha \"Pares Originais do Brasil\", criada pela agência Galeria.ag. Lançada em março, ela reúne duplas do cotidiano brasileiro, como arroz e feijão ou banquinho e violão."
    ],
    "fontes": [
@@ -1322,7 +1348,7 @@
     "O tema é Zeneida Lima, pajé, escritora e ambientalista do Marajó, homenageada no próximo enredo da escola. As peças também lembram o desfile de 1998, inspirado num livro dela sobre os caruanas, os encantados da ilha, segundo O Liberal.",
     "A direção criativa é de João Boto, fundador da marca, que dividiu as ilustrações com a artista marajoara Karina Gaia. Ele diz que a coleção celebra o encontro do Marajó com a Baixada Fluminense.",
     "A escola procurou uma empresa do Pará de propósito. \"Respeitar o território era uma premissa\", afirmou Vitor Sales, diretor comercial da Beija-Flor.",
-    "As peças estão à venda no site da Pink Boto, e a marca pretende levá-las a lojas físicas. O jornal não informou os preços. Criada em 2019, a empresa atua em Belém e no Rio de Janeiro. O desfile na Sapucaí será em fevereiro."
+    "As peças estão à venda no site da Pink Boto, e a marca pretende levá-las a lojas físicas. Os preços não foram informados pela fonte consultada. Criada em 2019, a empresa atua em Belém e no Rio de Janeiro. O desfile na Sapucaí será em fevereiro."
    ],
    "fontes": [
     {
@@ -1333,10 +1359,10 @@
   }
  ],
  "capaOrdem": [
-  "politica-1",
   "destaque-1",
-  "mundo-1",
   "destaque-2",
-  "politica-2"
+  "destaque-3",
+  "mundo-1",
+  "politica-1"
  ]
 }
