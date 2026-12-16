@@ -6,7 +6,7 @@
   {
    "rotulo": "Dólar",
    "valor": "R$ 5,776",
-   "nota": "Fechamento de quarta (16/12), alta de 0,08% sobre os R$ 5,771 de terça (BPMoney e SpaceMoney)"
+   "nota": "Fechamento de quarta (16/12), alta de 0,08% (BPMoney)"
   },
   {
    "rotulo": "Ibovespa",
@@ -248,7 +248,7 @@
   },
   {
    "secao": "Dívidas",
-   "titulo": "Câmara autoriza governo a comprar dívidas com 90% de desconto, mas devedor pode receber abatimento menor",
+   "titulo": "Câmara aprova proposta para governo comprar dívidas com desconto de pelo menos 90%; abatimento ao devedor pode ser menor",
    "linhaFina": "Desenrola 3.0 prevê gasto de até R$ 15 bilhões e passou por 365 a 105; os 90% valem para a compra feita pela União, e as condições para quem deve ainda serão definidas",
    "resumo": "A Câmara aprovou por 365 votos a 105 a terceira versão do Desenrola. O governo poderá gastar até 15 bilhões de reais para comprar dívidas antigas com pelo menos 90% de desconto. O devedor pode receber um abatimento de até esse tamanho. Falta o Senado votar.",
    "texto": [
