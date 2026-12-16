@@ -21,5 +21,17 @@
     "foto": "img/autor/hil-zapf.png",
     "fotoPosicao": "50% 0%",
     "rosto": "img/autor/hil-zapf.png"
+  },
+  {
+    "nome": "Pr. Jeferson A. Pereira",
+    "coluna": "SFS – Sexta-feira Santa",
+    "periodicidade": "",
+    "bio": [
+      "Pastor Presbiteriano e Teólogo. Casado com Andréia, pai do Andrei e da Laura Vick. Serve ao Senhor e ao povo na Igreja Presbiteriana de Tupã-SP."
+    ],
+    "foto": "img/autor/jeferson-pereira.jpg",
+    "fotoPosicao": "50% 20%",
+    "rosto": "img/autor/jeferson-pereira-rosto.jpg",
+    "fotoLado": "esquerda"
   }
 ]
