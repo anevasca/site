@@ -116,6 +116,14 @@ números que vêm das fontes citadas, nunca estimados.
 **Só muda quando o Junior mandar o texto dele mesmo.** Nenhuma IA gera ou edita esta coluna
 por conta própria.
 
+### `colunistas.json` — perfil de cada colunista
+
+Um item por colunista: `nome`, `coluna`, `periodicidade`, `bio` (lista de frases), `foto`,
+`fotoPosicao` e `rosto`. O `build.py` gera sozinho `/colunistas/` e a página de cada um em
+`/colunista/<nome-sem-acento>/` (ex.: `/colunista/hil-zapf/`), com as colunas dele da mais nova
+para a mais antiga. Coluna de outro autor em `colunas.json` precisa do campo `autor` com o mesmo
+`nome` daqui. Coluna sem `autor` é do Doido Neves.
+
 ## 3. Como entregar
 
 - Devolva o JSON completo e válido (sem comentários, sem `...`, sem campos truncados).
