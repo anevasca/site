@@ -1,0 +1,25 @@
+[
+  {
+    "nome": "Doido Neves",
+    "coluna": "O Doido Sensato",
+    "periodicidade": "Coluna semanal · publicada às quartas-feiras",
+    "bio": [
+      "Publicitário, designer e gamer. Metaleiro aposentado e fã de Tolkien.",
+      "Editor-chefe e CEO do A Nevasca. Marido, pai e pecador em estado de regeneração!"
+    ],
+    "foto": "img/autor/doido-neves.jpg",
+    "fotoPosicao": "50% 12%",
+    "rosto": "img/autor/doido-neves-rosto.jpg"
+  },
+  {
+    "nome": "Hil Zapf",
+    "coluna": "Além do Código",
+    "periodicidade": "Coluna mensal",
+    "bio": [
+      "Desenvolvedor de software, escreve sobre IA e tecnologia. Criador do Devotio e do Neon Maze."
+    ],
+    "foto": "img/autor/hil-zapf.png",
+    "fotoPosicao": "50% 0%",
+    "rosto": "img/autor/hil-zapf.png"
+  }
+]

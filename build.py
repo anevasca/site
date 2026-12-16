@@ -334,25 +334,79 @@ def corpo(artigo):
     return "".join(blocos)
 
 
-def outras_colunas(pid):
-    """Lista estática (links reais /m/coluna-...) das outras colunas de O Doido Sensato,
-    da mais nova para a mais antiga, para o leitor maratonar sem depender de JavaScript."""
+# ---------- Colunistas: uma página por autor (/colunista/<slug>/), no modelo da Revista Oeste ----------
+# Perfis em colunistas.json (nome, coluna, periodicidade, bio, foto). Coluna sem "autor" é do Doido Neves.
+# Autor que aparece em colunas.json sem perfil ganha página do mesmo jeito, com o básico da coluna.
+AUTOR_PADRAO, COLUNA_PADRAO = "Doido Neves", "O Doido Sensato"
+POR_PAGINA = 10
+MESES_CURTOS = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
+
+
+def slug(texto):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", str(texto or "")).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-") or "colunista"
+
+
+def autor_de(c):
+    return c.get("autor") or AUTOR_PADRAO
+
+
+def ler_colunas():
     if not os.path.exists("colunas.json"):
+        return []
+    return sorted(json.load(open("colunas.json", encoding="utf-8")), key=lambda c: c.get("data", ""), reverse=True)
+
+
+def ler_colunistas(colunas=None):
+    """Perfis de colunistas.json + um perfil básico para quem só aparece em colunas.json."""
+    perfis = json.load(open("colunistas.json", encoding="utf-8")) if os.path.exists("colunistas.json") else []
+    nomes = {p["nome"] for p in perfis}
+    for c in reversed(colunas if colunas is not None else ler_colunas()):
+        if autor_de(c) not in nomes:
+            nomes.add(autor_de(c))
+            perfis.append({"nome": autor_de(c), "coluna": c.get("secao") or "", "bio": [],
+                           "foto": c.get("foto") or "", "rosto": c.get("foto") or ""})
+    for p in perfis:
+        p["slug"] = slug(p["nome"])  # o endereço sai sempre do nome (o app da capa faz a mesma conta)
+    return perfis
+
+
+def perfil_de(nome, perfis):
+    return next((p for p in perfis if p["nome"] == nome), {"nome": nome, "slug": slug(nome), "coluna": "", "bio": []})
+
+
+def url_colunista(p, n=1):
+    return f"/colunista/{p['slug']}/" + (f"pagina/{n}/" if n > 1 else "")
+
+
+def data_curta(d):
+    try:
+        a, m, dd = d.split("-")
+        return f"{int(dd)} {MESES_CURTOS[int(m) - 1]} {a}"
+    except Exception:
         return ""
-    lista = sorted(json.load(open("colunas.json", encoding="utf-8")),
-                   key=lambda c: c.get("data", ""), reverse=True)
+
+
+def outras_colunas(pid, autor=AUTOR_PADRAO):
+    """Lista estática (links reais /m/coluna-...) das outras colunas do mesmo colunista,
+    da mais nova para a mais antiga, com link para a página do colunista."""
+    lista = ler_colunas()
+    if not lista:
+        return ""
+    p = perfil_de(autor, ler_colunistas(lista))
     itens = []
     for c in lista:
-        if "coluna-" + c["id"] == pid:
+        if "coluna-" + c["id"] == pid or autor_de(c) != autor:
             continue
         d = c.get("data", "").split("-")
         data_br = f"{d[2]}/{d[1]}/{d[0]}" if len(d) == 3 else ""
         itens.append(f'<li><span>{e(data_br)}</span>'
                      f'<a href="/m/coluna-{e(c["id"])}.html">{e(c["titulo"])}</a></li>')
-    saida = ""
-    if itens:
-        saida += ('<section class="secao mais-edicao"><h3>Leia também: outras colunas de O Doido Sensato</h3>'
-                  f'<ul class="lista-ed">{"".join(itens)}</ul></section>')
+    saida = ('<section class="secao mais-edicao">'
+             + (f'<h3>Leia também: outras colunas de {e(p.get("coluna") or p["nome"])}</h3>'
+                f'<ul class="lista-ed">{"".join(itens)}</ul>' if itens else "")
+             + f'<a class="mais-secao" href="{url_colunista(p)}">Todas as colunas de {e(p["nome"])} →</a></section>')
     if os.path.exists("especiais.json"):
         esp = sorted(json.load(open("especiais.json", encoding="utf-8")),
                      key=lambda x: x.get("data", ""), reverse=True)
@@ -380,6 +434,27 @@ def relacionadas(artigo, pid):
         x = ed[{"destaque": "destaques"}.get(base, base)][int(n) - 1] if base else ed[c]
         links.append(f'<a href="/m/ed-{data}-{c}.html">{e(x["titulo"])}</a>')
     return f'<div class="fontes">Leia também nesta edição: {"; ".join(links)}</div>'
+
+
+def montar(template, meta, data_artigo):
+    """Põe os metadados no molde, o OneSignal/AdSense, o <base> e a rota do app no <body>."""
+    html_pagina = CARD_HEAD.sub(lambda _: meta, template, count=1)
+    onesignal = ('\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2999691612248366" crossorigin="anonymous"></script>\n'
+                 '<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>\n'
+                 '<script>\n'
+                 '  window.OneSignalDeferred = window.OneSignalDeferred || [];\n'
+                 '  OneSignalDeferred.push(async function(OneSignal) {\n'
+                 '    await OneSignal.init({\n'
+                 '      appId: "c974da5a-5696-4663-8c14-ebee37f06c22",\n'
+                 '      notifyButton: { enable: false },\n'
+                 '      allowLocalhostAsSecureOrigin: false,\n'
+                 '    });\n'
+                 '  });\n'
+                 '</script>')
+    html_pagina = html_pagina.replace("</head>", onesignal + "\n</head>", 1)
+    html_pagina = html_pagina.replace("<head>", '<head>\n<base href="/">', 1)
+    html_pagina = html_pagina.replace("<body>", f'<body data-artigo="{e(data_artigo)}">', 1)
+    return html_pagina
 
 
 def pagina(template, pid, titulo, desc, img, artigo, rotulo, data):
@@ -410,36 +485,175 @@ def pagina(template, pid, titulo, desc, img, artigo, rotulo, data):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{url}">
 <script type="application/ld+json">{jsonld}</script>"""
-    html_pagina = CARD_HEAD.sub(lambda _: meta, template, count=1)
-    onesignal = ('\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2999691612248366" crossorigin="anonymous"></script>\n'
-                 '<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>\n'
-                 '<script>\n'
-                 '  window.OneSignalDeferred = window.OneSignalDeferred || [];\n'
-                 '  OneSignalDeferred.push(async function(OneSignal) {\n'
-                 '    await OneSignal.init({\n'
-                 '      appId: "c974da5a-5696-4663-8c14-ebee37f06c22",\n'
-                 '      notifyButton: { enable: false },\n'
-                 '      allowLocalhostAsSecureOrigin: false,\n'
-                 '    });\n'
-                 '  });\n'
-                 '</script>')
-    html_pagina = html_pagina.replace("</head>", onesignal + "\n</head>", 1)
-    html_pagina = html_pagina.replace("<head>", '<head>\n<base href="/">', 1)
-    html_pagina = html_pagina.replace("<body>", f'<body data-artigo="{e(pid)}">', 1)
+    html_pagina = montar(template, meta, pid)
     linha_fina = f'<p class="fina">{e(deck)}</p>' if deck else ""
     texto_assinatura = f'<p class="assinatura">{e(autoria or "Da redação")} · {e(data)}</p>'
+    migalha = '<p class="migalha"><a href="/">Capa</a></p>'
     if pid.startswith("coluna-"):
+        p = perfil_de(autoria, ler_colunistas())
+        texto_assinatura = (f'<p class="assinatura">Por <a href="{url_colunista(p)}"><strong>{e(autoria)}</strong></a>'
+                            f' · {e(data)}</p>')
+        migalha = (f'<p class="migalha"><a href="/">Capa</a> › <a href="/colunistas/">Colunistas</a> › '
+                   f'<a href="{url_colunista(p)}">{e(autoria)}</a></p>')
         assinatura = (f'<div class="autor"><img src="/{e(artigo.get("foto") or "img/autor/doido-neves-rosto.jpg")}" alt="{e(autoria or "Doido Neves")}" '
                       f'width="56" height="56">{texto_assinatura}</div>')
     else:
         assinatura = texto_assinatura
-    conteudo = (f'<article class="artigo-pag"><p class="migalha"><a href="/">Capa</a></p>'
+    conteudo = (f'<article class="artigo-pag">{migalha}'
                 f'<p class="kicker">{e(rotulo)}</p><h1>{e(titulo)}</h1>{linha_fina}'
                 f'{assinatura}'
                 f'{figura(artigo.get("imagem"))}<div class="corpo">{corpo(artigo)}</div>{video(artigo.get("video"))}{relacionadas(artigo, pid)}</article>')
     if pid.startswith("coluna-"):
-        conteudo += outras_colunas(pid)
+        conteudo += outras_colunas(pid, autoria)
     return substituir_conteudo(html_pagina, conteudo)
+
+
+
+CSS_COLUNISTA = ('<style>'
+    '.col-topo{display:grid;grid-template-columns:180px 1fr;gap:24px;align-items:center;background:var(--azul);color:#f5f1e6;padding:20px;margin:8px 0 32px}'
+    '.col-topo img{width:100%;aspect-ratio:4/5;object-fit:cover;border:2px solid #d9d6cc;display:block}'
+    '.col-topo .col-kicker{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.14em;color:#e6c995;margin:0 0 6px}'
+    '.col-topo h1{font-family:var(--titulo);font-size:36px;font-weight:900;line-height:1.1;margin:0 0 6px;color:#fff}'
+    '.col-topo .col-meta{font:600 13px var(--sans);color:#b8c2d6;margin:0 0 12px}'
+    '.col-topo .col-bio{font-size:16.5px;color:#e8e3d4;margin:0 0 6px}'
+    '.col-pubs>h2{font:800 13px var(--sans);text-transform:uppercase;letter-spacing:.14em;border-top:3px solid var(--linha-forte);padding-top:10px;margin:0 0 4px}'
+    '.pub{display:grid;grid-template-columns:300px 1fr;gap:22px;padding:20px 0;border-bottom:1px solid var(--linha);align-items:start}'
+    '.pub-img img{width:100%;aspect-ratio:1200/630;object-fit:cover;display:block;background:var(--fundo-box)}'
+    '.pub-autor{font:700 12px var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--acento);margin:0 0 6px}'
+    '.pub h3{font-family:var(--titulo);font-size:24px;font-weight:800;line-height:1.2;margin:0 0 8px}'
+    '.pub-fina{color:var(--cinza);margin:0 0 8px;font-size:16px}'
+    '.pub-data{font:600 12.5px var(--sans);color:var(--cinza);margin:0}'
+    '.col-paginas{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;font:700 14px var(--sans);margin:28px 0 40px}'
+    '.col-paginas a,.col-paginas b{padding:6px 12px;border:1px solid var(--linha)}'
+    '.col-paginas b{background:var(--azul);color:#fff;border-color:var(--azul)}'
+    '@media(max-width:700px){.col-topo{grid-template-columns:110px 1fr;gap:14px;padding:14px}.col-topo h1{font-size:26px}'
+    '.pub{grid-template-columns:1fr;gap:10px}}'
+    '</style>')
+
+
+def pagina_colunista(template, p, colunas, imgs, n, total):
+    """Página do colunista no modelo da Revista Oeste: cabeçalho com foto, nome e bio;
+    depois as publicações dele, da mais nova para a mais antiga, 10 por página."""
+    url = BASE + url_colunista(p, n)
+    foto = p.get("foto") or p.get("rosto") or "og.png"
+    bio = " ".join(p.get("bio") or [])
+    desc = resumo(bio or f"Colunas de {p['nome']} n'A Nevasca.")
+    titulo = f"{p['nome']} — Colunista" + (f" (página {n})" if n > 1 else "")
+    schema = {"@context": "https://schema.org", "@type": "ProfilePage", "url": url,
+              "mainEntity": {"@type": "Person", "name": p["nome"], "image": f"{BASE}/{foto}",
+                             "description": bio, "url": BASE + url_colunista(p)}}
+    jsonld = json.dumps(schema, ensure_ascii=False).replace("<", "\\u003c")
+    meta = f"""<title>{e(titulo)} — A Nevasca</title>
+<meta name="description" content="{e(desc)}">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="A Nevasca">
+<meta property="og:title" content="{e(p['nome'])} — Colunista d'A Nevasca">
+<meta property="og:description" content="{e(desc)}">
+<meta property="og:image" content="{BASE}/{e(foto)}">
+<meta property="og:url" content="{url}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="{url}">
+<script type="application/ld+json">{jsonld}</script>"""
+    html_pagina = montar(template, meta, "colunista-" + p["slug"])
+    coluna = p.get("coluna") or ""
+    bio_html = "".join(f'<p class="col-bio">{e(b)}</p>' for b in p.get("bio") or [])
+    kicker = f'<p class="col-kicker">{e(coluna)}</p>' if coluna else ""
+    periodo = f'<p class="col-meta">{e(p["periodicidade"])}</p>' if p.get("periodicidade") else ""
+    posicao = e(p.get("fotoPosicao") or "50% 20%")
+    topo = (f'<header class="col-topo"><img src="/{e(foto)}" alt="{e(p["nome"])}" style="object-position:{posicao}">'
+            f'<div>{kicker}<h1>{e(p["nome"])}</h1>{periodo}{bio_html}</div></header>')
+    pubs = []
+    for c in colunas[(n - 1) * POR_PAGINA: n * POR_PAGINA]:
+        link = f'/m/coluna-{e(c["id"])}.html'
+        img = imgs.get(c["id"]) or foto
+        secao = c.get("secao") or coluna or COLUNA_PADRAO
+        fina = c.get("linhaFina") or ""
+        if fina.startswith(secao + " ·"):
+            fina = ""  # linha fina que só repete "Coluna · Autor"
+        pubs.append(f'<article class="pub"><a class="pub-img" href="{link}"><img src="/{e(img)}" alt="" loading="lazy"></a>'
+                    f'<div><p class="pub-autor"><a href="{url_colunista(p)}">{e(p["nome"])}</a> · {e(secao)}</p>'
+                    f'<h3><a href="{link}">{e(c["titulo"])}</a></h3>'
+                    + (f'<p class="pub-fina">{e(fina)}</p>' if fina else "") +
+                    f'<p class="pub-data">{e(data_curta(c.get("data", "")))}</p></div></article>')
+    if not pubs:
+        pubs.append('<p class="pub-fina" style="padding:20px 0">Em breve, as colunas aparecem aqui.</p>')
+    paginas = ""
+    if total > 1:
+        partes = []
+        if n > 1:
+            partes.append(f'<a href="{url_colunista(p, n - 1)}">← Anterior</a>')
+        for i in range(1, total + 1):
+            partes.append(f"<b>{i}</b>" if i == n else f'<a href="{url_colunista(p, i)}">{i}</a>')
+        if n < total:
+            partes.append(f'<a href="{url_colunista(p, n + 1)}">Próximo →</a>')
+        paginas = f'<nav class="col-paginas" aria-label="Páginas">{"".join(partes)}</nav>'
+    conteudo = (f'{CSS_COLUNISTA}<div class="colunista-pag">'
+                f'<p class="migalha"><a href="/">Capa</a> › <a href="/colunistas/">Colunistas</a> › {e(p["nome"])}</p>'
+                f'{topo}<section class="col-pubs"><h2>Publicações</h2>{"".join(pubs)}</section>{paginas}</div>')
+    return substituir_conteudo(html_pagina, conteudo)
+
+
+
+SILHUETA = ('<article class="colp-card vaga"><div class="colp-foto silhueta"><svg viewBox="0 0 120 120" aria-hidden="true">'
+            '<circle cx="60" cy="42" r="26" fill="#8c8576"/><path d="M14 118c0-28 20-46 46-46s46 18 46 46z" fill="#8c8576"/>'
+            '</svg></div><h2 class="colp-nome">Em breve</h2><p class="colp-bio">Espaço reservado para o próximo colunista.</p></article>')
+CSS_LISTA_COLUNISTAS = ('<style>.colp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin:24px 0 40px}'
+    '.colp-card{background:var(--azul);color:#f5f1e6;padding:18px}.colp-card.vaga{background:#f1eee4;color:#121212;border:1px solid #d9d6cc}'
+    '.colp-foto{display:block;aspect-ratio:4/3;overflow:hidden;border:2px solid #d9d6cc;margin-bottom:14px;background:#e6e1d4}'
+    '.colp-foto img{width:100%;height:100%;object-fit:cover;display:block}.colp-foto.silhueta{display:flex;align-items:center;justify-content:center}'
+    '.colp-foto.silhueta svg{width:45%;height:auto}.colp-kicker{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.14em;color:#e6c995;margin:0 0 6px}'
+    '.colp-nome{font-family:var(--titulo);font-size:24px;font-weight:900;margin:0 0 6px;line-height:1.15}.colp-nome a{color:#fff;text-decoration:none}'
+    '.colp-meta{font:600 12px var(--sans);color:#b8c2d6;margin:0 0 10px}.colp-bio{font-size:15px;color:#e8e3d4;margin:0 0 8px}'
+    '.colp-card.vaga .colp-bio{color:#5a5a5a}.colp-tag{display:inline-block;font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.1em;'
+    'background:#e6c995;color:#1b2a44;padding:3px 8px;margin-top:4px}</style>')
+
+
+def pagina_lista_colunistas(template, perfis):
+    """/colunistas/: um quadro por colunista (foto, coluna, periodicidade, bio) e dois quadros "Em breve"."""
+    url = f"{BASE}/colunistas/"
+    meta = f"""<title>Colunistas — A Nevasca</title>
+<meta name="description" content="Opiniões assinadas, com periodicidade própria de cada coluna.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="A Nevasca">
+<meta property="og:title" content="Colunistas d'A Nevasca">
+<meta property="og:description" content="Opiniões assinadas, com periodicidade própria de cada coluna.">
+<meta property="og:image" content="{BASE}/og.png">
+<meta property="og:url" content="{url}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="{url}">"""
+    cards = []
+    for p in perfis:
+        u = url_colunista(p)
+        kicker = f'<p class="colp-kicker">{e(p["coluna"])}</p>' if p.get("coluna") else ""
+        periodo = f'<p class="colp-meta">{e(p["periodicidade"])}</p>' if p.get("periodicidade") else ""
+        bio = "".join(f'<p class="colp-bio">{e(b)}</p>' for b in p.get("bio") or [])
+        cards.append(f'<article class="colp-card"><a class="colp-foto" href="{u}"><img src="/{e(p.get("foto") or "og.png")}" '
+                     f'alt="{e(p["nome"])}" style="object-position:{e(p.get("fotoPosicao") or "50% 20%")}"></a>{kicker}'
+                     f'<h2 class="colp-nome"><a href="{u}">{e(p["nome"])}</a></h2>{periodo}{bio}'
+                     f'<p style="margin:10px 0 0"><a class="colp-tag" href="{u}">Ver as colunas →</a></p></article>')
+    conteudo = (f'{CSS_LISTA_COLUNISTAS}<p class="migalha"><a href="/">Capa</a> › Colunistas</p>'
+                '<header class="cab-secao"><h1>Colunistas</h1><p>Opiniões assinadas, com periodicidade própria de cada coluna.</p></header>'
+                f'<section class="colp-grid">{"".join(cards)}{SILHUETA}{SILHUETA}</section>')
+    return substituir_conteudo(montar(template, meta, "colunistas-pag"), conteudo)
+
+
+def gerar_colunistas(template, colunas, imgs, urls):
+    """Escreve /colunistas/ e /colunista/<slug>/index.html (e /pagina/N/) de cada colunista. Apaga as antigas antes,
+    para não sobrar página de colunista que saiu ou mudou de endereço."""
+    import shutil
+    shutil.rmtree("colunista", ignore_errors=True)
+    perfis = ler_colunistas(colunas)
+    os.makedirs("colunistas", exist_ok=True)
+    Path("colunistas/index.html").write_text(pagina_lista_colunistas(template, perfis), encoding="utf-8")
+    urls.append((f"{BASE}/colunistas/", colunas[0]["data"] if colunas else datetime.date.today().isoformat()))
+    for p in perfis:
+        dele = [c for c in colunas if autor_de(c) == p["nome"]]
+        total = max(1, -(-len(dele) // POR_PAGINA))
+        for n in range(1, total + 1):
+            pasta = Path("colunista") / p["slug"] / (f"pagina/{n}" if n > 1 else "")
+            pasta.mkdir(parents=True, exist_ok=True)
+            (pasta / "index.html").write_text(pagina_colunista(template, p, dele, imgs, n, total), encoding="utf-8")
+            urls.append((BASE + url_colunista(p, n), dele[0]["data"] if dele else datetime.date.today().isoformat()))
 
 
 def ultimas_estatico(data):
@@ -600,6 +814,7 @@ def main():
             img = (u.get("imagem") or {}).get("arquivo") or cartao(pid, u["titulo"], "Últimas notícias · " + u.get("secao", ""), data)
             open(f"m/{pid}.html", "w", encoding="utf-8").write(pagina(template, pid, u["titulo"], d, img, u, "Últimas notícias · " + u.get("secao", ""), data))
             urls.append((f"{BASE}/m/{pid}.html", data)); n += 1
+    imgs_colunas = {}
     if os.path.exists("colunas.json"):
         for c in json.load(open("colunas.json", encoding="utf-8")):
             pid = "coluna-" + c["id"]
@@ -609,8 +824,10 @@ def main():
             d = c.get("linhaFina") or (c.get("texto") or [""])[0]
             foto_c = c.get("foto") if autor_c != "Doido Neves" else None
             img = cartao(pid, c["titulo"], f"{secao_c} · {autor_c}", c.get("data", ""), autor_c, secao_c, foto_c)
+            imgs_colunas[c["id"]] = img
             open(f"m/{pid}.html", "w", encoding="utf-8").write(pagina(template, pid, t, d, img, c, f"{secao_c} · Opinião", c.get("data", "")))
             urls.append((f"{BASE}/m/{pid}.html", c.get("data", hoje_iso))); n += 1
+    gerar_colunistas(template, ler_colunas(), imgs_colunas, urls)
     # Apaga cartões que nenhuma página usa mais (títulos corrigidos)
     for f in glob.glob("cartoes/*.jpg"):
         if Path(f).as_posix() not in USADOS:
