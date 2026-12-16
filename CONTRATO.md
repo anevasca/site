@@ -132,6 +132,10 @@ Colunistas e o que pôr na coluna (`autor` e `foto` exatamente assim):
 - Hil Zapf: `foto` `img/autor/hil-zapf.png`.
 - Pr. Jeferson A. Pereira: `foto` `img/autor/jeferson-pereira.jpg` (página `/colunista/jeferson-a-pereira/`).
   `secao`: `SFS – Sexta-feira Santa`.
+  Na coluna de 18/12/2026 ("De quem você é filho?"), ponha a foto do Natal dele logo depois do
+  parágrafo da frase "Eu pensei que todo mundo fosse filho de Papai Noel.", com `ilustracoes`
+  (mesmo formato das matérias; `apos` é o número desse parágrafo em `texto`, contando do 1):
+  `"ilustracoes": [{"apos": N, "fotos": [{"arquivo": "img/2026-12-18-coluna-jeferson-natal.jpg", "legenda": "O pequeno Jeferson em um Natal feliz"}]}]`.
 
 ## 3. Como entregar
 
