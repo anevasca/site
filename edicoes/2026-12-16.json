@@ -2,7 +2,7 @@
   "data": "2026-12-16",
   "dataExtenso": "Quarta-feira, 16 de dezembro de 2026",
   "numero": 29,
-  "atualizadoEm": "15/12/2026 23:01",
+  "atualizadoEm": "15/12/2026 23:02",
   "indicadores": [
     {
       "rotulo": "Dólar",
@@ -1448,13 +1448,13 @@
       "imagem": {
         "arquivo": "img/ed-2026-12-16/marketing-1.jpg",
         "legenda": "Terry Crews ao volante em cena do comercial da VW Tempest.",
-        "credito": "Reprodução/YouTube",
+        "credito": "Reprodução/YouTube Volkswagen Caminhões e Ônibus",
         "origem": "https://www.youtube.com/watch?v=XC--5wIKDYw"
       },
       "video": {
         "youtubeId": "XC--5wIKDYw",
         "legenda": "Comercial da VW Tempest, com Terry Crews.",
-        "credito": "Reprodução/YouTube"
+        "credito": "Reprodução/YouTube Volkswagen Caminhões e Ônibus"
       }
     }
   ],
