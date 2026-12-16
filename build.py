@@ -338,7 +338,7 @@ def corpo(artigo):
 # Perfis em colunistas.json (nome, coluna, periodicidade, bio, foto). Coluna sem "autor" é do Doido Neves.
 # Autor que aparece em colunas.json sem perfil ganha página do mesmo jeito, com o básico da coluna.
 AUTOR_PADRAO, COLUNA_PADRAO = "Doido Neves", "O Doido Sensato"
-POR_PAGINA = 10
+POR_PAGINA = 12  # 4 fileiras de 3
 MESES_CURTOS = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
 
 
@@ -509,25 +509,39 @@ def pagina(template, pid, titulo, desc, img, artigo, rotulo, data):
 
 
 
+# Faixa do topo: azul-noite d'A Nevasca com um desenho discreto de cristais de neve (no lugar dos cubos da Oeste).
+_CRISTAL = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E"
+            "%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.16' stroke-width='1.2'%3E"
+            "%3Cpath d='M45 15v60M19 30l52 30M19 60l52-30M45 15l-7 7M45 15l7 7M45 75l-7-7M45 75l7-7'/%3E"
+            "%3Cpath d='M135 95v60M109 110l52 30M109 140l52-30M135 95l-7 7M135 95l7 7M135 155l-7-7M135 155l7-7'/%3E"
+            "%3Cpath d='M150 20l20 12v23l-20 12-20-12V32zM30 110l20 12v23l-20 12-20-12v-23z'/%3E%3C/g%3E%3C/svg%3E")
 CSS_COLUNISTA = ('<style>'
-    '.col-topo{display:grid;grid-template-columns:180px 1fr;gap:24px;align-items:center;background:var(--azul);color:#f5f1e6;padding:20px;margin:8px 0 32px}'
-    '.col-topo img{width:100%;aspect-ratio:4/5;object-fit:cover;border:2px solid #d9d6cc;display:block}'
-    '.col-topo .col-kicker{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.14em;color:#e6c995;margin:0 0 6px}'
-    '.col-topo h1{font-family:var(--titulo);font-size:36px;font-weight:900;line-height:1.1;margin:0 0 6px;color:#fff}'
-    '.col-topo .col-meta{font:600 13px var(--sans);color:#b8c2d6;margin:0 0 12px}'
-    '.col-topo .col-bio{font-size:16.5px;color:#e8e3d4;margin:0 0 6px}'
-    '.col-pubs>h2{font:800 13px var(--sans);text-transform:uppercase;letter-spacing:.14em;border-top:3px solid var(--linha-forte);padding-top:10px;margin:0 0 4px}'
-    '.pub{display:grid;grid-template-columns:300px 1fr;gap:22px;padding:20px 0;border-bottom:1px solid var(--linha);align-items:start}'
-    '.pub-img img{width:100%;aspect-ratio:1200/630;object-fit:cover;display:block;background:var(--fundo-box)}'
-    '.pub-autor{font:700 12px var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--acento);margin:0 0 6px}'
-    '.pub h3{font-family:var(--titulo);font-size:24px;font-weight:800;line-height:1.2;margin:0 0 8px}'
-    '.pub-fina{color:var(--cinza);margin:0 0 8px;font-size:16px}'
-    '.pub-data{font:600 12.5px var(--sans);color:var(--cinza);margin:0}'
-    '.col-paginas{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;font:700 14px var(--sans);margin:28px 0 40px}'
+    'body{overflow-x:clip}'
+    '.col-faixa{margin:0 calc(50% - 50vw);height:210px;background:#0f1828 url("' + _CRISTAL + '") repeat;'
+    'background-size:180px;border-bottom:1px solid #0f1828}'
+    '.col-perfil{text-align:center;margin:-110px auto 40px;max-width:760px;position:relative}'
+    '.col-perfil img{width:200px;height:200px;object-fit:cover;display:block;margin:0 auto 26px;background:#e6e1d4}'
+    '.col-perfil .col-kicker{font:700 12px var(--sans);text-transform:uppercase;letter-spacing:.14em;color:var(--acento);margin:0 0 6px}'
+    '.col-perfil h1{font:800 clamp(34px,6vw,62px)/1.02 var(--sans);text-transform:uppercase;letter-spacing:-.01em;margin:0 0 16px}'
+    '.col-perfil .col-bio{font:400 17px/1.6 var(--sans);color:var(--cinza);margin:0 0 4px}'
+    '.col-perfil .col-meta{font:600 13px var(--sans);color:var(--cinza);margin:12px 0 0}'
+    '.col-pubs{border-top:3px solid var(--linha-forte);padding-top:22px}'
+    '.col-pubs>h2{font:800 34px var(--sans);text-align:center;margin:0 0 40px}'
+    '.pub-grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}'
+    '.pub{padding:0 26px 30px;margin-bottom:30px;border-bottom:1px solid var(--linha)}'
+    '.pub:not(:nth-child(3n+1)){border-left:1px solid var(--linha)}'
+    '.pub-img img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:8px;background:var(--fundo-box)}'
+    '.pub-autor{font:600 12.5px var(--sans);text-transform:uppercase;letter-spacing:.04em;color:#8a6a1f;margin:22px 0 8px}'
+    'html[data-tema] .pub-autor{color:#e6c995}'
+    '.pub h3{font:800 26px/1.18 var(--sans);margin:0 0 14px}'
+    '.pub-data{font:400 15.5px var(--sans);color:var(--cinza);margin:0}'
+    '.col-paginas{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;font:700 14px var(--sans);margin:10px 0 40px}'
     '.col-paginas a,.col-paginas b{padding:6px 12px;border:1px solid var(--linha)}'
     '.col-paginas b{background:var(--azul);color:#fff;border-color:var(--azul)}'
-    '@media(max-width:700px){.col-topo{grid-template-columns:110px 1fr;gap:14px;padding:14px}.col-topo h1{font-size:26px}'
-    '.pub{grid-template-columns:1fr;gap:10px}}'
+    '@media(max-width:900px){.pub-grade{grid-template-columns:repeat(2,minmax(0,1fr))}'
+    '.pub:not(:nth-child(3n+1)){border-left:0}.pub:nth-child(2n){border-left:1px solid var(--linha)}}'
+    '@media(max-width:600px){.col-faixa{height:150px}.col-perfil{margin-top:-80px}.col-perfil img{width:150px;height:150px}'
+    '.pub-grade{grid-template-columns:1fr}.pub{padding:0 0 26px}.pub:nth-child(2n){border-left:0}}'
     '</style>')
 
 
@@ -560,23 +574,19 @@ def pagina_colunista(template, p, colunas, imgs, n, total):
     kicker = f'<p class="col-kicker">{e(coluna)}</p>' if coluna else ""
     periodo = f'<p class="col-meta">{e(p["periodicidade"])}</p>' if p.get("periodicidade") else ""
     posicao = e(p.get("fotoPosicao") or "50% 20%")
-    topo = (f'<header class="col-topo"><img src="/{e(foto)}" alt="{e(p["nome"])}" style="object-position:{posicao}">'
-            f'<div>{kicker}<h1>{e(p["nome"])}</h1>{periodo}{bio_html}</div></header>')
+    topo = (f'<div class="col-faixa"></div><header class="col-perfil">'
+            f'<img src="/{e(foto)}" alt="{e(p["nome"])}" style="object-position:{posicao}">'
+            f'{kicker}<h1>{e(p["nome"])}</h1>{bio_html}{periodo}</header>')
     pubs = []
     for c in colunas[(n - 1) * POR_PAGINA: n * POR_PAGINA]:
         link = f'/m/coluna-{e(c["id"])}.html'
         img = imgs.get(c["id"]) or foto
-        secao = c.get("secao") or coluna or COLUNA_PADRAO
-        fina = c.get("linhaFina") or ""
-        if fina.startswith(secao + " ·"):
-            fina = ""  # linha fina que só repete "Coluna · Autor"
         pubs.append(f'<article class="pub"><a class="pub-img" href="{link}"><img src="/{e(img)}" alt="" loading="lazy"></a>'
-                    f'<div><p class="pub-autor"><a href="{url_colunista(p)}">{e(p["nome"])}</a> · {e(secao)}</p>'
+                    f'<p class="pub-autor"><a href="{url_colunista(p)}">{e(p["nome"])}</a></p>'
                     f'<h3><a href="{link}">{e(c["titulo"])}</a></h3>'
-                    + (f'<p class="pub-fina">{e(fina)}</p>' if fina else "") +
-                    f'<p class="pub-data">{e(data_curta(c.get("data", "")))}</p></div></article>')
-    if not pubs:
-        pubs.append('<p class="pub-fina" style="padding:20px 0">Em breve, as colunas aparecem aqui.</p>')
+                    f'<p class="pub-data">{e(data_curta(c.get("data", "")))}</p></article>')
+    grade = f'<div class="pub-grade">{"".join(pubs)}</div>' if pubs else \
+        '<p class="pub-data" style="text-align:center;padding:10px 0 40px">Em breve, as colunas aparecem aqui.</p>'
     paginas = ""
     if total > 1:
         partes = []
@@ -589,7 +599,7 @@ def pagina_colunista(template, p, colunas, imgs, n, total):
         paginas = f'<nav class="col-paginas" aria-label="Páginas">{"".join(partes)}</nav>'
     conteudo = (f'{CSS_COLUNISTA}<div class="colunista-pag">'
                 f'<p class="migalha"><a href="/">Capa</a> › <a href="/colunistas/">Colunistas</a> › {e(p["nome"])}</p>'
-                f'{topo}<section class="col-pubs"><h2>Publicações</h2>{"".join(pubs)}</section>{paginas}</div>')
+                f'{topo}<section class="col-pubs"><h2>Publicações</h2>{grade}</section>{paginas}</div>')
     return substituir_conteudo(html_pagina, conteudo)
 
 
