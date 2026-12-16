@@ -123,6 +123,14 @@ Um item por colunista: `nome`, `coluna`, `periodicidade`, `bio` (lista de frases
 `/colunista/<nome-sem-acento>/` (ex.: `/colunista/hil-zapf/`), com as colunas dele da mais nova
 para a mais antiga. Coluna de outro autor em `colunas.json` precisa do campo `autor` com o mesmo
 `nome` daqui. Coluna sem `autor` é do Doido Neves.
+Colunista sem nenhuma coluna em `colunas.json` não aparece no site. Títulos como "Pr." ou "Dr." no
+começo do nome ficam fora do endereço.
+
+Colunistas e o que pôr na coluna (`autor` e `foto` exatamente assim):
+- Doido Neves: `autor` pode faltar; `foto` `img/autor/doido-neves.jpg`.
+- Hil Zapf: `foto` `img/autor/hil-zapf.png`.
+- Pr. Jeferson A. Pereira: `foto` `img/autor/jeferson-pereira.jpg` (página `/colunista/jeferson-a-pereira/`).
+  `secao`: `SFS – Sexta-feira Santa`.
 
 ## 3. Como entregar
 

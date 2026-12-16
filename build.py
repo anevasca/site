@@ -345,6 +345,7 @@ MESES_CURTOS = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "
 def slug(texto):
     import unicodedata
     t = unicodedata.normalize("NFKD", str(texto or "")).encode("ascii", "ignore").decode().lower()
+    t = re.sub(r"^(pr|pra|dr|dra|prof|profa|rev)\.?\s+", "", t)  # "Pr. Jeferson" -> /colunista/jeferson-.../
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-") or "colunista"
 
 
@@ -658,7 +659,8 @@ def gerar_colunistas(template, colunas, imgs, urls):
     para não sobrar página de colunista que saiu ou mudou de endereço."""
     import shutil
     shutil.rmtree("colunista", ignore_errors=True)
-    perfis = ler_colunistas(colunas)
+    # Colunista sem nenhuma coluna publicada ainda não aparece no site (nem página, nem quadro em /colunistas/).
+    perfis = [p for p in ler_colunistas(colunas) if any(autor_de(c) == p["nome"] for c in colunas)]
     os.makedirs("colunistas", exist_ok=True)
     Path("colunistas/index.html").write_text(pagina_lista_colunistas(template, perfis), encoding="utf-8")
     urls.append((f"{BASE}/colunistas/", colunas[0]["data"] if colunas else datetime.date.today().isoformat()))
