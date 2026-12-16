@@ -2,7 +2,7 @@
   "data": "2026-12-16",
   "dataExtenso": "Quarta-feira, 16 de dezembro de 2026",
   "numero": 29,
-  "atualizadoEm": "15/12/2026 20:49",
+  "atualizadoEm": "15/12/2026 22:30",
   "indicadores": [
     {
       "rotulo": "Dólar",
@@ -150,11 +150,11 @@
     ],
     "imagem": {
       "arquivo": "img/ed-2026-12-16/manchete.jpg",
-      "legenda": "Vista da Praça dos Três Poderes a partir do STF, em Brasília, em foto de arquivo",
-      "credito": "Pedro França/Agência Senado",
-      "origem": "https://commons.wikimedia.org/wiki/File:Fachada_do_Supremo_Tribunal_Federal_(STF)_(54334331921).jpg",
-      "licenca": "https://creativecommons.org/licenses/by/2.0/",
-      "rotuloLicenca": "CC BY 2.0"
+      "legenda": "Feirantes trabalham entre caixas de verduras em São Paulo, em foto de arquivo de 9 de outubro de 2016 (recorte).",
+      "credito": "Wilfredo Rodríguez/Wikimedia Commons",
+      "origem": "https://commons.wikimedia.org/wiki/File:Vendors_among_crates_of_leafy_greens_at_a_Sunday_feira_livre,_S%C3%A3o_Paulo.jpg",
+      "licenca": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rotuloLicenca": "CC0 (domínio público)"
     }
   },
   "editorial": {
@@ -393,9 +393,10 @@
       ],
       "imagem": {
         "arquivo": "img/ed-2026-12-16/destaque-2.jpg",
-        "legenda": "Davi Alcolumbre e Hugo Motta à Mesa do Congresso na promulgação da Emenda Constitucional 143, em 11 de dezembro de 2026, em foto de arquivo.",
-        "credito": "Waldemir Barreto/Senado Federal",
-        "origem": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos",
+        "legenda": "Sessão conjunta do Congresso Nacional que aprovou o Orçamento de 2026, em foto de arquivo de 19 de dezembro de 2025.",
+        "credito": "Carlos Moura/Agência Senado",
+        "origem": "https://www12.senado.leg.br/noticias/materias/2025/12/19/congresso-aprova-orcamento-de-r-6-5-trilhoes-e-r-61-bilhoes-em-emendas",
+        "licenca": "https://www12.senado.leg.br/assessoria-de-imprensa/politica-de-uso",
         "rotuloLicenca": "Reprodução autorizada com crédito"
       }
     }
@@ -824,10 +825,11 @@
       ],
       "imagem": {
         "arquivo": "img/ed-2026-12-16/mundo-1.jpg",
-        "legenda": "Lula discursa no Tribunal Superior Eleitoral, na diplomação de 10 de dezembro de 2026, em foto de arquivo.",
-        "credito": "Leobark Rodrigues/TSE",
-        "origem": "https://www.flickr.com/photo.gne?id=55700630307",
-        "rotuloLicenca": "Reprodução autorizada com crédito"
+        "legenda": "Delegações, entre elas a do Brasil, participam da sessão sobre crescimento e desregulamentação do G20 em Doral, em 14 de dezembro de 2026.",
+        "credito": "Ricardo Stuckert/PR",
+        "origem": "https://www.flickr.com/photos/palaciodoplanalto/55707334997/",
+        "licenca": "https://creativecommons.org/licenses/by-nd/4.0/",
+        "rotuloLicenca": "CC BY-ND 4.0"
       }
     },
     {
@@ -895,11 +897,11 @@
       ],
       "imagem": {
         "arquivo": "img/ed-2026-12-16/mundo-2.jpg",
-        "legenda": "Luiz Inácio Lula da Silva durante pronunciamento no Palácio do Planalto, em foto de arquivo.",
+        "legenda": "Mark Carney, Claudia Sheinbaum e Luiz Inácio Lula da Silva na reunião trilateral durante o G20, em 15 de dezembro de 2026.",
         "credito": "Ricardo Stuckert/PR",
-        "origem": "https://commons.wikimedia.org/wiki/File:06.09.2025_%E2%80%93_Pronunciamento_%C3%A0_na%C3%A7%C3%A3o.jpg",
-        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rotuloLicenca": "CC BY-SA 4.0"
+        "origem": "https://www.flickr.com/photos/palaciodoplanalto/55710159983/",
+        "licenca": "https://creativecommons.org/licenses/by-nd/4.0/",
+        "rotuloLicenca": "CC BY-ND 4.0"
       }
     },
     {
@@ -1074,7 +1076,15 @@
       },
       "relacionadas": [
         "mundo-2"
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-16/mundo-4.jpg",
+        "legenda": "Donald Trump recebe Narendra Modi no Salão Oval da Casa Branca, em foto de arquivo de 13 de fevereiro de 2025.",
+        "credito": "Official White House Photo by Molly Riley",
+        "origem": "https://www.whitehouse.gov/gallery/president-donald-trump-meets-with-prime-minister-narendra-modi-of-india/",
+        "licenca": "https://www.whitehouse.gov/copyright/",
+        "rotuloLicenca": "Domínio público"
+      }
     },
     {
       "secao": "Venezuela",
@@ -1159,6 +1169,14 @@
           "nome": "Mais Goiás",
           "url": "https://www.maisgoias.com.br/mundo/venezuela-anuncia-maior-indulto-da-historia-e-comeca-a-libertar-presos-politicos-veja-lista/"
         }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-16/mundo-5.jpg",
+        "legenda": "El Helicoide, em Caracas, onde o advogado Perkins Rocha esteve detido, em foto de arquivo de 18 de julho de 2008.",
+        "credito": "Jesús Rincón/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:El_Helicoide_2008.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
       }
     }
   ],
@@ -1258,10 +1276,23 @@
       },
       "imagem": {
         "arquivo": "img/ed-2026-12-16/cultura-1.jpg",
-        "legenda": "Cartaz oficial de Duna: Parte Três.",
-        "credito": "Divulgação/Warner Bros. Pictures",
-        "origem": "https://www.dunemovie.com/toolkit/"
-      }
+        "legenda": "Cartaz oficial de Vingadores: Doutor Destino (Avengers: Doomsday).",
+        "credito": "Divulgação/Marvel Studios",
+        "origem": "https://press.disney.co.uk/press-kit/avengers-doomsday-press-kit"
+      },
+      "ilustracoes": [
+        {
+          "apos": 17,
+          "fotos": [
+            {
+              "arquivo": "img/ed-2026-12-16/cultura-1-duna.jpg",
+              "legenda": "Cartaz oficial de Duna: Parte Três.",
+              "credito": "Divulgação/Warner Bros. Pictures",
+              "origem": "https://www.dunemovie.com/toolkit/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "breves": [
@@ -1360,7 +1391,13 @@
           "nome": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-16/tecnologia-1.jpg",
+        "legenda": "Caminhão autônomo apresentado pela Kodiak AI no anúncio da operação logística da Ikea entre Dallas e Houston.",
+        "credito": "Divulgação/Kodiak AI",
+        "origem": "https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea"
+      }
     }
   ],
   "negocios": [
@@ -1437,7 +1474,15 @@
           "nome": "Vogue",
           "url": "https://www.vogue.com/article/whos-showing-at-milan-fashion-week-mens-fall-winter-2027"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-16/moda-1.jpg",
+        "legenda": "Apresentação da coleção masculina primavera/verão 2027 da Brunello Cucinelli na Semana de Moda de Milão, em foto de arquivo de 19 de junho de 2026.",
+        "credito": "Provo rossi/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png",
+        "licenca": "https://creativecommons.org/licenses/by/4.0/",
+        "rotuloLicenca": "CC BY 4.0"
+      }
     }
   ],
   "capaOrdem": [

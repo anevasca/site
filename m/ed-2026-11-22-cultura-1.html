@@ -979,11 +979,12 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   }
 
   // relacionadas (opcional em qualquer matéria): ids da mesma edição, como "manchete" ou "mundo-1"
-  function relacionadasDe(ed, a){
+  function itemDe(ed, a){
     var c = a.id.slice(("ed-"+ed.data+"-").length), m = /^(.+)-(\d+)$/.exec(c), x;
     if(m) x = (ed[m[1]==="destaque" ? "destaques" : m[1]] || [])[m[2]-1]; else x = ed[c];
-    return x && x.relacionadas;
+    return x || {};
   }
+  function relacionadasDe(ed, a){ return itemDe(ed, a).relacionadas; }
   // ---------- PÁGINA DA MATÉRIA ----------
   function materia(ed, a){
     topo(ed); nav(ed, a.aba);
@@ -998,9 +999,9 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     h += grafico(a.graf) + '<div class="corpo">';
     if(a.id === "ed-2026-11-26-manchete"){
       h += ps(a.texto.slice(0,3)) + document.getElementById("arte-usaid").innerHTML + ps(a.texto.slice(3));
-    } else if(a.chave === "manchete" && ed.manchete.ilustracoes){
+    } else if(itemDe(ed, a).ilustracoes){
       h += a.texto.map(function(paragrafo, i){
-        var extras = ed.manchete.ilustracoes.filter(function(item){ return item.apos === i + 1; });
+        var extras = itemDe(ed, a).ilustracoes.filter(function(item){ return item.apos === i + 1; });
         return ps([paragrafo]) + extras.map(function(item){
           var fotos = (item.fotos || []).map(function(foto){
             return '<figure class="foto"><img src="'+esc(foto.arquivo)+'" alt="'+esc(foto.legenda)+'" loading="lazy"><figcaption>'+esc(foto.legenda)+creditoFoto(foto)+'</figcaption></figure>';
