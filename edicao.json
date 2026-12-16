@@ -1349,19 +1349,27 @@
  "marketing": [
   {
    "secao": "Publicidade",
-   "titulo": "Havaianas leva a sério o \"é pavê ou pacomê\" e dá a sobremesa a quem contar piada de tiozão",
-   "linhaFina": "Ação com a confeitaria Doce Aquarella começou na terça na loja da Oscar Freire; nos shoppings, o doce é vendido só até esta quinta",
-   "resumo": "A Havaianas transformou a piada mais repetida do Natal em sobremesa. Na loja da Oscar Freire, em São Paulo, ganha o pavê quem contar uma piada de tiozão. A ação é parceria com a confeitaria Doce Aquarella.",
+   "titulo": "Havaianas leva a sério o \"é pavê ou pacomê\" e troca sobremesa por piada de tiozão",
+   "linhaFina": "Distribuição gratuita foi na terça, na loja da Oscar Freire; nos shoppings, o doce criado com a Doce Aquarella custa R$ 21,90 e é vendido só até esta quinta",
+   "resumo": "A Havaianas transformou a piada mais repetida do Natal em sobremesa. Na terça, quem contou uma piada de tiozão na loja da Oscar Freire, em São Paulo, ganhou um pavê. Até esta quinta, o doce é vendido em quatro shoppings da capital.",
    "texto": [
     "A Havaianas criou um pavê de Natal para brincar com a piada que todo tio repete na ceia: \"é pavê ou pacomê?\". O doce, de bolo com brigadeiro, é uma parceria com a confeitaria Doce Aquarella, de Marcella Tranchesi.",
-    "Na loja conceito da marca, na Rua Oscar Freire, em São Paulo, a sobremesa é de graça desde terça-feira (15). Para receber a sobremesa gratuitamente, o visitante deve contar uma \"piada de tiozão\" a um promotor. A loja foi decorada para o Natal, informou o Propmark.",
-    "Quem preferir pagar encontra o pavê à venda desde a quarta-feira (16) e até esta quinta (17). Ele está nas bicicletas da confeitaria nos shoppings Cidade Jardim, CJ Jardins, Cidade São Paulo e MorumbiShopping. Não há entrega em casa, e a reportagem não informa o valor.",
-    "A ação faz parte da campanha \"Pares Originais do Brasil\", criada pela agência Galeria.ag. Lançada em março, ela reúne duplas do cotidiano brasileiro, como arroz e feijão ou banquinho e violão."
+    "Na loja conceito da marca, na Rua Oscar Freire, em São Paulo, a sobremesa foi distribuída de graça na terça-feira (15). Para receber a sobremesa gratuitamente, o visitante deveria contar uma \"piada de tiozão\" a um promotor. A loja foi decorada para o Natal, informou o Propmark.",
+    "Quem quiser comprar encontra o pavê, a R$ 21,90, desde a quarta-feira (16) e até esta quinta (17). Ele está nas bicicletas da confeitaria nos shoppings Cidade Jardim, CJ Jardins, Cidade São Paulo e MorumbiShopping. Não há entrega em casa, segundo o Marcas pelo Mundo.",
+    "A ação faz parte da campanha \"Pares Originais do Brasil\", criada pela agência Galeria.ag para o verão e lançada em novembro. Ela reúne duplas do cotidiano brasileiro, como arroz e feijão ou banquinho e violão. O tiozão e a piadinha do pavê são uma delas, segundo o Clube de Criação."
    ],
    "fontes": [
     {
      "nome": "Propmark",
      "url": "https://propmark.com.br/anunciantes/havaianas-transforma-trocadilho-de-natal-em-sobremesa/"
+    },
+    {
+     "nome": "Marcas pelo Mundo",
+     "url": "https://marcaspelomundo.com.br/anunciantes/havaianas-e-doce-aquarella-criam-pave-exclusivo-inspirado-em-classica-piada-de-natal/"
+    },
+    {
+     "nome": "Clube de Criação",
+     "url": "https://clubedecriacao.com.br/ultimas/pares-originais-do-brasil-2/"
     }
    ],
    "imagem": {
@@ -1369,7 +1377,20 @@
     "legenda": "Pavê criado pela Havaianas e pela Doce Aquarella para a ação de Natal em São Paulo.",
     "credito": "João Gorri/Divulgação Havaianas",
     "origem": "https://propmark.com.br/anunciantes/havaianas-transforma-trocadilho-de-natal-em-sobremesa/"
-   }
+   },
+   "ilustracoes": [
+    {
+     "apos": 4,
+     "fotos": [
+      {
+       "arquivo": "img/ed-2026-12-17/marketing-1-campanha.jpg",
+       "legenda": "Cena da campanha \"Pares Originais do Brasil\", da Havaianas.",
+       "credito": "Divulgação/Havaianas",
+       "origem": "https://clubedecriacao.com.br/ultimas/pares-originais-do-brasil-2/"
+      }
+     ]
+    }
+   ]
   }
  ],
  "moda": [],
