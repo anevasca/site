@@ -384,6 +384,16 @@
   .rot-bloco p{font-size:22px;line-height:1.5;margin:4px 0 0}
   .faixa-pod{color:var(--acento);text-decoration:none;font-family:var(--sans);font-style:normal;font-weight:700}
   .faixa-pod:hover{text-decoration:underline}
+  .ico-pod{width:1.15em;height:1.15em;vertical-align:-.2em;margin-right:.3em;flex:none}
+  .faixa-pod a{color:inherit;text-decoration:none;white-space:nowrap}
+  .faixa-pod a:hover{text-decoration:underline}
+  .faixa-pod a+a{margin-left:10px}
+  .pod-links .pod-youtube{background:#ff0000;color:#fff;font-weight:700;padding:5px 12px;border-radius:20px;text-decoration:none}
+  .pod-links .pod-spotify .ico-pod circle,.pod-links .pod-youtube .ico-pod rect{fill:#fff}
+  .pod-links .pod-spotify .ico-pod path{stroke:#1db954}.pod-links .pod-youtube .ico-pod path{fill:#ff0000}
+  .rodape-pod-links{display:flex;gap:8px;flex-wrap:wrap;width:min(100%,240px);margin-top:10px;font-family:var(--sans);font-size:13px;font-weight:700}
+  .rodape-pod-links a{display:inline-flex;align-items:center;padding:6px 10px;border:1px solid var(--linha);border-radius:20px;color:var(--tinta);text-decoration:none}
+  .rodape-pod-links a:hover{border-color:var(--tinta)}
 
 .arquivo-usaid{margin:2rem 0;background:#f6f1e7;border-top:4px solid #772327;padding:clamp(1rem,3vw,2rem);color:#24201c}
 .arquivo-usaid header{border:0;padding:0;margin:0 0 1.25rem;display:block;text-align:left}
@@ -516,7 +526,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
   <div class="faixa-data">
     <span id="ed-num"></span>
     <span>“Eles se tornarão brancos como a neve.” — Isaías 1.18</span>
-    <span><a class="faixa-pod" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">🎧 Ouça o podcast no Spotify</a></span>
+    <span class="faixa-pod">🎧 Ouça o podcast: <a href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener"><svg class="ico-pod" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1db954"/><path d="M6.2 9.3c3.9-1.1 8.2-.8 11.6 1.1M6.8 12.5c3.2-.9 6.7-.6 9.5 1M7.4 15.5c2.6-.7 5.3-.5 7.5.8" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/></svg>Spotify</a><a href="https://www.youtube.com/@anevascajornal" target="_blank" rel="noopener"><svg class="ico-pod" viewBox="0 0 24 24" aria-hidden="true"><rect x="0" y="4" width="24" height="16" rx="5" fill="#ff0000"/><path d="M9.6 8.4v7.2l6.2-3.6z" fill="#fff"/></svg>YouTube</a></span>
   </div>
 
   <div class="menu-carrossel" id="menu-car"><button class="menu-seta esq" id="menu-esq" aria-label="Seções anteriores" type="button">‹</button><nav class="secoes" id="menu" style="scroll-behavior:smooth"></nav><button class="menu-seta dir" id="menu-dir" aria-label="Próximas seções" type="button">›</button></div>
@@ -531,8 +541,8 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
         <p>A Nevasca é um jornal de convicção reformada e conservadora: cremos que Cristo é Senhor de cada centímetro da vida, e por isso defendemos o governo limitado, a liberdade econômica, a responsabilidade fiscal, a família, a igreja livre e a justiça na rua. As notícias trazem os fatos com links para as fontes. A opinião vem sempre identificada como <strong>Editorial</strong> ou <strong>Opinião</strong>.</p>
         <a class="rodape-podcast" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">
           <img src="/podcast-logo-v2.webp" alt="A Nevasca em 10 Minutos" width="480" height="480" loading="lazy">
-          <span>Ouça no Spotify →</span>
         </a>
+        <div class="rodape-pod-links"><a href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener"><svg class="ico-pod" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1db954"/><path d="M6.2 9.3c3.9-1.1 8.2-.8 11.6 1.1M6.8 12.5c3.2-.9 6.7-.6 9.5 1M7.4 15.5c2.6-.7 5.3-.5 7.5.8" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/></svg>Spotify</a><a href="https://www.youtube.com/@anevascajornal" target="_blank" rel="noopener"><svg class="ico-pod" viewBox="0 0 24 24" aria-hidden="true"><rect x="0" y="4" width="24" height="16" rx="5" fill="#ff0000"/><path d="M9.6 8.4v7.2l6.2-3.6z" fill="#fff"/></svg>YouTube</a></div>
       </div>
       <div class="arquivo" id="arquivo">
         <h5>Edições anteriores</h5>
@@ -1020,7 +1030,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
       el.innerHTML = '<section class="podcast"><div class="pod-txt"><span class="pod-kicker">🎧 Podcast</span><strong>Nevasca em 10 minutos</strong>'+
         '<small>O resumo desta edição em ' + min + ' minutos, com Junior Neves e Maressa Neves.</small></div>'+
         '<audio controls preload="none" src="' + url + '"></audio>'+
-        '<div class="pod-links"><a class="pod-spotify" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener">▶ Ouça no Spotify</a><a href="' + url + '" download>⬇ Baixar episódio</a><a href="https://anevasca.com.br/podcast.xml" target="_blank" rel="noopener">Feed do podcast (RSS)</a></div></section>';
+        '<div class="pod-links"><a class="pod-spotify" href="https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL" target="_blank" rel="noopener"><svg class="ico-pod" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1db954"/><path d="M6.2 9.3c3.9-1.1 8.2-.8 11.6 1.1M6.8 12.5c3.2-.9 6.7-.6 9.5 1M7.4 15.5c2.6-.7 5.3-.5 7.5.8" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/></svg>Ouça no Spotify</a><a class="pod-youtube" href="https://www.youtube.com/@anevascajornal" target="_blank" rel="noopener"><svg class="ico-pod" viewBox="0 0 24 24" aria-hidden="true"><rect x="0" y="4" width="24" height="16" rx="5" fill="#ff0000"/><path d="M9.6 8.4v7.2l6.2-3.6z" fill="#fff"/></svg>Veja no YouTube</a><a href="' + url + '" download>⬇ Baixar episódio</a><a href="https://anevasca.com.br/podcast.xml" target="_blank" rel="noopener">Feed do podcast (RSS)</a></div></section>';
     });
     a.src = url;
   }
