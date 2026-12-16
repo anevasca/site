@@ -1,0 +1,134 @@
+{
+  "data": "2026-12-16",
+  "blocos": [
+    {
+      "quem": "maressa",
+      "secao": "Abertura",
+      "texto": "Oi, eu sou Maressa Neves."
+    },
+    {
+      "quem": "junior",
+      "texto": "E eu sou Junior Neves."
+    },
+    {
+      "quem": "maressa",
+      "texto": "Hoje é quarta-feira, 16 de dezembro, e está no ar A Nevasca em 10 Minutos. A jornada de trabalho de 42 horas semanais está prevista para começar hoje. O Brasil não endossa o documento divulgado pela Casa Branca após a reunião do G20. O Banco Central sinaliza juros elevados por mais tempo. E, no fim, o editorial e a coluna Doido Sensato, com o Neves."
+    },
+    {
+      "quem": "junior",
+      "secao": "Manchete",
+      "texto": "A redução da jornada de trabalho de 44 para 42 horas semanais é a manchete de hoje. A mudança prevê dois descansos remunerados por semana, sem redução salarial, e uma redução posterior para 40 horas. Empresas pediram ao Supremo Tribunal Federal mais tempo para adaptar suas operações. A maioria dos ministros já havia votado contra o adiamento."
+    },
+    {
+      "quem": "maressa",
+      "texto": "Segundo o Ministério do Trabalho, 14 milhões e 800 mil brasileiros trabalhavam na escala seis por um, com apenas uma folga semanal. Outros 21 milhões e 700 mil cumpriam 44 horas distribuídas em cinco dias. Os números mostram a dimensão da mudança, mas não devem ser somados sem saber se há sobreposição entre os grupos."
+    },
+    {
+      "quem": "junior",
+      "texto": "A adaptação não será igual para todos os setores. Uma indústria tem uma rotina diferente da de um supermercado ou de um restaurante. Estabelecimentos que funcionam todos os dias precisam reorganizar suas escalas. Estudos sobre a mudança divergem quanto aos efeitos sobre os custos e a produtividade."
+    },
+    {
+      "quem": "maressa",
+      "texto": "Na reportagem completa, você encontra o calendário da redução, as exceções previstas e os principais argumentos apresentados por trabalhadores e empregadores."
+    },
+    {
+      "quem": "junior",
+      "secao": "Economia",
+      "texto": "O Banco Central divulgou ontem a ata da reunião que manteve a Selic em 13,75 por cento ao ano. O documento indica que os juros deverão permanecer elevados por um período prolongado. Entre os riscos considerados estão possíveis pressões sobre os custos de produção relacionadas à redução da jornada de trabalho."
+    },
+    {
+      "quem": "maressa",
+      "texto": "No mercado financeiro, o dólar chegou a cinco reais e 81 centavos durante o dia, mas fechou a cinco reais e 77 centavos. O Ibovespa encerrou a terça-feira aos 162 mil, 465 pontos, com queda de 0,66 por cento. O IGP-10 de dezembro subiu 0,65 por cento, abaixo da expectativa de 0,90 por cento."
+    },
+    {
+      "quem": "junior",
+      "texto": "Em Brasília, o Congresso adiou novamente a votação da Lei de Diretrizes Orçamentárias. A quinta-feira deverá concentrar a votação das regras fiscais de 2027, do Orçamento da União e a análise de 36 vetos presidenciais. Pela Constituição, o Congresso não pode interromper a sessão legislativa sem aprovar a Lei de Diretrizes Orçamentárias."
+    },
+    {
+      "quem": "maressa",
+      "secao": "Política",
+      "texto": "No Supremo, o julgamento da Lei da Dosimetria chegou a sete votos a zero favoráveis à lei. O recálculo da pena do ex-presidente Jair Bolsonaro deverá passar pela análise do ministro Alexandre de Moraes. O julgamento que pode tornar réu o deputado federal Marcel van Hattem foi retirado da pauta e deverá ficar para 2027."
+    },
+    {
+      "quem": "junior",
+      "texto": "Na Câmara, Hugo Motta deixou a proposta de redução da maioridade penal fora da pauta. O presidente da Casa reconheceu que existe pressão para votar o assunto e afirmou que pretende ouvir os líderes partidários individualmente."
+    },
+    {
+      "quem": "maressa",
+      "secao": "Mundo",
+      "texto": "O Brasil foi o único membro presente na reunião do G20 a não endossar o documento divulgado pela Casa Branca após o encontro em Doral, na Flórida. China, Rússia e União Europeia estão entre os participantes que apoiaram o texto. As divergências envolveram clima, energia e comércio internacional."
+    },
+    {
+      "quem": "junior",
+      "texto": "O governo brasileiro afirmou que não reconhece o documento como declaração dos líderes do G20, argumentando que não houve consenso. À margem do encontro, Lula, a presidente mexicana Claudia Sheinbaum e o primeiro-ministro canadense Mark Carney anunciaram uma iniciativa de cooperação entre os três países, com previsão de uma nova reunião em 2027."
+    },
+    {
+      "quem": "maressa",
+      "texto": "Donald Trump pretende discutir o rumo da guerra com o Irã em um encontro com o primeiro-ministro israelense, Gadi Eisenkot, na próxima semana. Os Estados Unidos também fecharam um acordo comercial com a Índia, com tarifa de 17 por cento, abaixo dos 25 por cento anteriormente ameaçados, e uma meta de 500 bilhões de dólares para o comércio entre os dois países."
+    },
+    {
+      "quem": "junior",
+      "texto": "Na Venezuela, o governo anunciou um indulto para mais de mil pessoas. Até o levantamento apresentado na nossa reportagem, 141 presos haviam sido libertados. A lista oficial completa dos beneficiados ainda não havia sido divulgada."
+    },
+    {
+      "quem": "maressa",
+      "secao": "Tecnologia, negócios e cultura",
+      "texto": "Nos Estados Unidos, caminhões autônomos já transportam diariamente mercadorias da Ikea entre Dallas e Houston. E aqui no Brasil, a TotalEnergies ampliou para 49 por cento sua participação na Casa dos Ventos. Entre as oportunidades do investimento está a crescente demanda por energia dos centros de dados."
+    },
+    {
+      "quem": "junior",
+      "texto": "No cinema, Vingadores estreia hoje, e Duna chega amanhã. Analistas acompanham a possibilidade de uma abertura conjunta superior à registrada pelo fenômeno conhecido como Barbenheimer. Essas e outras notícias estão na edição completa do A Nevasca."
+    },
+    {
+      "quem": "maressa",
+      "secao": "Editorial",
+      "texto": "No editorial de hoje: o direito ao descanso e o dever de produzir. Com o Neves."
+    },
+    {
+      "quem": "junior",
+      "texto": "O trabalho dignifica o homem, mas o homem não existe apenas para trabalhar. O descanso, a convivência familiar e o tempo dedicado à fé também são partes importantes da existência humana. É legítimo que o trabalhador queira passar mais tempo com sua família sem comprometer sua renda. Mas reconhecer esse desejo não nos dispensa de discutir as consequências econômicas da medida."
+    },
+    {
+      "quem": "junior",
+      "texto": "Uma lei pode determinar quantas horas uma pessoa deve trabalhar, mas não pode determinar, por decreto, o aumento da produtividade de uma empresa. E o empregador não é necessariamente um grande empresário. Muitas vezes, é o dono de uma pequena padaria ou mercearia, que trabalha tanto quanto seus funcionários para manter as portas abertas."
+    },
+    {
+      "quem": "junior",
+      "texto": "Os interesses do trabalhador e do empregador não precisam ser antagônicos. Precisaremos observar os efeitos da reforma sobre o emprego, os salários, os preços e a sobrevivência das pequenas empresas. Boas intenções merecem reconhecimento, mas políticas públicas precisam ser julgadas também pelos seus resultados. O editorial completo está no site."
+    },
+    {
+      "quem": "maressa",
+      "secao": "Coluna",
+      "texto": "E na coluna Doido Sensato, uma reflexão sobre poder, autoridade e os limites da lealdade política. O título é O líder e a coleira."
+    },
+    {
+      "quem": "junior",
+      "texto": "Há muitos anos li um livro chamado O Monge e o Executivo, de James C. Hunter. Um dos seus ensinamentos ficou guardado na minha memória: a diferença entre poder e autoridade. A discussão entre Ana Campagnolo e os filhos de Jair Bolsonaro me fez voltar a estudar esse assunto. Não necessariamente para descobrir quem está certo ou errado nessa briga, mas para entender o que realmente faz de uma pessoa um líder."
+    },
+    {
+      "quem": "junior",
+      "texto": "Hunter explica que o poder é a capacidade de obrigar alguém a fazer a sua vontade. Já a autoridade é a capacidade de fazer com que as pessoas o sigam voluntariamente. Não vejo problema em exercer o poder quando necessário. O problema começa quando o líder depende cada vez mais dele para conseguir aquilo que deveria conquistar por meio da autoridade."
+    },
+    {
+      "quem": "junior",
+      "texto": "A gratidão é uma virtude. Mas se eu ajudo alguém a crescer e a se tornar um líder, essa pessoa passa a me dever obediência pelo resto da vida? E se ela acreditar que uma decisão minha pode prejudicar o trabalho que construímos juntos?"
+    },
+    {
+      "quem": "junior",
+      "texto": "Jesus disse que o Filho do Homem não veio para ser servido, mas para servir e dar a sua vida em resgate por muitos. Como cristão, entendo que seu sacrifício tem um propósito muito maior do que simplesmente nos ensinar a liderar. Mas seu exemplo também nos ensina a servir uns aos outros."
+    },
+    {
+      "quem": "junior",
+      "texto": "Existe uma diferença entre fazer um sacrifício e servir alguém por meio desse sacrifício. Quem está sendo beneficiado? Quais necessidades dos liderados estão sendo atendidas? O sacrifício exigido dos seguidores não substitui aquele que cabe ao líder realizar. Isso vale para Eduardo, para Ana e também para mim. E deixo uma pergunta: se a coleira for retirada, quantos continuarão seguindo o líder?"
+    },
+    {
+      "quem": "junior",
+      "secao": "Encerramento",
+      "texto": "A Nevasca é feita com ajuda de inteligência artificial, e o passo a passo está na página Como fazemos, no site. Lá você lê cada matéria inteira, com todas as fontes. Siga o jornal no X e no canal do WhatsApp, e procure este programa no Spotify, pra começar o dia muito mais informado!"
+    },
+    {
+      "quem": "maressa",
+      "texto": "Obrigada pela companhia e até amanhã!"
+    }
+  ]
+}
