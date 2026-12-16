@@ -509,16 +509,14 @@ def pagina(template, pid, titulo, desc, img, artigo, rotulo, data):
 
 
 
-# Faixa do topo: azul-noite d'A Nevasca com um desenho discreto de cristais de neve (no lugar dos cubos da Oeste).
-_CRISTAL = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E"
-            "%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.16' stroke-width='1.2'%3E"
-            "%3Cpath d='M45 15v60M19 30l52 30M19 60l52-30M45 15l-7 7M45 15l7 7M45 75l-7-7M45 75l7-7'/%3E"
-            "%3Cpath d='M135 95v60M109 110l52 30M109 140l52-30M135 95l-7 7M135 95l7 7M135 155l-7-7M135 155l7-7'/%3E"
-            "%3Cpath d='M150 20l20 12v23l-20 12-20-12V32zM30 110l20 12v23l-20 12-20-12v-23z'/%3E%3C/g%3E%3C/svg%3E")
+# Faixa do topo: azul-noite d'A Nevasca com o "N" do logo (Playfair Display Black) repetido bem discreto.
+# O desenho do N é o contorno da letra tirado de fontes/PlayfairDisplay-Black.ttf.
+_PADRAO_N = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cdefs%3E%3Cpath id='n' d='M708 -708V-688Q678 -682 662 -667Q647 -652 642 -620Q637 -589 637 -532V0Q622 -2 604 -2Q587 -2 567 0L124 -484V-196Q124 -129 130 -94Q135 -58 156 -42Q178 -27 225 -20V0Q205 -2 173 -2Q141 -3 113 -3Q91 -3 68 -2Q45 -2 30 0V-20Q61 -27 76 -42Q91 -56 96 -88Q101 -120 101 -176V-602Q101 -639 96 -656Q91 -674 76 -680Q60 -687 30 -688V-708Q45 -707 68 -706Q91 -705 113 -705Q138 -705 162 -706Q186 -707 205 -708L614 -276V-512Q614 -579 608 -614Q603 -650 582 -666Q561 -682 513 -688V-708Q533 -707 565 -706Q597 -705 625 -705Q648 -705 670 -706Q693 -707 708 -708Z'/%3E%3C/defs%3E%3Cg fill='%23ffffff' fill-opacity='.09'%3E%3Cuse href='%23n' transform='translate%2818 62%29 scale%28.058%29'/%3E%3Cuse href='%23n' transform='translate%2898 142%29 scale%28.058%29'/%3E%3C/g%3E%3C/svg%3E"
+
 CSS_COLUNISTA = ('<style>'
     'body{overflow-x:clip}'
-    '.col-faixa{margin:0 calc(50% - 50vw);height:210px;background:#0f1828 url("' + _CRISTAL + '") repeat;'
-    'background-size:180px;border-bottom:1px solid #0f1828}'
+    '.col-faixa{margin:0 calc(50% - 50vw);height:210px;background:#0f1828 url("' + _PADRAO_N + '") repeat;'
+    'background-size:160px;border-bottom:1px solid #0f1828}'
     '.col-perfil{text-align:center;margin:-110px auto 40px;max-width:760px;position:relative}'
     '.col-perfil img{width:200px;height:200px;object-fit:cover;display:block;margin:0 auto 26px;background:#e6e1d4}'
     '.col-perfil .col-kicker{font:700 12px var(--sans);text-transform:uppercase;letter-spacing:.14em;color:var(--acento);margin:0 0 6px}'
