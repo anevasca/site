@@ -90,3 +90,13 @@ Se a resposta à 2, 3, 4 ou 7 for ruim, corrija antes de entregar. Fato inventad
 ## 8. Autocrítica antes de entregar
 
 Quem escreveu não revisa sozinho. Antes de mandar a prévia ao Junior, passe os textos por um revisor independente (outro agente, sem ver o raciocínio de quem escreveu), com esta skill, os textos e os links das fontes. Ele procura: número exagerado ou sem fonte, proposta tratada como decisão, causa que a fonte não afirma, opinião fora do editorial, fonte única, título que promete mais que o texto, 1ª frase longa e traços da seção 5. Corrija o que ele achar e informe no resumo: "Autocrítica: N problemas encontrados e corrigidos", com uma linha para cada um. Se o revisor apontar algo que você não concorda em corrigir, diga ao Junior qual foi e por quê.
+
+## 9. Entrega da prévia e editorial (regra do Junior, 16/12/2026)
+
+Toda prévia de edição sai em duas versões, com o mesmo conteúdo:
+1. Para o Junior: o artifact privado, com a cara do site.
+2. Para o GPT revisar: um arquivo HTML único, mandado na conversa como anexo. Ele traz a edição inteira em texto corrido (título, linha fina, resumo, texto, fotos com crédito, números dos gráficos e fontes com links), o código de cada matéria (ex.: politica-3) e, no topo, as instruções para quem revisa. No repositório, o script ferramentas/html_revisao.py gera esse arquivo a partir do edicao.json.
+
+Se a prévia mudar, atualize o artifact e mande o HTML de novo. O que o GPT apontar é sugestão: confira nas fontes antes de corrigir.
+
+NÃO escreva o editorial. Ele é do Junior. Na prévia, deixe só o aviso de que aguarda o texto dele e lembre-o disso. Quando ele mandar o texto, ponha como veio e só corrija ou reescreva se ele pedir. O aviso provisório nunca vai ao ar. As orientações de editorial das seções acima valem quando o Junior pedir ajuda com o texto dele.
