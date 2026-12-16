@@ -1161,7 +1161,7 @@ window.addEventListener("hashchange",function(){if(/^#(redacao|roteiro)/.test(lo
     if(listaColunas) return Promise.resolve(listaColunas);
     return fetch("colunas.json", {cache:"no-store"}).then(function(r){ return r.ok ? r.json() : []; }).catch(function(){ return []; }).then(function(l){ listaColunas = l || []; return listaColunas; });
   }
-  function slugNome(n){ return String(n||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,""); }
+  function slugNome(n){ return String(n||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/^(pr|pra|dr|dra|prof|profa|rev)\.?\s+/,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,""); }
   function urlColunista(p){ return "/colunista/" + slugNome(p.nome) + "/"; }
   var listaEspeciais = null;
   function getEspeciais(){
