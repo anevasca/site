@@ -2,7 +2,7 @@
   "data": "2026-12-16",
   "dataExtenso": "Quarta-feira, 16 de dezembro de 2026",
   "numero": 29,
-  "atualizadoEm": "15/12/2026 23:06",
+  "atualizadoEm": "16/12/2026 00:10",
   "indicadores": [
     {
       "rotulo": "Dólar",
@@ -410,16 +410,18 @@
   "politica": [
     {
       "secao": "STF",
-      "titulo": "Fachin diverge, mas STF tem 7 a 1 pela Lei da Dosimetria; pena de Bolsonaro deve ser recalculada por Moraes",
-      "linhaFina": "Presidente da Corte votou para derrubar o trecho que acelera a mudança de regime; redução não é automática, e estimativas vão de 22 a quase 25 anos",
-      "resumo": "Sete ministros do Supremo votaram pela validade da Lei da Dosimetria. Edson Fachin votou para derrubar um trecho. A norma pode beneficiar Jair Bolsonaro e outros condenados do 8 de janeiro, mas cada pena terá de ser recalculada.",
+      "titulo": "STF mantém a Lei da Dosimetria por 8 a 2, e pena de Bolsonaro deve ser recalculada por Moraes",
+      "linhaFina": "Fachin e Fux divergiram, por motivos diferentes; redução não é automática, e estimativas vão de 22 a quase 25 anos",
+      "resumo": "O Supremo manteve a Lei da Dosimetria por 8 votos a 2. Edson Fachin quis derrubar um trecho, e Luiz Fux discordou da interpretação sobre anistia e indulto. A norma pode beneficiar Jair Bolsonaro e outros condenados do 8 de janeiro, mas cada pena terá de ser recalculada.",
       "texto": [
-        "O Supremo Tribunal Federal tem 7 votos a 1 pela validade integral da Lei da Dosimetria, que pode reduzir a pena do ex-presidente Jair Bolsonaro. O presidente da Corte, Edson Fachin, abriu a divergência na noite desta terça-feira (15).",
-        "O julgamento no plenário virtual terminava às 23h59 desta terça, depois da última atualização das reportagens consultadas. Elas não registravam os votos de Luiz Fux e André Mendonça. A maioria, porém, estava formada desde o domingo, 6 de dezembro, segundo a Gazeta do Povo.",
-        "Votaram pela lei inteira o relator, Alexandre de Moraes, e os ministros Dias Toffoli, Gilmar Mendes, Cristiano Zanin, Kassio Nunes Marques, Flávio Dino e Cármen Lúcia, que deu o sétimo voto no início da tarde.",
+        "O Supremo Tribunal Federal manteve, por 8 votos a 2, a Lei da Dosimetria, que pode reduzir a pena do ex-presidente Jair Bolsonaro. O julgamento no plenário virtual terminou na noite desta terça-feira (15).",
+        "A maioria estava formada desde o domingo, 6 de dezembro, segundo a Gazeta do Povo. No último dia, saíram os votos que faltavam. O presidente da Corte, Edson Fachin, e Luiz Fux divergiram do relator, mas em sentidos diferentes.",
+        "Acompanharam o relator, Alexandre de Moraes, os ministros Dias Toffoli, Gilmar Mendes, Cristiano Zanin, Kassio Nunes Marques, Cármen Lúcia, Flávio Dino e André Mendonça. Os dois últimos fizeram ressalvas, segundo o Correio Braziliense.",
         "## O que Fachin quer derrubar",
         "O voto de Fachin mira a regra que diminui o tempo de pena exigido para a progressão de regime dos condenados por crimes contra a democracia. Para ele, o Senado mudou a fundo o texto da Câmara, e os deputados teriam de votar de novo, segundo o Metrópoles e o Brasil 247.",
         "O ministro também viu problema na derrubada do veto de Lula. O resultado, escreveu, foi um regime \"que não constava de nenhum dos PLs aprovados\". Ele aceitou os trechos que reduzem as penas, com critérios: o desconto para quem agiu em multidão só valeria para quem foi de fato influenciado pelo grupo e não ajudou a organizar os atos.",
+        "## Por que Fux divergiu",
+        "Fux também considerou a lei constitucional, e por inteiro. A discordância foi sobre o alcance da decisão. Para ele, a Constituição não proíbe anistia, graça ou indulto a condenados por golpe de Estado e abolição violenta do Estado Democrático de Direito. Mendonça defendeu a mesma possibilidade, mas como ressalva, e ficou com a maioria.",
         "## O que muda na conta da pena",
         "A lei trata de dois crimes que pesaram nas condenações da trama golpista: golpe de Estado e abolição violenta do Estado Democrático de Direito. Quando os dois acontecem no mesmo contexto, as penas deixam de ser somadas. Vale a do crime mais grave, com acréscimo de um sexto até a metade, segundo a CNN Brasil.",
         "Há um desconto maior para quem agiu no meio da multidão. Nesse caso, a pena cai de um terço a dois terços, desde que a pessoa não tenha liderado nem financiado os atos. A lei também baixa para um sexto a parte da pena que precisa ser cumprida antes da passagem a um regime mais brando. Hoje, a fração para o semiaberto é de um quarto, segundo a Gazeta.",
@@ -438,9 +440,17 @@
         "## Quantos podem ser beneficiados",
         "A CNN e o Correio falam em cerca de 455 condenados pelos atos contra a democracia, contando Bolsonaro. A associação de familiares e vítimas do 8 de janeiro estima 426 pessoas, segundo a Oeste. Entre os casos citados está o da cabeleireira Débora Rodrigues dos Santos, condenada a 14 anos.",
         "## O que vem agora",
-        "Se o resultado se confirmar, a suspensão imposta em maio perde a razão de existir, e as defesas podem pedir a revisão. Cada condenação será analisada separadamente, com novo cálculo da pena e dos prazos para mudança de regime. O Judiciário entra em recesso em 20 de dezembro, e as reportagens consultadas não trazem prazo para as primeiras decisões."
+        "Com o julgamento encerrado, a suspensão imposta em maio perde a razão de existir, e as defesas podem pedir a revisão. A redução não é automática. Cada condenação será analisada separadamente, com novo cálculo da pena e dos prazos para mudança de regime. O Judiciário entra em recesso em 20 de dezembro, e as reportagens consultadas não trazem prazo para as primeiras decisões."
       ],
       "fontes": [
+        {
+          "nome": "Metrópoles (resultado final)",
+          "url": "https://www.metropoles.com/colunas/manoela-alcantara/stf-valida-lei-da-dosimetria-e-abre-caminho-para-reduzir-penas-de-bolsonaro"
+        },
+        {
+          "nome": "Correio Braziliense (voto a voto)",
+          "url": "https://www.correiobraziliense.com.br/mundo/2026/12/7555133-stf-mantem-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro-confira-resultado-do-julgamento.html"
+        },
         {
           "nome": "CNN Brasil",
           "url": "https://www.cnnbrasil.com.br/politica/stf-resultado-lei-da-dosimetria/"
