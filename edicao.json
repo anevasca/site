@@ -1363,30 +1363,16 @@
      "nome": "Propmark",
      "url": "https://propmark.com.br/anunciantes/havaianas-transforma-trocadilho-de-natal-em-sobremesa/"
     }
-   ]
-  }
- ],
- "moda": [
-  {
-   "secao": "Moda",
-   "titulo": "Marca paraense Pink Boto veste o Carnaval da Beija-Flor com a história da pajé Zeneida Lima",
-   "linhaFina": "Coleção tem cinco camisas, duas bandeiras e dois lenços, todos feitos no Pará, e retoma o desfile de 1998 sobre o Marajó",
-   "resumo": "A marca paraense Pink Boto lançou uma coleção com a Beija-Flor de Nilópolis para o Carnaval de 2027. As peças homenageiam Zeneida Lima, pajé e escritora do Marajó, tema do enredo da escola. Tudo é produzido no Pará.",
-   "texto": [
-    "A marca paraense Pink Boto lançou uma coleção com a escola de samba Beija-Flor de Nilópolis para o Carnaval de 2027. São cinco modelos de camisa, duas bandeiras e dois lenços, todos produzidos no Pará.",
-    "O tema é Zeneida Lima, pajé, escritora e ambientalista do Marajó, homenageada no próximo enredo da escola. As peças também lembram o desfile de 1998, inspirado num livro dela sobre os caruanas, os encantados da ilha, segundo O Liberal.",
-    "A direção criativa é de João Boto, fundador da marca, que dividiu as ilustrações com a artista marajoara Karina Gaia. Ele diz que a coleção celebra o encontro do Marajó com a Baixada Fluminense.",
-    "A escola procurou uma empresa do Pará de propósito. \"Respeitar o território era uma premissa\", afirmou Vitor Sales, diretor comercial da Beija-Flor.",
-    "As peças estão à venda no site da Pink Boto, e a marca pretende levá-las a lojas físicas. Os preços não foram informados pela fonte consultada. Criada em 2019, a empresa atua em Belém e no Rio de Janeiro. O desfile na Sapucaí será em fevereiro."
    ],
-   "fontes": [
-    {
-     "nome": "O Liberal",
-     "url": "https://oliberal.com/cultura/moda-e-beleza/marca-paraense-pink-boto-lanca-colecao-com-a-beija-flor-sobre-zeneida-lima-1.1205032"
-    }
-   ]
+   "imagem": {
+    "arquivo": "img/ed-2026-12-17/marketing-1.jpg",
+    "legenda": "Pavê criado pela Havaianas e pela Doce Aquarella para a ação de Natal em São Paulo.",
+    "credito": "João Gorri/Divulgação Havaianas",
+    "origem": "https://propmark.com.br/anunciantes/havaianas-transforma-trocadilho-de-natal-em-sobremesa/"
+   }
   }
  ],
+ "moda": [],
  "capaOrdem": [
   "destaque-1",
   "destaque-2",
