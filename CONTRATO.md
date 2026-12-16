@@ -59,13 +59,14 @@ existe justamente para o jornal nunca atrasar além das 5h.
 
 ### `edicao.json` — edição da manhã (1 por dia, sobrescreve o arquivo anterior)
 
+> **NÃO escreva `atualizadoEm` (nem "Atualizado em", "atualizada às…" ou hora de atualização em lugar nenhum).** O jornal não mostra mais data ou hora de atualização no topo, em matéria ou em qualquer outro texto (decisão do editor, 16/12/2026). O site ignora o campo; o validador avisa se ele aparecer. Não copie de edições antigas, que ainda o têm.
+
 Campos principais (todos obrigatórios, exceto onde dito):
 ```json
 {
   "data": "AAAA-MM-DD",
   "dataExtenso": "27 de novembro de 2026",
   "numero": 123,
-  "atualizadoEm": "2026-11-27T06:43:00-03:00",
   "manchete": { "secao": "string", "titulo": "string", "linhaFina": "string",
                 "resumo": "string", "texto": ["parágrafo", "..."],
                 "fontes": [{"nome": "string", "url": "string"}] },

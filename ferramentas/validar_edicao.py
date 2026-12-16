@@ -137,6 +137,8 @@ def validar_edicao_json():
         if campo not in ed:
             erro(f"edicao.json: falta o campo '{campo}'")
 
+    if "atualizadoEm" in ed:
+        aviso("edicao.json: o campo 'atualizadoEm' foi aposentado (o site não mostra mais data/hora de atualização). Remova-o e não escreva 'Atualizado em' em nenhum texto.")
     if "manchete" in ed:
         validar_materia(ed["manchete"], "edicao.json · manchete")
     if "editorial" in ed:
