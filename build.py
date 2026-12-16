@@ -74,12 +74,16 @@ def _quebra(draw, texto, fonte, largura):
     return linhas
 
 
-def _fundo_coluna(W, H, foto_autor="img/autor/doido-neves-quadrado.jpg"):
-    """Foto do autor (quadrada) à direita e o fundo/mesa prolongados para a esquerda, sem emenda visível."""
+def _fundo_coluna(W, H, foto_autor="img/autor/doido-neves-quadrado.jpg", lado="direita", pw=None):
+    """Foto do autor à direita (ou à esquerda, com lado="esquerda") e o fundo prolongado para o
+    outro lado, sem emenda visível. A foto é recortada (nunca esticada) para pw x H."""
     import numpy as np
-    from PIL import Image, ImageFilter
-    foto = Image.open(foto_autor).convert("RGB").resize((H, H), Image.LANCZOS)
-    px = W - H
+    from PIL import Image, ImageFilter, ImageOps
+    pw = pw or H
+    foto = ImageOps.fit(Image.open(foto_autor).convert("RGB"), (pw, H), Image.LANCZOS, centering=(0.5, 0.3))
+    if lado == "esquerda":
+        foto = ImageOps.mirror(foto)  # monta como se fosse à direita e espelha o cartão inteiro no fim
+    px = W - pw
     arr = np.zeros((H, W, 3), np.float32)
     arr[:, px:] = np.asarray(foto, np.float32)
     borda = np.asarray(foto, np.float32)[:, :6].mean(axis=1)          # coluna média da borda esquerda
@@ -93,10 +97,20 @@ def _fundo_coluna(W, H, foto_autor="img/autor/doido-neves-quadrado.jpg"):
     out = np.asarray(base, np.float32)
     ruido = np.random.RandomState(7).normal(0, 2.2, (H, px, 1)).astype(np.float32)
     out[:, :px] += ruido
-    return Image.fromarray(np.clip(out, 0, 255).astype(np.uint8))
+    if lado == "esquerda":
+        # O fundo prolongado escurece aos poucos e a borda da foto se funde nele,
+        # para a roupa não virar uma faixa nem aparecer emenda.
+        fe = min(pw // 4, 160)
+        t = np.zeros(W, np.float32)
+        t[:px] = 0.55 + 0.35 * np.linspace(1.0, 0.0, px) ** 1.2
+        t[px:px + fe] = 0.55 * np.linspace(1.0, 0.0, fe) ** 1.5
+        t = t[None, :, None]
+        out = out * (1 - t) + np.array([10, 10, 12], np.float32) * t
+    im = Image.fromarray(np.clip(out, 0, 255).astype(np.uint8))
+    return ImageOps.mirror(im) if lado == "esquerda" else im
 
 
-def cartao_coluna(pid, titulo, rotulo, data, H=630, destino=None, autor="Doido Neves", secao="O Doido Sensato", foto="img/autor/doido-neves-quadrado.jpg"):
+def cartao_coluna(pid, titulo, rotulo, data, H=630, destino=None, autor="Doido Neves", secao="O Doido Sensato", foto="img/autor/doido-neves-quadrado.jpg", lado="direita"):
     """Cartão da coluna: foto expandida de ponta a ponta, sem molduras, e a tipografia ao lado.
     H=630 -> cartão do link (1200x630); H=900 -> arte para o X (1600x900)."""
     from PIL import Image, ImageDraw, ImageFont
@@ -104,7 +118,7 @@ def cartao_coluna(pid, titulo, rotulo, data, H=630, destino=None, autor="Doido N
     s = H / 630
     W = 1200 if H == 630 else 1600
     F = lambda nome, tam: ImageFont.truetype(f"fontes/{nome}", int(tam * s))
-    im = _fundo_coluna(W, H, foto)
+    im = _fundo_coluna(W, H, foto, lado)
     sombra = Image.new("L", (W, H), 0)
     sd = ImageDraw.Draw(sombra)
     for yy in range(H):
@@ -114,6 +128,8 @@ def cartao_coluna(pid, titulo, rotulo, data, H=630, destino=None, autor="Doido N
     d = ImageDraw.Draw(im)
     m = int(56 * s)
     x0, x1 = m, int(W * 0.60)
+    if lado == "esquerda":  # foto à esquerda: o texto vai para a direita
+        x0, x1 = W - x1, W - m
     d.text((x0, int(48 * s)), "A Nevasca", font=F("PlayfairDisplay-ExtraBold.ttf", 46), fill=BRANCO)
     d.rectangle([x0, int(112 * s), x1, int(113 * s)], fill=FINA)
     fk = F("LibreFranklin-Bold.ttf", 19)
@@ -142,14 +158,18 @@ def cartao_coluna(pid, titulo, rotulo, data, H=630, destino=None, autor="Doido N
     return destino
 
 
-def cartao_coluna_quadrado(pid, titulo, rotulo, data, destino, L=1080, autor="Doido Neves", secao="O Doido Sensato", foto="img/autor/doido-neves-quadrado.jpg"):
+def cartao_coluna_quadrado(pid, titulo, rotulo, data, destino, L=1080, autor="Doido Neves", secao="O Doido Sensato", foto="img/autor/doido-neves-quadrado.jpg", lado="direita"):
     """Arte 1:1 da coluna (WhatsApp/Instagram): foto expandida de ponta a ponta, sem molduras,
     com a tipografia no espaço vazio à esquerda."""
     from PIL import Image, ImageDraw, ImageFont
     OURO, BRANCO, FINA = (230, 201, 149), (255, 255, 255), (200, 208, 220)
     s = L / 1080
     F = lambda nome, tam: ImageFont.truetype(f"fontes/{nome}", int(tam * s))
-    im = Image.open(foto).convert("RGB").resize((L, L), Image.LANCZOS)
+    if lado == "esquerda":  # foto ocupa a parte esquerda, recortada; o texto fica à direita
+        im = _fundo_coluna(L, L, foto, lado, pw=int(L * 0.54))
+    else:
+        from PIL import ImageOps
+        im = ImageOps.fit(Image.open(foto).convert("RGB"), (L, L), Image.LANCZOS)
     # escurece de leve a base (onde fica a mesa) para o texto ler bem
     sombra = Image.new("L", (L, L), 0)
     sd = ImageDraw.Draw(sombra)
@@ -160,6 +180,8 @@ def cartao_coluna_quadrado(pid, titulo, rotulo, data, destino, L=1080, autor="Do
     d = ImageDraw.Draw(im)
     m = int(60 * s)
     x0, x1 = m, int(450 * s)
+    if lado == "esquerda":
+        x0, x1 = int(L * 0.555), L - m
     d.text((x0, int(64 * s)), "A Nevasca", font=F("PlayfairDisplay-ExtraBold.ttf", 56), fill=BRANCO)
     d.rectangle([x0, int(140 * s), x1, int(141 * s)], fill=FINA)
     fk = F("LibreFranklin-Bold.ttf", 21)
@@ -187,14 +209,14 @@ def cartao_coluna_quadrado(pid, titulo, rotulo, data, destino, L=1080, autor="Do
     return destino
 
 
-def cartao(pid, titulo, rotulo, data, autor="Doido Neves", secao="O Doido Sensato", foto=None):
+def cartao(pid, titulo, rotulo, data, autor="Doido Neves", secao="O Doido Sensato", foto=None, lado="direita"):
     """Desenha cartoes/<pid>.jpg. Devolve o caminho, ou None se o Pillow não estiver instalado."""
     # O nome leva um código do título: se o título for corrigido, nasce um cartão novo.
     coluna = pid.startswith("coluna-")
-    extra = "" if autor == "Doido Neves" else f"|{autor}|{secao}"
+    extra = ("" if autor == "Doido Neves" else f"|{autor}|{secao}") + ("" if lado == "direita" else f"|{lado}")
     cod = hashlib.sha1(f"{titulo}|{rotulo}|{data}{'|expandida' if coluna else ''}{extra}".encode("utf-8")).hexdigest()[:8]
     foto = foto or "img/autor/doido-neves-quadrado.jpg"
-    kw = dict(autor=autor, secao=secao, foto=foto)
+    kw = dict(autor=autor, secao=secao, foto=foto, lado=lado)
     destino = f"cartoes/{pid}-{cod}.jpg"
     USADOS.add(destino)
     if coluna:
@@ -841,7 +863,8 @@ def main():
             t = f"{c['titulo']} — {autor_c}"
             d = c.get("linhaFina") or (c.get("texto") or [""])[0]
             foto_c = c.get("foto") if autor_c != "Doido Neves" else None
-            img = cartao(pid, c["titulo"], f"{secao_c} · {autor_c}", c.get("data", ""), autor_c, secao_c, foto_c)
+            lado_c = perfil_de(autor_c, ler_colunistas()).get("fotoLado") or "direita"
+            img = cartao(pid, c["titulo"], f"{secao_c} · {autor_c}", c.get("data", ""), autor_c, secao_c, foto_c, lado_c)
             imgs_colunas[c["id"]] = img
             open(f"m/{pid}.html", "w", encoding="utf-8").write(pagina(template, pid, t, d, img, c, f"{secao_c} · Opinião", c.get("data", "")))
             urls.append((f"{BASE}/m/{pid}.html", c.get("data", hoje_iso))); n += 1

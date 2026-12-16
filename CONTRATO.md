@@ -119,7 +119,8 @@ por conta própria.
 ### `colunistas.json` — perfil de cada colunista
 
 Um item por colunista: `nome`, `coluna`, `periodicidade`, `bio` (lista de frases), `foto`,
-`fotoPosicao` e `rosto`. O `build.py` gera sozinho `/colunistas/` e a página de cada um em
+`fotoPosicao`, `rosto` e, se a pessoa olha para a direita na foto, `fotoLado: "esquerda"`
+(nos cartões das colunas a foto vai para a esquerda e o texto para a direita). O `build.py` gera sozinho `/colunistas/` e a página de cada um em
 `/colunista/<nome-sem-acento>/` (ex.: `/colunista/hil-zapf/`), com as colunas dele da mais nova
 para a mais antiga. Coluna de outro autor em `colunas.json` precisa do campo `autor` com o mesmo
 `nome` daqui. Coluna sem `autor` é do Doido Neves.
