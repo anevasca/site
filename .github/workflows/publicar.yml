@@ -59,7 +59,7 @@ jobs:
           python-version: "3.12"
       - name: Valida o conteúdo antes de publicar
         run: python3 ferramentas/validar_edicao.py
-      - run: pip install Pillow
+      - run: pip install Pillow numpy  # numpy: cartões das colunas (build.py)
       - name: Gera as páginas de matéria, o sitemap e a capa estática
         run: python3 build.py
       - name: Sobe o que o build.py mudou (páginas, sitemap, cartões)
