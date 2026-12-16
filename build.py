@@ -530,12 +530,16 @@ CSS_COLUNISTA = ('<style>'
     '.pub:not(:nth-child(3n+1)){border-left:1px solid var(--linha)}'
     '.pub-img img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:8px;background:var(--fundo-box)}'
     '.pub-autor{font:600 12.5px var(--sans);text-transform:uppercase;letter-spacing:.04em;color:#8a6a1f;margin:22px 0 8px}'
-    'html[data-tema] .pub-autor{color:#e6c995}'
     '.pub h3{font:800 26px/1.18 var(--sans);margin:0 0 14px}'
     '.pub-data{font:400 15.5px var(--sans);color:var(--cinza);margin:0}'
     '.col-paginas{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;font:700 14px var(--sans);margin:10px 0 40px}'
     '.col-paginas a,.col-paginas b{padding:6px 12px;border:1px solid var(--linha)}'
-    '.col-paginas b{background:var(--azul);color:#fff;border-color:var(--azul)}'
+    '.col-paginas b{background:var(--azul);color:var(--papel);border-color:var(--azul)}'
+    # Modo noturno azul: faixa um tom abaixo do fundo; preto e branco: faixa cinza-grafite para não sumir no preto.
+    'html[data-tema=azul] .col-faixa{background-color:#0d1626;border-bottom-color:#364a66}'
+    'html[data-tema=preto] .col-faixa{background-color:#161616;border-bottom-color:#2b2b2b}'
+    'html[data-tema] .pub-autor{color:var(--acento)}'
+    'html[data-tema] .col-perfil img{outline:1px solid var(--linha)}'
     '@media(max-width:900px){.pub-grade{grid-template-columns:repeat(2,minmax(0,1fr))}'
     '.pub:not(:nth-child(3n+1)){border-left:0}.pub:nth-child(2n){border-left:1px solid var(--linha)}}'
     '@media(max-width:600px){.col-faixa{height:150px}.col-perfil{margin-top:-80px}.col-perfil img{width:150px;height:150px}'
@@ -613,7 +617,11 @@ CSS_LISTA_COLUNISTAS = ('<style>.colp-grid{display:grid;grid-template-columns:re
     '.colp-nome{font-family:var(--titulo);font-size:24px;font-weight:900;margin:0 0 6px;line-height:1.15}.colp-nome a{color:#fff;text-decoration:none}'
     '.colp-meta{font:600 12px var(--sans);color:#b8c2d6;margin:0 0 10px}.colp-bio{font-size:15px;color:#e8e3d4;margin:0 0 8px}'
     '.colp-card.vaga .colp-bio{color:#5a5a5a}.colp-tag{display:inline-block;font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.1em;'
-    'background:#e6c995;color:#1b2a44;padding:3px 8px;margin-top:4px}</style>')
+    'background:#e6c995;color:#1b2a44;padding:3px 8px;margin-top:4px}'
+    # Modo noturno: no tema azul a variável --azul vira azul-claro, então o quadro usa --caixa.
+    'html[data-tema] .colp-card{background:var(--caixa)}'
+    'html[data-tema] .colp-card.vaga{background:var(--fundo-box);color:var(--tinta);border-color:var(--linha)}'
+    'html[data-tema] .colp-card.vaga .colp-bio{color:var(--cinza)}</style>')
 
 
 def pagina_lista_colunistas(template, perfis):
