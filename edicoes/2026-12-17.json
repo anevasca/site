@@ -130,9 +130,27 @@
   ],
   "imagem": {
    "arquivo": "img/ed-2026-12-17/manchete.jpg",
-   "legenda": "O ministro Flávio Dino, que suspendeu a diplomação de Deltan Dallagnol, durante sessão plenária do STF, em foto de arquivo.",
-   "credito": "Antonio Augusto/STF"
-  }
+   "legenda": "Deltan Dallagnol discursa no Plenário da Câmara dos Deputados, em foto de arquivo de março de 2023.",
+   "credito": "Pablo Valadares/Câmara dos Deputados",
+   "origem": "https://www.camara.leg.br/noticias/962585-tse-declara-perda-de-mandato-do-deputado-deltan-dallagnol/",
+   "licenca": "https://www2.camara.leg.br/comunicacao/assessoria-de-imprensa/guia-para-jornalistas/noticias-e-fotografias",
+   "rotuloLicenca": "Reprodução autorizada com crédito"
+  },
+  "ilustracoes": [
+   {
+    "apos": 31,
+    "fotos": [
+     {
+      "arquivo": "img/ed-2026-12-17/manchete-reacao.jpg",
+      "legenda": "Parlamentares da oposição comentam a suspensão da diplomação de Deltan Dallagnol em entrevista no Senado, em 16 de dezembro de 2026.",
+      "credito": "Jonas Pereira/Agência Senado",
+      "origem": "https://www.flickr.com/photos/agenciasenado/55711426847/",
+      "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rotuloLicenca": "CC BY-SA 4.0"
+     }
+    ]
+   }
+  ]
  },
  "editorial": {
   "secao": "Editorial",
@@ -239,11 +257,11 @@
    ],
    "imagem": {
     "arquivo": "img/ed-2026-12-17/destaque-1.jpg",
-    "legenda": "Geraldo Alckmin, de gravata vermelha, ao lado de Lula na chegada ao Congresso para a posse de 1º de janeiro de 2023, em foto de arquivo.",
-    "credito": "Ricardo Stuckert/PR",
-    "origem": "https://www.flickr.com/photos/palaciodoplanalto/52622116378/",
-    "licenca": "https://creativecommons.org/licenses/by/2.0/",
-    "rotuloLicenca": "CC BY 2.0"
+    "legenda": "Geraldo Alckmin (à direita), no exercício da Presidência, recebe representantes da Defensoria Pública da União, em foto de arquivo de 15 de dezembro de 2026.",
+    "credito": "Cadu Gomes/VPR",
+    "origem": "https://www.flickr.com/photos/dpuoficial/55709708492/",
+    "licenca": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rotuloLicenca": "CC0 1.0"
    }
   },
   {
@@ -801,8 +819,11 @@
    ],
    "imagem": {
     "arquivo": "img/ed-2026-12-17/politica-4.jpg",
-    "legenda": "Plenário da Câmara dos Deputados durante sessão deliberativa, em foto de arquivo.",
-    "credito": "Vinicius Loures/Câmara dos Deputados"
+    "legenda": "Dario Durigan, então secretário-executivo da Fazenda, fala em audiência da Câmara sobre regulação da inteligência artificial, em foto de arquivo de 10 de junho de 2025. A placa na mesa é do deputado Aguinaldo Ribeiro.",
+    "credito": "Bruno Spada/Câmara dos Deputados",
+    "origem": "https://www.camara.leg.br/noticias/1168263-ministerio-da-fazenda-considera-urgente-a-regulacao-da-inteligencia-artificial",
+    "licenca": "https://www2.camara.leg.br/comunicacao/assessoria-de-imprensa/guia-para-jornalistas/noticias-e-fotografias",
+    "rotuloLicenca": "Reprodução autorizada com crédito"
    }
   }
  ],
@@ -1314,7 +1335,15 @@
      "nome": "Tecnoblog",
      "url": "https://tecnoblog.net/noticias/gol-sofre-ataque-cibernetico-hacker-acessou-cpf-de-clientes/"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-12-17/negocios-1.jpg",
+    "legenda": "Boeing 737 da Gol no pátio do Aeroporto Internacional do Galeão, no Rio de Janeiro, em foto de arquivo de 18 de abril de 2015.",
+    "credito": "Wilfredo Rodríguez/Wikimedia Commons",
+    "origem": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Gol_Boeing_737_at_Gale%C3%A3o_airport%2C_Rio_de_Janeiro.jpg",
+    "licenca": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rotuloLicenca": "CC0 1.0"
+   }
   }
  ],
  "marketing": [
