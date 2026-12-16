@@ -399,11 +399,11 @@
       "valor": 1621
      },
      {
-      "rotulo": "Relatório preliminar",
+      "rotulo": "Preliminar",
       "valor": 1741
      },
      {
-      "rotulo": "Projeção atual",
+      "rotulo": "Atual projeção",
       "valor": 1743,
       "destaque": true
      }
@@ -511,7 +511,7 @@
       "destaque": true
      },
      {
-      "rotulo": "Previsão do União",
+      "rotulo": "Previsão",
       "valor": 464
      }
     ],
@@ -595,19 +595,19 @@
     "casas": 0,
     "dados": [
      {
-      "rotulo": "Prefeito (2028)",
+      "rotulo": "Prefeito 2028",
       "valor": 6
      },
      {
-      "rotulo": "Presidente (2030)",
+      "rotulo": "Presid. 2030",
       "valor": 4
      },
      {
-      "rotulo": "Senador (2030)",
+      "rotulo": "Senador 2030",
       "valor": 9
      },
      {
-      "rotulo": "Todos (2034)",
+      "rotulo": "Todos 2034",
       "valor": 5,
       "destaque": true
      }
@@ -858,7 +858,7 @@
       "destaque": true
      },
      {
-      "rotulo": "Até o fim do ano",
+      "rotulo": "Até 31/12",
       "valor": 1400
      }
     ],
@@ -1007,11 +1007,11 @@
       "destaque": true
      },
      {
-      "rotulo": "Já pago pelo FMI",
+      "rotulo": "Pago pelo FMI",
       "valor": 17
      },
      {
-      "rotulo": "Vence em janeiro",
+      "rotulo": "Vence em jan.",
       "valor": 4.4
      },
      {
