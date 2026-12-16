@@ -2,7 +2,7 @@
   "data": "2026-12-16",
   "dataExtenso": "Quarta-feira, 16 de dezembro de 2026",
   "numero": 29,
-  "atualizadoEm": "15/12/2026 22:30",
+  "atualizadoEm": "15/12/2026 22:45",
   "indicadores": [
     {
       "rotulo": "Dólar",
@@ -150,11 +150,9 @@
     ],
     "imagem": {
       "arquivo": "img/ed-2026-12-16/manchete.jpg",
-      "legenda": "Feirantes trabalham entre caixas de verduras em São Paulo, em foto de arquivo de 9 de outubro de 2016 (recorte).",
-      "credito": "Wilfredo Rodríguez/Wikimedia Commons",
-      "origem": "https://commons.wikimedia.org/wiki/File:Vendors_among_crates_of_leafy_greens_at_a_Sunday_feira_livre,_S%C3%A3o_Paulo.jpg",
-      "licenca": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "rotuloLicenca": "CC0 (domínio público)"
+      "legenda": "Trabalhadoras em linha de montagem, em foto de arquivo.",
+      "credito": "Agência Brasil, via A Crítica",
+      "origem": "https://www.acritica.com/geral/mulheres-s-o-apenas-27-da-forca-de-trabalho-do-pim-1.385907"
     }
   },
   "editorial": {
