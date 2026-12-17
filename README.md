@@ -4,6 +4,8 @@ Jornal digital de convicção reformada e conservadora — https://anevasca.com.
 
 ## Como o site funciona
 - `index.html` — layout, capa, seções, páginas de matéria, coluna, arquivo e critérios (não mexer na rotina diária).
+- `app.js` — o código da capa e das matérias (antes ficava dentro do `index.html`). Fica num arquivo só para as páginas ficarem leves; o `build.py` põe `?v=` com a versão em cada página.
+- `fragmentos/arte-usaid.html` — bloco dos documentos da USAID, carregado só na matéria de 26/11/2026.
 - `edicao.json` — edição do dia.
 - `edicoes/AAAA-MM-DD.json` — cópia de cada edição (arquivo e links permanentes). Nunca apagar.
 - `arquivo.json` — lista de edições, a mais recente primeiro.

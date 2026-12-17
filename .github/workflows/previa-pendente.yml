@@ -58,6 +58,9 @@ jobs:
             --exclude '_site' --exclude 'relatorios' --exclude 'podcast' producao/ _site/
           mkdir -p _site/previa
           cp pendente/index.html _site/previa/index.html
+          # O código do site fica em app.js: a prévia usa o app.js da edição pendente.
+          cp pendente/app.js _site/previa/app.js
+          sed -i 's#src="/app.js#src="/previa/app.js#' _site/previa/index.html
           touch _site/.nojekyll
 
       - uses: actions/upload-pages-artifact@v3
