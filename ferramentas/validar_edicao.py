@@ -150,7 +150,8 @@ def validar_edicao_json():
     novas = ["tecnologia", "negocios", "marketing", "moda", "filosofia"]
     data_ed = str(ed.get("data", ""))
     if data_ed >= "2026-12-05":
-        for k in ["tecnologia", "negocios", "marketing", "moda"]:
+        # Moda é opcional desde 17/12/2026 (decisão do Junior): sem matéria boa, a aba some do site.
+        for k in ["tecnologia", "negocios", "marketing"]:
             if not ed.get(k):
                 erro(f"edicao.json: a coluna '{k}' precisa de pelo menos 1 matéria")
         try:
