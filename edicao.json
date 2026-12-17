@@ -5,13 +5,13 @@
   "indicadores": [
     {
       "rotulo": "Dólar",
-      "valor": "R$ 5,71",
-      "nota": "Parcial de quinta (17/12), às 13h15, queda de 0,80% (Times Brasil)"
+      "valor": "R$ 5,68",
+      "nota": "Fechamento de quinta (17/12): R$ 5,6771, queda de 1,72% (Gazeta Brasil e InfoMoney)"
     },
     {
       "rotulo": "Ibovespa",
-      "valor": "165 mil pontos",
-      "nota": "Parcial de quinta (17/12), às 13h15, alta de 1,16% (Times Brasil)"
+      "valor": "165.314 pontos",
+      "nota": "Fechamento de quinta (17/12), alta de 1,04% (Misto Brasil e Portal Energia Limpa)"
     },
     {
       "rotulo": "Selic",
@@ -266,7 +266,7 @@
         "O presidente do Banco Central, Gabriel Galípolo, comentou o assunto nesta quinta. Disse que as medidas do governo para equilibrar as contas são positivas, mas que o desafio fiscal é \"muito difícil\", segundo a CNN Brasil.",
         "Ele afirmou também esperar a melhor relação possível com Luiz Carlos Trabuco, escolhido por Lula para assumir o Ministério da Fazenda em janeiro. As projeções do relatório supõem que a Selic fique em 13,75% pelo menos até agosto de 2027, segundo o BPMoney.",
         "Críticas e pressões sobre os juros, disse Galípolo, fazem parte do trabalho de quem dirige um banco central.",
-        "A nova projeção de 0,7% está em linha com a mediana das estimativas dos analistas, segundo a Bloomberg Línea. Às 13h15, a Bolsa subia 1,16%, perto dos 165 mil pontos, e o dólar caía 0,80%, a R$ 5,71, num dia de otimismo também no exterior.",
+        "A nova projeção de 0,7% está em linha com a mediana das estimativas dos analistas, segundo a Bloomberg Línea. No fechamento do pregão, a Bolsa subiu 1,04%, a 165.314 pontos, e o dólar caiu 1,72%, a R$ 5,68, num dia de otimismo também no exterior.",
         "## O que vem agora",
         "A previsão sai no mesmo dia em que o Congresso trata do Orçamento de 2027. Crescimento menor costuma significar arrecadação menor, e o governo conta com receita maior para cumprir a meta fiscal.",
         "O próximo Relatório de Política Monetária sai em março. Antes disso, o Copom volta a se reunir no começo de 2027 para decidir se a Selic fica onde está."
@@ -307,6 +307,22 @@
         {
           "nome": "InfoMoney",
           "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/"
+        },
+        {
+          "nome": "Gazeta Brasil (fechamento do dólar)",
+          "url": "https://gazetabrasil.com.br/economia/2026/12/17/dolar-cai-e-ibovespa-sobe-veja-quais-acoes-dispararam-e-quais-sofreram-as-maiores-perdas/"
+        },
+        {
+          "nome": "InfoMoney (fechamento do dólar)",
+          "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/"
+        },
+        {
+          "nome": "Misto Brasil (fechamento da Bolsa)",
+          "url": "https://mistobrasil.com/2026/12/17/ibovespa-sobe-104-e-dolar-recua-a-r-567-na-quinta/"
+        },
+        {
+          "nome": "Portal Energia Limpa (fechamento da Bolsa)",
+          "url": "https://energialimpa.live/ibovespa-sobe-104-enquanto-dolar-cai-para-r-567-na-quinta/"
         }
       ],
       "grafico": {
