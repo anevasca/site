@@ -804,6 +804,7 @@ def capa_estatica(ed):
             f'{ultimas}{grades}{_ANUNCIO}')
 
 
+APP_JS = re.compile(r'<script src="/app\.js(?:\?v=[0-9a-f]+)?"></script>')
 LISTA_ARQUIVO = re.compile(r'(<div id="lista-arquivo">).*?(</div>)', re.S)
 # index.html é lido como molde E é o próprio arquivo que build.py escreve de
 # volta (a home). Por isso o que só vale pra home (o JSON-LD abaixo) precisa
@@ -827,6 +828,11 @@ def main():
     index = Path("index.html")
     atual = json.loads(Path("edicao.json").read_text(encoding="utf-8"))
     bruto = SCHEMA_HOME.sub("", index.read_text(encoding="utf-8"))
+    # O código do site fica em app.js (um arquivo só, guardado pelo navegador),
+    # e não repetido dentro de cada página. O ?v= muda quando o app.js muda,
+    # para o navegador baixar a versão nova.
+    versao_app = hashlib.md5(Path("app.js").read_bytes()).hexdigest()[:10]
+    bruto = APP_JS.sub(f'<script src="/app.js?v={versao_app}"></script>', bruto, count=1)
     # Lista de edições anteriores no rodapé: links reais (não #hash), para quem
     # não executa JavaScript. Vale para a home e para toda página de matéria
     # (o rodapé é o mesmo em todas, via "template" mais abaixo).
