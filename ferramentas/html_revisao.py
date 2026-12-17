@@ -16,6 +16,8 @@ def mat(id,nome,x):
     o+=[f'<h3>{e(p[3:])}</h3>' if p.startswith('## ') else f'<p>{e(p)}</p>' for p in x['texto']]
     for il in x.get('ilustracoes') or []:
         for f in il['fotos']: o.append(f'<figure><img src="{src(f["arquivo"])}" alt="{e(f["legenda"])}"><figcaption>Foto no texto, depois do parágrafo {il["apos"]}. {e(f["legenda"])} Crédito: {e(f["credito"])}</figcaption></figure>')
+    v=x.get('video')
+    if v: o.append(f'<p class="r"><b>Vídeo:</b> {e(v.get("legenda",""))} <a href="https://www.youtube.com/watch?v={e(v["youtubeId"])}">https://www.youtube.com/watch?v={e(v["youtubeId"])}</a> Crédito: {e(v.get("credito",""))}</p>')
     g=x.get('grafico')
     if g: o.append(f'<table><caption>Gráfico: {e(g["titulo"])}. {e(g.get("subtitulo",""))} Fonte: {e(g["fonte"]["nome"])}</caption>'+''.join(f'<tr><td>{e(d["rotulo"])}</td><td>{e(g.get("prefixo",""))}{str(d["valor"]).replace(".",",")}{e(g.get("sufixo",""))}</td></tr>' for d in g['dados'])+'</table>')
     if x.get('porQueImporta'): o.append(f'<p class="r"><b>O que isso significa:</b> {e(x["porQueImporta"])}</p>')
