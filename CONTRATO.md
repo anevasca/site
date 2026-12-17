@@ -79,7 +79,7 @@ Campos principais (todos obrigatórios, exceto onde dito):
   "tecnologia": [ /* a partir de 05/12/2026: pelo menos 1 item por edição */ ],
   "negocios": [ /* a partir de 05/12/2026: pelo menos 1 item por edição */ ],
   "marketing": [ /* Marketing & Publicidade; a partir de 05/12/2026: pelo menos 1 item por edição */ ],
-  "moda": [ /* a partir de 05/12/2026: pelo menos 1 item por edição */ ],
+  "moda": [ /* opcional desde 17/12/2026 (decisão do editor): pode ser lista vazia */ ],
   "filosofia": [ /* Teologia & Filosofia: SÓ às sextas, a partir de 11/12/2026, pelo menos 1 item; nos outros dias, omita */ ],
   "indicadores": [ { "rotulo": "Dólar", "valor": "R$ 5,74", "nota": "string" }, "..." ],
   "paraEntender": { "titulo": "string", "itens": ["string", "..."] },
