@@ -157,13 +157,14 @@
   "destaques": [
     {
       "secao": "Orçamento",
-      "titulo": "Comissão aprova Orçamento com R$ 68,7 bilhões em emendas, R$ 23,9 bilhões a mais que a proposta de Lula",
-      "linhaFina": "Relatório de Eduardo Braga prevê sobra de R$ 108,5 bilhões nas contas de 2027 e salário mínimo acima de R$ 1.740; falta o voto do plenário do Congresso",
-      "resumo": "A Comissão Mista de Orçamento aprovou o Orçamento de 2027, com R$ 68,7 bilhões para as emendas dos parlamentares. O governo tinha proposto R$ 44,8 bilhões. O texto prevê despesas de R$ 7,5 trilhões e um salário mínimo pouco acima de R$ 1.740.",
+      "titulo": "Congresso aprova Orçamento de 2027 com R$ 68,7 bilhões em emendas, R$ 23,9 bilhões a mais que a proposta de Lula",
+      "linhaFina": "Texto de Eduardo Braga prevê sobra de R$ 108,5 bilhões nas contas de 2027 e salário mínimo acima de R$ 1.740; agora vai à sanção",
+      "resumo": "O Congresso aprovou na noite de quinta-feira (17) o Orçamento de 2027, com R$ 68,7 bilhões para as emendas dos parlamentares. O governo tinha proposto R$ 44,8 bilhões. O texto prevê despesas de R$ 7,5 trilhões e segue para a sanção de Lula.",
       "texto": [
-        "A Comissão Mista de Orçamento aprovou nesta quinta-feira (17) o Orçamento de 2027, com R$ 68,7 bilhões para emendas de deputados e senadores.",
-        "O valor é R$ 23,9 bilhões maior que os R$ 44,8 bilhões da proposta enviada pelo governo Lula. É também um recorde, segundo a Revista Oeste. O plenário do Congresso, que dá a palavra final, tinha votação marcada para o mesmo dia, e o resultado não havia saído até o fechamento desta edição.",
-        "O relator é o senador Eduardo Braga (MDB-AM). O parecer dele foi publicado às 2h43 da madrugada desta quinta, e a comissão votou no mesmo dia.",
+        "O Congresso aprovou na noite desta quinta-feira (17), em sessão conjunta de deputados e senadores, o Orçamento de 2027, com R$ 68,7 bilhões para emendas parlamentares. Mais cedo, a Comissão Mista de Orçamento tinha aprovado o mesmo texto.",
+        "O valor é R$ 23,9 bilhões maior que os R$ 44,8 bilhões da proposta enviada pelo governo Lula. É também um recorde, segundo a Revista Oeste. Na mesma sessão, o Congresso aprovou a Lei de Diretrizes Orçamentárias, que fixa as metas de 2027.",
+        "O relator é o senador Eduardo Braga (MDB-AM). O parecer dele foi publicado às 2h43 da madrugada desta quinta, e a comissão e o plenário votaram no mesmo dia.",
+        "Ao defender o texto, Braga disse que o Orçamento “alia responsabilidade fiscal com o cumprimento integral dos mínimos constitucionais”, segundo a Agência Brasil.",
         "## Para onde vão as emendas",
         "Emenda é o dinheiro que cada parlamentar indica para obras, hospitais e prefeituras de sua base. A proposta original já trazia R$ 28,5 bilhões em emendas individuais e R$ 16,3 bilhões em emendas das bancadas estaduais.",
         "O relatório acrescentou R$ 12,6 bilhões em emendas de comissão. Somou ainda R$ 11,3 bilhões que ficam sob controle dos ministérios, mas cuja aplicação os congressistas influenciam.",
@@ -178,7 +179,7 @@
         "O resultado é uma previsão e depende da arrecadação. O relator aumentou em R$ 31 bilhões a estimativa de receita líquida, em parte por causa dos impostos do pacote fiscal, como a cobrança de 5% sobre as grandes plataformas digitais, sancionada nesta semana.",
         "Alguns gastos ficam fora da conta da meta. É o caso de parte das dívidas judiciais da União, de projetos de defesa e de despesas temporárias de saúde e educação.",
         "## Salário mínimo e Bolsa Família",
-        "O salário mínimo de 2027 deve ficar pouco acima de R$ 1.740. O valor hoje é de R$ 1.621. O Investidor10 informa R$ 1.743, um aumento de R$ 122. A Agência Brasil, citada pela Agenda do Poder, traz R$ 1.741. O número final sairá em decreto do presidente.",
+        "O salário mínimo de 2027 deve ficar pouco acima de R$ 1.740. O valor hoje é de R$ 1.621. Segundo a Agência Câmara, as contas do Orçamento usam R$ 1.741, mas os cálculos mais recentes apontam R$ 1.743. O número final sairá em decreto do presidente.",
         "O Bolsa Família recebe R$ 16,7 bilhões a mais, para cobrir o reajuste dado neste ano. Desse total, R$ 4,2 bilhões dependem de um crédito adicional que o Congresso ainda terá de autorizar em 2027, segundo a Revista Oeste.",
         "A saúde fica com cerca de R$ 283 bilhões, acima do mínimo constitucional de R$ 275,8 bilhões. A educação terá R$ 213,6 bilhões, também acima do piso, que é de R$ 138,4 bilhões. O corte previsto para universidades e institutos federais foi retirado.",
         "Os investimentos diretos somam R$ 84,8 bilhões, e a habitação recebe R$ 51,2 bilhões. Há ainda R$ 5 bilhões para o Desenrola, o programa de renegociação de dívidas, e R$ 1,75 bilhão para o Pé-de-Meia Universitário, segundo O Tempo.",
@@ -187,10 +188,22 @@
         "Do lado dos cortes, o relatório tira R$ 16 bilhões de benefícios previdenciários e assistenciais. A justificativa é o combate a fraudes. As despesas que o governo não é obrigado a executar perdem R$ 15,5 bilhões.",
         "No campo, os ministérios da Agricultura, do Desenvolvimento Agrário e da Pesca ficam com R$ 21,7 bilhões. A pesquisa da Embrapa foi proposta com corte de 9%, enquanto a assistência técnica ao pequeno produtor sobe 177%.",
         "## O que vem agora",
-        "Deputados e senadores votam o Orçamento juntos, em sessão do Congresso. A pauta traz ainda a lei com as metas de 2027 e 36 vetos de Lula, sobre temas como transporte público, concursos da Polícia Militar e benefícios a trabalhadores rurais.",
-        "Depois do plenário, o texto vai à sanção de Lula, que pode vetar trechos. O recesso do Congresso começa na quarta-feira (23)."
+        "O texto vai agora à sanção de Lula, que pode vetar trechos. A Lei de Diretrizes, relatada pelo senador Eduardo Gomes (PL-TO), também segue para sanção.",
+        "A sessão tinha ainda na pauta 36 vetos de Lula, sobre temas como transporte público, concursos da Polícia Militar e benefícios a trabalhadores rurais. O resultado de cada veto não havia sido divulgado até o fechamento desta edição. O recesso do Congresso começa na quarta-feira (23)."
       ],
       "fontes": [
+        {
+          "nome": "Agência Câmara",
+          "url": "https://www.camara.leg.br/noticias/1331308-congresso-aprova-os-projetos-da-ldo-e-do-orcamento-de-2027"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes"
+        },
+        {
+          "nome": "Senado Federal",
+          "url": "https://www12.senado.leg.br/institucional/presidencia/destaque-noticia/congresso-nacional-aprova-orcamento-de-2027-e-analisa-vetos-presidenciais"
+        },
         {
           "nome": "Revista Oeste",
           "url": "https://revistaoeste.com/politica/emendas-parlamentares-orcamento-2027/"
@@ -211,7 +224,7 @@
       "grafico": {
         "tipo": "barras",
         "titulo": "De onde vêm os R$ 68,7 bilhões",
-        "subtitulo": "Emendas no relatório do Orçamento de 2027, em bilhões de reais",
+        "subtitulo": "Emendas no Orçamento de 2027 aprovado pelo Congresso, em bilhões de reais",
         "prefixo": "R$ ",
         "sufixo": " bi",
         "casas": 1,
@@ -289,7 +302,7 @@
         "A nova projeção de 0,7% está em linha com a mediana das estimativas dos analistas, segundo a Bloomberg Línea.",
         "No fechamento do pregão, a Bolsa subiu 1,04%, a 165.314 pontos, e o dólar caiu 1,72%, a R$ 5,68, num dia de apetite por risco no exterior.",
         "## O que vem agora",
-        "A previsão sai no mesmo dia em que o Congresso trata do Orçamento de 2027. Crescimento menor costuma significar arrecadação menor, e o governo conta com receita maior para cumprir a meta fiscal.",
+        "A previsão sai no mesmo dia em que o Congresso aprovou o Orçamento de 2027. Crescimento menor costuma significar arrecadação menor, e o governo conta com receita maior para cumprir a meta fiscal.",
         "O próximo Relatório de Política Monetária sai em março. Antes disso, o Copom volta a se reunir no começo de 2027 para decidir se a Selic fica onde está."
       ],
       "fontes": [
@@ -730,12 +743,15 @@
     },
     {
       "secao": "Senado",
-      "titulo": "Fim da reeleição: Senado corre para votar, mas a Câmara deixou o assunto para depois do recesso",
-      "linhaFina": "Proposta proíbe dois mandatos seguidos de presidente, governador e prefeito e cria mandatos de cinco anos; faltava o voto do plenário até o fechamento desta edição",
-      "resumo": "O Senado pôs na pauta a proposta que acaba com a reeleição de presidente, governadores e prefeitos. Os mandatos passariam a ter cinco anos, com eleições no mesmo dia a partir de 2034. Mesmo que os senadores aprovem agora, a mudança depende da Câmara, que só deve discutir o assunto em 2027.",
+      "titulo": "Fim da reeleição fica para 2027: Alcolumbre desiste de votar a proposta neste ano",
+      "linhaFina": "Senadores não chegaram a acordo sobre o tamanho dos mandatos; proposta proíbe dois mandatos seguidos de presidente, governador e prefeito",
+      "resumo": "O presidente do Senado, Davi Alcolumbre, desistiu de votar neste ano a proposta que acaba com a reeleição de presidente, governadores e prefeitos. Faltou acordo sobre o tamanho dos mandatos. Ele sugeriu votar em 2027 só o fim da reeleição, mantendo os oito anos dos senadores.",
       "texto": [
-        "O Senado marcou para esta quinta-feira (17) a votação da proposta que acaba com a reeleição de presidente, governadores e prefeitos. O resultado não havia saído até o fechamento desta edição.",
-        "A pressa tem limite do outro lado do Congresso. Os líderes da Câmara decidiram que não analisam o assunto antes do recesso, e a discussão deve ficar para 2027.",
+        "O presidente do Senado, Davi Alcolumbre (União-AP), desistiu de votar neste ano a proposta que acaba com a reeleição de presidente, governadores e prefeitos. Ele falou sobre a decisão na noite desta quinta-feira (17), na saída da sessão do Congresso.",
+        "Segundo Alcolumbre, os senadores não chegaram a acordo sobre a coincidência dos mandatos e sobre o mandato de transição de prefeitos e vereadores. “Alguns colegas senadores gostariam de fazer um texto e outros colegas gostariam de fazer outro texto”, disse, segundo O Tempo.",
+        "Ele se declarou a favor de acabar com a reeleição. “Ninguém aguenta mais a reeleição”, afirmou. Para destravar o tema, sugeriu votar no ano que vem só o fim da reeleição e manter os oito anos de mandato dos senadores.",
+        "Mesmo que o Senado votasse agora, a Câmara não teria tempo. O presidente da Casa, Hugo Motta (Republicanos-PB), disse que não haveria prazo para analisar a proposta neste ano, segundo o SBT News.",
+        "No lugar, a principal votação do Senado na segunda-feira (21) será o marco legal da inteligência artificial.",
         "A votação já tinha sido adiada uma vez. Estava prevista para quarta (16), mas o relator viajou a Teresina para ser diplomado senador.",
         "## O que muda",
         "A PEC 12 de 2022 é do senador Jorge Kajuru (PSB-GO). PEC é a sigla de proposta de emenda à Constituição, o tipo de projeto que exige mais votos no Congresso.",
@@ -757,18 +773,30 @@
         "Para prefeitos, a proibição começaria com os eleitos em 2028, que teriam um mandato especial de seis anos. Para presidente e governadores, com os eleitos em 2030, que ficariam quatro.",
         "A duração do comando das Casas também mudaria. Na primeira legislatura depois de 2034, o presidente da Câmara e o do Senado ficariam três anos no cargo, e não dois.",
         "## Quem tem pressa e quem pede calma",
-        "O presidente do Senado, Davi Alcolumbre (União-AP), pôs a proposta em pauta a pedido da bancada do MDB e se disse a favor do relatório.",
+        "Alcolumbre tinha posto a proposta em pauta na terça (15), a pedido da bancada do MDB, mas condicionou a votação a um acordo entre o relator e os líderes.",
         "Rogério Marinho (PL-RN), adversário dele na eleição de fevereiro para o comando da Casa, apoia o fim da reeleição, mas quer mais tempo para discutir as regras eleitorais. Girão tem posição parecida.",
         "Até entre os governistas há cautela. Líderes ouvidos pela TMC disseram que o debate está \"muito acelerado\". Castro fez uma consulta aos colegas e encontrou mais resistência ao mandato de cinco anos do que ao fim da reeleição.",
         "A reeleição para presidente, governador e prefeito existe no Brasil desde 1997. De lá para cá, só um presidente que disputou um segundo mandato seguido perdeu: Jair Bolsonaro, em 2022. Neste ano, Lula voltou a vencer no cargo.",
         "## A conta dos votos",
         "Para passar no Senado, a proposta precisa de 49 dos 81 votos, em dois turnos. Na Câmara, são 308 dos 513 deputados, também em dois turnos.",
         "## O que vem agora",
-        "Se o Senado aprovar nos dois turnos, o texto vai à Câmara, que só deve tratar dele no ano que vem. Se mudar ali, volta ao Senado.",
-        "Se a votação não ocorrer até o recesso, que começa no dia 23, o tema fica para a nova legislatura. Em fevereiro, parte dos senadores será outra, e a Casa terá escolhido quem define a pauta: Alcolumbre, Marinho ou Tereza Cristina (PP-MS).",
+        "Com o recesso a partir do dia 23, o tema fica para a nova legislatura. Em fevereiro, parte dos senadores será outra, e a Casa terá escolhido quem define a pauta: Alcolumbre, Marinho ou Tereza Cristina (PP-MS).",
+        "Quando for votada, a proposta precisará passar nos dois turnos do Senado e depois na Câmara. Se mudar na Câmara, volta ao Senado.",
         "Emenda à Constituição não depende de sanção. Aprovada pelas duas Casas com o mesmo texto, é promulgada pelo próprio Congresso, e o presidente da República não pode vetá-la."
       ],
       "fontes": [
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/12/18/alcolumbre-desiste-de-pautar-fim-da-reeleicao-e-leva-marco-da-ia-ao-senado-na-segunda"
+        },
+        {
+          "nome": "Agência Razão (com g1)",
+          "url": "https://www.agenciarazao.com.br/noticia/4926/noticias/alcolumbre-descarta-votacao-este-ano-do-fim-da-reeleicao-e-de-mudancas-nas-indicacoes-para-agencias-reguladoras.html"
+        },
+        {
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/negociacao-por-mandato-de-10-anos-para-senadores-trava-debate-sobre-pec-do-fim-da-reeleicao"
+        },
         {
           "nome": "Exame",
           "url": "https://exame.com/brasil/senado-pode-votar-pec-fim-da-reeleicao-nesta-quinta-feira-entenda-a-proposta/"
@@ -985,7 +1013,7 @@
         "A oposição conservadora perguntou quanto o programa vai custar. Segundo a Revista Oeste, adversários chamaram o plano de \"fantasia\".",
         "A reclamação também veio das nações que o Senado diz querer representar. O chefe do governo do País de Gales, Rhun ap Iorwerth, criticou a falta de envolvimento dos territórios do reino na elaboração da proposta. Disse não saber se aquilo é um plano de dez anos para a Inglaterra ou para o Reino Unido inteiro.",
         "## A comparação com o Brasil",
-        "O tema tem um paralelo por aqui. Nesta semana, por coincidência, o Senado em Brasília também discute uma reforma de si mesmo: mudar o mandato dos próprios senadores, dentro da proposta que acaba com a reeleição no Executivo.",
+        "O tema tem um paralelo por aqui. Nesta semana, por coincidência, o Senado em Brasília também discutiu uma reforma de si mesmo: mudar o mandato dos próprios senadores, dentro da proposta que acaba com a reeleição no Executivo. Sem acordo, o tema ficou para 2027.",
         "São debates diferentes. No Brasil, os senadores já são eleitos, três por estado. No Reino Unido, a discussão é se a segunda Casa deve passar a depender do voto.",
         "## O que vem agora",
         "Burnham promete formalizar o projeto antes da próxima eleição, prevista para 2029. A mudança precisa ser aprovada pelo Parlamento, onde os próprios lordes também discutem e revisam os projetos."
@@ -1207,7 +1235,7 @@
   "paraEntender": {
     "titulo": "As datas que vêm por aí",
     "itens": [
-      "23 de dezembro. Começa o recesso do Congresso. O que não for votado até lá, como a proposta do fim da reeleição, fica para 2027.",
+      "23 de dezembro. Começa o recesso do Congresso. A proposta do fim da reeleição já ficou para 2027, e o Orçamento aprovado aguarda a sanção de Lula.",
       "24 de dezembro. Começa a trégua de Natal entre Rússia e Ucrânia, prevista para durar até o dia 26.",
       "5 de janeiro. Posse de Lula para o novo mandato e nomeação dos ministros. Até agora, quatro foram anunciados.",
       "Segunda metade de janeiro. Os líderes europeus voltam a discutir o empréstimo de 45 bilhões de euros à Ucrânia.",
@@ -1217,7 +1245,7 @@
     "fontes": [
       {
         "nome": "O Tempo",
-        "url": "https://www.otempo.com.br/politica/congresso/2026/12/17/comissao-mista-aprova-orcamento-de-2027-com-previsao-de-r-67-8-bilhoes-em-emendas-parlamentares"
+        "url": "https://www.otempo.com.br/politica/congresso/2026/12/18/alcolumbre-desiste-de-pautar-fim-da-reeleicao-e-leva-marco-da-ia-ao-senado-na-segunda"
       },
       {
         "nome": "CNN Brasil",
