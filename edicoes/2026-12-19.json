@@ -9,19 +9,19 @@
       "nota": "Mantida pelo Copom na última reunião de 2026, em 9/12 (Forbes Brasil e B3 Bora Investir)"
     },
     {
+      "rotulo": "Dólar",
+      "valor": "R$ 5,66",
+      "nota": "Fechamento de sexta (18/12): R$ 5,659, queda de 0,32%; na semana, recuo de 1,58% (Misto Brasil e Brasil em Folhas)"
+    },
+    {
+      "rotulo": "Ibovespa",
+      "valor": "165,1 mil pontos",
+      "nota": "Fechamento de sexta (18/12), praticamente estável; os sites registram entre 165.061 e 165.111 pontos (SpaceMoney e Brasil em Folhas)"
+    },
+    {
       "rotulo": "Salário mínimo 2027",
       "valor": "R$ 1.743",
       "nota": "Confirmado pelo governo em 18/12; alta de R$ 122 sobre os R$ 1.621 atuais (Brasil de Fato e Exame)"
-    },
-    {
-      "rotulo": "INPC em 12 meses",
-      "valor": "4,89%",
-      "nota": "Inflação até novembro usada no reajuste do mínimo, segundo o IBGE (Revista Oeste e Brasil de Fato)"
-    },
-    {
-      "rotulo": "Dólar",
-      "valor": "R$ 5,68",
-      "nota": "Fechamento de quinta (17/12), queda de 1,72%; na sexta abriu perto da estabilidade (A Crítica e Metrópoles)"
     }
   ],
   "manchete": {
@@ -141,7 +141,7 @@
       "secao": "Salário mínimo",
       "titulo": "Governo confirma salário mínimo de R$ 1.743 em 2027, e aposentados no piso ganham R$ 122 a mais",
       "linhaFina": "Reajuste de cerca de 7,5% vale em janeiro; no INSS, quem ganha o piso recebe o valor novo a partir de 25 de janeiro, e quem ganha acima dele terá só a inflação",
-      "resumo": "O salário mínimo vai subir de R$ 1.621 para R$ 1.743 em janeiro, uma alta de cerca de 7,5%. O valor muda aposentadorias, o abono do PIS e o seguro-desemprego. O valor novo começa a ser pago no fim de janeiro, e ainda falta o decreto de Lula oficializar o número.",
+      "resumo": "O salário mínimo vai subir de R$ 1.621 para R$ 1.743 em janeiro, uma alta de cerca de 7,5%. O valor muda aposentadorias, o abono do PIS e o seguro-desemprego. No INSS, quem ganha o piso recebe o valor novo a partir de 25 de janeiro; com carteira assinada, ele aparece no salário pago em fevereiro. Falta o decreto de Lula.",
       "porQueImporta": "O salário mínimo é a régua de boa parte dos benefícios pagos pelo governo. Quem recebe o piso do INSS, o BPC ou o abono do PIS terá R$ 122 a mais por mês ou por parcela. Quem ganha acima do piso no INSS terá só a reposição da inflação, ainda sem percentual fechado.",
       "texto": [
         "O salário mínimo será de R$ 1.743 em 2027, R$ 122 a mais que hoje, confirmou o governo federal na sexta-feira (18).",
@@ -231,7 +231,7 @@
     },
     {
       "secao": "Comércio exterior",
-      "titulo": "OMC aceita pedido do Brasil e abre julgamento das tarifas de Trump em Genebra",
+      "titulo": "OMC aceita pedido do Brasil e abre painel para analisar as tarifas de Trump",
       "linhaFina": "Painel vai examinar sobretaxas de 25% e 12,5% sobre produtos brasileiros; decisão não suspende a cobrança, e o tribunal de recursos da OMC está parado",
       "resumo": "A Organização Mundial do Comércio aprovou o pedido do Brasil e vai julgar as tarifas extras que os Estados Unidos cobram sobre produtos brasileiros. As sobretaxas, de 25% e de 12,5%, continuam valendo durante o processo, que pode levar meses. Os americanos lamentaram a decisão.",
       "porQueImporta": "As sobretaxas encarecem nos Estados Unidos parte do que o Brasil vende para lá e pesam sobre exportadores e empregos ligados a eles. O painel dá ao país um processo formal, mas não tira a cobrança agora, e uma vitória final depende de um tribunal de recursos que está parado.",
@@ -311,7 +311,7 @@
     },
     {
       "secao": "Aviação",
-      "titulo": "Gol destrava quase R$ 2,7 bilhões do BNDES para enfrentar o combustível caro",
+      "titulo": "Gol obtém garantia para receber até R$ 2,66 bilhões do BNDES e enfrentar o combustível caro",
       "linhaFina": "Dinheiro sai do fundo da aviação civil, com juros abaixo do mercado; gasto do grupo dono da Gol com querosene quase dobrou em 2026",
       "resumo": "A Gol conseguiu a garantia bancária que faltava para receber até 2,66 bilhões de reais do BNDES. O dinheiro vem do fundo da aviação civil e serve para reforçar o caixa diante do combustível de aviação, que ficou muito mais caro em 2026. A Latam já recebeu a sua parte.",
       "porQueImporta": "Combustível é um dos maiores custos das companhias aéreas, e o caixa delas pesa no preço e na oferta de voos. O crédito é barato porque vem de um fundo público abastecido pelas concessões de aeroportos. Ele alivia o curto prazo, mas o próprio setor depende de uma nova linha em 2027.",
@@ -1044,7 +1044,7 @@
         "Vingadores: Doutor Destino arrecadou R$ 40,92 milhões no primeiro dia em cartaz no Brasil e fez a maior estreia de um filme no país. O longa da Marvel chegou às salas brasileiras na quarta-feira (16) e levou 1,58 milhão de pessoas ao cinema em 24 horas, segundo a Rentrak Brasil, empresa que mede bilheterias.",
         "O sucesso de público contrasta com a recepção da crítica. No site Rotten Tomatoes, que reúne resenhas de jornalistas, o filme tinha 44% de aprovação na estreia, a pior marca entre os títulos do estúdio, segundo a Exame e o portal AdoroCinema. E a revista americana Boxoffice Pro já reduziu a previsão para o fim de semana, porque a procura por ingressos para sábado e domingo ficou abaixo da esperada.",
         "## O recorde no Brasil",
-        "A marca anterior para um primeiro dia era de Vingadores: Ultimato, que somou R$ 28,1 milhões em suas primeiras 24 horas, em abril de 2019, de acordo com o site Pipoca Moderna. O novo filme ficou 45,6% acima desse valor. Em público, a diferença é pequena: Ultimato também passou de 1,5 milhão de espectadores no dia de estreia. O site lembra que o ingresso hoje custa quase o dobro do que custava há sete anos, o que explica boa parte do salto em reais.",
+        "A marca anterior para um primeiro dia era de Vingadores: Ultimato, que somou R$ 28,1 milhões em suas primeiras 24 horas, em abril de 2019, de acordo com o site Pipoca Moderna. O novo filme ficou 45,6% acima desse valor, numa comparação em valores da época, sem correção pela inflação. Em público, a diferença é pequena: Ultimato também passou de 1,5 milhão de espectadores no dia de estreia. O site lembra que o ingresso hoje custa quase o dobro do que custava há sete anos, o que explica boa parte do salto em reais.",
         "O filme também superou Homem-Aranha: Um Novo Dia, que tinha aberto em 29 de julho deste ano com R$ 24,85 milhões e 1,08 milhão de espectadores, segundo dados do Filme B citados pela Pipoca Moderna. A distribuição no Brasil é da Disney, dona da Marvel. O Metrópoles também registrou a marca de maior estreia da história do cinema no país.",
         "## O recorde nos Estados Unidos",
         "Nos Estados Unidos, onde o filme estreou na sexta-feira (18), as sessões de quinta-feira à noite renderam US$ 75 milhões. É o maior valor já registrado nesse tipo de sessão antecipada no mercado americano, segundo a revista especializada Boxoffice Pro, e o número foi destacado também pela Variety e pela IndieWire. O recorde anterior era justamente de Homem-Aranha: Um Novo Dia, com US$ 72 milhões, obtidos neste ano.",
@@ -1217,7 +1217,7 @@
   "tecnologia": [
     {
       "secao": "Internet",
-      "titulo": "Google passa a pedir login para mostrar resultados além da terceira página de busca",
+      "titulo": "Google começa a pedir login no computador para mostrar resultados além da terceira página",
       "linhaFina": "Quem pesquisa sem estar conectado a uma conta vê no máximo 30 resultados; ferramentas que acompanham posições no buscador ficaram sem parte dos dados",
       "resumo": "O Google começou a pedir que o usuário entre na conta para ver a quarta página de resultados em diante. Quem busca sem login fica limitado a cerca de 30 resultados. Empresas que monitoram o buscador relatam falhas. O Google não comentou.",
       "texto": [
@@ -1293,7 +1293,7 @@
   "moda": [
     {
       "secao": "Perfumaria",
-      "titulo": "Chanel transforma em perfume o convento onde Coco cresceu num orfanato",
+      "titulo": "Chanel vai lançar perfume inspirado na abadia onde Coco viveu num orfanato",
       "linhaFina": "Aubazine, o 20º perfume da linha Les Exclusifs, chega às lojas em 5 de janeiro; no Reino Unido, o frasco de 75 ml custa 240 libras, perto de R$ 1.780",
       "resumo": "A Chanel vai lançar em janeiro o perfume Aubazine, inspirado na abadia francesa onde Gabrielle Chanel viveu num orfanato a partir dos 11 anos. A fragrância tem cedro, rosa, pimenta-rosa e tomilho. O preço no Brasil não foi anunciado.",
       "texto": [
