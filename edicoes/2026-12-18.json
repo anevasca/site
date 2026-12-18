@@ -1,0 +1,1439 @@
+{
+  "data": "2026-12-18",
+  "dataExtenso": "Sexta-feira, 18 de dezembro de 2026",
+  "numero": 31,
+  "indicadores": [
+    {
+      "rotulo": "Dólar",
+      "valor": "R$ 5,68",
+      "nota": "Fechamento de quinta (17/12): R$ 5,6771, queda de 1,72% (Gazeta Brasil e InfoMoney)"
+    },
+    {
+      "rotulo": "Ibovespa",
+      "valor": "165.314 pontos",
+      "nota": "Fechamento de quinta (17/12), alta de 1,04% (Misto Brasil e Portal Energia Limpa)"
+    },
+    {
+      "rotulo": "Selic",
+      "valor": "13,75% ao ano",
+      "nota": "Banco Central não mostra pressa para cortar (Bloomberg Línea)"
+    },
+    {
+      "rotulo": "PIB de 2027",
+      "valor": "0,7%",
+      "nota": "Nova previsão do Banco Central; em setembro era 1,4% (Bloomberg Línea)"
+    }
+  ],
+  "manchete": {
+    "secao": "TSE",
+    "titulo": "Deltan é diplomado senador à tarde e, horas depois, relator do TSE suspende o diploma e barra a posse",
+    "linhaFina": "Quatro dos sete ministros já votaram contra a candidatura, mas Mendonça pediu vista; o plenário do TSE ainda vai dizer se mantém a liminar de Floriano",
+    "resumo": "Deltan Dallagnol recebeu o diploma de senador em Curitiba nesta quinta. Horas depois, o relator do caso no Tribunal Superior Eleitoral suspendeu os efeitos do diploma e barrou a posse até o fim do julgamento. Quatro dos sete ministros já votaram contra a candidatura. Dallagnol chamou a decisão de ilegal.",
+    "texto": [
+      "Deltan Dallagnol (Novo-PR) foi diplomado senador na tarde desta quinta-feira (17). Horas depois, o relator do caso no Tribunal Superior Eleitoral, Floriano de Azevedo Marques, suspendeu os efeitos do diploma e impediu a posse dele e dos dois suplentes até o fim do julgamento.",
+      "A decisão é provisória e foi tomada monocraticamente pelo relator. Floriano pediu à presidência do TSE uma sessão virtual extraordinária, de pelo menos 24 horas, para que o plenário diga se a mantém, segundo o Migalhas.",
+      "De manhã, quatro dos sete ministros tinham votado contra a candidatura. O ministro André Mendonça pediu mais tempo para analisar o processo, e o julgamento parou. Até a proclamação do resultado, quem já votou pode mudar de posição.",
+      "A cerimônia foi às 15h, no Teatro Positivo, em Curitiba. Dallagnol recebeu o documento das mãos do presidente do Tribunal Regional Eleitoral do Paraná, o desembargador Luciano Carrasco Falavinha Souza, e se ajoelhou no palco.",
+      "Se os quatro votos forem confirmados, o registro será negado e os 2.904.594 votos que ele recebeu em outubro poderão ser anulados. O Paraná poderia ter de voltar às urnas para escolher um senador.",
+      "## A suspensão do diploma",
+      "O pedido partiu da coligação Paraná Para Todos e da Federação Brasil da Esperança, liderada pelo PT, antes mesmo da cerimônia. Para Floriano, a posse antes do fim do julgamento poria em risco a legitimidade das decisões do Senado. \"O risco de dano é intenso e evidente no caso\", escreveu.",
+      "O relator afirmou que a medida não contraria as decisões do Supremo. Segundo ele, Flávio Dino e Luiz Fux decidiram antes de o TSE começar o julgamento e formar maioria.",
+      "Em vídeo nas redes sociais, Dallagnol chamou a suspensão de \"uma decisão ilegal, que me tira o diploma que a Justiça eleitoral me deu\". \"Mas eu não vou desistir\", disse, segundo a Jovem Pan.",
+      "## Os quatro votos",
+      "O relator, Floriano de Azevedo Marques, foi o primeiro a votar. Foi acompanhado por Estela Aranha, Sebastião Reis Júnior e Ricardo Villas Bôas Cueva, segundo a Agência Brasil.",
+      "Dias Toffoli afirmou que mantém a posição manifestada no julgamento de 2023, que tirou de Dallagnol o mandato de deputado federal. Mas pediu que o voto só fosse contado quando Mendonça devolver o processo. Por isso o placar parou em 4 a 0.",
+      "Falta ainda a posição do presidente do tribunal, Kassio Nunes Marques. Em setembro, ele e Mendonça foram os dois votos vencidos quando o plenário manteve, por 5 a 2, a suspensão dos atos de campanha do candidato.",
+      "Durante a sessão, Mendonça disse que o tribunal estava julgando \"em circunstâncias muito atípicas\", informou a Gazeta do Povo. A sessão era a última antes do recesso do Judiciário.",
+      "## O argumento do relator",
+      "A discussão gira em torno da saída de Dallagnol do Ministério Público Federal, em novembro de 2021. A Lei da Ficha Limpa torna inelegível por oito anos o procurador que pede exoneração enquanto responde a processo disciplinar.",
+      "Em 2023, o TSE entendeu, por unanimidade, que ele deixou o cargo para escapar dessa regra. Na época, havia 15 procedimentos contra ele no Conselho Nacional do Ministério Público, todos ligados à Lava Jato. Nenhum havia se convertido em processo disciplinar formal, mas o tribunal entendeu que a exoneração caracterizou fraude à Lei da Ficha Limpa.",
+      "Para Floriano, nada mudou desde então. \"O quadro de 2023 não se altera para fins de inelegibilidade\", afirmou. Ele sustentou que os procedimentos foram arquivados por causa da própria exoneração, e não porque o ex-procurador tenha sido absolvido. \"A punição é pela renúncia e não pela potencialidade dos processos\", disse, segundo a Gazeta do Povo.",
+      "## O que diz a defesa",
+      "A advogada Maria Cláudia Bucchianeri defendeu que as causas de inelegibilidade podem ser reexaminadas a cada eleição. Segundo ela, as razões que sustentaram a decisão de 2023 deixaram de existir.",
+      "A defesa diz que 13 dos 15 procedimentos preliminares foram encerrados e que os outros dois acabaram arquivados com a exoneração. Também argumenta que a lei fala em processo administrativo disciplinar, o chamado PAD, e que nenhum foi aberto. \"O PAD é a via única e exclusiva de sanção disciplinar contra membro do MP\", afirmou a advogada.",
+      "Ela cita a seu favor três pareceres do Ministério Público Eleitoral e a decisão do tribunal do Paraná, que aceitou a candidatura em setembro, por 4 votos a 3.",
+      "Do outro lado, o advogado Luiz Eduardo Peccinin, da federação liderada pelo PT, disse que \"a candidatura não foi de boa fé\". Para ele, Dallagnol usou o calendário da eleição para adiar a definição da própria situação jurídica.",
+      "## Por que a cerimônia aconteceu",
+      "O presidente do TRE do Paraná explicou a decisão de manter o ato: não havia, disse ele, \"nenhuma ordem das instâncias superiores em sentido contrário\", segundo a CNN Brasil.",
+      "Essa ordem chegou a existir. Na quarta-feira (16), o ministro Flávio Dino, do Supremo, suspendeu a diplomação até que o TSE decidisse sobre a candidatura. Horas depois, o colega Luiz Fux derrubou a suspensão e mandou realizar a cerimônia.",
+      "Cada decisão foi levada a uma turma do tribunal. Na Primeira, Dino teve o apoio de Alexandre de Moraes e Cármen Lúcia. Cristiano Zanin se declarou suspeito e não participou. Na Segunda, só Fux votou, porque Mendonça também pediu vista ali. Com o julgamento parado, a ordem de Fux seguiu valendo.",
+      "Foi esse choque que levou o presidente do Supremo, Edson Fachin, a pedir que o TSE resolvesse o assunto. O caso esperava havia mais de dois meses. Nunes Marques atendeu e o incluiu na sessão desta quinta, mas a resposta definitiva não veio.",
+      "Nos registros da Justiça Eleitoral, a candidatura continua como \"deferida com recurso\". Essa condição não impede a entrega do diploma, segundo a jurisprudência citada pela Agência Brasil.",
+      "## De outubro até aqui",
+      "Dallagnol terminou a eleição em segundo lugar, com 25,14% dos votos válidos, e ficou com uma das duas vagas do Paraná. A outra é de Filipe Barros (PL).",
+      "A candidatura chegou às urnas por pouco. Na véspera do primeiro turno, Floriano negou o registro e declarou nulos os votos. Na manhã seguinte, dia da eleição, Nunes Marques suspendeu essa decisão. O recurso entrou na pauta de 8 de outubro, foi retirado e só voltou agora.",
+      "Na quarta, antes da decisão de Fux, Dallagnol tinha chamado a suspensão de Dino de \"fraude eleitoral contra o eleitor do Paraná\". Ele reiterou que vai recorrer até esgotar as possibilidades.",
+      "## O que vem agora",
+      "Há dois passos pela frente. Primeiro, o plenário do TSE decide, em sessão virtual, se mantém a suspensão do diploma. Depois, quando Mendonça devolver o processo, o tribunal retoma o julgamento, com o voto dele, o de Nunes Marques e o de Toffoli. A retomada está prevista para fevereiro, segundo a Folha de Londrina.",
+      "O diploma habilitaria Dallagnol a tomar posse em fevereiro, mas a liminar barra a posse enquanto o caso estiver aberto. Se o registro for negado, o documento perde a base. O PT quer que a vaga fique com o terceiro colocado. Especialistas ouvidos pela Gazeta do Povo na véspera apontaram que a jurisprudência recente levaria a uma nova eleição.",
+      "Se a liminar cair e o caso não for resolvido até o começo de fevereiro, ele poderá participar da escolha do novo presidente do Senado."
+    ],
+    "fontes": [
+      {
+        "nome": "Agência Brasil, via Primeira Hora",
+        "url": "https://primeirahora.com.br/tse-maioria-vota-contra-candidatura-de-dallagnol-mendonca-pede-vista/"
+      },
+      {
+        "nome": "Gazeta do Povo (diplomação)",
+        "url": "https://www.gazetadopovo.com.br/parana/deltan-e-diplomado-senador-pelo-parana-e-se-ajoelha-no-palco/"
+      },
+      {
+        "nome": "Gazeta do Povo (julgamento)",
+        "url": "https://www.gazetadopovo.com.br/parana/tse-julgamento-registro-candidatura-senado-deltan-dallagnol/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/dallagnol-e-diplomado-como-senador-no-parana-em-meio-a-impasse-no-tse-e-stf/"
+      },
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/mendonca-pede-vista-e-suspende-julgamento-de-dallagnol-no-tse/"
+      },
+      {
+        "nome": "Migalhas (histórico)",
+        "url": "https://www.migalhas.com.br/quentes/470792/ao-vivo-tse-julga-elegibilidade-de-deltan-dallagnol"
+      },
+      {
+        "nome": "Gazeta do Povo (cenários da vaga)",
+        "url": "https://www.gazetadopovo.com.br/parana/dino-suspende-diplomacao-de-dallagnol/"
+      },
+      {
+        "nome": "Migalhas (suspensão do diploma)",
+        "url": "https://www.migalhas.com.br/quentes/470836/tse-ministro-floriano-suspende-efeitos-da-diplomacao-de-deltan"
+      },
+      {
+        "nome": "Folha de Londrina",
+        "url": "https://www.folhadelondrina.com.br/politica/tse-suspende-efeitos-da-diplomacao-de-dallagnol-no-tre-pr-3330433e.html"
+      },
+      {
+        "nome": "Jovem Pan",
+        "url": "https://jovempan.com.br/politica/deltan-dallagnol-reage-a-suspensao-da-diplomacao-fui-cassado-pelo-amigo-de-moraes"
+      }
+    ],
+    "porQueImporta": "O Senado escolhe seu presidente em fevereiro, e a vaga do Paraná entra nessa conta. A liminar tira Dallagnol da posse por ora, mas ainda precisa passar pelo plenário do TSE. A validade dos quase 3 milhões de votos dele só se decide quando o julgamento terminar.",
+    "relacionadas": [
+      "politica-2",
+      "politica-1"
+    ],
+    "imagem": {
+      "arquivo": "img/ed-2026-12-18/manchete-deltan.jpg",
+      "legenda": "Deltan Dallagnol em entrevista na Câmara, em 17 de maio de 2023, depois de o TSE cassar seu mandato de deputado. Foto de arquivo.",
+      "credito": "Bruno Spada/Câmara dos Deputados",
+      "origem": "https://commons.wikimedia.org/wiki/File:Coletiva_do_dep._Deltan_Dallagnol_(PODE_-_PR)_no_sal%C3%A3o_verde.img20230517165238558.jpg",
+      "licenca": "https://creativecommons.org/licenses/by/3.0/",
+      "rotuloLicenca": "CC BY 3.0"
+    },
+    "ilustracoes": [
+      {
+        "apos": 11,
+        "fotos": [
+          {
+            "arquivo": "img/ed-2026-12-18/manchete-mendonca.jpg",
+            "legenda": "André Mendonça durante sessão plenária extraordinária do STF em 15 de setembro de 2026, em foto de arquivo.",
+            "credito": "Alejandro Zambrana/STF",
+            "origem": "https://www.flickr.com/photos/supremotribunalfederal/55530621830/",
+            "rotuloLicenca": "Reprodução autorizada com crédito"
+          }
+        ]
+      }
+    ]
+  },
+  "editorial": {
+    "secao": "Editorial",
+    "linhaFina": "Opinião",
+    "titulo": "A dignidade que não cabe debaixo da árvore",
+    "resumo": "Opinião",
+    "texto": [
+      "Em 1932, Assis Valente compôs uma canção de Natal sobre a decepção de quem descobre que os presentes não chegam a todas as casas. O Brasil ainda a canta todo dezembro.",
+      "É dessa canção que parte o Pr. Jeferson A. Pereira, que estreia nesta sexta a coluna SFS – Sexta-feira Santa n'A Nevasca. A pergunta que ele deixa ao leitor, “De quem você é filho?”, é também a que este jornal quer fazer neste Natal.",
+      "Dezembro tem o hábito de medir as pessoas pelo que cabe debaixo da árvore. Em algumas casas sobram embrulhos. Em outras, falta o pão. Quem fica do lado de fora da festa costuma ouvir, sem que ninguém diga em voz alta, que vale menos.",
+      "A fé cristã responde de outro modo. O Evangelho de João afirma, logo no primeiro capítulo, que aos que recebem a Cristo e creem no seu nome é dado o direito de se tornarem filhos de Deus. Não por nascimento nem por vontade humana, diz o texto, mas de Deus. Para o pastor, é graça, não merecimento.",
+      "Isso não dispensa ninguém do dever com o próximo. A mesa vazia do vizinho continua sendo assunto de quem pode ajudar, e a generosidade é o fruto esperado de quem se sabe filho. Mas a dignidade do pobre não pode ficar à espera da caridade de dezembro.",
+      "Como lembra o autor Rankin Wilbourne, citado na coluna, quem se sabe filho não precisa provar o próprio valor a cada embrulho aberto. Pode dar sem medo de ficar menor e receber sem vergonha de ter pouco.",
+      "Quando as luzes deste Natal se apagarem, que cada leitor possa responder à pergunta do pastor com a segurança de quem foi recebido na casa do Pai.",
+      "A Nevasca"
+    ]
+  },
+  "destaques": [
+    {
+      "secao": "Orçamento",
+      "titulo": "Congresso aprova Orçamento de 2027 com R$ 68,7 bilhões em emendas, R$ 23,9 bilhões a mais que a proposta de Lula",
+      "linhaFina": "Texto de Eduardo Braga prevê sobra de R$ 108,5 bilhões nas contas de 2027 e salário mínimo acima de R$ 1.740; agora vai à sanção",
+      "resumo": "O Congresso aprovou na noite de quinta-feira (17) o Orçamento de 2027, com R$ 68,7 bilhões para as emendas dos parlamentares. O governo tinha proposto R$ 44,8 bilhões. O texto prevê despesas de R$ 7,5 trilhões e segue para a sanção de Lula.",
+      "texto": [
+        "O Congresso aprovou na noite desta quinta-feira (17), em sessão conjunta de deputados e senadores, o Orçamento de 2027, com R$ 68,7 bilhões para emendas parlamentares. Mais cedo, a Comissão Mista de Orçamento tinha aprovado o mesmo texto.",
+        "O valor é R$ 23,9 bilhões maior que os R$ 44,8 bilhões da proposta enviada pelo governo Lula. É também um recorde, segundo a Revista Oeste. Na mesma sessão, o Congresso aprovou a Lei de Diretrizes Orçamentárias, que fixa as metas de 2027.",
+        "O relator é o senador Eduardo Braga (MDB-AM). O parecer dele foi publicado às 2h43 da madrugada desta quinta, e a comissão e o plenário votaram no mesmo dia.",
+        "Ao defender o texto, Braga disse que o Orçamento “alia responsabilidade fiscal com o cumprimento integral dos mínimos constitucionais”, segundo a Agência Brasil.",
+        "## Para onde vão as emendas",
+        "Emenda é o dinheiro que cada parlamentar indica para obras, hospitais e prefeituras de sua base. A proposta original já trazia R$ 28,5 bilhões em emendas individuais e R$ 16,3 bilhões em emendas das bancadas estaduais.",
+        "O relatório acrescentou R$ 12,6 bilhões em emendas de comissão. Somou ainda R$ 11,3 bilhões que ficam sob controle dos ministérios, mas cuja aplicação os congressistas influenciam.",
+        "É daí que vem a diferença entre as reportagens. Umas contam só os R$ 57,4 bilhões em emendas formais. Outras incluem a parcela dos ministérios e chegam perto de R$ 69 bilhões. Em 2026, segundo O Tempo, foram R$ 61 bilhões.",
+        "Ao todo, os parlamentares apresentaram 7.976 emendas: 6.297 de deputados, 1.387 de senadores, 247 de bancadas e 45 de comissões permanentes.",
+        "Esse dinheiro pode encolher durante o ano. A emenda constitucional do ajuste fiscal, promulgada na semana passada, autoriza o governo a cortar 10% das emendas se for preciso para respeitar o limite de gastos. O próprio Braga lembrou essa regra no relatório.",
+        "Uma parte já ficou de fora. O relator barrou R$ 79 milhões em emendas do senador Flávio Bolsonaro (PL-RJ), que está nos Estados Unidos. Segundo o Poder360, ele cumpriu uma decisão do ministro Flávio Dino, do Supremo, que suspendeu a tramitação dessas indicações.",
+        "## A conta de R$ 7,5 trilhões",
+        "O Orçamento soma cerca de R$ 7,5 trilhões. Perto de um terço disso, R$ 2,2 trilhões, serve para rolar a dívida pública, isto é, trocar títulos que vencem por títulos novos.",
+        "O que o governo pode gastar em suas próprias despesas tem teto de R$ 2,56 trilhões. Com a emenda do ajuste, esse limite só poderá crescer 1,8% acima da inflação em 2027. Antes, o máximo era 2,5%.",
+        "O relatório prevê que o governo feche o ano com sobra de R$ 108,5 bilhões antes do pagamento dos juros. A meta da Lei de Diretrizes Orçamentárias é de R$ 73,2 bilhões, o equivalente a 0,5% do Produto Interno Bruto, com folga de R$ 36,61 bilhões para cima ou para baixo.",
+        "O resultado é uma previsão e depende da arrecadação. O relator aumentou em R$ 31 bilhões a estimativa de receita líquida, em parte por causa dos impostos do pacote fiscal, como a cobrança de 5% sobre as grandes plataformas digitais, sancionada nesta semana.",
+        "Alguns gastos ficam fora da conta da meta. É o caso de parte das dívidas judiciais da União, de projetos de defesa e de despesas temporárias de saúde e educação.",
+        "## Salário mínimo e Bolsa Família",
+        "O salário mínimo de 2027 deve ficar pouco acima de R$ 1.740. O valor hoje é de R$ 1.621. Segundo a Agência Câmara, as contas do Orçamento usam R$ 1.741, mas os cálculos mais recentes apontam R$ 1.743. O número final sairá em decreto do presidente.",
+        "O Bolsa Família recebe R$ 16,7 bilhões a mais, para cobrir o reajuste dado neste ano. Desse total, R$ 4,2 bilhões dependem de um crédito adicional que o Congresso ainda terá de autorizar em 2027, segundo a Revista Oeste.",
+        "A saúde fica com cerca de R$ 283 bilhões, acima do mínimo constitucional de R$ 275,8 bilhões. A educação terá R$ 213,6 bilhões, também acima do piso, que é de R$ 138,4 bilhões. O corte previsto para universidades e institutos federais foi retirado.",
+        "Os investimentos diretos somam R$ 84,8 bilhões, e a habitação recebe R$ 51,2 bilhões. Há ainda R$ 5 bilhões para o Desenrola, o programa de renegociação de dívidas, e R$ 1,75 bilhão para o Pé-de-Meia Universitário, segundo O Tempo.",
+        "## Servidores e cortes",
+        "A folha de pessoal chega a R$ 508 bilhões. O texto separa R$ 12,8 bilhões para reajustes e R$ 3,8 bilhões para preencher 50.912 cargos, funções e gratificações.",
+        "Do lado dos cortes, o relatório tira R$ 16 bilhões de benefícios previdenciários e assistenciais. A justificativa é o combate a fraudes. As despesas que o governo não é obrigado a executar perdem R$ 15,5 bilhões.",
+        "No campo, os ministérios da Agricultura, do Desenvolvimento Agrário e da Pesca ficam com R$ 21,7 bilhões. A pesquisa da Embrapa foi proposta com corte de 9%, enquanto a assistência técnica ao pequeno produtor sobe 177%.",
+        "## O que vem agora",
+        "O texto vai agora à sanção de Lula, que pode vetar trechos. A Lei de Diretrizes, relatada pelo senador Eduardo Gomes (PL-TO), também segue para sanção.",
+        "A sessão tinha ainda na pauta 36 vetos de Lula, sobre temas como transporte público, concursos da Polícia Militar e benefícios a trabalhadores rurais. O resultado de cada veto não havia sido divulgado até o fechamento desta edição. O recesso do Congresso começa na quarta-feira (23)."
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Câmara",
+          "url": "https://www.camara.leg.br/noticias/1331308-congresso-aprova-os-projetos-da-ldo-e-do-orcamento-de-2027"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes"
+        },
+        {
+          "nome": "Senado Federal",
+          "url": "https://www12.senado.leg.br/institucional/presidencia/destaque-noticia/congresso-nacional-aprova-orcamento-de-2027-e-analisa-vetos-presidenciais"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/emendas-parlamentares-orcamento-2027/"
+        },
+        {
+          "nome": "Agenda do Poder (Agência Brasil)",
+          "url": "https://agendadopoder.com.br/comissao-aprova-orcamento-de-2027-com-despesas-de-r-75-trilhoes/"
+        },
+        {
+          "nome": "Investidor10",
+          "url": "https://investidor10.com.br/noticias/congresso-aprova-orcamento-de-2027-com-quase-r-69-bi-para-emendas-124549/"
+        },
+        {
+          "nome": "Poder360",
+          "url": "https://www.poder360.com.br/poder-congresso/relator-barra-r-79-mi-em-emendas-de-flavio-bolsonaro-no-orcamento/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "De onde vêm os R$ 68,7 bilhões",
+        "subtitulo": "Emendas no Orçamento de 2027 aprovado pelo Congresso, em bilhões de reais",
+        "prefixo": "R$ ",
+        "sufixo": " bi",
+        "casas": 1,
+        "dados": [
+          {
+            "rotulo": "Individuais",
+            "valor": 28.5
+          },
+          {
+            "rotulo": "Bancadas",
+            "valor": 16.3
+          },
+          {
+            "rotulo": "Comissões (novo)",
+            "valor": 12.6,
+            "destaque": true
+          },
+          {
+            "rotulo": "Nos ministérios (novo)",
+            "valor": 11.3,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "Investidor10",
+          "url": "https://investidor10.com.br/noticias/congresso-aprova-orcamento-de-2027-com-quase-r-69-bi-para-emendas-124549/"
+        }
+      },
+      "porQueImporta": "O Orçamento define quanto vai para hospitais, escolas e prefeituras em 2027. Com mais emendas, cresce a parte do dinheiro livre que deputados e senadores escolhem onde aplicar. O limite de gastos, por sua vez, ficou mais apertado, e o governo pode segurar 10% desse valor durante o ano.",
+      "relacionadas": [
+        "destaque-2",
+        "politica-4"
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-18/destaque-1.jpg",
+        "legenda": "Sessão conjunta do Congresso Nacional que aprovou o Orçamento de 2026, em foto de arquivo de 19 de dezembro de 2025.",
+        "credito": "Carlos Moura/Agência Senado",
+        "origem": "https://www12.senado.leg.br/noticias/materias/2025/12/19/congresso-aprova-orcamento-de-r-6-5-trilhoes-e-r-61-bilhoes-em-emendas",
+        "licenca": "https://www12.senado.leg.br/assessoria-de-imprensa/politica-de-uso",
+        "rotuloLicenca": "Reprodução autorizada com crédito"
+      }
+    },
+    {
+      "secao": "Banco Central",
+      "titulo": "Banco Central corta pela metade a previsão para 2027: PIB deve crescer só 0,7%",
+      "linhaFina": "Inflação projetada é de 5,5% neste ano e 5,1% no próximo, acima do teto da meta; ela ainda estaria acima do centro de 3% em meados de 2029",
+      "resumo": "O Banco Central reduziu de 1,4% para 0,7% a previsão de crescimento da economia em 2027. O consumo das famílias também deve perder força. A inflação segue acima do limite da meta até o fim do ano que vem, e o banco não indica pressa para baixar os juros.",
+      "texto": [
+        "O Banco Central cortou pela metade a previsão de crescimento do Brasil em 2027. A economia deve avançar 0,7%, e não mais 1,4%, como a instituição calculava em setembro.",
+        "O freio vem acompanhado de preços altos. A inflação projetada para 2027 é de 5,1%, acima do teto da meta, que é de 4,5%. Com isso, o banco mantém os juros em 13,75% ao ano e não mostra pressa para cortar.",
+        "Os números estão no Relatório de Política Monetária, divulgado nesta quinta-feira (17). O documento sai a cada três meses e reúne as contas que orientam a decisão sobre a Selic, a taxa básica de juros.",
+        "## O bolso das famílias",
+        "A maior mudança está no consumo. O Banco Central esperava que os gastos das famílias crescessem 1,4% no ano que vem. Agora projeta 0,7%.",
+        "Os investimentos também encolheram na conta. A previsão para máquinas, obras e equipamentos caiu de 1,5% para 0,5%, segundo a Bloomberg Línea.",
+        "Para este ano, a revisão foi pequena. O Produto Interno Bruto, a soma de tudo o que o país produz, deve crescer 1,7%, e não 1,8%. No terceiro trimestre, a economia encolheu 0,4%, queda mais forte que a esperada.",
+        "A exceção é o campo. A estimativa para a agropecuária em 2026 subiu de 2,8% para 5,2%, por causa do desempenho no terceiro trimestre e da revisão de dados antigos.",
+        "## Por que o banco ficou mais pessimista",
+        "O relatório lista as razões do corte para 2027. Uma delas é o próprio juro alto, que encarece o crédito e segura as compras. Outra é o embalo menor que a economia leva de um ano para o outro.",
+        "O banco cita ainda um impulso menor dos gastos públicos, a pouca capacidade ociosa das empresas e um ambiente externo adverso.",
+        "Parte dessa pressão vem de fora. Os Estados Unidos subiram a taxa em 0,25 ponto e sinalizaram novas altas, o que pesa sobre o real. Nesta quinta, o Banco Central Europeu também elevou os juros, para 2,75% ao ano, segundo o Poder360. Já o Banco da Inglaterra manteve a taxa em 4%, numa votação apertada de 5 a 4.",
+        "Há um fator novo dentro de casa. A semana de 42 horas começou a valer na quarta-feira (16), e a adaptação das empresas à jornada menor pode moderar a atividade no curto prazo, informou a Bloomberg Línea.",
+        "## A inflação demora a ceder",
+        "A previsão para 2026 é de 5,5%. Em novembro, o índice acumulado em 12 meses estava em 4,82%. O banco espera altas mensais elevadas em dezembro e nos primeiros três meses de 2027, o que fará o acumulado subir antes de cair.",
+        "O centro da meta é 3%, com tolerância até 4,5%. Pelas contas do relatório, a inflação só volta a ficar abaixo desse teto no primeiro trimestre de 2028. No segundo trimestre de 2029, ainda estaria em 3,2%.",
+        "O risco de novo estouro também aumentou. Em setembro, o Banco Central via 6% de chance de a inflação superar o teto em 2028. Agora calcula 26%.",
+        "Os alimentos são uma das preocupações. A alta pode ter relação com o El Niño, fenômeno que muda o regime de chuvas, e corrói o poder de compra.",
+        "## O que isso faz com os juros",
+        "A Selic está em 13,75% há duas reuniões. O Comitê de Política Monetária, o Copom, informou que a taxa continuará alta até a inflação caminhar de volta para a meta.",
+        "Na ata divulgada na terça (15), o comitê já tinha dito que o momento pede \"serenidade e cautela\". O novo relatório mostra os números por trás do recado. Se o banco baixa os juros cedo demais, a inflação pode continuar fora do alvo. Se demora, o crescimento perde ainda mais força.",
+        "Para quem tem dívida, o efeito é direto: cartão, financiamento e empréstimo seguem caros. Para quem guarda dinheiro em renda fixa, o rendimento continua elevado.",
+        "## Galípolo e as contas públicas",
+        "O presidente do Banco Central, Gabriel Galípolo, comentou o assunto nesta quinta. Disse que as medidas do governo para equilibrar as contas são positivas, mas que o desafio fiscal é \"muito difícil\", segundo a CNN Brasil.",
+        "Ele afirmou também esperar a melhor relação possível com Luiz Carlos Trabuco, escolhido por Lula para assumir o Ministério da Fazenda em janeiro. As projeções do relatório supõem que a Selic fique em 13,75% pelo menos até agosto de 2027, segundo o BPMoney.",
+        "Críticas e pressões sobre os juros, disse Galípolo, fazem parte do trabalho de quem dirige um banco central.",
+        "A nova projeção de 0,7% está em linha com a mediana das estimativas dos analistas, segundo a Bloomberg Línea.",
+        "No fechamento do pregão, a Bolsa subiu 1,04%, a 165.314 pontos, e o dólar caiu 1,72%, a R$ 5,68, num dia de apetite por risco no exterior.",
+        "## O que vem agora",
+        "A previsão sai no mesmo dia em que o Congresso aprovou o Orçamento de 2027. Crescimento menor costuma significar arrecadação menor, e o governo conta com receita maior para cumprir a meta fiscal.",
+        "O próximo Relatório de Política Monetária sai em março. Antes disso, o Copom volta a se reunir no começo de 2027 para decidir se a Selic fica onde está."
+      ],
+      "fontes": [
+        {
+          "nome": "Bloomberg Línea",
+          "url": "https://www.bloomberglinea.com.br/brasil/bc-reduz-pela-metade-projecao-para-o-pib-de-2027-e-preve-inflacao-acima-da-meta/"
+        },
+        {
+          "nome": "Regional Notícia",
+          "url": "https://www.regionalnoticia.com/noticia/7495/campo-grande/economia/banco-central-corta-pela-metade-o-crescimento-de-2027-e-ve-inflacao-de-5-5-neste-ano.html"
+        },
+        {
+          "nome": "CNN Brasil (Galípolo, contas públicas)",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/galipolo-medidas-sao-positivas-mas-desafio-fiscal-e-muito-dificil/"
+        },
+        {
+          "nome": "CNN Brasil (Galípolo, Trabuco)",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/galipolo-diz-esperar-a-melhor-relacao-possivel-com-trabuco/"
+        },
+        {
+          "nome": "Times Brasil (mercado)",
+          "url": "https://timesbrasil.com.br/investimentos/acoes/ibovespa-dolar-apetite-por-risco-17-dezembro/"
+        },
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/economia/ibovespa-sobe-mais-de-1-com-vale-e-bancos-dolar-cai-a-r-571/"
+        },
+        {
+          "nome": "CNN Brasil (Banco da Inglaterra)",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-da-inglaterra-surpreende-mercado-e-mantem-taxa-de-juros/"
+        },
+        {
+          "nome": "Poder360 (BCE)",
+          "url": "https://www.poder360.com.br/poder-internacional/banco-central-europeu-eleva-juros-da-zona-do-euro-para-275/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/"
+        },
+        {
+          "nome": "Gazeta Brasil (fechamento do dólar)",
+          "url": "https://gazetabrasil.com.br/economia/2026/12/17/dolar-cai-e-ibovespa-sobe-veja-quais-acoes-dispararam-e-quais-sofreram-as-maiores-perdas/"
+        },
+        {
+          "nome": "InfoMoney (fechamento do dólar)",
+          "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/"
+        },
+        {
+          "nome": "Misto Brasil (fechamento da Bolsa)",
+          "url": "https://mistobrasil.com/2026/12/17/ibovespa-sobe-104-e-dolar-recua-a-r-567-na-quinta/"
+        },
+        {
+          "nome": "Portal Energia Limpa (fechamento da Bolsa)",
+          "url": "https://energialimpa.live/ibovespa-sobe-104-enquanto-dolar-cai-para-r-567-na-quinta/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "O que mudou na conta para 2027",
+        "subtitulo": "Crescimento previsto pelo Banco Central, em setembro e em dezembro",
+        "prefixo": "",
+        "sufixo": "%",
+        "casas": 1,
+        "dados": [
+          {
+            "rotulo": "PIB, em setembro",
+            "valor": 1.4
+          },
+          {
+            "rotulo": "PIB, agora",
+            "valor": 0.7,
+            "destaque": true
+          },
+          {
+            "rotulo": "Investimento, em setembro",
+            "valor": 1.5
+          },
+          {
+            "rotulo": "Investimento, agora",
+            "valor": 0.5,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "Bloomberg Línea",
+          "url": "https://www.bloomberglinea.com.br/brasil/bc-reduz-pela-metade-projecao-para-o-pib-de-2027-e-preve-inflacao-acima-da-meta/"
+        }
+      },
+      "relacionadas": [
+        "destaque-1",
+        "negocios-1"
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-18/destaque-2.jpg",
+        "legenda": "Fachada do edifício-sede do Banco Central do Brasil, em Brasília, em foto de arquivo",
+        "credito": "Leonardo Sá/Agência Senado",
+        "origem": "https://commons.wikimedia.org/wiki/File:Imagens_de_Bras%C3%ADlia_Banco_Central_do_Brasil_(52781202542).jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
+      }
+    },
+    {
+      "secao": "Emprego",
+      "titulo": "Câmara aprova Estatuto do Aprendiz; CIEE teme a perda de 350 mil vagas de jovens",
+      "linhaFina": "Deputados aceitaram por 243 a 155 as mudanças do Senado, que reduzem a base da cota e cortam a multa pela metade; texto vai à sanção de Lula",
+      "resumo": "A Câmara aprovou o Estatuto do Aprendiz, que reúne as regras para contratar jovens de 14 a 24 anos. Os deputados mantiveram as mudanças do Senado, que tiram várias funções do cálculo da cota. O CIEE, que encaminha jovens ao trabalho, estima perda de cerca de 350 mil vagas.",
+      "texto": [
+        "A Câmara dos Deputados aprovou na quarta-feira (16) o Estatuto do Aprendiz, com as regras para a contratação de jovens de 14 a 24 anos. O texto segue para a sanção do presidente Lula.",
+        "A votação dividiu quem defende a lei. Por 243 votos a 155, os deputados aceitaram as mudanças do Senado, que diminuem o número de vagas obrigatórias. A relatora, Flávia Morais (MDB-GO), pediu que elas fossem rejeitadas e perdeu.",
+        "O Centro de Integração Empresa-Escola, o CIEE, calcula que cerca de 350 mil postos de aprendiz podem desaparecer, perto de metade das oportunidades atuais. A entidade chamou o resultado de \"uma verdadeira tragédia\" para a juventude. A relatora falou em uma perda imediata ainda maior, de 400 mil vagas.",
+        "## O que diminui a cota",
+        "A proposta mantém a regra básica: médias e grandes empresas precisam ter aprendizes em número equivalente a 5% a 15% dos empregados em funções que exigem formação profissional. O que muda é quem entra nessa conta.",
+        "Pela emenda da senadora Tereza Cristina (PP-MS), ficam de fora as funções que não podem ser exercidas por menores de 18 anos, como as insalubres, perigosas ou noturnas. Também saem as atividades externas, os trabalhadores de safra e os postos ligados a etapas do ciclo agrícola.",
+        "Quanto menor a base, menos aprendizes a empresa é obrigada a contratar. Para Flávia Morais, a exclusão provoca uma \"diminuição expressiva da base de cálculo da cota\" e as alterações \"desestruturam a arquitetura normativa\" do estatuto.",
+        "Na saúde, a cota valerá só para funções administrativas. Micro e pequenas empresas, estabelecimentos com menos de sete empregados e produtores rurais pessoas físicas não são obrigados a contratar.",
+        "A exceção alcança ainda as empresas de telemarketing em que pelo menos 40% dos funcionários têm até 24 anos.",
+        "## A multa caiu pela metade",
+        "Se a lei for sancionada, quem descumprir a cota pagará R$ 1,5 mil por aprendiz que deixou de contratar. O valor é multiplicado pelos meses de irregularidade, até o limite de cinco por autuação.",
+        "A versão aprovada pela Câmara em abril previa R$ 3 mil. O Senado também retirou a cobrança em dobro para quem repetisse a infração ou atrapalhasse a fiscalização.",
+        "Na prática, uma empresa que deixe de contratar dez aprendizes por cinco meses pagaria R$ 75 mil numa autuação. Com a regra de abril, seriam R$ 150 mil. A conta é deste jornal, feita com os valores do projeto.",
+        "Há uma saída para a empresa que provar não ter como oferecer atividades práticas. Ela poderá pagar R$ 750 por mês por aprendiz, durante até 12 meses, no lugar da contratação. Antes das mudanças, o valor era de R$ 1,5 mil.",
+        "O trabalho irregular de criança ou adolescente será punido com multa de R$ 3 mil por pessoa.",
+        "## O que o jovem ganha",
+        "O estatuto lista as garantias de quem for contratado. A aprendiz grávida terá estabilidade desde a confirmação da gravidez até cinco meses depois do parto. Quem sofrer acidente de trabalho terá o emprego garantido por 12 meses após o fim do benefício da Previdência.",
+        "As férias dos menores de 18 anos terão de coincidir com as férias escolares. E o salário de aprendiz não entrará no cálculo da renda familiar para o Bolsa Família, o que evita que a família perca o benefício porque o filho começou a trabalhar.",
+        "O contrato dura até dois anos. Pode chegar a três para estudantes de curso técnico de nível médio e ser estendido para pessoas com deficiência, que não têm limite de idade no programa.",
+        "A jornada é de até seis horas por dia, ou oito para quem já terminou a educação básica. As aulas contam como trabalho e devem ocupar pelo menos 20% do tempo, com mínimo de 400 horas.",
+        "Quem ainda não concluiu o ensino médio precisa estar matriculado e frequentando a escola.",
+        "A empresa não poderá encerrar o contrato antes da hora só porque reduziu o quadro. Para dispensar um aprendiz por mau desempenho, precisará de um laudo da entidade formadora, com avaliações de pelo menos 90 dias.",
+        "## Quem tem prioridade",
+        "O projeto dá preferência a estudantes da rede pública e a jovens de famílias inscritas no Cadastro Único. Entram também os que vivem em abrigos, os retirados do trabalho infantil, as vítimas de violência e os que cumprem ou cumpriram medida socioeducativa.",
+        "O dinheiro das multas vai para uma conta dentro do Fundo de Amparo ao Trabalhador, usada em cursos, campanhas contra assédio e um censo da aprendizagem a cada cinco anos.",
+        "O desemprego entre brasileiros de 18 a 24 anos é de 18%, mais que o dobro da taxa geral, de 8,8%, segundo dados do IBGE citados pela Agência Brasil.",
+        "## O que vem agora",
+        "O projeto começou a tramitar em 2019. Um dos autores é o atual ministro da Agricultura, André de Paula, que era deputado na época.",
+        "Lula pode sancionar o texto inteiro ou vetar trechos, entre eles os que reduziram a base da cota. Se houver veto, o Congresso decide se o mantém. As regras passam a valer 120 dias depois da publicação da lei."
+      ],
+      "fontes": [
+        {
+          "nome": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132545/camara-aprova-estatuto-do-aprendiz-com-mudancas-e-texto-vai-a-sancao"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial"
+        },
+        {
+          "nome": "Estado de Minas",
+          "url": "https://www.em.com.br/politica/2026/12/7556211-aprovacao-do-estatuto-do-aprendiz-gera-alerta-sobre-perda-de-vagas.html"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Multa e contribuição pela metade",
+        "subtitulo": "Valor por aprendiz, por mês, antes e depois das mudanças do Senado",
+        "prefixo": "R$ ",
+        "sufixo": "",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Multa, texto de abril",
+            "valor": 3000
+          },
+          {
+            "rotulo": "Multa, texto final",
+            "valor": 1500,
+            "destaque": true
+          },
+          {
+            "rotulo": "Contribuição, texto de abril",
+            "valor": 1500
+          },
+          {
+            "rotulo": "Contribuição, texto final",
+            "valor": 750,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132545/camara-aprova-estatuto-do-aprendiz-com-mudancas-e-texto-vai-a-sancao"
+        }
+      },
+      "relacionadas": [
+        "destaque-1",
+        "destaque-2"
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-18/destaque-3-aprendizes.jpg",
+        "legenda": "Jovens aprendizes em visita à Biblioteca do Senado, em Brasília, em foto de arquivo de 2015.",
+        "credito": "Geraldo Magela/Agência Senado",
+        "origem": "https://commons.wikimedia.org/wiki/File:Programa_Jovem_Aprendiz_(16296122650).jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
+      }
+    }
+  ],
+  "politica": [
+    {
+      "secao": "STF",
+      "titulo": "Moraes reduz a pena de 37 condenados do 8 de janeiro; nos oito casos examinados, usou o menor desconto da lei",
+      "linhaFina": "Condenações de 14 anos caíram para 9 anos e 6 meses; com os critérios mais favoráveis da Lei da Dosimetria, uma delas iria para cerca de 6 anos e 5 meses",
+      "resumo": "Alexandre de Moraes reduziu as penas de 37 condenados pelos atos de 8 de janeiro. É a primeira aplicação da Lei da Dosimetria depois que o Supremo a validou. Nos oito casos examinados pela Gazeta do Povo, ele escolheu o menor desconto e o maior acréscimo previstos na lei.",
+      "texto": [
+        "O ministro Alexandre de Moraes, do Supremo Tribunal Federal, reduziu as penas de 37 condenados pelos atos de 8 de janeiro de 2023. A maior parte caiu cerca de quatro anos.",
+        "As decisões foram informadas nesta quinta-feira (17), dois dias depois de o plenário manter a Lei da Dosimetria. O desconto, porém, foi o menor possível nos casos já examinados pela imprensa. A lei dava margem para reduções maiores.",
+        "Dos 37 condenados, 22 tinham pena de 14 anos, que passou para 9 anos e 6 meses. Moraes deu prioridade a quem está preso e a quem recebeu penas menores.",
+        "## Como a conta foi feita",
+        "A lei mudou duas coisas no cálculo. A primeira é um desconto para quem agiu no meio de uma multidão, sem liderar nem financiar os atos. A redução pode ir de um terço a dois terços. Moraes usou um terço, o mínimo.",
+        "A segunda trata da soma dos crimes. Antes, as penas por golpe de Estado e por abolição violenta do Estado Democrático de Direito eram somadas. Agora vale a mais grave das duas, com acréscimo de um sexto até a metade. Moraes usou a metade, o máximo.",
+        "A Gazeta do Povo leu oito das decisões e encontrou o mesmo critério e o mesmo texto em todas. Somadas, essas penas passavam de 103 anos, e a redução foi de 34 anos e meio.",
+        "Com os parâmetros mais favoráveis, calculou o jornal, o corte passaria de 58 anos. A diferença entre os dois caminhos é de cerca de 24 anos, divididos entre oito pessoas.",
+        "## O que o ministro alegou",
+        "Para justificar a escolha, Moraes citou a gravidade dos crimes e as consequências do 8 de janeiro. Mencionou também uma \"nociva, radical e violenta polarização política alimentada por grupos extremistas\".",
+        "Ele recorreu ainda a um argumento de Flávio Dino. Segundo esse raciocínio, abrandar demais as punições deixaria o Estado Democrático de Direito \"sob proteção insuficiente\".",
+        "A reportagem da Gazeta aponta um contraste com o Superior Tribunal de Justiça. Pela jurisprudência daquela Corte, o acréscimo de metade costuma ser aplicado quando há seis crimes ou mais. Para dois crimes, como nesses casos, o padrão seria o aumento mínimo, de um sexto.",
+        "## Quem são os condenados",
+        "Iraci Megumi Nagoshi, de 74 anos, foi presa no Palácio do Planalto. A pena dela caiu de 14 anos para 9 anos e 6 meses. Com os critérios mais brandos, ficaria em torno de 6 anos e 5 meses.",
+        "A Polícia Federal não identificou condutas específicas de Iraci nem encontrou DNA ou impressões digitais dela nos prédios, segundo a Gazeta. Ela negou ter depredado e disse que entrou para se proteger.",
+        "Jaime Junkes, de 70 anos, teve redução de 4 anos e 6 meses. Está em prisão domiciliar por motivo de saúde. Foi identificado em imagens do Planalto, e no celular dele havia mídias sobre \"tomada de poder\". Ele nega violência.",
+        "Alice Nascimento dos Santos, presa no Senado, afirma que tentou impedir a destruição. Rosana Maciel Gomes, de 53 anos, passou de 13 anos e 6 meses para 9 anos e 6 meses, segundo a Revista Oeste.",
+        "A maior pena revista foi a de Nelson Ribeiro Fonseca Junior, condenado por participar da destruição no Congresso e por furtar uma bola assinada por Neymar. Caiu de 17 anos para 12 anos e 6 meses.",
+        "## Quem pode mudar de regime",
+        "Quem tinha penas de 10 a 12 anos em regime fechado ficou com penas entre 6 anos e 3 meses e 7 anos e 11 meses. Esse grupo pode passar ao semiaberto.",
+        "Nos oito casos lidos pela Gazeta, quatro já tiveram o regime inicial trocado de fechado para semiaberto.",
+        "A lei também facilitou a progressão, isto é, a passagem para um regime mais leve durante o cumprimento da pena. Basta cumprir um sexto do total. E permite descontar dias com trabalho e estudo, inclusive para quem está em prisão domiciliar.",
+        "O Supremo não divulgou quanto caiu a pena de cada um dos 37. Não é possível afirmar, portanto, que o critério mais duro tenha sido usado em todas as decisões.",
+        "## E Bolsonaro",
+        "As decisões desta semana não tratam do ex-presidente Jair Bolsonaro, condenado a 27 anos e três meses. A lei também pode beneficiá-lo, mas o cálculo dele ainda não foi feito.",
+        "Na quarta-feira (16), as defesas de Bolsonaro, do general Walter Braga Netto e do ex-ministro Anderson Torres recorreram para pedir a revisão das condenações.",
+        "Há uma diferença importante entre os grupos. O desconto para quem agiu em multidão não vale para quem liderou ou financiou os atos. Já a regra que acaba com a soma das penas dos dois crimes não depende disso.",
+        "## Da votação à aplicação",
+        "O plenário manteve a lei na terça-feira (15), por 8 votos a 2. Moraes foi o relator e votou pela validade. No mesmo voto, escreveu que uma anistia para crimes contra a democracia seria inconstitucional.",
+        "A revisão das penas não é automática. Moraes analisa um processo de cada vez e leva em conta a participação de cada condenado.",
+        "## O que vem agora",
+        "As oito decisões lidas pela Gazeta indicam o critério que o ministro tende a seguir nos próximos casos. Não há prazo para que todos os condenados tenham a pena recalculada."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/moraes-comeca-a-aplicar-a-lei-da-dosimetria-mas-adota-menor-reducao-possivel/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/no-ponto/lei-da-dosimetria-moraes-ja-recalculou-penas-de-37-condenados-pelo-8-1/"
+        },
+        {
+          "nome": "Correio de Carajás (com G1)",
+          "url": "https://correiodecarajas.com.br/dosimetria-moraes-reduz-pena-de-37-condenados-pelos-atos-golpistas/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "A mesma pena, três contas",
+        "subtitulo": "Caso de Iraci Megumi Nagoshi, em anos de prisão (6 anos e 5 meses = 6,4)",
+        "prefixo": "",
+        "sufixo": " anos",
+        "casas": 1,
+        "dados": [
+          {
+            "rotulo": "Pena original",
+            "valor": 14
+          },
+          {
+            "rotulo": "Com o critério de Moraes",
+            "valor": 9.5,
+            "destaque": true
+          },
+          {
+            "rotulo": "Com o critério mais favorável",
+            "valor": 6.4
+          }
+        ],
+        "fonte": {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/moraes-comeca-a-aplicar-a-lei-da-dosimetria-mas-adota-menor-reducao-possivel/"
+        }
+      },
+      "porQueImporta": "A Lei da Dosimetria deixou ao juiz uma faixa de desconto, e a escolha dentro dela vale anos de prisão. As primeiras decisões mostram como o relator dos processos pretende usar essa margem. O mesmo ministro fará a conta de Bolsonaro e dos demais condenados.",
+      "relacionadas": [
+        "politica-2",
+        "manchete"
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-18/politica-1.jpg",
+        "legenda": "Alexandre de Moraes, relator das ações sobre a Lei da Dosimetria, em sessão plenária do STF em 15 de setembro de 2026, em foto de arquivo.",
+        "credito": "Rosinei Coutinho/STF",
+        "origem": "https://www.flickr.com/photos/supremotribunalfederal/55530502380/",
+        "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rotuloLicenca": "Domínio público"
+      }
+    },
+    {
+      "secao": "STF",
+      "titulo": "Dino devolve processo no limite do prazo, e Fachin dá 15 dias à PGR para opinar sobre investigar Moraes",
+      "linhaFina": "Procurador-geral também falará sobre o pedido que envolve André Mendonça e sobre como o Supremo deve julgar os próprios ministros; não há regra detalhada para isso",
+      "resumo": "O presidente do Supremo, Edson Fachin, pediu que a Procuradoria-Geral da República opine em 15 dias sobre dois pedidos de investigação contra ministros do tribunal. Um envolve Alexandre de Moraes, e o outro, André Mendonça. Os dois nasceram do caso do Banco Master. Moraes nega contato com o dono do banco.",
+      "texto": [
+        "O presidente do Supremo, Edson Fachin, deu 15 dias para a Procuradoria-Geral da República opinar sobre dois pedidos de investigação contra ministros do próprio tribunal.",
+        "Um dos pedidos envolve Alexandre de Moraes. O outro, André Mendonça. Os dois têm origem no caso do Banco Master. É a primeira vez que o Supremo lida com pedido para investigar um de seus integrantes, segundo a Agência Brasil.",
+        "A decisão é desta quinta-feira (17). O processo estava parado desde 15 de setembro, quando Flávio Dino pediu vista. Ele o devolveu na noite de quarta, no limite do prazo de 90 dias.",
+        "## O que Fachin perguntou",
+        "O procurador-geral, Paulo Gonet, terá de responder a duas questões. A primeira é sobre a tramitação dos pedidos. A segunda é sobre o rito, isto é, o passo a passo que o tribunal deve seguir para processar um ministro.",
+        "Essa lacuna é real. A Constituição e o regimento dizem que só o plenário pode julgar integrantes da Corte, mas não detalham como.",
+        "Fachin escreveu que a discussão pendente é uma \"oportunidade propícia a essa manifestação\". Disse também que o envio à procuradoria não altera os votos já dados, informou a CNN Brasil.",
+        "## O julgamento interrompido",
+        "Em setembro, o plenário ia analisar o pedido de investigação contra Moraes. Antes de entrar no assunto, o ministro mais antigo, Gilmar Mendes, levantou uma questão prévia.",
+        "Ele propôs reunir os dois casos num só, sortear um novo relator e abrir prazo para ouvir a procuradoria e os ministros citados.",
+        "A sessão foi tensa. Houve bate-boca entre Mendonça, Moraes, Gilmar, Dino e Luiz Fux, segundo a Agência Brasil. Quando Dino pediu vista, o placar era de 4 a 3 contra a proposta, ou seja, a favor de julgar os casos em separado.",
+        "Votaram contra a união dos processos Fachin, Mendonça, Fux e Cármen Lúcia. Ficaram a favor Gilmar, Cristiano Zanin e o próprio Moraes.",
+        "O plenário não chegou a discutir o conteúdo dos relatórios da Polícia Federal. Os votos tratam apenas do caminho a seguir.",
+        "## O que há contra Moraes",
+        "O pedido se apoia num relatório da Polícia Federal que Mendonça, relator da investigação sobre o banco, tornou público. O documento aponta Moraes como interlocutor do ex-banqueiro Daniel Vorcaro, com quem teria interesses em comum, inclusive comerciais.",
+        "Moraes nega qualquer contato com Vorcaro.",
+        "O ex-dono do Master está preso preventivamente. É o principal alvo da Operação Compliance Zero, que apura corrupção de agentes públicos e fraudes financeiras bilionárias. O Banco Central liquidou a instituição.",
+        "## E o que há sobre Mendonça",
+        "A situação de Mendonça é diferente. A Polícia Federal não viu relevância penal nas menções a ele, segundo a CNN Brasil.",
+        "Os relatórios citam também Dias Toffoli e Kassio Nunes Marques. Nesses dois casos e no de Moraes, os investigadores apontaram indícios de possíveis crimes, como noticiou A Nevasca em 11 de dezembro.",
+        "Indício não é acusação formal. Cabe à Procuradoria-Geral da República avaliar o material e decidir se pede a abertura de inquérito. É por isso que a resposta de Gonet pesa.",
+        "## Uma semana de choques",
+        "A disputa no Supremo tem outros capítulos. Na quarta, Dino suspendeu a diplomação do senador eleito Deltan Dallagnol, e Fux derrubou a ordem horas depois.",
+        "Na Segunda Turma, Mendonça pediu vista no julgamento da decisão de Fux. Nesta quinta, no Tribunal Superior Eleitoral, fez o mesmo no processo que trata da candidatura de Dallagnol.",
+        "Fux também pediu vista no julgamento sobre a instalação de uma CPI do Master no Senado, que estava em 4 a 0 contra obrigar a Casa a criar a comissão. Com isso, duas frentes do caso dependem agora de prazos internos do tribunal.",
+        "## Por que o rito importa",
+        "A definição do procedimento vale para além deste caso. Se o plenário decidir julgar cada pedido em separado, Moraes e Mendonça terão sessões próprias.",
+        "Há um efeito prático na escolha do relator. Hoje, Mendonça conduz a investigação sobre o banco e foi quem tornou público o relatório contra Moraes. Ao mesmo tempo, é citado em outro pedido. Por isso, a discussão sobre quem relata os pedidos vem antes da discussão sobre o que eles contêm.",
+        "Se a proposta de Gilmar virar o jogo, os dois processos andarão juntos, com um relator escolhido por sorteio. Ainda faltam os votos de Dino, Toffoli e Nunes Marques, os dois últimos também citados nos relatórios.",
+        "Os votos já registrados podem mudar até o fim do julgamento. Até lá, a investigação contra ministros não está aberta nem rejeitada.",
+        "## O que vem agora",
+        "O prazo de 15 dias é o previsto no regimento. O recesso do Judiciário começa nos próximos dias, e as reportagens não explicam se ele interrompe a contagem.",
+        "Depois da resposta de Gonet, Fachin marcará a retomada do julgamento. Ele não indicou data. O resultado dirá se os dois pedidos seguem separados ou viram um só processo."
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-tem-15-dias-para-dar-parecer-sobre-julgamento-de-ministros-do-stf"
+        },
+        {
+          "nome": "Midiamax (Agência Brasil)",
+          "url": "https://midiamax.com.br/brasil/2026/pgr-tem-15-dias-dar-parecer-julgamento-ministros-stf/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/blogs/luisa-martins/politica/master-fachin-pede-parecer-da-pgr-antes-de-retomar-julgamento-sobre-moraes/"
+        }
+      ],
+      "relacionadas": [
+        "manchete",
+        "politica-1"
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-18/politica-2.jpg",
+        "legenda": "O ministro Edson Fachin, presidente do STF, em foto de arquivo.",
+        "credito": "Rosinei Coutinho/STF"
+      }
+    },
+    {
+      "secao": "Planalto",
+      "titulo": "Lula põe aliado de Alckmin na Defesa e mantém Padilha na Saúde; já são quatro ministros do novo governo",
+      "linhaFina": "Márcio Elias Rosa troca a Indústria pelo comando civil dos militares no lugar de José Múcio; partidos do centrão esperam os seus nomes até o fim da semana",
+      "resumo": "Lula escolheu Márcio Elias Rosa, hoje ministro da Indústria e aliado de Geraldo Alckmin, para comandar a Defesa a partir de janeiro. Ele entra no lugar de José Múcio. No mesmo dia, o presidente confirmou Alexandre Padilha na Saúde. O governo ainda negocia as vagas dos partidos do centrão.",
+      "texto": [
+        "O presidente Lula escolheu Márcio Elias Rosa para o Ministério da Defesa no governo que começa em janeiro. Hoje ele comanda a pasta da Indústria e Comércio.",
+        "O anúncio foi feito nesta quinta-feira (17). Elias Rosa entra no lugar de José Múcio, que está no cargo desde janeiro de 2023 e já tinha sinalizado que sairia. Falta saber quem ficará com o ministério que ele deixa.",
+        "O Palácio do Planalto divulgou só uma nota curta. Disse que Elias Rosa \"foi convidado pelo presidente Luiz Inácio Lula da Silva para comandar o Ministério da Defesa\".",
+        "## Quem é o escolhido",
+        "Elias Rosa é advogado e fez carreira no Ministério Público de São Paulo, onde foi procurador-geral de Justiça. Depois, foi secretário de Justiça do estado quando Geraldo Alckmin era governador.",
+        "Seguiu com Alckmin para Brasília. Foi o número dois do Ministério do Desenvolvimento, Indústria, Comércio e Serviços e assumiu o comando quando o vice-presidente se licenciou para disputar a reeleição na chapa de Lula.",
+        "Ele ganhou espaço com o presidente por outro motivo: a negociação com os Estados Unidos. Elias Rosa foi um dos principais interlocutores do Brasil depois do tarifaço anunciado em julho por Donald Trump.",
+        "## Um civil entre os militares",
+        "A escolha mantém um civil à frente da Defesa. O nome tem o apoio da cúpula das Forças Armadas, segundo a CNN Brasil.",
+        "O ministro tem poder para indicar os comandantes da Marinha, do Exército e da Aeronáutica. Até agora, nenhum nome para esses postos foi divulgado.",
+        "Múcio é tido como homem de confiança de Lula. Foi líder do governo na Câmara em 2007 e ministro do Tribunal de Contas da União de 2009 a 2020. O motivo da saída não foi informado, e o ministro não comentou a escolha do sucessor nas reportagens publicadas até a tarde desta quinta.",
+        "## Padilha fica",
+        "No mesmo dia, Lula confirmou que Alexandre Padilha continua no Ministério da Saúde. Ele é o quarto nome oficializado para o novo mandato, segundo a Exame.",
+        "Os dois primeiros foram Luiz Carlos Trabuco, para a Fazenda, e o próprio Alckmin, que vai chefiar uma pasta nova, a da Segurança Pública.",
+        "Também nesta quinta, o presidente sancionou a lei que torna permanente a Força Nacional do SUS, equipe que atua em desastres e emergências sanitárias. A lei garante recursos próprios ao grupo, informou o Poder360.",
+        "A partir de janeiro, o governo terá 40 ministérios. Com quatro nomes anunciados, faltam 36.",
+        "O novo mandato começa em menos de três semanas, e o recesso do Congresso vem antes disso. Nove em cada dez pastas não têm titular confirmado.",
+        "## O peso de Alckmin",
+        "A montagem aumenta a presença do vice-presidente na Esplanada. Alckmin terá um ministério próprio, e um aliado de longa data comandará outro.",
+        "Trabuco também avança na formação da equipe econômica. Segundo a CNN Brasil, Robinson Barreirinhas deve continuar na Receita Federal, e Felipe Salto foi escolhido para o Tesouro Nacional. A secretaria-executiva da Fazenda ainda está em discussão.",
+        "## A vez dos partidos",
+        "O grosso das vagas depende de acordo com as legendas. Lula negocia com os partidos do centrão, e a expectativa é que os nomes indicados por elas sejam anunciados até o fim desta semana.",
+        "As negociações ocorrem na mesma semana em que a base se organizou no Congresso. Na quarta-feira (16), 15 partidos, do PT ao União Brasil, anunciaram apoio à reeleição de Hugo Motta (Republicanos-PB) na presidência da Câmara. O PL, maior bancada, ficou de fora.",
+        "A Gazeta do Povo descreveu o movimento como um acordo entre o governo e o centrão que isola o PL. Pelas contas do jornal, o bloco reúne 366 deputados, o bastante para vencer no primeiro turno.",
+        "A eleição será em 1º de fevereiro, com voto secreto. Motta enfrenta Paulo Martins, lançado pelo Novo, e Luiz Philippe de Orléans e Bragança (PL-SP).",
+        "## Uma sexta partidária",
+        "Lula tem outro compromisso político nesta sexta-feira (18). Ele confirmou presença no ato de filiação de Guilherme Boulos e Erika Hilton ao PT, segundo o InfoMoney. Os dois são do PSOL.",
+        "Na Justiça Eleitoral, outro movimento na base: o Tribunal Superior Eleitoral aprovou, por unanimidade, a federação entre o PSB, partido de Alckmin, e o PDT. As duas siglas passam a atuar juntas pelos próximos quatro anos, tanto nas eleições quanto no Congresso. É a sexta federação do país. Pela regra, os partidos mantêm nome e número, mas votam e se organizam como se fossem um só.",
+        "## O que vem agora",
+        "A posse de Lula e a nomeação dos novos ministros estão marcadas para 5 de janeiro. Até lá, o presidente precisa preencher a maior parte da Esplanada.",
+        "Os ministérios da Indústria e da Articulação Política estão entre as vagas sem titular confirmado para o novo mandato. A escolha dos comandantes militares também deve passar pelas mãos de Elias Rosa."
+      ],
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/lula-confirma-marcio-elias-rosa-para-o-comando-do-ministerio-da-defesa/"
+        },
+        {
+          "nome": "TNH1",
+          "url": "https://www.tnh1.com.br/noticia/nid/governo-anuncia-elias-rosa-para-ministro-da-defesa-no-4-mandato-de-lula/"
+        },
+        {
+          "nome": "Exame (Padilha)",
+          "url": "https://exame.com/brasil/lula-confirma-alexandre-padilha-como-ministro-da-saude-no-proximo-mandato/"
+        },
+        {
+          "nome": "Poder360 (Padilha)",
+          "url": "https://www.poder360.com.br/poder-governo/lula-confirma-alexandre-padilha-como-ministro-da-saude/"
+        },
+        {
+          "nome": "Poder360 (Força Nacional do SUS)",
+          "url": "https://www.poder360.com.br/poder-saude/lula-sanciona-lei-que-torna-forca-nacional-do-sus-permanente/"
+        },
+        {
+          "nome": "CNN Brasil (equipe da Fazenda)",
+          "url": "https://www.cnnbrasil.com.br/politica/trabuco-avanca-na-formacao-da-fazenda-com-permanencias-e-novas-sondagens/"
+        },
+        {
+          "nome": "Gazeta do Povo (Câmara)",
+          "url": "https://www.gazetadopovo.com.br/republica/governo-acordo-centrao-reeleger-motta-presidencia-camara-isola-pl/"
+        },
+        {
+          "nome": "Agência Brasil (federação)",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-registro-de-federacao-partidaria-formada-por-psb-e-pdt"
+        }
+      ],
+      "relacionadas": [
+        "destaque-1",
+        "negocios-1"
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-18/politica-3-rosa.jpg",
+        "legenda": "Márcio Elias Rosa, escolhido por Lula para o Ministério da Defesa, em foto de arquivo de 2018.",
+        "credito": "José Francisco Pacóla/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:M%C3%A1rcio_Fernando_Elias_Rosa.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "secao": "Senado",
+      "titulo": "Fim da reeleição fica para 2027: Alcolumbre desiste de votar a proposta neste ano",
+      "linhaFina": "Senadores não chegaram a acordo sobre o tamanho dos mandatos; proposta proíbe dois mandatos seguidos de presidente, governador e prefeito",
+      "resumo": "O presidente do Senado, Davi Alcolumbre, desistiu de votar neste ano a proposta que acaba com a reeleição de presidente, governadores e prefeitos. Faltou acordo sobre o tamanho dos mandatos. Ele sugeriu votar em 2027 só o fim da reeleição, mantendo os oito anos dos senadores.",
+      "texto": [
+        "O presidente do Senado, Davi Alcolumbre (União-AP), desistiu de votar neste ano a proposta que acaba com a reeleição de presidente, governadores e prefeitos. Ele falou sobre a decisão na noite desta quinta-feira (17), na saída da sessão do Congresso.",
+        "Segundo Alcolumbre, os senadores não chegaram a acordo sobre a coincidência dos mandatos e sobre o mandato de transição de prefeitos e vereadores. “Alguns colegas senadores gostariam de fazer um texto e outros colegas gostariam de fazer outro texto”, disse, segundo O Tempo.",
+        "Ele se declarou a favor de acabar com a reeleição. “Ninguém aguenta mais a reeleição”, afirmou. Para destravar o tema, sugeriu votar no ano que vem só o fim da reeleição e manter os oito anos de mandato dos senadores.",
+        "Mesmo que o Senado votasse agora, a Câmara não teria tempo. O presidente da Casa, Hugo Motta (Republicanos-PB), disse que não haveria prazo para analisar a proposta neste ano, segundo o SBT News.",
+        "No lugar, a principal votação do Senado na segunda-feira (21) será o marco legal da inteligência artificial.",
+        "A votação já tinha sido adiada uma vez. Estava prevista para quarta (16), mas o relator viajou a Teresina para ser diplomado senador.",
+        "## O que muda",
+        "A PEC 12 de 2022 é do senador Jorge Kajuru (PSB-GO). PEC é a sigla de proposta de emenda à Constituição, o tipo de projeto que exige mais votos no Congresso.",
+        "O texto acaba com a reeleição seguida de presidente, governadores e prefeitos. A proibição alcança também quem os substituiu nos seis meses anteriores à eleição.",
+        "Quem sair do cargo poderá voltar depois de ficar um mandato fora. O relator, Marcelo Castro (MDB-PI), rejeitou uma emenda do senador Sergio Moro que tornaria inelegível para o mesmo cargo quem já o ocupou por dois mandatos, seguidos ou não.",
+        "Para deputados, senadores e vereadores, a reeleição continua liberada, sem limite de vezes. Uma emenda de Eduardo Girão (Novo-CE) para proibir a recondução também no Legislativo foi rejeitada.",
+        "## Mandato de cinco anos",
+        "A proposta mexe no tamanho dos mandatos. Presidente, governadores, prefeitos, deputados e vereadores passariam de quatro para cinco anos.",
+        "As eleições municipais e gerais seriam no mesmo dia a partir de 2034, a cada cinco anos. Hoje o brasileiro vota a cada dois anos, alternando a escolha de prefeitos com a de presidente.",
+        "Na passagem de um modelo para o outro, haveria mandatos de tamanhos diferentes. Quem vencer a eleição presidencial de 2030 governaria até 2034 e não poderia tentar ficar. O sucessor já teria cinco anos.",
+        "Castro argumenta que juntar tudo reduz o gasto com a organização dos pleitos e com o financiamento de campanhas.",
+        "## A briga pelos anos do Senado",
+        "O principal ponto de divergência é o mandato dos próprios senadores. Hoje são oito anos. O texto aprovado na Comissão de Constituição e Justiça, em maio de 2025, baixa para cinco.",
+        "Parte da Casa quer o contrário: aumentar para dez. Castro informou que pode incorporar a mudança se houver apoio suficiente.",
+        "A transição já prevê números diferentes. Senadores eleitos neste ano mantêm os oito anos. Os de 2030 ficariam nove. Os de 2034, cinco. Em 2039, as 81 cadeiras seriam disputadas de uma vez.",
+        "## Quem ainda poderia se reeleger",
+        "A regra não atinge os atuais governantes em primeiro mandato. Prefeitos eleitos em 2024 poderiam disputar de novo em 2028. Governadores eleitos neste ano, se não estiverem no segundo mandato seguido, poderiam concorrer em 2030.",
+        "Lula não ganha nem perde. Ele foi reeleito em outubro e, pela regra em vigor, já não pode disputar um terceiro mandato seguido em 2030. A proposta não altera isso.",
+        "Para prefeitos, a proibição começaria com os eleitos em 2028, que teriam um mandato especial de seis anos. Para presidente e governadores, com os eleitos em 2030, que ficariam quatro.",
+        "A duração do comando das Casas também mudaria. Na primeira legislatura depois de 2034, o presidente da Câmara e o do Senado ficariam três anos no cargo, e não dois.",
+        "## Quem tem pressa e quem pede calma",
+        "Alcolumbre tinha posto a proposta em pauta na terça (15), a pedido da bancada do MDB, mas condicionou a votação a um acordo entre o relator e os líderes.",
+        "Rogério Marinho (PL-RN), adversário dele na eleição de fevereiro para o comando da Casa, apoia o fim da reeleição, mas quer mais tempo para discutir as regras eleitorais. Girão tem posição parecida.",
+        "Até entre os governistas há cautela. Líderes ouvidos pela TMC disseram que o debate está \"muito acelerado\". Castro fez uma consulta aos colegas e encontrou mais resistência ao mandato de cinco anos do que ao fim da reeleição.",
+        "A reeleição para presidente, governador e prefeito existe no Brasil desde 1997. De lá para cá, só um presidente que disputou um segundo mandato seguido perdeu: Jair Bolsonaro, em 2022. Neste ano, Lula voltou a vencer no cargo.",
+        "## A conta dos votos",
+        "Para passar no Senado, a proposta precisa de 49 dos 81 votos, em dois turnos. Na Câmara, são 308 dos 513 deputados, também em dois turnos.",
+        "## O que vem agora",
+        "Com o recesso a partir do dia 23, o tema fica para a nova legislatura. Em fevereiro, parte dos senadores será outra, e a Casa terá escolhido quem define a pauta: Alcolumbre, Marinho ou Tereza Cristina (PP-MS).",
+        "Quando for votada, a proposta precisará passar nos dois turnos do Senado e depois na Câmara. Se mudar na Câmara, volta ao Senado.",
+        "Emenda à Constituição não depende de sanção. Aprovada pelas duas Casas com o mesmo texto, é promulgada pelo próprio Congresso, e o presidente da República não pode vetá-la."
+      ],
+      "fontes": [
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/12/18/alcolumbre-desiste-de-pautar-fim-da-reeleicao-e-leva-marco-da-ia-ao-senado-na-segunda"
+        },
+        {
+          "nome": "Agência Razão (com g1)",
+          "url": "https://www.agenciarazao.com.br/noticia/4926/noticias/alcolumbre-descarta-votacao-este-ano-do-fim-da-reeleicao-e-de-mudancas-nas-indicacoes-para-agencias-reguladoras.html"
+        },
+        {
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/negociacao-por-mandato-de-10-anos-para-senadores-trava-debate-sobre-pec-do-fim-da-reeleicao"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/brasil/senado-pode-votar-pec-fim-da-reeleicao-nesta-quinta-feira-entenda-a-proposta/"
+        },
+        {
+          "nome": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/senado-deve-votar-pec-do-fim-da-reeleicao-nesta-quinta-feira/"
+        },
+        {
+          "nome": "TMC",
+          "url": "https://tmc.com.br/politica/pec-fim-reeleicao-mandato-cinco-anos-senado-voto/"
+        },
+        {
+          "nome": "A Crítica",
+          "url": "https://acritica.net/nacional/pec-fim-reeleicao-senado-votacao-quarta-16-dezembro-mandato-cinco-anos-prefeitos-ms/"
+        }
+      ],
+      "relacionadas": [
+        "destaque-1",
+        "manchete"
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-18/politica-4.jpg",
+        "legenda": "Plenário do Senado Federal, em Brasília, em foto de arquivo.",
+        "credito": "Lula Marques/Agência Brasil"
+      }
+    }
+  ],
+  "mundo": [
+    {
+      "secao": "Ucrânia",
+      "titulo": "Europa promete apoio total a Zelensky, mas deixa para janeiro o empréstimo de 45 bilhões de euros",
+      "linhaFina": "Hungria, República Tcheca e Eslováquia ficam fora do financiamento; ucraniano foi recebido em Bruxelas depois de ser criticado por Trump no G20",
+      "resumo": "Os líderes europeus receberam Volodymyr Zelensky em Bruxelas e prometeram apoio total. O dinheiro, porém, ficou para janeiro. O empréstimo de 45 bilhões de euros cobriria dois terços do que falta nas contas da Ucrânia em 2027. Enquanto isso, drones russos atingiram 19 pontos do país numa noite.",
+      "texto": [
+        "A União Europeia adiou para janeiro a decisão sobre um empréstimo de 45 bilhões de euros à Ucrânia. Volodymyr Zelensky foi recebido em Bruxelas com promessa de apoio total, mas saiu sem o dinheiro.",
+        "O dinheiro tem destino certo. Ele cobriria dois terços do rombo previsto nas contas do país em 2027, segundo a Gazeta do Povo. Três governos do bloco já avisaram que não vão participar: Hungria, República Tcheca e Eslováquia.",
+        "Zelensky foi convidado de última hora para a cúpula dos líderes, na quarta-feira (16). Nesta quinta (17), reuniu-se com a presidente da Comissão Europeia, Ursula von der Leyen, e com o presidente do Conselho Europeu, António Costa.",
+        "\"É isso que queremos dizer quando falamos que você tem o apoio total da Europa\", escreveu Von der Leyen nas redes sociais.",
+        "## Por que o convite veio agora",
+        "A viagem foi uma resposta ao que aconteceu nos Estados Unidos. Na terça-feira, ao fim da cúpula do G20, na Flórida, Donald Trump disse que Vladimir Putin quer um acordo de paz e duvidou de que Zelensky queira. Chamou isso de intuição.",
+        "Zelensky respondeu que era \"bobagem\". À emissora francesa BFM-TV, afirmou que Trump \"está tomando o lado da Rússia\".",
+        "Zelensky tem outras queixas contra Washington. Ele reclamou de que o Pentágono não entrega mísseis Patriot que já foram pagos. E disse que a versão militar da internet Starlink, da SpaceX, usada nas operações com drones, não está funcionando direito.",
+        "Os europeus se alinharam a ele. O presidente da França, Emmanuel Macron, disse que a Ucrânia é o país que quer a paz. O primeiro-ministro da Holanda, Rob Jetten, chamou de \"ridículo\" o discurso que Putin fez ao G20 por vídeo.",
+        "## O que a Europa decidiu",
+        "Os líderes cobraram que a Rússia pare de atacar usinas e redes de energia. Para eles, esse seria o primeiro passo rumo à paz. Pediram também passagem segura para navios civis no Mar Negro.",
+        "O bloco declarou que nada sobre a segurança da Europa será decidido sem os europeus e sem a Ucrânia. Disse estar pronto para dar garantias de segurança a Kiev, em conjunto com os Estados Unidos.",
+        "Nesta quinta, as duas partes assinaram um acordo para integrar mais as indústrias de defesa. Abriram também novos capítulos da negociação para a entrada da Ucrânia na União Europeia.",
+        "Esse caminho ainda passa pela Hungria, vista como o principal obstáculo. Há uma leve melhora no diálogo entre os dois governos, segundo a Gazeta.",
+        "## O dinheiro que ficou para depois",
+        "O empréstimo volta à mesa numa cúpula prevista para a segunda metade de janeiro. A ideia é que os países tomem a dívida em conjunto, e é essa parte que os três governos recusam.",
+        "Para a Ucrânia, o calendário aperta. O país entra no quinto inverno da guerra com a rede elétrica sob ataque e temperaturas abaixo de zero.",
+        "## A guerra não parou",
+        "Na noite de quarta para quinta, a Rússia lançou 152 drones contra a Ucrânia e atingiu 19 locais, segundo a Força Aérea ucraniana.",
+        "Em Zaporizhzhia, oito pessoas morreram e mais de 72 ficaram feridas em 24 horas. Em Kharkiv, foram quatro mortos e 25 feridos, entre eles um bebê de quatro meses. Os números são das autoridades regionais.",
+        "A Ucrânia também atacou. O comando militar disse ter atingido a refinaria de Ryazan e parado a produção. As autoridades locais não comentaram essa afirmação. Cinco pessoas ficaram feridas quando um drone atingiu um prédio de apartamentos.",
+        "O Ministério da Defesa russo informou ter derrubado 408 drones ucranianos durante a noite, em 13 regiões, na Crimeia e sobre os mares Negro e de Azov.",
+        "Na parte de Donetsk ocupada pela Rússia, drones ucranianos mataram seis pessoas na quarta, segundo o governador nomeado por Moscou.",
+        "## O que avançou",
+        "Há sinais na direção contrária. Na quarta-feira, os dois países trocaram 502 prisioneiros de cada lado, no segundo dia seguido de libertações. O acordo prevê mais de 3.400 pessoas soltas até o fim do mês, a maior troca da guerra.",
+        "Os enviados americanos Steve Witkoff e Jared Kushner acompanharam a operação em Belarus. Witkoff falou em \"um dia incrível\" e em construção de confiança.",
+        "Também está combinada uma pausa curta nos combates no Natal e no Ano-Novo. Von der Leyen disse esperar que ela abra caminho para uma paz duradoura.",
+        "O centro do conflito segue intocado. Nenhum dos lados cedeu sobre os territórios ocupados. O Instituto para o Estudo da Guerra, centro americano de análise militar, avalia que o Kremlin dificilmente mudará as exigências enquanto acreditar que pode vencer pelas armas.",
+        "## O que vem agora",
+        "Zelensky ofereceu um cessar-fogo e um encontro com Putin. O russo respondeu com um convite para conversar em Moscou.",
+        "O primeiro teste é a trégua de Natal, a partir do dia 24. Depois, a decisão europeia sobre o dinheiro, em janeiro. Em 24 de fevereiro, a invasão completa cinco anos."
+      ],
+      "fontes": [
+        {
+          "nome": "AP, via CP24",
+          "url": "https://www.cp24.com/news/world/2026/12/17/european-union-leaders-rally-behind-zelenskyy-as-the-us-moves-closer-to-putin/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/mundo/lideres-europeus-cobram-cessar-fogo-na-energia-e-adiam-novo-auxilio-a-ucrania/"
+        },
+        {
+          "nome": "The Guardian, via AOL",
+          "url": "https://www.aol.co.uk/articles/ukraine-war-briefing-us-envoys-003357000.html"
+        }
+      ],
+      "porQueImporta": "O apoio político da Europa está dado, mas o dinheiro depende de um acordo entre governos que não pensam igual. Com a relação entre Kiev e Washington abalada, o peso europeu cresce. A cúpula de janeiro mostrará se o bloco consegue pagar a conta sem os três países que já ficaram de fora.",
+      "imagem": {
+        "arquivo": "img/ed-2026-12-18/mundo-1.jpg",
+        "legenda": "Donald Trump recebe Volodymyr Zelensky na Casa Branca em 17 de outubro de 2025, em foto de arquivo.",
+        "credito": "Official White House Photo by Juliana Luz"
+      }
+    },
+    {
+      "secao": "Estados Unidos",
+      "titulo": "Congresso derruba veto de Trump e abre caminho para novos arquivos do caso Epstein",
+      "linhaFina": "Placar foi de 415 a 5 na Câmara e 98 a 1 no Senado; lei permite que vítimas e estados processem o Departamento de Justiça, que promete contestar parte do texto",
+      "resumo": "O Congresso dos Estados Unidos derrubou o veto de Donald Trump à segunda lei sobre os arquivos de Jeffrey Epstein. A votação foi quase unânime, inclusive entre os republicanos. Vítimas e estados poderão ir à Justiça para exigir documentos. O governo diz que vai contestar trechos da lei.",
+      "texto": [
+        "O Congresso dos Estados Unidos derrubou nesta quinta-feira (17) o veto de Donald Trump à nova lei sobre os arquivos de Jeffrey Epstein.",
+        "A derrota do presidente veio também do próprio partido. O placar foi de 415 a 5 na Câmara e de 98 a 1 no Senado, muito acima dos dois terços exigidos. A lei já vale, mas o Departamento de Justiça promete brigar contra parte dela nos tribunais.",
+        "Tudo aconteceu em menos de um dia. Trump vetou o projeto pouco antes da meia-noite de quarta, quando ele viraria lei mesmo sem assinatura. A Câmara votou menos de 12 horas depois, e o Senado, ainda nesta quinta.",
+        "## O que a lei faz",
+        "A norma se chama Lei de Transparência dos Arquivos Epstein 2. Ela dá às vítimas e aos procuradores-gerais dos estados um caminho claro para processar o Departamento de Justiça e exigir a divulgação de documentos.",
+        "Permite ainda que os estados processem crimes ligados ao caso. Não há prazo para que novos arquivos apareçam, segundo a ABC News.",
+        "O alvo são os papéis da investigação federal sobre Epstein e Ghislaine Maxwell, ex-companheira dele. Epstein, financista acusado de explorar sexualmente menores, morreu na prisão em 2019. Maxwell foi condenada.",
+        "A lei nova serve para fazer cumprir a primeira. Aquela foi aprovada em novembro de 2025 por 427 a 1 na Câmara, e o próprio Trump a assinou.",
+        "## Três milhões de páginas",
+        "A primeira lei obrigou o governo a abrir os arquivos. Em janeiro, o Departamento de Justiça informou que tornava públicas cerca de 3 milhões de páginas, de um total aproximado de 6 milhões.",
+        "A outra metade ficou retida. O departamento alegou que havia material de abuso sexual de crianças e que era preciso proteger as vítimas. Outras 200 mil páginas foram seguradas por sigilo jurídico.",
+        "A divulgação irritou os dois partidos. Alguns documentos saíram com tarjas mal aplicadas, que expuseram a identidade de sobreviventes e esconderam outras informações.",
+        "O segundo projeto é do deputado republicano Thomas Massie, do Kentucky, um dos críticos da retenção dos arquivos. Ele já tinha assinado o primeiro com o democrata Ro Khanna, da Califórnia.",
+        "## Por que Trump vetou",
+        "Na mensagem lida no plenário da Câmara, o presidente disse que o texto não protegia testemunhas que \"fizeram a coisa certa ao ajudar a polícia\" e violava a privacidade das vítimas.",
+        "Afirmou também que a lei transformaria em crime o trabalho de procuradores e agentes do FBI. \"O Congresso não pode reescrever a Constituição\", escreveu.",
+        "Trump disse que parlamentares tinham medo de votar contra e ser acusados de proteger Epstein. Ele declarou que não se deixaria intimidar e que aceitaria assinar uma versão que considerasse constitucional.",
+        "A Casa Branca já tinha enviado uma carta ao Congresso na terça, assinada pelo secretário de Justiça, Todd Blanche, e pelo conselheiro Will Scharf. Ela previa anos de disputa judicial e dizia que o projeto feria a separação de Poderes.",
+        "## Quem ficou com o presidente",
+        "Na Câmara, só cinco republicanos votaram para manter o veto: Chuck Edwards, Clay Higgins, Tom McClintock, Andy Ogles e John Rutherford. Outros 12 deputados não votaram. Todos os democratas presentes ficaram contra o presidente.",
+        "No Senado, o único foi Tommy Tuberville, do Alabama. O democrata Chris Murphy, que se recupera de um AVC, não participou.",
+        "O presidente da Câmara, Mike Johnson, mostrou o desconforto do partido. Chamou o projeto de \"ruim\" e disse que Trump tinha \"preocupações válidas\". Mesmo assim, votou para derrubar o veto.",
+        "O senador republicano Tom Cotton pediu que a Câmara derrubasse o veto \"imediatamente\", para que o Senado fizesse o mesmo.",
+        "O apoio já era grande antes do veto. O projeto tinha passado na Câmara por 419 a 4 e no Senado por consenso, sem votação nominal.",
+        "## O tamanho da derrota",
+        "Um presidente americano pode barrar uma lei, mas o Congresso dá a última palavra se reunir dois terços de cada Casa. Isso exige votos dos dois partidos.",
+        "Desta vez, a derrubada teve quase 99% dos votos dados na Câmara. O resultado sai cerca de um ano depois da primeira lei, que o próprio Trump sancionou.",
+        "Antes da votação, o presidente tinha prometido nas redes sociais vetar o texto \"uma e outra vez\", informou a Gazeta do Povo. Com a derrubada, a assinatura dele deixa de ser necessária.",
+        "## O que vem agora",
+        "A disputa muda de lugar. Blanche afirmou que o departamento cumprirá os trechos que considera constitucionais e contestará os demais na Justiça.",
+        "Para o governo, o risco é de processos longos. A carta da Casa Branca fala em disputas que podem durar anos ou décadas e sugeriu, como alternativa, uma lei sobre tráfico de pessoas e de crianças.",
+        "Como a lei não fixa prazo, a abertura de novos documentos dependerá das ações que vítimas e estados apresentarem. Caberá a juízes federais decidir, pedido a pedido, o que o governo terá de mostrar."
+      ],
+      "fontes": [
+        {
+          "nome": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+        },
+        {
+          "nome": "Courier Journal, via Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/house-overrides-trumps-veto-massie-160439090.html"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/mundo/trump-promete-vetar-uma-e-outra-vez-lei-que-amplia-divulgacao-de-arquivos-de-epstein/"
+        },
+        {
+          "nome": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/trump-veta-lei-que-ampliaria-divulgação-dos-arquivos-de-epstein/a-80250446"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "A votação na Câmara dos Estados Unidos",
+        "subtitulo": "Votos para derrubar e para manter o veto de Trump",
+        "prefixo": "",
+        "sufixo": "",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Derrubar o veto",
+            "valor": 415,
+            "destaque": true
+          },
+          {
+            "rotulo": "Manter o veto",
+            "valor": 5
+          },
+          {
+            "rotulo": "Não votaram",
+            "valor": 12
+          }
+        ],
+        "fonte": {
+          "nome": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-18/mundo-2.jpg",
+        "legenda": "Fachada oeste do Capitólio dos Estados Unidos, em Washington, em foto de arquivo.",
+        "credito": "Architect of the Capitol/Wikimedia Commons",
+        "rotuloLicenca": "Domínio público",
+        "origem": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_West_Front_in_March.jpg"
+      }
+    },
+    {
+      "secao": "Reino Unido",
+      "titulo": "Premiê britânico quer acabar com a Câmara dos Lordes e pôr no lugar um Senado eleito",
+      "linhaFina": "Andy Burnham promete levar o projeto ao Parlamento antes da eleição de 2029; oposição chama o plano de fantasia e pergunta quem paga a conta",
+      "resumo": "O primeiro-ministro Andy Burnham anunciou que quer extinguir a Câmara dos Lordes, instituição com raízes na Idade Média. Ela daria lugar a um Senado escolhido pelo voto. O projeto precisa passar pelo Parlamento até 2029. O tamanho do novo Senado e a forma da eleição ainda não foram definidos.",
+      "texto": [
+        "O primeiro-ministro britânico, Andy Burnham, anunciou nesta quinta-feira (17) que quer trocar a Câmara dos Lordes por um Senado eleito pelo voto popular.",
+        "A ideia mexe numa instituição com raízes no século 11. Por enquanto, é só um plano. O projeto de lei ainda não foi apresentado, e o governo não disse quantos senadores haveria nem como seriam escolhidos.",
+        "O novo órgão se chamaria Senado das Nações e Regiões. A ideia é que represente as diferentes partes do país, e não mais pessoas nomeadas.",
+        "## Quem são os lordes",
+        "O Parlamento britânico tem duas Casas. Os deputados da Câmara dos Comuns são eleitos. Os lordes, não.",
+        "A maioria recebe o cargo para a vida toda, por nomeação do rei, a partir de indicação do primeiro-ministro ou de uma comissão independente. São ex-deputados, juízes, professores, assessores políticos e servidores de carreira.",
+        "Há também os bispos da Igreja da Inglaterra, que ocupam cadeiras por causa da função religiosa. Segundo a associação Humanists UK, só o Reino Unido e o Irã têm clérigos com direito a voto no Parlamento.",
+        "O número de integrantes varia conforme a fonte. A Revista Oeste fala em 811, entre eles 26 bispos. A agência italiana ANSA, publicada pelo Terra, conta 767 nomeados e 25 religiosos.",
+        "Os lordes não têm salário fixo. Recebem até 391 libras por dia de presença, cerca de R$ 2,85 mil, além de transporte e hospedagem.",
+        "Somadas, as duas Casas têm quase 1.500 integrantes. O Congresso dos Estados Unidos, para comparar, tem 535 parlamentares com direito a voto.",
+        "## Para que a Casa serve",
+        "A forma atual do Parlamento britânico se consolidou entre os séculos 14 e 15, quando nobres e clérigos passaram a se reunir separados dos representantes das cidades e dos condados.",
+        "Os lordes revisam os projetos aprovados pelos deputados e sugerem mudanças. Têm pouco poder para barrar uma lei, sobretudo quando o assunto é gasto público ou imposto.",
+        "Ainda assim, pesam. No ano passado, os deputados aprovaram a morte assistida para doentes terminais. O projeto emperrou na Câmara dos Lordes, e o prazo acabou antes de uma decisão.",
+        "Para Burnham, a Casa não deve mais fazer parte da democracia britânica. Ele quer que o novo Senado dê voz às nações e regiões do reino.",
+        "## Uma reforma em etapas",
+        "Durante séculos, boa parte das cadeiras passou de pai para filho, entre famílias da nobreza. Esse privilégio foi sendo cortado aos poucos.",
+        "O último passo veio neste ano. Uma lei aprovada em março eliminou as 92 vagas que restavam para aristocratas com assento por herança. Elas deixaram de existir no fim de abril.",
+        "O plano atual vai além e encerra a própria instituição. A intenção é que a eleição geral, que precisa ocorrer até 2029, sirva de base para formar o novo Senado. A Casa estaria funcionando em 2030.",
+        "## O pacote de Burnham",
+        "O primeiro-ministro é do Partido Trabalhista e está no cargo desde 20 de julho. O fim dos lordes faz parte de um plano de dez anos chamado Esperança para a Grã-Bretanha.",
+        "O programa inclui um fundo de 60 bilhões de libras para moradia popular, ônibus gratuito para jovens de 16 e 17 anos e um teto para o preço das passagens de trem de longa distância.",
+        "Prevê ainda a estatização de empresas de água com falhas \"graves e persistentes\". Burnham chamou a privatização do setor de \"experimento ideológico fracassado\".",
+        "O plano trata ainda de tecnologia, com investimento em inteligência artificial e na produção de chips, e de lazer, com acesso de todas as famílias a clubes juvenis, bibliotecas e áreas verdes.",
+        "Outra promessa é transferir para outros países estrangeiros condenados por crimes que estejam em situação irregular.",
+        "\"Precisamos reencontrar uma direção clara para o Reino Unido\", disse ele.",
+        "## As críticas",
+        "A oposição conservadora perguntou quanto o programa vai custar. Segundo a Revista Oeste, adversários chamaram o plano de \"fantasia\".",
+        "A reclamação também veio das nações que o Senado diz querer representar. O chefe do governo do País de Gales, Rhun ap Iorwerth, criticou a falta de envolvimento dos territórios do reino na elaboração da proposta. Disse não saber se aquilo é um plano de dez anos para a Inglaterra ou para o Reino Unido inteiro.",
+        "## A comparação com o Brasil",
+        "O tema tem um paralelo por aqui. Nesta semana, por coincidência, o Senado em Brasília também discutiu uma reforma de si mesmo: mudar o mandato dos próprios senadores, dentro da proposta que acaba com a reeleição no Executivo. Sem acordo, o tema ficou para 2027.",
+        "São debates diferentes. No Brasil, os senadores já são eleitos, três por estado. No Reino Unido, a discussão é se a segunda Casa deve passar a depender do voto.",
+        "## O que vem agora",
+        "Burnham promete formalizar o projeto antes da próxima eleição, prevista para 2029. A mudança precisa ser aprovada pelo Parlamento, onde os próprios lordes também discutem e revisam os projetos."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/mundo/primeiro-ministro-britanico-propoe-trocar-camara-dos-lordes-por-senado-eleito/"
+        },
+        {
+          "nome": "ANSA, via Terra",
+          "url": "https://www.terra.com.br/noticias/mundo/burnham-anuncia-projeto-para-abolir-camara-dos-lordes-e-instituir-senado,97e4000821c69c29f6f738ad22c4bfdbck4eyhbz.html"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/burnham-reino-unido-camara-dos-lordes/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/premie-do-reino-unido-anuncia-plano-para-acabar-com-camara-dos-lordes-apos-700-anos/"
+        }
+      ]
+    },
+    {
+      "secao": "Oriente Médio",
+      "titulo": "Petroleiro ligado aos sauditas afunda perto do Mar Vermelho, e sete pessoas desaparecem",
+      "linhaFina": "Autoridade marítima britânica fala em projétil não identificado; no mesmo dia, Arábia Saudita derruba dois mísseis dos houthis e outro navio é atingido em Ormuz",
+      "resumo": "O petroleiro Lilac, ligado a um grupo saudita, afundou no Golfo de Áden depois de ser atingido. Dezenove pessoas foram resgatadas, e sete estão desaparecidas. A causa ainda é investigada. No mesmo dia, a Arábia Saudita disse ter derrubado dois mísseis dos rebeldes houthis, do Iêmen.",
+      "texto": [
+        "O petroleiro Lilac, ligado a um grupo da Arábia Saudita, afundou no Golfo de Áden depois de ser atingido. Sete pessoas estão desaparecidas.",
+        "A bordo estavam 26 pessoas: 23 tripulantes e três seguranças. O ministro da Economia do Djibuti, Ilyas Moussa Dawaleh, disse que 19 foram resgatadas. Ainda não se sabe o que atingiu o navio nem de onde partiu.",
+        "O órgão britânico que monitora a navegação na região, o UKMTO, informou que um projétil não identificado causou grandes danos e deixou vítimas. O governo do Djibuti diz que a causa do incêndio é desconhecida e que vai investigar.",
+        "## Onde foi e por que preocupa",
+        "O navio estava a cerca de 61 quilômetros do Djibuti, perto do estreito de Bab el-Mandeb. É a passagem entre o Golfo de Áden e o Mar Vermelho, caminho para o Canal de Suez.",
+        "O Lilac navegava com bandeira da Dominica. Segundo a publicação especializada Lloyd's List, é operado por uma empresa de Dubai controlada pelo grupo saudita Bakri.",
+        "Ninguém foi apontado como autor. Os houthis, rebeldes do Iêmen, já ameaçaram navios sauditas no Mar Vermelho, e a pirataria da Somália voltou a crescer na área.",
+        "A Marinha e a Guarda Costeira do Djibuti fazem as buscas. Dois helicópteros das forças francesas que têm base no país ajudam no trabalho.",
+        "## Mísseis contra o leste saudita",
+        "Também nesta quinta-feira (17), a Arábia Saudita afirmou ter destruído dois mísseis balísticos disparados pelos houthis contra o leste do país, onde fica boa parte da produção de petróleo.",
+        "O anúncio foi do general Turki al-Maliki, porta-voz da coalizão liderada pelos sauditas que combate os rebeldes. Ele não deu detalhes sobre o local nem sobre destroços.",
+        "Na véspera, um ataque tinha atingido uma usina de energia em Jazan, cidade próxima da fronteira com o Iêmen. O Ministério da Energia informou que não houve feridos e que a luz caiu por pouco tempo para um número limitado de consumidores. Al-Maliki prometeu resposta.",
+        "Nas últimas semanas, os houthis atingiram dois arranha-céus, instalações de petróleo e gás e uma base militar na Arábia Saudita. Na base, morreram pelo menos quatro oficiais da Marinha da Síria.",
+        "## A versão dos rebeldes",
+        "Os houthis também relatam ataques contra o seu território. A TV Al-Masirah, controlada pelo grupo, acusou os sauditas de bombardear um mercado em Sanaa, a capital, e os portos de Hodeida e Ras Issa.",
+        "A emissora não informou se houve mortos ou feridos. Não há confirmação independente.",
+        "Na quarta, os rebeldes já tinham contado 13 mortos, entre eles oito crianças, num bombardeio na província de Dhale. Um órgão de comunicação saudita disse que analisava os relatos, como A Nevasca mostrou na edição de quinta.",
+        "## Outro navio em Ormuz",
+        "No mesmo dia, mais um petroleiro foi atingido, desta vez no estreito de Ormuz, entre o Irã e Omã. A tripulação está a salvo, segundo o UKMTO.",
+        "Por Ormuz passa, em tempos normais, cerca de um quinto do petróleo e do gás negociados no mundo. O Irã restringe a navegação ali desde o começo da guerra na região.",
+        "Com as duas passagens sob risco, as rotas de saída do petróleo do Golfo ficam mais estreitas. Bab el-Mandeb é a alternativa de quem embarca a carga pelo Mar Vermelho, na costa oeste saudita.",
+        "O preço do barril interessa também ao Brasil. Na ata da última reunião, o Banco Central citou o petróleo e os conflitos no Oriente Médio entre as pressões sobre a inflação.",
+        "## O que dizem as potências",
+        "Donald Trump disse à agência Reuters que o presidente da China, Xi Jinping, gostaria de ver o fim da guerra com o Irã e não quer que Teerã tenha uma arma nuclear.",
+        "As Nações Unidas alertaram, segundo a CNN Brasil, para o risco de catástrofe humanitária em Taiz, cidade sitiada no Iêmen. O cerco bloqueia as rotas de suprimentos e afeta milhares de civis.",
+        "## Em Israel, violência contra motoristas",
+        "A quinta-feira teve também tensão dentro de Israel. A polícia prendeu 18 suspeitos depois que manifestantes contrários ao governo bloquearam estradas no norte do país e atacaram motoristas na noite de quarta.",
+        "Vídeos mostram jovens mascarados parando um ônibus e gritando \"morte aos árabes\". O motorista Rami Nasser disse que foi agredido quando perceberam que ele era árabe.",
+        "O ministro da Segurança Pública, Yair Golan, falou em \"terrorismo judeu dentro de Israel\" e culpou a incitação do ex-primeiro-ministro Benjamin Netanyahu e de aliados. A reportagem da AP não traz resposta de Netanyahu.",
+        "O governo novo, de Gadi Eisenkot, também foi cobrado por outra decisão. Na quarta, aprovou 3.104 moradias em assentamentos na Cisjordânia, informou a Gazeta do Povo. A organização israelense Peace Now acusou o premiê de seguir o caminho do antecessor.",
+        "## O que vem agora",
+        "As buscas pelos sete desaparecidos do Lilac continuam. A investigação do Djibuti terá de dizer se o navio foi alvo de um ataque e de quem."
+      ],
+      "fontes": [
+        {
+          "nome": "AP, via Click2Houston",
+          "url": "https://www.click2houston.com/news/world/2026/12/17/saudi-arabia-intercepts-2-ballistic-missiles-fired-by-houthi-rebels-and-other-mideast-news/"
+        },
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage"
+        },
+        {
+          "nome": "Gazeta do Povo (Cisjordânia)",
+          "url": "https://www.gazetadopovo.com.br/mundo/israel-aprova-3-104-novas-moradias-em-assentamentos-na-cisjordania-e-legaliza-tres-postos-avancados/"
+        },
+        {
+          "nome": "CNN Brasil (Iêmen)",
+          "url": "https://www.cnnbrasil.com.br/internacional/onu-alerta-para-risco-de-catastrofe-humanitaria-em-cidade-sitiada-no-iemen/"
+        }
+      ]
+    }
+  ],
+  "cultura": [
+    {
+      "secao": "Games",
+      "titulo": "GTA VI faz a maior estreia de um jogo nos Estados Unidos e puxa o melhor novembro da história",
+      "linhaFina": "Vendas do setor subiram 31% e chegaram a US$ 7,14 bilhões; junto com o novo Zelda, o jogo ficou com mais de 93% do faturamento dos dez mais vendidos",
+      "resumo": "Grand Theft Auto 6 teve a maior estreia de um videogame já registrada nos Estados Unidos, segundo a consultoria Circana. Em menos de duas semanas, virou o jogo mais vendido do PlayStation 5 e do Xbox Series no país. Os gastos com games em novembro foram os maiores da história para o mês.",
+      "texto": [
+        "Grand Theft Auto VI teve a maior estreia de um videogame já registrada nos Estados Unidos em valor de vendas. O dado é da consultoria Circana, que acompanha o mercado americano.",
+        "O jogo saiu em 19 de novembro e não vendeu sozinho. Puxou consoles, controles e até o antecessor, de 2013. O quanto disso vai durar depois do Natal ninguém sabe ainda.",
+        "O relatório foi divulgado nesta quinta-feira (17) e comentado pelo analista Mat Piscatella. Ele mede quanto os americanos gastaram, em dólares, e não quantas cópias levaram.",
+        "## O mês que bateu o recorde",
+        "Os americanos gastaram US$ 7,14 bilhões com videogames em novembro, 31% a mais que no mesmo mês do ano passado. A marca anterior para o mês era de 2020, com US$ 6,97 bilhões.",
+        "Duas estreias fizeram quase tudo. GTA VI ficou em primeiro lugar, e a nova versão de The Legend of Zelda: Ocarina of Time, da Nintendo, em segundo. Juntas, somaram mais de 93% do faturamento dos dez jogos mais vendidos.",
+        "Piscatella descreveu o mês como \"extremamente concentrado no topo\". Call of Duty: Modern Warfare 4, líder em outubro, caiu para terceiro. Os jogos esportivos de basquete, futebol americano e futebol vieram em seguida.",
+        "## Em duas semanas, o líder da geração",
+        "A medição de novembro vai até o dia 28. Bastaram, portanto, menos de duas semanas de loja para que GTA VI passasse todos os outros títulos do PlayStation 5 e do Xbox Series no país, em valor acumulado.",
+        "Ele também é o jogo mais vendido de 2026 até aqui, e a Circana projeta que termine o ano na liderança.",
+        "O efeito chegou ao jogo antigo. GTA V, lançado em 2013, subiu do 18º para o 9º lugar, vendido em média a US$ 23.",
+        "## Os consoles foram junto",
+        "As vendas de aparelhos cresceram 56% e chegaram a US$ 1,1 bilhão. O Switch 2, da Nintendo, foi o mais vendido, seguido do PlayStation 5 e do Xbox Series.",
+        "O maior salto foi do Xbox, que partia de uma base menor: 207% a mais que em novembro de 2025. O Switch 2 cresceu 82%, e o PlayStation 5, 26%.",
+        "Poderia ter sido mais. Piscatella considera \"altamente provável\" que a falta de aparelhos nas lojas tenha limitado as vendas.",
+        "Depois de 18 meses, o Switch 2 está 19% à frente do Switch original no mesmo ponto da vida. É o quinto console que vendeu mais rápido na história do país.",
+        "Os acessórios também bateram recorde para novembro, com alta de 22%. O campeão foi o controle preto do PlayStation 5.",
+        "## Nem tudo subiu",
+        "O gasto com jogos de console mais que dobrou, com alta de 140%. Já os jogos de celular recuaram 18%, segundo dados da Sensor Tower usados no relatório.",
+        "Mesmo com o mês recorde, o ano segue no zero a zero. De janeiro a novembro, o gasto com jogos soma US$ 45,7 bilhões, 0,5% abaixo do mesmo período de 2025. Com aparelhos, são US$ 4,3 bilhões, 3% acima.",
+        "As assinaturas, como as que dão acesso a catálogos de jogos, cresceram 7% em um ano. Entre os destaques está a nova versão de World of Warcraft.",
+        "## No mundo",
+        "No mundo todo, os números também são altos. O site EGW fala em 61,4 milhões de cópias vendidas e receita acima de US$ 5,4 bilhões. Cerca de 76% das cópias são para PlayStation 5.",
+        "A Take-Two, dona da Rockstar, informou US$ 3,79 bilhões no primeiro dia, com 32,5 milhões de unidades vendidas ainda antes do lançamento.",
+        "A crítica acompanhou o público. O jogo tem nota 99 no Metacritic, site que reúne avaliações da imprensa.",
+        "Um quinto dos jogadores já passou de 100 horas dentro do jogo, segundo o EGW. Há também quem tenha pressa: o britânico conhecido como English_Ben terminou a campanha em 21 horas e 38 minutos, o primeiro tempo verificado abaixo de 24 horas.",
+        "Na China, o caminho foi outro. O jogo foi banido das principais plataformas de transmissão ao vivo, informou o site Adrenaline, mas ainda assim encontrou público grande no país.",
+        "## Para quem está no Brasil",
+        "Os dados da Circana valem só para os Estados Unidos. Não há no relatório número de vendas por aqui nem comparação com outros mercados.",
+        "Quem joga no computador continua esperando. A Rockstar não deu data para a versão de PC. Circulam na internet versões não oficiais, e o site Nexus Mods pediu paciência e recomendou aguardar a oficial.",
+        "GTA é uma série para adultos, com crime e violência na história. Quem pensa em dar o jogo de Natal encontra a classificação indicativa na embalagem e nas lojas digitais.",
+        "## O que vem agora",
+        "O relatório de dezembro, que fecha o ano, dirá se o ritmo continuou no Natal. É ele que vai confirmar se GTA VI termina 2026 como o jogo mais vendido do país."
+      ],
+      "fontes": [
+        {
+          "nome": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/30158/gta-vi-delivers-the-biggest-video-game-launch-in-us-history-says-circana"
+        },
+        {
+          "nome": "EGW",
+          "url": "https://egw.news/gaming/news/39249/gta-6-sales-were-the-biggest-us-game-launch-in-his-FVuJBDA8n"
+        },
+        {
+          "nome": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa"
+        },
+        {
+          "nome": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us"
+        },
+        {
+          "nome": "Adrenaline",
+          "url": "https://www.adrenaline.com.br/games/gta-6-e-banido-das-principais-plataformas-de-streaming-na-china/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Os consoles que pegaram carona",
+        "subtitulo": "Alta nas vendas em dólar nos Estados Unidos, novembro de 2026 contra novembro de 2025",
+        "prefixo": "",
+        "sufixo": "%",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Xbox Series",
+            "valor": 207,
+            "destaque": true
+          },
+          {
+            "rotulo": "Switch 2",
+            "valor": 82
+          },
+          {
+            "rotulo": "PlayStation 5",
+            "valor": 26
+          }
+        ],
+        "fonte": {
+          "nome": "Inven Global (Circana)",
+          "url": "https://www.invenglobal.com/articles/30158/gta-vi-delivers-the-biggest-video-game-launch-in-us-history-says-circana"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-18/cultura-1-caixa.jpg",
+        "legenda": "Ilustração gerada por IA: compra de um PlayStation 5 e de GTA VI no caixa de uma loja de games.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Eleição. Flávio Dino, do STF, suspendeu a diplomação de outro eleito pelo Novo, desta vez no Maranhão. O caso trata do critério usado para conferir a idade mínima do candidato.",
+      "fonte": {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/apos-deltan-dino-suspende-diplomacao-de-outro-eleito-pelo-novo-no-maranhao/"
+      }
+    },
+    {
+      "texto": "Bancos. A Câmara aprovou projeto que pune instituições financeiras que recusarem conta ou crédito a políticos só por causa do cargo.",
+      "fonte": {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-pl-que-proibe-recusa-de-abertura-de-conta-politicos"
+      }
+    },
+    {
+      "texto": "Juros. O Banco Central Europeu subiu a taxa básica da zona do euro para 2,75% ao ano e aumentou a previsão de inflação para 2027.",
+      "fonte": {
+        "nome": "Poder360",
+        "url": "https://www.poder360.com.br/poder-internacional/banco-central-europeu-eleva-juros-da-zona-do-euro-para-275/"
+      }
+    },
+    {
+      "texto": "Carros. O Senado dos Estados Unidos aprovou a proibição de veículos chineses no país por 15 anos. O projeto ainda precisa passar pela Câmara e ser assinado por Donald Trump.",
+      "fonte": {
+        "nome": "InfoMoney",
+        "url": "https://www.infomoney.com.br/mundo/senado-dos-eua-aprova-proibicao-de-carros-chineses-por-15-anos/"
+      }
+    },
+    {
+      "texto": "Saúde. O ex-presidente José Sarney, de 96 anos, voltou a ser internado em São Luís, com pneumonia e insuficiência cardíaca. É a quinta internação desde setembro.",
+      "fonte": {
+        "nome": "Exame",
+        "url": "https://exame.com/brasil/sarney-e-internado-com-pneumonia-e-insuficiencia-cardiaca-em-sao-luis/"
+      }
+    }
+  ],
+  "paraEntender": {
+    "titulo": "As datas que vêm por aí",
+    "itens": [
+      "23 de dezembro. Começa o recesso do Congresso. A proposta do fim da reeleição já ficou para 2027, e o Orçamento aprovado aguarda a sanção de Lula.",
+      "24 de dezembro. Começa a trégua de Natal entre Rússia e Ucrânia, prevista para durar até o dia 26.",
+      "5 de janeiro. Posse de Lula para o novo mandato e nomeação dos ministros. Até agora, quatro foram anunciados.",
+      "Segunda metade de janeiro. Os líderes europeus voltam a discutir o empréstimo de 45 bilhões de euros à Ucrânia.",
+      "1º de fevereiro. A Câmara elege seu presidente. No mesmo mês, tomam posse os novos senadores, e o Senado também escolhe quem vai comandá-lo.",
+      "Fevereiro, sem dia marcado. Previsão de retomada do julgamento da candidatura de Deltan Dallagnol no TSE, que depende de André Mendonça devolver o processo. Antes disso, o plenário decide se mantém a suspensão do diploma."
+    ],
+    "fontes": [
+      {
+        "nome": "O Tempo",
+        "url": "https://www.otempo.com.br/politica/congresso/2026/12/18/alcolumbre-desiste-de-pautar-fim-da-reeleicao-e-leva-marco-da-ia-ao-senado-na-segunda"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/lula-confirma-marcio-elias-rosa-para-o-comando-do-ministerio-da-defesa/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/mundo/lideres-europeus-cobram-cessar-fogo-na-energia-e-adiam-novo-auxilio-a-ucrania/"
+      }
+    ]
+  },
+  "tecnologia": [
+    {
+      "secao": "Redes sociais",
+      "titulo": "Europa multa TikTok em 1,91 bilhão de euros e manda acabar com a rolagem infinita",
+      "linhaFina": "É a maior punição já aplicada pela lei digital do bloco; empresa diz que a decisão é política e vai à Justiça",
+      "resumo": "A Comissão Europeia multou o TikTok em 1,91 bilhão de euros por causa do desenho do aplicativo, que considera viciante. A empresa terá de desligar a rolagem infinita e limitar o uso por menores à noite. O TikTok diz que a decisão é política e vai recorrer.",
+      "texto": [
+        "A Comissão Europeia multou o TikTok em 1,91 bilhão de euros nesta quinta-feira (17). O motivo é o desenho do aplicativo, que o órgão considera viciante.",
+        "É a maior multa já aplicada pela Lei de Serviços Digitais do bloco. Passa de três vezes a anterior, de 550 milhões de euros, imposta à AliExpress em julho.",
+        "Segundo a Comissão, a empresa não avaliou nem reduziu de forma adequada os riscos de recursos como a rolagem infinita, a reprodução automática e a seleção de vídeos sob medida. Há usuários que veem mais de 500 vídeos por dia, e 15% dos menores passam mais de quatro horas diárias no aplicativo. A vice-presidente Henna Virkkunen comparou o serviço a um caça-níquel aberto a crianças 24 horas por dia.",
+        "O TikTok terá de acabar com a rolagem infinita, criar pausas de uso que funcionem e limitar o acesso de menores à noite. O plano deve ser entregue até o fim de maio. Se atrasar, a empresa pode pagar até 5% do faturamento médio diário por dia.",
+        "A companhia, da chinesa ByteDance, discorda \"veementemente\". Diz que fez propostas de boa-fé e que a decisão é política. Vai contestar a multa na Justiça. Virkkunen respondeu que a oferta chegou tarde e era limitada.",
+        "O TikTok tem 189 milhões de usuários nos 27 países do bloco. As mudanças valem para lá. Outras frentes da investigação, aberta em fevereiro de 2024, devem ser decididas em 2027, entre elas a privacidade das contas de menores."
+      ],
+      "fontes": [
+        {
+          "nome": "TecheNet",
+          "url": "https://www.techenet.com/2026/12/bruxelas-multa-tiktok-design-viciante/"
+        },
+        {
+          "nome": "Vanguarda do Norte",
+          "url": "https://vanguardadonorte.com.br/mundo/tiktok-e-multado-em-2-bilhoes-de-euros-pela-ue-por-designs-viciantes/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/tiktok-e-multado-em-2-bilhoes-de-euros-pela-ue-por-designs-viciantes/"
+        }
+      ],
+      "relacionadas": [
+        "tecnologia-2"
+      ]
+    },
+    {
+      "secao": "Big techs",
+      "titulo": "Senado aprova por 39 a 34 projeto que dá ao Cade poder sobre as gigantes da internet",
+      "linhaFina": "Texto vai à sanção, e o Planalto quer assiná-lo antes do Natal; oposição critica a pressa e a concentração de poder",
+      "resumo": "O Senado aprovou o projeto dos mercados digitais, que permite ao Cade impor regras às maiores plataformas da internet. A votação foi apertada, 39 a 34. O texto trata de concorrência e proíbe o órgão de interferir na moderação de conteúdo. O governo quer sancioná-la antes do Natal.",
+      "texto": [
+        "O Senado aprovou por 39 votos a 34 o projeto que permite ao Cade, órgão de defesa da concorrência, impor regras às grandes plataformas digitais.",
+        "A votação foi na quarta-feira (16), em regime de urgência. O Planalto quer sancionar o projeto antes do Natal e sem vetos, segundo a CNN Brasil.",
+        "O projeto mira grupos que faturam mais de R$ 50 bilhões por ano no mundo ou R$ 5 bilhões no Brasil. O Cade também terá de provar que a empresa controla o acesso a um ecossistema digital. O governo calcula que de cinco a dez grupos se encaixem.",
+        "As empresas enquadradas poderão ser obrigadas a aceitar lojas de aplicativos de terceiros e a facilitar a mudança de dados para um concorrente. Não poderão favorecer os próprios produtos nas buscas. As multas poderão chegar a R$ 5 milhões ou ser cobradas por dia.",
+        "O texto proíbe o Cade de tomar medidas que violem a liberdade de expressão ou interfiram na moderação de conteúdo. O relator, Veneziano Vital do Rêgo (MDB-PB), citou o apoio da indústria, dos bancos e de entidades de defesa do consumidor.",
+        "A oposição não se convenceu. Eduardo Girão (Novo-CE) reclamou que o projeto não passou pelas comissões e disse que ele dá poder a um órgão comandado por indicados do governo. Rogério Marinho (PL-RN) afirmou que o texto entrega ao Cade atribuições do Parlamento. Se houver sanção, as regras passam a valer 60 dias depois da publicação."
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/regulamentacao-dos-mercados-digitais-vai-a-sancao"
+        },
+        {
+          "nome": "TMC",
+          "url": "https://tmc.com.br/politica/pl-das-big-techs-senado-aprova-regulacao-de-grandes-plataformas-digitais/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/planalto-quer-sancao-de-pl-das-big-techs-antes-do-natal-e-sem-vetos/"
+        }
+      ],
+      "relacionadas": [
+        "tecnologia-1"
+      ]
+    }
+  ],
+  "negocios": [
+    {
+      "secao": "Bancos",
+      "titulo": "Plano para salvar o BRB tira R$ 24 bilhões do banco e deixa a conta do Master com o Distrito Federal",
+      "linhaFina": "Ministro da Fazenda descarta federalização e dinheiro do Tesouro; acordo ainda depende do Supremo",
+      "resumo": "O governo federal e o Distrito Federal fecharam uma proposta para evitar a quebra do BRB, o banco público de Brasília. Cerca de 24 bilhões de reais sairiam do balanço e passariam à gestão do governo distrital. O banco não seria federalizado. O acordo depende do Supremo.",
+      "texto": [
+        "O governo federal e o Distrito Federal fecharam uma proposta para salvar o BRB, o Banco de Brasília. Cerca de R$ 24 bilhões, sobretudo em depósitos judiciais, sairiam do banco e passariam à gestão do governo distrital.",
+        "O Distrito Federal assumiria também o prejuízo com o Banco Master, que o Banco Central liquidou. \"O BRB transferiu R$ 12 bilhões ao Master a troco de guardanapos\", disse nesta quinta-feira (17) o ministro da Fazenda, Dario Durigan, segundo a CNN Brasil.",
+        "O BRB comprou do Master carteiras de crédito sem lastro, isto é, sem empréstimos de verdade por trás. Não apresentou o balanço de 2025 e tem falta de dinheiro em caixa há mais de um ano.",
+        "Durigan descartou a federalização e disse que o Tesouro Nacional não pagará a conta. O dinheiro viria de repasses constitucionais a que o Distrito Federal tem direito. A Caixa ajudaria na operação, e o Fundo Garantidor de Crédito poderia abrir uma linha para o banco.",
+        "Ainda falta definir muita coisa, a começar pelo fundo ou empresa que receberá os R$ 24 bilhões. A proposta seria apresentada nesta quinta ao ministro Luiz Fux, do Supremo, com a governadora Celina Leão (PP) e o futuro ministro da Fazenda, Luiz Carlos Trabuco. Durigan admite editar uma medida provisória se for preciso.",
+        "O presidente do Banco Central, Gabriel Galípolo, disse que a solução busca preservar clientes e credores. Segundo ele, o BRB é pequeno no sistema, mas o efeito sobre órgãos públicos preocupa."
+      ],
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/df-e-fazenda-chegam-a-consenso-sobre-rombo-do-brb-e-propoem-acordo-ao-stf/"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/durigan-proposta-de-acordo-preve-segregar-r-24-bilhoes-do-brb"
+        },
+        {
+          "nome": "Poder360",
+          "url": "https://www.poder360.com.br/poder-economia/solucao-visa-a-preservar-clientes-e-credores-diz-galipolo-sobre-brb/"
+        }
+      ],
+      "relacionadas": [
+        "politica-2",
+        "destaque-2"
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-18/negocios-1.jpg",
+        "legenda": "Dario Durigan, então secretário-executivo da Fazenda, fala em audiência da Câmara sobre regulação da inteligência artificial, em foto de arquivo de 10 de junho de 2025. A placa na mesa é do deputado Aguinaldo Ribeiro.",
+        "credito": "Bruno Spada/Câmara dos Deputados",
+        "origem": "https://www.camara.leg.br/noticias/1168263-ministerio-da-fazenda-considera-urgente-a-regulacao-da-inteligencia-artificial",
+        "licenca": "https://www2.camara.leg.br/comunicacao/assessoria-de-imprensa/guia-para-jornalistas/noticias-e-fotografias",
+        "rotuloLicenca": "Reprodução autorizada com crédito"
+      }
+    }
+  ],
+  "marketing": [
+    {
+      "secao": "Publicidade",
+      "titulo": "Nubank renova com o Jornal Nacional e entra na novela: banco patrocina Avenida Brasil 2",
+      "linhaFina": "Continuação da trama de 2012 estreia em janeiro na faixa das nove; valor do contrato não foi divulgado",
+      "resumo": "O Nubank renovou o patrocínio do Jornal Nacional e passará a aparecer também na novela das nove. A estreia é com Avenida Brasil 2, prevista para janeiro. Com isso, a marca fica no telejornal e na novela do horário nobre da Globo. O valor do contrato não foi revelado.",
+      "texto": [
+        "O Nubank renovou o patrocínio do Jornal Nacional e entrou no grupo de patrocinadores da novela das nove da Globo. A novidade começa com a estreia de Avenida Brasil 2, prevista para janeiro.",
+        "A marca fica, assim, nas duas pontas do horário nobre: o telejornal e a novela. Nem o banco nem a emissora informaram quanto custou.",
+        "A parceria começou em 2023, com o Jornal Nacional. Em 2025, ganhou o quadro \"Nu Explica\", que usa os intervalos para falar de educação financeira a partir de assuntos do noticiário.",
+        "O Nubank já tinha testado a dramaturgia. Fez ações nas novelas Três Graças e Quem Ama Cuida. Em Por Você, das sete, divulgou o Nubank Croma. As ações incluíram cenas dentro da história e o uso de personagens em outras plataformas, segundo o Propmark.",
+        "O contrato sai num ano em que a internet lidera a compra de mídia pelas agências. De janeiro a setembro, ela ficou com 41,6% das verbas, contra 39,5% da TV, segundo o painel Cenp-Meios, como A Nevasca mostrou na terça-feira (15)."
+      ],
+      "fontes": [
+        {
+          "nome": "Propmark",
+          "url": "https://propmark.com.br/midia/nubank-renova-patrocinio-do-jornal-nacional-e-chega-a-faixa-de-avenida-brasil-2/"
+        },
+        {
+          "nome": "Meio & Mensagem",
+          "url": "https://www.meioemensagem.com.br/midia/com-avenida-brasil-e-jn-nubank-ocupara-prime-time-da-globo"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-18/marketing-1.jpg",
+        "legenda": "O Nubank vai patrocinar Avenida Brasil 2, a novela das nove prevista para janeiro.",
+        "credito": "Divulgação/Nubank"
+      }
+    }
+  ],
+  "moda": [],
+  "filosofia": [
+    {
+      "secao": "Arqueologia bíblica",
+      "titulo": "De Siló ao Monte Athos, sete achados de 2026 ajudam a entender o mundo da Bíblia",
+      "linhaFina": "Lista traz 42 páginas recuperadas de cartas de Paulo e uma possível imagem do rei Ezequias, que ainda é hipótese de um pesquisador",
+      "resumo": "O ano trouxe sete descobertas que interessam a quem lê a Bíblia. A mais concreta vem do Monte Athos, na Grécia, com 42 páginas de um manuscrito das cartas de Paulo. Outra, uma possível imagem do rei Ezequias, ainda é só uma proposta de leitura.",
+      "texto": [
+        "Pesquisadores recuperaram neste ano 42 páginas de um manuscrito do século 6 com cartas do apóstolo Paulo. Elas tinham sido reaproveitadas, séculos atrás, como material de encadernação.",
+        "O achado é um dos sete que a Gazeta do Povo reuniu como os principais da arqueologia bíblica em 2026. Alguns achados estão documentados, enquanto certas interpretações deles ainda são hipóteses.",
+        "## As páginas de Paulo",
+        "O manuscrito é conhecido como Códice H. As folhas estavam no Mosteiro da Grande Lavra, no Monte Athos, na Grécia. A equipe da Universidade de Glasgow usou fotos em vários tipos de luz para ler textos que o olho não enxerga mais.",
+        "O resultado traz os exemplos mais antigos conhecidos de divisão das cartas de Paulo em capítulos. São divisões diferentes das que temos hoje na Bíblia.",
+        "## O rei no relevo",
+        "Uma das descobertas pede cautela. O pesquisador Stephen Compton propõe que um relevo do palácio de Senaqueribe, em Nínive, mostre as muralhas de Jerusalém e talvez o rei Ezequias.",
+        "A cena combinaria com o relato bíblico de que os assírios cercaram a cidade e não a tomaram (2 Reis 18 e 19). Mas a peça não existe mais: foi destruída pelo Estado Islâmico entre 2015 e 2016. O estudo depende de fotografias e de um desenho do século 19.",
+        "## Onde ficou o tabernáculo",
+        "Em Siló, a oitava temporada de escavações encontrou a provável parede sul de uma estrutura monumental e três grandes jarros cananeus, com restos queimados de trigo e azeitona. Segundo a Bíblia, o tabernáculo ficou ali por mais de 300 anos.",
+        "Na Galileia, lamparinas e pesos de rede do começo do século 1 reforçam a tese de que el-Araj seja a Betsaida dos Evangelhos. Reforçam, mas não confirmam.",
+        "## O mundo em volta",
+        "No Egito, apareceram blocos com o nome do faraó Apries, o Hofra citado em Jeremias 44. A estrutura pode ter sido parte de um templo dele.",
+        "Tabuletas em escrita cuneiforme revelaram três reis assírios que ninguém conhecia. E, na Turquia, surgiu um fragmento do tratado de paz entre o faraó Ramsés II e os hititas. Os dois achados não citam a Bíblia. Ajudam a conhecer os vizinhos de Israel."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/mundo/arqueologia-biblica-nove-descobertas-de-2026/"
+        },
+        {
+          "nome": "Brasil em Folhas",
+          "url": "https://brasilemfolhas.com.br/2026/12/descobertas-arqueologicas-revelam-novos-dados-sobre-relatos-biblicos/"
+        }
+      ]
+    }
+  ],
+  "capaOrdem": [
+    "politica-1",
+    "politica-2",
+    "destaque-2",
+    "mundo-2",
+    "destaque-3"
+  ]
+}
