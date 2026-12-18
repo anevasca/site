@@ -1190,12 +1190,9 @@
         }
       },
       "imagem": {
-        "arquivo": "img/ed-2026-12-18/cultura-1-loja.jpg",
-        "legenda": "Loja de videogames nos Estados Unidos, em foto de arquivo.",
-        "credito": "Dan Keck/Wikimedia Commons",
-        "origem": "https://commons.wikimedia.org/wiki/File:GameStop_interior_2019.jpg",
-        "licenca": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "rotuloLicenca": "Domínio público (CC0)"
+        "arquivo": "img/ed-2026-12-18/cultura-1-caixa.jpg",
+        "legenda": "Ilustração gerada por IA: compra de um PlayStation 5 e de GTA VI no caixa de uma loja de games.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
       }
     }
   ],
