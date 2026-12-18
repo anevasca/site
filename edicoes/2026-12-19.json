@@ -1,0 +1,1325 @@
+{
+  "data": "2026-12-19",
+  "dataExtenso": "Sábado, 19 de dezembro de 2026",
+  "numero": 32,
+  "indicadores": [
+    {
+      "rotulo": "Selic",
+      "valor": "13,75% ao ano",
+      "nota": "Mantida pelo Copom na última reunião de 2026, em 9/12 (Forbes Brasil e B3 Bora Investir)"
+    },
+    {
+      "rotulo": "Salário mínimo 2027",
+      "valor": "R$ 1.743",
+      "nota": "Confirmado pelo governo em 18/12; alta de R$ 122 sobre os R$ 1.621 atuais (Brasil de Fato e Exame)"
+    },
+    {
+      "rotulo": "INPC em 12 meses",
+      "valor": "4,89%",
+      "nota": "Inflação até novembro usada no reajuste do mínimo, segundo o IBGE (Revista Oeste e Brasil de Fato)"
+    },
+    {
+      "rotulo": "Dólar",
+      "valor": "R$ 5,68",
+      "nota": "Fechamento de quinta (17/12), queda de 1,72%; na sexta abriu perto da estabilidade (A Crítica e Metrópoles)"
+    }
+  ],
+  "manchete": {
+    "secao": "Caso Master",
+    "titulo": "Mendonça bloqueia bens de Ibaneis e do chefe do União Brasil, e PF prende apontado como operador do ex-governador",
+    "linhaFina": "PF suspeita que R$ 15,4 milhões pagos ao escritório de Antônio Rueda tenham sido propina; a investigação cita um contato que Hugo Motta repassou a Vorcaro em 2024",
+    "resumo": "O ministro André Mendonça, do STF, bloqueou bens de Ibaneis Rocha e de Antônio Rueda, presidente do União Brasil, no caso Master. A Polícia Federal prendeu o homem apontado como operador do dinheiro vivo do ex-governador. Os dois negam irregularidades.",
+    "texto": [
+      "O ministro André Mendonça, do Supremo Tribunal Federal, mandou bloquear contas, aplicações e bens de Ibaneis Rocha e de Antônio Rueda no caso Master.",
+      "Ibaneis (MDB) governou o Distrito Federal até março deste ano. Rueda preside o União Brasil e foi eleito deputado federal pelo Rio de Janeiro. A decisão é de terça-feira (15), mas só veio a público na sexta (18). Como o processo corre em sigilo, o valor bloqueado não foi divulgado.",
+      "A Polícia Federal suspeita que os dois tenham ajudado o Banco Master, de Daniel Vorcaro, a fechar negócios com o BRB, o banco público controlado pelo governo do DF, em troca de dinheiro. Ibaneis teve o passaporte apreendido e está proibido de deixar o país. Segundo a Revista Oeste e o portal Terra, a Procuradoria-Geral da República (PGR) se manifestou a favor do bloqueio.",
+      "Na noite de quinta (17), a PF prendeu Leonardo Nogueira Valverde de Morais, o Léo Valverde, apontado pelos investigadores como o operador de Ibaneis na relação com Vorcaro. Segundo o Metrópoles, ele voltava de Londres e se apresentou à polícia. As defesas negam irregularidades.",
+      "## A operação de terça",
+      "O bloqueio faz parte da 12ª fase da Operação Compliance Zero, que apura suspeitas de corrupção, lavagem de dinheiro, organização criminosa e crimes contra o sistema financeiro. Na terça, a PF cumpriu 11 mandados de busca e apreensão autorizados pelo STF no Distrito Federal, em São Paulo, em Minas Gerais, no Maranhão e no Piauí, segundo a Revista Oeste. A casa de Ibaneis, em Brasília, esteve entre os endereços. De acordo com a Agência Brasil, foram recolhidos carros, joias, relógios e outros objetos de luxo.",
+      "Os alvos da operação ficaram proibidos de sair do Brasil e tiveram de entregar o passaporte, segundo a Revista Oeste e o Metrópoles. Valverde não foi encontrado naquele dia. Só foi preso dois dias depois, quando se apresentou à PF.",
+      "## O dinheiro vivo",
+      "A suspeita mais grave contra o ex-governador envolve dinheiro em espécie. Segundo a manifestação da PGR, relatada pela Revista Oeste, pessoas ligadas a Vorcaro entregavam valores a Valverde, e o esquema de saque, transporte e entrega teria funcionado de 2023 a 2025. O dinheiro, de acordo com a PF, era sacado em casas lotéricas e levado de avião de São Paulo para Brasília.",
+      "A Agência Brasil acrescenta que o valor passava por uma empresa de pagamentos e por uma rede de lotéricas, com motorista e piloto dedicados ao transporte. Quem teria viabilizado esse caminho é o empresário Antônio Carlos Freixo Júnior, o Mineiro, que fechou acordo de colaboração premiada. Segundo o portal Terra, os envolvidos chamavam os pacotes de \"encomendas\". Nenhum dos veículos consultados informa quanto dinheiro teria sido entregue.",
+      "Para a PF, Ibaneis foi além do papel que cabia ao DF como acionista controlador do BRB. Os investigadores citam uma interlocução \"pessoal e frequente\" com Paulo Henrique Costa, então presidente do banco, que está preso preventivamente e foi indiciado em outubro sob suspeita de receber propina em imóveis de luxo. A PGR afirma que o ex-governador autorizou pessoalmente aumentos de capital e o avanço da compra do Master.",
+      "Segundo a Gazeta do Povo, Ibaneis se encontrou várias vezes com Vorcaro, uma delas em Zurique, na Suíça, em janeiro de 2025. Em agosto daquele ano, mandou à Câmara Legislativa do DF um projeto de lei sobre o negócio. A PGR também cita suspeitas de interferência em nomeações, pedidos ligados a financiamentos pessoais e direcionamento de patrocínios, segundo a Revista Oeste.",
+      "## Os R$ 15,4 milhões do escritório de Rueda",
+      "No caso de Rueda, a pergunta é outra: os R$ 15,4 milhões pagos pelo Master ao escritório Rueda & Rueda foram honorários ou propina? Segundo a PF, o dirigente aproximou Vorcaro de Paulo Henrique Costa numa reunião em 3 de julho de 2024. Os investigadores suspeitam que os contratos do escritório disfarçavam a contrapartida por essa ponte.",
+      "O valor aparece numa mensagem enviada a Vorcaro por um contato identificado como \"Andre Banco Master\", que listava as contratações do escritório, segundo o Terra. A PF vê como indícios a informalidade das conversas, os valores redondos e os pagamentos com entrada seguida de parcelas. As conversas de Rueda com o banqueiro vêm desde dezembro de 2023, segundo a investigação relatada pelo SpaceMoney e pela NSC Total, que cita a CNN Brasil. Rueda não foi alvo de busca nesta fase.",
+      "## O nome de Hugo Motta",
+      "A manifestação da PGR também cita o presidente da Câmara, Hugo Motta (Republicanos-PB). Segundo o documento, relatado pelo Metrópoles e pelo Times Brasil, Motta repassou a Vorcaro, em 18 de julho de 2024, o contato de Thiago Menezes de Lucena Claudino, apontado como alguém que articulava conversas com o governo do DF.",
+      "A PGR não atribui a Motta o recebimento de vantagens, e o documento não explica por que o contato foi repassado, segundo o Times Brasil. Pela linha do tempo da investigação, Vorcaro falou por telefone com Valverde em 15 de setembro de 2024 e se reuniu com Ibaneis e integrantes do governo do DF três dias depois. As reportagens consultadas não trazem resposta de Motta.",
+      "## O que dizem as defesas",
+      "O advogado de Ibaneis, Antônio Carlos de Almeida Castro, o Kakay, diz que o ex-governador não tem responsabilidade pelas decisões do BRB no caso Master. Afirma também que ele está à disposição há mais de um ano para depor, mas nunca foi chamado. Segundo a NSC Total, a defesa chamou o bloqueio de \"desnecessário, indevido e desproporcional\". Ao Metrópoles, Ibaneis negou ter recebido propina e classificou as acusações como ilação. Em julho, ele desistiu de concorrer ao Senado e disse que se afastaria da política.",
+      "Rueda afirma, em nota, que o escritório prestou serviços jurídicos ao Master dentro da lei e que os R$ 15,4 milhões pagam esse trabalho. Ele nega que o dinheiro tenha sido contrapartida pela aproximação entre Vorcaro e Costa. À CNN Brasil, a defesa disse que ainda não teve acesso à decisão de Mendonça.",
+      "## Como se chegou aqui",
+      "Em março de 2025, o conselho do BRB aprovou a compra de 58% do Master, num negócio avaliado em cerca de R$ 2 bilhões, segundo a Agência Brasil. O Banco Central vetou a operação em setembro de 2025 e, cerca de dois meses depois, decretou a liquidação do Master. Segundo a PF, citada pela Revista Oeste, o BRB repassou cerca de R$ 17 bilhões ao Master em carteiras de crédito, dos quais R$ 12,2 bilhões estão sob suspeita de envolver créditos inexistentes ou sem garantia.",
+      "O BRB ainda paga a conta. Segundo a Gazeta do Povo, o banco perdeu clientes, está proibido de negociar ações na bolsa por não ter publicado o balanço de 2025, e há suspeita de um rombo de até R$ 30 bilhões. A Câmara Legislativa autorizou a venda do banco, e o ministro da Fazenda, Dario Durigan, descartou a federalização.",
+      "No STF, o caso voltou às mãos de Mendonça em 10 de dezembro, depois de três meses com o presidente da Corte, Edson Fachin, segundo o Terra. A transferência tinha ocorrido em setembro, quando mensagens do celular de Vorcaro citaram o ministro Alexandre de Moraes. A devolução veio um dia depois de a PF entregar um relatório que afastou indícios de crime por parte de Mendonça.",
+      "## O que vem agora",
+      "O bloqueio é medida cautelar: preserva os bens enquanto a investigação anda e não equivale a condenação. Nem Ibaneis nem Rueda foram denunciados. Os próximos passos dependem da análise do material apreendido na terça, do depoimento de Valverde e da PGR, que decide se apresenta denúncia. Rueda toma posse como deputado em fevereiro, e o caso, por envolver autoridades com foro, segue no Supremo."
+    ],
+    "porQueImporta": "O caso Master chega agora ao comando de um dos maiores partidos do Congresso e a um ex-governador, e a investigação cita o presidente da Câmara, sem lhe atribuir vantagem. O BRB, banco público do DF, ainda carrega o prejuízo. O próximo passo é da PGR, que decide se denuncia.",
+    "fontes": [
+      {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-mendonca-determina-o-bloqueio-de-bens-de-ibaneis-e-rueda"
+      },
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/stf-determina-bloqueio-de-bens-de-ibaneis-e-rueda-no-caso-master/"
+      },
+      {
+        "nome": "Revista Oeste (manifestação da PGR)",
+        "url": "https://revistaoeste.com/politica/pgr-aponta-suspeita-de-entrega-de-dinheiro-vivo-de-vorcaro-a-ibaneis/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/mendonca-bloqueia-bens-ibaneis-rueda-suspeita-ligacao-master/"
+      },
+      {
+        "nome": "Metrópoles",
+        "url": "https://www.metropoles.com/colunas/manoela-alcantara/mendonca-determina-bloqueio-de-bens-de-ibaneis-e-rueda-no-caso-master"
+      },
+      {
+        "nome": "Terra, com Estadão Conteúdo",
+        "url": "https://www.terra.com.br/noticias/brasil/politica/mendonca-bloqueia-bens-de-ibaneis-e-rueda-por-suspeita-de-propina-em-negociacao-do-master-com-brb,dde9957ab8e18a57dc5bbf0f86bd27d8iqebyaxl.html"
+      },
+      {
+        "nome": "NSC Total, com CNN Brasil",
+        "url": "https://www.nsctotal.com.br/justica/mendonca-bloqueia-bens-de-ibaneis-e-rueda-presidente-do-uniao-brasil-por-suspeita-de-repasses-milionarios-de-vorcaro"
+      },
+      {
+        "nome": "SpaceMoney",
+        "url": "https://www.spacemoney.com.br/politica/pf-rueda-brb-banco-master/"
+      },
+      {
+        "nome": "Times Brasil (Hugo Motta)",
+        "url": "https://timesbrasil.com.br/brasil/pf-aponta-hugo-motta-como-elo-entre-vorcaro-e-aliados-de-ibaneis/"
+      }
+    ],
+    "grafico": {
+      "tipo": "barras",
+      "titulo": "O dinheiro do BRB que foi parar no Master",
+      "subtitulo": "Carteiras de crédito repassadas pelo BRB ao Master, segundo a Polícia Federal, em bilhões de reais",
+      "prefixo": "R$ ",
+      "sufixo": " bi",
+      "casas": 1,
+      "dados": [
+        {
+          "rotulo": "Total repassado",
+          "valor": 17.0
+        },
+        {
+          "rotulo": "Sob suspeita (créditos inexistentes ou sem garantia)",
+          "valor": 12.2,
+          "destaque": true
+        }
+      ],
+      "fonte": {
+        "nome": "Revista Oeste, com dados da PF",
+        "url": "https://revistaoeste.com/politica/pgr-aponta-suspeita-de-entrega-de-dinheiro-vivo-de-vorcaro-a-ibaneis/"
+      }
+    },
+    "imagem": {
+      "arquivo": "img/ed-2026-12-19/manchete.jpg",
+      "legenda": "André Mendonça, relator do caso Master no STF, durante sessão plenária extraordinária em 15 de setembro de 2026, em foto de arquivo.",
+      "credito": "Alejandro Zambrana/STF",
+      "origem": "https://www.flickr.com/photos/supremotribunalfederal/55530621830/"
+    }
+  },
+  "editorial": {
+    "secao": "Editorial",
+    "linhaFina": "Opinião",
+    "titulo": "[Aguardando o editorial do Junior]",
+    "resumo": "Opinião",
+    "texto": [
+      "Falta o texto do editorial, que é escrito pelo Junior."
+    ]
+  },
+  "destaques": [
+    {
+      "secao": "Salário mínimo",
+      "titulo": "Governo confirma salário mínimo de R$ 1.743 em 2027, e aposentados no piso ganham R$ 122 a mais",
+      "linhaFina": "Reajuste de cerca de 7,5% vale em janeiro; no INSS, quem ganha o piso recebe o valor novo a partir de 25 de janeiro, e quem ganha acima dele terá só a inflação",
+      "resumo": "O salário mínimo vai subir de R$ 1.621 para R$ 1.743 em janeiro, uma alta de cerca de 7,5%. O valor muda aposentadorias, o abono do PIS e o seguro-desemprego. O valor novo começa a ser pago no fim de janeiro, e ainda falta o decreto de Lula oficializar o número.",
+      "porQueImporta": "O salário mínimo é a régua de boa parte dos benefícios pagos pelo governo. Quem recebe o piso do INSS, o BPC ou o abono do PIS terá R$ 122 a mais por mês ou por parcela. Quem ganha acima do piso no INSS terá só a reposição da inflação, ainda sem percentual fechado.",
+      "texto": [
+        "O salário mínimo será de R$ 1.743 em 2027, R$ 122 a mais que hoje, confirmou o governo federal na sexta-feira (18).",
+        "O aumento é de cerca de 7,5% e vale a partir de 1º de janeiro. Para quem tem carteira assinada, o valor novo aparece no salário pago em fevereiro. Falta ainda um decreto presidencial para oficializar o número, que a Casa Civil deve publicar nos próximos dias, segundo o Brasil de Fato.",
+        "O valor foi incluído no Orçamento de 2027, aprovado pelo Congresso na quinta-feira (17), lembra a Exame. A proposta que o governo enviou em agosto previa R$ 1.741. O Ministério do Planejamento refez as contas depois que o IBGE divulgou a inflação de novembro.",
+        "## Como se chega ao número",
+        "A conta segue a Lei 14.663, de 2023. Ela soma duas coisas: a inflação medida pelo INPC, o Índice Nacional de Preços ao Consumidor, nos 12 meses até novembro, e o crescimento da economia de dois anos antes. Para 2027, vale o PIB de 2025.",
+        "O INPC acumulou alta de 4,89% em 12 meses até novembro, segundo o IBGE, citado pela Revista Oeste. O crescimento de 2025 foi revisado de 2,3% para 2,5%. Essa revisão explica os R$ 2 a mais em relação à estimativa de agosto, de acordo com a Oeste.",
+        "Desde 2025, o ganho acima da inflação tem um teto de 2,5% ao ano, regra aprovada pelo Congresso em dezembro de 2024. Com o PIB de 2025 revisado para 2,5%, o ganho real de 2027 ficou exatamente nesse teto, de 2,5%, informa o Brasil de Fato.",
+        "O jornal registra também que o Congresso reduziu, numa segunda etapa do ajuste fiscal, de 2,5% para 1,8% o limite de crescimento real das despesas do governo. Segundo o ministro do Planejamento, Bruno Moretti, citado pelo Brasil de Fato, a mudança não altera a regra de reajuste do mínimo.",
+        "## Quem sente no bolso",
+        "O piso nacional serve de régua para vários benefícios. Aposentadorias e pensões do INSS no valor de um salário mínimo passam de R$ 1.621 para R$ 1.743, assim como o auxílio por incapacidade temporária e a pensão por morte nesse valor, segundo a Exame.",
+        "O BPC, o benefício pago a idosos e pessoas com deficiência de baixa renda, também sobe para R$ 1.743. O limite de renda por pessoa da família para ter direito a ele passa a R$ 435,75, um quarto do mínimo, segundo a Oeste. A menor parcela do seguro-desemprego acompanha o piso.",
+        "Para o microempreendedor individual, o MEI, a contribuição mensal ao INSS vai a R$ 87,15, sem contar os impostos, ainda de acordo com a Oeste. É o equivalente a 5% do novo mínimo.",
+        "Do lado de quem trabalha com carteira assinada e ganha o piso, o desconto do INSS deve ficar em cerca de R$ 130,73, se a alíquota de 7,5% da primeira faixa for mantida. O salário líquido seria de cerca de R$ 1.612,27, calcula a Exame. A tabela oficial do INSS para 2027 ainda não foi publicada.",
+        "O mínimo também é usado nos critérios de renda do Cadastro Único, a porta de entrada para programas sociais, na remuneração do trabalho intermitente e no seguro-defeso, pago a pescadores no período em que a pesca é proibida, segundo o Brasil de Fato.",
+        "## Acima do piso, só a inflação",
+        "Quem recebe do INSS mais que um salário mínimo não terá o mesmo aumento. Esses benefícios são corrigidos só pelo INPC acumulado em 2026, sem o ganho ligado ao PIB, como manda o artigo 41-A da Lei 8.213, de 1991.",
+        "O percentual exato depende da inflação de dezembro, que o IBGE só divulga em janeiro de 2027. Por isso, o reajuste de quem ganha acima do piso ainda não tem número fechado.",
+        "## O abono do PIS",
+        "O abono salarial do PIS/Pasep de 2027 pode chegar a R$ 1.743. Recebe o valor cheio quem trabalhou com carteira assinada os 12 meses de 2025. Os demais recebem proporcionalmente, e uma fração de 15 dias ou mais conta como mês inteiro, explica a Exame.",
+        "Para ter direito, é preciso ter ganhado em média até R$ 2.874 por mês em 2025, ter trabalhado pelo menos 30 dias no ano e estar inscrito no PIS/Pasep há pelo menos cinco anos. O Ministério do Trabalho estima 25,4 milhões de beneficiados e R$ 33,3 bilhões em pagamentos em 2027, segundo o Brasil de Fato.",
+        "A consulta abre em 5 de fevereiro de 2027, no aplicativo Carteira de Trabalho Digital e no portal Gov.br. A Exame informa que os pagamentos começam em 15 de fevereiro para os nascidos em janeiro. O saque pode ser feito até 30 de dezembro de 2027.",
+        "## Quando o dinheiro chega",
+        "Como o reajuste vale para o mês de janeiro, os benefícios do INSS desse mês, já com o valor novo, são pagos entre 25 de janeiro e 5 de fevereiro para quem recebe até um salário mínimo. Para os demais, o pagamento vai de 1º a 5 de fevereiro, segundo o Brasil de Fato.",
+        "Com o novo valor, o salário mínimo terá subido de R$ 1.212, em 2022, para R$ 1.743, em 2027, de acordo com a série publicada pela Oeste. O próximo passo é o decreto presidencial, que oficializa o número para patrões, aposentados e beneficiários."
+      ],
+      "fontes": [
+        {
+          "nome": "Brasil de Fato",
+          "url": "https://www.brasildefato.com.br/2026/12/18/salario-minimo-sera-de-r-1743-em-2027-com-ganho-real-de-25/"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/brasil/salario-minimo-de-2027-muda-aposentadorias-e-abono-veja-regras/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/salario-minimo-2027-novo-valor-reajuste/"
+        }
+      ],
+      "grafico": {
+        "tipo": "linha",
+        "titulo": "O salário mínimo desde 2022",
+        "subtitulo": "Valor do piso nacional em reais; 2023 a partir de maio; 2027 confirmado pelo governo, falta o decreto",
+        "prefixo": "R$ ",
+        "sufixo": "",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "2022",
+            "valor": 1212
+          },
+          {
+            "rotulo": "2023",
+            "valor": 1320
+          },
+          {
+            "rotulo": "2024",
+            "valor": 1412
+          },
+          {
+            "rotulo": "2025",
+            "valor": 1518
+          },
+          {
+            "rotulo": "2026",
+            "valor": 1621
+          },
+          {
+            "rotulo": "2027",
+            "valor": 1743,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "Revista Oeste e Brasil de Fato",
+          "url": "https://revistaoeste.com/politica/salario-minimo-2027-novo-valor-reajuste/"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-19/destaque-2.jpg",
+        "legenda": "Cédulas de 100 reais no bolso de uma calça jeans, em foto de arquivo.",
+        "credito": "Rafa Neddermeyer/Agência Brasil",
+        "origem": "https://agenciabrasil.ebc.com.br/foto/2026-07/dinheiro-moeda-real-1783695571-2"
+      }
+    },
+    {
+      "secao": "Comércio exterior",
+      "titulo": "OMC aceita pedido do Brasil e abre julgamento das tarifas de Trump em Genebra",
+      "linhaFina": "Painel vai examinar sobretaxas de 25% e 12,5% sobre produtos brasileiros; decisão não suspende a cobrança, e o tribunal de recursos da OMC está parado",
+      "resumo": "A Organização Mundial do Comércio aprovou o pedido do Brasil e vai julgar as tarifas extras que os Estados Unidos cobram sobre produtos brasileiros. As sobretaxas, de 25% e de 12,5%, continuam valendo durante o processo, que pode levar meses. Os americanos lamentaram a decisão.",
+      "porQueImporta": "As sobretaxas encarecem nos Estados Unidos parte do que o Brasil vende para lá e pesam sobre exportadores e empregos ligados a eles. O painel dá ao país um processo formal, mas não tira a cobrança agora, e uma vitória final depende de um tribunal de recursos que está parado.",
+      "texto": [
+        "A Organização Mundial do Comércio, a OMC, aprovou na quinta-feira (17) o pedido do Brasil para julgar as tarifas extras dos Estados Unidos sobre produtos brasileiros.",
+        "A cobrança continua valendo enquanto o caso corre, e não há prazo para a decisão. Os americanos lamentaram a abertura do processo e repetiram que o Brasil deveria combater o comércio de produtos feitos com trabalho forçado.",
+        "A decisão saiu em Genebra, na Suíça, e foi tomada pelo Órgão de Solução de Controvérsias da OMC, que reúne todos os países-membros. O caso recebeu o número DS646, segundo a IstoÉ. Um painel funciona como um tribunal de arbitragem: especialistas independentes, no mínimo três, examinam os argumentos dos dois lados e dizem se as medidas violam as regras do comércio internacional.",
+        "## O que está em jogo",
+        "O Brasil contesta duas sobretaxas criadas pelo governo de Donald Trump com base na Seção 301 da Lei de Comércio americana, de 1974. Uma é de 25% e vale para quase todos os produtos de origem brasileira, com algumas exceções. A outra é de 12,5% e também tem isenções. Segundo a IstoÉ, os dois percentuais não necessariamente se somam sobre todos os produtos.",
+        "As justificativas americanas aparecem de forma diferente nas coberturas. A agência EFE, publicada pela Gazeta do Povo, diz que as duas tarifas resultam de investigações sobre supostas práticas de trabalho forçado no Brasil. A IstoÉ liga a de 25% a uma investigação sobre práticas comerciais desleais e a de 12,5% ao trabalho forçado. O jornal Brasil em Folhas acrescenta que, para justificar a de 25%, Washington citou desmatamento, o Pix e propriedade intelectual.",
+        "O argumento brasileiro é de procedimento e de mérito. O governo sustenta que os Estados Unidos aplicaram as tarifas por conta própria, sem passar antes pelo sistema da OMC, e que as medidas violam o GATT, o acordo geral de tarifas e comércio de 1994, além de tirar previsibilidade do comércio.",
+        "## Duas tentativas",
+        "O caminho até o painel levou meses. A disputa começou em 27 de julho, quando o Brasil pediu consultas formais aos americanos, segundo o Brasil em Folhas. Na reunião de 24 de novembro, os Estados Unidos vetaram o primeiro pedido de painel, como permitem as regras. A EFE registra que o primeiro pedido teria sido feito em setembro; as demais coberturas falam no veto de novembro.",
+        "Pelas normas da organização, um país só pode barrar uma vez. No segundo pedido, o painel só deixaria de ser criado se todos os membros concordassem em impedi-lo, o que não aconteceu. Segundo a agência O Globo, este é o primeiro processo sobre o tarifaço de Trump a ter painel instalado na OMC.",
+        "A delegação brasileira em Genebra foi chefiada pelo embaixador Guilherme de Aguiar Patriota, que afirmou que as sobretaxas violam tratados de comércio, ainda segundo O Globo.",
+        "## Quem mais quer participar",
+        "Outros 19 membros da OMC pediram para acompanhar o caso como terceiras partes. Como a União Europeia conta como um só membro, mas reúne 27 países, o grupo soma 45 nações. Na lista estão China, União Europeia, Índia, Japão, Canadá, Reino Unido, Rússia, Austrália, Paraguai, Ucrânia e Israel, entre outros. Pelas regras, outros membros ainda têm dez dias para pedir para entrar.",
+        "A China foi além do apoio formal. Segundo O Globo, a delegação chinesa lembrou que, depois do pedido brasileiro, o escritório do representante comercial dos Estados Unidos, o USTR, abriu uma nova investigação sobre exportações brasileiras de açúcar e de aviões. Para os chineses, isso pode desestimular outros países a recorrer à OMC.",
+        "O Brasil em Folhas informa que a proposta americana de novas restrições, apresentada em 25 de novembro, inclui açúcar, semicondutores avançados e aeronaves da Embraer, e que haverá audiência pública sobre essas tarifas em 14 de janeiro, em Washington.",
+        "## As reações",
+        "O ministro da Fazenda, Dario Durigan, recebeu bem a decisão. Ele disse, segundo a Agência Brasil citada pela IstoÉ, que as tarifas \"têm cunho político e não sentido econômico\".",
+        "Os Estados Unidos lamentaram a abertura do painel, de acordo com o comunicado oficial da OMC. A delegação americana disse que a disputa não ajudou a resolver os atritos entre os dois países e criticou a possibilidade de o Brasil adotar contramedidas.",
+        "## Os limites da vitória",
+        "A abertura do painel encerra só a fase de procedimento. A OMC não mandou suspender as tarifas, e o processo de análise pode levar meses. Fontes ouvidas pela agência O Globo classificaram a medida como mais política do que prática, embora a pressão possa levar os americanos a negociar.",
+        "Há ainda um problema maior. O Órgão de Apelação da OMC, a instância que julga recursos, está paralisado desde o primeiro governo Trump, porque os Estados Unidos bloqueiam a nomeação de juízes. Na prática, se o painel der razão ao Brasil, os americanos podem recorrer a um tribunal que não funciona, e a decisão fica sem efeito definitivo.",
+        "Segundo o Brasil em Folhas, a avaliação no Palácio do Planalto é de que o objetivo de Washington vai além do comércio, com pedidos como acesso amplo ao mercado brasileiro e às terras raras. Brasil e Estados Unidos continuam livres para negociar fora da OMC durante o processo.",
+        "## O que vem agora",
+        "O próximo passo é escolher os especialistas do painel. Se Brasil e Estados Unidos não chegarem a um acordo em até 20 dias, qualquer um dos dois pode pedir que a diretora-geral da OMC faça as indicações. Depois disso, os dois lados apresentam documentos e argumentos, e o painel prepara um relatório final.",
+        "Até lá, quem exporta para os Estados Unidos continua pagando a sobretaxa. A abertura do painel não garante a retirada das tarifas nem compensação às empresas afetadas."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo (Agência EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/omc-abre-painel-para-analisar-tarifas-adicionais-dos-eua-contra-produtos-do-brasil/"
+        },
+        {
+          "nome": "IstoÉ",
+          "url": "https://istoe.com.br/omc-painel-tarifas-trump-produtos-brasileiros"
+        },
+        {
+          "nome": "Agência O Globo, via Tribuna do Sertão",
+          "url": "https://www.tribunadosertao.com.br/financas/2026/12/17/1047372-omc-aceita-pedido-do-brasil-de-escalar-disputa-contra-eua-por-tarifaco-outros-45-paises-pedem-para-participar"
+        },
+        {
+          "nome": "Brasil em Folhas",
+          "url": "https://brasilemfolhas.com.br/2026/12/omc-aprova-painel-para-julgar-tarifas-dos-estados-unidos-contra-brasil/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "As duas sobretaxas em disputa",
+        "subtitulo": "Tarifas extras dos EUA sobre produtos brasileiros contestadas na OMC, em %; ambas têm exceções",
+        "prefixo": "",
+        "sufixo": "%",
+        "casas": 1,
+        "dados": [
+          {
+            "rotulo": "Tarifa geral",
+            "valor": 25,
+            "destaque": true
+          },
+          {
+            "rotulo": "Tarifa por trabalho forçado",
+            "valor": 12.5
+          }
+        ],
+        "fonte": {
+          "nome": "IstoÉ e Gazeta do Povo (EFE)",
+          "url": "https://istoe.com.br/omc-painel-tarifas-trump-produtos-brasileiros"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-19/destaque-1.jpg",
+        "legenda": "Donald Trump fala com jornalistas na Casa Branca, em foto de arquivo.",
+        "credito": "Official White House Photo"
+      }
+    },
+    {
+      "secao": "Aviação",
+      "titulo": "Gol destrava quase R$ 2,7 bilhões do BNDES para enfrentar o combustível caro",
+      "linhaFina": "Dinheiro sai do fundo da aviação civil, com juros abaixo do mercado; gasto do grupo dono da Gol com querosene quase dobrou em 2026",
+      "resumo": "A Gol conseguiu a garantia bancária que faltava para receber até 2,66 bilhões de reais do BNDES. O dinheiro vem do fundo da aviação civil e serve para reforçar o caixa diante do combustível de aviação, que ficou muito mais caro em 2026. A Latam já recebeu a sua parte.",
+      "porQueImporta": "Combustível é um dos maiores custos das companhias aéreas, e o caixa delas pesa no preço e na oferta de voos. O crédito é barato porque vem de um fundo público abastecido pelas concessões de aeroportos. Ele alivia o curto prazo, mas o próprio setor depende de uma nova linha em 2027.",
+      "texto": [
+        "A Gol garantiu a fiança que faltava para receber até R$ 2,66 bilhões do BNDES, valor arredondado para R$ 2,7 bilhões nos comunicados.",
+        "O dinheiro serve para reforçar o caixa da companhia diante do custo do querosene de aviação. A empresa não informou quando o valor será liberado nem qual banco deu a garantia, exigida para o desembolso.",
+        "A empresa comunicou a contratação da fiança em fato relevante na noite de quinta-feira (17), segundo a Exame e o Times Brasil. Sem essa garantia, o banco não liberaria os recursos, explica a BM&C News. O documento não traz a taxa de juros nem o prazo da operação da Gol.",
+        "\"Este é um passo significativo na estratégia da Gol para lidar com o cenário de custos de combustível de aviação\", disse o diretor financeiro da empresa, Julien Imbert, em comunicado citado pela Exame. A companhia afirmou que manterá o mercado informado sobre os próximos passos.",
+        "## De onde vem o dinheiro",
+        "Os recursos não saem do caixa geral do banco. Eles vêm do Fundo Nacional de Aviação Civil, o FNAC, ligado ao Ministério de Portos e Aeroportos e operado pelo BNDES. O fundo é formado por receitas das concessões de aeroportos e virou a principal fonte de socorro às companhias aéreas, segundo a BM&C News.",
+        "O uso do FNAC para emprestar às empresas foi autorizado por uma lei de setembro de 2024, a Lei 14.978. As regras dos empréstimos vieram com uma medida provisória de abril de 2026, informou a Gazeta do Povo em julho.",
+        "Naquele mês, o BNDES aprovou até R$ 8 bilhões em capital de giro para quatro empresas com voos domésticos: Azul, Gol, Latam e a Ata Aerotáxi Abaeté. A BM&C News informa que o limite ficou em quase R$ 2,7 bilhões para cada uma das três maiores e que as empresas tinham até dezembro para contratar.",
+        "## Juros abaixo do mercado",
+        "As condições divulgadas em julho foram juros fixos de 4% ao ano, prazo de até 60 meses e carência de 12 meses, segundo a BM&C News. A Gazeta do Povo registrou a mesma taxa de 4% e o prazo de 60 meses.",
+        "Na operação da Latam, a primeira a receber, o custo informado foi outro. O BNDES desembolsou R$ 2,644 bilhões à empresa em 26 de novembro, com custo anual de 5,6% e prazo final em julho de 2031, segundo reportagem do Estadão Conteúdo publicada pela Folha de Pernambuco. As matérias não explicam a diferença entre as duas taxas.",
+        "A Selic, os juros básicos da economia, está em 13,75% ao ano. Mesmo a taxa mais alta informada para as aéreas fica bem abaixo dela, e a BM&C News descreve a linha como crédito subsidiado.",
+        "## O peso do querosene",
+        "A linha de crédito nasceu por causa do combustível. Segundo o BNDES, citado pela Gazeta do Povo, o preço do querosene de aviação quase dobrou entre abril e maio de 2026, com a escalada do conflito no Oriente Médio.",
+        "O efeito aparece no balanço do Grupo Abra, que controla a Gol e a colombiana Avianca. Nos nove primeiros meses de 2026, o grupo gastou US$ 2,63 bilhões com combustível, 96% a mais que no mesmo período de 2025, segundo a Transporte Moderno.",
+        "No mesmo período, a receita do grupo subiu 51,9%, para US$ 8,35 bilhões, mas o resultado virou prejuízo de US$ 495,2 milhões, contra lucro de US$ 167,1 milhões um ano antes. No terceiro trimestre, o Abra teve lucro de US$ 63,4 milhões.",
+        "A Gol, sozinha, transportou 9,3 milhões de passageiros no terceiro trimestre e teve receita de US$ 1,26 bilhão, alta de 23,5%. Terminou setembro com liquidez total de US$ 738 milhões e alavancagem líquida de 3 vezes, o que significa dívida líquida equivalente a três vezes a geração de caixa anual, segundo a Exame.",
+        "O Abra tinha, em 30 de setembro, US$ 1,12 bilhão em caixa e dívida financeira de US$ 7,17 bilhões, sem contar os arrendamentos de aviões, de acordo com a Transporte Moderno.",
+        "## Quem é a Gol hoje",
+        "A Gol deixou a bolsa brasileira, a B3, em março e passou ao controle do Abra, informa a BM&C News. A empresa tem cerca de 150 aviões, 147 deles Boeing 737, e mais de 15 mil funcionários, segundo o Times Brasil.",
+        "Neste ano, a companhia passou a voar para Nova York e Lisboa com aviões Airbus A330 e prepara uma cabine premium em voos domésticos para fevereiro de 2027, segundo a Exame.",
+        "A semana também teve problema. A BM&C News relata que a Gol sofreu um vazamento de dados de clientes, usado por golpistas que abordavam passageiros pelo WhatsApp.",
+        "## O que vem depois",
+        "Para o presidente do BNDES, Aloizio Mercadante, o setor aéreo é estratégico e fortalecê-lo é prioridade do governo, como disse em nota na liberação para a Latam.",
+        "O socorro, porém, não encerra o assunto. Segundo a BM&C News, o governo prepara uma nova linha de capital de giro para as aéreas em 2027. O veículo avalia que o crédito subsidiado resolve o caixa no curto prazo, mas não muda as margens apertadas, o câmbio instável e o combustível caro que pesam sobre o setor."
+      ],
+      "fontes": [
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/invest/mercados/gol-obtem-credito-de-r-27-bi-com-bndes-e-reforca-caixa-sob-pressao-do-combustivel/"
+        },
+        {
+          "nome": "Times Brasil (CNBC)",
+          "url": "https://timesbrasil.com.br/empresas-e-negocios/aviacao/gol-obtem-garantia-para-financiamento-de-ate-r-27-bi-do-bndes/"
+        },
+        {
+          "nome": "BM&C News",
+          "url": "https://bmcnews.com.br/empresas-e-negocios/gol-garante-fianca-destrava-financiamento-r-bilhoes-bndes/"
+        },
+        {
+          "nome": "Transporte Moderno",
+          "url": "https://transportemoderno.com.br/2026/12/18/bndes-concede-financiamento-de-r-27-bilhoes-a-gol/"
+        },
+        {
+          "nome": "Gazeta do Povo (programa do BNDES, julho)",
+          "url": "https://www.gazetadopovo.com.br/economia/bndes-destina-8-bilhoes-credito-companhias-aereas-capital-giro/"
+        },
+        {
+          "nome": "Folha de Pernambuco (Estadão Conteúdo, Latam)",
+          "url": "https://www.folhape.com.br/economia/bndes-libera-r-27-bilhoes-para-latam-aliviar-impacto-da-alta-do/526470/"
+        },
+        {
+          "nome": "Forbes Brasil (Selic)",
+          "url": "https://forbes.com.br/forbes-money/2026/12/copom-mantem-selic-em-1375-ao-ano-na-ultima-reuniao-de-2026/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-19/destaque-3.jpg",
+        "legenda": "Boeing 737 da Gol no pátio do Aeroporto Internacional do Galeão, no Rio de Janeiro, em foto de arquivo de 18 de abril de 2015.",
+        "credito": "Wilfredo Rodríguez/Wikimedia Commons",
+        "origem": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Gol_Boeing_737_at_Gale%C3%A3o_airport%2C_Rio_de_Janeiro.jpg",
+        "licenca": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "rotuloLicenca": "CC0 1.0"
+      }
+    }
+  ],
+  "politica": [
+    {
+      "secao": "STF",
+      "titulo": "Fachin pede aos colegas que parem de decidir sozinhos sobre Deltan e cobra do TSE uma resposta urgente",
+      "linhaFina": "Em carta, o presidente do Supremo fala em \"anomia decisória\" e promete agir se o caso não se acalmar; no TSE, quatro dos sete ministros já votaram contra a candidatura, mas Mendonça pediu vista",
+      "resumo": "O presidente do Supremo, Edson Fachin, pediu aos ministros que não tomem mais decisões individuais sobre Deltan Dallagnol. Ele também cobrou do TSE o fim do julgamento, se preciso em sessão virtual urgente. Em dois dias, decisões individuais conflitantes suspenderam e restabeleceram a diplomação do senador eleito.",
+      "texto": [
+        "O presidente do STF, Edson Fachin, pediu na sexta-feira (18) que os ministros da Corte parem de tomar decisões individuais sobre Deltan Dallagnol (Novo-PR).",
+        "Na mesma carta, Fachin cobrou do Tribunal Superior Eleitoral (TSE) que conclua o julgamento sobre a candidatura do senador eleito, se possível numa sessão virtual urgente. Resta saber se haverá tempo: a Justiça entra em recesso de fim de ano, e os tribunais superiores só voltam a funcionar normalmente em fevereiro, o mesmo mês marcado para a posse no Senado.",
+        "A mensagem foi divulgada pela manhã. A Revista Oeste publicou o conteúdo às 9h10, e o site jurídico ConJur, às 9h38. À tarde, a Folhapress detalhou os trechos da carta, reproduzidos por vários jornais.",
+        "## O que diz a carta",
+        "Fachin pediu aos colegas do STF que se abstenham de novas decisões individuais sobre o tema até a manifestação definitiva do TSE. Segundo a Folhapress, ele escreveu que a preservação das instituições exige de todos \"especial prudência, contenção\", e fez o pedido em nome da colegialidade, isto é, das decisões tomadas pelo conjunto dos ministros.",
+        "Ao TSE, o presidente do Supremo pediu que o julgamento termine no mais breve espaço de tempo possível. Para ele, a pior resposta que as instituições podem dar é a falta de uma decisão definitiva do órgão colegiado responsável pelo caso. Fachin ressalvou, segundo o ConJur, que não pretende suprimir divergências, que considera legítimas e próprias dos tribunais.",
+        "O tom mais duro veio no fim. Se o quadro jurídico não se estabilizar nos próximos dias, escreveu Fachin, a Presidência do STF vai adotar as providências que couberem dentro de suas atribuições para superar o que chamou de \"anomia decisória\", ou seja, a falta de regra clara sobre quem decide. A carta não diz que providências seriam essas.",
+        "## Cinco decisões em dois dias",
+        "O pedido chega depois de uma sequência de decisões que se anularam umas às outras. A Gazeta do Povo contou cinco despachos conflitantes entre quarta-feira (16) e quinta-feira (17).",
+        "Na quarta, o ministro Flávio Dino, do STF, suspendeu a diplomação de Deltan até o TSE julgar o recurso contra a candidatura. Segundo a Gazeta, Dino decidiu dentro de um processo sobre publicações em redes sociais, e não num processo sobre a validade da candidatura.",
+        "Na quinta de manhã, o TSE começou a julgar o caso. Quatro ministros votaram contra a candidatura: Floriano de Azevedo Marques, Estela Aranha, Ricardo Villas Bôas Cueva e Sebastião Reis. Como o tribunal tem sete integrantes, os quatro votos já formam maioria. Faltam votar André Mendonça, o presidente do TSE, Nunes Marques, e Dias Toffoli.",
+        "Mendonça pediu vista, ou seja, mais tempo para analisar o processo, e o julgamento parou. Segundo a Revista Oeste, ele chamou o caso de \"atípico\" e reclamou da rapidez com que entrou na pauta. O prazo regular da vista é de 30 dias, e fontes ouvidas pela Oeste estimam que o processo volte ao plenário até março de 2027.",
+        "Ainda na quinta, o ministro Luiz Fux, do STF, derrubou a decisão de Dino. Para Fux, segundo a Gazeta, houve uma manobra processual: um ministro não deveria usar um processo sobre outro tema para decidir sobre inelegibilidade. Com a liberação, Deltan foi diplomado às 15h, em Curitiba.",
+        "Horas depois, o relator do caso no TSE, Floriano de Azevedo Marques, suspendeu os efeitos do diploma e barrou a posse de Deltan e de seus suplentes. Ele atendeu a pedidos da coligação Paraná Para Todos e da Federação Brasil da Esperança, formada por PT, PCdoB e PV, e citou a maioria de quatro votos formada pela manhã.",
+        "À noite, Fux voltou a decidir e suspendeu a ordem de Floriano, o que restabeleceu a diplomação. Segundo a Folhapress, Fux escreveu que o ministro do TSE decidiu sozinho o que o colegiado ainda não tinha decidido.",
+        "## Por que Deltan pode ser barrado",
+        "O processo no TSE repete uma discussão de 2023. Naquele ano, o tribunal cassou o mandato de Deltan como deputado federal com base na Lei da Ficha Limpa. O entendimento foi que ele deixou o cargo de procurador da República enquanto havia procedimentos preliminares contra ele no Conselho Nacional do Ministério Público.",
+        "Em 2026, segundo a Gazeta do Povo, Deltan sustenta que o Tribunal Regional Eleitoral do Paraná liberou a candidatura porque esses procedimentos foram arquivados sem punição. Para a defesa dele, isso garante o direito de concorrer. Os quatro ministros que já votaram entenderam o contrário e defenderam declarar a inelegibilidade e anular os votos da chapa.",
+        "## O que está em jogo no Senado",
+        "A posse dos senadores eleitos está prevista para fevereiro de 2027. Segundo a Gazeta do Povo, se Mendonça só devolver o processo depois dessa data, Deltan poderia, em tese, tomar posse e votar na eleição para a presidência do Senado.",
+        "A mesma reportagem relata que essa votação ajuda a explicar a disputa. De acordo com a Gazeta, ministros do STF atuariam nos bastidores pela reeleição de Davi Alcolumbre (União-AP), visto por eles como uma proteção contra pedidos de impeachment de ministros. O adversário, Rogério Marinho (PL-RN), promete abrir esses processos se vencer. Como Deltan é crítico do Supremo, o voto dele é dado como certo contra Alcolumbre. Os ministros não se manifestaram sobre essa versão.",
+        "## O que vem agora",
+        "Fachin deixou ao próprio TSE a escolha de fazer ou não a sessão virtual, e o pedido de vista de Mendonça continua valendo. As reportagens publicadas até a tarde desta sexta não informavam se o tribunal eleitoral vai atender ao pedido. Enquanto isso, vale a última decisão de Fux, que manteve a diplomação de Deltan, e a palavra final segue com o plenário do TSE."
+      ],
+      "porQueImporta": "A decisão define quem ocupa uma das cadeiras do Paraná no Senado e pode pesar na eleição para a presidência da Casa, em fevereiro. A carta de Fachin também expõe um problema maior: ministros dos tribunais superiores suspendendo decisões uns dos outros sozinhos, sem que o plenário tenha a palavra final.",
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Como está o placar no TSE",
+        "subtitulo": "Votos sobre a candidatura de Deltan Dallagnol ao Senado, até o pedido de vista de Mendonça",
+        "prefixo": "",
+        "sufixo": " votos",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Contra a candidatura",
+            "valor": 4,
+            "destaque": true
+          },
+          {
+            "rotulo": "A favor",
+            "valor": 0
+          },
+          {
+            "rotulo": "Ainda não votaram",
+            "valor": 3
+          }
+        ],
+        "fonte": {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/caso-deltan-em-carta-fachin-pede-que-ministros-evitem-decisoes-individuais/"
+        }
+      },
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/caso-deltan-em-carta-fachin-pede-que-ministros-evitem-decisoes-individuais/"
+        },
+        {
+          "nome": "ConJur",
+          "url": "https://conjur.com.br/2026-dez-18/fachin-defende-que-tse-conclua-com-rapidez-julgamento-de-deltan-dallagnol"
+        },
+        {
+          "nome": "Folhapress, via BRA 1",
+          "url": "https://www.bra1.com.br/politica/id-752633/fachin_pede_fim_da_briga_de_decisoes_sobre_deltan_e_cobra_conclusao_do_julgamento_no_tse"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://gazetadopovo.com.br/republica/conflito-entre-stf-e-tse-trava-posse-de-deltan-dallagnol-no-senado"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-19/politica-1.jpg",
+        "legenda": "O presidente do STF, Edson Fachin, durante sessão plenária em 28 de outubro de 2026, em foto de arquivo.",
+        "credito": "Victor Piemonte/STF",
+        "origem": "https://www.flickr.com/photos/supremotribunalfederal/55618191004/",
+        "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rotuloLicenca": "Domínio público"
+      }
+    },
+    {
+      "secao": "Congresso",
+      "titulo": "Congresso derruba 18 vetos de Lula e devolve aos servidores do Judiciário dois aumentos de 8%",
+      "linhaFina": "Na última sessão do ano, parlamentares restabelecem reajustes até 2029 e o programa de primeiro emprego; o líder do PT diz que o governo concordou, e o Auxílio Gás fica como Lula quis",
+      "resumo": "O Congresso derrubou, total ou parcialmente, 18 vetos do presidente Lula na última sessão de 2026. Voltam os reajustes de 8% para servidores do Judiciário e do Ministério Público em 2027 e 2028. Outros 17 vetos foram mantidos, entre eles os do Auxílio Gás do Povo.",
+      "texto": [
+        "O Congresso derrubou 18 vetos de Lula na quinta-feira (17) e restabeleceu reajustes de 8% para servidores do Judiciário e do Ministério Público da União.",
+        "Segundo a Agência Senado, deputados e senadores analisaram 35 vetos na última sessão conjunta do ano. Mantiveram 17 integralmente, derrubaram trechos de 11 e rejeitaram 7 por inteiro. Outros quatro ficaram para depois. A conta do aumento, porém, chega quando o governo tenta cumprir a meta fiscal de 2027, e o próprio Lula tinha vetado os reajustes alegando a Lei de Responsabilidade Fiscal.",
+        "A contagem não é igual em todos os veículos. A Agência Brasil, por exemplo, informou 23 vetos mantidos e 18 derrubados, 6 deles por inteiro. Esta matéria usa os números do Senado, que presidiu a sessão.",
+        "## Os reajustes que voltam",
+        "Quatro vetos derrubados tratam de salários. Para o Judiciário da União e o Ministério Público da União, voltam as parcelas de 8% em julho de 2027 e em julho de 2028. Lula havia mantido só a parcela de julho de 2026. Somadas as três, o aumento chega a 25,97% em três anos, segundo a Gazeta do Povo.",
+        "No Senado e no Tribunal de Contas da União, a derrubada foi parcial. Os reajustes escalonados de 2027 a 2029 passam a valer, mas os efeitos retroativos continuam vetados: a fevereiro de 2026, no caso do Senado, e a janeiro de 2026, no caso do TCU. No Senado, segundo a Folha de Curitiba, que citou o g1 e a Agência Senado, também volta a gratificação criada para os servidores da Casa.",
+        "Lula havia vetado os aumentos com o argumento de que eles criariam despesas com pessoal para além do mandato, o que contraria a Lei de Responsabilidade Fiscal. As propostas do Judiciário e do MPU foram enviadas pelo STF e pela Procuradoria-Geral da República. Os relatores foram os senadores Omar Aziz (PSD-AM) e Leila Barros (PDT-DF); as do Senado e do TCU ficaram com Veneziano Vital do Rêgo (MDB-PB).",
+        "## O governo concordou",
+        "Segundo a Gazeta do Povo, o líder do PT na Câmara, Pedro Uczai (PT-SC), disse que a derrubada teve a concordância do governo. Ele afirmou ainda que a bancada vai decidir sobre outros vetos \"pela justeza das reivindicações\" dos servidores.",
+        "No início da semana, o líder do governo no Congresso, senador Randolfe Rodrigues (PT-AP), tinha dito que não havia acordo para votar vetos com impacto nas contas públicas. De acordo com a Gazeta, o governo acabou negociando a liberação dos reajustes futuros em troca de manter restrições a outros benefícios, e a oposição participou do acordo no Senado.",
+        "## Primeiro emprego, concursos e pedágio",
+        "Os parlamentares também derrubaram, em votação separada, o veto integral ao Programa Contrato de Primeiro Emprego. Segundo a Agência Brasil, ele vale para jovens de 18 a 29 anos que nunca tiveram carteira assinada e reduz as alíquotas do FGTS e da contribuição previdenciária pagas pelas empresas que os contratarem.",
+        "Voltou também o limite nacional de idade para entrar nas polícias militares e nos corpos de bombeiros: 35 anos para oficiais e praças e 40 anos para oficiais médicos ou especializados. Hoje cada estado define a própria regra.",
+        "A lista inclui ainda a isenção de pedágio para ônibus do transporte coletivo urbano em contratos novos de concessão, a destinação de pelo menos 60% da Cide-Combustíveis às áreas urbanas, o uso do vale-cultura em eventos esportivos, a distribuição do cordão de girassol pelo SUS para pessoas com deficiências ocultas e um símbolo nacional de acessibilidade para quem tem visão monocular.",
+        "Municípios com até 65 mil habitantes ficam dispensados de cumprir algumas exigências da Lei de Responsabilidade Fiscal para receber transferências voluntárias da União. O governo tinha argumentado que isso permitiria repasses a prefeituras inadimplentes com impostos, empréstimos ou prestação de contas.",
+        "Na segurança, segundo a Folha de Curitiba, militares das Forças Armadas e policiais federais e estaduais, além de policiais legislativos, poderão comprar armas sem apresentar parte dos documentos exigidos dos demais cidadãos. Continua obrigatória a comprovação de capacidade técnica e de aptidão psicológica.",
+        "## O que Lula conseguiu manter",
+        "Entre os 17 vetos mantidos está o do Auxílio Gás do Povo. Segundo a Agência Senado, os trechos barrados previam usar multas ambientais e administrativas para bancar o programa e tirar o caráter temporário de um adicional pago às famílias.",
+        "Também continuam vetados testes de sangue para diagnóstico de HPV na política nacional contra a infecção, regras extras para compras de equipamentos do SUS, a cobrança de até 2% do faturamento de cursos de medicina que usam a rede pública na formação dos alunos e o aumento de pena para roubo de combustível com morte. Nesse último caso, o governo argumentou que a pena poderia ficar menor que a do latrocínio.",
+        "Seguiu vetado ainda o trecho do Estatuto Digital da Criança e do Adolescente, a chamada Lei Felca, que dava à Anatel a tarefa de bloquear plataformas que descumprissem as regras.",
+        "## Recorde de derrubadas",
+        "Segundo levantamento da Gazeta do Povo citado pela TV Sim Brasil, o Congresso analisou 87 vetos de Lula nos três primeiros anos do mandato e derrubou 43, ou 49% do total, a maior taxa já registrada.",
+        "## O dinheiro e o que vem agora",
+        "A derrubada aumenta os compromissos com a folha de pagamento federal uma semana depois da promulgação da Emenda Constitucional 143, em 11 de dezembro. A emenda faz parte do ajuste fiscal e prevê conter despesas, inclusive com pessoal dos três Poderes, quando a dívida pública sobe em relação ao PIB. Segundo a Gazeta, a economia prevista com o pacote caiu de R$ 78,4 bilhões para cerca de R$ 59 bilhões em 2027, depois das mudanças feitas pelo Congresso.",
+        "Na mesma quinta, o Congresso aprovou o Orçamento de 2027. Os trechos restabelecidos agora seguem para promulgação, e os quatro vetos adiados ficam para 2027."
+      ],
+      "porQueImporta": "Os aumentos de servidores aprovados agora entram na conta de 2027 e 2028, quando o governo promete cumprir a meta fiscal. A sessão também mostra um padrão: o Congresso derruba quase metade dos vetos do presidente, e, desta vez, com o aval do próprio PT.",
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "O que o Congresso fez com os 39 vetos da pauta",
+        "subtitulo": "Resultado da sessão conjunta de 17 de dezembro de 2026; 35 analisados e 4 adiados",
+        "prefixo": "",
+        "sufixo": "",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Mantidos por inteiro",
+            "valor": 17
+          },
+          {
+            "rotulo": "Derrubados em parte",
+            "valor": 11,
+            "destaque": true
+          },
+          {
+            "rotulo": "Derrubados por inteiro",
+            "valor": 7,
+            "destaque": true
+          },
+          {
+            "rotulo": "Adiados",
+            "valor": 4
+          }
+        ],
+        "fonte": {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/vetos-sobre-auxilio-gas-saude-e-turismo-sao-mantidos-pelo-congresso"
+        }
+      },
+      "fontes": [
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/vetos-sobre-auxilio-gas-saude-e-turismo-sao-mantidos-pelo-congresso"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-derruba-17-vetos-presidenciais-e-restabelece-medidas"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/congresso-derruba-vetos-de-lula-a-reajustes-de-servidores-apos-aprovar-ajuste-fiscal/"
+        },
+        {
+          "nome": "Folha de Curitiba",
+          "url": "https://folhadecuritiba.com.br/congresso-derruba-vetos-lula-reajustes-armas"
+        },
+        {
+          "nome": "TV Sim Brasil (levantamento da Gazeta do Povo)",
+          "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/18/congresso-derruba-49-porcento-vetos-lula-recorde"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-19/politica-2.jpg",
+        "legenda": "Sessão conjunta do Congresso Nacional, em foto de arquivo de 19 de dezembro de 2025.",
+        "credito": "Carlos Moura/Agência Senado",
+        "origem": "https://www12.senado.leg.br/noticias/materias/2025/12/19/congresso-aprova-orcamento-de-r-6-5-trilhoes-e-r-61-bilhoes-em-emendas",
+        "licenca": "https://www12.senado.leg.br/assessoria-de-imprensa/politica-de-uso",
+        "rotuloLicenca": "Reprodução autorizada com crédito"
+      }
+    },
+    {
+      "secao": "TSE",
+      "titulo": "Ministro do TSE multa Nikolas e Flávio em R$ 25 mil cada por vídeo em que crianças ligam Lula a roubo",
+      "linhaFina": "Ministro Marco Aurélio Bellizze diz que a encenação passou dos limites da crítica política; Nikolas fala em sátira sobre insegurança, e Flávio não apresentou defesa",
+      "resumo": "Um ministro do Tribunal Superior Eleitoral multou o deputado Nikolas Ferreira e o senador Flávio Bolsonaro, ambos do PL, em 25 mil reais cada. O motivo é um vídeo do Dia das Crianças em que crianças atribuem a Lula e ao filho dele o roubo do dinheiro de uma avó. Nikolas diz que era sátira.",
+      "texto": [
+        "Um ministro do Tribunal Superior Eleitoral (TSE) multou o deputado Nikolas Ferreira (PL-MG) e o senador Flávio Bolsonaro (PL-RJ) em R$ 25 mil cada.",
+        "O autor da decisão é Marco Aurélio Bellizze. A punição é por um vídeo publicado durante a campanha, no Dia das Crianças, em que crianças encenam um diálogo que atribui a Lula e ao filho dele um roubo. Para o ministro, o conteúdo passou dos limites da crítica política. Nikolas argumentou que se tratava de sátira. Flávio não apresentou defesa.",
+        "Segundo a Band, a decisão é de terça-feira (15). Ela foi publicada na quarta-feira (16) e divulgada pela coluna Grande Angular, do Metrópoles, e pela Revista Oeste. Somadas, as duas multas chegam a R$ 50 mil.",
+        "## O que mostrava o vídeo",
+        "O vídeo foi publicado em outubro, no Dia das Crianças, durante a campanha eleitoral. Nele, crianças encenam uma conversa. Uma delas conta que não vai ganhar a bicicleta prometida pela avó porque, nas palavras do roteiro, \"roubaram o dinheiro da vovó\".",
+        "Na sequência, outra criança relaciona o caso a Lula e, depois, ao filho dele, Fábio Luís Lula da Silva, o Lulinha. O material circulou no Instagram, no Facebook, no X e no WhatsApp, segundo o Metrópoles.",
+        "Na época, Nikolas disputava a reeleição como deputado federal. Flávio era o candidato do PL à Presidência da República, segundo o portal Jurinews.",
+        "## Quem pediu a punição",
+        "A ação foi apresentada pela coligação Brasil Pronto pra Mais, que apoiou a reeleição de Lula. Ela pediu a multa, a retirada das publicações e a proibição de novos conteúdos parecidos.",
+        "A primeira decisão veio um dia depois da publicação. Em 13 de outubro, Bellizze deu 24 horas para Nikolas e Flávio retirarem o vídeo do ar, segundo o Congresso em Foco. Se não cumprissem, as plataformas seriam avisadas para apagar o conteúdo. O ministro não suspendeu os perfis de Nikolas nem o canal de Flávio, e rejeitou, naquele momento, o pedido para proibir de forma genérica conteúdos parecidos.",
+        "Na liminar, Bellizze já tinha apontado que a encenação e a edição davam aparência de fato a afirmações contestadas, e que o uso de crianças aumentava o apelo emocional do vídeo. Ele também ressaltou, na época, que a liberdade de expressão e a crítica política são essenciais, e que a Justiça só deve intervir diante de ofensa à honra ou de fatos falsos ou muito descontextualizados.",
+        "Segundo a Band, a liminar foi depois confirmada pelo plenário do tribunal. Agora, ao julgar o mérito, Bellizze manteve a ordem de retirada e aplicou a multa.",
+        "## Os argumentos do ministro",
+        "Para Bellizze, o vídeo atribuiu crimes ao então candidato à reeleição e ao filho dele sem apresentar provas. Isso, segundo o ministro, poderia induzir o eleitor ao erro e atingiu a honra e a imagem de Lula. Ele escreveu que o vídeo ofende \"a honra e a imagem do candidato\", segundo o Jurinews.",
+        "O Ministério Público Eleitoral também se manifestou no processo. Segundo a Band, o órgão afirmou que a encenação inventa um fato concreto e atribui a autoria dele ao candidato e ao filho.",
+        "O ministro fixou a multa acima do mínimo previsto em lei por dois motivos: o vídeo usava crianças e adolescentes e teve ampla divulgação em várias plataformas, de acordo com as reportagens do Metrópoles e da Revista Oeste.",
+        "## Por que os dois foram punidos",
+        "Os papéis foram diferentes. Nikolas foi considerado responsável pela divulgação, porque publicou o vídeo nos próprios perfis.",
+        "Flávio foi enquadrado como beneficiário da propaganda. Segundo a decisão, relatada pelo Jurinews e pela Oeste, ele compartilhou o vídeo no próprio canal de WhatsApp no mesmo dia, com uma mensagem de apoio. Para o ministro, isso mostra que ele conhecia o conteúdo com antecedência.",
+        "## O que disseram os políticos",
+        "No processo, Nikolas argumentou que o vídeo era uma esquete satírica, em linguagem figurada, sobre a insegurança e o custo de vida, e que não atribuía crime a ninguém. Flávio não contestou a ação. As reportagens não registram manifestação pública dos dois depois da decisão, e nenhuma delas informa se haverá recurso ao plenário do TSE.",
+        "## O que se sabe sobre Lulinha",
+        "Segundo a Band, Lulinha é investigado pela Polícia Federal por suspeita de tráfico de influência e corrupção. Até agora, porém, nenhuma denúncia foi apresentada contra ele. Foi esse o ponto central da decisão: para o ministro, o vídeo apresentou como fato um crime que não foi comprovado.",
+        "## Não é a primeira vez",
+        "Flávio já tinha sido multado pelo TSE por conteúdo contra Lula. Em maio de 2024, segundo a Revista Oeste, o tribunal aplicou multa de R$ 30 mil a ele e a outros parlamentares, entre eles Carla Zambelli e Gustavo Gayer, por compartilharem um vídeo que associava Lula ao satanismo depois do primeiro turno de 2022. Na ocasião, o relator, Raul Araújo, havia proposto multa menor, de R$ 25 mil, mas foi vencido.",
+        "Desta vez, a decisão saiu depois da eleição, foi tomada individualmente por Bellizze e fixou o mesmo valor, R$ 25 mil, para cada um dos dois parlamentares."
+      ],
+      "fontes": [
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/grande-angular/ministro-do-tse-multa-nikolas-e-flavio-em-r-25-mil-por-video-contra-lula"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/tse-multa-nikolas-e-flavio-por-video-sobre-lula-e-lulinha/"
+        },
+        {
+          "nome": "Band",
+          "url": "https://www.band.com.br/politica/tse-multa-flavio-e-nikolas-em-r-25-mil-por-video-contra-lula"
+        },
+        {
+          "nome": "Congresso em Foco (liminar de outubro)",
+          "url": "https://www.congressoemfoco.com.br/noticia/123234/video-de-nikolas-com-criancas-contra-lula-tem-retirada-ordenada-no-tse"
+        },
+        {
+          "nome": "Jurinews",
+          "url": "https://jurinews.com.br/justica-eleitoral/tse-condena-flavio-bolsonaro-e-nikolas-ferreira-a-pagarem-multa-de-r-25-mil-por-video-contra-lula"
+        },
+        {
+          "nome": "Revista Oeste (multa de 2024)",
+          "url": "https://www.revistaoeste.com/politica/tse-aplica-multa-a-parlamentares-por-propaganda-eleitoral-negativa-contra-lula/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-19/politica-3.jpg",
+        "legenda": "O deputado Nikolas Ferreira (PL-MG) discursa no plenário da Câmara, em foto de arquivo.",
+        "credito": "Pablo Valadares/Câmara dos Deputados"
+      }
+    },
+    {
+      "secao": "Caso Master",
+      "titulo": "Delação que acusa Jaques Wagner no caso Master só foi homologada depois da eleição",
+      "linhaFina": "Fundador da Reag diz que o senador do PT recebia mesada do banco de Vorcaro; Wagner nega, diz não conhecer o delator e chama as acusações de falsas",
+      "resumo": "A primeira delação do caso Master que atinge o PT ficou cerca de dois meses sem homologação no Supremo, durante a campanha. O delator, João Carlos Mansur, acusa o senador Jaques Wagner de receber propina mensal. Wagner nega. A homologação não significa que as acusações foram provadas.",
+      "texto": [
+        "A delação que acusa o senador Jaques Wagner (PT-BA) de receber propina do Master ficou cerca de dois meses parada no STF durante a eleição.",
+        "A informação é de reportagem publicada na sexta-feira (18) pela Gazeta do Povo. O acordo só foi validado no início de novembro, depois da eleição. Wagner, um dos aliados mais próximos do presidente Lula, nega todas as acusações. Homologar uma delação não significa considerar verdadeiro o que o delator diz.",
+        "## Quem é o delator",
+        "O autor da delação é João Carlos Mansur, fundador da Reag, gestora de investimentos envolvida nas operações investigadas no caso Master. Segundo a Gazeta, é a primeira delação firmada no caso, que nasceu da Operação Compliance Zero, da Polícia Federal.",
+        "Pelo acordo, Mansur se comprometeu a pagar cerca de R$ 40 milhões em multas e entregou 17 anexos, que são os capítulos temáticos da colaboração. Ele também prometeu ajudar a rastrear cerca de R$ 20 bilhões, de acordo com a reportagem.",
+        "## O caminho da delação",
+        "A cronologia descrita pela Gazeta do Povo é esta. No início de setembro, a Procuradoria-Geral da República sinalizou que aceitaria a colaboração. O primeiro depoimento de Mansur, sob sigilo, ocorreu no fim de novembro, depois da homologação. A homologação, feita pelo ministro Edson Fachin, que era o relator naquele momento, veio no início de novembro, depois da eleição.",
+        "Para a Gazeta, a demora poupou o PT de desgaste na campanha. A reportagem não traz explicação do Supremo sobre o tempo que o acordo levou para ser validado. No dia 10 de dezembro, o ministro André Mendonça voltou a ser o relator do caso no STF.",
+        "O conteúdo da delação veio a público em 14 de dezembro, revelado pelo portal UOL, segundo a NSC Total.",
+        "## As acusações contra Wagner",
+        "Mansur afirma que Wagner recebia uma mesada de propina do Master. Segundo o delator, o pagamento seria a contrapartida pela ajuda na montagem de um esquema que permitiu o crescimento do banco.",
+        "O centro da história é o Credcesta, cartão de crédito consignado para servidores públicos da Bahia. Mansur diz que Wagner direcionou, em 2018, a privatização da Ebal, empresa estadual baiana, quando era secretário de Desenvolvimento Econômico do governo Rui Costa.",
+        "Segundo a NSC Total, a única proposta no leilão foi a da NGV Empreendimentos, que pagou R$ 15 milhões. O empresário Augusto Lima, apontado como sócio oculto da NGV, passou a controlar as receitas do consignado por 15 anos, segundo a Gazeta. Mansur disse não saber quanto teria sido repassado ao senador.",
+        "## O empréstimo à filha",
+        "A delação também trata de um empréstimo de US$ 100 mil à filha do senador, Mariana, em 2023. Segundo a NSC Total, o dinheiro saiu da empresa Skyline Ventures International, sediada no exterior, em duas parcelas de US$ 50 mil, supostamente para a reforma de uma casa na Califórnia. A operação teria sido intermediada por Augusto Lima.",
+        "As parcelas de devolução seriam mensais, de cerca de US$ 2 mil, com vencimentos até abril de 2027. Segundo a Gazeta, Mansur afirma que a filha devolveu entre US$ 20 mil e US$ 25 mil e parou de pagar no início de 2026.",
+        "## O que diz Wagner",
+        "Jaques Wagner nega as acusações. Segundo a Gazeta do Povo, ele afirma não conhecer Mansur e classifica as declarações como falsas.",
+        "Sobre o empréstimo, a defesa diz que o contrato, de fevereiro de 2023, foi feito diretamente com a Skyline, com juros de mercado, e que há comprovantes dos pagamentos. Segundo os advogados, as transferências passaram a ser recusadas em fevereiro de 2026 porque a conta de destino não existia mais, e as parcelas foram depositadas em outra conta, por orientação jurídica nos Estados Unidos. A defesa nega qualquer favorecimento. Augusto Lima também rejeita as acusações.",
+        "## O mesmo leilão em outra proposta",
+        "O leilão da Ebal já tinha aparecido antes no caso. Segundo a NSC Total, o próprio Daniel Vorcaro, fundador do Master, citou a operação numa proposta de delação que acabou não sendo aceita pelas autoridades.",
+        "Mansur também relatou ter recebido de Augusto Lima cerca de R$ 82 mil em dinheiro vivo. Segundo a Gazeta, o valor foi apreendido na Operação Carbono Oculto e devolvido pelo Ministério Público Federal.",
+        "## O histórico de Wagner no caso",
+        "Wagner foi alvo da nona fase da Operação Compliance Zero em 18 de junho. Seis dias depois, deixou a liderança do governo no Senado, após uma reunião com Lula. Durante a campanha, o presidente defendeu o aliado e disse que, até ali, não havia relação comprovada entre o senador e o Master, segundo a Gazeta do Povo.",
+        "## O que vem agora",
+        "Com a delação homologada, cabe à Polícia Federal e à PGR buscar provas que confirmem ou não o que Mansur contou. A homologação só atesta que o acordo cumpriu as regras legais, como ressaltou a NSC Total: ela não significa que as declarações do delator tenham sido comprovadas pela Justiça. O caso está agora com o ministro André Mendonça."
+      ],
+      "porQueImporta": "É a primeira delação do caso Master a atingir diretamente um dos principais nomes do PT no Congresso. O acordo ficou sem homologação durante a campanha, e o STF não explicou a demora. As acusações ainda dependem de provas para virar denúncia.",
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/primeira-delacao-que-atinge-pt-no-master-ficou-travada-no-stf-por-dois-meses-durante-eleicao/"
+        },
+        {
+          "nome": "Gazeta do Povo (homologação)",
+          "url": "https://www.gazetadopovo.com.br/republica/supremo-tribunal-federal-libera-delacao-contra-o-pt-apos-o-periodo-eleitoral/"
+        },
+        {
+          "nome": "NSC Total",
+          "url": "https://www.nsctotal.com.br/politica/delator-do-caso-master-acusa-jaques-wagner-de-receber-propina-mensal-senador-nega"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "secao": "Ucrânia",
+      "titulo": "Zelensky quer trégua de Natal sem prazo para acabar e com o Mar Negro incluído, mas o Kremlin diz que o mar ficou de fora",
+      "linhaFina": "No mesmo dia, Putin assina o quinto aumento do Exército russo no ano, que passa de 2,44 milhões de pessoas; a União Europeia já estendeu as sanções contra Moscou até o fim de 2029",
+      "resumo": "Volodymyr Zelensky disse na sexta que quer tornar permanentes as tréguas de Natal e Ano Novo e incluir nelas o Mar Negro. O Kremlin repete que o mar não entrou no acordo. No mesmo dia, Vladimir Putin assinou o quinto aumento do Exército russo em 2026.",
+      "texto": [
+        "Volodymyr Zelensky, presidente da Ucrânia, disse na sexta-feira (18) que quer tréguas de fim de ano permanentes e com o Mar Negro incluído. O problema é que Moscou diz o contrário: para o Kremlin, o mar ficou fora do acordo.",
+        "A declaração foi feita numa mensagem de voz enviada a jornalistas, segundo a agência EFE, reproduzida pela Gazeta do Povo. Zelensky contou ter conversado com o presidente dos Estados Unidos, Donald Trump, e com o secretário de Estado, Marco Rubio. Para ele, não voltar à guerra depois das festas seria \"simplesmente correto\".",
+        "## O que foi combinado",
+        "As pausas mediadas por Washington são, em princípio, três cessar-fogos separados. O primeiro vale para o Natal celebrado na Ucrânia, nos dias 24 e 25 de dezembro. O segundo cobre o Ano Novo, em 31 de dezembro e 1º de janeiro. O terceiro é o do Natal ortodoxo, comemorado na Rússia em 6 e 7 de janeiro. As datas são da agência italiana ANSA, publicada pelo Terra.",
+        "Segundo a Gazeta do Povo, a ideia partiu de Vladimir Putin, que propôs a Trump suspender os combates no Ano Novo e no Natal ortodoxo. Trump pediu que o Natal católico entrasse na lista. Na segunda-feira (15), o Ministério da Defesa russo anunciou a suspensão de ataques com artilharia, mísseis, aviação e drones contra toda a Ucrânia nessas datas.",
+        "Zelensky quer mais. Ele se disse disposto a uma trégua contínua de 25 de dezembro a 7 de janeiro, proposta apresentada na segunda-feira pelo presidente da França, Emmanuel Macron. Pelo relato da EFE, o ucraniano citou só as conversas com os americanos e não mencionou contato direto com os russos.",
+        "## O impasse do Mar Negro",
+        "O porta-voz do Kremlin, Dmitri Peskov, disse na quinta-feira (17) que as orientações do Ministério da Defesa russo não citam a região marítima. Segundo a ANSA, ele afirmou que não há \"discussões concretas\" para interromper as hostilidades no mar. Putin e Trump conversaram sobre as pausas, mas sem acordo sobre a navegação, de acordo com a Gazeta do Povo.",
+        "As versões não batem. Uma reportagem da Reuters publicada pela rádio Antena 1 na sexta registra que, segundo Zelensky, a trégua mediada por Trump valerá também para o Mar Negro. Já a EFE descreve a inclusão do mar como um desejo do presidente ucraniano. Até a noite desta sexta, Moscou não tinha mudado de posição.",
+        "O mar importa porque por ele passa boa parte das exportações de grãos da Ucrânia, a partir da região de Odessa. Em Bruxelas, na quinta, Zelensky disse ao primeiro-ministro da Índia, Narendra Modi, que a Rússia bloqueia as exportações seguras de alimentos pela rota.",
+        "A porta-voz da chancelaria russa, Maria Zakharova, reagiu em Moscou. Ela chamou de inaceitável a postura europeia e acusou a Europa de pedir cessar-fogo sem abrir mão da ajuda militar a Kiev. Para ela, os europeus buscam a paz por meio de \"um ultimato\".",
+        "## Mais soldados dos dois lados",
+        "Enquanto se fala em trégua, os dois países reforçam as tropas. Putin assinou na sexta um decreto que eleva o quadro das Forças Armadas russas a 2.443.830 pessoas, das quais 1.552.700 são militares. É o quinto aumento do ano, segundo a EFE. Desta vez, o acréscimo é de pouco mais de 2 mil pessoas; em setembro, o número de militares tinha crescido mais de 15 mil.",
+        "Na véspera, numa reunião do Ministério da Defesa em Moscou, Putin atribuiu a expansão a \"ameaças externas\" e negou planos agressivos. Ele citou a entrada de novos membros na Otan, a aliança militar ocidental, e disse que a Rússia precisa posicionar tropas nos flancos.",
+        "Do lado ucraniano, o governo reduziu na quinta as isenções de convocação para trabalhadores de setores estratégicos. Em empresas consideradas críticas e perto das zonas de combate, até 25% dos funcionários podem ser mobilizados. As empresas têm até 5 de janeiro para se adaptar. Segundo a EFE, que cita canais do Telegram e a agência ucraniana Ukrinform, blitze de recrutadores formaram filas em Kiev, Odessa, Lviv e Ternopil.",
+        "Os ataques também continuaram na sexta. O Estado-Maior ucraniano disse ter atingido o aeródromo de Seshcha, na região russa de Briansk, que abriga aviões de transporte militar. O Ministério dos Transportes russo informou a volta do tráfego de trens na ponte da Crimeia, interrompido por um ataque ucraniano com drones, o quarto em dois meses.",
+        "## A pressão europeia",
+        "A União Europeia, por sua vez, formalizou nesta semana o 22º pacote de sanções contra a Rússia desde a invasão de 2022. O Conselho da UE prorrogou as sanções econômicas por 36 meses, até o fim de dezembro de 2029, segundo a Gazeta do Povo.",
+        "O pacote congela ativos de mais seis bancos russos, proíbe transações com 63 instituições financeiras da Rússia e de outros países e põe mais 74 navios na lista da chamada frota fantasma, usada para driblar o embargo ao petróleo. Com isso, 735 embarcações estão sob restrição. Outras 115 entidades ligadas à indústria militar da Rússia e de Belarus entraram na lista negra, entre elas a desenvolvedora do Rassvet, sistema de internet por satélite que concorre com o Starlink.",
+        "Há medidas fora da economia. Desde quinta, o bloco nega vistos de curta duração a quem serve ou serviu nas Forças Armadas russas. Atletas russos só podem competir de forma individual, com status neutro. A chefe da diplomacia europeia, Kaja Kallas, disse em comunicado que a UE não vê sinal de que Moscou queira encerrar a guerra.",
+        "## O que vem agora",
+        "A primeira trégua começa na quinta-feira, 24. Zelensky afirmou, segundo a Reuters, que a próxima rodada de negociações de paz pode acontecer em Abu Dhabi, nos Emirados Árabes, depois das festas, se os Estados Unidos apoiarem a proposta. Os dois lados ainda divergem sobre o principal: Kiev aceita negociar a partir da atual linha de frente, e Moscou reivindica todo o território das regiões de Donetsk e Lugansk, inclusive as áreas que a Ucrânia controla."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo (Zelensky e o Mar Negro)",
+          "url": "https://www.gazetadopovo.com.br/mundo/e-se-as-treguas-de-natal-e-ano-novo-na-ucrania-nunca-terminassem-kiev-quer-que-o-mar-negro-entre-na-conta/"
+        },
+        {
+          "nome": "Gazeta do Povo (aumento do Exército russo)",
+          "url": "https://www.gazetadopovo.com.br/mundo/russia-faz-5o-aumento-do-exercito-no-ano-e-chega-a-244-milhoes-de-efetivos-na-ucrania-recrutamento-gera-filas/"
+        },
+        {
+          "nome": "Gazeta do Povo (tréguas e sanções)",
+          "url": "https://www.gazetadopovo.com.br/mundo/tregua-de-natal-na-ucrania-deixa-o-mar-negro-de-fora-enquanto-ue-fecha-o-cerco-com-novo-pacote-contra-a-russia/"
+        },
+        {
+          "nome": "Gazeta do Povo (22º pacote)",
+          "url": "https://www.gazetadopovo.com.br/mundo/russia-exclui-mar-negro-de-tregua-e-uniao-europeia-amplia-sancoes-contra-moscou/"
+        },
+        {
+          "nome": "ANSA, via Terra",
+          "url": "https://www.terra.com.br/noticias/mundo/russia-exclui-mar-negro-de-tregua-de-fim-de-ano-com-ucrania,e2762355f6ece403e8efb59022245a1aawuxr9tw.html"
+        },
+        {
+          "nome": "Reuters, via Antena 1",
+          "url": "https://www.antena1.com.br/noticias/zelenskiy-diz-que-negociacoes-de-paz-podem-ser-retomadas-apos-feriados"
+        }
+      ],
+      "porQueImporta": "As três tréguas de fim de ano são as primeiras pausas combinadas em muito tempo, mas deixam de fora o mar por onde a Ucrânia escoa grãos. Ao mesmo tempo, Rússia e Ucrânia ampliam as tropas, e a Europa estende as sanções por mais três anos. A trégua, por enquanto, tem data para acabar.",
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "O 22º pacote de sanções da Europa",
+        "subtitulo": "Novos alvos incluídos pela União Europeia contra a Rússia, em número de bancos, instituições, navios e empresas",
+        "prefixo": "",
+        "sufixo": "",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Entidades militares (Rússia e Belarus)",
+            "valor": 115,
+            "destaque": true
+          },
+          {
+            "rotulo": "Navios da frota fantasma",
+            "valor": 74
+          },
+          {
+            "rotulo": "Instituições financeiras com transações proibidas",
+            "valor": 63
+          },
+          {
+            "rotulo": "Empresas do setor de energia",
+            "valor": 20
+          },
+          {
+            "rotulo": "Bancos russos com ativos congelados",
+            "valor": 6
+          }
+        ],
+        "fonte": {
+          "nome": "Gazeta do Povo, com EFE",
+          "url": "https://www.gazetadopovo.com.br/mundo/tregua-de-natal-na-ucrania-deixa-o-mar-negro-de-fora-enquanto-ue-fecha-o-cerco-com-novo-pacote-contra-a-russia/"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-19/mundo-1.jpg",
+        "legenda": "Volodymyr Zelensky discursa ao Parlamento alemão em 17 de março de 2022, em foto de arquivo.",
+        "credito": "Gabinete do Presidente da Ucrânia/President.gov.ua",
+        "origem": "https://commons.wikimedia.org/wiki/File:Address_by_President_of_Ukraine_Volodymyr_Zelenskyy_to_the_Bundestag.jpg",
+        "licenca": "https://creativecommons.org/licenses/by/4.0/",
+        "rotuloLicenca": "CC BY 4.0"
+      }
+    },
+    {
+      "secao": "Oriente Médio",
+      "titulo": "Disparo israelense mata 4 capacetes-azuis do Nepal na Síria, e Katmandu avisa que não aceita impunidade",
+      "linhaFina": "Israel fala em acidente, diz que o projétil errou o alvo por mais de um quilômetro e suspende a artilharia no sul da Síria; o premiê Gadi Eisenkot encontra Trump na terça, 22",
+      "resumo": "Um disparo de artilharia de Israel matou quatro soldados nepaleses da força de paz da ONU no sul da Síria. Israel diz que foi um erro e abriu investigação. Na sexta, manifestantes foram à embaixada israelense em Katmandu, e o Nepal cobra punição.",
+      "texto": [
+        "Um disparo de artilharia de Israel matou quatro soldados do Nepal que serviam na força de paz da ONU no sul da Síria. O Exército israelense admite o erro, mas o Nepal quer mais do que desculpas: diz que não pode haver impunidade.",
+        "O ataque aconteceu na tarde de quarta-feira (16), perto da vila de Arnah, no lado sírio do Monte Hermon, segundo o Vatican News. O projétil atingiu a posição 12 da UNDOF, a força da ONU que vigia desde 1974 a zona de separação entre Israel e Síria nas Colinas de Golã. O posto estava sob responsabilidade do contingente nepalês.",
+        "Na sexta-feira (18), dezenas de nepaleses protestaram em frente à embaixada de Israel em Katmandu, a capital do Nepal, segundo a Reuters, publicada pela CNN Brasil. A polícia de choque bloqueou o acesso ao prédio. Alguns cartazes traziam os nomes dos quatro mortos.",
+        "## O que Israel diz",
+        "Segundo o Exército israelense, o tiro foi um erro. Os militares tentavam disparos de interdição contra rotas de infiltração e erraram o alvo por cerca de 1.300 metros, de acordo com o Vatican News. A versão citada pela EFE, publicada pela Gazeta do Povo, fala num desvio de mais de um quilômetro.",
+        "Há um ponto ainda em apuração. Segundo o jornal israelense Haaretz, citado pela EFE, reservistas teriam atirado para \"fazer notar sua presença\" na região, sem finalidade militar clara. O Exército não confirmou essa versão.",
+        "O chefe do Estado-Maior, Eyal Zamir, criou uma comissão de investigação. Enquanto ela trabalha, Israel suspendeu os disparos de artilharia e morteiro no sul da Síria. O Vatican News, citando a imprensa israelense, informa que a suspensão vale também para a frente com o Líbano. O primeiro-ministro, Gadi Eisenkot, expressou \"profundo pesar\" e reafirmou o compromisso com a segurança do pessoal da ONU.",
+        "## Números ainda divergem",
+        "Os veículos concordam em quatro mortos, mas não no número de feridos. A Reuters fala em 11. O governo sírio estimou 15. Uma reconstrução inicial das Forças Armadas israelenses, relatada pelo Vatican News, aponta três mortes no local, uma no hospital e oito feridos, quatro deles internados em Israel. Nas primeiras horas, o secretário-geral da ONU, António Guterres, chegou a falar em dois mortos e 12 feridos, número depois superado.",
+        "Pelo menos três feridos estão no Centro Médico Rambam, em Haifa: um homem e uma mulher em estado grave e outra mulher em estado moderado, segundo a EFE. A Reuters classificou o caso como o mais mortal para a UNDOF em décadas.",
+        "## A cobrança do Nepal e da ONU",
+        "O primeiro-ministro do Nepal, Balendra Shah, chamou o ataque de inaceitável. Em comunicado na quinta, o Ministério das Relações Exteriores do país pediu uma investigação completa, feita por Israel e pela ONU. O Exército nepalês começou a repatriar os corpos, e uma delegação liderada pelo chanceler deve visitar a Síria e Israel. O Nepal é o maior fornecedor de soldados para as missões de paz da ONU e participa delas desde 1958.",
+        "Guterres condenou o ataque e disse que Israel reconheceu a responsabilidade, mas que as circunstâncias ainda não foram esclarecidas por completo. Ele também afirmou que a presença de tropas israelenses na zona de separação viola o acordo de 1974. \"Ninguém deveria jamais morrer a serviço da causa da paz\", disse.",
+        "A União Europeia lamentou as mortes e pediu que Israel respeite a zona desmilitarizada. Pelos Estados Unidos, o enviado Tom Barrack pediu paciência até o fim das investigações da ONU e de Israel.",
+        "## A acusação da Síria",
+        "O governo sírio também fez novas acusações contra Israel. O chanceler Asaad al Shaibani disse na quinta que Israel cometeu 5.142 violações em território sírio desde a queda de Bashar al Assad, em dezembro de 2024. Segundo ele, foram mais de 1.500 incursões e 772 ataques e bombardeios, uma média de sete violações por dia. Shaibani também afirmou que tropas israelenses barraram o acesso da Defesa Civil síria ao local, o que Israel nega: diz que mobilizou os próprios serviços para socorrer os feridos.",
+        "Desde a queda de Assad, Israel mantém uma zona de segurança no sul da Síria, com patrulhas, postos de controle e incursões em vilarejos, segundo a Reuters. Israel justifica a presença com preocupações de segurança. A Síria pede a retirada das tropas.",
+        "## O que vem agora",
+        "O caso chega à mesa de Eisenkot às vésperas da primeira viagem dele como premiê aos Estados Unidos. Ele se reúne com Donald Trump na terça-feira, 22, às 16h no horário americano, em Mar-a-Lago, na Flórida, segundo comunicado oficial citado pela EFE. Será o primeiro encontro de Trump, neste mandato, com um chefe de governo israelense que não seja Benjamin Netanyahu.",
+        "O Irã é o pano de fundo da conversa. Trump disse mais de uma vez que Israel precisaria de um novo governo antes de discutir um grande ataque conjunto ao país. Na quarta, o partido de Eisenkot afirmou que o novo governo não se opõe a uma ação militar conjunta, desde que baseada apenas em razões de segurança e coordenada com os Estados Unidos."
+      ],
+      "fontes": [
+        {
+          "nome": "Reuters, via CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/nepaleses-protestam-em-embaixada-de-israel-apos-morte-de-soldados-da-onu/"
+        },
+        {
+          "nome": "Vatican News",
+          "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/siria-mortos-engano-quatro-boinas-azuis-onu-israel-investigacao.html"
+        },
+        {
+          "nome": "Gazeta do Povo (Guterres)",
+          "url": "https://www.gazetadopovo.com.br/mundo/guterres-cobra-de-israel-protecao-a-pessoal-da-onu-apos-morte-de-quatro-capacetes-azuis-nepaleses/"
+        },
+        {
+          "nome": "Gazeta do Povo (acusação da Síria)",
+          "url": "https://www.gazetadopovo.com.br/mundo/siria-acusa-israel-de-5-142-violacoes-e-de-barrar-ambulancias-apos-ataque-a-capacetes-azuis/"
+        },
+        {
+          "nome": "Gazeta do Povo (Nepal)",
+          "url": "https://www.gazetadopovo.com.br/mundo/nepal-cobra-apuracao-apos-ataque-de-israel-matar-soldados-na-siria/"
+        },
+        {
+          "nome": "Gazeta do Povo (Eisenkot e Trump)",
+          "url": "https://www.gazetadopovo.com.br/mundo/eisenkot-se-reunira-com-trump-em-22-de-dezembro-diz-comunicado/"
+        }
+      ],
+      "porQueImporta": "É o caso mais grave envolvendo soldados da ONU na fronteira entre Israel e Síria em décadas, e cai no colo de um governo israelense recém-empossado. A investigação, a pressão do Nepal e a presença de tropas israelenses no sul da Síria entram na pauta de Eisenkot com Trump na terça.",
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "As violações que a Síria atribui a Israel",
+        "subtitulo": "Desde a queda de Assad, em dezembro de 2024, segundo o chanceler sírio; números do governo sírio, não verificados de forma independente",
+        "prefixo": "",
+        "sufixo": "",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Total de violações",
+            "valor": 5142,
+            "destaque": true
+          },
+          {
+            "rotulo": "Incursões (mais de)",
+            "valor": 1500
+          },
+          {
+            "rotulo": "Ataques e bombardeios",
+            "valor": 772
+          }
+        ],
+        "fonte": {
+          "nome": "Gazeta do Povo, com EFE",
+          "url": "https://www.gazetadopovo.com.br/mundo/siria-acusa-israel-de-5-142-violacoes-e-de-barrar-ambulancias-apos-ataque-a-capacetes-azuis/"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-19/mundo-2.jpg",
+        "legenda": "O primeiro-ministro de Israel, Gadi Eisenkot, em retrato divulgado por sua assessoria, em foto de arquivo de 7 de junho de 2026.",
+        "credito": "Yahav Trudler – Yahav Studio",
+        "origem": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "rotuloLicenca": "CC BY-SA 3.0"
+      }
+    },
+    {
+      "secao": "Alemanha",
+      "titulo": "Doze dos 16 estados alemães pedem estudo sobre a proibição da AfD, partido que lidera as pesquisas",
+      "linhaFina": "Pedido é para que governo federal e estados formem um grupo, com prazo até novembro de 2027, segundo o jornal taz, para dizer se há base para pedir o banimento; o primeiro governador da AfD chama a medida de \"tentativa desesperada\"",
+      "resumo": "O Bundesrat, a câmara dos estados da Alemanha, aprovou na sexta um pedido para que o governo federal crie um grupo para estudar a proibição da AfD. Doze dos 16 estados votaram a favor. A decisão não proíbe nada, e quem decide um banimento é o Tribunal Constitucional. O chanceler Friedrich Merz é cético.",
+      "texto": [
+        "A câmara dos estados da Alemanha pediu na sexta-feira (18) que o governo federal crie um grupo de trabalho para estudar a proibição da AfD, a Alternativa para a Alemanha. Doze dos 16 estados votaram a favor. O partido alvo da análise é, hoje, o primeiro colocado nas pesquisas nacionais.",
+        "A decisão foi do Bundesrat, a casa do Parlamento alemão em que cada estado tem representação, segundo a Reuters, publicada pela rádio americana KFGO, e a emissora pública alemã ZDF. A resolução pede ao governo federal que monte um grupo conjunto com os estados para examinar, sem resultado definido de antemão, se há base para proibir o partido, no todo ou em parte.",
+        "Segundo a Gazeta do Povo, que cita a emissora alemã DW, só a Baviera e a Saxônia-Anhalt votaram contra. Hesse e a Saxônia se abstiveram.",
+        "## O que o grupo vai fazer",
+        "O jornal alemão taz informa que o grupo será formado por representantes do serviço de inteligência interna, o Verfassungsschutz, e por juristas especializados em Constituição, do governo federal e dos estados. O comando será dividido entre o Ministério do Interior e as secretarias estaduais da área.",
+        "A proibição é só um dos temas. O grupo também vai examinar a retirada do dinheiro público que financia o partido, o tratamento de filiados da AfD no serviço público e as verificações de segurança para esses servidores, segundo o taz. O prazo para o relatório é novembro de 2027.",
+        "A resolução em si não proíbe nada. Pela lei alemã, só o Tribunal Constitucional, em Karlsruhe, pode banir um partido, num processo que leva anos, lembra a Reuters. Se o relatório for desfavorável à AfD, o Bundesrat poderá pedir a abertura desse processo, segundo a Gazeta do Povo.",
+        "## Quem propôs e por quê",
+        "A iniciativa partiu de Hamburgo e foi assinada por dez estados governados pelos social-democratas do SPD, pelos democrata-cristãos da CDU e pelos Verdes, segundo o taz. O secretário do Interior de Hamburgo, Andy Grote, do SPD, disse que deixar sem análise os instrumentos de autodefesa da democracia a deixaria desprotegida.",
+        "O presidente do Bundesrat, Hendrik Wüst, da CDU, governa a Renânia do Norte-Vestfália, o estado mais populoso do país. Em vídeo no Instagram, citado pela Reuters, ele disse que a proibição não é o objetivo principal, embora possa ser um resultado depois de uma análise completa. Para Wüst, a Alemanha não precisa correr para um banimento, mas tem o dever de proteger a democracia do extremismo.",
+        "O governador de Schleswig-Holstein, Daniel Günther, também da CDU, afirmou que respeitar o resultado eleitoral na Saxônia-Anhalt não dispensa os partidos de proteger a democracia, segundo a Gazeta do Povo.",
+        "## O governo federal está dividido",
+        "O chanceler Friedrich Merz, da CDU, se afastou por ora dos pedidos de banimento, segundo a Reuters. Ele diz que vai esperar a decisão da Justiça sobre a classificação da AfD como extremista. Em fevereiro, um tribunal administrativo de Colônia impediu o serviço de inteligência de tratar o partido nacional como organização de extrema direita confirmada, até o julgamento do caso. A audiência sobre o tema está prevista para março de 2027.",
+        "O ministro do Interior, Alexander Dobrindt, da CSU, partido irmão da CDU na Baviera, também se mostrou reticente, segundo o taz. Ele propôs outro caminho: um órgão formado por juízes federais para avaliar, em casos justificados, se um partido respeita a Constituição.",
+        "## A reação da AfD",
+        "A votação ocorreu dez dias depois de a AfD assumir pela primeira vez o governo de um estado. Ulrich Siegmund foi eleito governador da Saxônia-Anhalt em 8 de dezembro, com 44 dos 83 votos do Legislativo local, segundo a Gazeta do Povo. Na sexta, ele discursou pela primeira vez no Bundesrat.",
+        "Siegmund chamou a moção de \"uma tentativa desesperada de evitar o debate de conteúdo\", segundo a Reuters. À Gazeta do Povo, ele disse que os partidos tradicionais tentam se livrar de uma concorrência indesejada, em vez de fazer boas políticas públicas. A líder nacional do partido, Alice Weidel, chamou a decisão de \"um ataque orquestrado\" contra a oposição.",
+        "## O peso da AfD nas pesquisas",
+        "A AfD aparece à frente nas intenções de voto. Uma pesquisa do instituto Infratest dimap para a emissora ARD, feita entre 30 de novembro e 2 de dezembro, deu 27% ao partido, contra 20% da aliança CDU/CSU, de Merz, segundo o site europeu Brussels Signal.",
+        "A ideia de proibir o partido divide os alemães. Na pesquisa do instituto Forsa feita em 3 e 4 de dezembro, 51% se disseram contra o banimento e 43% a favor, também segundo o Brussels Signal.",
+        "## O que vem agora",
+        "O próximo teste eleitoral é a eleição estadual na Renânia do Norte-Vestfália, em abril, vista como termômetro da força da AfD, segundo a Reuters. A eleição nacional deve acontecer até 2029. Os grandes partidos mantêm a política de não fazer alianças com a AfD em nenhum nível. Enquanto isso, o braço da AfD em cinco estados já é classificado como extremista pelas agências regionais de inteligência."
+      ],
+      "fontes": [
+        {
+          "nome": "Reuters, via KFGO",
+          "url": "https://kfgo.com/2026/12/18/leaders-of-german-states-expected-to-endorse-review-that-could-seek-to-ban-afd/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/mundo/parlamento-alemanha-aprova-criacao-grupo-analisar-proibicao-afd/"
+        },
+        {
+          "nome": "ZDF (em alemão)",
+          "url": "https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html"
+        },
+        {
+          "nome": "taz (em alemão)",
+          "url": "https://taz.de/Debatte-um-Parteiverbot/!6239849/"
+        },
+        {
+          "nome": "Brussels Signal (pesquisas)",
+          "url": "https://brusselssignal.eu/2026/12/german-states-push-afd-ban-review-as-party-tops-national-polls/"
+        }
+      ],
+      "porQueImporta": "Os estados alemães pedem um estudo oficial sobre o banimento de o partido que lidera as pesquisas. Nada muda agora: o relatório só sai em novembro de 2027, e a palavra final seria do Tribunal Constitucional. Até lá, a AfD disputa eleições e governa um estado.",
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Os alemães e a proibição da AfD",
+        "subtitulo": "Pesquisa Forsa de 3 e 4 de dezembro de 2026, em % dos entrevistados",
+        "prefixo": "",
+        "sufixo": "%",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Contra a proibição",
+            "valor": 51,
+            "destaque": true
+          },
+          {
+            "rotulo": "A favor da proibição",
+            "valor": 43
+          }
+        ],
+        "fonte": {
+          "nome": "Brussels Signal",
+          "url": "https://brusselssignal.eu/2026/12/german-states-push-afd-ban-review-as-party-tops-national-polls/"
+        }
+      }
+    },
+    {
+      "secao": "Venezuela",
+      "titulo": "Tribunal de Haia divulga mandados de prisão contra dois ex-chefes da contrainteligência de Maduro por tortura e estupro de presos políticos",
+      "linhaFina": "Mandados contra Iván Hernández Dala e Alexander Granko Arteaga estavam em sigilo desde outubro de 2025; o tribunal não tem polícia e depende dos países para prendê-los",
+      "resumo": "O Tribunal Penal Internacional, em Haia, divulgou mandados de prisão contra dois ex-chefes da contrainteligência militar de Nicolás Maduro. Eles são acusados de crimes contra a humanidade, como tortura e estupro de presos, entre 2017 e 2020. São os primeiros mandados contra pessoas no caso da Venezuela.",
+      "texto": [
+        "O Tribunal Penal Internacional, em Haia, tornou públicos dois mandados de prisão contra ex-chefes da contrainteligência militar de Nicolás Maduro. Eles são acusados de tortura, estupro e perseguição de opositores entre 2017 e 2020. Prender os dois, porém, depende de outros países.",
+        "Os acusados são Iván Rafael Hernández Dala, de 60 anos, ex-diretor-geral da Direção-Geral de Contrainteligência Militar, a DGCIM, e Alexander Enrique Granko Arteaga, de 45, que comandava a Diretoria de Assuntos Especiais do órgão e era chefe de gabinete de Hernández Dala. As idades e os cargos estão na Revista Oeste.",
+        "A divulgação foi feita na quinta-feira (17), segundo a Oeste, o Metrópoles e o jornal argentino La Nación. São os primeiros mandados contra pessoas no caso da Venezuela, aberto depois de uma denúncia apresentada em 2018.",
+        "## O que diz a acusação",
+        "Segundo os mandados, os dois cometeram crimes contra a humanidade dentro de uma política de Estado. Os juízes dizem haver motivos razoáveis para crer que ambos contribuíram para um plano comum de eliminar a oposição a Maduro.",
+        "A lista de vítimas, publicada pela Oeste, inclui o encarceramento ilegal de pelo menos 44 pessoas, a tortura de 41, o estupro de 13, outras formas de violência sexual contra 16, outros atos desumanos contra 11 e a perseguição política de 43. Os alvos eram manifestantes, integrantes de partidos de oposição, professores universitários, militares suspeitos de deslealdade e parentes de opositores.",
+        "O La Nación cita o centro de detenção de Boleíta, em Caracas, entre os locais dos crimes, além de outros estabelecimentos oficiais e clandestinos. Segundo o tribunal, Granko Arteaga participou pessoalmente de sessões de tortura e deu ordens a subordinados. Hernández Dala, de acordo com a acusação, impediu visitas de promotores aos centros de detenção e promoveu agentes envolvidos nos crimes.",
+        "Os dois tinham papel próximo ao poder. Hernández Dala assumiu a DGCIM em janeiro de 2014 e respondia diretamente a Maduro. Em setembro de 2015, passou a comandar também a Guarda de Honra Presidencial e, dois anos depois, integrou o chamado Comando Antigolpe, segundo a Oeste. O La Nación informa que ele dirige hoje a estatal de telecomunicações CANTV, e que Granko Arteaga continua ligado à estrutura de contrainteligência militar.",
+        "## Por que só agora",
+        "Os mandados foram pedidos pela Procuradoria do tribunal em 25 de julho de 2025 e emitidos em 20 de outubro do mesmo ano, sob sigilo. Ficaram guardados até esta semana. A Sala de Questões Preliminares, que analisa os pedidos de prisão, decidiu mantê-los em segredo até agora, segundo o La Nación.",
+        "O procurador interino do tribunal, Mame Mandiaye Niang, disse que os acusados eram agentes do Estado que abusaram do poder e usaram recursos públicos. Para a Procuradoria, a decisão é \"um primeiro passo\" contra a impunidade na Venezuela. Não há, nos textos publicados, manifestação dos dois acusados.",
+        "## A longa estrada do caso",
+        "A denúncia original foi apresentada em 2018 por Argentina, Canadá, Colômbia, Chile, Paraguai e Peru. Uruguai e Equador pediram investigações depois. O Brasil, no governo de Michel Temer, não aderiu: o então chanceler Aloysio Nunes Ferreira justificou a decisão com a necessidade de reduzir tensões diplomáticas, lembra a Oeste.",
+        "A investigação formal foi aberta em novembro de 2021. Em março de 2024, a Câmara de Apelações do tribunal rejeitou, por unanimidade, um recurso venezuelano para suspendê-la. O Metrópoles lembra que a repressão aos protestos de 2017 deixou, segundo estimativas, mais de 100 mortos e centenas de feridos ou detidos.",
+        "## A Venezuela fora do tribunal",
+        "Em julho de 2026, o governo venezuelano anunciou a saída do Estatuto de Roma, o tratado que criou o tribunal. A decisão foi da presidente interina Delcy Rodríguez, que acusou a corte de atacar os países do chamado sul global, segundo o jornal espanhol El Debate. Delcy governa o país depois que Maduro foi capturado em Caracas, numa operação ordenada por Donald Trump, segundo a Oeste.",
+        "O trabalho dos investigadores também mudou de endereço. Em dezembro de 2025, a Procuradoria fechou o escritório técnico que mantinha em Caracas, mas a equipe em Haia seguiu com o caso, segundo o El Debate. A investigação cobre crimes cometidos desde fevereiro de 2014, informa o La Nación, e os dois mandados tratam só do período de 2017 a 2020.",
+        "A saída, porém, não apaga o caso. Pelas regras do tratado, ela só produz efeito um ano depois da notificação e não elimina a jurisdição sobre crimes cometidos enquanto o país era membro, explica o La Nación. A própria corte afirma que a retirada não afeta as investigações.",
+        "## O que vem agora",
+        "Mandado de prisão não é condenação, e o tribunal não tem polícia própria. Os dois só serão presos se estiverem num dos países que reconhecem a corte e se esse país cumprir a ordem. A Procuradoria pediu a cooperação da Venezuela, de outros países e de organizações internacionais para prender e entregar os acusados em Haia, segundo o La Nación. Cerca de 70 países não reconhecem a jurisdição do tribunal, entre eles Estados Unidos, China, Rússia e Israel, de acordo com o Metrópoles."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/mundo/tribunal-de-haia-divulga-mandados-de-prisao-contra-2-aliados-de-maduro/"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/mundo/tribunal-de-haia-emite-ordens-de-prisao-contra-2-ex-funcionarios-de-maduro"
+        },
+        {
+          "nome": "La Nación (em espanhol)",
+          "url": "https://lanacion.com.ar/el-mundo/la-corte-penal-internacional-revelo-ordenes-de-captura-contra-dos-altos-mandos-militares-de-maduro-nid17122026"
+        },
+        {
+          "nome": "El Debate (saída do tribunal, em espanhol)",
+          "url": "https://www.eldebate.com/internacional/20260725/delcy-rodriguez-acusa-corte-penal-internacional-agredir-venezuela-retira-organismo_443533_amp.html"
+        }
+      ],
+      "porQueImporta": "Pela primeira vez, o tribunal de Haia põe nome e sobrenome em acusados de torturar opositores do chavismo. A prisão depende de cooperação internacional, e um dos acusados, segundo o La Nación, ainda ocupa cargo público na Venezuela.",
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "As vítimas listadas nos mandados",
+        "subtitulo": "Número de vítimas por crime atribuído aos dois ex-chefes da contrainteligência, de 2017 a 2020",
+        "prefixo": "",
+        "sufixo": "",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Encarceramento ilegal",
+            "valor": 44
+          },
+          {
+            "rotulo": "Perseguição política",
+            "valor": 43
+          },
+          {
+            "rotulo": "Tortura",
+            "valor": 41,
+            "destaque": true
+          },
+          {
+            "rotulo": "Outras violências sexuais",
+            "valor": 16
+          },
+          {
+            "rotulo": "Estupro",
+            "valor": 13,
+            "destaque": true
+          },
+          {
+            "rotulo": "Outros atos desumanos",
+            "valor": 11
+          }
+        ],
+        "fonte": {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/mundo/tribunal-de-haia-divulga-mandados-de-prisao-contra-2-aliados-de-maduro/"
+        }
+      }
+    }
+  ],
+  "cultura": [
+    {
+      "secao": "Cinema",
+      "titulo": "Vingadores: Doutor Destino fatura R$ 40,9 milhões em um dia e faz a maior estreia do cinema no Brasil",
+      "linhaFina": "Nos Estados Unidos, o filme também quebrou o recorde das sessões de quinta, com US$ 75 milhões, apesar de ter a pior nota da crítica entre os filmes da Marvel",
+      "resumo": "Vingadores: Doutor Destino arrecadou 40,9 milhões de reais no primeiro dia no Brasil, a maior estreia já registrada no país. Nos Estados Unidos, as sessões de quinta somaram 75 milhões de dólares, outro recorde. A crítica, porém, deu ao filme a pior avaliação da Marvel.",
+      "texto": [
+        "Vingadores: Doutor Destino arrecadou R$ 40,92 milhões no primeiro dia em cartaz no Brasil e fez a maior estreia de um filme no país. O longa da Marvel chegou às salas brasileiras na quarta-feira (16) e levou 1,58 milhão de pessoas ao cinema em 24 horas, segundo a Rentrak Brasil, empresa que mede bilheterias.",
+        "O sucesso de público contrasta com a recepção da crítica. No site Rotten Tomatoes, que reúne resenhas de jornalistas, o filme tinha 44% de aprovação na estreia, a pior marca entre os títulos do estúdio, segundo a Exame e o portal AdoroCinema. E a revista americana Boxoffice Pro já reduziu a previsão para o fim de semana, porque a procura por ingressos para sábado e domingo ficou abaixo da esperada.",
+        "## O recorde no Brasil",
+        "A marca anterior para um primeiro dia era de Vingadores: Ultimato, que somou R$ 28,1 milhões em suas primeiras 24 horas, em abril de 2019, de acordo com o site Pipoca Moderna. O novo filme ficou 45,6% acima desse valor. Em público, a diferença é pequena: Ultimato também passou de 1,5 milhão de espectadores no dia de estreia. O site lembra que o ingresso hoje custa quase o dobro do que custava há sete anos, o que explica boa parte do salto em reais.",
+        "O filme também superou Homem-Aranha: Um Novo Dia, que tinha aberto em 29 de julho deste ano com R$ 24,85 milhões e 1,08 milhão de espectadores, segundo dados do Filme B citados pela Pipoca Moderna. A distribuição no Brasil é da Disney, dona da Marvel. O Metrópoles também registrou a marca de maior estreia da história do cinema no país.",
+        "## O recorde nos Estados Unidos",
+        "Nos Estados Unidos, onde o filme estreou na sexta-feira (18), as sessões de quinta-feira à noite renderam US$ 75 milhões. É o maior valor já registrado nesse tipo de sessão antecipada no mercado americano, segundo a revista especializada Boxoffice Pro, e o número foi destacado também pela Variety e pela IndieWire. O recorde anterior era justamente de Homem-Aranha: Um Novo Dia, com US$ 72 milhões, obtidos neste ano.",
+        "Para efeito de comparação, a Boxoffice Pro lista as prévias de outros grandes lançamentos: Vingadores: Ultimato fez US$ 60 milhões nas sessões de quinta, Star Wars: O Despertar da Força, US$ 57 milhões, e Homem-Aranha: Sem Volta para Casa, US$ 50 milhões. Todos esses filmes terminaram o primeiro fim de semana acima de US$ 240 milhões no mercado doméstico, que soma Estados Unidos e Canadá.",
+        "Com o corte na previsão, a estimativa da Boxoffice Pro para o fim de semana de estreia agora vai de US$ 370 milhões a US$ 400 milhões. Mesmo no piso dessa faixa, o filme passaria os US$ 357 milhões de Ultimato e os US$ 360 milhões de Homem-Aranha: Um Novo Dia, e se tornaria a maior estreia já vista no mercado americano. A Boxoffice Pro diz que as vendas antecipadas devem bastar para isso.",
+        "## Fora dos Estados Unidos",
+        "Fora da América do Norte, o filme abriu em 21 países na quinta-feira (17) e somou US$ 243,4 milhões naquele dia, também segundo a Boxoffice Pro. A China liderou, com US$ 53,4 milhões, seguida por Reino Unido (US$ 24,9 milhões), México (US$ 18 milhões) e Índia (US$ 14,9 milhões). Na lista de quinta, o Brasil, onde o filme já estava em cartaz desde quarta, aparece em quinto lugar, com US$ 11,6 milhões, à frente de Alemanha, Austrália, Coreia do Sul, França e Itália.",
+        "## O que diz a crítica",
+        "No Metacritic, outro agregador de resenhas, a nota ficou em 40, numa escala até 100, o que o site classifica como avaliação mista. Entre o público, a recepção é melhor: no IMDb, base de dados de filmes aberta aos espectadores, a nota era 7,1, com cerca de 31 mil votos, segundo a Exame.",
+        "Os elogios mais frequentes vão para Robert Downey Jr., que volta ao universo da Marvel no papel do vilão Victor von Doom, o Doutor Destino, depois de ter interpretado o Homem de Ferro por mais de uma década. As queixas tratam do ritmo, dos efeitos visuais, das cenas de luta e do excesso de referências feitas para agradar fãs antigos. O crítico do AdoroCinema deu 3 de 5 e comparou o longa a Guerra Infinita: um capítulo que prepara a batalha final, sem fechar a história.",
+        "## O que dizem os diretores",
+        "O filme é dirigido pelos irmãos Joe e Anthony Russo, os mesmos de Guerra Infinita e Ultimato. Depois das primeiras críticas negativas, Joe Russo publicou nas redes sociais uma carta aos fãs. Segundo o AdoroCinema, os diretores disseram que o filme não foi feito para ser seguro.",
+        "Antes da estreia, em entrevista ao site ComicBook publicada no dia 15, Joe Russo já tinha afirmado que a dupla ouve os fãs, mas não muda os planos por causa da reação deles. \"Nunca tomamos decisões por causa disso\", disse. Ele também afirmou que as escolhas mais controversas do filme foram pensadas de antemão.",
+        "## Elenco e o próximo capítulo",
+        "O elenco reúne heróis de várias fases da Marvel. Entre os nomes confirmados estão Chris Hemsworth, como Thor; Anthony Mackie, como o novo Capitão América; Florence Pugh, como Yelena Belova; e integrantes do Quarteto Fantástico, como Pedro Pascal e Vanessa Kirby. Personagens dos X-Men também aparecem, com Patrick Stewart como Professor Xavier, Ian McKellen como Magneto e James Marsden como Ciclope, segundo a CNN Brasil.",
+        "A trama parte de um colapso entre universos paralelos, que passam a se chocar. Segundo Kevin Feige, presidente da Marvel, o filme prepara o terreno para Vingadores: Guerras Secretas, previsto para 2027. Os Russo também dirigem essa continuação, e as filmagens, segundo o AdoroCinema, começam em três semanas.",
+        "O primeiro fim de semana completo nos Estados Unidos ainda divide as salas com outro lançamento grande: Duna: Parte Três estreia nos mesmos dias, segundo a Boxoffice Pro."
+      ],
+      "fontes": [
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/deixa-baixo/vingadores-doutor-destino-se-torna-a-maior-estreia-do-cinema-no-brasil"
+        },
+        {
+          "nome": "Pipoca Moderna",
+          "url": "https://pipocamoderna.com.br/2026/12/vingadores-doutor-destino-recorde-estreia-brasil/"
+        },
+        {
+          "nome": "Boxoffice Pro",
+          "url": "https://www.boxofficepro.com/avengers-doomsday-stays-on-pace-for-historic-opening-weekend-after-setting-domestic-preview-record/"
+        },
+        {
+          "nome": "Variety",
+          "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-record-previews-1236978222/"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/pop/vingadores-doutor-destino-estreia-com-49-de-aprovacao-no-rotten-tomatoes/"
+        },
+        {
+          "nome": "Terra / AdoroCinema",
+          "url": "https://www.terra.com.br/diversao/entre-telas/fiquem-com-raiva-discutam-diretores-de-vingadores-doutor-destino-se-manifestam-apos-criticas-e-a-pior-avaliacao-da-marvel-no-rotten-tomatoes,74d7d0e78a6da39bb93ceb8da94614f32of2eigh.html"
+        },
+        {
+          "nome": "Dexerto",
+          "url": "https://www.dexerto.com/tv-movies/avengers-directors-wont-change-secret-wars-based-on-fan-reactions-to-doomsday-3436842/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/pop/cinema/tudo-o-que-sabemos-sobre-vingadores-doutor-destino/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Onde o filme mais faturou na quinta-feira fora da América do Norte",
+        "subtitulo": "Arrecadação de quinta-feira (17), em milhões de dólares; no Brasil, segundo dia em cartaz",
+        "prefixo": "US$ ",
+        "sufixo": " mi",
+        "casas": 1,
+        "dados": [
+          {
+            "rotulo": "China",
+            "valor": 53.4
+          },
+          {
+            "rotulo": "Reino Unido",
+            "valor": 24.9
+          },
+          {
+            "rotulo": "México",
+            "valor": 18.0
+          },
+          {
+            "rotulo": "Índia",
+            "valor": 14.9
+          },
+          {
+            "rotulo": "Brasil",
+            "valor": 11.6,
+            "destaque": true
+          },
+          {
+            "rotulo": "Alemanha",
+            "valor": 8.7
+          }
+        ],
+        "fonte": {
+          "nome": "Boxoffice Pro",
+          "url": "https://www.boxofficepro.com/avengers-doomsday-stays-on-pace-for-historic-opening-weekend-after-setting-domestic-preview-record/"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-19/cultura-1.jpg",
+        "legenda": "Cartaz oficial de Vingadores: Doutor Destino (Avengers: Doomsday), em imagem de divulgação.",
+        "credito": "Divulgação/Marvel Studios",
+        "origem": "https://press.disney.co.uk/press-kit/avengers-doomsday-press-kit"
+      }
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Chuva. São Paulo teve 105,6 milímetros de chuva em 24 horas entre quarta (16) e quinta (17), o terceiro maior volume para um dezembro desde 1961. Foram 80 pontos de alagamento.",
+      "fonte": {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/brasil/sao-paulo-registra-3a-maior-chuva-de-dezembro-desde-1961-video"
+      }
+    },
+    {
+      "texto": "Assinatura. O Mercado Livre aumentou o preço do Meli+ em até 40% para novos clientes. O plano Total com Disney+ com anúncios passou de R$ 19,90 para R$ 27,90 por mês; quem já assina terá o reajuste a partir de 2027.",
+      "fonte": {
+        "nome": "SpaceMoney",
+        "url": "https://www.spacemoney.com.br/economia/meli-plus-reajuste-precos/"
+      }
+    },
+    {
+      "texto": "Espaço. A sonda chinesa Tianwen-2 coletou amostras do asteroide Kamoʻoalewa, e a China virou o terceiro país a fazer isso, depois de Japão e Estados Unidos. O retorno à Terra está previsto para abril de 2027.",
+      "fonte": {
+        "nome": "Forbes Brasil",
+        "url": "https://forbes.com.br/forbes-tech/2026/12/china-se-torna-o-3-pais-a-conseguir-realizar-coleta-de-amostras-de-asteroide/"
+      }
+    },
+    {
+      "texto": "Games. A IO Interactive e a Amazon MGM confirmaram uma continuação de 007 First Light, jogo de James Bond que já vendeu mais de 5 milhões de cópias. Não há data de lançamento.",
+      "fonte": {
+        "nome": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/007-first-light-sequel-announced-in-development-now"
+      }
+    },
+    {
+      "texto": "Cinema. A Nintendo mostra as primeiras imagens do filme com atores de The Legend of Zelda numa transmissão na terça-feira (22), às 11h de Brasília. A estreia está marcada para 30 de abril de 2027.",
+      "fonte": {
+        "nome": "Game Informer",
+        "url": "https://gameinformer.com/2026/12/18/the-first-footage-of-legend-of-zelda-movie-will-premiere-in-a-nintendo-direct-next-week"
+      }
+    }
+  ],
+  "paraEntender": {
+    "titulo": "As datas que vêm por aí",
+    "itens": [
+      "22 de dezembro. Donald Trump recebe em Mar-a-Lago, na Flórida, o novo primeiro-ministro de Israel, Gadi Eisenkot, para tratar de Irã e Gaza.",
+      "22 de dezembro. A Nintendo mostra as primeiras imagens do filme de The Legend of Zelda, que estreia em 30 de abril de 2027.",
+      "23 de dezembro. Começa o recesso do Congresso. Até a volta, só uma comissão representativa, com poderes limitados, funciona.",
+      "24 de dezembro. Começa a trégua de Natal entre Rússia e Ucrânia, prevista para os dias 24 e 25. Outras duas pausas estão marcadas para o Ano Novo e o Natal ortodoxo.",
+      "5 de janeiro. Posse de Lula para o novo mandato.",
+      "1º de fevereiro. Tomam posse os deputados e senadores eleitos em 2026. A Câmara elege seu presidente, e o Senado escolhe o seu entre Davi Alcolumbre, Rogério Marinho e Tereza Cristina; são necessários 41 dos 81 votos."
+    ],
+    "fontes": [
+      {
+        "nome": "The Philadelphia Inquirer",
+        "url": "https://www.inquirer.com/news/nation-world/israel-prime-minister-eisenkot-trump-meeting-florida-20261213.html"
+      },
+      {
+        "nome": "Game Informer",
+        "url": "https://gameinformer.com/2026/12/18/the-first-footage-of-legend-of-zelda-movie-will-premiere-in-a-nintendo-direct-next-week"
+      },
+      {
+        "nome": "Midiamax",
+        "url": "https://midiamax.com.br/politica/2026/congresso-entra-recesso-dia-23-apos-aprovacao-ajuste-fiscal/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/mundo/lideres-europeus-cobram-cessar-fogo-na-energia-e-adiam-novo-auxilio-a-ucrania/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/lula-confirma-marcio-elias-rosa-para-o-comando-do-ministerio-da-defesa/"
+      }
+    ]
+  },
+  "tecnologia": [
+    {
+      "secao": "Internet",
+      "titulo": "Google passa a pedir login para mostrar resultados além da terceira página de busca",
+      "linhaFina": "Quem pesquisa sem estar conectado a uma conta vê no máximo 30 resultados; ferramentas que acompanham posições no buscador ficaram sem parte dos dados",
+      "resumo": "O Google começou a pedir que o usuário entre na conta para ver a quarta página de resultados em diante. Quem busca sem login fica limitado a cerca de 30 resultados. Empresas que monitoram o buscador relatam falhas. O Google não comentou.",
+      "texto": [
+        "O Google passou a exigir login para quem quer ver a quarta página de resultados de uma busca em diante. A mudança começou na quarta-feira (16), segundo o site especializado Search Engine Roundtable e a empresa DataForSEO, que vende dados do buscador.",
+        "Quem pesquisa sem estar conectado a uma conta continua vendo as três primeiras páginas, ou cerca de 30 resultados. Ao tentar avançar, recebe o aviso para entrar na conta e provar que é humano. O Google não se pronunciou sobre a mudança, e não está claro se ela vale para todos os países.",
+        "A maioria das pessoas raramente passa da primeira página, mas o efeito foi imediato para as ferramentas que acompanham a posição de sites no buscador. Segundo o Search Engine Roundtable, serviços como Ahrefs, Accuranker e Keyword.com passaram a medir só as 30 primeiras posições; acima disso, repetem o último dado coletado. A Semrush chegou a pausar uma de suas ferramentas e retomou parte dela na quinta-feira (17).",
+        "O site avalia que o alvo principal são os robôs que copiam páginas de resultados em grande escala, inclusive para alimentar sistemas de inteligência artificial. O Google vinha testando esse pedido de login desde agosto, quando a verificação aparecia só para alguns usuários, segundo o Search Engine Land. A versão para celular, por enquanto, não foi afetada."
+      ],
+      "fontes": [
+        {
+          "nome": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html"
+        },
+        {
+          "nome": "Momentic",
+          "url": "https://momenticmarketing.com/seo-news/1797435824-412879"
+        },
+        {
+          "nome": "Search Engine Land",
+          "url": "https://searchengineland.com/google-search-testing-forcing-searchers-to-sign-in-to-get-more-search-results-484223"
+        }
+      ]
+    }
+  ],
+  "negocios": [
+    {
+      "secao": "Varejo",
+      "titulo": "Carrefour deixa 82 lojas abertas 144 horas sem parar e parcela a ceia em até cinco vezes",
+      "linhaFina": "Maratona vai de sexta (18) a quarta (23); nas vésperas de Natal e de Ano-Novo, os hipermercados fecham às 18h",
+      "resumo": "O Carrefour vai manter 82 lojas abertas sem interrupção de 18 a 23 de dezembro. Clientes com cartão do banco da rede podem parcelar alimentos da ceia em até cinco vezes. A empresa não informou se há juros.",
+      "texto": [
+        "O Carrefour vai deixar 82 lojas abertas por 144 horas seguidas, de sexta-feira (18) a quarta-feira (23), incluindo as madrugadas. São 46 hipermercados e 36 lojas do formato Carrefour Express, segundo a Exame e a NSC Total.",
+        "Quem tem cartão do Banco Carrefour, com as bandeiras Carrefour, Sam's Club e Atacadão, poderá parcelar compras de alimentos, incluindo os itens da ceia, em até cinco vezes. Eletroeletrônicos podem ser divididos em até 15 vezes. A empresa não informou se todas as modalidades serão sem juros.",
+        "Nas vésperas de Natal (24) e de Ano-Novo (31), os hipermercados fecham às 18h, e a maior parte das lojas Express funciona até as 19h. Os clubes do Sam's Club ficam abertos até as 22h de segunda (21) a quarta (23) e fecham às 18h no dia 24 e às 17h no dia 31. Os horários de 25 de dezembro e de 1º de janeiro não foram divulgados.",
+        "O grupo é o maior do setor supermercadista no país, com faturamento de R$ 123,6 bilhões em 2025, segundo o ranking da Abras, à frente de Assaí e Grupo Mateus. Segundo a Exame, a rede espera aumentar em mais de 20% o volume de produtos e de ações promocionais em relação ao Natal passado."
+      ],
+      "fontes": [
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/negocios/maior-supermercado-do-brasil-parcela-a-ceia-e-tera-lojas-abertas-por-144-horas-seguidas-no-natal/"
+        },
+        {
+          "nome": "NSC Total",
+          "url": "https://www.nsctotal.com.br/economia/rede-de-supermercados-com-mais-de-15-lojas-em-sc-parcela-ceia-em-ate-5-vezes-e-tera-funcionamento-especial-no-natal"
+        }
+      ]
+    }
+  ],
+  "marketing": [
+    {
+      "secao": "Publicidade",
+      "titulo": "Johnnie Walker leva o Réveillon a oito destinos de praia e promete reenviar cartas aos participantes em 2027",
+      "linhaFina": "A marca da Diageo terá jantares, bares e show de drones de Trancoso a Punta del Este, com o rótulo Gold Label como protagonista",
+      "resumo": "A Johnnie Walker vai patrocinar festas de Réveillon em sete destinos do Nordeste e em Punta del Este, no Uruguai. A campanha convida o público a escrever cartas para si mesmo, que serão reenviadas em dezembro de 2027.",
+      "texto": [
+        "A Johnnie Walker, marca de uísque da Diageo, vai patrocinar festas de Réveillon em oito destinos de praia. São eles Punta del Este, no Uruguai, e Preá (CE), Trancoso, Caraíva e Barra Grande (BA), Carneiros, Recife e Maracaípe (PE), segundo a Exame e o site Vivente Andante, que publicaram a campanha na sexta-feira (18).",
+        "O rótulo Gold Label é o protagonista. Em Trancoso, haverá um jantar num hotel-boutique; em Punta del Este, festas com a incorporadora JHSF; no Recife, um show de drones na virada. Nos outros destinos, a marca terá bares e ativações ao pôr do sol. As agências Haute e Hush, do grupo UmaUma, cuidam de parte das ações.",
+        "A campanha, chamada Primeiro Passo, também convida o consumidor a escrever uma carta para si mesmo, com planos para o ano novo. As cartas serão reenviadas em dezembro de 2027. A participação é presencial em três destinos ou pela internet. A ideia se apoia numa pesquisa encomendada pela marca à OnTheGo: 82,1% dos entrevistados disseram já ter interrompido algum plano e recomeçado. O tamanho da amostra não foi divulgado.",
+        "Segundo Guilherme Martins, vice-presidente de marketing da Diageo Brasil, a meta é reforçar a ligação da marca com o consumidor na virada do ano."
+      ],
+      "fontes": [
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/marketing/de-trancoso-a-punta-del-este-johnnie-walker-foca-em-destinos-de-luxo-no-reveillon-2027/"
+        },
+        {
+          "nome": "Vivente Andante",
+          "url": "https://viventeandante.com/johnnie-walker-reveillon-cartas-para-o-futuro/"
+        }
+      ]
+    }
+  ],
+  "moda": [
+    {
+      "secao": "Perfumaria",
+      "titulo": "Chanel transforma em perfume o convento onde Coco cresceu num orfanato",
+      "linhaFina": "Aubazine, o 20º perfume da linha Les Exclusifs, chega às lojas em 5 de janeiro; no Reino Unido, o frasco de 75 ml custa 240 libras, perto de R$ 1.780",
+      "resumo": "A Chanel vai lançar em janeiro o perfume Aubazine, inspirado na abadia francesa onde Gabrielle Chanel viveu num orfanato a partir dos 11 anos. A fragrância tem cedro, rosa, pimenta-rosa e tomilho. O preço no Brasil não foi anunciado.",
+      "texto": [
+        "A Chanel vai lançar em 5 de janeiro o perfume Aubazine, inspirado na abadia onde Gabrielle Chanel, a Coco, viveu num orfanato na infância. É o 20º perfume da linha Les Exclusifs, segundo a Exame e o site especializado Fragrantica.",
+        "No Reino Unido, o frasco de 75 ml custa 240 libras, o equivalente a cerca de R$ 1.780 pela conversão da Exame. O preço oficial no Brasil ainda não foi divulgado.",
+        "A fórmula é de Olivier Polge, perfumista-chefe da marca desde 2015, que levou três anos para chegar a ela. O cedro é a base, acompanhado de rosa, pimenta-rosa, especiarias e tomilho. \"Eu sabia que Aubazine precisaria virar um perfume um dia\", disse Polge ao Financial Times, segundo as duas publicações.",
+        "A Abadia de Aubazine é um mosteiro cisterciense do século 12, na região de Corrèze, no centro da França. Gabrielle Chanel chegou ali em 1895, aos 11 anos, depois da morte da mãe, e ficou aos cuidados das freiras com as irmãs. Foi no orfanato que aprendeu a costurar. Segundo a Exame, elementos do mosteiro, como os vitrais, as estrelas de cinco pontas e a escadaria, reaparecem depois na história da marca, inclusive na casa de veraneio La Pausa, que ela construiu no fim dos anos 1920."
+      ],
+      "fontes": [
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/casual/chanel-transforma-o-convento-onde-sua-fundadora-cresceu-em-perfume/"
+        },
+        {
+          "nome": "Fragrantica",
+          "url": "https://www.fragrantica.com/news/Chanel-Aubazine-A-Return-to-the-Origins-26851.html"
+        }
+      ]
+    }
+  ],
+  "filosofia": [],
+  "capaOrdem": [
+    "politica-1",
+    "destaque-1",
+    "politica-2",
+    "mundo-1",
+    "destaque-2"
+  ]
+}
