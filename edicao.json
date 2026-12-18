@@ -116,12 +116,12 @@
       "politica-1"
     ],
     "imagem": {
-      "arquivo": "img/ed-2026-12-18/manchete.jpg",
-      "legenda": "Deltan Dallagnol discursa no Plenário da Câmara dos Deputados, em foto de arquivo de março de 2023.",
-      "credito": "Pablo Valadares/Câmara dos Deputados",
-      "origem": "https://www.camara.leg.br/noticias/962585-tse-declara-perda-de-mandato-do-deputado-deltan-dallagnol/",
-      "licenca": "https://www2.camara.leg.br/comunicacao/assessoria-de-imprensa/guia-para-jornalistas/noticias-e-fotografias",
-      "rotuloLicenca": "Reprodução autorizada com crédito"
+      "arquivo": "img/ed-2026-12-18/manchete-deltan.jpg",
+      "legenda": "Deltan Dallagnol em entrevista na Câmara, em 17 de maio de 2023, depois de o TSE cassar seu mandato de deputado. Foto de arquivo.",
+      "credito": "Bruno Spada/Câmara dos Deputados",
+      "origem": "https://commons.wikimedia.org/wiki/File:Coletiva_do_dep._Deltan_Dallagnol_(PODE_-_PR)_no_sal%C3%A3o_verde.img20230517165238558.jpg",
+      "licenca": "https://creativecommons.org/licenses/by/3.0/",
+      "rotuloLicenca": "CC BY 3.0"
     },
     "ilustracoes": [
       {
@@ -491,10 +491,12 @@
         "destaque-2"
       ],
       "imagem": {
-        "arquivo": "img/ed-2026-12-18/destaque-3.jpg",
-        "legenda": "Trabalhadoras em linha de montagem, em foto de arquivo.",
-        "credito": "Agência Brasil, via A Crítica",
-        "origem": "https://www.acritica.com/geral/mulheres-s-o-apenas-27-da-forca-de-trabalho-do-pim-1.385907"
+        "arquivo": "img/ed-2026-12-18/destaque-3-aprendizes.jpg",
+        "legenda": "Jovens aprendizes em visita à Biblioteca do Senado, em Brasília, em foto de arquivo de 2015.",
+        "credito": "Geraldo Magela/Agência Senado",
+        "origem": "https://commons.wikimedia.org/wiki/File:Programa_Jovem_Aprendiz_(16296122650).jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
       }
     }
   ],
@@ -734,11 +736,12 @@
         "negocios-1"
       ],
       "imagem": {
-        "arquivo": "img/ed-2026-12-18/politica-3.jpg",
-        "legenda": "Lula discursa na solenidade de diplomação do presidente e do vice-presidente eleitos, no Tribunal Superior Eleitoral, em 10 de dezembro de 2026.",
-        "credito": "Leobark Rodrigues/TSE",
-        "origem": "https://www.flickr.com/photo.gne?id=55700630307",
-        "rotuloLicenca": "Reprodução autorizada com crédito"
+        "arquivo": "img/ed-2026-12-18/politica-3-rosa.jpg",
+        "legenda": "Márcio Elias Rosa, escolhido por Lula para o Ministério da Defesa, em foto de arquivo de 2018.",
+        "credito": "José Francisco Pacóla/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:M%C3%A1rcio_Fernando_Elias_Rosa.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
       }
     },
     {
@@ -1187,11 +1190,12 @@
         }
       },
       "imagem": {
-        "arquivo": "img/ed-2026-12-18/cultura-1.jpg",
-        "legenda": "Captura de GTA VI divulgada pela Rockstar Games",
-        "credito": "Divulgação/Rockstar Games",
-        "origem": "https://www.rockstargames.com/VI/media/screenshots",
-        "rotuloLicenca": "Material promocional oficial"
+        "arquivo": "img/ed-2026-12-18/cultura-1-loja.jpg",
+        "legenda": "Loja de videogames nos Estados Unidos, em foto de arquivo.",
+        "credito": "Dan Keck/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:GameStop_interior_2019.jpg",
+        "licenca": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "rotuloLicenca": "Domínio público (CC0)"
       }
     }
   ],
