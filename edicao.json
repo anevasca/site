@@ -121,10 +121,12 @@
       }
     },
     "imagem": {
-      "arquivo": "img/ed-2026-12-19/manchete.jpg",
-      "legenda": "André Mendonça, relator do caso Master no STF, durante sessão plenária extraordinária em 15 de setembro de 2026, em foto de arquivo.",
-      "credito": "Alejandro Zambrana/STF",
-      "origem": "https://www.flickr.com/photos/supremotribunalfederal/55530621830/"
+      "arquivo": "img/ed-2026-12-19/manchete-ibaneis.jpg",
+      "legenda": "O ex-governador do Distrito Federal Ibaneis Rocha, em foto de arquivo.",
+      "credito": "Renato Alves/Agência Brasília",
+      "origem": "https://commons.wikimedia.org/wiki/File:Boneco_Governador_Ibaneis_Rocha_(52592177040).jpg",
+      "licenca": "https://creativecommons.org/licenses/by/2.0/",
+      "rotuloLicenca": "CC BY 2.0"
     }
   },
   "editorial": {
@@ -472,12 +474,12 @@
         }
       ],
       "imagem": {
-        "arquivo": "img/ed-2026-12-19/politica-1.jpg",
-        "legenda": "O presidente do STF, Edson Fachin, durante sessão plenária em 28 de outubro de 2026, em foto de arquivo.",
-        "credito": "Victor Piemonte/STF",
-        "origem": "https://www.flickr.com/photos/supremotribunalfederal/55618191004/",
-        "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "rotuloLicenca": "Domínio público"
+        "arquivo": "img/ed-2026-12-19/politica-1-fachin.jpg",
+        "legenda": "O presidente do STF, Edson Fachin, no plenário da Corte, em foto de arquivo.",
+        "credito": "Antonio Cruz/Agência Brasil",
+        "origem": "https://commons.wikimedia.org/wiki/File:Edson_Fachin.jpg",
+        "licenca": "https://creativecommons.org/licenses/by/3.0/br/",
+        "rotuloLicenca": "CC BY 3.0 BR"
       }
     },
     {
@@ -636,9 +638,12 @@
         }
       ],
       "imagem": {
-        "arquivo": "img/ed-2026-12-19/politica-3.jpg",
-        "legenda": "O deputado Nikolas Ferreira (PL-MG) discursa no plenário da Câmara, em foto de arquivo.",
-        "credito": "Pablo Valadares/Câmara dos Deputados"
+        "arquivo": "img/ed-2026-12-19/politica-3-nikolas.jpg",
+        "legenda": "O deputado Nikolas Ferreira (PL-MG) discursa no plenário da Câmara, em foto de arquivo de 14 de julho de 2026.",
+        "credito": "Kayo Magalhães/Câmara dos Deputados",
+        "origem": "https://commons.wikimedia.org/wiki/File:14.07.2026_-_Nikolas_Ferreira.jpg",
+        "licenca": "https://creativecommons.org/licenses/by/3.0/",
+        "rotuloLicenca": "CC BY 3.0"
       }
     },
     {
@@ -688,7 +693,15 @@
           "nome": "NSC Total",
           "url": "https://www.nsctotal.com.br/politica/delator-do-caso-master-acusa-jaques-wagner-de-receber-propina-mensal-senador-nega"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-19/politica-4.jpg",
+        "legenda": "O senador Jaques Wagner (PT-BA), sentado, à esquerda, no plenário do Senado, em foto de arquivo.",
+        "credito": "Roque de Sá/Agência Senado",
+        "origem": "https://commons.wikimedia.org/wiki/File:Plen%C3%A1rio_do_Senado_(33698436898).jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0 (recortada)"
+      }
     }
   ],
   "mundo": [
@@ -874,12 +887,12 @@
         }
       },
       "imagem": {
-        "arquivo": "img/ed-2026-12-19/mundo-2.jpg",
-        "legenda": "O primeiro-ministro de Israel, Gadi Eisenkot, em retrato divulgado por sua assessoria, em foto de arquivo de 7 de junho de 2026.",
-        "credito": "Yahav Trudler – Yahav Studio",
-        "origem": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2.jpg",
-        "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "rotuloLicenca": "CC BY-SA 3.0"
+        "arquivo": "img/ed-2026-12-19/mundo-2-monusco.jpg",
+        "legenda": "Capacetes-azuis nepaleses em encontro com mulheres de Gina, na República Democrática do Congo, em 2022, em foto de arquivo. A imagem não mostra o episódio na Síria.",
+        "credito": "MONUSCO/Force (MONUSCO Photos)",
+        "origem": "https://commons.wikimedia.org/wiki/File:MONUSCO%27s_Nepalese_peacekeepers%27_female_engagement_team_in_Gina_DRC_6_JUILLET_2022.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "rotuloLicenca": "CC BY-SA 2.0 (redimensionada)"
       }
     },
     {
@@ -956,6 +969,14 @@
           "nome": "Brussels Signal",
           "url": "https://brusselssignal.eu/2026/12/german-states-push-afd-ban-review-as-party-tops-national-polls/"
         }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-19/mundo-3.jpg",
+        "legenda": "Alice Weidel, líder nacional da AfD, discursa na CPAC Hungria, em foto de arquivo.",
+        "credito": "Elekes Andor/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:Alice_Weidel_at_CPAC_Hungary.jpg",
+        "licenca": "https://creativecommons.org/licenses/by/4.0/",
+        "rotuloLicenca": "CC BY 4.0 (recortada)"
       }
     },
     {
@@ -1043,6 +1064,14 @@
           "nome": "Revista Oeste",
           "url": "https://revistaoeste.com/mundo/tribunal-de-haia-divulga-mandados-de-prisao-contra-2-aliados-de-maduro/"
         }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-19/mundo-4.jpg",
+        "legenda": "Sede do Tribunal Penal Internacional em Haia, nos Países Baixos, em foto de arquivo de 2024.",
+        "credito": "Tony Webster/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:The_International_Criminal_Court_(ICC)_in_The_Hague.jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
       }
     }
   ],
