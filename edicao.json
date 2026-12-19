@@ -26,9 +26,9 @@
   ],
   "manchete": {
     "secao": "STF",
-    "titulo": "Tagliaferro pega 11 anos e 4 meses no STF com Moraes de relator, mas Itália já barrou extradição",
+    "titulo": "Tagliaferro é condenado a 11 anos e 4 meses no STF com Moraes de relator, mas Itália já barrou extradição",
     "linhaFina": "Ex-assessor que vazou mensagens do gabinete de Moraes no TSE é condenado por quatro crimes; Cármen Lúcia diverge em um, e a defesa diz que o ministro julgou causa própria",
-    "resumo": "O Supremo condenou Eduardo Tagliaferro, ex-assessor de Alexandre de Moraes no TSE, a 11 anos e 4 meses de prisão pelo vazamento de mensagens do gabinete. Moraes foi o relator. Tagliaferro mora na Itália, que já negou de forma definitiva entregá-lo ao Brasil.",
+    "resumo": "O Supremo condenou Eduardo Tagliaferro, ex-assessor de Alexandre de Moraes no TSE, a 11 anos e 4 meses de prisão pelo vazamento de mensagens do gabinete. Os crimes são violação de sigilo funcional, coação no curso do processo, embaraço a investigação e tentativa de abolição violenta do Estado de Direito. Moraes foi o relator. Tagliaferro mora na Itália, que já negou de forma definitiva entregá-lo ao Brasil.",
     "texto": [
       "O Supremo Tribunal Federal (STF) condenou Eduardo Tagliaferro, ex-assessor de Alexandre de Moraes no Tribunal Superior Eleitoral, a 11 anos e 4 meses de prisão.",
       "O julgamento, na Primeira Turma, terminou na sexta-feira (18), no plenário virtual, com Moraes como relator. Tagliaferro mora na Itália, e a Justiça italiana já se recusou a entregá-lo ao Brasil. Em 10 de dezembro, segundo a Revista Oeste, a Corte de Cassação italiana declarou inadmissível o recurso da Procuradoria de Catanzaro, o que tornou definitiva a negativa de extradição.",
@@ -40,7 +40,7 @@
       "## Penas, regime e multa",
       "A maior fatia da pena vem da tentativa de abolição violenta do Estado Democrático de Direito: 5 anos e 4 meses, segundo a Gazeta do Povo. O total de 11 anos e 4 meses soma 10 anos e 8 meses de reclusão e 8 meses de detenção, de acordo com o voto descrito pelo Metrópoles.",
       "Segundo a Gazeta, a violação de sigilo funcional responde por 5,9% da pena. Aplicado aos 136 meses do total, isso dá cerca de 8 meses, pela conta da Nevasca. Os 5 anos e 4 meses restantes ficam com a coação e o embaraço à investigação. As reportagens consultadas não informam como esse tempo se divide entre os dois crimes.",
-      "O voto fixa regime inicial fechado para a reclusão e aberto para a detenção. Há ainda multa de 80 dias-multa, cada um no valor de um salário mínimo. A Gazeta estimou o total em cerca de R$ 121,4 mil, com base no salário mínimo de 2025. Moraes também mandou comunicar a condenação à Justiça Eleitoral, para aplicação da Lei da Ficha Limpa, que torna inelegível quem é condenado por órgão colegiado.",
+      "O voto fixa regime inicial fechado para a reclusão e aberto para a detenção. Há ainda multa de 80 dias-multa, cada um no valor de um salário mínimo. A Gazeta estimou o total em cerca de R$ 121,4 mil, com base no salário mínimo de 2025, de R$ 1.518 (80 vezes esse valor dão R$ 121.440). O Metrópoles também registra os 80 dias-multa de um salário mínimo cada, mas nenhuma das fontes informa qual salário mínimo o tribunal vai adotar no cálculo final, por isso o valor é uma estimativa. Moraes também mandou comunicar a condenação à Justiça Eleitoral, para aplicação da Lei da Ficha Limpa, que torna inelegível quem é condenado por órgão colegiado.",
       "## O que foi vazado",
       "Tagliaferro chefiou a Assessoria Especial de Enfrentamento à Desinformação (AEED) do TSE de agosto de 2022 a maio de 2023, quando Moraes presidia o tribunal. Segundo o Estadão Conteúdo, ele foi exonerado em maio de 2023, depois de ser preso em flagrante em Caieiras, na Grande São Paulo, num caso de violência doméstica.",
       "De acordo com a PGR, entre 2023 e 2024 ele repassou à imprensa informações sigilosas a que tinha acesso pelo cargo, entre elas conversas privadas de funcionários dos gabinetes de Moraes no STF e no TSE. O caso ganhou corpo em agosto de 2024, quando a Folha de S.Paulo publicou diálogos de servidores da AEED.",
@@ -157,14 +157,14 @@
   "destaques": [
     {
       "secao": "Contas públicas",
-      "titulo": "Governo arrecada recorde de R$ 253,9 bilhões em novembro, e Tesouro prevê dívida de pelo menos R$ 10,9 trilhões em 2027",
-      "linhaFina": "No ano, a arrecadação já chega a quase R$ 2,9 trilhões; mesmo assim, as contas do governo devem fechar 2026 no vermelho, e o Tesouro terá de levantar R$ 2,17 trilhões no mercado no ano que vem",
+      "titulo": "Governo arrecada recorde de R$ 253,9 bilhões em novembro, e Tesouro prevê dívida de R$ 10,9 trilhões a R$ 11,5 trilhões em 2027",
+      "linhaFina": "No ano, a arrecadação já chega a quase R$ 2,9 trilhões, em valores nominais; mesmo assim, as contas do governo devem fechar 2026 no vermelho, e o Tesouro terá de levantar R$ 2,17 trilhões no mercado no ano que vem",
       "resumo": "A Receita Federal arrecadou R$ 253,9 bilhões em novembro, o maior valor para o mês desde 1995. Petróleo caro, pagamentos extras de empresas e impostos mais altos ajudaram. No mesmo dia, o Tesouro informou que a dívida pública deve fechar 2027 entre R$ 10,9 trilhões e R$ 11,5 trilhões.",
-      "porQueImporta": "Parte do recorde veio de receitas que não se repetem: sem os pagamentos extraordinários e as mudanças na lei, as receitas da Receita teriam crescido 2,81% em novembro, e não 7,97%. Do outro lado, o Tesouro precisa refinanciar R$ 2,17 trilhões em 2027, mais da metade em títulos ligados à Selic, e a dívida deve subir pelo menos cerca de R$ 1 trilhão.",
+      "porQueImporta": "Parte do recorde veio de receitas que não se repetem: sem os pagamentos extraordinários e as mudanças na lei, as receitas da Receita teriam crescido 2,81% em novembro, e não 7,97%. Do outro lado, o Tesouro precisa refinanciar R$ 2,17 trilhões em 2027, mais da metade em títulos ligados à Selic, e a dívida deve fechar 2027 entre R$ 10,9 trilhões e R$ 11,5 trilhões, alta de cerca de R$ 1 trilhão a R$ 1,6 trilhão.",
       "texto": [
-        "A arrecadação federal somou R$ 253,9 bilhões em novembro, recorde para o mês, informou a Receita Federal na sexta-feira (18).",
+        "A arrecadação federal somou R$ 253,9 bilhões em novembro, em valores nominais, recorde para o mês, informou a Receita Federal na sexta-feira (18).",
         "O recorde dividiu o dia com outra conta. No Plano Anual de Financiamento, divulgado também na sexta, o Tesouro Nacional projeta que a dívida pública federal termine 2027 entre R$ 10,9 trilhões e R$ 11,5 trilhões, acima dos R$ 9,9 trilhões previstos para o fim deste ano.",
-        "O valor arrecadado é o maior para novembro desde o início da série, em 1995. Na comparação com novembro de 2025, a arrecadação cresceu 6,84% acima da inflação. De janeiro a novembro, o governo recolheu R$ 2,899 trilhões, alta real de 6,99% e também recorde para os 11 primeiros meses, segundo a Agência Brasil e o SBT News. Em valores corrigidos pela inflação, a Gazeta do Povo registra R$ 2,94 trilhões no período.",
+        "O valor arrecadado é o maior para novembro desde o início da série, em 1995. Na comparação com novembro de 2025, a arrecadação cresceu 6,84% acima da inflação. De janeiro a novembro, o governo recolheu R$ 2,899 trilhões em valores nominais, segundo a Agência Brasil e o SBT News. Corrigido pela inflação, o total do período é de R$ 2,94 trilhões, segundo a Gazeta do Povo. Descontada a inflação, a alta foi de 6,99%, também recorde para os 11 primeiros meses.",
         "Em valores nominais, o total de 2026 já supera os R$ 2,887 trilhões arrecadados em todo o ano passado, aponta o SBT News. Descontada a inflação, porém, o recorde anual de 2025 ainda não foi batido, e falta entrar a arrecadação de dezembro.",
         "## O que puxou o resultado",
         "Só as receitas administradas pela própria Receita somaram R$ 242,6 bilhões em novembro, alta real de 7,97%. Parte desse dinheiro não deve se repetir. Os fatores não recorrentes e as mudanças na legislação renderam R$ 11,6 bilhões no mês.",
@@ -178,7 +178,7 @@
         "Mesmo com o recorde, o governo deve terminar o ano com as contas no negativo, segundo a Gazeta do Povo. A meta fiscal de 2026 é um saldo positivo de 0,25% do Produto Interno Bruto, cerca de R$ 34,3 bilhões, mas as regras permitem tirar do cálculo oficial algumas despesas, como parte dos precatórios, as dívidas da União reconhecidas pela Justiça.",
         "Com esses descontos, a meta pode ser cumprida no papel enquanto as contas fecham no negativo. A projeção citada pelo jornal é de déficit de R$ 23,3 bilhões neste ano. Se o número se confirmar, o governo Lula terá fechado no vermelho todos os anos do terceiro mandato, segundo o jornal.",
         "## A conta da dívida",
-        "Do lado da dívida, para chegar à faixa de R$ 10,9 trilhões a R$ 11,5 trilhões, a dívida federal precisa crescer de 10,1% a 16,2% em 2027. Mesmo no piso, o aumento é de cerca de R$ 1 trilhão. O teto da faixa considera piora nas condições da economia e do mercado, com financiamento mais caro e mais emissões de títulos.",
+        "Do lado da dívida, para chegar à faixa de R$ 10,9 trilhões a R$ 11,5 trilhões, a dívida federal precisa crescer de 10,1% a 16,2% em 2027. Sobre os R$ 9,9 trilhões previstos para o fim de 2026, isso significa um aumento de cerca de R$ 1 trilhão, no piso, a cerca de R$ 1,6 trilhão, no teto, pela conta da Nevasca. O teto da faixa considera piora nas condições da economia e do mercado, com financiamento mais caro e mais emissões de títulos.",
         "O Tesouro estima que precisará de R$ 2,17 trilhões para cobrir as necessidades de financiamento do ano que vem. O valor é R$ 494 bilhões maior que o previsto para 2026, de R$ 1,677 trilhão, segundo a Exame. A maior parte, R$ 2,05 trilhões, é de títulos da dívida interna que vencem nas mãos do mercado.",
         "Mais da metade desses vencimentos, R$ 1,18 trilhão, está em Letras Financeiras do Tesouro, os papéis que pagam a taxa Selic. Eles se concentram em dois meses: R$ 615,3 bilhões vencem em março e R$ 567,2 bilhões em setembro. Para enfrentar esses picos, o Tesouro tem uma reserva de R$ 1,22 trilhão, suficiente para 6,6 meses de vencimentos e encargos.",
         "O plano prevê reduzir o peso da Selic na dívida, de 51,3% no fim de 2026 para uma faixa de 47% a 51% no fim de 2027. Os títulos prefixados e os corrigidos pela inflação devem ficar, cada um, entre 22% e 26% do total, e os ligados ao câmbio, entre 3% e 7%. O documento afirma que a \"consolidação fiscal mostra-se, assim, condição necessária\" para melhorar a composição e alongar os prazos.",
@@ -252,8 +252,8 @@
     },
     {
       "secao": "Banco Central",
-      "titulo": "BC trava em R$ 7 mil o uso do dinheiro recebido à noite e no fim de semana para frear golpes",
-      "linhaFina": "A partir de março de 2027, o que passar do limite só poderá ser movimentado às 6h do dia útil seguinte; para empresas, o teto é de R$ 30 mil",
+      "titulo": "BC limita a R$ 7 mil o uso do dinheiro que entra na conta à noite e no fim de semana; o saldo anterior fica livre",
+      "linhaFina": "A trava vale só para o que for recebido nesses períodos, a partir de março de 2027: o excedente fica disponível às 6h do dia útil seguinte; para empresas, o teto é de R$ 30 mil",
       "resumo": "O Banco Central vai limitar o uso do dinheiro que cai na conta entre 20h e 6h, nos fins de semana e nos feriados. Pessoas físicas poderão movimentar até R$ 7 mil desse valor; empresas, até R$ 30 mil. O resto fica liberado às 6h do dia útil seguinte. A regra vale a partir de 1º de março.",
       "porQueImporta": "A nova regra mexe com quem recebe: quem vender um bem ou receber um valor alto num sábado ou à noite pode ter parte do dinheiro travado até o próximo dia útil. O limite pode ser ampliado, mas o banco decide caso a caso, depois de avaliar o risco do cliente.",
       "texto": [
@@ -339,12 +339,12 @@
     {
       "secao": "BRB",
       "titulo": "Fux homologa socorro ao BRB com R$ 3 bilhões da Caixa, e o DF põe suas receitas como garantia",
-      "linhaFina": "Nova estatal do governo distrital vai herdar R$ 24 bilhões em obrigações e os ativos ligados ao Master; a União fica fora da conta, e o acordo ainda depende da adesão dos tribunais da Bahia e do DF",
-      "resumo": "O ministro Luiz Fux, do STF, homologou na sexta-feira o acordo para salvar o BRB, o banco do Distrito Federal. A Caixa empresta R$ 3 bilhões, e uma nova estatal assume os ativos ligados ao Banco Master. O acordo afasta qualquer obrigação financeira da União. Se faltar dinheiro, o DF dá como garantia repasses federais.",
+      "linhaFina": "Nova estatal do governo distrital vai herdar R$ 24 bilhões em obrigações e os ativos ligados ao Master; o texto afasta obrigação financeira da União, embora o empréstimo seja da Caixa, e os tribunais da Bahia e do DF ainda não aderiram",
+      "resumo": "O ministro Luiz Fux, do STF, homologou na sexta-feira o acordo para salvar o BRB, o banco do Distrito Federal. A Caixa empresta R$ 3 bilhões, e uma nova estatal assume os ativos ligados ao Banco Master. O texto afasta obrigação financeira da União, mas o empréstimo é de um banco federal, e a garantia são repasses federais do DF.",
       "porQueImporta": "O acordo mantém o BRB público e tira do balanço do banco os ativos ligados ao Master, mas a conta passa para o governo do DF, que entra com aportes, dividendos e, se preciso, repasses federais como garantia. A execução ainda depende de tribunais que guardam depósitos judiciais no banco, e o TJDFT não havia respondido.",
       "texto": [
         "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), homologou na sexta-feira (18) o acordo para socorrer o BRB, o Banco de Brasília.",
-        "O acerto foi fechado entre a União e o Governo do Distrito Federal (GDF). Por ele, a Caixa Econômica Federal empresta R$ 3 bilhões ao banco distrital, e uma nova empresa pública do DF assume os ativos ligados ao Banco Master e cerca de R$ 24 bilhões em obrigações. A União não assume nenhuma parte da conta. O plano ainda depende da adesão de cinco tribunais de Justiça, e o do Distrito Federal não havia respondido.",
+        "O acerto foi fechado entre a União e o Governo do Distrito Federal (GDF). Por ele, a Caixa Econômica Federal empresta R$ 3 bilhões ao banco distrital, e uma nova empresa pública do DF assume os ativos ligados ao Banco Master e cerca de R$ 24 bilhões em obrigações. O texto homologado afasta obrigação financeira da União, embora o dinheiro venha da Caixa, banco federal, e as garantias sejam repasses federais que pertencem ao DF. O plano ainda depende da adesão dos tribunais de Justiça da Bahia, que pediu mais prazo, e do Distrito Federal, que não respondeu; Alagoas, Maranhão e Paraíba já aderiram.",
         "O BRB continua público e sob controle do governo distrital. A federalização do banco fica afastada por ora, segundo a Agência Brasil.",
         "## Como funciona o socorro",
         "A ideia é separar o BRB em duas partes. A parte considerada saudável segue como banco. A outra vai para uma estatal não financeira que o governo do DF vai criar.",
@@ -399,11 +399,11 @@
   "politica": [
     {
       "secao": "Planalto",
-      "titulo": "Lula chama de “quase que um assalto” os R$ 68,7 bilhões em emendas e prevê a primeira briga do novo mandato",
+      "titulo": "Lula chama de “quase que um assalto” os R$ 68,7 bilhões ligados a emendas e prevê a primeira briga do novo mandato",
       "linhaFina": "O valor reservado aos parlamentares no Orçamento de 2027 é o maior desde 2014; segundo a Revista Oeste, o próprio governo pagou mais de R$ 32 bilhões em emendas em 2026 e já soltou verba em dias de votação",
-      "resumo": "Lula chamou de quase um assalto os 68,7 bilhões de reais em emendas parlamentares do Orçamento de 2027. O governo queria cortar 30% dessas verbas, e o Congresso aprovou um valor recorde. O texto vai agora à sanção, e o presidente disse que essa pode ser a primeira briga do novo mandato.",
+      "resumo": "Lula chamou de quase um assalto os 68,7 bilhões de reais ligados a emendas no Orçamento de 2027. Desse total, 57,4 bilhões são emendas parlamentares, e 11,3 bilhões ficam com o governo, com influência dos parlamentares. O governo queria cortar 30% dessas verbas, e o Congresso aprovou um valor recorde. O texto vai agora à sanção, e o presidente disse que essa pode ser a primeira briga do novo mandato.",
       "texto": [
-        "O presidente Lula (PT) chamou de “quase que um assalto” os R$ 68,7 bilhões reservados a emendas parlamentares no Orçamento de 2027.",
+        "O presidente Lula (PT) chamou de “quase que um assalto” os R$ 68,7 bilhões ligados a emendas no Orçamento de 2027. Desse total, R$ 57,4 bilhões são emendas parlamentares, e R$ 11,3 bilhões ficam sob gestão do Executivo.",
         "O Congresso aprovou o texto na quinta-feira (17), e a fala ocorreu na noite de sexta-feira (18), na sede do Sindicato dos Metalúrgicos do ABC, em São Bernardo do Campo (SP), durante o ato de filiação do ministro Guilherme Boulos e da deputada Erika Hilton ao PT. O Orçamento ainda depende da sanção do presidente, e Lula não disse se vai vetar algum trecho.",
         "Segundo a Agência Brasil, Lula afirmou que o governo havia defendido um corte de 30% nas emendas e que, em vez disso, o valor subiu. De acordo com o jornal O Tempo, ele perguntou como governar um país em que o Congresso tem mais dinheiro que o governo. O presidente disse ainda que vai conversar com os líderes do PT sobre como a votação aconteceu e que o tema pode ser “a primeira briga” do mandato que começa em janeiro.",
         "## O que foi aprovado",
@@ -411,7 +411,7 @@
         "Braga escreveu no relatório que esses recursos ficam sob gestão exclusiva do Poder Executivo, segundo o Metrópoles. À CNN Brasil, ele disse que o dinheiro vai para estados e municípios aplicarem em obras, serviços e políticas públicas.",
         "Na proposta enviada em agosto, o governo tinha reservado R$ 44,8 bilhões para emendas individuais e de bancada. O Orçamento passou em votação simbólica, só com o voto contrário do Novo, segundo O Tempo. O texto prevê despesas totais de R$ 7,5 trilhões, dos quais R$ 2,1 trilhões servem para refinanciar a dívida pública, de acordo com a CNN Brasil.",
         "## Como as emendas cresceram",
-        "Os números reunidos pelo Metrópoles e por O Tempo mostram R$ 53,4 bilhões em 2024, R$ 58,4 bilhões em 2025 e R$ 61 bilhões em 2026. A alta para 2027 é de 12,6% em um ano e de cerca de 29% em três anos, sem descontar a inflação. É o maior valor desde 2014, quando as regras do Orçamento passaram a obrigar o pagamento dessas emendas.",
+        "Os números reunidos pelo Metrópoles e por O Tempo mostram R$ 53,4 bilhões em 2024, R$ 58,4 bilhões em 2025 e R$ 61 bilhões em 2026. A alta para 2027 é de 12,6% em um ano e de cerca de 29% em três anos, sem descontar a inflação. Nessa comparação, o número de 2027 inclui os R$ 11,3 bilhões sob gestão do Executivo; só as emendas parlamentares somam R$ 57,4 bilhões. É o maior valor desde 2014, quando as regras do Orçamento passaram a obrigar o pagamento dessas emendas.",
         "A maior alta foi nas emendas de bancada, que subiram 45%, de R$ 11,2 bilhões para R$ 16,3 bilhões. As individuais foram de R$ 26,6 bilhões para R$ 28,5 bilhões, e as de comissão, de R$ 12,1 bilhões para R$ 12,7 bilhões.",
         "Numa comparação mais longa, a CNN Brasil levantou no sistema Siga Brasil, do Senado, que o total autorizado para emendas era de R$ 9,66 bilhões em 2015. Até os R$ 57,4 bilhões de 2027, o salto nominal é de 495%. Descontada a inflação medida pelo IPCA, de 90,5% entre janeiro de 2015 e novembro de 2026, o crescimento real fica perto de 212%.",
         "## O corte que ficou em 10%",
@@ -435,7 +435,7 @@
       "grafico": {
         "tipo": "linha",
         "titulo": "Emendas parlamentares no Orçamento",
-        "subtitulo": "Valor aprovado para cada ano, em bilhões de reais, sem correção pela inflação",
+        "subtitulo": "Valor aprovado para cada ano, em bilhões de reais, sem correção pela inflação; em 2027, inclui R$ 11,3 bi sob gestão do Executivo",
         "prefixo": "R$ ",
         "sufixo": " bi",
         "casas": 1,
@@ -512,7 +512,7 @@
     },
     {
       "secao": "Partidos",
-      "titulo": "Boulos e Erika Hilton trocam o PSOL pelo PT, e o partido perde 4 dos 14 deputados que elegeu",
+      "titulo": "Boulos e Erika Hilton trocam o PSOL pelo PT, e o PSOL chega a fevereiro com 10 dos 14 deputados que elegeu",
       "linhaFina": "No ato em São Bernardo, Lula disse que o PSOL “tem dado uma lição”, o presidente do PT chamou de erro a recusa da federação e Alencar Santana foi anunciado líder do governo na Câmara",
       "resumo": "O ministro Guilherme Boulos, a deputada Erika Hilton e outros políticos deixaram o PSOL e entraram no PT na sexta-feira, em ato com Lula. Com isso, a bancada do PSOL na Câmara cai de 14 para 10 deputados em fevereiro. No mesmo evento, Lula anunciou Alencar Santana como líder do governo.",
       "texto": [
@@ -620,9 +620,9 @@
         "A regra é uma súmula vinculante proposta pelo decano, Gilmar Mendes, e mira as chamadas pautas-bomba, projetos que aumentam gastos ou reduzem a arrecadação sem indicar de onde vem o dinheiro. Ela não é a mesma que Gilmar apresentou nesta semana para conter a guerra de liminares entre ministros: essa segunda proposta continua em análise na Presidência do tribunal e não tem data para ser votada.",
         "No mesmo dia, o STF fechou o ano judiciário com outra novidade. Pela primeira vez, segundo a CNN Brasil, os dez ministros abriram mão do recesso para seguir decidindo nos processos de que são relatores.",
         "## O que diz a súmula",
-        "O texto aprovado, transcrito pelo Estadão Conteúdo, declara inconstitucional a lei ou o ato normativo que crie ou altere despesa obrigatória, conceda benefício fiscal ou implique renúncia de receita sem estimativa prévia de impacto orçamentário e financeiro. Exige também, quando a Lei de Responsabilidade Fiscal pedir, a indicação de medidas de compensação.",
+        "A Nevasca não teve acesso ao texto oficial publicado pelo STF. Segundo o resumo do Estadão Conteúdo, o enunciado aprovado declara inconstitucional a lei ou o ato normativo que crie ou altere despesa obrigatória, conceda benefício fiscal ou implique renúncia de receita sem estimativa prévia de impacto orçamentário e financeiro. Exige também, quando a Lei de Responsabilidade Fiscal pedir, a indicação de medidas de compensação.",
         "A regra vale para a União, os estados, o Distrito Federal e os municípios. Segundo a Gazeta do Povo, ela alcança o Congresso Nacional, as assembleias legislativas e as câmaras municipais. A Revista Oeste explica que deputados, senadores e vereadores terão de apresentar a estimativa durante a tramitação de projetos que criem ou ampliem despesas obrigatórias ou benefícios fiscais, inclusive a prorrogação de incentivos tributários.",
-        "Súmula vinculante é um resumo da jurisprudência do STF que obriga todos os juízes do país e a administração pública direta e indireta a seguir o mesmo entendimento. Neste caso, o enunciado consolida a leitura do artigo 113 do Ato das Disposições Constitucionais Transitórias (ADCT), incluído pela Emenda Constitucional 95, de 2016, que já exige a estimativa de impacto para propostas que criem despesa ou renúncia de receita.",
+        "Súmula vinculante é um resumo da jurisprudência do STF que obriga todos os juízes do país e a administração pública direta e indireta a seguir o mesmo entendimento. Pela Constituição (artigo 103-A), ela passa a valer depois de publicada na imprensa oficial e não obriga o Legislativo na tarefa de fazer leis: o efeito sobre o Congresso e as câmaras é indireto, porque a lei aprovada sem a estimativa poderá ser derrubada na Justiça. Neste caso, o enunciado consolida a leitura do artigo 113 do Ato das Disposições Constitucionais Transitórias (ADCT), incluído pela Emenda Constitucional 95, de 2016, que já exige a estimativa de impacto para propostas que criem despesa ou renúncia de receita.",
         "## Como foi a votação",
         "A Proposta de Súmula Vinculante 150 foi julgada no plenário virtual, sistema em que os ministros registram os votos por escrito, entre as 11h de 11 de dezembro e as 23h59 de 18 de dezembro, segundo a Revista Oeste. Não houve voto contrário.",
         "O presidente do STF, Edson Fachin, relatou a proposta. Segundo a Gazeta do Povo, ele tratou a estimativa de impacto como \"requisito formal de constitucionalidade das proposições legislativas\" e disse que a falta de uma orientação clara pode gerar disputas judiciais sobre leis aprovadas sem esse estudo. Para Fachin, a regra precisa ser uniforme no país.",
@@ -699,7 +699,7 @@
     },
     {
       "secao": "Congresso",
-      "titulo": "Alcolumbre deixa Deltan sem gabinete e vai usar o recesso para buscar votos da direita no Senado",
+      "titulo": "Alcolumbre não responde a pedidos de gabinete de Deltan e vai usar o recesso para buscar votos da direita no Senado",
       "linhaFina": "Na Câmara, Hugo Motta reúne 15 partidos pela reeleição e deixa de fora o PL, dono da maior bancada, com 121 deputados",
       "resumo": "O senador eleito Deltan Dallagnol pediu duas vezes um gabinete e um apartamento funcional, e o presidente do Senado, Davi Alcolumbre, não respondeu. Alcolumbre vai usar o recesso para visitar senadores indecisos. Na Câmara, Hugo Motta já tem 15 partidos, e o PL discute se lança candidato próprio.",
       "texto": [
@@ -776,9 +776,9 @@
   "mundo": [
     {
       "secao": "Cuba",
-      "titulo": "Trump promete algo \"muito dramático\" em Cuba, e Pentágono estuda operação com forças especiais, diz CNN",
+      "titulo": "Trump promete algo \"muito dramático e positivo\" em Cuba em menos de dois anos, e Pentágono estuda possível operação, diz CNN",
       "linhaFina": "No mesmo dia, Washington sancionou 5 pessoas e 11 entidades ligadas à ilha, e Havana aprovou uma lei para atrair capital estrangeiro.",
-      "resumo": "Donald Trump disse na sexta-feira que algo muito dramático e positivo vai acontecer em Cuba em menos de dois anos. Segundo a CNN, o Pentágono já discute uma possível operação na ilha, sem objetivo nem data definidos. Havana diz estar pronta para se defender, mas repete que quer dialogar.",
+      "resumo": "Donald Trump disse na sexta-feira que algo muito dramático e positivo vai acontecer em Cuba em menos de dois anos, sem explicar o quê, e que não queria falar em derrubar um regime. Segundo a CNN, o Pentágono já discute uma possível operação na ilha, sem objetivo nem data definidos. Havana diz estar pronta para se defender, mas repete que quer dialogar.",
       "texto": [
         "O presidente americano, Donald Trump, disse na sexta-feira (18) que algo \"muito dramático e positivo\" vai acontecer em Cuba em menos de dois anos. Ele não explicou o que seria, e o Pentágono não confirma nenhum plano.",
         "A frase foi dita a jornalistas em Mar-a-Lago, na Flórida, segundo a Exame. Trump afirmou que não queria falar em derrubar um regime, mas que \"há alguns que vão cair\", e acrescentou que o público veria resultados em vez de apenas palavras. No dia 12, ele tinha dito que o governo \"ainda\" não pensava em ação militar.",
@@ -945,7 +945,7 @@
     {
       "secao": "Irã",
       "titulo": "Irã diz que mais 2 petroleiros pegaram fogo em minas em Ormuz e chama de provocadoras falas do chanceler alemão",
-      "linhaFina": "Os Estados Unidos negam que navios tenham batido em minas nas rotas oficiais, e a economia iraniana encolheu 10,8% em seis meses de guerra e bloqueio",
+      "linhaFina": "Não há confirmação independente: os navios não foram identificados, os Estados Unidos negam que navios tenham batido em minas nas rotas oficiais, e a economia iraniana encolheu 10,8% em seis meses de guerra e bloqueio",
       "resumo": "A Guarda Revolucionária do Irã disse que dois petroleiros pegaram fogo no sábado ao bater em minas no Estreito de Ormuz. Os navios não foram identificados, e o relato não pôde ser confirmado. Ao mesmo tempo, Teerã acusou a Europa de cumplicidade na guerra e chamou de provocadoras as declarações do chanceler da Alemanha.",
       "texto": [
         "A Marinha da Guarda Revolucionária do Irã afirmou que dois petroleiros pegaram fogo no sábado (19) depois de bater em minas no Estreito de Ormuz. Nem o nome, nem a bandeira, nem a tripulação dos navios foram divulgados.",
@@ -1064,7 +1064,7 @@
     },
     {
       "secao": "EUA",
-      "titulo": "Mangione pega 35 anos na Justiça federal e ainda enfrenta júri por homicídio em fevereiro",
+      "titulo": "Mangione é condenado a 35 anos e 5 meses na Justiça federal e ainda enfrenta júri por homicídio em fevereiro",
       "linhaFina": "A juíza rejeitou a tese de terrorismo e ficou abaixo da prisão perpétua pedida pela acusação; no processo estadual, a pena pode chegar à perpétua",
       "resumo": "Luigi Mangione foi condenado na sexta-feira a 35 anos e 5 meses de prisão pela Justiça federal americana, pela morte do executivo-chefe da UnitedHealthcare. A acusação pedia prisão perpétua. Ele ainda responde por homicídio na Justiça de Nova York, com julgamento marcado para 9 de fevereiro.",
       "texto": [
@@ -1125,15 +1125,15 @@
     {
       "secao": "Cinema",
       "titulo": "China cancela pré-estreias de Duna: Parte Três depois que figurinista cita o Dalai Lama",
-      "linhaFina": "Sessões antecipadas em quatro cidades e a première com Denis Villeneuve em Pequim caíram; a estreia nacional, marcada para 31 de dezembro, segue sem confirmação",
-      "resumo": "A China suspendeu as sessões antecipadas e a pré-estreia de Duna: Parte Três. O motivo apontado pela imprensa é uma entrevista em que a figurinista do filme disse ter se inspirado numa roupa do Dalai Lama. Nos Estados Unidos, o longa caminha para a maior estreia da trilogia.",
+      "linhaFina": "Foram canceladas as sessões antecipadas em quatro cidades e a pré-estreia com Denis Villeneuve em Pequim; a estreia nacional, marcada para 31 de dezembro, continua sem confirmação",
+      "resumo": "A China suspendeu as sessões antecipadas e a pré-estreia de Duna: Parte Três. O motivo apontado pela imprensa é uma entrevista em que a figurinista do filme disse ter se inspirado numa roupa do Dalai Lama. A estreia nacional, em 31 de dezembro, não foi cancelada, mas continua sem confirmação.",
       "texto": [
-        "A China cancelou as sessões antecipadas e a pré-estreia de Duna: Parte Três. O cancelamento veio depois que a figurinista do filme disse ter se inspirado numa roupa do Dalai Lama. A estreia em todo o país continua marcada para 31 de dezembro, mas ninguém garante que ela vai acontecer.",
-        "Segundo a agência Associated Press, a conta oficial do filme no Weibo, rede social chinesa, confirmou no sábado (19) o cancelamento da pré-estreia e dos eventos previstos para segunda (21) e terça-feira (22). O texto falou apenas em \"ajustes na organização dos eventos\". O diretor canadense Denis Villeneuve era esperado em Pequim para a première.",
+        "A China cancelou as sessões antecipadas e a pré-estreia de Duna: Parte Três. O cancelamento veio depois que a figurinista do filme disse ter se inspirado numa roupa do Dalai Lama. A estreia em todo o país continua marcada para 31 de dezembro, mas não há confirmação de que será mantida.",
+        "Segundo a agência Associated Press, a conta oficial do filme no Weibo, rede social chinesa, confirmou no sábado (19) o cancelamento da pré-estreia e dos eventos previstos para segunda (21) e terça-feira (22). O texto falou apenas em \"ajustes na organização dos eventos\". O diretor canadense Denis Villeneuve era esperado em Pequim para a pré-estreia.",
         "Nenhuma autoridade chinesa explicou publicamente a decisão. O jornal estatal Global Times escreveu no sábado que os cancelamentos tinham relação com \"forças separatistas\", sem dar detalhes, de acordo com a AP.",
-        "## A ordem veio na sexta à noite",
+        "## O aviso às salas, na sexta à noite",
         "A primeira notícia saiu na sexta-feira (18) em reportagem exclusiva da revista americana The Hollywood Reporter, reproduzida pelo site IGN e pela PinkNews. Fontes em Pequim disseram à publicação que o Escritório de Cinema, órgão que regula o setor na China, telefonou para salas de várias cidades grandes no fim da noite de sexta e avisou que uma \"linha vermelha\" tinha sido cruzada.",
-        "As exibições derrubadas eram as do fim de semana, sábado (19) e domingo (20), em salas Imax e Cinity de Pequim, Xangai, Cantão e Shenzhen. Os cinemas tiraram as sessões da programação na mesma noite, e os aplicativos de venda de ingressos Maoyan e Taopiaopiao passaram a devolver o dinheiro automaticamente.",
+        "As exibições canceladas eram as do fim de semana, sábado (19) e domingo (20), em salas Imax e Cinity de Pequim, Xangai, Cantão e Shenzhen. Os cinemas tiraram as sessões da programação na mesma noite, e os aplicativos de venda de ingressos Maoyan e Taopiaopiao passaram a devolver o dinheiro automaticamente.",
         "A AP confirmou cancelamentos anunciados por cinemas de Xangai e Shenzhen nas redes sociais. O Museu Nacional do Cinema da China, em Pequim, também suspendeu as sessões de sábado e domingo. Uma funcionária disse à agência que não sabia o motivo nem se o filme seria exibido mais tarde no mês.",
         "## O que disse a figurinista",
         "A origem do problema, segundo os veículos americanos, está em entrevistas de Jacqueline West, figurinista dos três filmes da série dirigidos por Villeneuve. À revista W, em texto publicado em 10 de dezembro, ela contou que o manto de aparência monástica usado por Timothée Chalamet, que interpreta o imperador Paul Atreides, foi \"inspirado num modelo que vi o Dalai Lama usar\".",
@@ -1145,7 +1145,7 @@
         "Segundo números da Variety citados pela PinkNews, o fim de semana cancelado respondia por cerca de 422 mil dólares dos 513 mil arrecadados nos dois primeiros dias de pré-venda. O primeiro Duna fez 39,5 milhões de dólares na China em 2021, e Duna: Parte Dois, 49 milhões em 2024.",
         "A AP lembra que a China foi o segundo maior mercado de cinema do mundo em 2025, atrás da América do Norte.",
         "## Data já tinha sido mudada",
-        "A estreia chinesa já era diferente da do resto do mundo. Em outubro, o site Omelete informou que Duna: Parte Três tinha sido empurrado para 31 de dezembro no país para não disputar salas com Vingadores: Doutor Destino, da Disney. Segundo o site Axios, o filme da Marvel entrou em cartaz na China em 16 de dezembro.",
+        "A estreia chinesa já era diferente da do resto do mundo. Em outubro, o site Omelete informou que Duna: Parte Três tinha sido adiado para 31 de dezembro no país para não disputar salas com Vingadores: Doutor Destino, da Disney. Segundo o site Axios, o filme da Marvel entrou em cartaz na China em 16 de dezembro.",
         "Daniel Manwaring, presidente da Imax China, disse ao Axios que a empresa ajudou a convencer os estúdios a separar as datas. A rede tem mais de 800 telas na Grande China, quase o dobro da que mantém nos Estados Unidos, e exibiria os dois filmes.",
         "Casos parecidos já aconteceram. Em 1997, Pequim proibiu empresas locais de trabalhar com a Disney e a Columbia TriStar por causa de Kundun e Sete Anos no Tibete, filmes sobre o Dalai Lama e o Tibete. Em 2022, as plataformas Tencent Video e iQiyi tiraram do ar filmes de Keanu Reeves depois que o ator participou de um show beneficente da Tibet House, em Nova York, segundo a PinkNews.",
         "## Nos EUA, a maior estreia da trilogia",
@@ -1249,7 +1249,7 @@
   "paraEntender": {
     "titulo": "As datas que vêm por aí",
     "itens": [
-      "Semana de 20 de dezembro. Donald Trump recebe em Mar-a-Lago, na Flórida, o novo primeiro-ministro de Israel, Gadi Eisenkot, para tratar de Irã e Gaza.",
+      "Semana de 20 de dezembro (dia ainda não divulgado). Donald Trump recebe em Mar-a-Lago, na Flórida, o novo primeiro-ministro de Israel, Gadi Eisenkot, para tratar de Irã e Gaza.",
       "22 de dezembro. A Nintendo mostra as primeiras imagens do filme de The Legend of Zelda, que estreia em 30 de abril de 2027.",
       "23 de dezembro. Começa o recesso do Congresso. Até a volta, só uma comissão representativa, com poderes limitados, funciona.",
       "24 de dezembro. Começa a trégua de Natal entre Rússia e Ucrânia anunciada por Moscou. Outras duas pausas estão marcadas para o Ano Novo e o Natal ortodoxo.",
@@ -1287,13 +1287,13 @@
   "tecnologia": [
     {
       "secao": "Chips",
-      "titulo": "EUA preparam regra para obrigar chips de IA a se desligarem se chegarem à China",
+      "titulo": "EUA preparam regra para obrigar chips de IA com exportação restrita a se desligarem se chegarem à China",
       "linhaFina": "Secretário do Comércio, Howard Lutnick, diz que o texto deve sair nas próximas semanas; ex-diretor de segurança da Nvidia já chamou a ideia de presente para hackers",
-      "resumo": "O governo americano prepara uma regra que obriga fabricantes de chips de inteligência artificial a instalar um software capaz de desligar o produto se ele aparecer na China. O anúncio foi feito pelo secretário do Comércio no Senado. Detalhes técnicos não foram divulgados.",
+      "resumo": "O governo americano prepara uma regra que obriga fabricantes de chips de inteligência artificial com exportação restrita a instalar um software capaz de desligar o produto se ele aparecer na China. O anúncio foi feito pelo secretário do Comércio no Senado. Detalhes técnicos não foram divulgados.",
       "texto": [
-        "O governo dos Estados Unidos prepara uma regra para obrigar chips de inteligência artificial a ter um software que os desliga se forem detectados na China.",
+        "O governo dos Estados Unidos prepara uma regra para obrigar chips de inteligência artificial sujeitos a restrições de exportação a ter um software que os desliga se forem detectados na China.",
         "O secretário do Comércio, Howard Lutnick, contou o plano na quinta-feira (17), numa audiência tensa na Comissão de Bancos do Senado. Segundo a revista Fortune, republicada pelo InfoMoney, ele descreveu o mecanismo como algo parecido com um GPS que trava o chip. \"Acho que vocês vão ver isso ao longo do próximo mês\", disse, segundo o site Nextgov.",
-        "Os senadores cobraram Lutnick porque chips avançados da Nvidia chegaram à China apesar das restrições. O presidente da comissão, o republicano Tim Scott, disse que vai apresentar um projeto para endurecer as regras de exportação. O democrata Andy Kim pediu a renúncia do secretário.",
+        "A regra ainda não existe, e as reportagens não listam quais modelos seriam atingidos; o InfoMoney cita apenas o caso de alguns dos chips mais avançados da Nvidia. Os senadores cobraram Lutnick porque chips avançados da Nvidia chegaram à China apesar das restrições. O presidente da comissão, o republicano Tim Scott, disse que vai apresentar um projeto para endurecer as regras de exportação. O democrata Andy Kim pediu a renúncia do secretário.",
         "A ideia enfrenta resistência no setor. David Reber Jr., ex-diretor de segurança da Nvidia, escreveu em 2025 que travas desse tipo seriam um presente para hackers. A associação da indústria de semicondutores também se opôs ao rastreamento obrigatório. A Nvidia não comentou.",
         "Um projeto que exigiria só a verificação de localização dos chips foi incluído na lei anual de gastos militares, que a Câmara não conseguiu aprovar na última semana, segundo a Fortune."
       ],
@@ -1313,11 +1313,11 @@
     {
       "secao": "Infraestrutura",
       "titulo": "Fundo do BTG vence leilão de 650 km de rodovias na Bahia e estreia em concessões no Brasil",
-      "linhaFina": "Contrato da Rota 2 de Julho, nas BRs 116 e 324, prevê R$ 23,4 bilhões em 30 anos e pedágio sem cabines",
-      "resumo": "Um fundo do BTG Pactual venceu na sexta-feira o leilão das rodovias BR-116 e BR-324, na Bahia. É a primeira concessão rodoviária do banco no país. O contrato dura 30 anos e prevê R$ 23,4 bilhões em investimentos e custos de operação.",
+      "linhaFina": "Contrato da Rota 2 de Julho, nas BRs 116 e 324, prevê R$ 14,3 bilhões em investimentos e R$ 23,4 bilhões no total, com custos de operação, em 30 anos",
+      "resumo": "Um fundo do BTG Pactual venceu na sexta-feira o leilão das rodovias BR-116 e BR-324, na Bahia. É a primeira concessão rodoviária do banco no país. O contrato dura 30 anos e prevê 14,3 bilhões de reais em investimentos; com os custos de operação, o total chega a 23,4 bilhões.",
       "texto": [
         "Um fundo gerido pelo BTG Pactual venceu na sexta-feira (18) o leilão da Rota 2 de Julho, na Bahia. São cerca de 650 quilômetros das BRs 116 e 324. É a primeira concessão rodoviária do banco no Brasil.",
-        "O trecho liga Salvador, Feira de Santana e Vitória da Conquista a Cândido Sales, na divisa com Minas Gerais. O contrato vale por 30 anos e prevê R$ 14,3 bilhões em obras e R$ 23,4 bilhões no total, somando os custos de operação, segundo o Times Brasil.",
+        "O trecho liga Salvador, Feira de Santana e Vitória da Conquista a Cândido Sales, na divisa com Minas Gerais. O contrato vale por 30 anos e prevê R$ 14,3 bilhões em investimentos e R$ 23,4 bilhões em recursos totais, que incluem os custos de operação, segundo o Times Brasil. A reportagem não detalha o valor desses custos.",
         "O veículo vencedor, chamado Warehouse Infra Rodovias, ofereceu desconto de 19,45% sobre a tarifa de pedágio de referência, de acordo com o Brazil Journal. O segundo colocado foi o consórcio formado por Mota-Engil, Novonor, a antiga Odebrecht, e fundos ligados à Galápagos, que chegou a 19,15%. Pelo desconto alto, o BTG terá de depositar R$ 207 milhões numa conta de garantia.",
         "O projeto inclui a duplicação de cerca de 306 quilômetros, faixas adicionais e 42 passarelas. A cobrança será por pórticos eletrônicos, sem praças de pedágio, a partir de seis meses após a assinatura.",
         "As rodovias eram da ViaBahia, cujo contrato terminou antes do prazo em 2025; desde então, o Dnit cuida delas provisoriamente. A ANTT deve homologar o resultado até 29 de janeiro, e a assinatura está prevista para até 9 de abril. \"Faltava o Brasil\", disse ao Brazil Journal uma fonte próxima do banco, que já opera rodovias no Chile e na Espanha."
@@ -1342,7 +1342,7 @@
       "resumo": "A Nestlé colocou a marca Garoto no teatro do Instituto Baccarelli, em Heliópolis, na zona sul de São Paulo. A sala passa a se chamar Teatro Baccarelli Garoto, e o foyer leva o nome Nescau. O patrocínio usa a Lei Rouanet, e o valor não foi informado.",
       "texto": [
         "A Nestlé assumiu os direitos de nome do teatro do Instituto Baccarelli, em Heliópolis, zona sul de São Paulo. A sala passa a se chamar Teatro Baccarelli Garoto, e o foyer vai levar o nome Nescau.",
-        "Segundo o Meio & Mensagem, é o primeiro contrato de naming rights da história do teatro, com prazo inicial de um ano. O patrocínio é feito pela Lei Rouanet, e as duas marcas vão bancar a operação e a programação cultural em 2026 e 2027. O valor não foi divulgado.",
+        "A parceria já tinha sido noticiada pelo Blog do Adonis em 2 de dezembro; o Meio & Mensagem detalhou o contrato na sexta-feira (18). Segundo a revista, é o primeiro contrato de naming rights da história do teatro, com prazo inicial de um ano. O patrocínio é feito pela Lei Rouanet, e as duas marcas vão bancar a operação e a programação cultural em 2026 e 2027. O valor não foi divulgado.",
         "O acordo inclui a reforma do restaurante social do instituto e oficinas de alimentação saudável. De acordo com o Blog do Adonis, a parceria é feita pela Fundação Nestlé, e a empresa passa a ser a maior parceira do Baccarelli.",
         "O teatro foi inaugurado em 2025, tem 533 lugares e é apresentado pelo instituto como a primeira sala de concertos do mundo dentro de uma favela. No primeiro ano, recebeu mais de 20 mil espectadores, segundo o Meio & Mensagem. Os ingressos continuam a preço baixo.",
         "Patricio Torres, vice-presidente da Chocolates Garoto, disse que o patrocínio apoia o potencial artístico brasileiro. João Almeida, diretor de marketing do Baccarelli, chamou o teatro de sonho construído em mais de três décadas."
@@ -1366,7 +1366,7 @@
       "linhaFina": "Diretor financeiro disse a funcionários que concorrentes devem ganhar US$ 5 bilhões num mercado em expansão; receita da marca caiu 11% no trimestre",
       "resumo": "A Nike vai congelar contratações e cortar viagens corporativas até o fim do ano fiscal, em maio. O diretor financeiro disse aos funcionários que a empresa deve perder 4 bilhões de dólares em vendas nos próximos 12 meses, enquanto concorrentes ganham 5 bilhões.",
       "texto": [
-        "A Nike vai congelar contratações e reduzir viagens corporativas no segundo semestre do seu ano fiscal, que termina em maio. O anúncio foi feito a funcionários pelo diretor financeiro, Dave Denton.",
+        "A Nike vai congelar contratações e reduzir viagens corporativas no segundo semestre do seu ano fiscal, que termina em maio. O anúncio foi feito a funcionários pelo vice-presidente executivo e diretor financeiro, Dave Denton, segundo a Bloomberg e o The Smudge Report.",
         "Segundo a Bloomberg, em texto reproduzido pelo Yahoo Finance, Denton falou numa reunião geral depois da divulgação do balanço, na quinta-feira (17). Ele disse que a empresa deve perder 4 bilhões de dólares em receita nos próximos 12 meses, enquanto concorrentes ganham 5 bilhões num mercado em crescimento. Contratações essenciais continuam.",
         "No segundo trimestre do ano fiscal, a receita total foi de 11 bilhões de dólares, queda de 11% e abaixo do esperado, segundo a CNBC, citada pelo Times Brasil. As vendas caíram em todos os grandes mercados: 8% na América do Norte e 29% na Grande China. O lucro líquido recuou de 792 milhões para 543 milhões de dólares.",
         "A empresa manteve a previsão de queda da receita no ano fiscal de 2027 na casa de um dígito alto. Executivos já tinham dito que o crescimento só deve voltar em 2029. Os cortes se somam a um plano de reestruturação que busca economizar 2,5 bilhões de dólares.",
