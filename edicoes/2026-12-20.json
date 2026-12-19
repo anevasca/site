@@ -1,0 +1,1399 @@
+{
+  "data": "2026-12-20",
+  "dataExtenso": "Domingo, 20 de dezembro de 2026",
+  "numero": 33,
+  "indicadores": [
+    {
+      "rotulo": "Selic",
+      "valor": "13,75% ao ano",
+      "nota": "Mantida pelo Copom em 9/12, na última reunião de 2026 (Forbes Brasil e B3 Bora Investir)"
+    },
+    {
+      "rotulo": "Dólar",
+      "valor": "R$ 5,66",
+      "nota": "Fechamento de sexta (18/12): R$ 5,659, queda de 0,31%; na semana, recuo de cerca de 1,58% (Agência Brasil e Diário do Comércio)"
+    },
+    {
+      "rotulo": "Ibovespa",
+      "valor": "165.061 pontos",
+      "nota": "Fechamento de sexta (18/12), alta de 0,02% (Agência Brasil e Diário do Comércio)"
+    },
+    {
+      "rotulo": "Arrecadação federal",
+      "valor": "R$ 253,9 bi",
+      "nota": "Recorde para novembro, alta real de 6,84%; divulgada em 18/12 (Receita Federal, via Agência Brasil e Gazeta do Povo)"
+    }
+  ],
+  "manchete": {
+    "secao": "STF",
+    "titulo": "Tagliaferro pega 11 anos e 4 meses no STF com Moraes de relator, mas Itália já barrou extradição",
+    "linhaFina": "Ex-assessor que vazou mensagens do gabinete de Moraes no TSE é condenado por quatro crimes; Cármen Lúcia diverge em um, e a defesa diz que o ministro julgou causa própria",
+    "resumo": "O Supremo condenou Eduardo Tagliaferro, ex-assessor de Alexandre de Moraes no TSE, a 11 anos e 4 meses de prisão pelo vazamento de mensagens do gabinete. Moraes foi o relator. Tagliaferro mora na Itália, que já negou de forma definitiva entregá-lo ao Brasil.",
+    "texto": [
+      "O Supremo Tribunal Federal (STF) condenou Eduardo Tagliaferro, ex-assessor de Alexandre de Moraes no Tribunal Superior Eleitoral, a 11 anos e 4 meses de prisão.",
+      "O julgamento, na Primeira Turma, terminou na sexta-feira (18), no plenário virtual, com Moraes como relator. Tagliaferro mora na Itália, e a Justiça italiana já se recusou a entregá-lo ao Brasil. Em 10 de dezembro, segundo a Revista Oeste, a Corte de Cassação italiana declarou inadmissível o recurso da Procuradoria de Catanzaro, o que tornou definitiva a negativa de extradição.",
+      "Tagliaferro foi condenado por quatro crimes: violação de sigilo funcional, coação no curso do processo, embaraço a investigação de organização criminosa e tentativa de abolição violenta do Estado Democrático de Direito. A denúncia, da Procuradoria-Geral da República (PGR), trata do vazamento à imprensa de mensagens trocadas por auxiliares de Moraes no STF e no Tribunal Superior Eleitoral (TSE).",
+      "Os ministros Flávio Dino e Cristiano Zanin seguiram o relator em tudo. Cármen Lúcia também votou pela condenação, mas divergiu num ponto e ficou vencida. O condenado, que se diz perseguido, reagiu em vídeo: segundo a revista Crusoé, afirmou que \"o denunciante passa a ser condenado a 11 anos, 4 meses\".",
+      "## Os votos e a divergência",
+      "Moraes apresentou o voto na sexta-feira (11), quando a sessão virtual foi aberta, num documento de 118 páginas, segundo o Metrópoles. Dino e Zanin o acompanharam integralmente. A ministra Cármen Lúcia aceitou a condenação por três dos crimes e as penas correspondentes, mas rejeitou a punição separada por violação de sigilo funcional.",
+      "Segundo a Agência Brasil, a ministra argumentou que o Código Penal afasta essa punição quando o ato configura outro crime, mais grave. Para ela, o vazamento já estava abrangido por outro crime, a obstrução de investigação envolvendo organização criminosa, segundo a Revista Oeste. A posição ficou isolada.",
+      "## Penas, regime e multa",
+      "A maior fatia da pena vem da tentativa de abolição violenta do Estado Democrático de Direito: 5 anos e 4 meses, segundo a Gazeta do Povo. O total de 11 anos e 4 meses soma 10 anos e 8 meses de reclusão e 8 meses de detenção, de acordo com o voto descrito pelo Metrópoles.",
+      "Segundo a Gazeta, a violação de sigilo funcional responde por 5,9% da pena. Aplicado aos 136 meses do total, isso dá cerca de 8 meses, pela conta da Nevasca. Os 5 anos e 4 meses restantes ficam com a coação e o embaraço à investigação. As reportagens consultadas não informam como esse tempo se divide entre os dois crimes.",
+      "O voto fixa regime inicial fechado para a reclusão e aberto para a detenção. Há ainda multa de 80 dias-multa, cada um no valor de um salário mínimo. A Gazeta estimou o total em cerca de R$ 121,4 mil, com base no salário mínimo de 2025. Moraes também mandou comunicar a condenação à Justiça Eleitoral, para aplicação da Lei da Ficha Limpa, que torna inelegível quem é condenado por órgão colegiado.",
+      "## O que foi vazado",
+      "Tagliaferro chefiou a Assessoria Especial de Enfrentamento à Desinformação (AEED) do TSE de agosto de 2022 a maio de 2023, quando Moraes presidia o tribunal. Segundo o Estadão Conteúdo, ele foi exonerado em maio de 2023, depois de ser preso em flagrante em Caieiras, na Grande São Paulo, num caso de violência doméstica.",
+      "De acordo com a PGR, entre 2023 e 2024 ele repassou à imprensa informações sigilosas a que tinha acesso pelo cargo, entre elas conversas privadas de funcionários dos gabinetes de Moraes no STF e no TSE. O caso ganhou corpo em agosto de 2024, quando a Folha de S.Paulo publicou diálogos de servidores da AEED.",
+      "As mensagens indicavam que a assessoria do TSE havia sido acionada para municiar inquéritos relatados por Moraes no Supremo, segundo o Estadão Conteúdo. O episódio ficou conhecido como \"Vaza Toga\". Na época, o ministro disse que todas as providências seguiram os ritos do STF e do TSE, e os demais integrantes da Corte o apoiaram.",
+      "Tagliaferro foi além das mensagens. Em entrevista ao Jornal da Band, ele afirmou que existia no TSE uma estrutura informal de monitoramento que produzia relatórios com datas retroativas, a mando de Moraes, para embasar investigações contra parlamentares e envolvidos no 8 de janeiro. A Band registrou as afirmações como acusações dele; a reportagem não traz resposta do gabinete de Moraes sobre esse ponto.",
+      "## Os argumentos de Moraes",
+      "No voto, Moraes escreveu que o material vazado serviu para dar \"aparência de legitimidade a narrativas fraudulentas\" contra o STF e o TSE, segundo a Revista Oeste. Para o relator, a proteção do sigilo vale para informações de circulação restrita obtidas por causa do cargo, mesmo sem classificação formal, de acordo com a Gazeta do Povo.",
+      "O ministro tratou como \"grave ameaça\" os anúncios de novas revelações. Ele citou uma entrevista de julho de 2025 em que Tagliaferro chamou o material já divulgado de \"a pontinha do iceberg\" e uma campanha de doações por Pix ligada à promessa de novos dados, segundo o Metrópoles. Na leitura da Agência Brasil, Moraes sustentou que a liberdade de expressão não protege ameaças a autoridades públicas.",
+      "O relator registrou que a PGR não atribui a Tagliaferro participação direta nos atos de 8 de janeiro de 2023. Também escreveu que a estadia dele no exterior, que chamou de transitória, serviria para escapar de uma possível responsabilização judicial.",
+      "## Juiz e parte",
+      "A principal objeção da defesa foi a de que Moraes não poderia julgar um caso que envolve o próprio gabinete. A Defensoria Pública da União (DPU), que representa Tagliaferro desde abril, alegou parcialidade do relator. Moraes rejeitou a tese no voto: segundo a Gazeta do Povo, ele afirmou que a vítima dos crimes seria a democracia, e não ele.",
+      "A DPU sustentou ainda que outras pessoas tiveram acesso ao celular do réu, que o aparelho foi apreendido em 2023 sem autorização judicial e que conversar com jornalistas não é crime. Pediu a anulação do processo ou a absolvição. Moraes respondeu que a defesa não demonstrou adulteração dos dados.",
+      "Segundo a Agência Brasil, Tagliaferro se recusou a apresentar defesa no processo. A equipe particular foi substituída pela DPU em abril, e a defesa pede que ela seja restabelecida, segundo o portal TNH1. Os advogados particulares Paulo Faria e Filipe Oliveira haviam denunciado em novembro \"violência processual\" na inclusão da ação na pauta, segundo a Revista Oeste. Às vésperas do resultado, a defesa pediu ao STF que adiasse a proclamação até outro ministro examinar a suspeição de Moraes e pediu proteção urgente à Comissão Interamericana de Direitos Humanos (CIDH) contra prisão ou captura internacional.",
+      "Em entrevista ao Jornal da Band dada da Itália, Tagliaferro disse que acabou punido por apontar irregularidades. A defesa também apresentou à Organização dos Estados Americanos (OEA) uma representação contra Moraes e contra o procurador-geral da República, Paulo Gonet, por perseguição política.",
+      "## A Itália e a extradição",
+      "Tagliaferro vive na Itália desde abril de 2025, segundo a Gazeta do Povo, e tem cidadania italiana, de acordo com a Agência Brasil. O governo brasileiro pediu a extradição em agosto de 2025. A Corte de Apelação de Catanzaro negou o pedido em decisão datada de 29 de abril de 2026 e tornada pública em 26 de outubro.",
+      "Os juízes italianos entenderam que Moraes conduziu a investigação, analisou as provas e impôs medidas restritivas ao investigado, o que compromete a aparência de imparcialidade. Também classificaram como de natureza política a acusação de tentativa de abolição violenta do Estado de Direito. A corte revogou a proibição de Tagliaferro deixar o país e mandou devolver seus documentos.",
+      "Com a decisão da Cassação em dezembro, Tagliaferro disse à Revista Oeste que não há mais recurso possível na Itália. A Gazeta do Povo ressalta que a negativa italiana não anula a condenação brasileira.",
+      "## A oposição e o que vem agora",
+      "O caso já havia mobilizado a oposição. Em abril de 2025, quando vieram a público mensagens em que Tagliaferro dizia temer o ministro, a deputada Bia Kicis (PL-DF) chamou as mensagens de \"estarrecedoras\" e pediu que ele fosse ouvido na CCJ; Nikolas Ferreira (PL-MG) anunciou um convite para ouvi-lo na Comissão de Fiscalização, e Marcel van Hattem (Novo-RS) defendeu uma CPI sobre abuso de autoridade, segundo a Gazeta do Povo. As reportagens sobre a condenação consultadas até a tarde de sábado (19) não registravam reações de parlamentares.",
+      "A Primeira Turma havia aceitado a denúncia por unanimidade em novembro de 2025. As reportagens sobre a condenação não detalham os recursos que a defesa pode apresentar nem os prazos. Fora do Brasil, a extradição está encerrada na Justiça italiana, e a defesa levou o caso à CIDH e à OEA."
+    ],
+    "porQueImporta": "Enquanto Tagliaferro estiver na Itália, a prisão depende de uma extradição que a Justiça italiana recusou de forma definitiva, por duvidar da imparcialidade do processo. No Brasil, o voto vencedor manda comunicar a condenação à Justiça Eleitoral para fins de Ficha Limpa, e os dois países ficam com leituras opostas sobre o mesmo caso.",
+    "grafico": {
+      "tipo": "barras",
+      "titulo": "Como se compõe a pena de Tagliaferro",
+      "subtitulo": "Em meses de prisão (total: 136 meses, ou 11 anos e 4 meses). Sigilo funcional: 5,9% do total segundo a Gazeta; coação e embaraço juntos: diferença entre o total e os outros dois, conta da Nevasca",
+      "sufixo": " meses",
+      "casas": 0,
+      "dados": [
+        {
+          "rotulo": "Tentativa de abolição violenta do Estado de Direito",
+          "valor": 64,
+          "destaque": true
+        },
+        {
+          "rotulo": "Coação no curso do processo e embaraço a investigação (somados)",
+          "valor": 64
+        },
+        {
+          "rotulo": "Violação de sigilo funcional",
+          "valor": 8
+        }
+      ],
+      "fonte": {
+        "nome": "Gazeta do Povo e Metrópoles",
+        "url": "https://www.gazetadopovo.com.br/republica/moraes-vota-para-condenar-tagliaferro-a-11-anos-de-prisao/"
+      }
+    },
+    "fontes": [
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/1a-turma-do-stf-condena-tagliaferro-a-11-anos-e-4-meses-de-prisao"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/eduardo-tagliaferro-ex-assessor-de-moraes-e-condenado-a-11-anos-de-prisao/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/moraes-vota-para-condenar-tagliaferro-a-11-anos-de-prisao/"
+      },
+      {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao"
+      },
+      {
+        "nome": "Metrópoles",
+        "url": "https://www.metropoles.com/brasil/stf-condena-ex-assessor-de-moraes-a-11-anos-e-4-meses-de-prisao"
+      },
+      {
+        "nome": "Metrópoles",
+        "url": "https://www.metropoles.com/colunas/grande-angular/moraes-vota-por-condenar-ex-assessor-do-tse-a-11-anos-e-4-meses"
+      },
+      {
+        "nome": "Estadão Conteúdo (via Diario de Pernambuco)",
+        "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732041-stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse.html"
+      },
+      {
+        "nome": "Band",
+        "url": "https://www.band.com.br/politica/tagliaferro-critica-voto-de-moraes-por-11-anos-de-prisao-perseguicao"
+      },
+      {
+        "nome": "O Antagonista/Crusoé",
+        "url": "https://oantagonista.com.br/brasil/crusoe-tagliaferro-reage-apos-maioria-no-stf-votar-por-sua-condenacao/"
+      },
+      {
+        "nome": "TNH1",
+        "url": "https://www.tnh1.com.br/noticia/nid/ex-assessor-diz-virei-culpado-por-dizer-que-moraes-fraudou/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/italia-nega-extradicao-de-tagliaferro-por-duvidas-sobre-imparcialidade-no-brasil/"
+      },
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/stf-marca-julgamento-de-tagliaferro-defesa-denuncia-abusos/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/oposicao-repercute-mensagens-de-ex-assessor-de-moraes-estarrecedoras/"
+      }
+    ]
+  },
+  "editorial": {
+    "secao": "Editorial",
+    "linhaFina": "Opinião",
+    "titulo": "[Aguardando o editorial do Junior]",
+    "resumo": "Opinião",
+    "texto": [
+      "Falta o texto do editorial do Junior, que entra aqui assim que ele mandar."
+    ]
+  },
+  "destaques": [
+    {
+      "secao": "Contas públicas",
+      "titulo": "Governo arrecada recorde de R$ 253,9 bilhões em novembro, e Tesouro prevê dívida de pelo menos R$ 10,9 trilhões em 2027",
+      "linhaFina": "No ano, a arrecadação já chega a quase R$ 2,9 trilhões; mesmo assim, as contas do governo devem fechar 2026 no vermelho, e o Tesouro terá de levantar R$ 2,17 trilhões no mercado no ano que vem",
+      "resumo": "A Receita Federal arrecadou R$ 253,9 bilhões em novembro, o maior valor para o mês desde 1995. Petróleo caro, pagamentos extras de empresas e impostos mais altos ajudaram. No mesmo dia, o Tesouro informou que a dívida pública deve fechar 2027 entre R$ 10,9 trilhões e R$ 11,5 trilhões.",
+      "porQueImporta": "Parte do recorde veio de receitas que não se repetem: sem os pagamentos extraordinários e as mudanças na lei, as receitas da Receita teriam crescido 2,81% em novembro, e não 7,97%. Do outro lado, o Tesouro precisa refinanciar R$ 2,17 trilhões em 2027, mais da metade em títulos ligados à Selic, e a dívida deve subir pelo menos cerca de R$ 1 trilhão.",
+      "texto": [
+        "A arrecadação federal somou R$ 253,9 bilhões em novembro, recorde para o mês, informou a Receita Federal na sexta-feira (18).",
+        "O recorde dividiu o dia com outra conta. No Plano Anual de Financiamento, divulgado também na sexta, o Tesouro Nacional projeta que a dívida pública federal termine 2027 entre R$ 10,9 trilhões e R$ 11,5 trilhões, acima dos R$ 9,9 trilhões previstos para o fim deste ano.",
+        "O valor arrecadado é o maior para novembro desde o início da série, em 1995. Na comparação com novembro de 2025, a arrecadação cresceu 6,84% acima da inflação. De janeiro a novembro, o governo recolheu R$ 2,899 trilhões, alta real de 6,99% e também recorde para os 11 primeiros meses, segundo a Agência Brasil e o SBT News. Em valores corrigidos pela inflação, a Gazeta do Povo registra R$ 2,94 trilhões no período.",
+        "Em valores nominais, o total de 2026 já supera os R$ 2,887 trilhões arrecadados em todo o ano passado, aponta o SBT News. Descontada a inflação, porém, o recorde anual de 2025 ainda não foi batido, e falta entrar a arrecadação de dezembro.",
+        "## O que puxou o resultado",
+        "Só as receitas administradas pela própria Receita somaram R$ 242,6 bilhões em novembro, alta real de 7,97%. Parte desse dinheiro não deve se repetir. Os fatores não recorrentes e as mudanças na legislação renderam R$ 11,6 bilhões no mês.",
+        "Desse valor, R$ 8 bilhões vieram de pagamentos extraordinários de Imposto de Renda das empresas (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL). Outros R$ 3,6 bilhões saíram do imposto cobrado sobre a exportação de petróleo bruto. Sem os pagamentos extraordinários e os efeitos das mudanças na lei, o crescimento real das receitas administradas teria sido de 2,81%, segundo o SBT News.",
+        "Entre os tributos, o IRPJ e a CSLL somaram R$ 44,1 bilhões, alta real de 31,37%, também ajudados por recolhimentos maiores por estimativa mensal. O Imposto de Importação e o IPI ligado às importações renderam R$ 13,8 bilhões, 26,99% a mais. O Imposto de Renda retido sobre rendimentos de capital chegou a R$ 13,6 bilhões, alta de 18,53%, puxada por aplicações financeiras e dividendos.",
+        "A receita da Previdência somou R$ 63,1 bilhões, crescimento real de 3,14%. A Receita relaciona o resultado à massa salarial, que subiu 6,08% em outubro, em valores nominais, na comparação com outubro de 2025. Dois tributos recolheram menos: o IOF caiu 5,74%, e o PIS/Cofins, 1,22%.",
+        "Por setor, o destaque foi a extração de petróleo e gás natural. O segmento pagou R$ 22,8 bilhões em novembro, alta real de 2.631,91% sobre o mesmo mês do ano passado. De janeiro a novembro, foram R$ 147,7 bilhões, contra R$ 20,5 bilhões no mesmo período de 2025. Só o imposto sobre a exportação de petróleo bruto rendeu R$ 19,4 bilhões no ano. As empresas de jogos e apostas recolheram R$ 12,8 bilhões em novembro, 38,74% a mais.",
+        "A Gazeta do Povo atribui o desempenho a três fatores: o crescimento da economia, a alta do petróleo, que elevou royalties e a cobrança sobre exportações, e os aumentos de impostos feitos pelo governo Lula. O jornal lista entre eles a tributação de fundos exclusivos e de investimentos no exterior, a alta sobre combustíveis, juros sobre capital próprio e operações de crédito e câmbio, a reoneração da folha de pagamentos e o fim de incentivos ao setor de eventos.",
+        "A cobrança sobre lucros e dividendos de contribuintes de alta renda rendeu R$ 7,39 bilhões de janeiro a novembro, de acordo com a Gazeta. Ela foi criada para compensar a ampliação da isenção do Imposto de Renda para quem ganha até R$ 5 mil por mês. A arrecadação com juros sobre capital próprio cresceu 36% no período, e a Receita pretende usar as declarações do Imposto de Renda de 2027 para consolidar os resultados.",
+        "## Contas ainda no vermelho",
+        "Mesmo com o recorde, o governo deve terminar o ano com as contas no negativo, segundo a Gazeta do Povo. A meta fiscal de 2026 é um saldo positivo de 0,25% do Produto Interno Bruto, cerca de R$ 34,3 bilhões, mas as regras permitem tirar do cálculo oficial algumas despesas, como parte dos precatórios, as dívidas da União reconhecidas pela Justiça.",
+        "Com esses descontos, a meta pode ser cumprida no papel enquanto as contas fecham no negativo. A projeção citada pelo jornal é de déficit de R$ 23,3 bilhões neste ano. Se o número se confirmar, o governo Lula terá fechado no vermelho todos os anos do terceiro mandato, segundo o jornal.",
+        "## A conta da dívida",
+        "Do lado da dívida, para chegar à faixa de R$ 10,9 trilhões a R$ 11,5 trilhões, a dívida federal precisa crescer de 10,1% a 16,2% em 2027. Mesmo no piso, o aumento é de cerca de R$ 1 trilhão. O teto da faixa considera piora nas condições da economia e do mercado, com financiamento mais caro e mais emissões de títulos.",
+        "O Tesouro estima que precisará de R$ 2,17 trilhões para cobrir as necessidades de financiamento do ano que vem. O valor é R$ 494 bilhões maior que o previsto para 2026, de R$ 1,677 trilhão, segundo a Exame. A maior parte, R$ 2,05 trilhões, é de títulos da dívida interna que vencem nas mãos do mercado.",
+        "Mais da metade desses vencimentos, R$ 1,18 trilhão, está em Letras Financeiras do Tesouro, os papéis que pagam a taxa Selic. Eles se concentram em dois meses: R$ 615,3 bilhões vencem em março e R$ 567,2 bilhões em setembro. Para enfrentar esses picos, o Tesouro tem uma reserva de R$ 1,22 trilhão, suficiente para 6,6 meses de vencimentos e encargos.",
+        "O plano prevê reduzir o peso da Selic na dívida, de 51,3% no fim de 2026 para uma faixa de 47% a 51% no fim de 2027. Os títulos prefixados e os corrigidos pela inflação devem ficar, cada um, entre 22% e 26% do total, e os ligados ao câmbio, entre 3% e 7%. O documento afirma que a \"consolidação fiscal mostra-se, assim, condição necessária\" para melhorar a composição e alongar os prazos.",
+        "Em entrevista coletiva, o secretário do Tesouro Nacional, Daniel Leal, disse que o governo pretende emitir pelo menos US$ 11,1 bilhões em títulos no exterior em 2027, o mesmo volume deste ano, e tentar chegar perto de US$ 15 bilhões, segundo a Reuters. Ele citou a intenção de estar sempre presente no mercado chinês e também no europeu.",
+        "Os próximos números das contas públicas virão com a arrecadação de dezembro e o resultado fiscal fechado de 2026, que mostrarão se a projeção de déficit se confirma."
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Quanto cada tributo cresceu em novembro",
+        "subtitulo": "Variação real sobre novembro de 2025, descontada a inflação",
+        "sufixo": "%",
+        "casas": 2,
+        "dados": [
+          {
+            "rotulo": "IRPJ e CSLL",
+            "valor": 31.37,
+            "destaque": true
+          },
+          {
+            "rotulo": "Importação e IPI vinculado",
+            "valor": 26.99
+          },
+          {
+            "rotulo": "IR sobre rendimentos de capital",
+            "valor": 18.53
+          },
+          {
+            "rotulo": "Previdência",
+            "valor": 3.14
+          },
+          {
+            "rotulo": "PIS/Cofins",
+            "valor": -1.22
+          },
+          {
+            "rotulo": "IOF",
+            "valor": -5.74
+          }
+        ],
+        "fonte": {
+          "nome": "Receita Federal, via Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro"
+        }
+      },
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/economia/arrecadacao-bate-recorde-novembro-chega-253-9-bilhoes/"
+        },
+        {
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/arrecadacao-federal-bate-recorde-em-novembro-e-chega-a-r-2-9-tri-no-ano"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/economia/tesouro-preve-necessidade-de-r-217-trilhoes-em-financiamento-em-2027/"
+        },
+        {
+          "nome": "SBT News (PAF)",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/divida-publica-pode-chegar-a-r-11-5-trilhoes-em-2027-estima-fazenda"
+        },
+        {
+          "nome": "Reuters, via Terra",
+          "url": "https://www.terra.com.br/economia/tesouro-preve-ampliar-volume-de-emissoes-de-titulos-publicos-no-mercado-externo-em-2027,22d410535bd911c8b19a9fc5f445ac12t8umr40v.html"
+        }
+      ]
+    },
+    {
+      "secao": "Banco Central",
+      "titulo": "BC trava em R$ 7 mil o uso do dinheiro recebido à noite e no fim de semana para frear golpes",
+      "linhaFina": "A partir de março de 2027, o que passar do limite só poderá ser movimentado às 6h do dia útil seguinte; para empresas, o teto é de R$ 30 mil",
+      "resumo": "O Banco Central vai limitar o uso do dinheiro que cai na conta entre 20h e 6h, nos fins de semana e nos feriados. Pessoas físicas poderão movimentar até R$ 7 mil desse valor; empresas, até R$ 30 mil. O resto fica liberado às 6h do dia útil seguinte. A regra vale a partir de 1º de março.",
+      "porQueImporta": "A nova regra mexe com quem recebe: quem vender um bem ou receber um valor alto num sábado ou à noite pode ter parte do dinheiro travado até o próximo dia útil. O limite pode ser ampliado, mas o banco decide caso a caso, depois de avaliar o risco do cliente.",
+      "texto": [
+        "O Banco Central vai limitar a R$ 7 mil o uso do dinheiro recebido por pessoas físicas à noite e nos fins de semana.",
+        "A resolução, aprovada na sexta-feira (18), também vale nos feriados e passa a ser obrigatória em 1º de março de 2027. Para empresas, o teto é de R$ 30 mil. O que passar desses valores aparece na conta, mas só pode ser movimentado a partir das 6h do primeiro dia útil seguinte. Quem precisar de mais terá de pedir ao banco, e a liberação não é automática.",
+        "Em nota, o BC disse que a intenção é \"dificultar a rápida movimentação de recursos obtidos em fraudes\", segundo o Estadão Conteúdo. A autoridade monetária afirma que, fora do horário comercial, os criminosos conseguem fazer várias transferências entre instituições, o que atrasa a identificação da fraude pelos bancos e reduz a chance de o cliente recuperar o dinheiro. A nota também cita como meta aumentar as chances de identificar operações suspeitas.",
+        "## Quando a trava vale",
+        "Nos dias úteis, a restrição vale para o que entra na conta entre 20h e 6h. Nos fins de semana, vai da 0h de sábado às 24h de domingo, segundo o Brasil 247 e a BPMoney. Os feriados também entram na regra, de acordo com a Agência Brasil e a Gazeta do Povo, que descreve o período como o dia inteiro.",
+        "O limite de R$ 7 mil vale para pessoas físicas, incluindo os empresários individuais. O de R$ 30 mil vale para as pessoas jurídicas que não são instituições financeiras autorizadas pelo BC.",
+        "As reportagens trazem um exemplo. Quem recebe R$ 10 mil num sábado pode movimentar R$ 7 mil até o fim do domingo. Os R$ 3 mil restantes ficam disponíveis às 6h da segunda-feira, se for dia útil.",
+        "A mesma lógica vale nos dias úteis. Numa conta feita pela Nevasca a partir das regras divulgadas: quem tem R$ 2 mil de saldo às 19h e recebe R$ 9 mil às 22h de uma terça-feira pode usar os R$ 2 mil que já tinha e mais R$ 7 mil do valor novo. Os outros R$ 2 mil ficam travados até as 6h de quarta.",
+        "## O que não muda",
+        "O limite não é um teto para todas as transferências. Ele só atinge o dinheiro que entra nos períodos definidos. O saldo que o cliente já tinha antes das 20h, ou antes do sábado, continua livre.",
+        "Há, porém, uma ressalva. Limites de crédito pré-aprovados, como o cheque especial e a conta garantida, não contam como saldo que já estava na conta.",
+        "Também não adianta dividir o valor. O banco deve somar todas as transações recebidas no período, inclusive as agendadas, para evitar que um pagamento grande seja fracionado em vários pequenos, segundo a Agência Brasil e a Gazeta do Povo.",
+        "A BPMoney acrescenta que, se a instituição identificar fraude, poderá devolver o valor retido.",
+        "## Como pedir um limite maior",
+        "O cliente pode pedir ao banco um limite acima do padrão. A instituição faz uma avaliação de risco que leva em conta o perfil e o histórico do correntista, a atividade econômica, o padrão de movimentação e eventuais indícios de fraude. Para isso, pode consultar a base de dados do Pix e o sistema em que os bancos compartilham alertas de golpes.",
+        "Os bancos terão de registrar o motivo de cada decisão e revisar esses limites maiores pelo menos uma vez por ano. A possibilidade de pedir o aumento está prevista na Resolução BCB nº 639, segundo a Gazeta do Povo.",
+        "As instituições também deverão reforçar a vigilância nas duas horas anteriores e nas duas horas posteriores aos períodos de restrição. Nos dias úteis, isso significa das 18h às 20h e das 6h às 8h.",
+        "Se o BC encontrar falhas na prevenção a fraudes, poderá exigir medidas corretivas e verificações extras de segurança, além de suspender a concessão de limites maiores pelo banco.",
+        "## Regra antiga continua",
+        "A nova norma se soma a outra que já está em vigor. Uma resolução anterior fixou em R$ 1 mil o limite padrão para transferências feitas por pessoas físicas entre 20h e 6h, em cada modalidade: Pix, TED, boletos e transferências entre contas do mesmo banco.",
+        "Esse limite continua valendo, segundo a BPMoney, o InfoMoney e o Brasil 247. A diferença é o alvo. A regra antiga trata de quem envia o dinheiro; a nova trata de quem recebe.",
+        "Nenhuma das reportagens traz números de golpes ou de fraudes que tenham motivado a medida, nem declarações de diretores do BC. A medida integra a Agenda BC, segundo a Agência Brasil.",
+        "## Calendário",
+        "Entre 1º de janeiro e 28 de fevereiro de 2027, os bancos e as demais instituições terão de avisar os clientes sobre os novos limites. Nesse período, poderão oferecer a adesão antecipada a quem quiser.",
+        "A partir de 1º de março, a regra passa a ser obrigatória para todas as instituições. Quem costuma receber valores altos nesses horários, como pagamentos de vendas ou de serviços, pode pedir ao banco um limite maior, sujeito à análise de risco descrita acima."
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Os limites do BC fora do horário comercial",
+        "subtitulo": "Teto padrão por período noturno ou de fim de semana",
+        "prefixo": "R$ ",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Envio por pessoa física à noite (regra em vigor)",
+            "valor": 1000
+          },
+          {
+            "rotulo": "Recebido por pessoa física (nova regra)",
+            "valor": 7000,
+            "destaque": true
+          },
+          {
+            "rotulo": "Recebido por empresa (nova regra)",
+            "valor": 30000
+          }
+        ],
+        "fonte": {
+          "nome": "Banco Central, via BPMoney",
+          "url": "https://bpmoney.com.br/politica/banco-central/bc-limita-dinheiro-recebido-noite-fins-de-semana-golpes/"
+        }
+      },
+      "fontes": [
+        {
+          "nome": "Agência Brasil (reproduzida pelo Imirante)",
+          "url": "https://imirante.com/noticias/brasil/2026/12/18/bc-limita-repasses-dinheiro-noite-fins-semana"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/economia/bc-limite-transferencia-noite-fim-de-semana-feriados/"
+        },
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/politica/banco-central/bc-limita-dinheiro-recebido-noite-fins-de-semana-golpes/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/minhas-financas/bc-vai-limitar-uso-de-dinheiro-recebido-a-noite-e-fins-de-semana-para-conter-golpes/"
+        },
+        {
+          "nome": "Estadão Conteúdo, via Terra",
+          "url": "https://www.terra.com.br/economia/bc-limita-a-r-7-mil-transferencias-feitas-a-noite-em-feriados-e-fins-de-semana-para-evitar-fraudes,99811b13f624e21d991cb19fee8f710a7jjitycj.html"
+        },
+        {
+          "nome": "Brasil 247",
+          "url": "https://www.brasil247.com/economia/banco-central-restringe-movimentacao-de-dinheiro-recebido-a-noite-e-em-fins-de-semana/"
+        }
+      ]
+    },
+    {
+      "secao": "BRB",
+      "titulo": "Fux homologa socorro ao BRB com R$ 3 bilhões da Caixa, e o DF põe suas receitas como garantia",
+      "linhaFina": "Nova estatal do governo distrital vai herdar R$ 24 bilhões em obrigações e os ativos ligados ao Master; a União fica fora da conta, e o acordo ainda depende da adesão dos tribunais da Bahia e do DF",
+      "resumo": "O ministro Luiz Fux, do STF, homologou na sexta-feira o acordo para salvar o BRB, o banco do Distrito Federal. A Caixa empresta R$ 3 bilhões, e uma nova estatal assume os ativos ligados ao Banco Master. O acordo afasta qualquer obrigação financeira da União. Se faltar dinheiro, o DF dá como garantia repasses federais.",
+      "porQueImporta": "O acordo mantém o BRB público e tira do balanço do banco os ativos ligados ao Master, mas a conta passa para o governo do DF, que entra com aportes, dividendos e, se preciso, repasses federais como garantia. A execução ainda depende de tribunais que guardam depósitos judiciais no banco, e o TJDFT não havia respondido.",
+      "texto": [
+        "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), homologou na sexta-feira (18) o acordo para socorrer o BRB, o Banco de Brasília.",
+        "O acerto foi fechado entre a União e o Governo do Distrito Federal (GDF). Por ele, a Caixa Econômica Federal empresta R$ 3 bilhões ao banco distrital, e uma nova empresa pública do DF assume os ativos ligados ao Banco Master e cerca de R$ 24 bilhões em obrigações. A União não assume nenhuma parte da conta. O plano ainda depende da adesão de cinco tribunais de Justiça, e o do Distrito Federal não havia respondido.",
+        "O BRB continua público e sob controle do governo distrital. A federalização do banco fica afastada por ora, segundo a Agência Brasil.",
+        "## Como funciona o socorro",
+        "A ideia é separar o BRB em duas partes. A parte considerada saudável segue como banco. A outra vai para uma estatal não financeira que o governo do DF vai criar.",
+        "O BRB vai transferir a essa empresa os ativos que comprou em operações com o conglomerado Master, pelo valor contábil bruto, sem descontar as provisões para perdas, segundo o Jornal do Brasil. Em troca, a estatal assume obrigações que hoje estão no banco: depósitos judiciais e administrativos, precatórios, requisições de pequeno valor e fianças ligadas a contratos com tribunais.",
+        "A linha da Caixa tem prazo de dez anos e juros de no máximo 100% do CDI, a taxa média dos empréstimos entre bancos. O pagamento será feito com a cessão de direitos de crédito ou de outros ativos financeiros do DF e de seus órgãos, segundo a CNN Brasil e a Agência Brasil.",
+        "A Caixa também vai administrar os pagamentos da nova estatal e os novos depósitos judiciais dos tribunais que aderirem. Os contratos terão prazo mínimo de 15 anos e remuneração de até 75% da Selic, informa a Agência Brasil. Um comitê com representantes do Conselho Nacional de Justiça (CNJ), da Caixa e do governo distrital acompanhará a venda dos ativos transferidos.",
+        "## Quem paga",
+        "Para honrar as obrigações, o acordo cria um Fundo de Reserva Extraordinário. Ele será abastecido pela venda e recuperação dos ativos do Master, por parte da remuneração dos depósitos judiciais e por aportes do governo do DF ligados ao aumento anual do Fundo Constitucional do Distrito Federal, bancado pela União.",
+        "O GDF também entra com até metade dos dividendos obrigatórios que o BRB lhe paga e com imóveis públicos, que passam ao patrimônio da nova estatal, segundo o Jornal do Brasil.",
+        "Se o fundo não bastar, o governo distrital terá de tomar um segundo empréstimo na Caixa, ainda sem valor definido. A garantia serão parcelas dos Fundos de Participação dos Estados e dos Municípios, os repasses federais que pertencem ao DF. O NeoFeed acrescenta que o governo distrital terá de adotar medidas de ajuste fiscal previstas na Constituição, como suspender reajustes salariais, contratações e novas despesas obrigatórias.",
+        "O ministro da Fazenda, Dario Durigan, já havia rejeitado repassar o prejuízo ao Tesouro Nacional. \"O ônus do problema não pode ser nacionalizado pelo governo federal\", disse, segundo a Gazeta do Povo. O texto homologado afasta de forma expressa qualquer obrigação financeira, patrimonial ou de crédito da União.",
+        "## O que disseram",
+        "Na decisão, Fux escreveu que os ganhos do acordo \"parecem superar os riscos e os ônus da via litigiosa\". Ele também argumentou que homologar agora dá estabilidade ao que as partes já combinaram e evita que a solução fique para depois do recesso do Judiciário, segundo a Revista Oeste. A Procuradoria-Geral da República, chefiada por Paulo Gonet, deu parecer favorável.",
+        "A governadora Celina Leão (PP) disse na quinta-feira (17) que o banco continuará totalmente público e que os depósitos judiciais estão garantidos. Segundo a Agência Brasil, ela afirmou que o acordo assegura a continuidade da parte saudável do BRB e protege os correntistas.",
+        "Um representante do BRB disse ao NeoFeed que a solução ajuda bastante no capital do banco, mas que ainda falta liquidez, ou seja, dinheiro disponível para o dia a dia.",
+        "## O tamanho do buraco",
+        "Segundo o Ministério da Fazenda, citado pela Agência Brasil, o rombo do BRB está em torno de R$ 30 bilhões. A Polícia Federal aponta que, de R$ 16,7 bilhões movimentados em operações com o Master, pelo menos R$ 12,2 bilhões têm indícios de irregularidade.",
+        "O BRB anunciou em março de 2025 a intenção de comprar parte do Master, de Daniel Vorcaro. A negociação parou com o avanço das investigações, e o Master foi liquidado pelo Banco Central ainda em 2025. A Operação Compliance Zero, da PF, alcançou ex-dirigentes do banco e o ex-governador Ibaneis Rocha, alvo de busca e apreensão.",
+        "Antes deste acordo, outras saídas fracassaram. Um plano homologado em maio previa empréstimo de R$ 6,6 bilhões com o Fundo Garantidor de Créditos e fiança de bancos públicos, mas não andou, segundo o Jornal do Brasil. O NeoFeed lembra que ele travou porque o Tesouro não deu garantia, e que também não avançaram a venda de imóveis do DF, barrada na Justiça, e um contrato com uma gestora para administrar os ativos do Master.",
+        "## O que falta",
+        "O regime transitório só começa depois que os tribunais assinarem os termos de adesão. O BRB guarda depósitos judiciais dos tribunais de Justiça do DF, de Alagoas, da Bahia, do Maranhão e da Paraíba.",
+        "Alagoas, Maranhão e Paraíba já concordaram, segundo a Agência Brasil e o Jornal do Brasil. O tribunal da Bahia pediu mais prazo, e o do Distrito Federal não respondeu dentro do prazo fixado por Fux. A estatal também precisa ser criada, e a linha de R$ 3 bilhões da Caixa tem de ser liberada."
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/fux-homologa-acordo-para-socorrer-brb-que-preve-linha-de-credito-de-r-3-bilhoes/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/economia/fux-homologa-acordo-para-socorrer-brb/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb/"
+        },
+        {
+          "nome": "NeoFeed",
+          "url": "https://neofeed.com.br/poder/a-caixa-de-r-3-bilhoes-que-tenta-estancar-a-crise-do-brb/"
+        },
+        {
+          "nome": "Jornal do Brasil (com Agência Estado)",
+          "url": "https://www.jb.com.br/economia/2026/12/1061901-fux-homologa-acordo-para-reestruturar-o-brb-apos-rombo-bilionario.html"
+        }
+      ]
+    }
+  ],
+  "politica": [
+    {
+      "secao": "Planalto",
+      "titulo": "Lula chama de “quase que um assalto” os R$ 68,7 bilhões em emendas e prevê a primeira briga do novo mandato",
+      "linhaFina": "O valor reservado aos parlamentares no Orçamento de 2027 é o maior desde 2014; segundo a Revista Oeste, o próprio governo pagou mais de R$ 32 bilhões em emendas em 2026 e já soltou verba em dias de votação",
+      "resumo": "Lula chamou de quase um assalto os 68,7 bilhões de reais em emendas parlamentares do Orçamento de 2027. O governo queria cortar 30% dessas verbas, e o Congresso aprovou um valor recorde. O texto vai agora à sanção, e o presidente disse que essa pode ser a primeira briga do novo mandato.",
+      "texto": [
+        "O presidente Lula (PT) chamou de “quase que um assalto” os R$ 68,7 bilhões reservados a emendas parlamentares no Orçamento de 2027.",
+        "O Congresso aprovou o texto na quinta-feira (17), e a fala ocorreu na noite de sexta-feira (18), na sede do Sindicato dos Metalúrgicos do ABC, em São Bernardo do Campo (SP), durante o ato de filiação do ministro Guilherme Boulos e da deputada Erika Hilton ao PT. O Orçamento ainda depende da sanção do presidente, e Lula não disse se vai vetar algum trecho.",
+        "Segundo a Agência Brasil, Lula afirmou que o governo havia defendido um corte de 30% nas emendas e que, em vez disso, o valor subiu. De acordo com o jornal O Tempo, ele perguntou como governar um país em que o Congresso tem mais dinheiro que o governo. O presidente disse ainda que vai conversar com os líderes do PT sobre como a votação aconteceu e que o tema pode ser “a primeira briga” do mandato que começa em janeiro.",
+        "## O que foi aprovado",
+        "Dos R$ 68,7 bilhões, R$ 57,4 bilhões são emendas propriamente ditas: R$ 28,5 bilhões individuais, R$ 16,3 bilhões de bancadas estaduais e R$ 12,7 bilhões de comissões, segundo a CNN Brasil e O Tempo. Os outros R$ 11,3 bilhões foram incluídos pelo relator, senador Eduardo Braga (MDB-AM), em despesas dos ministérios. Formalmente, quem controla esse dinheiro é o governo, mas os parlamentares têm influência sobre onde ele é gasto.",
+        "Braga escreveu no relatório que esses recursos ficam sob gestão exclusiva do Poder Executivo, segundo o Metrópoles. À CNN Brasil, ele disse que o dinheiro vai para estados e municípios aplicarem em obras, serviços e políticas públicas.",
+        "Na proposta enviada em agosto, o governo tinha reservado R$ 44,8 bilhões para emendas individuais e de bancada. O Orçamento passou em votação simbólica, só com o voto contrário do Novo, segundo O Tempo. O texto prevê despesas totais de R$ 7,5 trilhões, dos quais R$ 2,1 trilhões servem para refinanciar a dívida pública, de acordo com a CNN Brasil.",
+        "## Como as emendas cresceram",
+        "Os números reunidos pelo Metrópoles e por O Tempo mostram R$ 53,4 bilhões em 2024, R$ 58,4 bilhões em 2025 e R$ 61 bilhões em 2026. A alta para 2027 é de 12,6% em um ano e de cerca de 29% em três anos, sem descontar a inflação. É o maior valor desde 2014, quando as regras do Orçamento passaram a obrigar o pagamento dessas emendas.",
+        "A maior alta foi nas emendas de bancada, que subiram 45%, de R$ 11,2 bilhões para R$ 16,3 bilhões. As individuais foram de R$ 26,6 bilhões para R$ 28,5 bilhões, e as de comissão, de R$ 12,1 bilhões para R$ 12,7 bilhões.",
+        "Numa comparação mais longa, a CNN Brasil levantou no sistema Siga Brasil, do Senado, que o total autorizado para emendas era de R$ 9,66 bilhões em 2015. Até os R$ 57,4 bilhões de 2027, o salto nominal é de 495%. Descontada a inflação medida pelo IPCA, de 90,5% entre janeiro de 2015 e novembro de 2026, o crescimento real fica perto de 212%.",
+        "## O corte que ficou em 10%",
+        "O corte de 30% que Lula citou estava no pacote fiscal enviado pelo governo. O Congresso reduziu a proposta, e a emenda constitucional promulgada em 11 de dezembro prevê corte de 10% nas emendas quando a dívida pública cresce em relação ao PIB, o que se aplica a 2027: cerca de R$ 5,7 bilhões, segundo o Metrópoles e O Tempo.",
+        "Esse corte não aparece no texto do Orçamento e só será aplicado durante 2027, por meio de bloqueios. Segundo a CNN Brasil, a Lei de Diretrizes Orçamentárias manda dividir o desconto de forma proporcional entre emendas individuais e de bancada, e o dinheiro retido será gasto pelo governo sem indicação do autor. O valor descontado de cada emenda terá de ser publicado na internet. A CNN registra ainda que a emenda constitucional não fixou o ano de referência para o corte, o que permitiu ao Congresso aprovar os R$ 68,7 bilhões.",
+        "O pacote também baixou de 2,5% para 1,8% acima da inflação o limite de crescimento das despesas, mas o texto aprovado ainda não aplica a nova regra. Por isso, parte do dinheiro terá de ser bloqueada em 2027: deputados da oposição estimaram o bloqueio entre R$ 17 bilhões e R$ 18 bilhões, segundo O Tempo. Segundo o Brasil de Fato, esses bloqueios devem vir em março, na primeira avaliação bimestral do Orçamento.",
+        "## Os repasses do próprio governo",
+        "O próprio governo tem pago dezenas de bilhões de reais em emendas por ano. Segundo levantamento da Revista Oeste no Portal da Transparência, feito no sábado (19), o Executivo pagou R$ 32,25 bilhões em emendas em 2026 e R$ 31,54 bilhões em 2025. Os valores empenhados, isto é, reservados para pagamento, foram de R$ 44,01 bilhões e R$ 47,08 bilhões, respectivamente.",
+        "A revista lembra episódios em que a liberação de verbas coincidiu com votações de interesse do Planalto. Em maio de 2023, segundo a Folha de S.Paulo, o governo liberou R$ 1,1 bilhão no mesmo dia em que a Câmara votou o arcabouço fiscal. Em dezembro de 2024, ainda segundo a Folha, foram R$ 7,7 bilhões entre os dias 10 e 18, enquanto o pacote de gastos do ministro Fernando Haddad era negociado. Em dezembro de 2023, segundo a Reuters, o governo aceitou a derrubada de um veto às emendas de comissão em troca de apoio à agenda econômica.",
+        "Os veículos consultados não trazem valores pagos durante as votações deste mês.",
+        "## O que disseram os parlamentares",
+        "Até a tarde de sábado, nenhum dos veículos consultados registrou resposta de líderes do Congresso à fala de Lula. Na sessão de quinta, a deputada Adriana Ventura (Novo-SP) defendeu que as decisões sobre o Orçamento são prerrogativa do Congresso e questionou por que a decisão sobre o corte ficou com o governo, segundo O Tempo. O deputado Tarcísio Motta (PSOL-RJ) disse que o Parlamento deve fiscalizar o Orçamento, e não executá-lo.",
+        "Braga foi questionado sobre o fato de o Amazonas, seu estado, ter recebido o maior valor em emendas de bancada. “Isso tem a ver com a vontade de quem me elegeu”, respondeu, segundo O Tempo.",
+        "No mesmo relatório, Braga retirou 14 emendas individuais do senador Flávio Bolsonaro (PL-RJ), que somam R$ 79,4 milhões, depois de uma decisão do ministro Flávio Dino, do Supremo Tribunal Federal, segundo o Metrópoles e o Brasil de Fato.",
+        "## O que Lula pode fazer agora",
+        "O Orçamento segue para sanção, para valer a partir de 1º de janeiro. A Constituição dá ao presidente 15 dias úteis, contados do recebimento do texto, para sancionar ou vetar, no todo ou em parte. Nenhum dos veículos consultados informa se Lula pretende vetar emendas.",
+        "Há precedentes. Em janeiro de 2024, Lula vetou R$ 5,6 bilhões em emendas de comissão no Orçamento daquele ano, e parlamentares reagiram falando em quebra de acordo, segundo a Folha de Pernambuco. Em janeiro de 2026, segundo a Exame, o governo anunciou que seguraria R$ 11 bilhões em emendas do Orçamento de 2026, mas só R$ 400 milhões a R$ 500 milhões por veto direto. O resto ficou para bloqueios e remanejamentos.",
+        "Vetos ao Orçamento podem ser derrubados pelo Congresso."
+      ],
+      "porQueImporta": "Emendas individuais e de bancada são de pagamento obrigatório, então o governo tem pouca margem para cortá-las sem o Congresso. Com o limite de despesas mais apertado e o corte de 10% previsto para 2027, os bloqueios de março devem mostrar quanto do dinheiro reservado aos parlamentares será de fato pago e quanto sairá de outras áreas.",
+      "grafico": {
+        "tipo": "linha",
+        "titulo": "Emendas parlamentares no Orçamento",
+        "subtitulo": "Valor aprovado para cada ano, em bilhões de reais, sem correção pela inflação",
+        "prefixo": "R$ ",
+        "sufixo": " bi",
+        "casas": 1,
+        "dados": [
+          {
+            "rotulo": "2024",
+            "valor": 53.4
+          },
+          {
+            "rotulo": "2025",
+            "valor": 58.4
+          },
+          {
+            "rotulo": "2026",
+            "valor": 61.0
+          },
+          {
+            "rotulo": "2027",
+            "valor": 68.7,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/congresso-aprova-orcamento-2027-com-emendas-recordes-e-promessas-de-lula"
+        }
+      },
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/lula-chama-emendas-de-assalto-governo-acelerou-repasses-durante-votacoes/"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/emendas-parlamentares-crescem-quase-500-em-12-anos-e-atingem-recorde/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bi-em-emendas/"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/congresso-aprova-orcamento-2027-com-emendas-recordes-e-promessas-de-lula"
+        },
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/12/19/lula-chama-de-assalto-o-valor-das-emendas-parlamentares-aprovado-pelo-congresso"
+        },
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/12/17/congresso-aprova-orcamento-de-2027-com-r-68-7-bilhoes-em-emendas-maior-valor-desde-2014"
+        },
+        {
+          "nome": "Brasil de Fato",
+          "url": "https://www.brasildefato.com.br/2026/12/19/r-68-bi-em-emendas-parlamentares-sao-quase-um-assalto-diz-lula-prevendo-briga-com-o-congresso/"
+        },
+        {
+          "nome": "Diário do Grande ABC",
+          "url": "https://dgabc.com.br/Noticia/4375358/lula-associa-com-assalto-aumento-das-emendas-parlamentares"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/brasil/lula-barra-r-11-bilhoes-em-emendas-no-orcamento-de-2026/"
+        },
+        {
+          "nome": "Folha de Pernambuco",
+          "url": "https://www.folhape.com.br/politica/parlamentares-reagem-a-corte-de-lula-em-emendas-de-comissao-e/312482/"
+        }
+      ]
+    },
+    {
+      "secao": "Partidos",
+      "titulo": "Boulos e Erika Hilton trocam o PSOL pelo PT, e o partido perde 4 dos 14 deputados que elegeu",
+      "linhaFina": "No ato em São Bernardo, Lula disse que o PSOL “tem dado uma lição”, o presidente do PT chamou de erro a recusa da federação e Alencar Santana foi anunciado líder do governo na Câmara",
+      "resumo": "O ministro Guilherme Boulos, a deputada Erika Hilton e outros políticos deixaram o PSOL e entraram no PT na sexta-feira, em ato com Lula. Com isso, a bancada do PSOL na Câmara cai de 14 para 10 deputados em fevereiro. No mesmo evento, Lula anunciou Alencar Santana como líder do governo.",
+      "texto": [
+        "O ministro Guilherme Boulos e a deputada federal Erika Hilton (SP) deixaram o PSOL e se filiaram ao PT na sexta-feira (18), em ato com Lula.",
+        "Com Boulos se filiaram outros 14 integrantes do PSOL, incluindo Erika Hilton, segundo a Gazeta do Povo, entre deputados federais, deputados estaduais e vereadores. A conta da saída aparece em fevereiro, quando toma posse a nova Câmara: a bancada do PSOL cai de 14 para 10 deputados, e a do PT sobe de 70 para 74, segundo o Estadão, em texto reproduzido por O Liberal. O Metrópoles também registra a bancada de 10 deputados do PSOL.",
+        "O ato foi na sede do Sindicato dos Metalúrgicos do ABC, em São Bernardo do Campo (SP), o mesmo palco em que Lula criticou os R$ 68,7 bilhões em emendas parlamentares do Orçamento de 2027.",
+        "## Quem saiu",
+        "Além de Boulos, ministro da Secretaria-Geral da Presidência, e de Erika Hilton, reeleita em outubro, trocaram de partido a deputada Luciene Cavalcante (SP) e dois deputados eleitos: Natália Boulos (SP), mulher do ministro, e Rick Azevedo (RJ), fundador do movimento VAT, segundo a CNN Brasil e a Revista Oeste. Os quatro tomam posse pelo PT em fevereiro.",
+        "A deputada Célia Xakriabá (MG) também foi para o PT, mas não se reelegeu e deixa a Câmara em janeiro. Segundo o Estado de Minas, ela já tinha sido filiada ao PT antes de chegar ao Congresso e não fazia parte do grupo de Boulos.",
+        "Segundo o Estadão, entraram ainda as deputadas estaduais Ediane Maria e Sofia Favero, de São Paulo, e Dani Monteiro e Renata Souza, do Rio de Janeiro, além de Leo Suricate, deputado estadual eleito pelo Ceará. A lista inclui vereadores de São Paulo, do Rio, do Recife e de Guarulhos (SP).",
+        "Segundo o Metrópoles, os políticos que saíram tiveram cerca de 1,96 milhão de votos em São Paulo na eleição deste ano, de um total de pouco mais de 3 milhões recebidos pelo PSOL no estado.",
+        "## Por que saíram",
+        "A maioria dos que saíram integrava a Revolução Solidária, corrente liderada por Boulos dentro do PSOL. O grupo defendia que o partido entrasse na Federação Brasil da Esperança, formada por PT, PCdoB e PV. Em 7 de março, o diretório nacional do PSOL rejeitou a proposta por 47 votos a 15, segundo o Diário do Grande ABC, e manteve a federação com a Rede Sustentabilidade.",
+        "Segundo o Estadão, Boulos e Erika Hilton só deixaram o PSOL depois da eleição porque eram puxadores de votos e temiam que a saída antecipada prejudicasse o partido na cláusula de barreira. A decisão de sair foi anunciada pela corrente em 9 de dezembro, segundo o Metrópoles.",
+        "Boulos disse no ato que recebeu o primeiro convite de Lula para entrar no PT em 2016, segundo a CNN Brasil, e afirmou ter gratidão pelo partido em que ficou oito anos. “Vocês não vão me ver atacando o partido”, disse, segundo a CartaCapital. Ao Metrópoles, ele afirmou que a esquerda precisa disputar maiorias na sociedade.",
+        "Erika Hilton confirmou a mudança na quinta-feira (17), depois de se reunir com Lula no Palácio do Planalto. Segundo a CNN Brasil, ela diz que o presidente prometeu liberdade para que siga com suas pautas no Congresso. A deputada quer disputar a Prefeitura de São Paulo em 2028, mas reconheceu que agora precisará vencer essa disputa dentro do novo partido. “Essa possibilidade, que antes era uma certeza, agora vai ter que ser disputada dentro do PT”, afirmou, segundo a Revista Oeste.",
+        "## O que disse Lula",
+        "“O PSOL tem dado uma lição em nós”, disse Lula, segundo a CNN Brasil. Na versão do Estadão, a lição citada pelo presidente foi de moralização. Lula disse aos novos filiados que eles chegam como “petistas de primeira classe” e que o PT não tem dono. Afirmou também que nunca achou que eles quisessem ficar fora do PT e que a filiação era questão de tempo, segundo a Revista Oeste.",
+        "O presidente disse ainda que agora é contra o fundo partidário e o fundo eleitoral, porque o dinheiro público estaria favorecendo quem já tem mandato. “Dinheiro fácil não ajuda ninguém”, afirmou, segundo o Estadão.",
+        "## Edinho fala em erro do PSOL",
+        "O presidente nacional do PT, Edinho Silva, deputado federal eleito, disse no ato que o PSOL cometeu um erro político ao recusar a federação, segundo a Revista Oeste. De acordo com o Diário do Grande ABC, ele contou ter procurado a direção do PSOL um ano antes para propor a união dos dois partidos e disse respeitar a decisão. “Quero muito que o Psol ajude a construir o quarto mandato”, afirmou.",
+        "## Novo líder do governo",
+        "No mesmo palco, Lula anunciou o deputado Alencar Santana (PT-SP) como líder do governo na Câmara a partir de 2027. “Eu estou aqui com meu futuro líder do governo”, disse, segundo a Gazeta do Povo. Ele substitui Paulo Pimenta (PT-RS). Os veículos consultados não informam o motivo da troca nem o próximo cargo de Pimenta.",
+        "Alencar Santana é hoje o primeiro vice-líder do governo na Câmara. Segundo a Revista Oeste, liderou a minoria em 2022, último ano do governo de Jair Bolsonaro, presidiu a comissão especial sobre o fim da escala 6x1 e está no PT desde 1998. Foi vereador em Guarulhos e deputado estadual antes de chegar à Câmara, em 2019, e começa em fevereiro o terceiro mandato. “Seguirei conjugando o verbo ‘dialogar’ no plural”, escreveu, segundo a Revista Fórum.",
+        "## A reação do PSOL",
+        "A direção do PSOL não vai pedir de volta os mandatos dos deputados que saíram. O partido deu cartas de anuência, que permitem a troca sem risco de perda da vaga por infidelidade partidária, segundo a CNN Brasil e o Metrópoles. “Recebemos com respeito a decisão de mudança de projeto político”, disse a presidente nacional do partido, Paula Coradi, ao Metrópoles.",
+        "O PSOL continua na base de apoio a Lula no Congresso, sem pedir ministérios, e vai discutir seus rumos num congresso nacional em 2027, segundo o Metrópoles. Em 4 de dezembro, grupos internos lançaram o manifesto “Um futuro em comum”, com apoio de Paula Coradi, da ex-deputada Manuela D’Ávila e das deputadas Sonia Guajajara e Talíria Petrone, entre outros. Segundo a CartaCapital, o grupo diz reunir a maioria do partido e defende apoio ao governo com autonomia.",
+        "No início do mês, Coradi tinha dito que o partido faria todo o esforço necessário para manter Erika Hilton, Luciene Cavalcante e Rick Azevedo. Os três saíram."
+      ],
+      "porQueImporta": "O PT ganha quatro deputados sem eleição e passa a abrigar nomes que tiveram votação alta em São Paulo, inclusive uma pré-candidata à prefeitura em 2028. O PSOL, com 10 deputados, continua na base do governo, mas sem a corrente que defendia a aproximação com o PT.",
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/pt-oficializa-filiacao-de-guilherme-boulos-e-erika-hilton/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/psol-cometeu-erro-politico-ao-recusar-federacao-com-pt-diz-edinho-silva"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/no-ponto/lula-anuncia-alencar-santana-como-lider-governo-na-camara-em-2027/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/lula-anuncia-alencar-santana-como-lider-do-governo-na-camara/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/boulos-erika-hilton-e-outras-liderancas-deixam-o-psol-e-se-filiam-ao-pt-em-ato-com-lula/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/lula-critica-fundo-partidario-emendas-e-diz-que-psol-tem-dado-uma-licao-em-nos-durante-filiacoes-ao-pt/"
+        },
+        {
+          "nome": "O Liberal (Estadão Conteúdo)",
+          "url": "https://www.oliberal.com/politica/lula-diz-que-novos-filiados-ja-sao-petistas-de-primeira-classe-pt-nao-tem-dono-1.1205884"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/sao-paulo/racha-no-psol-entenda-as-motivacoes-e-rumos-da-legenda-a-partir-de-agora"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/psol-fara-esforco-para-manter-erika-hilton-e-outros-nomes-diz-presidente"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/sao-paulo/corrente-de-boulos-e-erika-hilton-anuncia-saida-do-psol-e-filiacao-ao-pt"
+        },
+        {
+          "nome": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/politica/em-ato-com-lula-boulos-e-erika-hilton-se-filiam-ao-pt/"
+        },
+        {
+          "nome": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/politica/psol-anuncia-novo-grupo-politico-em-meio-a-saida-de-boulos/"
+        },
+        {
+          "nome": "Diário do Grande ABC",
+          "url": "https://www.dgabc.com.br/Noticia/4375344/edinho-ve-erro-politico-em-recusa-do-psol-a-federacao-com-pt"
+        },
+        {
+          "nome": "Estado de Minas",
+          "url": "https://www.em.com.br/politica/2026/12/7556740-celia-xakriaba-deixa-o-psol-e-sela-volta-ao-pt-em-ato-com-lula-e-dilma.html"
+        },
+        {
+          "nome": "NSC Total",
+          "url": "https://www.nsctotal.com.br/politica/psol-pode-perder-4-dos-14-deputados-eleitos-com-ida-de-grupo-de-boulos-e-erika-hilton-ao-pt"
+        },
+        {
+          "nome": "Revista Fórum",
+          "url": "https://revistaforum.com.br/politica/alencar-santana-assume-lideranca-do-governo-na-camara-vou-trabalhar-para-que-lula-faca-o-melhor-governo-da-historia-do-brasil"
+        }
+      ]
+    },
+    {
+      "secao": "STF",
+      "titulo": "STF aprova por unanimidade súmula contra pautas-bomba, e os dez ministros seguem despachando no recesso",
+      "linhaFina": "A regra de Gilmar Mendes torna inconstitucional a lei que cria gasto sem mostrar a conta; a outra proposta do decano, contra a guerra de liminares, ainda não foi votada",
+      "resumo": "O Supremo aprovou por unanimidade uma súmula vinculante contra as pautas-bomba, leis que criam gastos sem mostrar de onde sai o dinheiro. A regra vale para União, estados e municípios. No recesso, os dez ministros decidiram continuar trabalhando, e a proposta para conter a guerra de liminares ficou sem data.",
+      "texto": [
+        "O Supremo Tribunal Federal (STF) aprovou na sexta-feira (18), por unanimidade, regra que torna inconstitucional a lei que cria despesa sem estimar seu impacto.",
+        "A regra é uma súmula vinculante proposta pelo decano, Gilmar Mendes, e mira as chamadas pautas-bomba, projetos que aumentam gastos ou reduzem a arrecadação sem indicar de onde vem o dinheiro. Ela não é a mesma que Gilmar apresentou nesta semana para conter a guerra de liminares entre ministros: essa segunda proposta continua em análise na Presidência do tribunal e não tem data para ser votada.",
+        "No mesmo dia, o STF fechou o ano judiciário com outra novidade. Pela primeira vez, segundo a CNN Brasil, os dez ministros abriram mão do recesso para seguir decidindo nos processos de que são relatores.",
+        "## O que diz a súmula",
+        "O texto aprovado, transcrito pelo Estadão Conteúdo, declara inconstitucional a lei ou o ato normativo que crie ou altere despesa obrigatória, conceda benefício fiscal ou implique renúncia de receita sem estimativa prévia de impacto orçamentário e financeiro. Exige também, quando a Lei de Responsabilidade Fiscal pedir, a indicação de medidas de compensação.",
+        "A regra vale para a União, os estados, o Distrito Federal e os municípios. Segundo a Gazeta do Povo, ela alcança o Congresso Nacional, as assembleias legislativas e as câmaras municipais. A Revista Oeste explica que deputados, senadores e vereadores terão de apresentar a estimativa durante a tramitação de projetos que criem ou ampliem despesas obrigatórias ou benefícios fiscais, inclusive a prorrogação de incentivos tributários.",
+        "Súmula vinculante é um resumo da jurisprudência do STF que obriga todos os juízes do país e a administração pública direta e indireta a seguir o mesmo entendimento. Neste caso, o enunciado consolida a leitura do artigo 113 do Ato das Disposições Constitucionais Transitórias (ADCT), incluído pela Emenda Constitucional 95, de 2016, que já exige a estimativa de impacto para propostas que criem despesa ou renúncia de receita.",
+        "## Como foi a votação",
+        "A Proposta de Súmula Vinculante 150 foi julgada no plenário virtual, sistema em que os ministros registram os votos por escrito, entre as 11h de 11 de dezembro e as 23h59 de 18 de dezembro, segundo a Revista Oeste. Não houve voto contrário.",
+        "O presidente do STF, Edson Fachin, relatou a proposta. Segundo a Gazeta do Povo, ele tratou a estimativa de impacto como \"requisito formal de constitucionalidade das proposições legislativas\" e disse que a falta de uma orientação clara pode gerar disputas judiciais sobre leis aprovadas sem esse estudo. Para Fachin, a regra precisa ser uniforme no país.",
+        "O ministro Flávio Dino acompanhou, mas fez uma ressalva, de acordo com a Gazeta: o controle fiscal deve olhar também para as renúncias de receita, e não só para os gastos, em especial os sociais.",
+        "Na justificativa, Gilmar afirmou, segundo a Oeste, que o STF já tem decisões sobre o tema, mas que a divergência entre juízes persiste, o que gera insegurança jurídica e multiplica processos parecidos.",
+        "## Quem apoiou",
+        "A Advocacia-Geral da União (AGU) defendeu a proposta em agosto. O argumento, relatado pela Oeste, foi que gastos e renúncias sem estudo de impacto ameaçam o equilíbrio fiscal e podem obrigar a União a socorrer estados e municípios. A Procuradoria-Geral da República (PGR) também se manifestou a favor, mas sugeriu ajustes para deixar claro em que momento os cálculos devem ser apresentados e para preservar as regras fiscais próprias de cada ente, segundo a Gazeta.",
+        "O Estadão Conteúdo descreveu a aprovação como uma vitória da equipe econômica do governo, às vésperas do quarto mandato do presidente Luiz Inácio Lula da Silva (PT). As reportagens publicadas até a tarde de sábado (19) não traziam reação dos presidentes da Câmara e do Senado.",
+        "## Plantão com todos os ministros",
+        "O funcionamento do tribunal no recesso, que vai até 31 de janeiro, também mudou. Fachin ficará na Presidência durante todo o período, sem revezar o comando com o vice-presidente, Alexandre de Moraes, como é tradição, segundo a Gazeta do Povo. No recesso anterior, Moraes assumiu a Presidência na segunda metade de janeiro.",
+        "Pelo Regimento Interno, cabe ao presidente decidir os pedidos urgentes durante férias e recesso. Com os gabinetes abertos, cada ministro pode continuar despachando nos próprios processos, e a Presidência fica só com os pedidos urgentes dirigidos a ministros afastados e com o que estiver fora das classes de processo que cada um escolheu.",
+        "Segundo a Gazeta, Gilmar Mendes, Alexandre de Moraes, André Mendonça, Kassio Nunes Marques e Luiz Fux terão atuação plena em todo o período. Fux desistiu das férias e comunicou a Fachin que vai trabalhar de 19 de dezembro a 31 de janeiro, sem restrição, conforme documento obtido pelo Poder360. Dias Toffoli ficará com petições criminais e inquéritos; Cristiano Zanin, com inquéritos, ações penais e processos ligados aos seus; Cármen Lúcia, com processos criminais sigilosos e ações de controle de constitucionalidade. Flávio Dino cuidará de processos originários e terá atuação plena de 13 a 31 de janeiro.",
+        "Segundo Jussara Soares, da CNN Brasil, nenhum ministro quis correr o risco de ver um colega despachar numa ação da qual é relator.",
+        "## A guerra de liminares segue sem regra",
+        "A proposta de Gilmar contra as decisões individuais cruzadas foi apresentada na quinta-feira (17), como questão de ordem num recurso extraordinário. Ela proíbe que um ministro suspenda, sozinho, decisão de colega tomada em outro processo, reserva esses conflitos ao plenário e manda levar de imediato ao colegiado toda medida cautelar concedida individualmente. O texto não fixa prazo em dias para esse referendo, segundo o site jurídico ConJur.",
+        "O decano escreveu, na mesma peça: \"Não há — nem nunca houve — hierarquia entre membros do Supremo\". Ele pediu a Fachin uma sessão extraordinária urgente, até virtual, para votar o tema.",
+        "Segundo a CNN Brasil, Fachin considera que a proposta atende à necessidade de critérios mais claros para a atuação individual dos ministros. Ele ainda analisa o documento, apresentou sugestões a Gilmar e mantém conversas com o decano. Até a tarde de sábado, a sessão não havia sido marcada.",
+        "O pedido surgiu depois das decisões conflitantes sobre a diplomação do senador eleito Deltan Dallagnol (Novo-PR), entre a quarta-feira (16) e a quinta-feira (17), contadas por A Nevasca na edição de sábado. Segundo a CNN, o julgamento do caso no Tribunal Superior Eleitoral só deve ser retomado em fevereiro, depois que André Mendonça devolver o pedido de vista.",
+        "## O que fica para 2027",
+        "Na sessão de encerramento, Fachin disse que 2026 foi um ano de \"asperezas\" e repetiu o apelo à colegialidade, segundo a CNN. Ele também apresentou a proposta de Código de Ética preparada por Cármen Lúcia e deu 90 dias para sugestões. A CNN relata que Gilmar e Moraes têm restrições ao texto, e o Metrópoles informa que o primeiro trimestre de 2027 será dedicado a essa análise.",
+        "Quanto à súmula, a lei que regula o instrumento estabelece que o efeito vinculante começa com a publicação do enunciado na imprensa oficial. A partir daí, projetos que criem gasto sem estimativa de impacto ficam expostos a ser derrubados na Justiça."
+      ],
+      "porQueImporta": "A súmula muda o rito de qualquer projeto que crie gasto ou corte imposto, do Congresso às câmaras municipais: sem a conta na tramitação, a lei nasce vulnerável na Justiça. Já a regra para conter decisões individuais cruzadas, que poderia afetar casos como o de Deltan, continua só como proposta, e os ministros entram no recesso com poder de decidir sozinhos.",
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/stf-aprova-por-unanimidade-proposta-contra-pautas-bomba/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/stf-julga-em-dezembro-proposta-contra-pautas-bomba/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/stf-aprova-regra-proibe-pautas-bomba-congresso-sem-previsao-orcamentaria/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://gazetadopovo.com.br/republica/ministros-do-stf-decidem-manter-plantao-coletivo-durante-o-recesso"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/gilmar-pede-convocacao-urgente-do-plenario-para-conter-guerra-de-liminares-no-stf/"
+        },
+        {
+          "nome": "Estadão Conteúdo, via InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/stf-aprova-proposta-que-barra-pautas-bomba-do-congresso/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/fachin-ve-proposta-de-gilmar-como-alternativa-para-conter-guerra-de-liminares-no-stf/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/stf-encerra-o-ano-sob-tensao-e-leva-crise-para-2027/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/fachin-cita-ano-de-asperezas-e-pede-colegialidade-a-ministros/"
+        },
+        {
+          "nome": "ConJur",
+          "url": "https://conjur.com.br/2026-dez-17/gilmar-propoe-proibir-ministros-do-stf-de-suspender-decisoes-de-seus-pares/"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/stf-termina-ano-rachado-apos-2026-marcado-por-guerra-de-decisoes-e-brigas"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://spacemoney.com.br/politica/stf-sumula-vinculante-barra-pautas-bomba-congresso"
+        }
+      ]
+    },
+    {
+      "secao": "Congresso",
+      "titulo": "Alcolumbre deixa Deltan sem gabinete e vai usar o recesso para buscar votos da direita no Senado",
+      "linhaFina": "Na Câmara, Hugo Motta reúne 15 partidos pela reeleição e deixa de fora o PL, dono da maior bancada, com 121 deputados",
+      "resumo": "O senador eleito Deltan Dallagnol pediu duas vezes um gabinete e um apartamento funcional, e o presidente do Senado, Davi Alcolumbre, não respondeu. Alcolumbre vai usar o recesso para visitar senadores indecisos. Na Câmara, Hugo Motta já tem 15 partidos, e o PL discute se lança candidato próprio.",
+      "texto": [
+        "O presidente do Senado, Davi Alcolumbre (União-AP), ainda não respondeu a dois pedidos de Deltan Dallagnol (Novo-PR) por gabinete e apartamento funcional em Brasília.",
+        "A informação foi publicada no sábado (19) pela colunista Milena Teixeira, do Metrópoles, e confirmada pela Gazeta do Povo. Deltan apoia o adversário de Alcolumbre na eleição para a presidência do Senado, Rogério Marinho (PL-RN). A votação está marcada para 1º de fevereiro de 2027, o mesmo dia da posse dos 54 senadores eleitos em outubro.",
+        "Enquanto isso, Alcolumbre se prepara para usar as semanas sem votações em busca de apoio. Segundo a CNN Brasil, ele se colocou à disposição para viajar aos estados de senadores resistentes ou indecisos, com o objetivo de \"reunir apoios discretos\".",
+        "## Quem decide os gabinetes",
+        "A distribuição de salas e imóveis funcionais está nas mãos do próprio presidente do Senado. Segundo o Metrópoles, vários eleitos procuraram a diretora-geral da Casa, Ilana Trombka, depois do primeiro turno, e foram orientados a tratar do assunto diretamente com Alcolumbre. A divisão dos gabinetes ainda não foi concluída oficialmente.",
+        "A coluna aponta duas hipóteses para a demora no caso de Deltan. A primeira é política: ele não vai votar em Alcolumbre. A segunda é jurídica: o presidente do Senado estaria esperando uma definição sobre o mandato. Pessoas próximas a Deltan avaliam, segundo a Gazeta, que Alcolumbre usa os espaços como moeda para conquistar votos. A Presidência do Senado não respondeu às duas publicações até o fechamento delas.",
+        "Deltan foi eleito com 2,9 milhões de votos, mas o mandato está em disputa. Na quinta-feira (17), quatro dos sete ministros do Tribunal Superior Eleitoral (TSE) votaram para indeferir o registro da candidatura, e André Mendonça pediu vista. Decisões individuais do ministro Luiz Fux, do Supremo Tribunal Federal (STF), mantêm a diplomação até o fim do julgamento.",
+        "## Voto aberto como bandeira",
+        "O caso entrou na campanha. Na sexta-feira (18), o senador Flávio Bolsonaro (PL-RJ) publicou dois vídeos pedindo que a eleição para presidente do Senado tenha voto aberto, segundo a Revista Oeste. Ele pediu que os eleitores cobrem dos seus senadores a declaração pública do voto e chamou o Senado de \"última trincheira\" para restabelecer o equilíbrio entre os Poderes.",
+        "No segundo vídeo, Flávio chamou Deltan de vítima do sistema e perguntou se ele seria perseguido caso tivesse declarado voto em Alcolumbre. Flávio já anunciou apoio a Marinho.",
+        "O voto hoje é secreto, e isso pesa nas contas. Reportagem da Gazeta do Povo do início de dezembro mostrou que aliados de Alcolumbre divulgam sondagens informais que lhe dão entre 41 e 49 votos. Como ninguém precisa revelar o voto, as listas das campanhas somam mais do que as 81 cadeiras da Casa. Para vencer, o candidato precisa de maioria absoluta, ou seja, 41 votos.",
+        "## A direita dividida",
+        "No campo da oposição, a disputa está dividida entre Marinho e a senadora Tereza Cristina (PP-MS). Segundo a CNN, nos bastidores Tereza é vista como a candidata mais perigosa para Alcolumbre, porque tem menos rejeição entre os políticos de centro. Marinho é descrito pela emissora como técnico e incisivo, mas menos afeito ao diálogo.",
+        "O PL terá a maior bancada do Senado a partir de fevereiro, com 29 cadeiras, segundo a Gazeta do Povo. Marinho foi lançado pelo partido com apoio do Novo e promete destravar o projeto de anistia aos condenados pelo 8 de Janeiro.",
+        "A disputa também envolve o Supremo. O presidente do Senado decide, sem prazo, se aceita ou arquiva pedidos de impeachment de ministros do STF. Desde 2021, foram 109 pedidos, mais da metade contra Alexandre de Moraes, segundo levantamento citado pela Gazeta.",
+        "## Na Câmara, Motta isola o PL",
+        "Na Câmara, o presidente Hugo Motta (Republicanos-PB) tem o caminho mais fácil. Na quarta-feira (16), 15 partidos oficializaram uma aliança pela reeleição dele: PT, PCdoB, PV, PSB, PDT, PSD, Republicanos, MDB, Podemos, União Brasil, PP, PSDB, Avante, PRD e Solidariedade, segundo o Correio Braziliense. O bloco soma mais de 360 deputados, pelas contas do Correio e da Gazeta do Povo.",
+        "O PL, que terá 121 deputados, ficou de fora. Segundo a CNN, a articulação busca isolar o partido. Pelas regras da Câmara, os partidos de um bloco escolhem comissões e cargos da Mesa Diretora como uma força só. A Gazeta informou no sábado que o PL perdeu a 1ª Vice-Presidência da Casa, que ficou com o PSD, e que, sozinho, o partido cai para o 16º lugar na ordem de escolha das comissões. Corre o risco de perder a Comissão de Constituição e Justiça (CCJ) e a de Segurança Pública.",
+        "Ainda segundo a CNN, Motta também conversou com deputados do PSOL, que está dividido. PL, Novo, Missão e Rede não declararam apoio a ele. Na Câmara, o candidato precisa de 257 dos 513 votos para vencer no primeiro turno.",
+        "## O racha no PL",
+        "Dentro do PL, a ala ideológica quer candidato próprio, e a pragmática, liderada pelo presidente do partido, Valdemar Costa Neto, quer entrar no bloco, segundo a CNN. A Gazeta relata que a maioria da bancada rejeita alianças que incluam o PT, ainda mais depois de Motta declarar apoio à reeleição do presidente Lula.",
+        "Os nomes já postos mostram a divisão. Em novembro, Luiz Philippe de Orléans e Bragança (PL-SP) anunciou candidatura com o aval de Valdemar, e o Novo lançou Paulo Martins (Novo-PR), segundo a Gazeta do Povo. O Correio Braziliense cita ainda Sóstenes Cavalcante e Altineu Côrtes, ambos do PL, entre os cotados caso o partido decida ter candidato.",
+        "## Próximos passos",
+        "O Congresso entra em recesso, e as definições devem ficar para perto da votação, segundo a CNN. Até lá, os partidos do bloco de Motta ainda precisam dividir entre si os cargos da Mesa e o comando das comissões permanentes. No Senado, Alcolumbre mantém nas mãos a decisão sobre o gabinete de Deltan, e o TSE só deve retomar o julgamento da candidatura em fevereiro."
+      ],
+      "porQueImporta": "Quem comandar Câmara e Senado a partir de fevereiro decide o que entra em votação, quem preside as comissões e, no Senado, se pedidos de impeachment de ministros do STF andam ou ficam na gaveta. Com voto secreto e a candidatura de Deltan em aberto, cada cadeira conta na disputa entre Alcolumbre e a oposição.",
+      "fontes": [
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/milena-teixeira/alcolumbre-deixa-deltan-sem-gabinete-no-senado-em-meio-a-impasse-no-tse"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/alcolumbre-deltan-dallagnol-gabinete/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/eleicoes-no-congresso-hugo-tenta-travar-articulacoes-do-pl-e-alcolumbre-usara-recesso-para-buscar-apoio-da-direita/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/flavio-cobra-voto-aberto-na-eleicao-para-presidente-do-senado/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/blocao-de-hugo-motta-exclui-pl-da-cupula-da-camara-e-isola-partido/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/aliados-de-alcolumbre-usam-taticas-psicologicas-para-projetar-favoritismo-no-senado/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/hugo-motta-e-davi-alcolumbre-usam-pauta-juridica-para-atrair-apoio-da-direita/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/paulo-martins-e-luiz-philippe-desafiam-favoritismo-de-hugo-motta-na-camara/"
+        },
+        {
+          "nome": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7555336-hugo-motta-reune-15-partidos-e-deixa-pl-isolado-na-camara.html"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/brasil/dallagnol-segue-sem-gabinete-no-senado-em-meio-a-impasse-judicial-e-disputa-pelo-comando-da-casa/"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "secao": "Cuba",
+      "titulo": "Trump promete algo \"muito dramático\" em Cuba, e Pentágono estuda operação com forças especiais, diz CNN",
+      "linhaFina": "No mesmo dia, Washington sancionou 5 pessoas e 11 entidades ligadas à ilha, e Havana aprovou uma lei para atrair capital estrangeiro.",
+      "resumo": "Donald Trump disse na sexta-feira que algo muito dramático e positivo vai acontecer em Cuba em menos de dois anos. Segundo a CNN, o Pentágono já discute uma possível operação na ilha, sem objetivo nem data definidos. Havana diz estar pronta para se defender, mas repete que quer dialogar.",
+      "texto": [
+        "O presidente americano, Donald Trump, disse na sexta-feira (18) que algo \"muito dramático e positivo\" vai acontecer em Cuba em menos de dois anos. Ele não explicou o que seria, e o Pentágono não confirma nenhum plano.",
+        "A frase foi dita a jornalistas em Mar-a-Lago, na Flórida, segundo a Exame. Trump afirmou que não queria falar em derrubar um regime, mas que \"há alguns que vão cair\", e acrescentou que o público veria resultados em vez de apenas palavras. No dia 12, ele tinha dito que o governo \"ainda\" não pensava em ação militar.",
+        "## O que a CNN revelou",
+        "A declaração veio depois de uma reportagem da CNN, publicada na sexta, segundo a qual as Forças Armadas americanas fazem um planejamento de alto nível para uma possível operação em Cuba. A emissora ouviu três autoridades em atividade e uma ex-autoridade, todas sem se identificar. Os objetivos e o cronograma não estão definidos.",
+        "Pelo relato, uma reunião sigilosa nesta semana foi presidida por Ricky Buria, chefe de gabinete do secretário de Defesa, Pete Hegseth. Participaram o general Frank Donovan, do Comando Sul, responsável pela América Latina, e o tenente-general Jonathan Braga, do Comando Conjunto de Operações Especiais. As conversas giram em torno do uso de forças de operações especiais.",
+        "O Pentágono disse à CNN que, por segurança das operações, não comenta operações hipotéticas ou futuras. Segundo a Exame, a rede ABC confirmou a reunião, mas disse que ela não indica uma ação iminente.",
+        "Hoje, os Estados Unidos não têm no Caribe o poder naval que reuniram antes da operação que capturou o venezuelano Nicolás Maduro, em janeiro. No auge daquela mobilização, mais de 10% da frota ativa da Marinha americana estava sob o Comando Sul. Duas ex-autoridades disseram à CNN que retirar a cúpula cubana não exigiria a mesma escala, porque a ilha fica a menos de 150 quilômetros da Flórida.",
+        "Dados de rastreamento de voos levantados pela emissora mostram que os aviões militares de carga C-130 e C-17 com destino à base de Guantánamo passaram de cerca de um a cada duas semanas, entre meados de setembro e meados de novembro, para cerca de dois por semana no último mês.",
+        "## Conversas, exílio e a versão de Havana",
+        "A CNN relata ainda conversas reservadas com o governo cubano, ao menos até outubro. Um dos interlocutores foi Raúl Guillermo Rodríguez Castro, neto do ex-ditador Raúl Castro.",
+        "Autoridades americanas discutiram levar líderes cubanos para um terceiro país, como a Turquia, e Havana recusou, segundo a CNN. No dia 11, o New York Times tinha publicado que de três a seis dirigentes, entre eles o ditador Miguel Díaz-Canel e Raúl Castro, receberam a oferta de exílio turco.",
+        "O secretário de Estado, Marco Rubio, evitou detalhes e não disse quando ocorreu a última conversa. \"A transição para a democracia em Cuba será um processo, não um evento isolado\", afirmou.",
+        "O assunto chegou ao Brasil. O jornal espanhol ABC publicou na quarta-feira (16), com base em fontes diplomáticas anônimas, que o governo Lula ofereceu a Rubio receber no Brasil dirigentes cubanos que resistiam a ir para a Turquia. O Itamaraty respondeu em nota que as alegações \"são desprovidas de fundamento\", segundo a Gazeta do Povo e a Revista Fórum. Na quinta (17), Martin De Luca, advogado que representa a Trump Media, empresa de mídia do presidente americano, ironizou no X que Lula faria os cubanos se sentirem em casa, relatou a Gazeta do Povo.",
+        "## Mais sanções",
+        "Na sexta, o Departamento de Estado anunciou sanções contra cinco pessoas e 11 entidades ligadas a Cuba. Entre os alvos estão a Albus e a Sumai, empresas que importam painéis solares chineses para clientes em Havana, Holguín e Camagüey, e o Havin Bank, banco com sede em Londres cujo acionista majoritário é o Banco Central de Cuba. O presidente do banco, Gustavo Renan, e três conselheiros também foram punidos.",
+        "A lista inclui ainda a EPE Occidente, filial da estatal Unión Cuba-Petróleo que explora poços em sociedade com a petroleira estatal russa Zarubezhneft. Segundo a CNN Brasil, Rubio disse que os Estados Unidos vão continuar a bloquear os canais financeiros do regime.",
+        "A pressão econômica começou em janeiro, logo depois da captura de Maduro, com um bloqueio ao petróleo enviado à ilha e ameaça de tarifas e sanções a quem fornecesse combustível. O governo cubano diz receber só 7% do combustível de que precisa, segundo balanço da agência EFE publicado pela Gazeta do Povo. A Cepal projeta queda de 11,5% do PIB, o produto interno bruto, cubano em 2026, e o coordenador da ONU em Cuba fala em recuo de bem mais de 10%. Para 2027, o governo prevê crescimento de cerca de 2%.",
+        "## Havana se prepara",
+        "Em Havana, o general Roberto Legra, primeiro vice-ministro das Forças Armadas Revolucionárias, informou à Assembleia Nacional que os voos de reconhecimento americanos perto da ilha aumentaram de fevereiro a meados de dezembro, segundo a CNN Brasil. Ele disse que reservistas e milicianos estão em prontidão e que houve mais de 1.700 exercícios de defesa local. Na quinta, a Assembleia acusou Washington de \"escalada agressiva\".",
+        "No sábado (19), no discurso de encerramento da sessão, Díaz-Canel disse que Cuba não quer confronto com os Estados Unidos e não é ameaça para ninguém. Segundo a agência Lusa, ele afirmou que o país preparou o teatro de operações para ser \"o inferno na Terra para qualquer invasor\". Pelo relato da EFE, ele condicionou o diálogo a não abrir mão da soberania nem do socialismo.",
+        "## Lei para atrair investidor",
+        "Na mesma sessão, o Parlamento aprovou na sexta uma nova Lei de Investimento Estrangeiro, apresentada pelo vice-primeiro-ministro Oscar Pérez-Oliva, que comanda o Ministério do Comércio Exterior e do Investimento Estrangeiro. O texto permite que dois ou mais estrangeiros abram empresas sem sócio cubano, cria a opção de sociedade limitada e dispensa autorização para transferir ações entre sócios.",
+        "A lei também trata cubanos que vivem fora como investidores estrangeiros e permite prorrogar prazos de negócios por até 99 anos. Disputas com o Estado continuam nos tribunais cubanos.",
+        "## O que vem a seguir",
+        "O balanço de fim de ano da EFE descreve 2026 como o ano em que a relação entre os dois países chegou ao ponto mais baixo em décadas. Jeffrey DeLaurentis, ex-encarregado de negócios americano em Havana, disse à CNN duvidar de uma incursão, porque a cúpula cubana segue unida contra Washington, ao contrário do que ocorria na Venezuela."
+      ],
+      "porQueImporta": "Trump fixou um prazo de menos de dois anos, que coincide com o restante do mandato, e o planejamento militar relatado pela CNN ainda não tem objetivo definido. As sanções de sexta atingem importadoras de painéis solares e um banco no exterior. A nova lei busca capital de fora, inclusive de cubanos emigrados, enquanto Washington pune empresas que fazem negócio com a ilha.",
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo (CNN: EUA preparam possível operação)",
+          "url": "https://www.gazetadopovo.com.br/mundo/cnn-forcas-armadas-dos-eua-preparam-possivel-operacao-militar-em-cuba/"
+        },
+        {
+          "nome": "Gazeta do Povo (Trump avalia ação militar e bloqueio de combustível)",
+          "url": "https://www.gazetadopovo.com.br/mundo/governo-trump-avalia-acao-militar-em-cuba-apos-bloqueio-de-combustivel/"
+        },
+        {
+          "nome": "Gazeta do Povo (balanço da EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/relacao-entre-cuba-e-eua-chega-ao-ponto-mais-baixo-em-decadas-em-2026-aponta-balanco-da-efe/"
+        },
+        {
+          "nome": "Gazeta do Povo (sanções e PIB)",
+          "url": "https://www.gazetadopovo.com.br/mundo/eua-sancionam-5-pessoas-e-11-entidades-ligadas-a-cuba-havana-projeta-pib-2-maior-em-2027/"
+        },
+        {
+          "nome": "Gazeta do Povo (exílio no Brasil, Itamaraty nega)",
+          "url": "https://www.gazetadopovo.com.br/mundo/governo-lula-ofereceu-exilio-brasil-lideres-cuba-eua-deram-ultimato-diz-jornal/"
+        },
+        {
+          "nome": "Gazeta do Povo (advogado da Trump Media)",
+          "url": "https://www.gazetadopovo.com.br/mundo/advogado-trump-ironiza-lula-apos-jornal-apontar-oferta-exilio-lideres-cuba/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/eua-intensificam-pressao-sobre-cuba-havana-se-prepara-para-possivel-invasao-militar/"
+        },
+        {
+          "nome": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/cuba/guerra/nao-se-sabe-quando-nem-como-mas-os-eua-estao-a-preparar-uma-operacao-militar-em-cuba/20261218/6b2518850cf294b9345ee564"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/mundo/trump-diz-que-algo-muito-dramatico-acontecera-em-cuba-ate-2028/"
+        },
+        {
+          "nome": "InfoMoney (Estadão Conteúdo)",
+          "url": "https://www.infomoney.com.br/mundo/eua-planejam-possivel-operacao-militar-em-cuba-mas-objetivo-e-incerto-diz-cnn/"
+        },
+        {
+          "nome": "Revista Fórum",
+          "url": "https://revistaforum.com.br/global/lula-asilo-politico-governantes-cuba-jornal-espanhol"
+        },
+        {
+          "nome": "Infobae (EFE, discurso de Díaz-Canel)",
+          "url": "https://www.infobae.com/america/agencias/2026/12/19/diaz-canel-dice-que-eeuu-no-tiene-fundamento-militar-o-de-seguridad-para-una-invasion/"
+        },
+        {
+          "nome": "Infobae (EFE, Lei de Investimento Estrangeiro)",
+          "url": "https://www.infobae.com/america/agencias/2026/12/19/el-parlamento-cubano-aprueba-nueva-ley-de-inversion-extranjera-que-busca-atraer-capital/"
+        },
+        {
+          "nome": "OnCubaNews",
+          "url": "https://oncubanews.com/cuba/economia/trato-justo-y-equitativo-en-el-foco-de-la-nueva-ley-de-inversion-extranjera-en-cuba/"
+        },
+        {
+          "nome": "Forbes México (EFE)",
+          "url": "https://forbes.com.mx/eu-sanciona-a-cinco-personas-y-11-entidades-relacionadas-con-cuba"
+        },
+        {
+          "nome": "Executive Digest (Lusa)",
+          "url": "https://executivedigest.sapo.pt/presidente-de-cuba-promete-inferno-na-terra-a-qualquer-agressor/"
+        }
+      ]
+    },
+    {
+      "secao": "Ucrânia",
+      "titulo": "Romênia acusa Rússia de lançar da Crimeia drones que atingiram três navios; capitão turco segue desaparecido",
+      "linhaFina": "O ataque perto de Sulina, na foz do Danúbio, ocorreu num país da Otan, a menos de uma semana da trégua de Natal prometida por Moscou.",
+      "resumo": "Drones atingiram três navios mercantes perto do porto romeno de Sulina na sexta-feira. No sábado, o presidente da Romênia disse que os aparelhos saíram da Crimeia e que a autoria russa é inegável. O capitão turco de um petroleiro segue desaparecido. Moscou nega atacar países da Otan.",
+      "texto": [
+        "O presidente da Romênia, Nicușor Dan, acusou a Rússia no sábado (19) de lançar os drones que atingiram três navios mercantes perto da costa romena. O capitão turco de um dos navios, um petroleiro, continua desaparecido.",
+        "Os ataques ocorreram na sexta-feira (18), perto de Sulina, porto romeno onde um dos braços do rio Danúbio deságua no Mar Negro. Depois de uma reunião extraordinária de segurança no Ministério do Interior, em Bucareste, Dan afirmou que a trajetória dos aparelhos mostra que eles partiram da península da Crimeia, ocupada pela Rússia. \"É inegável que se trata de uma agressão russa contra navios mercantes\", disse, segundo a agência EFE.",
+        "A Romênia é membro da União Europeia e da Otan, a aliança militar ocidental, e tem mais de 600 quilômetros de fronteira com a Ucrânia. Segundo a Reuters, Dan disse que a análise de destroços de incidentes anteriores no Mar Negro deu \"prova científica\" da origem dos drones e que os casos ficaram bem mais frequentes desde o verão europeu.",
+        "## Os três navios",
+        "O primeiro atingido foi o Oris Sofi, petroleiro de bandeira do Panamá que seguia vazio de um porto turco para Izmail, porto ucraniano no Danúbio. Ele estava a cerca de uma milha náutica fora das águas territoriais romenas, segundo a Reuters. Treze tripulantes foram resgatados; a Reuters relata um ferido, e a EFE diz que todos saíram ilesos. O capitão, turco, não foi encontrado. Raed Arafat, secretário de Estado do Interior e chefe do Departamento de Situações de Emergência, disse que as buscas continuam.",
+        "Os outros dois, o cargueiro GMA Sultan, de bandeira do Togo, e o porta-contêineres Queen B II, de bandeira do Chipre, foram atingidos dentro das águas romenas. Segundo a Reuters, os incêndios foram apagados e ninguém se feriu nesses navios; a EFE diz que o Queen B II não teve incêndio. O Queen B II levava 13 tripulantes, que não pediram socorro.",
+        "De acordo com o jornal Kyiv Post, que cita Arafat, outro drone caiu no mar e explodiu perto de uma embarcação romena de resgate durante o salvamento. Os radares detectaram sete alvos aéreos na sexta, e caças F-16 da Romênia e da Turquia decolaram. O ministro da Defesa romeno, Radu Oprea, disse na sexta que o país vai responder e que os aliados da Otan estavam sendo informados.",
+        "## Ataques que se repetem",
+        "Desde outubro, 18 navios comerciais foram atingidos perto da costa da Romênia e da Bulgária, os dois países da Otan no litoral oeste do Mar Negro, segundo contagem da Reuters. Um ataque perto de Sulina em 15 de outubro matou oito pessoas, segundo o Kyiv Post. O canal de Sulina liga o Mar Negro aos portos ucranianos do Danúbio e virou a principal rota de exportação de grãos e óleo vegetal da Ucrânia.",
+        "Dan também ligou os ataques no mar a planos de sabotagem coordenados pela Rússia, que ele descreve como parte de uma guerra híbrida contra a Europa. Na quinta-feira (17), o Ministério da Defesa romeno informou ter frustrado várias tentativas desde o fim de novembro. Os alvos incluíam a base aérea Mihail Kogălniceanu, usada por tropas americanas, fábricas de drones e de explosivos e instalações de energia em Bucareste e em três condados, segundo a Reuters. Moscou nega promover guerra híbrida contra países europeus.",
+        "O governo romeno afirma ter instalado câmeras de vigilância nos portos e sistemas de detecção de drones submarinos, além de ampliar a troca de informações com a Otan. Dan agradeceu a ajuda de Estados Unidos, França, Reino Unido, Itália, Espanha, Turquia, Canadá e Eslováquia e citou a cooperação com a Bulgária e a Turquia na retirada de minas do Mar Negro. A área inclui o Neptun Deep, projeto de gás natural das empresas OMV Petrom e Romgaz, com investimento de cerca de 4 bilhões de euros e produção prevista para o ano que vem.",
+        "## As reações",
+        "O presidente do Conselho Europeu, António Costa, condenou os ataques e disse que a Rússia precisa aceitar a passagem segura de navios civis. O ministro das Relações Exteriores da Alemanha, Johann Wadephul, chamou a escalada de inaceitável e disse que ela contradiz as declarações russas de que busca uma saída para a guerra. O governo de Portugal, pelo chanceler Paulo Rangel, falou em escalada grave.",
+        "O chanceler da Ucrânia, Andrii Sybiha, disse no X que os ataques foram deliberados e mostram que a Rússia não quer encerrar a guerra. Ele pediu que os países do litoral do Mar Negro coordenem a proteção da navegação. \"O agressor deve ser detido pela força e pela unidade\", escreveu, segundo o Kyiv Post.",
+        "Até a noite de sábado, as reportagens consultadas não registravam resposta do Kremlin às acusações romenas. A Rússia tem negado, repetidas vezes, atacar países da Otan, e na sexta acusou a Ucrânia de aumentar a tensão no Mar Negro, segundo a Reuters.",
+        "## Refinaria em chamas",
+        "Do outro lado, o Estado-Maior das Forças Armadas da Ucrânia confirmou ter atacado na madrugada de sábado a refinaria de Ilsky, na região russa de Krasnodar, no sul do país. Um tanque de combustível pegou fogo, segundo o portal ucraniano RBC-Ucrânia. A refinaria processa cerca de 6,6 milhões de toneladas de petróleo por ano, e foi o nono ataque contra ela em 2026. Moscou não comentou o caso, de acordo com as fontes consultadas.",
+        "Na sexta, os trens da ponte da Crimeia, que liga a península ao território russo, tinham parado por causa de um ataque de drones ucranianos, o quarto em dois meses.",
+        "## A trégua de Natal",
+        "Os ataques ocorreram a menos de uma semana da trégua de Natal anunciada por Moscou. Na segunda-feira (14), o Ministério da Defesa russo anunciou a suspensão de ataques com artilharia, mísseis, aviação e drones contra toda a Ucrânia a partir de 24 de dezembro, no Natal celebrado pelos ucranianos, e depois no Ano Novo e no Natal ortodoxo, em 7 de janeiro. Moscou avisou que qualquer violação ucraniana terá uma \"resposta proporcional\", segundo a Gazeta do Povo.",
+        "A Romênia não anunciou que medida tomará além do reforço da vigilância, e as reportagens consultadas não registram manifestação da Otan sobre os ataques até a noite de sábado."
+      ],
+      "porQueImporta": "O ataque ocorreu em águas de um país da Otan, a poucos dias da trégua de Natal anunciada por Moscou. Com 18 navios atingidos desde outubro perto da Romênia e da Bulgária, segundo a Reuters, Bucareste promete responder, mas ainda não disse como.",
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/drones-atingem-tres-navios-perto-de-porto-romeno-e-bucareste-aponta-a-russia-capitao-turco-segue-desaparecido/"
+        },
+        {
+          "nome": "Gazeta do Povo (trégua de Natal)",
+          "url": "https://www.gazetadopovo.com.br/mundo/russia-anuncia-cessar-fogo-na-ucrania-para-natal-catolico-e-ortodoxo/"
+        },
+        {
+          "nome": "Reuters, via Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/12/romanian-president-blames-russia-drone-strikes-ships-black-sea"
+        },
+        {
+          "nome": "Reuters, via Internazionale (sabotagens)",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/romania-prevented-multiple-russian-linked-sabotage-attacks-defence-ministry-says"
+        },
+        {
+          "nome": "Observador",
+          "url": "https://observador.pt/2026/12/19/e-inegavel-que-se-trata-de-uma-agressao-russa-romenia-acusa-moscovo-de-ataques-a-navios-comerciais-no-mar-negro/"
+        },
+        {
+          "nome": "Sol (Lusa)",
+          "url": "https://sol.iol.pt/internacional/noticias/romenia-acusa-russia-de-atacar-com-drones-tres-navios-comerciais-no-mar-negro/20261219/6b267f5a0cf294b9345ee766"
+        },
+        {
+          "nome": "Kyiv Post",
+          "url": "https://kyivpost.com/post/93445"
+        },
+        {
+          "nome": "3News",
+          "url": "https://3news.com/news/world/romania-russia-drones-ships-black-sea"
+        },
+        {
+          "nome": "RBC-Ucrânia",
+          "url": "https://newsukraine.rbc.ua/news/ukraine-strikes-one-of-russia-s-largest-oil-1797690775.html"
+        }
+      ]
+    },
+    {
+      "secao": "Irã",
+      "titulo": "Irã diz que mais 2 petroleiros pegaram fogo em minas em Ormuz e chama de provocadoras falas do chanceler alemão",
+      "linhaFina": "Os Estados Unidos negam que navios tenham batido em minas nas rotas oficiais, e a economia iraniana encolheu 10,8% em seis meses de guerra e bloqueio",
+      "resumo": "A Guarda Revolucionária do Irã disse que dois petroleiros pegaram fogo no sábado ao bater em minas no Estreito de Ormuz. Os navios não foram identificados, e o relato não pôde ser confirmado. Ao mesmo tempo, Teerã acusou a Europa de cumplicidade na guerra e chamou de provocadoras as declarações do chanceler da Alemanha.",
+      "texto": [
+        "A Marinha da Guarda Revolucionária do Irã afirmou que dois petroleiros pegaram fogo no sábado (19) depois de bater em minas no Estreito de Ormuz. Nem o nome, nem a bandeira, nem a tripulação dos navios foram divulgados.",
+        "Também não há confirmação independente. A agência espanhola EFE, cujo texto foi publicado pela Gazeta do Povo, informou que não conseguiu verificar a versão iraniana. Do outro lado, o Comando Central dos Estados Unidos (Centcom) nega desde o último fim de semana que algum navio tenha batido em minas nas rotas internacionais do estreito.",
+        "Segundo a Guarda, os dois navios, chamados de \"infratores\", sofreram explosões fortes e incêndios a partir da madrugada, enquanto usavam rotas que Teerã considera não autorizadas. Um deles foi atingido ao norte da ilha de Ghanam, que pertence a Omã, e o outro na parte leste do estreito. De acordo com a agência turca Anadolu, os relatórios da Guarda diziam que os dois navios ainda estavam em chamas.",
+        "Na noite anterior, a Marinha iraniana já havia relatado outros dois incidentes com navios na região. A Guarda avisou que armadores e comandantes que ignorarem os alertas correm \"riscos graves e irreparáveis\".",
+        "## Quem colocou as minas",
+        "O Irã não diz, com todas as letras, quem plantou as minas. A versão oficial é que os navios bateram nelas ao entrar em áreas que Teerã declarou proibidas ou ao usar rotas que não recebem autorização iraniana. Segundo a EFE, o Irã restringe a passagem por Ormuz desde o começo da guerra, em 28 de fevereiro, com ataques e minas.",
+        "Os americanos contestam a explicação. Em nota divulgada no domingo (13), depois de o Irã anunciar que cinco petroleiros tinham batido em minas, o Centcom afirmou que nenhum navio jamais atingiu uma mina ao passar pelas faixas de tráfego reconhecidas internacionalmente. O comando disse ainda que forças americanas limparam as rotas principais no começo do ano. Segundo a Seatrade Maritime e a Euronews, os americanos negaram a explicação das minas, mas não que os navios tenham sido atingidos. A Guarda, por sua vez, acusa o Centcom de esconder relatos de colisões.",
+        "## Uma semana de ataques",
+        "O sábado fechou uma semana de ataques quase diários. Na quinta-feira (17), segundo a agência Reuters, o Irã atingiu pelo menos oito petroleiros no Oriente Médio, o maior número em um só dia desde o início da guerra. Seis deles levavam petróleo bruto. Naquele dia, a Guarda disse que quatro petroleiros foram atingidos por explosões ao tentar cruzar Ormuz, dois deles com grandes incêndios a leste de Khasab, porto de Omã.",
+        "A Euronews identificou alguns dos navios atingidos entre quarta (16) e quinta. O Diamond Shine, com bandeira da Libéria, pegou fogo depois de ser atingido por um projétil não identificado, sem feridos. Perto de Fujairah, nos Emirados Árabes Unidos, foram atingidos o Mooni, de Antígua e Barbuda, e dois navios ligados à sul-coreana Sinokor, e um marinheiro ficou ferido.",
+        "A agência britânica de segurança marítima, a UKMTO, registrou 94 ataques a navios em Ormuz e nos golfos Pérsico e de Omã entre 17 de setembro e 18 de dezembro, 21 deles só neste mês. Segundo a mesma agência, o tráfego no estreito está 80% abaixo do que era antes da guerra. Cerca de 20% do petróleo do mundo passa por ali.",
+        "O petróleo subiu na semana. Na sexta-feira (18), o barril do tipo Brent subia 27 centavos de dólar, para 89,93 dólares, e caminhava para alta semanal de mais de 6%, segundo a Reuters. No começo da semana, havia caído à mínima de quatro meses, de 82,61 dólares. O banco JPMorgan calcula que as exportações de petróleo da região estão em 110% do nível anterior à guerra, mesmo com as vendas iranianas por mar praticamente zeradas.",
+        "## A briga com a Europa",
+        "No campo diplomático, o alvo de Teerã foi a Europa. Em telefonemas separados na sexta-feira, o chanceler iraniano, Abbas Araghchi, criticou os \"posicionamentos destrutivos\" dos europeus diante dos fatos da região. Ele falou com o ministro das Relações Exteriores da Alemanha, Johann Wadephul, e com o do Egito, Badr Abdelatty. Segundo a EFE, Araghchi chamou de \"provocadoras\" as declarações de Wadephul sobre o Irã.",
+        "A queixa tem origem numa reunião em Berlim. Antes dela, Wadephul chamou o Irã de ator destrutivo, segundo a Anadolu. Araghchi respondeu na rede X, acusou a Alemanha de silêncio sobre a guerra movida por Estados Unidos e Israel e perguntou que resultado positivo poderia sair de um encontro apresentado de forma tão provocadora.",
+        "O encontro reuniu os chanceleres de Alemanha, França, Itália e Reino Unido com os de Egito, Paquistão, Arábia Saudita e Turquia. Em nota conjunta, os oito defenderam navegação livre e segura em Ormuz e apoio à diplomacia para evitar nova escalada. Wadephul cobrou do Irã passos críveis, como reduzir o estoque de urânio enriquecido e restabelecer a liberdade de navegação. O grupo volta a se reunir no Cairo no começo do ano que vem.",
+        "A União Europeia também subiu o tom. Anouar El Anouni, porta-voz da chefe da diplomacia do bloco, Kaja Kallas, chamou de \"inaceitáveis\" os ataques do Irã a navios mercantes e exigiu que Teerã pare imediatamente. O porta-voz da chancelaria iraniana, Ismail Baghaei, respondeu no X a Kallas, que havia acusado o Irã de exportar o caos. Para ele, a Europa é que precisa responder por sua cumplicidade, porque cede território aos Estados Unidos para atacar o Irã.",
+        "## A conta da guerra",
+        "Os números da economia iraniana mostram o custo do conflito. Segundo a DW, o instituto oficial de estatísticas do Irã informou na quinta-feira (17) que o produto interno bruto, o PIB, caiu 10,8% nos seis meses encerrados em 22 de setembro, primeira metade do ano no calendário persa. Sem o petróleo, a queda foi de 4%.",
+        "A extração de petróleo e gás despencou 31,2%. Indústria e mineração recuaram 17,4%, os serviços caíram 3,8%, e só a agropecuária cresceu, 1%. A inflação ao consumidor chegou a quase 86% em 12 meses, e o rial perdeu quase 42% do valor diante do dólar desde o início da guerra. Segundo o site IntelliNews, as vendas de petróleo por mar, de cerca de 1,8 milhão de barris por dia antes da guerra, estavam praticamente zeradas em dezembro, pelas estimativas do Fundo Monetário Internacional.",
+        "O Centcom diz que o bloqueio naval, retomado em meados de julho, obrigou 170 navios com origem ou destino em portos iranianos a mudar de rota e custou ao Irã mais de 35 bilhões de dólares em receitas de petróleo.",
+        "## O que vem agora",
+        "Na segunda-feira (14), o secretário do Conselho Supremo de Segurança Nacional do Irã, Mohsen Rezaei, disse que as Forças Armadas tinham recebido dias antes a ordem de romper o bloqueio naval americano. Um memorando de junho previa suspender as operações militares e retomar as negociações, mas os combates voltaram em julho, e o processo de paz segue travado."
+      ],
+      "porQueImporta": "As versões de Irã e Estados Unidos sobre as minas não batem, e nenhum dos navios do sábado foi identificado. O que se confirma por fontes independentes é a frequência dos ataques e a queda do tráfego em Ormuz. A próxima tentativa diplomática com participação europeia está marcada para o Cairo, no começo de 2027.",
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Economia do Irã encolhe na guerra",
+        "subtitulo": "Variação na primeira metade do ano persa (até 22 de setembro), em relação ao mesmo período do ano anterior",
+        "sufixo": "%",
+        "casas": 1,
+        "dados": [
+          {
+            "rotulo": "PIB total",
+            "valor": -10.8,
+            "destaque": true
+          },
+          {
+            "rotulo": "PIB sem petróleo",
+            "valor": -4.0
+          },
+          {
+            "rotulo": "Petróleo e gás",
+            "valor": -31.2
+          },
+          {
+            "rotulo": "Indústria e mineração",
+            "valor": -17.4
+          },
+          {
+            "rotulo": "Serviços",
+            "valor": -3.8
+          },
+          {
+            "rotulo": "Agropecuária",
+            "valor": 1.0
+          }
+        ],
+        "fonte": {
+          "nome": "Instituto de estatísticas do Irã, via DW",
+          "url": "https://www.terra.com.br/economia/economia-do-ira-encolhe-quase-11-com-guerra-e-bloqueio-dos-eua,ecc2f00fddcc23c673a73a94346ee627a0wq1mat.html"
+        }
+      },
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/guarda-revolucionaria-diz-que-2-petroleiros-pegaram-fogo-ao-bater-em-minas-em-ormuz-ira-acusa-europa/"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/chanceler-do-ira-critica-posicionamentos-destrutivos-da-europa-e-acusa-chefe-da-diplomacia-alema-de-provocacao/"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/ue-chama-ataques-do-ira-a-navios-de-inaceitaveis-e-oito-paises-pedem-reabrir-ormuz/"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/ira-diz-que-comecou-a-romper-bloqueio-naval-dos-eua-e-que-mais-dois-petroleiros-bateram-em-minas/"
+        },
+        {
+          "nome": "Yeni Şafak (Anadolu)",
+          "url": "https://en.yenisafak.com/world/iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines-in-hormuz-3726907"
+        },
+        {
+          "nome": "A News (Anadolu)",
+          "url": "https://www.anews.com.tr/world/2026/12/18/irans-top-diplomat-criticizes-european-bias-in-call-with-egyptian-german-counterparts"
+        },
+        {
+          "nome": "Euronews",
+          "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
+        },
+        {
+          "nome": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/18/irao-anuncia-que-quatro-petroleiros-atingiram-minas-no-estreito-de-ormuz/"
+        },
+        {
+          "nome": "Seatrade Maritime",
+          "url": "https://www.seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims"
+        },
+        {
+          "nome": "Business Recorder (Reuters)",
+          "url": "https://www.brecorder.com/news/40454232/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium"
+        },
+        {
+          "nome": "DW (via Terra)",
+          "url": "https://www.terra.com.br/economia/economia-do-ira-encolhe-quase-11-com-guerra-e-bloqueio-dos-eua,ecc2f00fddcc23c673a73a94346ee627a0wq1mat.html"
+        },
+        {
+          "nome": "IntelliNews (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/economy/articles/irans-economy-shrinks-10-8-212112847.html"
+        }
+      ]
+    },
+    {
+      "secao": "EUA",
+      "titulo": "Mangione pega 35 anos na Justiça federal e ainda enfrenta júri por homicídio em fevereiro",
+      "linhaFina": "A juíza rejeitou a tese de terrorismo e ficou abaixo da prisão perpétua pedida pela acusação; no processo estadual, a pena pode chegar à perpétua",
+      "resumo": "Luigi Mangione foi condenado na sexta-feira a 35 anos e 5 meses de prisão pela Justiça federal americana, pela morte do executivo-chefe da UnitedHealthcare. A acusação pedia prisão perpétua. Ele ainda responde por homicídio na Justiça de Nova York, com julgamento marcado para 9 de fevereiro.",
+      "texto": [
+        "A Justiça federal americana condenou Luigi Mangione a 35 anos e 5 meses de prisão pela morte de Brian Thompson, executivo-chefe da UnitedHealthcare. A sentença saiu na sexta-feira (18), em Manhattan.",
+        "O caso não termina aí. Mangione ainda responde por homicídio na Justiça do estado de Nova York, onde a pena pode chegar à prisão perpétua. O julgamento está marcado para 9 de fevereiro de 2027, mas a defesa promete recorrer para tentar barrá-lo.",
+        "A pena contra Mangione, de 28 anos, foi imposta pela juíza federal Margaret Garnett: 425 meses de prisão, seguidos de cinco anos de liberdade supervisionada, segundo a CBS News e a revista Time. A juíza também determinou tratamento de saúde mental. De acordo com a CBS, a família de Thompson abriu mão de pedir indenização.",
+        "Mangione se declarou culpado em agosto de duas acusações federais de perseguição que resultou em morte. Ao admitir a culpa, descreveu como atirou em Thompson do lado de fora de um hotel em Midtown, área central de Manhattan. A pena máxima prevista era a prisão perpétua.",
+        "## Entre 25 anos e a perpétua",
+        "A sentença ficou entre os dois pedidos. A promotoria queria prisão perpétua e argumentava que o crime equivalia a terrorismo. Segundo a CBS, os promotores lembraram que Mangione planejou o ataque, escreveu mensagens nas balas e nunca foi segurado da UnitedHealthcare nem teve um pedido negado pela empresa.",
+        "A defesa pediu 25 anos, num memorando de 81 páginas. Os advogados citaram problemas de saúde mental, dor crônica, a falta de antecedentes criminais e o bom comportamento na cadeia. Segundo a ABC News, as diretrizes de sentença indicavam até 30 anos.",
+        "Garnett não aceitou a tese de terrorismo, mas concordou que se tratou de um assassinato com motivação ideológica, segundo a Euronews e a Time. Para a juíza, Mangione cometeu um \"ato insondável de profundo mal moral\". Ela também classificou o crime como uma conduta fora do padrão da vida do réu e disse acreditar que ele queria golpear o sistema de saúde americano.",
+        "O procurador federal responsável pelo caso disse depois da sentença que ninguém pode impor suas crenças pela violência e que o Departamento de Justiça não vai parar até responsabilizar assassinos.",
+        "## O que disse Mangione",
+        "Mangione falou no tribunal antes de ouvir a pena. \"Nada no que eu fiz exigiu coragem; foi um ato fraco\", afirmou, segundo a CBS e a ABC. Ele disse que é \"uma grave injustiça\" a ideia de que ele seria um herói e Thompson, um vilão, e pediu desculpas à família da vítima e à própria.",
+        "Segundo a CNN Brasil, ele também disse que estava com raiva, depois de décadas acumuladas.",
+        "A família de Thompson falou na audiência. A mãe, Patricia Thompson, chamou Mangione de covarde que atirou pelas costas em seu filho e disse esperar que o coração partido de uma mãe o assombre pelo resto da vida. A viúva, Paulette, e o irmão, Mark, também deram depoimentos, segundo a ABC.",
+        "Depois da sentença, a família divulgou nota em que se diz profundamente decepcionada porque a pena não reflete toda a gravidade do crime. Na mesma nota, afirmou que espera mais consequências da Justiça estadual.",
+        "## Como a pena de morte saiu da mesa",
+        "Thompson foi morto em 4 de dezembro de 2024. Câmeras de segurança mostraram um homem mascarado se aproximando por trás e disparando várias vezes. Mangione foi preso cinco dias depois numa lanchonete McDonald's em Altoona, na Pensilvânia.",
+        "Em abril de 2025, a procuradora-geral Pam Bondi anunciou que o Departamento de Justiça pediria a pena de morte. Em 30 de janeiro de 2026, Garnett derrubou duas das quatro acusações federais, entre elas a de homicídio com arma de fogo, a única que permitia a execução. Sobraram as duas acusações de perseguição, às quais Mangione acabou se declarando culpado.",
+        "## O julgamento estadual",
+        "Na Justiça de Nova York, Mangione responde por homicídio em segundo grau e por porte ilegal de arma e se declarou inocente. Se for condenado pela acusação mais grave, a pena vai de 25 anos à prisão perpétua. As acusações estaduais de terrorismo foram derrubadas em setembro de 2025.",
+        "Em 10 de dezembro, o juiz Gregory Carro, da Suprema Corte de Nova York, que apesar do nome é um tribunal de primeira instância, rejeitou o argumento de que julgar Mangione de novo violaria a proibição de punir alguém duas vezes pelo mesmo fato. Para Carro, segundo a Time, a lei federal de perseguição e a lei estadual de homicídio tratam de danos muito diferentes. Com isso, o julgamento ficou marcado para 9 de fevereiro.",
+        "A defesa disse que vai recorrer dessa decisão e pedir a suspensão do processo, o que pode atrasar o júri. Se um tribunal superior reverter o entendimento de Carro, as acusações estaduais podem ser arquivadas, segundo a CNN Brasil.",
+        "Há ainda a questão de como as penas se somam. Garnett disse que pretende que a pena federal seja cumprida ao mesmo tempo que uma eventual condenação estadual, mas o juiz estadual não é obrigado a seguir essa orientação. Ouvido pela CNN Brasil, o ex-promotor Gary Galperin avalia que a defesa deve buscar um acordo de confissão também no caso estadual, e que o ponto central da negociação seria justamente se as penas correm juntas ou em sequência.",
+        "Mangione também tem pendências na Pensilvânia, onde foi acusado de apresentar identificação falsa à polícia e de portar arma sem registro, segundo a Time. As reportagens sobre a sentença não informaram o andamento desse processo nem em que presídio federal ele vai cumprir a pena."
+      ],
+      "porQueImporta": "A pena federal garante que Mangione passe ao menos décadas preso, qualquer que seja o resultado em Nova York. O peso real do julgamento estadual depende de duas decisões ainda abertas: se o recurso da defesa vai suspender o júri de fevereiro e se uma eventual pena estadual será cumprida junto com a federal ou depois dela.",
+      "fontes": [
+        {
+          "nome": "CBS News",
+          "url": "https://www.cbsnews.com/newyork/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom/"
+        },
+        {
+          "nome": "ABC News",
+          "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090"
+        },
+        {
+          "nome": "Time",
+          "url": "https://time.com/article/2026/12/19/luigi-mangione-sentenced-to-more-than-35-years-in-prison-what-happens-next/"
+        },
+        {
+          "nome": "Euronews",
+          "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://cnnbrasil.com.br/internacional/mangione-escapa-da-prisao-perpetua-em-processo-federal-mas-ainda-pode-ser-condenado-a-pena-no-estado"
+        },
+        {
+          "nome": "Time (via Yahoo News), janeiro de 2026",
+          "url": "https://www.yahoo.com/news/articles/where-case-against-luigi-mangione-193700224.html"
+        }
+      ]
+    }
+  ],
+  "cultura": [
+    {
+      "secao": "Cinema",
+      "titulo": "China cancela pré-estreias de Duna: Parte Três depois que figurinista cita o Dalai Lama",
+      "linhaFina": "Sessões antecipadas em quatro cidades e a première com Denis Villeneuve em Pequim caíram; a estreia nacional, marcada para 31 de dezembro, segue sem confirmação",
+      "resumo": "A China suspendeu as sessões antecipadas e a pré-estreia de Duna: Parte Três. O motivo apontado pela imprensa é uma entrevista em que a figurinista do filme disse ter se inspirado numa roupa do Dalai Lama. Nos Estados Unidos, o longa caminha para a maior estreia da trilogia.",
+      "texto": [
+        "A China cancelou as sessões antecipadas e a pré-estreia de Duna: Parte Três. O cancelamento veio depois que a figurinista do filme disse ter se inspirado numa roupa do Dalai Lama. A estreia em todo o país continua marcada para 31 de dezembro, mas ninguém garante que ela vai acontecer.",
+        "Segundo a agência Associated Press, a conta oficial do filme no Weibo, rede social chinesa, confirmou no sábado (19) o cancelamento da pré-estreia e dos eventos previstos para segunda (21) e terça-feira (22). O texto falou apenas em \"ajustes na organização dos eventos\". O diretor canadense Denis Villeneuve era esperado em Pequim para a première.",
+        "Nenhuma autoridade chinesa explicou publicamente a decisão. O jornal estatal Global Times escreveu no sábado que os cancelamentos tinham relação com \"forças separatistas\", sem dar detalhes, de acordo com a AP.",
+        "## A ordem veio na sexta à noite",
+        "A primeira notícia saiu na sexta-feira (18) em reportagem exclusiva da revista americana The Hollywood Reporter, reproduzida pelo site IGN e pela PinkNews. Fontes em Pequim disseram à publicação que o Escritório de Cinema, órgão que regula o setor na China, telefonou para salas de várias cidades grandes no fim da noite de sexta e avisou que uma \"linha vermelha\" tinha sido cruzada.",
+        "As exibições derrubadas eram as do fim de semana, sábado (19) e domingo (20), em salas Imax e Cinity de Pequim, Xangai, Cantão e Shenzhen. Os cinemas tiraram as sessões da programação na mesma noite, e os aplicativos de venda de ingressos Maoyan e Taopiaopiao passaram a devolver o dinheiro automaticamente.",
+        "A AP confirmou cancelamentos anunciados por cinemas de Xangai e Shenzhen nas redes sociais. O Museu Nacional do Cinema da China, em Pequim, também suspendeu as sessões de sábado e domingo. Uma funcionária disse à agência que não sabia o motivo nem se o filme seria exibido mais tarde no mês.",
+        "## O que disse a figurinista",
+        "A origem do problema, segundo os veículos americanos, está em entrevistas de Jacqueline West, figurinista dos três filmes da série dirigidos por Villeneuve. À revista W, em texto publicado em 10 de dezembro, ela contou que o manto de aparência monástica usado por Timothée Chalamet, que interpreta o imperador Paul Atreides, foi \"inspirado num modelo que vi o Dalai Lama usar\".",
+        "Segundo a PinkNews, West acrescentou que a peça foi tecida à mão na Itália e carregava cerca de 23 quilos em pesos e forro de lã. Em outra entrevista, à revista Variety, ela disse que queria dar ao personagem um ar de tristeza e torná-lo quase uma figura parecida com o Dalai Lama.",
+        "O Dalai Lama, de 91 anos, é o líder espiritual do budismo tibetano. Ele vive no exílio desde 1959, quando fugiu do Tibete com medo do Partido Comunista Chinês, e ganhou o Nobel da Paz. O governo de Pequim o chama de separatista. De acordo com a Hollywood Reporter, as discussões sobre as falas de West e sobre os cancelamentos foram bloqueadas no Weibo.",
+        "## O silêncio dos estúdios",
+        "A Legendary Entertainment, produtora do filme e responsável pelo lançamento na China por meio do braço Legendary East, não respondeu aos pedidos de comentário da AP nem da Hollywood Reporter. A distribuição no resto do mundo é da Warner Bros., que também não se manifestou nas reportagens consultadas.",
+        "Fontes do setor ouvidas pela Hollywood Reporter disseram esperar que uma negociação de última hora da Legendary salve a estreia. Segundo a PinkNews, a revista Deadline apurou que o filme \"não foi retirado\", mas que a data de lançamento ficou incerta. Até a sexta, a pré-venda para o dia 31 continuava aberta.",
+        "Segundo números da Variety citados pela PinkNews, o fim de semana cancelado respondia por cerca de 422 mil dólares dos 513 mil arrecadados nos dois primeiros dias de pré-venda. O primeiro Duna fez 39,5 milhões de dólares na China em 2021, e Duna: Parte Dois, 49 milhões em 2024.",
+        "A AP lembra que a China foi o segundo maior mercado de cinema do mundo em 2025, atrás da América do Norte.",
+        "## Data já tinha sido mudada",
+        "A estreia chinesa já era diferente da do resto do mundo. Em outubro, o site Omelete informou que Duna: Parte Três tinha sido empurrado para 31 de dezembro no país para não disputar salas com Vingadores: Doutor Destino, da Disney. Segundo o site Axios, o filme da Marvel entrou em cartaz na China em 16 de dezembro.",
+        "Daniel Manwaring, presidente da Imax China, disse ao Axios que a empresa ajudou a convencer os estúdios a separar as datas. A rede tem mais de 800 telas na Grande China, quase o dobro da que mantém nos Estados Unidos, e exibiria os dois filmes.",
+        "Casos parecidos já aconteceram. Em 1997, Pequim proibiu empresas locais de trabalhar com a Disney e a Columbia TriStar por causa de Kundun e Sete Anos no Tibete, filmes sobre o Dalai Lama e o Tibete. Em 2022, as plataformas Tencent Video e iQiyi tiraram do ar filmes de Keanu Reeves depois que o ator participou de um show beneficente da Tibet House, em Nova York, segundo a PinkNews.",
+        "## Nos EUA, a maior estreia da trilogia",
+        "Fora da China, o filme chegou aos cinemas na sexta-feira (18), depois de sessões antecipadas ao longo da semana. Nos Estados Unidos, o site especializado The Numbers registrou 20 milhões de dólares antes de sexta: 9,5 milhões nas sessões de quinta à noite e 10,5 milhões em exibições especiais ao longo da semana. O longa está em 3.602 salas.",
+        "As estimativas de sexta à noite da Deadline, reproduzidas pelo site Dark Horizons, apontam 40 milhões de dólares somando sexta e pré-estreias, e 85 milhões no fim de semana. O The Numbers projetava 84,2 milhões. Os dois números superam os 82,5 milhões da estreia de Duna: Parte Dois, até agora a maior da série.",
+        "Duna: Parte Três encerra a trilogia de Villeneuve baseada nos livros de Frank Herbert. O fim de semana nos Estados Unidos é dividido com Vingadores: Doutor Destino, lançado no mesmo dia. Os números finais saem no domingo (20), e a decisão sobre a estreia chinesa do dia 31 depende de Pequim."
+      ],
+      "porQueImporta": "A China já rendeu quase 90 milhões de dólares aos dois primeiros filmes da série, e a Legendary precisa da autorização de Pequim para lançar o terceiro. Segundo a imprensa americana, uma entrevista de divulgação, sem relação com o roteiro, foi o motivo para travar o lançamento; Pequim não explicou a decisão.",
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Duna na China",
+        "subtitulo": "Bilheteria dos filmes anteriores da série no país, em milhões de dólares",
+        "prefixo": "US$ ",
+        "sufixo": " mi",
+        "casas": 1,
+        "dados": [
+          {
+            "rotulo": "Duna (2021)",
+            "valor": 39.5
+          },
+          {
+            "rotulo": "Duna: Parte Dois (2024)",
+            "valor": 49,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "PinkNews",
+          "url": "https://www.thepinknews.com/2026/12/18/dune-china-previews-2026/"
+        }
+      },
+      "fontes": [
+        {
+          "nome": "Associated Press (via ABC News)",
+          "url": "https://abcnews.com/International/wireStory/china-cancels-dune-part-premiere-screenings-139057289"
+        },
+        {
+          "nome": "IGN (via Yahoo), com base na The Hollywood Reporter",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/china-reportedly-cancels-early-dune-221636288.html"
+        },
+        {
+          "nome": "PinkNews",
+          "url": "https://www.thepinknews.com/2026/12/18/dune-china-previews-2026/"
+        },
+        {
+          "nome": "Axios",
+          "url": "https://www.axios.com/2026/12/15/imax-china-dunesday-avengers-dune"
+        },
+        {
+          "nome": "The Numbers",
+          "url": "https://www.the-numbers.com/news/261960830-Weekend-predictions-Avengers-Doomsday-heading-for-the-biggest-opening-of-all-time-Dune-is-no-slouch-either"
+        },
+        {
+          "nome": "Dark Horizons (estimativas da Deadline)",
+          "url": "https://www.darkhorizons.com/avengers-dune-box-office-estimates-are-in/"
+        },
+        {
+          "nome": "Omelete",
+          "url": "https://www.omelete.com.br/filmes/duna-parte-3-adiado-china-lancamento-vingadores-doomsday-imax"
+        }
+      ]
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Surfe. Gabriel Medina garantiu no sábado (19) o quarto título mundial da WSL, na etapa de Pipeline, no Havaí. Nas quartas de final, venceu o australiano Ethan Ewing por 12,50 a 10,27. Ele empata com Mark Richards e só fica atrás de Kelly Slater, que tem 11.",
+      "fonte": {
+        "nome": "InfoMoney",
+        "url": "https://www.infomoney.com.br/esportes/gabriel-medina-e-tetracampeao-mundial-de-surfe-e-fica-atras-so-de-kelly-slater/"
+      }
+    },
+    {
+      "texto": "Saúde. O ex-presidente José Sarney, de 96 anos, segue na UTI do Hospital Sírio-Libanês, em São Paulo, e está clinicamente estável, segundo boletim de sábado (19). Ele trata broncopneumonia e infecção urinária.",
+      "fonte": {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/sarney-permanece-na-uti-e-esta-clinicamente-estavel-diz-boletim/"
+      }
+    },
+    {
+      "texto": "Aeroportos. O Ministério do Turismo projeta mais de 8,5 milhões de passageiros nos aeroportos do país entre sábado (19) e 5 de janeiro. Guarulhos lidera, com 1,6 milhão, seguido de Brasília, com 1,5 milhão.",
+      "fonte": {
+        "nome": "O Povo",
+        "url": "https://www.opovo.com.br/noticias/economia/2026/12/19/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-5-1.html"
+      }
+    },
+    {
+      "texto": "Tempo. Alertas de temporal valem para São Paulo, Minas Gerais e Rio de Janeiro neste fim de semana, com chuva forte também no centro do Rio Grande do Sul e em partes do Paraná e de Santa Catarina. Cuiabá pode chegar a 37°C.",
+      "fonte": {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/brasil/alertas-de-tempestades-afetam-o-pais-neste-sabado/"
+      }
+    },
+    {
+      "texto": "Games. A Skydance, de David Ellison, fechou com o Xbox um filme de Halo e uma série de Warcraft. A série terá produção executiva de Jonathan Nolan e Lisa Joy, de Fallout. Datas e plataformas não foram anunciadas.",
+      "fonte": {
+        "nome": "TheWrap",
+        "url": "https://www.thewrap.com/media-platforms/tv/skydance-xbox-partnership-halo-film-warcraft-tv/"
+      }
+    }
+  ],
+  "paraEntender": {
+    "titulo": "As datas que vêm por aí",
+    "itens": [
+      "Semana de 20 de dezembro. Donald Trump recebe em Mar-a-Lago, na Flórida, o novo primeiro-ministro de Israel, Gadi Eisenkot, para tratar de Irã e Gaza.",
+      "22 de dezembro. A Nintendo mostra as primeiras imagens do filme de The Legend of Zelda, que estreia em 30 de abril de 2027.",
+      "23 de dezembro. Começa o recesso do Congresso. Até a volta, só uma comissão representativa, com poderes limitados, funciona.",
+      "24 de dezembro. Começa a trégua de Natal entre Rússia e Ucrânia anunciada por Moscou. Outras duas pausas estão marcadas para o Ano Novo e o Natal ortodoxo.",
+      "5 de janeiro. Posse de Lula para o novo mandato.",
+      "1º de fevereiro. Tomam posse os deputados e senadores eleitos em 2026. A Câmara e o Senado elegem seus presidentes.",
+      "9 de fevereiro. Começa em Nova York o júri estadual de Luigi Mangione, acusado de homicídio pela morte do executivo da UnitedHealthcare."
+    ],
+    "fontes": [
+      {
+        "nome": "The Philadelphia Inquirer",
+        "url": "https://www.inquirer.com/news/nation-world/israel-prime-minister-eisenkot-trump-meeting-florida-20261213.html"
+      },
+      {
+        "nome": "Game Informer",
+        "url": "https://gameinformer.com/2026/12/18/the-first-footage-of-legend-of-zelda-movie-will-premiere-in-a-nintendo-direct-next-week"
+      },
+      {
+        "nome": "Midiamax",
+        "url": "https://midiamax.com.br/politica/2026/congresso-entra-recesso-dia-23-apos-aprovacao-ajuste-fiscal/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/mundo/lideres-europeus-cobram-cessar-fogo-na-energia-e-adiam-novo-auxilio-a-ucrania/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/lula-confirma-marcio-elias-rosa-para-o-comando-do-ministerio-da-defesa/"
+      },
+      {
+        "nome": "CBS News",
+        "url": "https://www.cbsnews.com/newyork/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom/"
+      }
+    ]
+  },
+  "tecnologia": [
+    {
+      "secao": "Chips",
+      "titulo": "EUA preparam regra para obrigar chips de IA a se desligarem se chegarem à China",
+      "linhaFina": "Secretário do Comércio, Howard Lutnick, diz que o texto deve sair nas próximas semanas; ex-diretor de segurança da Nvidia já chamou a ideia de presente para hackers",
+      "resumo": "O governo americano prepara uma regra que obriga fabricantes de chips de inteligência artificial a instalar um software capaz de desligar o produto se ele aparecer na China. O anúncio foi feito pelo secretário do Comércio no Senado. Detalhes técnicos não foram divulgados.",
+      "texto": [
+        "O governo dos Estados Unidos prepara uma regra para obrigar chips de inteligência artificial a ter um software que os desliga se forem detectados na China.",
+        "O secretário do Comércio, Howard Lutnick, contou o plano na quinta-feira (17), numa audiência tensa na Comissão de Bancos do Senado. Segundo a revista Fortune, republicada pelo InfoMoney, ele descreveu o mecanismo como algo parecido com um GPS que trava o chip. \"Acho que vocês vão ver isso ao longo do próximo mês\", disse, segundo o site Nextgov.",
+        "Os senadores cobraram Lutnick porque chips avançados da Nvidia chegaram à China apesar das restrições. O presidente da comissão, o republicano Tim Scott, disse que vai apresentar um projeto para endurecer as regras de exportação. O democrata Andy Kim pediu a renúncia do secretário.",
+        "A ideia enfrenta resistência no setor. David Reber Jr., ex-diretor de segurança da Nvidia, escreveu em 2025 que travas desse tipo seriam um presente para hackers. A associação da indústria de semicondutores também se opôs ao rastreamento obrigatório. A Nvidia não comentou.",
+        "Um projeto que exigiria só a verificação de localização dos chips foi incluído na lei anual de gastos militares, que a Câmara não conseguiu aprovar na última semana, segundo a Fortune."
+      ],
+      "fontes": [
+        {
+          "nome": "InfoMoney (Fortune)",
+          "url": "https://www.infomoney.com.br/business/global/eua-preparam-regra-para-desligar-chips-de-ia-restritos-que-chegarem-a-china/"
+        },
+        {
+          "nome": "Nextgov",
+          "url": "https://www.nextgov.com/policy/2026/12/lutnick-defends-commerces-chip-export-controls-senators-question-nvidia-oversight/417872/"
+        }
+      ]
+    }
+  ],
+  "negocios": [
+    {
+      "secao": "Infraestrutura",
+      "titulo": "Fundo do BTG vence leilão de 650 km de rodovias na Bahia e estreia em concessões no Brasil",
+      "linhaFina": "Contrato da Rota 2 de Julho, nas BRs 116 e 324, prevê R$ 23,4 bilhões em 30 anos e pedágio sem cabines",
+      "resumo": "Um fundo do BTG Pactual venceu na sexta-feira o leilão das rodovias BR-116 e BR-324, na Bahia. É a primeira concessão rodoviária do banco no país. O contrato dura 30 anos e prevê R$ 23,4 bilhões em investimentos e custos de operação.",
+      "texto": [
+        "Um fundo gerido pelo BTG Pactual venceu na sexta-feira (18) o leilão da Rota 2 de Julho, na Bahia. São cerca de 650 quilômetros das BRs 116 e 324. É a primeira concessão rodoviária do banco no Brasil.",
+        "O trecho liga Salvador, Feira de Santana e Vitória da Conquista a Cândido Sales, na divisa com Minas Gerais. O contrato vale por 30 anos e prevê R$ 14,3 bilhões em obras e R$ 23,4 bilhões no total, somando os custos de operação, segundo o Times Brasil.",
+        "O veículo vencedor, chamado Warehouse Infra Rodovias, ofereceu desconto de 19,45% sobre a tarifa de pedágio de referência, de acordo com o Brazil Journal. O segundo colocado foi o consórcio formado por Mota-Engil, Novonor, a antiga Odebrecht, e fundos ligados à Galápagos, que chegou a 19,15%. Pelo desconto alto, o BTG terá de depositar R$ 207 milhões numa conta de garantia.",
+        "O projeto inclui a duplicação de cerca de 306 quilômetros, faixas adicionais e 42 passarelas. A cobrança será por pórticos eletrônicos, sem praças de pedágio, a partir de seis meses após a assinatura.",
+        "As rodovias eram da ViaBahia, cujo contrato terminou antes do prazo em 2025; desde então, o Dnit cuida delas provisoriamente. A ANTT deve homologar o resultado até 29 de janeiro, e a assinatura está prevista para até 9 de abril. \"Faltava o Brasil\", disse ao Brazil Journal uma fonte próxima do banco, que já opera rodovias no Chile e na Espanha."
+      ],
+      "fontes": [
+        {
+          "nome": "Times Brasil (CNBC)",
+          "url": "https://timesbrasil.com.br/empresas-e-negocios/btg-estreia-em-concessoes-rodoviarias-com-vitoria-em-leilao-na-bahia/"
+        },
+        {
+          "nome": "Brazil Journal",
+          "url": "https://braziljournal.com/btg-vence-leilao-e-tera-sua-primeira-rodovia-no-brasil-ambicao-e-crescer-no-setor"
+        }
+      ]
+    }
+  ],
+  "marketing": [
+    {
+      "secao": "Patrocínio",
+      "titulo": "Garoto dá nome ao teatro do Instituto Baccarelli, em Heliópolis, e Nescau batiza o foyer",
+      "linhaFina": "Primeiro contrato de naming rights da sala de 533 lugares tem prazo inicial de um ano e é feito pela Lei Rouanet; valor não foi divulgado",
+      "resumo": "A Nestlé colocou a marca Garoto no teatro do Instituto Baccarelli, em Heliópolis, na zona sul de São Paulo. A sala passa a se chamar Teatro Baccarelli Garoto, e o foyer leva o nome Nescau. O patrocínio usa a Lei Rouanet, e o valor não foi informado.",
+      "texto": [
+        "A Nestlé assumiu os direitos de nome do teatro do Instituto Baccarelli, em Heliópolis, zona sul de São Paulo. A sala passa a se chamar Teatro Baccarelli Garoto, e o foyer vai levar o nome Nescau.",
+        "Segundo o Meio & Mensagem, é o primeiro contrato de naming rights da história do teatro, com prazo inicial de um ano. O patrocínio é feito pela Lei Rouanet, e as duas marcas vão bancar a operação e a programação cultural em 2026 e 2027. O valor não foi divulgado.",
+        "O acordo inclui a reforma do restaurante social do instituto e oficinas de alimentação saudável. De acordo com o Blog do Adonis, a parceria é feita pela Fundação Nestlé, e a empresa passa a ser a maior parceira do Baccarelli.",
+        "O teatro foi inaugurado em 2025, tem 533 lugares e é apresentado pelo instituto como a primeira sala de concertos do mundo dentro de uma favela. No primeiro ano, recebeu mais de 20 mil espectadores, segundo o Meio & Mensagem. Os ingressos continuam a preço baixo.",
+        "Patricio Torres, vice-presidente da Chocolates Garoto, disse que o patrocínio apoia o potencial artístico brasileiro. João Almeida, diretor de marketing do Baccarelli, chamou o teatro de sonho construído em mais de três décadas."
+      ],
+      "fontes": [
+        {
+          "nome": "Meio & Mensagem",
+          "url": "https://www.meioemensagem.com.br/marketing/garoto-assume-naming-rights-do-teatro-baccarelli"
+        },
+        {
+          "nome": "Blog do Adonis",
+          "url": "https://www.blogdoadonis.com.br/2026/12/02/nestle-assina-teatro-baccarelli/81150/"
+        }
+      ]
+    }
+  ],
+  "moda": [
+    {
+      "secao": "Esporte",
+      "titulo": "Nike congela contratações até maio e prevê perder US$ 4 bilhões em vendas em 12 meses",
+      "linhaFina": "Diretor financeiro disse a funcionários que concorrentes devem ganhar US$ 5 bilhões num mercado em expansão; receita da marca caiu 11% no trimestre",
+      "resumo": "A Nike vai congelar contratações e cortar viagens corporativas até o fim do ano fiscal, em maio. O diretor financeiro disse aos funcionários que a empresa deve perder 4 bilhões de dólares em vendas nos próximos 12 meses, enquanto concorrentes ganham 5 bilhões.",
+      "texto": [
+        "A Nike vai congelar contratações e reduzir viagens corporativas no segundo semestre do seu ano fiscal, que termina em maio. O anúncio foi feito a funcionários pelo diretor financeiro, Dave Denton.",
+        "Segundo a Bloomberg, em texto reproduzido pelo Yahoo Finance, Denton falou numa reunião geral depois da divulgação do balanço, na quinta-feira (17). Ele disse que a empresa deve perder 4 bilhões de dólares em receita nos próximos 12 meses, enquanto concorrentes ganham 5 bilhões num mercado em crescimento. Contratações essenciais continuam.",
+        "No segundo trimestre do ano fiscal, a receita total foi de 11 bilhões de dólares, queda de 11% e abaixo do esperado, segundo a CNBC, citada pelo Times Brasil. As vendas caíram em todos os grandes mercados: 8% na América do Norte e 29% na Grande China. O lucro líquido recuou de 792 milhões para 543 milhões de dólares.",
+        "A empresa manteve a previsão de queda da receita no ano fiscal de 2027 na casa de um dígito alto. Executivos já tinham dito que o crescimento só deve voltar em 2029. Os cortes se somam a um plano de reestruturação que busca economizar 2,5 bilhões de dólares.",
+        "As ações chegaram a cair mais de 6% na sexta-feira (18) e, no fim da manhã em Nova York, recuavam perto de 4%. No ano, perderam quase metade do valor, segundo o Yahoo Finance."
+      ],
+      "fontes": [
+        {
+          "nome": "Yahoo Finance (Bloomberg/Investing.com)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nike-freeze-hiring-cut-travel-174619043.html"
+        },
+        {
+          "nome": "Times Brasil (CNBC)",
+          "url": "https://timesbrasil.com.br/empresas-e-negocios/nike-nao-atinge-as-estimativas-de-lucro-e-receita-devido-a-queda-nas-vendas-em-todos-os-principais-mercados/"
+        },
+        {
+          "nome": "The Smudge Report",
+          "url": "https://thesmudgereport.com/as-rivals-capture-5-billion-in-market-share-nike-institutes-hiring-freeze-and-more-cost-cuts-for-remainder-of-fiscal-year/"
+        }
+      ]
+    }
+  ],
+  "filosofia": [],
+  "capaOrdem": [
+    "politica-1",
+    "destaque-1",
+    "mundo-1",
+    "politica-3",
+    "destaque-2"
+  ]
+}
