@@ -53,11 +53,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 0  # histórico inteiro: o validador compara com a main de antes do push
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Valida o conteúdo antes de publicar
+        env:
+          # Commit da main antes deste push: é o que estava publicado. Mudanças feitas
+          # na revisão da prévia (commits da branch que entram agora) não pedem nota
+          # de Correção; mudanças em edição que já estava na main, sim.
+          VALIDAR_BASE: ${{ github.event.before }}
         run: python3 ferramentas/validar_edicao.py
       - run: pip install Pillow numpy  # numpy: cartões das colunas (build.py)
       - name: Gera as páginas de matéria, o sitemap e a capa estática

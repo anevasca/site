@@ -100,3 +100,18 @@ Toda prévia de edição sai em duas versões, com o mesmo conteúdo:
 Se a prévia mudar, atualize o artifact e mande o HTML de novo. O que o GPT apontar é sugestão: confira nas fontes antes de corrigir.
 
 NÃO escreva o editorial. Ele é do Junior. Na prévia, deixe só o aviso de que aguarda o texto dele e lembre-o disso. Quando ele mandar o texto, ponha como veio e só corrija ou reescreva se ele pedir. O aviso provisório nunca vai ao ar. As orientações de editorial das seções acima valem quando o Junior pedir ajuda com o texto dele.
+
+## 10. Regras permanentes da revisão editorial (Junior, 19/12/2026)
+
+Valem para todos os textos do jornal (matérias, títulos, linhas finas, resumos, posts e roteiro do podcast) e entram na lista do revisor independente.
+
+1. Linguagem jornalística formal, sem perder a clareza e a naturalidade: "é condenado", e não "pega"; "foram canceladas", e não "caíram".
+2. Valores nominais e valores corrigidos pela inflação vêm identificados sempre que a diferença importar ("R$ 2,899 trilhões em valores nominais"; "R$ 2,94 trilhões corrigidos pela inflação").
+3. Projeções com faixa aparecem com a faixa completa quando ela for necessária para entender a notícia (título incluído), e não só com o piso ou o teto.
+4. Acusações e informações não confirmadas ficam sempre atribuídas a quem as fez ("segundo a CNN", "o governo romeno acusa"), também no título, na linha fina e no resumo.
+5. As etapas dos processos judiciais não se confundem: denúncia, réu, voto do relator, maioria, julgamento concluído, condenação, recurso e trânsito em julgado são coisas diferentes. A mesma atenção vale para súmula proposta e súmula aprovada, liminar e decisão de mérito.
+6. Propostas, projeções e acontecimentos futuros não aparecem como fatos consumados: "o Tesouro projeta", "a regra está em preparação", "o julgamento está marcado".
+7. Não se atribui intenção a ninguém sem base em documento, declaração ou fonte ("para frear golpes" só se a nota oficial disser isso, e atribuída a ela).
+8. Toda conta feita pela redação é identificada no texto ("pela conta da Nevasca"), com os números usados, para o leitor conferir.
+9. Pauta antiga só entra se houver fato ou informação nova, e o texto diz qual é ("o acordo já tinha sido noticiado em 2 de dezembro; nesta sexta, foram divulgados os detalhes do contrato").
+10. Revisão de prévia não é correção. Mudanças feitas antes de a edição ir ao ar não levam nota pública. Depois de publicada, qualquer mudança numa matéria leva nota que começa com "Correção", e o validador (ferramentas/validar_edicao.py) trava a publicação sem ela. "Publicada" quer dizer que a edição já estava na main.

@@ -20,8 +20,11 @@ Regras que travam a publicação:
   6. Imutabilidade: nenhum item já publicado em ultimas/*.json foi alterado
      ou removido, comparado com o commit anterior (HEAD). Só pode ter sido
      acrescentado no fim.
-  7. edicoes/AAAA-MM-DD.json: se já existia no commit anterior, não pode ter
-     mudado.
+  7. edicoes/AAAA-MM-DD.json: se já estava publicada, não pode ter mudado
+     sem nota de "Correção" na matéria. "Publicada" quer dizer que já estava
+     na main antes desta publicação (veja _ref_anterior). Mudanças feitas
+     durante a revisão de uma prévia, numa branch que ainda não foi para a
+     main, não são correções e não pedem nota pública.
   8. Sem título duplicado dentro da mesma edição.
 
 Regras que só avisam (não travam):
@@ -31,6 +34,7 @@ Regras que só avisam (não travam):
 
 import datetime
 import json
+import os
 import re
 import subprocess
 import sys
@@ -58,15 +62,31 @@ def carregar_json(caminho):
         return None, f"{caminho.relative_to(RAIZ)}: JSON inválido ({e})"
 
 
+def _ref_existe(ref):
+    return subprocess.run(["git", "rev-parse", "--verify", "--quiet", f"{ref}^{{commit}}"],
+                          cwd=RAIZ, capture_output=True).returncode == 0
+
+
 def _ref_anterior(caminho_relativo):
     """
-    Decide contra qual referência de git comparar.
+    Decide contra qual referência de git comparar, isto é, qual é o estado
+    "publicado" do site.
 
-    Se o arquivo ainda tem mudança não commitada (rodando localmente antes do
-    commit), o estado "publicado" é o do próprio HEAD. Se o arquivo já está
-    idêntico ao HEAD (caso do Actions, que roda depois do commit já feito), o
-    estado "publicado" é o do commit anterior, HEAD~1.
+    1. VALIDAR_BASE (variável de ambiente): o Actions passa o commit da main
+       anterior ao push. É o que estava no ar antes desta publicação.
+    2. Numa branch que não é a main (prévia, coluna, gravação), o publicado é
+       o que está em origin/main. Assim, as mudanças feitas durante a revisão
+       de uma prévia, que ainda não foi ao ar, não exigem nota de Correção.
+    3. Sem nada disso: se o arquivo ainda tem mudança não commitada, compara
+       com o HEAD; se já está idêntico ao HEAD, compara com HEAD~1.
     """
+    base = os.environ.get("VALIDAR_BASE", "").strip()
+    if base and set(base) != {"0"} and _ref_existe(base):
+        return base
+    ramo = subprocess.run(["git", "rev-parse", "--abbrev-ref", "HEAD"], cwd=RAIZ,
+                          capture_output=True, text=True).stdout.strip()
+    if ramo and ramo not in ("main", "HEAD") and _ref_existe("origin/main"):
+        return "origin/main"
     resultado = subprocess.run(
         ["git", "diff", "--quiet", "HEAD", "--", caminho_relativo], cwd=RAIZ
     )
