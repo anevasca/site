@@ -143,7 +143,15 @@
         "nome": "Gazeta do Povo",
         "url": "https://www.gazetadopovo.com.br/republica/oposicao-repercute-mensagens-de-ex-assessor-de-moraes-estarrecedoras/"
       }
-    ]
+    ],
+    "imagem": {
+      "arquivo": "img/ed-2026-12-20/manchete.jpg",
+      "legenda": "Alexandre de Moraes, relator do caso, na posse como ministro do STF, em Brasília, em 22 de março de 2017, em foto de arquivo.",
+      "credito": "Fabio Rodrigues Pozzebom/Agência Brasil",
+      "origem": "https://commons.wikimedia.org/wiki/File:Alexandre_de_Moraes.jpg",
+      "licenca": "https://creativecommons.org/licenses/by/2.0/",
+      "rotuloLicenca": "CC BY 2.0"
+    }
   },
   "editorial": {
     "secao": "Editorial",
@@ -248,7 +256,15 @@
           "nome": "Reuters, via Terra",
           "url": "https://www.terra.com.br/economia/tesouro-preve-ampliar-volume-de-emissoes-de-titulos-publicos-no-mercado-externo-em-2027,22d410535bd911c8b19a9fc5f445ac12t8umr40v.html"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-20/destaque-1.jpg",
+        "legenda": "Fachada do Ministério da Fazenda, no Bloco P da Esplanada dos Ministérios, em Brasília, em janeiro de 2023, em foto de arquivo.",
+        "credito": "Pedro França/Agência Senado",
+        "origem": "https://commons.wikimedia.org/wiki/File:Imagens_de_Bras%C3%ADlia_(52652558481).jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
+      }
     },
     {
       "secao": "Banco Central",
@@ -334,7 +350,15 @@
           "nome": "Brasil 247",
           "url": "https://www.brasil247.com/economia/banco-central-restringe-movimentacao-de-dinheiro-recebido-a-noite-e-em-fins-de-semana/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-20/destaque-2.jpg",
+        "legenda": "Sede do Banco Central do Brasil, em Brasília, em março de 2023, em foto de arquivo.",
+        "credito": "Leonardo Sá/Agência Senado",
+        "origem": "https://commons.wikimedia.org/wiki/File:Imagens_de_Bras%C3%ADlia_Banco_Central_do_Brasil_(52781202542).jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
+      }
     },
     {
       "secao": "BRB",
@@ -393,7 +417,15 @@
           "nome": "Jornal do Brasil (com Agência Estado)",
           "url": "https://www.jb.com.br/economia/2026/12/1061901-fux-homologa-acordo-para-reestruturar-o-brb-apos-rombo-bilionario.html"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-20/destaque-3.jpg",
+        "legenda": "Edifício-sede do BRB, o Banco de Brasília, em outubro de 2019, em foto de arquivo.",
+        "credito": "Paulo H. Carvalho/Agência Brasília",
+        "origem": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_BRB_(48991026011).jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
+      }
     }
   ],
   "politica": [
@@ -508,7 +540,15 @@
           "nome": "Folha de Pernambuco",
           "url": "https://www.folhape.com.br/politica/parlamentares-reagem-a-corte-de-lula-em-emendas-de-comissao-e/312482/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-20/politica-1.jpg",
+        "legenda": "O presidente Lula durante pronunciamento à nação no Palácio do Planalto, em setembro de 2025, em foto de arquivo.",
+        "credito": "Ricardo Stuckert/Presidência da República",
+        "origem": "https://commons.wikimedia.org/wiki/File:06.09.2025_%E2%80%93_Pronunciamento_%C3%A0_na%C3%A7%C3%A3o.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
     },
     {
       "secao": "Partidos",
@@ -608,7 +648,15 @@
           "nome": "Revista Fórum",
           "url": "https://revistaforum.com.br/politica/alencar-santana-assume-lideranca-do-governo-na-camara-vou-trabalhar-para-que-lula-faca-o-melhor-governo-da-historia-do-brasil"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-20/politica-2.jpg",
+        "legenda": "Lula, ao centro, com integrantes do governo e convidados na assinatura de decretos sobre venda de ingressos e eventos culturais, no Palácio do Planalto, em 31 de agosto de 2026, em foto de arquivo.",
+        "credito": "Ricardo Stuckert/Presidência da República",
+        "origem": "https://commons.wikimedia.org/wiki/File:31.08.2026_-_Assinatura_do_Decreto_sobre_comercializa%C3%A7%C3%A3o_de_ingressos_para_eventos%2C_visando_%C3%A0_prote%C3%A7%C3%A3o_do_consumidor_%28Cambismo_Digital%29%2C_e_do_Decreto_sobre_distribui%C3%A7%C3%A3o_de_%C3%A1gua_em_eventos_culturais_%2855500900169%29.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
     },
     {
       "secao": "STF",
@@ -695,7 +743,15 @@
           "nome": "SpaceMoney",
           "url": "https://spacemoney.com.br/politica/stf-sumula-vinculante-barra-pautas-bomba-congresso"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-20/politica-3.jpg",
+        "legenda": "O decano Gilmar Mendes (à esquerda), autor da proposta de súmula, ao lado de Celso de Mello na sessão de abertura do Ano Judiciário de 2017, no STF, em foto de arquivo.",
+        "credito": "José Cruz/Agência Brasil",
+        "origem": "https://commons.wikimedia.org/wiki/File:Gilmar_Mendes_e_Celso_de_Mello.jpg",
+        "licenca": "https://creativecommons.org/licenses/by/3.0/br/",
+        "rotuloLicenca": "CC BY 3.0 BR"
+      }
     },
     {
       "secao": "Congresso",
@@ -770,7 +826,15 @@
           "nome": "Times Brasil",
           "url": "https://timesbrasil.com.br/brasil/dallagnol-segue-sem-gabinete-no-senado-em-meio-a-impasse-judicial-e-disputa-pelo-comando-da-casa/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-20/politica-4.jpg",
+        "legenda": "Davi Alcolumbre (sentado) no plenário do Senado, em 1º de setembro de 2026, em foto de arquivo.",
+        "credito": "Ton Molina/Agência Senado",
+        "origem": "https://commons.wikimedia.org/wiki/File:Plen%C3%A1rio_do_Senado_01.09.26.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
     }
   ],
   "mundo": [
@@ -872,7 +936,13 @@
           "nome": "Executive Digest (Lusa)",
           "url": "https://executivedigest.sapo.pt/presidente-de-cuba-promete-inferno-na-terra-a-qualquer-agressor/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-20/mundo-1.jpg",
+        "legenda": "Donald Trump no Salão Oval da Casa Branca, ao receber o primeiro-ministro indiano, Narendra Modi, em 13 de fevereiro de 2025, em foto de arquivo.",
+        "credito": "Official White House Photo by Molly Riley",
+        "origem": "https://www.whitehouse.gov/gallery/president-donald-trump-meets-with-prime-minister-narendra-modi-of-india/"
+      }
     },
     {
       "secao": "Ucrânia",
@@ -940,7 +1010,15 @@
           "nome": "RBC-Ucrânia",
           "url": "https://newsukraine.rbc.ua/news/ukraine-strikes-one-of-russia-s-largest-oil-1797690775.html"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-20/mundo-2.jpg",
+        "legenda": "Navio no canal de Sulina, na foz do Danúbio, na Romênia, em agosto de 2023, em foto de arquivo. Não é um dos navios atingidos.",
+        "credito": "Oly23lid/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:Sulina_navigabil%C4%83.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
     },
     {
       "secao": "Irã",
@@ -1060,7 +1138,13 @@
           "nome": "IntelliNews (via Yahoo Finance)",
           "url": "https://finance.yahoo.com/economy/articles/irans-economy-shrinks-10-8-212112847.html"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-20/mundo-3.jpg",
+        "legenda": "O navio de reabastecimento da Marinha americana USNS Leroy Grumman atravessa o Estreito de Ormuz, em dezembro de 2020, em foto de arquivo. Não é um dos petroleiros citados.",
+        "credito": "U.S. Navy photo by Indra Beaufort",
+        "origem": "https://commons.wikimedia.org/wiki/File:USNS_Leroy_Grumman_(T-AO_195)_transits_the_Strait_of_Hormuz_6470743.jpg"
+      }
     },
     {
       "secao": "EUA",
@@ -1118,7 +1202,15 @@
           "nome": "Time (via Yahoo News), janeiro de 2026",
           "url": "https://www.yahoo.com/news/articles/where-case-against-luigi-mangione-193700224.html"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-20/mundo-4.jpg",
+        "legenda": "Fachada do tribunal federal Daniel Patrick Moynihan, em Manhattan, Nova York, em maio de 2012, em foto de arquivo.",
+        "credito": "Ken Lund/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:Daniel_Patrick_Moynihan_U.S._Courthouse,_Manhattan,_New_York_(7237347688).jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "rotuloLicenca": "CC BY-SA 2.0"
+      }
     }
   ],
   "cultura": [
@@ -1206,7 +1298,15 @@
           "nome": "Omelete",
           "url": "https://www.omelete.com.br/filmes/duna-parte-3-adiado-china-lancamento-vingadores-doomsday-imax"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-20/cultura-1.jpg",
+        "legenda": "Denis Villeneuve fala na estreia mundial de Duna: Parte Três, em Los Angeles, em 2 de dezembro de 2026, segundo a descrição da foto.",
+        "credito": "SkywalkerEccleston/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_Dune_Premiere_Presentation.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
     }
   ],
   "breves": [
@@ -1306,7 +1406,15 @@
           "nome": "Nextgov",
           "url": "https://www.nextgov.com/policy/2026/12/lutnick-defends-commerces-chip-export-controls-senators-question-nvidia-oversight/417872/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-20/tecnologia-1.jpg",
+        "legenda": "Quatro processadores Nvidia H100 num nó do supercomputador TSUBAME 4.0, no Japão, em maio de 2026, em foto ilustrativa.",
+        "credito": "Fukumoto/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:TSUBAME4.0_P5160984.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
     }
   ],
   "negocios": [
@@ -1331,7 +1439,15 @@
           "nome": "Brazil Journal",
           "url": "https://braziljournal.com/btg-vence-leilao-e-tera-sua-primeira-rodovia-no-brasil-ambicao-e-crescer-no-setor"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-20/negocios-1.jpg",
+        "legenda": "Trecho da BR-116 em Milagres, na Bahia, em março de 2015, em foto de arquivo.",
+        "credito": "Marinelson Almeida Silva/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:BR-116_na_Bahia.jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
+      }
     }
   ],
   "marketing": [
@@ -1385,7 +1501,15 @@
           "nome": "The Smudge Report",
           "url": "https://thesmudgereport.com/as-rivals-capture-5-billion-in-market-share-nike-institutes-hiring-freeze-and-more-cost-cuts-for-remainder-of-fiscal-year/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-20/moda-1.jpg",
+        "legenda": "Entrada da sede da Nike em Beaverton, no Oregon, em setembro de 2011, em foto de arquivo.",
+        "credito": "Parker Knight/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:Nike_headquarters_entrance.jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
+      }
     }
   ],
   "filosofia": [],
