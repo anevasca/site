@@ -51,7 +51,7 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0  # histórico inteiro: o validador compara com a main de antes do push
       - uses: actions/setup-python@v5
