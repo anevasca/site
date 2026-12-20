@@ -1,0 +1,1595 @@
+{
+ "data": "2026-12-21",
+ "dataExtenso": "21 de dezembro de 2026",
+ "numero": 34,
+ "indicadores": [
+  {
+   "rotulo": "Dólar",
+   "valor": "R$ 5,66",
+   "nota": "Fechamento de sexta (18/12): R$ 5,659, queda de 0,31% (Agência Brasil e Diário do Comércio)"
+  },
+  {
+   "rotulo": "Ibovespa",
+   "valor": "165.061 pontos",
+   "nota": "Fechamento de sexta (18/12), alta de 0,02% (Agência Brasil e Diário do Comércio)"
+  },
+  {
+   "rotulo": "Selic",
+   "valor": "13,75% ao ano",
+   "nota": "Mantida pelo Copom em 9/12, na última reunião de 2026 (Forbes Brasil e B3 Bora Investir)"
+  },
+  {
+   "rotulo": "PIB 2027 (Focus)",
+   "valor": "0,70%",
+   "nota": "Projeção de crescimento no boletim Focus de 14/12, nona queda seguida; o governo trabalha com 2,46% (Banco Central, via Money Times e IstoÉ Dinheiro)"
+  }
+ ],
+ "manchete": {
+  "secao": "STF",
+  "titulo": "Moraes já refez a pena de 107 condenados do 8 de janeiro, e o pedido de Bolsonaro segue na fila",
+  "linhaFina": "Recálculos pela Lei da Dosimetria passaram de 37 na quinta para 107 no sábado; segundo a CNN Brasil, Bolsonaro, condenado a 27 anos e 3 meses, deve ficar para os últimos lotes, e aliados pedem que ele contenha a ansiedade",
+  "resumo": "Alexandre de Moraes já recalculou as penas de 107 condenados pelo 8 de janeiro, com base na Lei da Dosimetria. A fila começa pelos presos e pelas penas menores. Segundo a CNN Brasil, o pedido de Jair Bolsonaro, que quer baixar a pena de 27 para cerca de 22 anos, deve ficar para o fim.",
+  "porQueImporta": "Moraes é o único juiz das execuções desses processos, e cada decisão mostra como ele usa a margem que a lei deixou. No caso de Débora, escolheu o menor desconto e o maior acréscimo previstos. Faltam centenas de processos, e os pedidos de Bolsonaro, Braga Netto e Anderson Torres serão decididos pelo mesmo ministro.",
+  "texto": [
+   "O ministro Alexandre de Moraes, do Supremo Tribunal Federal, já recalculou as penas de 107 condenados pelos atos de 8 de janeiro de 2023. Só no sábado (19), foram mais 40 decisões, segundo a CNN Brasil.",
+   "Os recálculos aplicam a Lei da Dosimetria e começaram na quinta-feira (17), com 37 processos. Na sexta (18), foram mais 30, e o total chegou a 67, segundo o SBT News e a Agência Brasil. Com os 40 de sábado, a conta chegou a 107, número que também aparece em chamadas do SBT News e do Sul21.",
+   "O pedido do ex-presidente Jair Bolsonaro, condenado a 27 anos e 3 meses, ainda não foi decidido. Segundo a CNN Brasil, ele deve ficar para os últimos lotes, porque Moraes dá prioridade a quem está preso e a quem recebeu as menores penas. A de Bolsonaro é a maior do núcleo central da trama golpista, e ele a cumpre em prisão domiciliar.",
+   "Aliados e a própria defesa pediram a Bolsonaro que contenha a ansiedade, porque cada processo é analisado um a um e a revisão pode demorar, informou a CNN. Na edição de 18 de dezembro, A Nevasca noticiou a redução das penas dos primeiros 37 condenados. Os fatos novos são o total de 107, o aviso dos aliados e a nova pena da cabeleireira Débora Rodrigues dos Santos, que caiu de 14 anos para 9 anos e 6 meses.",
+   "## Como os números cresceram",
+   "A primeira leva, de 37 processos, saiu na quinta-feira, dois dias depois de o plenário encerrar o julgamento que manteve a lei, por 8 votos a 2. Na sexta, Moraes despachou mais 30 casos, informou a Agência Brasil, em texto republicado pelo Sul21 e pela IstoÉ. As decisões estão no portal do STF.",
+   "O SBT News registrou o total de 67 na sexta. A CNN Brasil informou no domingo (20) que, desde quinta, 107 condenados tiveram a pena refeita, e que no sábado foram 40. Entre os casos citados pela emissora está o de Maria de Fátima, conhecida como Fátima Tubarão, cuja pena passou de 17 anos para 11 anos e 6 meses.",
+   "O alcance possível é bem maior. Segundo a Agência Brasil, a decisão do plenário pode beneficiar 454 condenados pelo 8 de janeiro e outros 28 da trama golpista, Bolsonaro entre eles. Pela conta da Nevasca, os 107 recálculos equivalem a pouco menos de um quarto dos 454. A Associação dos Familiares e Vítimas do 8 de Janeiro, a Asfav, estimava até 549 beneficiados, contando réus com processos em andamento.",
+   "## O critério do ministro",
+   "A revisão não é automática. Cada condenado precisa pedir o recálculo ao juiz da execução penal, que, nesses processos, é o próprio Moraes. Em nota, o STF informou que a fila segue dois critérios: primeiro os presos, depois os condenados às menores penas.",
+   "No caso de Débora, decidido na sexta, Moraes aplicou o desconto para quem agiu no meio de uma multidão, sem liderar nem financiar os atos. Também deixou de somar as penas por golpe de Estado e por abolição violenta do Estado Democrático de Direito. Segundo o SBT News, usou o menor desconto permitido e o maior acréscimo previsto.",
+   "O ministro justificou a escolha com a gravidade dos crimes e com a polarização política alimentada por grupos extremistas, e citou o risco de um \"excessivo abrandamento\" da punição, segundo o SBT News. A nova pena de Débora soma 8 anos de reclusão e 1 ano e 6 meses de detenção, informou a Band. O regime inicial continua fechado, mas ela segue em prisão domiciliar e já cumpriu 3 anos, 6 meses e 22 dias, segundo o Estadão, em texto publicado pelo jornal O Liberal.",
+   "## Quem já teve a pena refeita",
+   "Nas decisões de quinta, os cortes chegaram a 39% do tempo de reclusão, segundo o jornal potiguar O Correio de Hoje, citado pelo Agora RN. A maior redução proporcional foi a de João de Oliveira Antunes Neto, preso no Piauí em agosto de 2024, cuja pena passou de 10 anos e 3 meses para 6 anos e 3 meses.",
+   "Walter Parreira, que viajou do litoral paulista a Brasília, teve a pena reduzida de 14 anos para 9 anos e 6 meses. O mesmo corte valeu para outros 22 condenados, segundo o Agora RN. Nelson Ribeiro Fonseca Junior, condenado também por furtar uma bola autografada por Neymar, passou de 17 anos para 12 anos e 6 meses.",
+   "Jairo de Oliveira Costa e Davis Baek tinham 12 anos e ficaram com 7 anos e 6 meses. Os dois podem cumprir a pena num regime mais brando que o fechado, informou o Agora RN. As reportagens lidas não dizem quantos dos 107 deixaram o regime fechado.",
+   "## O que diz a lei",
+   "A Lei 15.402, de 2026, mudou três pontos. Quando golpe de Estado e abolição violenta ocorrem no mesmo contexto, vale só a pena do crime mais grave, aumentada de um sexto até a metade. Quem agiu em multidão, sem liderar nem financiar os atos, pode ter a pena reduzida de um terço a dois terços.",
+   "O terceiro ponto trata da progressão de regime. Os crimes contra o Estado Democrático de Direito saíram da lista dos praticados com violência ou grave ameaça, e o tempo mínimo para mudar de regime caiu de 20% para um sexto da pena, segundo a Agência Brasil. A lei também permite descontar dias por estudo ou trabalho de quem está em prisão domiciliar, informou o SBT News.",
+   "No voto que prevaleceu, Moraes ressalvou que as duas penas continuam somadas quando os crimes decorrem de ações distintas. O STF afirmou, em nota, que o novo entendimento não abre caminho para anistia, perdão ou clemência por crimes contra a democracia, vedados pela Constituição.",
+   "## Os pedidos da trama golpista",
+   "Três dos oito integrantes do núcleo central da trama golpista já pediram o recálculo, segundo o Estadão, em texto publicado pela Folha de Pernambuco e pelo jornal O Povo. A defesa de Bolsonaro quer que a pena caia para 22 anos, 1 mês e 10 dias. O pedido chegou ao Supremo na terça-feira, segundo o SBT News, ou na madrugada de quarta-feira, segundo a Agência Brasil (os dois veículos divergem também na data informada).",
+   "Os advogados pedem que as penas por golpe e por abolição violenta, que hoje somam 14 anos e 8 meses, deem lugar à pena do golpe, de 8 anos e 2 meses, acrescida de um sexto. O resultado seria 9 anos, 6 meses e 10 dias. As penas por organização criminosa e por dano não mudariam. O desconto por multidão não vale para ele, porque a condenação o apontou como líder.",
+   "O ex-ministro da Justiça Anderson Torres, condenado a 24 anos, pede 13 anos, 1 mês e 10 dias e a passagem imediata ao semiaberto, com tornozeleira. O general Walter Braga Netto, condenado a 26 anos, pede 14 anos, 1 mês e 10 dias. Os dois invocam a regra da multidão.",
+   "## As críticas à interpretação",
+   "O critério de Moraes foi criticado em reportagem da Revista Oeste de 11 de dezembro. Nela, o advogado criminalista Tracy Reinaldet disse que a leitura do ministro \"esvazia a intenção do legislador\". Segundo a revista, o Congresso exigiu que os dois crimes tivessem ocorrido no mesmo contexto, e Moraes passou a exigir uma única ação.",
+   "## O que vem agora",
+   "O recesso do Judiciário começou neste domingo (20). As reportagens lidas pela Nevasca não informam se Moraes continuará a despachar os recálculos nesse período nem dão prazo para a decisão sobre Bolsonaro e os demais condenados da trama golpista. Segundo a CNN, a defesa espera uma pena de cerca de 22 anos, e não está claro como a lei se aplica a ele, que estava fora do país no dia dos ataques. Os outros cinco integrantes do núcleo central não tinham pedido a revisão até quinta-feira (17), segundo o Estadão."
+  ],
+  "fontes": [
+   {
+    "nome": "CNN Brasil",
+    "url": "https://www.cnnbrasil.com.br/politica/aliados-avisam-bolsonaro-que-diminuicao-da-pena-pode-demorar/"
+   },
+   {
+    "nome": "SBT News",
+    "url": "https://sbtnews.sbt.com.br/noticia/politica/moraes-reduz-pena-de-mais-30-casos-de-condenados-pelo-8-1-total-chega-a-67"
+   },
+   {
+    "nome": "SBT News",
+    "url": "https://sbtnews.sbt.com.br/noticia/politica/moraes-reduz-pena-de-debora-do-batom-para-9-anos-e-6-meses"
+   },
+   {
+    "nome": "SBT News",
+    "url": "https://sbtnews.sbt.com.br/noticia/politica/stf-comeca-a-recalcular-penas-com-base-na-lei-da-dosimetria"
+   },
+   {
+    "nome": "Agência Brasil, via Sul21",
+    "url": "https://sul21.com.br/noticias/politica/2026/12/moraes-reduz-mais-30-penas-de-condenados-por-atos-golpistas-de-8-de-janeiro/"
+   },
+   {
+    "nome": "IstoÉ com Agência Brasil",
+    "url": "https://istoe.com.br/moraes-recalculo-penas-30-condenados-8-janeiro"
+   },
+   {
+    "nome": "Agência Brasil, via A Crítica",
+    "url": "https://acritica.net/justica/moraes-revisao-penas-8-de-janeiro-bolsonaro-reducao/"
+   },
+   {
+    "nome": "Estadão, via O Liberal",
+    "url": "https://www.oliberal.com/politica/moraes-reduz-pena-de-debora-do-batom-de-14-para-9-anos-e-6-meses-1.1205811"
+   },
+   {
+    "nome": "Band",
+    "url": "https://www.band.com.br/politica/moraes-aplica-dosimetria-e-reduz-pena-de-debora-do-batom-para-9-anos"
+   },
+   {
+    "nome": "Estadão, via Folha de Pernambuco",
+    "url": "https://folhape.com.br/politica/lei-da-dosimetria-tres-condenados-pela-trama-golpista-ja-pediram/530371"
+   },
+   {
+    "nome": "O Povo",
+    "url": "https://mais.opovo.com.br/jornal/politica/2026/12/18/bolsonaro-e-mais-dois-condenados-por-trama-golpista-pedem-recalculo-de-pena.html"
+   },
+   {
+    "nome": "Agora RN",
+    "url": "https://agorarn.com.br/brasil/moraes-reduz-penas-dosimetria-37-condenados/"
+   },
+   {
+    "nome": "Revista Oeste",
+    "url": "https://revistaoeste.com/revista/edicao-353/liberdade-adiada/"
+   }
+  ],
+  "grafico": {
+   "tipo": "barras",
+   "titulo": "Penas recalculadas por Moraes",
+   "subtitulo": "Total acumulado de condenados do 8 de janeiro com pena refeita pela Lei da Dosimetria",
+   "prefixo": "",
+   "sufixo": "",
+   "casas": 0,
+   "dados": [
+    {
+     "rotulo": "Quinta (17)",
+     "valor": 37
+    },
+    {
+     "rotulo": "Sexta (18)",
+     "valor": 67
+    },
+    {
+     "rotulo": "Até sábado (19)",
+     "valor": 107,
+     "destaque": true
+    }
+   ],
+   "fonte": {
+    "nome": "SBT News, Agência Brasil e CNN Brasil",
+    "url": "https://www.cnnbrasil.com.br/politica/aliados-avisam-bolsonaro-que-diminuicao-da-pena-pode-demorar/"
+   }
+  },
+  "imagem": {
+   "arquivo": "img/ed-2026-12-18/politica-1.jpg",
+   "legenda": "Alexandre de Moraes, relator das ações sobre a Lei da Dosimetria, em sessão plenária do STF em 15 de setembro de 2026, em foto de arquivo.",
+   "credito": "Rosinei Coutinho/STF",
+   "origem": "https://www.flickr.com/photos/supremotribunalfederal/55530502380/",
+   "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "rotuloLicenca": "Domínio público"
+  }
+ },
+ "editorial": {
+  "secao": "Editorial",
+  "linhaFina": "Opinião",
+  "titulo": "[Aguardando o editorial do Junior]",
+  "resumo": "Opinião",
+  "texto": [
+   "Falta o texto do editorial, que é escrito pelo Junior. Este aviso provisório não vai ao ar."
+  ]
+ },
+ "destaques": [
+  {
+   "secao": "Reforma tributária",
+   "titulo": "Governo propõe ao STF adiar para 1º de março a cobrança dos novos impostos da reforma, e confederações aprovam",
+   "linhaFina": "Proposta, apoiada por CNI, CNC, CNA e CNT, estende os testes por dois meses, mas só vale se o Supremo aceitar; um dia antes, a Corte havia mantido janeiro",
+   "resumo": "O governo vai propor ao Supremo adiar de janeiro para março a cobrança dos novos impostos da reforma tributária. Até lá, PIS, Cofins e IPI continuariam valendo. As confederações da indústria, do comércio, do agro e dos transportes aprovaram, mas o acordo ainda depende do STF.",
+   "porQueImporta": "Para as empresas, a diferença está nos sistemas de emissão de notas fiscais, que ganhariam dois meses de ajuste. Como a proposta só vale com a homologação do Supremo, quem fatura precisa seguir se preparando para 1º de janeiro. A decisão também cai no primeiro trimestre do novo ministro da Fazenda, Luiz Carlos Trabuco.",
+   "texto": [
+    "O governo vai propor ao Supremo Tribunal Federal (STF) adiar para 1º de março de 2027 a cobrança dos novos impostos da reforma tributária. A data prevista é 1º de janeiro, e o anúncio foi feito pelo Ministério da Fazenda no sábado (19).",
+    "A mudança ainda não vale. Ela depende do aval do STF, que, na sexta-feira (18), havia mantido o calendário de janeiro. Até o Supremo se manifestar, a data original continua em vigor, e a própria Fazenda orientou as empresas a seguir se preparando para 1º de janeiro, segundo o portal Vermelho.",
+    "## O que muda, se o STF aceitar",
+    "Pela proposta, o período de testes da reforma, que começou em 2026, seria estendido até 1º de março. Em janeiro e fevereiro, as empresas continuariam pagando os tributos atuais: PIS, Cofins, IPI e IOF sobre seguros ficariam em vigor até 28 de fevereiro, segundo O Tempo, a Agenda do Poder e o Jornal Daki.",
+    "A partir de 1º de março, começariam a ser cobrados a CBS, a Contribuição sobre Bens e Serviços, que substitui o PIS e a Cofins; o IBS, o Imposto sobre Bens e Serviços, que vai substituir aos poucos o ICMS dos estados e o ISS dos municípios; e o Imposto Seletivo, que incide sobre produtos considerados prejudiciais à saúde ou ao meio ambiente. Segundo a Agenda do Poder, o Seletivo estava previsto para fevereiro e também passaria para março.",
+    "A Fazenda afirma, em nota reproduzida pelo site ContraFatos, que o acordo não suspende a cobrança de tributos. Ou seja, não há período sem imposto: os tributos antigos ficam até o fim de fevereiro, e os novos entram no dia seguinte. A nota diz ainda que, ao longo de 2027, a Receita vai priorizar a orientação aos contribuintes e a correção de inconsistências.",
+    "## Qual é o instrumento",
+    "O adiamento não sai por medida provisória nem por projeto de lei. Trata-se de um acordo judicial nas ações que questionam no STF o início da reforma em janeiro. O texto foi preparado pela Fazenda, pela Advocacia-Geral da União (AGU) e pelo Comitê Gestor do IBS, que reúne estados, municípios e o Distrito Federal, segundo a Agenda do Poder e o Brasil em Folhas.",
+    "Segundo O Tempo, o pedido de acordo deve ser apresentado ao Supremo nesta segunda-feira (21). O relator das ações é o ministro Dias Toffoli, e o mérito ainda não foi julgado. Nenhuma das reportagens consultadas menciona votação no Congresso para que o acordo tenha efeito.",
+    "## O que o Supremo decidiu na sexta",
+    "As ações foram apresentadas pela Confederação da Agricultura e Pecuária (CNA), pela Confederação Nacional do Comércio (CNC), pela Confederação Nacional do Transporte (CNT) e pela Confederação Nacional de Serviços (CNS). Em 25 de novembro, CNA, CNC e CNT pediram ao STF o adiamento, com pedido de liminar, segundo o Estadão Conteúdo, reproduzido pela Folha de Pernambuco.",
+    "O principal argumento é a noventena, a regra que exige um intervalo de 90 dias entre a criação ou o aumento de um tributo e sua cobrança. O Senado fixou a alíquota de referência da CBS em 10,5% para 2027, em resolução publicada em 11 de dezembro, três semanas antes do início previsto. O Tribunal de Contas da União havia calculado 11,35% no fim de outubro.",
+    "As confederações também pediram que fosse mantido o regime de testes, com CBS de 0,9% e IBS de 0,1%, até que fossem resolvidas 13 pendências de regulamentação, entre elas as regras para produtores rurais e o calendário do split payment, o recolhimento automático do imposto no momento do pagamento, segundo a Times Brasil, licenciada da CNBC, e o Brasil em Folhas.",
+    "Na sexta-feira (18), o plenário virtual do STF negou os pedidos e manteve a data de janeiro. Toffoli entendeu que a emenda constitucional da reforma dispensou a noventena para a fixação das alíquotas de referência. O placar diverge entre os veículos: a Times Brasil informa 6 votos a 1, com Luiz Fux vencido e três ministros sem votar; o Vermelho fala em 7 a 3, com Fux, André Mendonça e Nunes Marques na divergência. Para Fux, 21 dias entre a resolução do Senado e o início da cobrança são pouco tempo para dar previsibilidade ao contribuinte.",
+    "No processo, a Receita Federal estimou que adiar a reforma por um ano tiraria R$ 65,5 bilhões da arrecadação federal. O impacto do adiamento de dois meses proposto agora não foi divulgado, segundo o Jornal Daki.",
+    "## Reação do setor produtivo",
+    "A CNI, a CNC, a CNA e a CNT receberam bem a proposta. Em nota conjunta citada pela Agenda do Poder, as entidades chamam a medida de “um avanço para assegurar uma transição mais organizada e segura”. O Conselho Federal de Contabilidade e a Fenacon, federação das empresas de contabilidade, também apoiaram.",
+    "As confederações tinham pedido seis meses a mais e aceitaram dois. Segundo o Vermelho, elas afirmam que parte das empresas ainda precisa adaptar os sistemas que usam para emitir notas fiscais, e que o prazo extra ajuda a reduzir o risco na virada do ano, sobretudo para pequenas e médias empresas.",
+    "A Confederação Nacional da Indústria (CNI) havia pedido ao presidente Lula e ao ministro da Fazenda, Dario Durigan, em 3 de dezembro, que o início fosse adiado para junho. Em pesquisa divulgada em 11 de dezembro, feita pelo instituto Nexus com 203 empresas industriais, 77% dos empresários defenderam o adiamento, e 45% disseram que seus fornecedores não estavam prontos para emitir documentos fiscais e calcular a CBS, segundo a Times Brasil.",
+    "## O que acontece com as notas fiscais",
+    "O consumidor não precisa calcular CBS nem IBS. Quem muda são as empresas: os documentos fiscais passam a trazer as informações dos novos tributos, e os sistemas de faturamento precisam estar ajustados, segundo O Tempo.",
+    "Em novembro, a Receita já havia escalonado as novas regras de nota fiscal. Segundo o InvestNews, aluguéis, condomínios, gás, água e bens intangíveis entrariam em 1º de janeiro, enquanto software, plataformas digitais, passagens aéreas, transporte metropolitano e venda de imóveis ficariam para 1º de março. Na mesma ocasião, a Receita informou que não multaria em 2027 empresas que errassem de boa-fé.",
+    "As reportagens sobre o acordo não detalham quais alíquotas valeriam em janeiro e fevereiro nem se o cronograma das notas fiscais será alterado. O que está definido é o calendário seguinte: o IBS fica em 0,1% em 2027 e 2028, sobe aos poucos de 2029 a 2032 e chega à cobrança plena em 2033, quando termina a transição.",
+    "## A mudança de posição",
+    "Em novembro, o governo rejeitava o adiamento: o secretário da Receita Federal, Robinson Barreirinhas, confirmou o início da CBS em janeiro e disse que cerca de 90% dos 22,6 milhões de CNPJs ativos não deveriam ter dificuldade, segundo o InvestNews. Durigan também havia dito que o calendário seria mantido.",
+    "A Fazenda justifica a mudança, em nota, com a necessidade de dar às empresas tempo para adaptar e corrigir seus sistemas. A partir de janeiro, o ministério passa a ser comandado por Luiz Carlos Trabuco, escolhido por Lula para o novo mandato."
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "O que a indústria disse antes do acordo",
+    "subtitulo": "Pesquisa da CNI com 203 empresas industriais, feita de 7 a 9 de dezembro",
+    "sufixo": "%",
+    "casas": 0,
+    "dados": [
+     {
+      "rotulo": "Defendem adiar a reforma",
+      "valor": 77,
+      "destaque": true
+     },
+     {
+      "rotulo": "Veem risco à produção e às vendas",
+      "valor": 71
+     },
+     {
+      "rotulo": "Acham que os clientes não estão prontos",
+      "valor": 52
+     },
+     {
+      "rotulo": "Acham que os fornecedores não estão prontos",
+      "valor": 45
+     }
+    ],
+    "fonte": {
+     "nome": "CNI/Nexus, via Times Brasil",
+     "url": "https://timesbrasil.com.br/brasil/economia-brasileira/cni-oito-em-cada-dez-empresas-industriais-defendem-o-adiamento-da-reforma-tributaria/"
+    }
+   },
+   "fontes": [
+    {
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/politica/governo/2026/12/19/governo-lula-aceita-adiar-inicio-da-nova-etapa-da-reforma-tributaria-por-2-meses"
+    },
+    {
+     "nome": "Agenda do Poder",
+     "url": "https://agendadopoder.com.br/governo-propoe-adiar-para-marco-o-inicio-da-cobranca-dos-novos-impostos-da-reforma-tributaria/"
+    },
+    {
+     "nome": "Vermelho",
+     "url": "https://vermelho.org.br/2026/12/20/governo-lula-propoe-ao-stf-estender-testes-da-reforma-tributaria-ate-marco/"
+    },
+    {
+     "nome": "Brasil em Folhas",
+     "url": "https://brasilemfolhas.com.br/2026/12/governo-propoe-adiar-novos-impostos-da-reforma-tributaria-para-marco/"
+    },
+    {
+     "nome": "ContraFatos",
+     "url": "https://www.contrafatos.com.br/um-dia-apos-o-stf-manter-janeiro-governo-lula-cede-e-propoe-adiar-novos-impostos-para-marco/"
+    },
+    {
+     "nome": "Jornal Daki",
+     "url": "https://www.jornaldaki.com.br/governo-recua-e-prop%C3%B5e-adiar-para-mar%C3%A7o-nova-etapa-da-reforma-tribut%C3%A1ria"
+    },
+    {
+     "nome": "Times Brasil (CNBC)",
+     "url": "https://timesbrasil.com.br/brasil/stf-rejeita-pedido-de-entidades-e-mantem-reforma-tributaria-para-janeiro/"
+    },
+    {
+     "nome": "Times Brasil (CNBC)",
+     "url": "https://timesbrasil.com.br/brasil/economia-brasileira/cni-oito-em-cada-dez-empresas-industriais-defendem-o-adiamento-da-reforma-tributaria/"
+    },
+    {
+     "nome": "Folha de Pernambuco (Estadão Conteúdo)",
+     "url": "https://www.folhape.com.br/economia/cna-cnt-e-cnc-pedem-a-stf-adiamento-da-reforma-tributaria/526383/"
+    },
+    {
+     "nome": "InvestNews",
+     "url": "https://investnews.com.br/?p=890846"
+    }
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-12-20/destaque-1.jpg",
+    "legenda": "Fachada do Ministério da Fazenda, no Bloco P da Esplanada dos Ministérios, em Brasília, em janeiro de 2023, em foto de arquivo.",
+    "credito": "Pedro França/Agência Senado",
+    "origem": "https://commons.wikimedia.org/wiki/File:Imagens_de_Bras%C3%ADlia_(52652558481).jpg",
+    "licenca": "https://creativecommons.org/licenses/by/2.0/",
+    "rotuloLicenca": "CC BY 2.0"
+   }
+  },
+  {
+   "secao": "Empresas",
+   "titulo": "Inadimplência de empresas chega ao recorde de 9,5 milhões em outubro, e dívidas somam R$ 254 bilhões",
+   "linhaFina": "Micro e pequenas são 95% dos CNPJs negativados, segundo a Serasa Experian; ritmo de alta anual caiu, mas o número sobe mês a mês com a Selic em 13,75%",
+   "resumo": "O número de empresas inadimplentes chegou a 9,5 milhões em outubro, o maior da série da Serasa Experian. As dívidas somam 254 bilhões de reais. Quase todas as empresas negativadas são micro e pequenas, e a maioria é do setor de serviços.",
+   "porQueImporta": "O dado mostra que o aperto do crédito atinge sobretudo os pequenos negócios, que respondem por 95% dos CNPJs negativados. O crescimento anual perdeu força ao longo de 2026, mas o total ainda sobe todo mês. A Selic foi mantida em 13,75% na última reunião do ano, o que pesa no custo de renegociar essas dívidas.",
+   "texto": [
+    "O Brasil chegou a 9,5 milhões de empresas inadimplentes em outubro, recorde da série da Serasa Experian. O número é 1% maior que o de setembro, e as dívidas negativadas somam R$ 254,2 bilhões, segundo os dados divulgados na semana passada.",
+    "O total cresceu nos três últimos meses divulgados: eram 9,3 milhões em agosto e 9,4 milhões em setembro. O ritmo de crescimento em doze meses, porém, vem perdendo força: era de 28,7% em dezembro de 2025, caiu para 14,3% em agosto e para 12% em setembro, segundo a própria Serasa Experian.",
+    "## Os números de outubro",
+    "Em outubro, as empresas negativadas acumulavam 70,2 milhões de dívidas, segundo os dados publicados pelo ABC do ABC e pelo ES Hoje. Cada CNPJ tinha, em média, 7,4 contas em atraso. A dívida média por empresa era de R$ 26.823,47, e o valor médio de cada conta, de R$ 3.620,81.",
+    "Em setembro, eram 9,4 milhões de empresas, 68,9 milhões de dívidas e R$ 247,8 bilhões em débitos, com dívida média de R$ 26.411,73 por CNPJ, segundo a Serasa Experian. Em agosto, 9,3 milhões de empresas deviam R$ 244,4 bilhões.",
+    "Um ano antes, em outubro de 2025, a Serasa Experian registrava cerca de 8,7 milhões de empresas negativadas, com R$ 204,8 bilhões em dívidas. Pela conta da Nevasca, o valor devido em outubro de 2026 é 24,1% maior que o de outubro do ano passado (R$ 254,2 bilhões divididos por R$ 204,8 bilhões), em valores nominais, sem correção pela inflação.",
+    "## Quem está devendo",
+    "As micro e pequenas empresas são quase todas as inadimplentes. Em outubro, eram 9 milhões de CNPJs, 95,2% do total, com 63,4 milhões de dívidas que somavam R$ 220,3 bilhões, ou 86,7% do valor devido. A dívida média desses negócios era de R$ 24.418,06, com cerca de sete contas em atraso por empresa.",
+    "Por setor, as empresas de serviços respondem por 56,2% das negativadas. O comércio vem em seguida, com 31,8%, e a indústria, com 8%. O setor primário, que inclui a agropecuária, tem 0,9%, e outros segmentos somam 3,1%. A distribuição praticamente não mudou desde setembro, quando os serviços tinham 56,1% e o comércio, 31,9%.",
+    "## A quem as empresas devem",
+    "Do lado dos credores, as próprias empresas de serviços concentram 31,5% das contas em atraso. Bancos e cartões respondem por 19,4%; cooperativas, por 8,8%; contas de consumo, como água, luz e gás, por 6,7%; e telefonia, por 6,1%. Somadas, as instituições financeiras, incluindo bancos, cartões e financeiras, têm 24,5% das dívidas.",
+    "## Onde estão",
+    "O Sudeste reúne 5.235.817 empresas inadimplentes, com 38,2 milhões de dívidas e cerca de R$ 141,6 bilhões em débitos, segundo o ES Hoje. São Paulo lidera, com 3.226.869 CNPJs negativados, e tem a maior dívida média por empresa do país: R$ 28.637,67. Em seguida aparecem Minas Gerais (970.555), Rio de Janeiro (897.522), Paraná (630.311) e Rio Grande do Sul (552.431).",
+    "## O peso dos juros",
+    "A economista-chefe da Serasa Experian, Camila Abdelmalack, associa os números à atividade econômica mais fraca e aos juros altos. Segundo ela, as micro e pequenas empresas enfrentam ao mesmo tempo crédito mais caro e mais dificuldade de acesso a financiamento, porque oferecem menos garantias e têm informações contábeis menos organizadas.",
+    "Abdelmalack também afirma que alongar dívidas com juros altos reduz a parcela, mas aumenta o custo total pago pela empresa, segundo o ABC do ABC. Em setembro, ela já havia dito que a inadimplência das empresas “segue em trajetória de crescimento”.",
+    "A taxa básica de juros, a Selic, está em 13,75% ao ano. O Comitê de Política Monetária do Banco Central manteve esse nível em 9 de dezembro, na última reunião de 2026. Segundo a análise publicada pelo ABC do ABC, os juros de mercado nas operações mais longas passam de 15%, a economia deve crescer cerca de 1,8% em 2026, e há risco de expansão abaixo de 1% em 2027.",
+    "## E as pessoas físicas",
+    "A inadimplência também cresce entre os consumidores, mas em ritmo menor. Em outubro, 84,6 milhões de brasileiros tinham contas negativadas, 0,4% a mais que em setembro, segundo a Serasa. Foi o 22º mês seguido de alta. O número equivale a 51,32% da população adulta.",
+    "Os consumidores somavam 358,5 milhões de dívidas, que chegavam a R$ 611 bilhões, alta de 2,3% sobre setembro. A dívida média por pessoa era de R$ 7.225,61. Em doze meses, o número de inadimplentes cresceu 5,1%, metade do ritmo registrado um ano antes, de 10%.",
+    "Bancos e cartões respondem por 26,8% das dívidas dos consumidores; financeiras, por 21,3%; e contas de água, luz e gás, por 20,2%. Para a diretora da Serasa Aline Maciel, a inadimplência “ainda cresce e atinge uma parcela expressiva da população”, embora em velocidade menor que a do ano passado.",
+    "## Renegociação",
+    "Entre os consumidores, os acordos de renegociação com bancos e securitizadoras passaram de 27,8% para 31% do total fechado no programa Limpa Nome, na comparação entre o início de 2025 e o início de 2026, segundo a Serasa. O feirão de renegociação da empresa terminou em 6 de dezembro, com descontos de até 99%."
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "Quanto as empresas inadimplentes devem",
+    "subtitulo": "Valor total das dívidas negativadas, em bilhões de reais, sem correção pela inflação",
+    "prefixo": "R$ ",
+    "sufixo": " bi",
+    "casas": 1,
+    "dados": [
+     {
+      "rotulo": "Out/2025",
+      "valor": 204.8
+     },
+     {
+      "rotulo": "Ago/2026",
+      "valor": 244.4
+     },
+     {
+      "rotulo": "Set/2026",
+      "valor": 247.8
+     },
+     {
+      "rotulo": "Out/2026",
+      "valor": 254.2,
+      "destaque": true
+     }
+    ],
+    "fonte": {
+     "nome": "Serasa Experian",
+     "url": "https://serasaexperian.com.br/sala-de-imprensa/indicadores/novo-recorde-inadimplencia-das-empresas-chegou-a-94-milhoes-em-setembro-revela-serasa-experian"
+    }
+   },
+   "fontes": [
+    {
+     "nome": "ABC do ABC",
+     "url": "https://abcdoabc.com.br/inadimplencia-empresas-recorde-9-milhoes-cnpjs/"
+    },
+    {
+     "nome": "ES Hoje",
+     "url": "https://eshoje.com.br/economia/2026/12/sudeste-soma-52-milhoes-de-empresas-inadimplentes-aponta-serasa/"
+    },
+    {
+     "nome": "Serasa Experian (setembro de 2026)",
+     "url": "https://serasaexperian.com.br/sala-de-imprensa/indicadores/novo-recorde-inadimplencia-das-empresas-chegou-a-94-milhoes-em-setembro-revela-serasa-experian"
+    },
+    {
+     "nome": "Serasa Experian (agosto de 2026)",
+     "url": "https://www.serasaexperian.com.br/sala-de-imprensa/indicadores/novo-recorde-inadimplencia-das-empresas-chegou-a-93-milhoes-em-agosto-revela-serasa-experian/"
+    },
+    {
+     "nome": "Serasa Experian (outubro de 2025)",
+     "url": "https://www.serasaexperian.com.br/sala-de-imprensa/indicadores/empresas-brasileiras-negativadas-em-outubro-somaram-quase-205-bilhoes-em-dividas-inadimplidas-revela-serasa-experian/"
+    },
+    {
+     "nome": "Jornal do Comércio",
+     "url": "https://www.jornaldocomercio.com/economia/2026/10/1267683-numero-de-empresas-inadimplentes-atinge-recorde-de-93-milhoes-diz-serasa-experian.html"
+    },
+    {
+     "nome": "Serasa (consumidores)",
+     "url": "https://www.serasa.com.br/imprensa/inadimplencia-cresce-outubro-ritmo-alta-desacelera-serasa/"
+    }
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-12-15/destaque-2.jpg",
+    "legenda": "Cédulas de 100 reais no bolso de uma calça jeans, em foto de arquivo",
+    "credito": "Rafa Neddermeyer/Agência Brasil",
+    "origem": "https://agenciabrasil.ebc.com.br/foto/2026-07/dinheiro-moeda-real-1783695571-2"
+   }
+  },
+  {
+   "secao": "Economia",
+   "titulo": "Haddad admite que o quarto governo Lula pode começar em recessão técnica e culpa juro real de 8%",
+   "linhaFina": "Ex-ministro da Fazenda lembra que o PIB caiu 0,4% no terceiro trimestre e diz que nenhum país aguenta os juros atuais; ele não descarta disputar o Planalto em 2030",
+   "resumo": "Fernando Haddad disse que o novo mandato de Lula pode começar em recessão técnica, com dois trimestres seguidos de queda do PIB. O ex-ministro da Fazenda culpou os juros, que considera insuportáveis. Na mesma entrevista, disse que não descarta disputar a Presidência em 2030.",
+   "porQueImporta": "A fala vem de quem comandou a economia até há pouco e reconhece, em público, o risco de dois trimestres seguidos de queda logo no início do novo mandato. O próximo dado do PIB, do quarto trimestre, dirá se a recessão técnica se confirma, no início do trabalho do novo comando da Fazenda.",
+   "texto": [
+    "O ex-ministro da Fazenda Fernando Haddad (PT) admitiu que o quarto mandato de Lula pode começar em recessão técnica. É o nome dado a dois trimestres seguidos de queda do PIB. A declaração foi dada em entrevista à Folha de S.Paulo publicada no sábado (19) e reproduzida pela CNN Brasil no domingo (20).",
+    "Perguntado se o país pode entrar em recessão, Haddad respondeu: \"Técnica? Pode.\" Ele lembrou que o PIB recuou 0,4% no terceiro trimestre de 2026. Se o quarto trimestre também vier negativo, o país terá a recessão técnica quando o novo governo tomar posse, em 5 de janeiro.",
+    "## As críticas aos juros",
+    "Haddad atribuiu a fraqueza da economia aos juros. A taxa Selic foi mantida em 13,75% ao ano pelo Comitê de Política Monetária, o Copom, em 9 de dezembro. \"Nenhum país do mundo aguenta uma taxa de juros real de 8%\", disse o ex-ministro, segundo a CNN Brasil. Juro real é a taxa descontada da inflação.",
+    "O próprio Banco Central já trabalha com um ano fraco. No Relatório de Política Monetária divulgado na quinta-feira (17), o BC cortou pela metade a previsão de crescimento para 2027, de 1,4% para 0,7%, como A Nevasca noticiou em 18 de dezembro. O consumo das famílias, segundo o relatório, deve crescer só 0,7%, e os investimentos, 0,5%, informou a Bloomberg Línea.",
+    "O BC também projeta inflação de 5,1% para 2027, acima do teto da meta, de 4,5%.",
+    "## O que ele diz que faltou",
+    "Na entrevista, o ex-ministro disse que o governo deveria ter avançado numa reforma do Orçamento no fim de 2024. Para ele, isso teria ajudado o Brasil a recuperar o grau de investimento, a nota que as agências de classificação de risco dão aos países considerados bons pagadores, e a baixar os juros de longo prazo.",
+    "Sobre o arcabouço fiscal, a regra de controle de gastos criada na gestão dele, Haddad disse que ela deve ser vista \"como uma ponte\" para reconstruir as políticas públicas. A Fazenda é chefiada hoje por Dario Durigan, que sucedeu Haddad. Para o novo mandato, Lula escolheu o banqueiro Luiz Carlos Trabuco, que deixou o conselho do Bradesco.",
+    "## Política e 2030",
+    "Haddad disputou o governo de São Paulo em outubro e foi derrotado no primeiro turno por Tarcísio de Freitas (Republicanos), que teve 62% dos votos válidos, segundo a CNN. Ele vai voltar a dar aulas na Universidade de São Paulo, a USP, em 2027, mas nega que esteja deixando a política. Lembrou que ficou fora de cargos públicos de 2016 a 2023 e continuou atuando no partido.",
+    "O ex-ministro não descartou disputar a Presidência em 2030, como fez em 2018. Disse, porém, que pensar em quem vai suceder Lula é um \"exercício mental que não se coloca hoje\". Sobre o presidente, afirmou que seria loucura negar o que deve a ele, e disse ter entregado resultados além do esperado na Educação, na Prefeitura de São Paulo e na Fazenda.",
+    "## O que vem agora",
+    "O próximo resultado do PIB divulgado pelo IBGE, o Instituto Brasileiro de Geografia e Estatística, será o do quarto trimestre de 2026. É esse número que vai dizer se a recessão técnica mencionada por Haddad se confirma. Até lá, o mercado acompanha as projeções do Boletim Focus, que o Banco Central publica toda segunda-feira, e a primeira reunião do Copom de 2027, que vai decidir se a Selic continua em 13,75%."
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "Previsão do Banco Central para o PIB de 2027",
+    "subtitulo": "Crescimento esperado, em %, no Relatório de Política Monetária",
+    "prefixo": "",
+    "sufixo": "%",
+    "casas": 1,
+    "dados": [
+     {
+      "rotulo": "Setembro de 2026",
+      "valor": 1.4
+     },
+     {
+      "rotulo": "Dezembro de 2026",
+      "valor": 0.7,
+      "destaque": true
+     }
+    ],
+    "fonte": {
+     "nome": "Banco Central, via Bloomberg Línea",
+     "url": "https://www.bloomberglinea.com.br/brasil/bc-reduz-pela-metade-projecao-para-o-pib-de-2027-e-preve-inflacao-acima-da-meta/"
+    }
+   },
+   "fontes": [
+    {
+     "nome": "CNN Brasil (entrevista à Folha de S.Paulo)",
+     "url": "https://www.cnnbrasil.com.br/politica/haddad-nao-descarta-candidatura-em-2030-exalta-legado-e-diz-que-lula-4-pode-comecar-em-recessao-tecnica/"
+    },
+    {
+     "nome": "Folha de S.Paulo"
+    },
+    {
+     "nome": "Bloomberg Línea",
+     "url": "https://www.bloomberglinea.com.br/brasil/bc-reduz-pela-metade-projecao-para-o-pib-de-2027-e-preve-inflacao-acima-da-meta/"
+    }
+   ],
+   "imagem": {
+    "arquivo": "img/2026-11-24-destaque-1.jpg",
+    "legenda": "Moeda de real, calculadora e gráfico, em foto de arquivo",
+    "credito": "Marcello Casal Jr./Agência Brasil"
+   }
+  }
+ ],
+ "politica": [
+  {
+   "secao": "Planalto",
+   "titulo": "Lula diz que não se levantou para Trump porque não gosta de “lambeção” e defende banqueiro na Fazenda",
+   "linhaFina": "Em live no domingo, presidente comparou Trabuco a si mesmo, o “torneiro”, e lamentou que empresários tenham ido ao Supremo para adiar o fim da escala 6x1",
+   "resumo": "Lula disse no domingo que ficou sentado na chegada de Trump ao G20 porque ali todos são iguais e ele não gosta de bajulação. Na mesma live, defendeu Luiz Carlos Trabuco na Fazenda. E lamentou que empresários tenham recorrido ao Supremo para adiar o fim da escala 6x1.",
+   "porQueImporta": "As falas indicam a postura que Lula diz adotar com Trump no novo mandato: sem gesto de deferência e sem briga pessoal declarada. Na economia, o presidente usa a própria biografia para defender um banqueiro na Fazenda. O governo ainda tem a maior parte da Esplanada sem nome confirmado a duas semanas da posse.",
+   "texto": [
+    "O presidente Lula (PT) disse no domingo (20) que não se levantou na chegada de Donald Trump ao G20 porque não gosta de bajulação. Segundo ele, ali os chefes de Estado são iguais.",
+    "A explicação veio numa transmissão ao vivo com o deputado André Janones, de Minas Gerais. Na mesma live, Lula defendeu a escolha do banqueiro Luiz Carlos Trabuco para o Ministério da Fazenda e criticou empresários que foram ao Supremo Tribunal Federal (STF) para adiar o fim da escala 6x1. O episódio no G20 já tinha sido noticiado na semana passada; o fato novo é a justificativa do próprio presidente, dada pela primeira vez em público.",
+    "Segundo a Folhapress, reproduzida pelo Bem Paraná, Lula resumiu a postura assim: “não tenho nada contra o Trump, é que eu não gosto de lambeção”. A Exame registrou que ele também disse tratar o tema como assunto de governo: “Eu trato de relação de Estado para Estado.”",
+    "## O que aconteceu em Miami",
+    "A cúpula do G20 foi realizada no resort de Trump em Doral, perto de Miami. Segundo o jornal A Tarde, o episódio ocorreu na terça-feira (15), durante um debate sobre energia. Parte dos líderes se levantou para cumprimentar o presidente americano quando ele chegou à plenária, e Lula continuou sentado.",
+    "Na live, ele contou que tocaram uma trombeta na chegada de Trump e que todos se levantaram, segundo o SBT News. Os veículos registram a frase seguinte com pequenas diferenças. Para o SBT News, o presidente disse: “Ninguém precisa se levantar para ninguém. Ali somos um bando de iguais.” A Exame transcreveu: “Eu não preciso me levantar para ninguém. Somos todos iguais ali.”",
+    "Lula afirmou que respeita Trump e o chinês Xi Jinping e que espera o mesmo tratamento. “Não sou menor do que ninguém. Também não sou maior”, disse, segundo O Antagonista. Ele negou que o gesto tenha sido uma provocação.",
+    "De acordo com o Bem Paraná, Lula brincou que não tem olhos na nuca e por isso não viu Trump passar atrás de sua cadeira, em outro momento da cúpula.",
+    "## O precedente de 2003",
+    "O presidente lembrou que fez o mesmo em 2003, numa reunião do G8 em Évian, na França, quando o então presidente americano George W. Bush chegou. Segundo O Antagonista e o site Contrafatos, ele contou que pediu ao chanceler da época, Celso Amorim, que também ficasse sentado, com o argumento de que ninguém tinha se levantado para ele.",
+    "## O jantar que ele recusou",
+    "Lula também explicou por que não foi ao jantar que Trump ofereceu na segunda-feira (14) em Mar-a-Lago, sua casa na Flórida. Segundo O Tempo, o presidente brasileiro foi o único dos mais de 30 líderes convidados a recusar. O SBT News informou que aliados do governo tinham atribuído a ausência principalmente à distância entre o local e o hotel.",
+    "Na live, Lula deu outros dois motivos. O primeiro foi o traje black tie, que ele chamou de “frescura”, segundo o Metrópoles. O segundo foi a presença de donos de plataformas digitais, entre eles representantes da Meta. “Eu também não queria me misturar com essa gente”, disse, de acordo com O Tempo. A Rede 98 informou que o jantar reuniu empresários como Elon Musk, Sam Altman e Sundar Pichai. O Tempo e A Tarde registram que eram cerca de 400 convidados.",
+    "O presidente contou ainda que saiu com fome de um almoço da cúpula e pediu um bife com batata no hotel, segundo o SBT News.",
+    "## Bolsonaro e a eleição",
+    "Lula disse que Trump comete um equívoco político ao acolher aliados da família Bolsonaro nos Estados Unidos, segundo a Folhapress. A Tarde citou Flávio e Eduardo Bolsonaro. O presidente reclamou que o americano ainda não reconheceu publicamente o resultado da eleição brasileira e contou que Trump já lhe disse duas vezes que gosta dele, mas que a eleição foi estranha.",
+    "Ele também criticou o Escudo das Américas, iniciativa de Trump para a região. “Ninguém vai ajudar ninguém. Quem tem que nos ajudar somos nós”, disse, segundo o Metrópoles.",
+    "Os dois não tiveram reunião bilateral em Miami, segundo A Tarde. Lula participou de um encontro com a presidente do México, Claudia Sheinbaum, e com o premiê do Canadá, Mark Carney. O Brasil foi o único país a não assinar a declaração final, segundo O Tempo, por divergências sobre protecionismo e pela falta de compromissos com a transição energética, de acordo com A Tarde.",
+    "## O banqueiro na Fazenda",
+    "Na parte da live dedicada à economia, Lula defendeu Trabuco, ex-presidente do Bradesco. O Poder360 resumiu a fala no título: “Confiaram no torneiro, por que não confiar em banqueiro”. Lula, que foi torneiro mecânico, disse que o futuro ministro fará um trabalho “muito digno e muito decente”, segundo o mesmo veículo.",
+    "Segundo O Antagonista e o Contrafatos, o presidente disse esperar de Trabuco uma “surpresa extraordinária” nos investimentos. Lula quer levar a taxa de investimento a 20% ou 21% do PIB, com foco em inteligência artificial, economia digital e economia verde. Também defendeu controle de despesas, para gastar só com o essencial.",
+    "A escolha não é nova. O Planalto informou em 26 de novembro que Trabuco aceitou o convite. Ele vai substituir o atual ministro, Dario Durigan. Em 7 de dezembro, Trabuco já participou da apresentação do pacote de ajuste fiscal que o Congresso promulgou no dia 11, segundo o Contrafatos.",
+    "## A escala 6x1",
+    "Lula também falou sobre o fim da escala 6x1, a jornada de seis dias de trabalho para um de folga. A emenda constitucional que reduz a jornada máxima de 44 para 40 horas semanais foi promulgada em 16 de outubro, segundo a Gazeta do Povo. A primeira etapa, a semana de 42 horas, começou a valer na quarta-feira (16).",
+    "Antes disso, entidades empresariais pediram ao STF que adiasse a entrada em vigor, alegando pouco tempo de adaptação. O tribunal manteve o calendário, e a jornada de 42 horas começou na quarta-feira (16), como A Nevasca noticiou.",
+    "Na live, o presidente lamentou a iniciativa. “Lamento que empresários tenham tentado usar a Suprema Corte para atrapalhar”, disse, segundo o Contrafatos. Ele reconheceu que algumas categorias podem ter dificuldade com a nova jornada e afirmou que o Ministério do Trabalho e os sindicatos estão preparados para negociar soluções com os empresários, de acordo com o Sem Pauta. “Não tem problema que não tenha solução”, disse.",
+    "## A Esplanada ainda vazia",
+    "A live ocorreu a duas semanas da posse, marcada para 5 de janeiro. Entre os ministros do novo mandato já anunciados oficialmente pelo Planalto estão Trabuco, na Fazenda, em 26 de novembro; o vice Geraldo Alckmin (PSB), na nova pasta da Segurança Pública; e, como a Nevasca noticiou, Márcio Elias Rosa, na Defesa, e Alexandre Padilha (PT), que continua na Saúde, ambos em 17 de dezembro.",
+    "Na live, Lula não tratou das vagas que faltam.",
+    "## O que vem agora",
+    "Trabuco segue montando a equipe econômica, e o Congresso entra em recesso na quarta-feira (23). O primeiro contato formal entre Lula e Trump no novo mandato não tem data. O presidente brasileiro repetiu que não tem nada pessoal contra o americano."
+   ],
+   "fontes": [
+    {
+     "nome": "Exame",
+     "url": "https://exame.com/brasil/nao-gosto-de-lambecao-lula-rebate-criticas-por-nao-se-levantar-para-trump-no-g20/"
+    },
+    {
+     "nome": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/lula-diz-que-black-tie-e-frescura-e-nao-tem-que-ficar-bajulando-trump"
+    },
+    {
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/politica/governo/2026/12/20/nao-queria-me-misturar-com-essa-gente-diz-lula-sobre-ausencia-em-jantar-de-trump-no-g20"
+    },
+    {
+     "nome": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/nao-quis-me-misturar-diz-lula-sobre-ausencia-em-jantar-de-trump-no-g20"
+    },
+    {
+     "nome": "Folhapress, via Bem Paraná",
+     "url": "https://www.bemparana.com.br/noticias/politica/somos-um-bando-de-iguais-nao-gosto-de-lambecao-diz-lula-sobre-rusga-com-trump/"
+    },
+    {
+     "nome": "O Antagonista",
+     "url": "https://oantagonista.com.br/brasil/nao-gosto-de-lambecao-diz-lula-sobre-nao-se-levantar-para-trump/"
+    },
+    {
+     "nome": "A Tarde",
+     "url": "https://atarde.com.br/politica/nao-preciso-bajular-explica-lula-apos-nao-cumprimentar-trump-no-g20-1413251"
+    },
+    {
+     "nome": "Poder360 (título e linha fina)",
+     "url": "https://www.poder360.com.br/poder-governo/confiaram-no-torneiro-por-que-nao-confiar-em-banqueiro-diz-lula/"
+    },
+    {
+     "nome": "Contrafatos",
+     "url": "https://www.contrafatos.com.br/eu-nao-gosto-de-lambecao-diz-lula-sobre-trump-na-mesma-live-rasga-elogios-a-banqueiro/"
+    },
+    {
+     "nome": "Sem Pauta",
+     "url": "https://sempauta.com.br/noticia/55301/lula-critica-empresarios-que-tentaram-adiar-escala-5x2-no-stf-tentaram-atrapalhar.html"
+    },
+    {
+     "nome": "Gazeta do Povo (promulgação da 6x1)",
+     "url": "https://www.gazetadopovo.com.br/republica/lula-critica-setor-produtivo-contra-fim-escala-6x1/"
+    },
+    {
+     "nome": "Rede 98",
+     "url": "https://rede98.com.br/noticias/politica/lula-diz-que-faltou-a-jantar-de-trump-no-g20-por-presenca-de-donos-de-big-techs-nao-queria-me-misturar-com-essa-gente/"
+    }
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-12-20/politica-1.jpg",
+    "legenda": "O presidente Lula durante pronunciamento à nação no Palácio do Planalto, em setembro de 2025, em foto de arquivo.",
+    "credito": "Ricardo Stuckert/Presidência da República",
+    "origem": "https://commons.wikimedia.org/wiki/File:06.09.2025_%E2%80%93_Pronunciamento_%C3%A0_na%C3%A7%C3%A3o.jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rotuloLicenca": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "secao": "Senado",
+   "titulo": "Senado marca votação para terça, véspera do recesso, e Alcolumbre quer fechar a lei da inteligência artificial",
+   "linhaFina": "Câmara deve votar nesta segunda o texto do relator, que tira o teto de R$ 50 milhões das multas e manda pagar autores; se houver mudança, a palavra final é dos senadores",
+   "resumo": "O Senado marcou sessão de votação para terça, véspera do recesso. Alcolumbre quer votar a lei da inteligência artificial, que a Câmara analisa nesta segunda. Se os deputados mudarem o texto aprovado pelo Senado em 2024, ele volta aos senadores antes de ir à sanção de Lula.",
+   "porQueImporta": "Se as duas Casas votarem até terça, o projeto pode ir à sanção ainda em 2026, com multa ligada ao faturamento das empresas e pagamento a autores cujas obras treinam os sistemas. Se o calendário falhar, o projeto atravessa o recesso e fica para a legislatura que começa em fevereiro, com outra composição na Câmara.",
+   "texto": [
+    "O presidente do Senado, Davi Alcolumbre (União-AP), marcou sessão de votação para terça-feira (22), na semana do Natal. Ele quer votar o marco legal da inteligência artificial antes do recesso.",
+    "A votação depende da Câmara. Os deputados analisam o projeto nesta segunda-feira (21), e o texto só volta ao Senado se eles aprovarem mudanças de conteúdo, segundo a Revista Oeste. O recesso começa na quarta-feira (23), e a nova legislatura começa em 1º de fevereiro, com a posse dos eleitos.",
+    "O fato novo é o calendário. Na edição de 17 de dezembro, a Nevasca noticiou que a Câmara tinha aprovado a urgência do projeto por 298 votos a 154. O mérito estava previsto para quinta (17), mas a sessão do Congresso sobre o Orçamento de 2027 se estendeu, e a votação ficou para esta semana.",
+    "## Como o calendário foi montado",
+    "Alcolumbre e o presidente da Câmara, Hugo Motta (Republicanos-PB), acertaram as datas na noite de quinta (17), durante a sessão conjunta que aprovou o Orçamento e analisou vetos presidenciais, segundo a Revista Oeste. Alcolumbre queria votar já na sexta (18), mas deputados disseram que precisavam voltar aos estados para as diplomações da Justiça Eleitoral, e algumas bancadas ameaçaram obstruir.",
+    "Motta cancelou a sessão de sexta e convocou os deputados para esta segunda, às 10h, com 14 itens na pauta. O marco da inteligência artificial é o sexto da lista, segundo o blog do jornalista Esmael Morais. Para votar, a Câmara precisa de 257 deputados presentes.",
+    "A agenda oficial do Senado prevê a sessão deliberativa de terça às 14h, segundo a Oeste. Alcolumbre disse que pode chamar os senadores ainda na segunda se a Câmara terminar a tempo. De acordo com o portal Vermelho, que se baseou na Agência Câmara, o presidente do Senado afirmou que a votação foi pedida pelo governo Lula.",
+    "## O que mais está na pauta",
+    "A lista completa de projetos da sessão de terça ainda não tinha sido divulgada até o domingo (20). Dois temas que estavam na fila do Senado ficaram para 2027.",
+    "O primeiro é a proposta de emenda à Constituição que acaba com a reeleição para presidente, governador e prefeito. Alcolumbre descartou a votação neste ano. O texto também fixa mandatos de cinco anos e unifica as eleições a partir de 2034, e a duração do mandato dos senadores, hoje de oito anos, travou o acordo, segundo a Oeste e o jornal Brasil em Folhas.",
+    "O segundo é o projeto sobre indicações políticas para agências reguladoras e estatais, o PL 2.896 de 2022. A Câmara aprovou uma quarentena de 30 dias entre a atividade política e a nomeação. A relatora no Senado, Eliziane Gama, propôs acabar com a espera para as agências e mantê-la para empresas como a Petrobras. Alcolumbre adiou a votação três vezes. “Como estava muito confuso, melhor não pautar”, disse, segundo a Oeste.",
+    "Na Câmara, a pauta de segunda inclui ainda mudanças nas regras de execução das emendas parlamentares, a criação de 82 cargos de juiz nos Tribunais Regionais Federais e o direito ao conserto de produtos no Código de Defesa do Consumidor. Os deputados também devem eleger a Comissão Representativa, que exerce algumas atribuições do Congresso durante o recesso.",
+    "## O que diz o texto do relator",
+    "O projeto é o PL 2.338 de 2023, apresentado pelo então presidente do Senado, Rodrigo Pacheco, e aprovado pelos senadores em dezembro de 2024. Na Câmara, o relator, Aguinaldo Ribeiro (PP-PB), apresentou em 16 de dezembro um substitutivo, uma nova versão que reescreve boa parte do texto, segundo o site Teletime.",
+    "A maior mudança é nas multas. O Senado tinha fixado um teto de R$ 50 milhões por infração. A versão de Ribeiro tira esse limite e prevê multa de até 2% do faturamento bruto global do grupo econômico. Sem faturamento, a multa vai de R$ 10 a R$ 1.000 por pessoa atingida, segundo o site Central do Varejo e o escritório Machado Meyer.",
+    "Os sistemas continuam classificados por risco. As hipóteses de alto risco sobem de 12 para 16 e podem ser ampliadas depois. Entre as novas estão o aconselhamento psicológico, os robôs de conversa que simulam vínculos sociais e os sistemas de recomendação ou moderação que afetem eleições, segundo a Band. Nesses casos, a pessoa atingida tem direito a explicação gratuita, a contestar a decisão e a pedir revisão humana.",
+    "A versão proíbe sistemas que produzam conteúdo sexual com crianças ou adolescentes e imagens erotizadas de qualquer pessoa sem consentimento. Exige verificação de idade em sistemas de uso geral e aviso periódico de que o usuário fala com uma máquina, segundo a Band. A Itatiaia informou que, para menores, o aviso deve aparecer no início da conversa e a cada três horas.",
+    "## Direitos autorais e big techs",
+    "O ponto que mais divide o setor é o pagamento a autores. Pelo texto, quem desenvolve inteligência artificial terá de publicar um resumo das obras protegidas usadas no treinamento, e o dono dos direitos pode proibir o uso e tem direito a remuneração, segundo o Machado Meyer. O escritório observa que o parecer não traz um método de cálculo do valor, só critérios gerais.",
+    "Segundo a Oeste, a remuneração alcança livros, músicas, fotografias e reportagens, e as grandes empresas de tecnologia são contra. A Itatiaia informou que o relator restringiu o pagamento a certos desenvolvedores e situações. Instituições de pesquisa, ensino, museus e bibliotecas podem usar o material sem pagar, desde que sem fins comerciais.",
+    "A fiscalização passa a um conselho novo, o Conselho Brasileiro para Inteligência Artificial, presidido pela Casa Civil, segundo a Itatiaia e o Central do Varejo. A Autoridade Nacional de Proteção de Dados, a ANPD, vira secretaria-executiva do conselho e muda de nome para Agência Nacional de Proteção de Dados e de Direitos Digitais, mantendo a sigla, de acordo com a Band e o Teletime.",
+    "## Quem apoia e quem critica",
+    "Ribeiro disse ao Teletime que o parecer foi construído com o governo e com o relator no Senado, Eduardo Gomes (PL-TO), para permitir aprovação rápida nas duas Casas. Segundo a Itatiaia, Lula e a ministra da Gestão, Esther Dweck, pressionaram pela votação, e a oposição reclamou da pressa e pediu mais tempo.",
+    "Entidades empresariais também pediram calma. A Associação Brasileira das Empresas de Software, a Brasscom, a Câmara Americana de Comércio e a FecomercioSP assinaram em 14 de dezembro uma carta que pedia a divulgação do parecer com pelo menos 15 dias de antecedência e mais uma audiência pública, segundo o Central do Varejo. A consultoria Pondera apontou ao Teletime que o texto deixou de garantir de forma expressa a autonomia das agências reguladoras de cada setor.",
+    "## O que vem agora",
+    "Pelo texto do relator, as regras entrariam em vigor em etapas. Os usos proibidos e o resumo das obras usadas no treinamento valeriam a partir da publicação da lei; as demais regras de direitos autorais, depois de seis meses; e o restante, incluindo as multas, depois de 12 meses. No texto do Senado, o prazo geral era de dois anos.",
+    "Se a Câmara aprovar a versão do relator, os senadores decidem na terça quais mudanças mantêm, e o texto segue para a sanção de Lula, que terá 15 dias úteis para sancionar ou vetar trechos. Se os deputados aprovarem a versão do Senado sem mudanças de conteúdo, o projeto vai direto à sanção. Se não houver acordo, a votação pode ficar para 2027, segundo a Itatiaia."
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "Urgência da lei da IA na Câmara",
+    "subtitulo": "Votos no requerimento aprovado em 16 de dezembro",
+    "sufixo": " votos",
+    "casas": 0,
+    "dados": [
+     {
+      "rotulo": "Sim",
+      "valor": 298,
+      "destaque": true
+     },
+     {
+      "rotulo": "Não",
+      "valor": 154
+     },
+     {
+      "rotulo": "Abstenções",
+      "valor": 2
+     }
+    ],
+    "fonte": {
+     "nome": "Central do Varejo",
+     "url": "https://centraldovarejo.com.br/marco-legal-da-inteligencia-artificial-substitutivo-preve-multa-de-ate-2-do-faturamento-global-e-elimina-teto-de-r-50-milhoes/"
+    }
+   },
+   "fontes": [
+    {
+     "nome": "Revista Oeste",
+     "url": "https://revistaoeste.com/no-ponto/senado-marca-sessao-na-semana-do-natal-e-pode-voltar-a-votar-marco-da-ia/"
+    },
+    {
+     "nome": "Revista Oeste (calendário da semana)",
+     "url": "https://revistaoeste.com/politica/votacoes-no-congresso-semana-do-natal/"
+    },
+    {
+     "nome": "Itatiaia",
+     "url": "https://www.itatiaia.com.br/politica/marco-legal-inteligencia-artificial-congresso-orcamento-2027/"
+    },
+    {
+     "nome": "Brasil em Folhas",
+     "url": "https://brasilemfolhas.com.br/2026/12/senado-marca-sessao-para-votar-marco-legal-da-inteligencia-artificial/"
+    },
+    {
+     "nome": "Vermelho (com Agência Câmara)",
+     "url": "https://vermelho.org.br/2026/12/18/camara-e-senado-votam-marco-da-inteligencia-artificial-na-segunda-feira-21/"
+    },
+    {
+     "nome": "Band",
+     "url": "https://www.band.com.br/politica/relator-de-projeto-que-regulamenta-uso-de-ia-apresenta-novo-parecer-veja"
+    },
+    {
+     "nome": "Teletime",
+     "url": "https://teletime.com.br/16/12/2026/pl-de-ia-anpd-aplicacoes-internet/"
+    },
+    {
+     "nome": "Central do Varejo",
+     "url": "https://centraldovarejo.com.br/marco-legal-da-inteligencia-artificial-substitutivo-preve-multa-de-ate-2-do-faturamento-global-e-elimina-teto-de-r-50-milhoes/"
+    },
+    {
+     "nome": "Machado Meyer",
+     "url": "https://www.machadomeyer.com.br/inteligencia-juridica/direito-digital-e-protecao-de-dados/camara-aprova-urgencia-para-o-pl-de-ia-e-relator-propoe-lei-geral"
+    },
+    {
+     "nome": "Blog do Esmael",
+     "url": "https://www.esmaelmorais.com.br/semana-natal-politica-ia-ministros-deltan-2026/"
+    }
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-12-17/politica-2.jpg",
+    "legenda": "Plenário do Senado Federal, em Brasília, em foto de arquivo.",
+    "credito": "Lula Marques/Agência Brasil"
+   }
+  },
+  {
+   "secao": "STF",
+   "titulo": "STF fecha 2026 sem decidir vínculo de motoristas de aplicativo, pejotização e regras da laqueadura",
+   "linhaFina": "Esterilização voluntária parou em 5 a 4 à espera do voto de Cármen Lúcia; caso da pejotização chegou a travar cerca de 50 mil ações trabalhistas, e o da uberização não teve nenhum voto desde outubro de 2025",
+   "resumo": "O Supremo encerrou as sessões de 2026 sem decidir três casos com efeito direto sobre trabalhadores e empresas. Ficam para 2027 o vínculo de motoristas e entregadores de aplicativo, a pejotização e as regras para laqueadura e vasectomia. No caso da esterilização, o placar está em 5 a 4, e falta o voto da ministra Cármen Lúcia.",
+   "porQueImporta": "Enquanto o Supremo não fixa as teses, empresas de aplicativo e contratantes de prestadores como pessoa jurídica seguem sem saber se seus modelos de contratação resistem na Justiça, e trabalhadores esperam por uma definição sobre direitos. Nos dois casos trabalhistas, a decisão valerá para processos semelhantes em todo o país. Na esterilização, as regras atuais da lei continuam valendo até o fim do julgamento.",
+   "texto": [
+    "O Supremo Tribunal Federal (STF) encerrou as sessões de 2026 sem decidir três julgamentos que afetam trabalhadores, empresas e o planejamento familiar. Ficam para 2027 o vínculo de emprego de motoristas e entregadores de aplicativo, a chamada pejotização e as regras para laqueadura e vasectomia.",
+    "O caso mais adiantado é o da esterilização voluntária: o placar está em 5 a 4 para derrubar as exigências atuais da lei, e só falta o voto da ministra Cármen Lúcia, sem data marcada. Nos dois casos trabalhistas, nenhum ministro votou o mérito.",
+    "O balanço das pautas adiadas foi publicado no domingo (20) pela Revista Oeste e pela CNN Brasil. A edição de A Nevasca de domingo já tinha informado que os dez ministros seguem despachando durante o recesso; o fato novo é a lista do que o plenário deixou de julgar e a situação de cada processo.",
+    "## Uberização: dois recursos e nenhum voto",
+    "A disputa sobre motoristas e entregadores de aplicativo está em dois recursos extraordinários, um da Uber e outro da Rappi, contra decisões da Justiça do Trabalho que reconheceram vínculo de emprego. Os relatores são o presidente do STF, Edson Fachin, e o ministro Alexandre de Moraes, segundo o jornal O Povo e a revista IstoÉ Dinheiro. No caso da Uber, o tribunal reconheceu repercussão geral, o que faz a decisão final valer como parâmetro para processos parecidos em todo o país, segundo a CNN Brasil.",
+    "O julgamento começou em 1º de outubro de 2025, com as sustentações orais das partes, e foi suspenso sem votos. Em dezembro do ano passado, a CNN relatou que a pausa atendia, principalmente, a uma articulação do Congresso, que reivindicava o direito de regular o tema primeiro. Na Câmara, um projeto cria a figura do trabalhador autônomo plataformizado, sem vínculo de emprego, mas com direitos sociais e previdenciários mínimos.",
+    "Em junho de 2026, Fachin retirou o caso da pauta a pedido da Defensoria Pública da União (DPU) e do Ministério Público do Trabalho (MPT). Os dois órgãos queriam que as partes se manifestassem sobre a Convenção 193 da Organização Internacional do Trabalho (OIT), aprovada pouco antes, com regras para o trabalho em plataformas digitais, segundo a IstoÉ Dinheiro.",
+    "O processo voltou à pauta em 27 de agosto, mas não foi chamado: o plenário deu prioridade a outro julgamento, sobre o Marco Civil da Internet, segundo O Povo. Desde então, não houve nova data.",
+    "As empresas defendem a autonomia de quem trabalha pelos aplicativos. A Uber se define como empresa de tecnologia, e não de transporte, e sustenta que reconhecer o vínculo fere a livre iniciativa. A Rappi alega que as decisões trabalhistas desrespeitaram entendimentos do próprio STF. A Procuradoria-Geral da República (PGR) deu parecer contra o reconhecimento do vínculo, de acordo com O Povo.",
+    "## Pejotização: cerca de 50 mil ações paradas",
+    "O segundo caso trata da contratação de trabalhadores como pessoa jurídica, a pejotização. É o Tema 1.389 de repercussão geral, no Recurso Extraordinário com Agravo (ARE) 1.532.603, relatado pelo ministro Gilmar Mendes, segundo o site jurídico Migalhas. Na origem, um corretor pediu o reconhecimento de vínculo com uma seguradora, e o Tribunal Superior do Trabalho (TST) negou o pedido por entender que havia um contrato de franquia, segundo a Oeste.",
+    "O STF terá de responder a três perguntas: se é válida a contratação de autônomo ou de pessoa jurídica para prestar serviços; se cabe à Justiça do Trabalho julgar a alegação de fraude nesse tipo de contrato civil; e quem tem de provar a fraude.",
+    "Em abril de 2025, Gilmar suspendeu em todo o país os processos sobre o tema. A paralisação alcançou quase 50 mil ações trabalhistas, segundo dados do Banco Nacional de Precedentes do Conselho Nacional de Justiça (CNJ) citados pelo escritório Machado Meyer; o jornal Correio, de Salvador, falou à época em mais de 50 mil processos.",
+    "Em 18 de junho de 2026, o relator reviu parte da ordem por causa do que chamou de “significativo represamento” de processos, segundo o Migalhas. As ações voltaram a andar na primeira instância e nos tribunais regionais do trabalho (TRTs), com produção de provas e julgamento. Depois da decisão do TRT, porém, ficam suspensas de novo até o Supremo fixar a tese, segundo a CNN e a Oeste.",
+    "Para os trabalhadores, isso significa que pedidos de reconhecimento de vínculo podem ser instruídos e julgados nas duas primeiras instâncias, mas não chegam ao fim. Para as empresas, continua a incerteza sobre a validade de contratos de prestação de serviços. Ainda não se sabe se a tese valerá só para o futuro ou também para casos passados.",
+    "## Laqueadura e vasectomia: 5 a 4",
+    "O terceiro caso é a Ação Direta de Inconstitucionalidade (ADI) 5911, do PSB, contra exigências da Lei do Planejamento Familiar. Pela regra atual, fixada pela Lei 14.443, de 2022, a esterilização voluntária exige capacidade civil plena e, além disso, idade mínima de 21 anos ou pelo menos dois filhos vivos, com prazo mínimo de 60 dias entre o pedido e a cirurgia. A lei original, de 1996, exigia 25 anos ou dois filhos e a autorização do cônjuge.",
+    "Na quinta-feira (17), o julgamento foi suspenso com cinco votos para que a única exigência seja a maioridade, aos 18 anos, sem número mínimo de filhos: o relator, Nunes Marques, Cristiano Zanin, Flávio Dino, Edson Fachin e Dias Toffoli. Votaram para manter os critérios atuais Alexandre de Moraes, Luiz Fux, André Mendonça e Gilmar Mendes, segundo o instituto IBDFAM e o site JuriNews.",
+    "Os nove ministros concordaram em retirar da lei a expressão segundo a qual o aconselhamento antes da cirurgia serve para desencorajar a esterilização precoce. Pelo entendimento comum, o aconselhamento deve ser apenas informativo, segundo a CNN.",
+    "Cármen Lúcia não estava na sessão. Se ela acompanhar a maioria parcial, o placar fica em 6 a 4; se votar pela manutenção, empata em 5 a 5. Até a decisão final, os critérios da lei continuam valendo, segundo a Oeste.",
+    "O caso se arrasta desde 2024. Zanin pediu vista em novembro daquele ano, depois do voto do relator, e Toffoli fez o mesmo em março de 2025, após a divergência de Mendonça. Um pedido de destaque de Dino levou a ação do plenário virtual para o presencial, segundo o JuriNews.",
+    "## Outros casos adiados",
+    "A CNN listou mais duas pendências. Uma reúne seis ações sobre emendas parlamentares impositivas em leis da Paraíba, de Mato Grosso e de Rondônia. Fachin votou para impedir esse tipo de emenda nos estados sem autorização expressa da Constituição; Toffoli e Moraes votaram para manter as emendas individuais, limitadas a 1,55% da receita corrente líquida e com metade para a saúde. Não houve maioria.",
+    "A outra discute se a Agência Nacional de Vigilância Sanitária (Anvisa) pode proibir aditivos de sabor e aroma em cigarros, com base numa resolução de 2012. O placar no plenário virtual empatou em 3 a 3, e o caso foi ao presencial. Na quarta-feira (16), por proposta do relator, Dias Toffoli, a análise foi suspensa por 90 dias para uma tentativa de conciliação.",
+    "## Plantão sem revezamento",
+    "O recesso vai até 31 de janeiro. Fachin ficará no comando do plantão durante todo o período, sem dividi-lo com o vice-presidente, Alexandre de Moraes, como é o costume, segundo a CNN. Na mesma reportagem, a emissora registra que o presidente do tribunal sinalizou que poderá intervir se a “anomia decisória” continuar, em referência às decisões individuais conflitantes entre ministros, como as do caso Deltan Dallagnol.",
+    "Os julgamentos em plenário só recomeçam em fevereiro, e nenhum dos três casos tem data marcada para voltar."
+   ],
+   "fontes": [
+    {
+     "nome": "Revista Oeste",
+     "url": "https://revistaoeste.com/politica/stf-deixa-para-2027-decisoes-sobre-trabalho-por-aplicativo-pejotizacao-e-esterilizacao/"
+    },
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/politica/uberizacao-pejotizacao-laqueadura-e-vasectomia-as-pautas-que-o-stf-deixa-para-julgar-em-2027/"
+    },
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/politica/stf-entra-em-recesso-em-meio-a-guerra-de-liminares-e-sem-revezamento-na-presidencia/"
+    },
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/politica/acoes-sobre-uberizacao-no-stf-devem-aguardar-definicao-do-congresso/"
+    },
+    {
+     "nome": "O Povo",
+     "url": "https://www.opovo.com.br/noticias/politica/2026/08/27/stf-adia-retomada-do-julgamento-sobre-uberizacao.html"
+    },
+    {
+     "nome": "IstoÉ Dinheiro",
+     "url": "https://istoedinheiro.com.br/stf-uberizacao-julgamento"
+    },
+    {
+     "nome": "Migalhas",
+     "url": "https://www.migalhas.com.br/quentes/458517/stf-gilmar-libera-nas-instancias-inferiores-acoes-de-pejotizacao"
+    },
+    {
+     "nome": "Machado Meyer",
+     "url": "https://www.machadomeyer.com.br/pt/inteligencia-juridica/publicacoes-ij/inteligencia-juridica-trabalhista/revogada-a-suspensao-do-tema-1-389-o-que-fazer-agora"
+    },
+    {
+     "nome": "Correio",
+     "url": "https://www.correio24horas.com.br/brasil/stf-pausa-50-mil-processos-o-que-voce-precisa-saber-sobre-o-megajulgamento-da-pejotizacao-0425"
+    },
+    {
+     "nome": "IBDFAM",
+     "url": "https://ibdfam.org.br/noticias/esterilizacao-voluntaria-stf-tem-cinco-votos-contra-restricoes-legais-e-quatro-a-favor"
+    },
+    {
+     "nome": "JuriNews",
+     "url": "https://jurinews.com.br/stf-noticias/stf-tem-5-a-4-para-liberar-esterilizacao-voluntaria-aos-18-anos"
+    }
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "Esterilização voluntária: placar no STF",
+    "subtitulo": "Votos na ADI 5911 até a suspensão, em 17 de dezembro; falta Cármen Lúcia",
+    "casas": 0,
+    "dados": [
+     {
+      "rotulo": "Exigir só 18 anos",
+      "valor": 5,
+      "destaque": true
+     },
+     {
+      "rotulo": "Manter 21 anos ou 2 filhos",
+      "valor": 4
+     },
+     {
+      "rotulo": "Falta votar",
+      "valor": 1
+     }
+    ],
+    "fonte": {
+     "nome": "IBDFAM e CNN Brasil",
+     "url": "https://ibdfam.org.br/noticias/esterilizacao-voluntaria-stf-tem-cinco-votos-contra-restricoes-legais-e-quatro-a-favor"
+    }
+   },
+   "imagem": {
+    "arquivo": "img/ed-2026-11-29/manchete.jpg",
+    "legenda": "Plenário do Supremo Tribunal Federal, em Brasília, em foto de arquivo.",
+    "credito": "STF/Wikimedia Commons",
+    "origem": "https://commons.wikimedia.org/wiki/File:STF_Plenario.jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "rotuloLicenca": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "secao": "Eleição no Senado",
+   "titulo": "Tereza Cristina diz que pode ter votos “que o Rogério não terá” e cobra candidato único da direita contra Alcolumbre",
+   "linhaFina": "Segundo a Gazeta do Povo, a senadora conta com o centro e a centro-esquerda para chegar aos 41 votos; Alcolumbre já tem o apoio formal de PT, MDB e da federação União-PP, e a campanha de Marinho diz ter a maioria",
+   "resumo": "A senadora Tereza Cristina, do PP de Mato Grosso do Sul, defende uma só candidatura da direita contra Davi Alcolumbre na eleição do Senado. Segundo a Gazeta do Povo, ela diz que seu perfil moderado atrai votos que Rogério Marinho, do PL, não teria. Para vencer no primeiro turno, são precisos 41 dos 81 votos.",
+   "porQueImporta": "Com a votação secreta, nenhum dos três candidatos consegue provar a própria contagem. A divisão da oposição entre Marinho e Tereza é o principal ponto em aberto: a campanha de Marinho propõe um rodízio entre os dois e quer fechar as conversas em janeiro. Quem vencer decide, entre outras coisas, se pauta pedidos de impeachment de ministros do Supremo.",
+   "texto": [
+    "A senadora Tereza Cristina (PP-MS) defende uma candidatura única da direita contra Davi Alcolumbre (União-AP) na eleição para a presidência do Senado. Segundo a Gazeta do Povo, ela afirma que pode atrair votos de centro e de centro-esquerda que Rogério Marinho (PL-RN) não teria: \"Eu posso ter votos que o Rogério não terá\".",
+    "As declarações foram dadas em entrevista ao g1 e publicadas pela Gazeta do Povo no domingo (20). A eleição para a presidência do Senado está marcada para 1º de fevereiro de 2027, e quem quiser vencer no primeiro turno precisa de 41 dos 81 votos. A oposição ainda não decidiu se vai com Marinho ou com Tereza.",
+    "## O argumento de Tereza",
+    "Segundo a Gazeta do Povo, a senadora disse que a escolha entre os dois deve seguir um critério só: quem tem mais chance de ganhar. “O PL tem uma base mais da direita raiz”, afirmou, ao comparar o eleitorado de Marinho com o dela. Tereza se apresenta como alguém de direita, mas com perfil moderado, capaz de atrair senadores que não votariam no candidato do PL.",
+    "“Ter mais votos e não chegar aos 41 não resolve”, disse a senadora, ainda segundo a Gazeta. Ela reconheceu que Marinho parte de um patamar mais alto porque o PL terá a maior bancada do Senado, com 29 cadeiras. Na avaliação dela, porém, a eleição do Senado é mais individual do que partidária.",
+    "Tereza contou que conversa toda semana com Marinho e com o presidente do PL, Valdemar Costa Neto, para definir qual dos dois tem mais condições de vencer, sem fixar prazo. Também descartou fazer acordo com Alcolumbre caso a própria candidatura não se viabilize. Segundo a Gazeta, ela disse que o seu campo é o da oposição e que Alcolumbre é o candidato do governo, ligado ao presidente Lula e à esquerda.",
+    "## Os votos da esquerda",
+    "A aposta em votos fora da direita não é nova. Em 13 de dezembro, em entrevista à Coluna do Estadão, Tereza disse que os votos de petistas que quisessem apoiá-la “serão muito bem-vindos”, segundo o Times Brasil e a Gazeta do Povo. Na mesma entrevista, contou que chegou a ensaiar um pedido de voto ao senador Rogério Carvalho (PT-SE).",
+    "Em novembro, em entrevista à Folha de S.Paulo relatada pela Gazeta, ela já tinha admitido deixar a disputa para apoiar Marinho se ele reunir mais condições de derrotar Alcolumbre. “Não vou insistir”, afirmou na ocasião. Dias antes, num evento do banco BTG Pactual, ela disse que a definição entre os dois seria feita “sem vaidades” e chamou Alcolumbre de candidato “muito forte”, segundo a Revista Oeste.",
+    "## Quem apoia Alcolumbre",
+    "O atual presidente do Senado busca mais um mandato com apoio formal de três blocos. A federação formada por União Brasil e PP anunciou o apoio no fim de outubro, quando os presidentes dos dois partidos, Antonio Rueda e Ciro Nogueira, citaram a experiência de Alcolumbre no comando do Congresso, segundo a Gazeta do Povo.",
+    "Na quinta-feira (17), o PT, em nota da bancada, e o MDB, em comunicado do líder Eduardo Braga (MDB-AM), também declararam apoio à reeleição, segundo o Estadão Conteúdo, em texto publicado pelo jornal O Liberal. O MDB afirmou que o próximo biênio impõe ao Senado “uma agenda de responsabilidade”.",
+    "A federação, porém, não vai cobrar fidelidade. Segundo reportagem do jornal O Globo de novembro, as lideranças não pretendem punir quem votar em outro candidato. Segundo Tereza, em relato da Gazeta, o PP fechou questão a favor de Alcolumbre, mas o presidente do partido, Ciro Nogueira, liberou os senadores para votar em outros nomes.",
+    "Pela composição divulgada pelo Estadão Conteúdo, a partir de fevereiro o PT terá 10 senadores, o MDB 8, o PP 6 e o União Brasil 5. Pela conta da Nevasca, os partidos que declararam apoio a Alcolumbre somam 29 cadeiras, 12 a menos do que as 41 necessárias, e esse total inclui a própria Tereza, que é do PP. Os aliados do presidente do Senado falavam, em novembro, numa base de cerca de 37 votos que poderia chegar a 48 até fevereiro, segundo O Globo. Nenhum desses números é um compromisso individual de voto.",
+    "## A conta de Marinho",
+    "Do outro lado, o PL tem 29 senadores e o Novo, que apoia Marinho, tem 3. Pela conta da Nevasca, são 32 votos, e faltam 9 para os 41, o mesmo cálculo publicado pelo site Mais Goiás em novembro. Marinho afirma ter mais de 40 apoios.",
+    "Em 11 de dezembro, o senador Efraim Filho, da Paraíba, coordenador da campanha de Marinho, disse ao SBT News que o candidato já tem os 41 votos necessários e é o que reúne mais apoios declarados. Efraim propôs um rodízio com Tereza: Marinho presidiria o Senado em 2027 e 2028, e ela, em 2029 e 2030. Segundo ele, as conversas definitivas devem ocorrer na primeira quinzena de janeiro.",
+    "A ex-primeira-dama e senadora eleita Michelle Bolsonaro (PL-DF), que vinha evitando se posicionar, declarou apoio a Marinho no Instagram na semana passada e disse que sua preferência inicial era outra, segundo a Gazeta do Povo. Em entrevista ao g1, Tereza disse que Michelle tem se dedicado a trazer mulheres para a política.",
+    "Como a votação é secreta, as listas das campanhas não podem ser conferidas, e um senador pode, em tese, prometer voto a mais de um candidato. As reportagens publicadas no fim de semana não trazem declarações de Alcolumbre nem de Marinho sobre a entrevista de Tereza.",
+    "## O que está em jogo",
+    "Na entrevista, Tereza também foi questionada sobre pedidos de impeachment de ministros do Supremo Tribunal Federal (STF). Disse que a escolha do que vai à votação é prerrogativa do presidente do Senado e que o tema não pode ser tratado como “uma decisão leviana”, segundo a Gazeta. Sobre o caso do Banco Master, afirmou que é preciso investigar.",
+    "A disputa também passa pela distribuição de espaços no Senado. Como A Nevasca informou no domingo (20), Alcolumbre ainda não respondeu aos pedidos de gabinete e de apartamento funcional do senador eleito Deltan Dallagnol (Novo-PR), que apoia Marinho, e pretende usar o recesso para buscar votos de senadores da direita.",
+    "As votações do Senado em 2026 terminam na terça-feira (22). Depois do recesso, a nova legislatura começa em 1º de fevereiro, com a posse dos senadores eleitos em outubro e a eleição da nova Mesa."
+   ],
+   "fontes": [
+    {
+     "nome": "Gazeta do Povo",
+     "url": "https://www.gazetadopovo.com.br/republica/tereza-cristina-aposta-em-votos-da-esquerda-para-superar-direita-raiz-na-disputa-pelo-senado/"
+    },
+    {
+     "nome": "Estadão Conteúdo, via O Liberal",
+     "url": "https://www.oliberal.com/politica/pt-e-mdb-declaram-apoio-a-reeleicao-de-alcolumbre-para-a-presidencia-do-senado-1.1205195"
+    },
+    {
+     "nome": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/campanha-de-marinho-diz-ter-41-votos-e-quer-revezar-presidencia-com-tereza"
+    },
+    {
+     "nome": "Revista Oeste",
+     "url": "https://revistaoeste.com/politica/tereza-cristina-diz-que-disputa-com-marinho-sera-sem-vaidades/"
+    },
+    {
+     "nome": "Gazeta do Povo",
+     "url": "https://www.gazetadopovo.com.br/republica/tereza-cristina-diz-aceitar-votos-do-pt-para-a-presidencia-do-senado/"
+    },
+    {
+     "nome": "Times Brasil",
+     "url": "https://timesbrasil.com.br/brasil/tereza-cristina-defende-dialogo-com-lula-e-diz-que-flavio-bolsonaro-dificilmente-liderara-oposicao-a-distancia/"
+    },
+    {
+     "nome": "Gazeta do Povo",
+     "url": "https://www.gazetadopovo.com.br/republica/tereza-cristina-admite-deixar-disputa-pelo-senado-para-apoiar-rogerio-marinho/"
+    },
+    {
+     "nome": "Gazeta do Povo",
+     "url": "https://www.gazetadopovo.com.br/republica/tereza-cristina-critica-apoio-uniao-brasil-pp-reeleicao-alcolumbre/"
+    },
+    {
+     "nome": "Gazeta do Povo",
+     "url": "https://www.gazetadopovo.com.br/republica/michelle-bolsonaro-define-rumos-da-direita-na-disputa-pela-presidencia-do-senado/"
+    },
+    {
+     "nome": "O Globo, via Folha de Pernambuco",
+     "url": "https://www.folhape.com.br/politica/disputa-entre-alcolumbre-marinho-e-tereza-pelo-senado-expoe/523646/"
+    },
+    {
+     "nome": "Mais Goiás",
+     "url": "https://www.maisgoias.com.br/politica/senado-alcolumbre-chega-a-48-votos-marinho-teme-dissidencias-e-tereza-desafia-partido/"
+    }
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "Bancadas do Senado a partir de fevereiro",
+    "subtitulo": "Senadores por partido; são precisos 41 votos para vencer no primeiro turno",
+    "casas": 0,
+    "dados": [
+     {
+      "rotulo": "PL",
+      "valor": 29,
+      "destaque": true
+     },
+     {
+      "rotulo": "PT",
+      "valor": 10
+     },
+     {
+      "rotulo": "MDB",
+      "valor": 8
+     },
+     {
+      "rotulo": "PP",
+      "valor": 6
+     },
+     {
+      "rotulo": "Republicanos",
+      "valor": 5
+     },
+     {
+      "rotulo": "União Brasil",
+      "valor": 5
+     },
+     {
+      "rotulo": "PSB",
+      "valor": 4
+     },
+     {
+      "rotulo": "PSD",
+      "valor": 4
+     },
+     {
+      "rotulo": "Novo",
+      "valor": 3
+     },
+     {
+      "rotulo": "Podemos",
+      "valor": 2
+     },
+     {
+      "rotulo": "PSDB",
+      "valor": 2
+     },
+     {
+      "rotulo": "Rede",
+      "valor": 1
+     },
+     {
+      "rotulo": "PDT",
+      "valor": 1
+     },
+     {
+      "rotulo": "Sem partido",
+      "valor": 1
+     }
+    ],
+    "fonte": {
+     "nome": "Estadão Conteúdo, via O Liberal",
+     "url": "https://www.oliberal.com/politica/pt-e-mdb-declaram-apoio-a-reeleicao-de-alcolumbre-para-a-presidencia-do-senado-1.1205195"
+    }
+   },
+   "imagem": {
+    "arquivo": "img/ed-2026-12-20/politica-4.jpg",
+    "legenda": "Davi Alcolumbre (sentado) no plenário do Senado, em 1º de setembro de 2026, em foto de arquivo.",
+    "credito": "Ton Molina/Agência Senado",
+    "origem": "https://commons.wikimedia.org/wiki/File:Plen%C3%A1rio_do_Senado_01.09.26.jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rotuloLicenca": "CC BY-SA 4.0"
+   }
+  }
+ ],
+ "mundo": [
+  {
+   "secao": "Cuba",
+   "titulo": "Díaz-Canel diz que EUA não têm base para invadir Cuba; Rubio fala em processo, e Waltz diz que ação \"não é só militar\"",
+   "linhaFina": "No fim de semana, Washington e Havana trocaram recados: o embaixador americano na ONU citou a captura de Maduro como precedente, e a embaixada da China prometeu proteger empresas chinesas punidas por sanções",
+   "resumo": "O presidente cubano, Miguel Díaz-Canel, disse no sábado que os Estados Unidos não têm justificativa para invadir a ilha. Marco Rubio respondeu que a mudança em Cuba será um processo, mas que Washington quer acelerá-la. Em entrevista divulgada no fim de semana, Mike Waltz, embaixador americano na ONU, citou a captura de Maduro e disse que a ação possível não é só militar.",
+   "porQueImporta": "As falas do fim de semana mostram as duas linhas que Washington mantém abertas: pressão econômica contínua, nas palavras de Rubio, e uma via judicial e militar, nas de Waltz, que usa o processo contra Raúl Castro como base. Havana responde com preparo militar e oferta de diálogo, mas exclui qualquer conversa que envolva abrir mão do socialismo. A decisão, segundo Waltz, é de Trump.",
+   "texto": [
+    "O presidente de Cuba, Miguel Díaz-Canel, disse no sábado (19) que os Estados Unidos não têm fundamento para invadir a ilha. No mesmo dia, o secretário de Estado americano, Marco Rubio, afirmou que a mudança em Cuba levará tempo. Em entrevista divulgada no fim de semana, o embaixador dos EUA na ONU, Mike Waltz, disse que uma ação contra Havana pode não ser só militar.",
+    "As declarações são o fato novo de um fim de semana de recados cruzados. Na sexta-feira (18), o presidente Donald Trump tinha dito que algo muito dramático e positivo aconteceria em Cuba em menos de dois anos, e a rede CNN relatou que o Pentágono faz planejamento de alto nível para uma possível operação na ilha, sem objetivo nem data definidos, como A Nevasca noticiou no domingo (20). Nenhuma das falas deste fim de semana anunciou decisão: Waltz deixou claro que a palavra final é de Trump.",
+    "## O que disse Havana",
+    "Díaz-Canel falou no encerramento da oitava sessão ordinária da Assembleia Nacional do Poder Popular, o Parlamento cubano, em Havana. Segundo a agência turca Anadolu, ele afirmou que Cuba não é ameaça para ninguém e que uma intervenção seria completamente ilegal e deveria ser tratada como crime contra a humanidade.",
+    "O presidente cubano também disse que o país não procura confronto com os Estados Unidos. Segundo o site CiberCuba, ele confirmou que houve comunicação direta com o governo americano neste ano e afirmou acreditar que é possível chegar a um entendimento. A condição, pelo mesmo relato, é que a ilha não tenha de renunciar às suas \"prerrogativas soberanas\", à revolução e ao socialismo.",
+    "Ao mesmo tempo, Díaz-Canel disse que a preparação militar é intensa. Segundo a rede Al Jazeera, ele afirmou que haveria um \"inferno na Terra\" se Washington tentasse uma invasão. O presidente cubano atribuiu as ameaças a um grupo que chamou de mafioso, baseado no sul da Flórida, e disse que a imprensa americana trava uma guerra de informação ao tratar a intervenção como iminente, de acordo com a Anadolu.",
+    "No domingo, o embaixador de Cuba na ONU, Ernesto Soberón Guzmán, deu entrevista à Fox News. Segundo a Al Jazeera, ele disse que a prioridade de Havana não é um confronto militar com os Estados Unidos e que o país está pronto para dialogar em pé de igualdade, com respeito à soberania. Soberón também negou que dirigentes cubanos estejam estudando o exílio, hipótese levantada pelo jornal The New York Times no dia 11.",
+    "## Rubio: processo, não evento",
+    "Rubio falou no sábado ao programa \"My View with Lara Trump\", da Fox News. Segundo o site da emissora, ele disse que a mudança em Cuba não virá da noite para o dia e que será um processo, e não um evento isolado. Rubio já tinha usado a mesma formulação no dia 9.",
+    "O secretário de Estado, filho de cubanos, comparou a ilha à Venezuela. Pelo relato da Fox News, ele disse que, ao contrário do regime venezuelano, o cubano está no poder há 60 ou 70 anos, motivo pelo qual a transição demoraria mais. Também chamou Cuba de Estado falido e disse que a pergunta é se o país vai mudar agora ou depois de sofrer \"mais cinco anos\".",
+    "Segundo o CiberCuba, Rubio descreveu o modelo cubano como um sistema que mantém a população dependente do Estado, com o suficiente para não passar fome. Disse que o desafio de Washington é convencer ou obrigar os dirigentes a permitir que os cubanos tenham negócios próprios e ganhem a vida sem essa dependência. Afirmou ainda que os Estados Unidos farão tudo o que puderem para acelerar a mudança, sem detalhar medidas.",
+    "A entrevista veio um dia depois de o Departamento de Estado anunciar sanções contra cinco pessoas e 11 entidades ligadas à economia cubana, segundo a Fox News.",
+    "## Waltz e o precedente de Maduro",
+    "Waltz falou na sede da ONU, em Nova York, ao analista de segurança nacional da CBS News Aaron MacLean, para o podcast \"School of War\", com estreia prevista para segunda-feira (21). Segundo a reportagem da CBS, reproduzida pelo site NewsBeep, Waltz está encerrando o mandato de embaixador. Perguntado sobre uma ação militar, respondeu que \"não é só ação militar\".",
+    "A frase se refere à via judicial. Segundo o site CubaHeadlines, Waltz sugeriu que Washington pode usar uma justificativa legal parecida com a usada na Venezuela: a denúncia federal contra Raúl Castro, divulgada em maio, pela derrubada de dois aviões do grupo de exilados Irmãos ao Resgate em 1996, que matou quatro pessoas. Cuba diz que os aviões foram abatidos em legítima defesa. Na época, o então procurador-geral interino, Todd Blanche, disse que a denúncia não era encenação.",
+    "Waltz comparou o caso ao de Nicolás Maduro, capturado em Caracas em janeiro por forças especiais americanas e levado a Nova York, onde responde a acusações de narcotráfico e porte de armas. Maduro se declarou inocente e pede o arquivamento do processo alegando imunidade de chefe de Estado, segundo a CBS. O embaixador disse que tudo estaria dentro da lei americana e do direito internacional e que, se Trump decidir agir, os cubanos ficarão em situação muito melhor. Ele não disse que uma ação é iminente e afirmou que o governo vai continuar a apertar as sanções.",
+    "## A China entra na disputa",
+    "As sanções de sexta atingiram também interesses chineses. Entre os alvos está a Sumai, empresa criada em janeiro de 2025 pela cubana Albus e pela chinesa Hangzhou Iunke, que vende painéis solares chineses em Havana, Holguín e Camagüey, segundo o CiberCuba. O Escritório de Controle de Ativos Estrangeiros (Ofac), do Tesouro americano, acusa o governo cubano de usar os produtos para contornar as restrições americanas na área de energia.",
+    "No sábado, a embaixada da China em Havana divulgou nota contra a medida, também publicada no X pelo embaixador Hua Xin. Pelo relato do CiberCuba, Pequim pediu a suspensão imediata das sanções, chamou-as de punição coletiva aos cubanos e disse que tomará todas as medidas necessárias para proteger os direitos e interesses das empresas chinesas. A nota não disse quais seriam essas medidas.",
+    "## Combustível e preparação militar",
+    "A nova rodada de pressão econômica começou em janeiro, semanas depois da captura de Maduro, que era o principal fornecedor de petróleo da ilha. Uma ordem executiva de Trump ameaçou com tarifas os países que vendessem petróleo a Cuba. Segundo o CiberCuba, as importações de energia da ilha caíram entre 80% e 90%. A Cepal, comissão da ONU para a América Latina, projeta queda de 11,5% do PIB cubano em 2026 e de mais 5,2% em 2027, de acordo com o mesmo site.",
+    "Do lado militar, a revista Newsweek relatou que o chefe do Estado-Maior cubano, general Roberto Legrá Sotolongo, informou ao Parlamento na quinta-feira (17) que as tropas reforçaram a prontidão, com mais treinamento para reservistas e milícias, incluindo atiradores de elite e unidades de lançadores de foguetes. Segundo a revista, Cuba tem de 45 mil a 50 mil militares na ativa e diz contar com mais de um milhão de reservistas e milicianos, com equipamento antigo.",
+    "Do lado americano, redes dos Estados Unidos relataram na semana passada o plano de enviar centenas de militares a Guantánamo para treinamento. Um funcionário do Pentágono disse à Newsweek que os deslocamentos são treinamento de rotina. Consultado pela Al Jazeera, o Pentágono não negou o reforço. Mark Cancian, do centro de estudos CSIS, disse à Newsweek que uma invasão terrestre é muito improvável e que o passo mais provável é um bloqueio de petróleo.",
+    "## Os presos e o Vaticano",
+    "Na terça-feira (15), o governo cubano anunciou o indulto a 709 presos antes do Natal e associou a decisão às relações com a Santa Sé e à comunicação com o papa Leão XIV, segundo o jornal oficial Granma, citado pela Gazeta do Povo e pela Telemundo. É o terceiro processo de libertações de 2026. O governo não disse quantos dos beneficiados são presos políticos. O Observatório Cubano de Direitos Humanos informou ter recebido relatos de libertação de presos políticos e de consciência e voltou a pedir a soltura imediata de todos eles. As reportagens consultadas não trazem declaração do papa ou do Vaticano sobre o indulto.",
+    "## O que vem a seguir",
+    "A entrevista completa de Waltz vai ao ar nesta segunda-feira. Segundo a CBS, ainda não há confirmação pública de que Trump tenha ordenado alguma operação, e o presidente já disse em outras ocasiões que uma ação militar pode não ser necessária. Em Havana, Díaz-Canel repete que aceita conversar, desde que o socialismo fique fora da mesa."
+   ],
+   "fontes": [
+    {
+     "nome": "Fox News",
+     "url": "https://www.foxnews.com/media/rubio-calls-cuba-failed-state-says-trump-administration-push-accelerate-change"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says"
+    },
+    {
+     "nome": "Anadolu (via A News)",
+     "url": "https://www.anews.com.tr/world/2026/12/20/us-has-no-justification-for-military-intervention-in-cuba-president-diaz-canel"
+    },
+    {
+     "nome": "CBS News (via NewsBeep)",
+     "url": "https://www.newsbeep.com/852624/"
+    },
+    {
+     "nome": "CubaHeadlines (Waltz)",
+     "url": "https://www.cubaheadlines.com/articles/348639"
+    },
+    {
+     "nome": "CubaHeadlines (Rubio)",
+     "url": "https://www.cubaheadlines.com/articles/348727"
+    },
+    {
+     "nome": "CiberCuba (Díaz-Canel)",
+     "url": "https://en.cibercuba.com/noticias/2026-12-19-u1-e208512-s27061-nid348702-diaz-canel-promete-infierno-tierra-posible-agresion"
+    },
+    {
+     "nome": "CiberCuba (Rubio)",
+     "url": "https://en.cibercuba.com/noticias/2026-12-20-u1-e208512-s27061-nid348727-marco-rubio-dice-cuba-tiene-cambiar-nuestra"
+    },
+    {
+     "nome": "CiberCuba (embaixada da China)",
+     "url": "https://en.cibercuba.com/noticias/2026-12-19-u1-e129488-s27061-nid348649-embajada-china-emite-comunicado-sancion-impuesta"
+    },
+    {
+     "nome": "Newsweek (via Yahoo)",
+     "url": "https://www.yahoo.com/news/us/articles/cuba-prepares-war-us-military-201143785.html"
+    },
+    {
+     "nome": "Gazeta do Povo",
+     "url": "https://www.gazetadopovo.com.br/mundo/cuba-liberta-709-presos-no-natal-apos-dialogo-com-papa-leao-xiv/"
+    },
+    {
+     "nome": "Telemundo 51",
+     "url": "https://www.telemundo51.com/noticias/cuba/cuba-anuncia-indulto-para-mas-de-700-presos-antes-de-navidad-tras-contactos-con-el-vaticano/2861191/"
+    },
+    {
+     "nome": "Catholic World Report (EWTN)",
+     "url": "https://www.catholicworldreport.com/2026/12/16/cuban-government-to-release-hundreds-of-prisoners-by-christmas-after-dialogue-with-pope-leo-xiv/"
+    }
+   ]
+  },
+  {
+   "secao": "Ucrânia",
+   "titulo": "Rússia diz que Ucrânia lançou mais de 200 drones e mísseis contra a ponte da Crimeia, e Kiev afirma ter parado os trens",
+   "linhaFina": "Estado-Maior ucraniano diz ter atingido mais de 20 vezes o trecho ferroviário, única ligação que restava; Moscou suspende trens locais e abre inquérito por terrorismo, a quatro dias da trégua de Natal",
+   "resumo": "O líder da Crimeia nomeado por Moscou disse que a Ucrânia lançou mais de 200 drones e mísseis contra a ponte que liga a península à Rússia, no domingo. Kiev afirma ter atingido mais de 20 vezes o trecho ferroviário e parado todo o transporte para a Crimeia. Um vice-premiê russo disse, segundo a TASS, que a ferrovia não foi danificada.",
+   "porQueImporta": "A estrada da ponte está interditada desde 16 de novembro, segundo a TASS, e a ferrovia passou a ser a única ligação direta da Crimeia com a Rússia por ela. Se a versão ucraniana se confirmar, Moscou fica dependente da balsa e das rotas por terra no sul da Ucrânia ocupada. O ataque ocorreu quatro dias antes da trégua de Natal mediada por Washington.",
+   "texto": [
+    "A Ucrânia lançou mais de 200 drones e mísseis contra a ponte da Crimeia no domingo (20), segundo Sergei Aksyonov, chefe da península instalado pela Rússia. O tráfego na ponte foi suspenso, de acordo com ele.",
+    "O tamanho do dano ainda é disputado. O Estado-Maior das Forças Armadas da Ucrânia afirma ter atingido o trecho ferroviário mais de 20 vezes e diz que todas as ligações de transporte com a Crimeia ocupada estão paradas. Moscou não confirmou esse relato, e nenhuma das versões foi verificada de forma independente.",
+    "Aksyonov deu a informação no Telegram, segundo a agência estatal russa TASS e o canal Euronews. \"O inimigo atacou mais uma vez a ponte da Crimeia\", escreveu, de acordo com a TASS. Ele não informou danos nem vítimas, segundo o site MLQ.ai, que reuniu relatos da TASS, do Kyiv Independent e de redes americanas. O número de mais de 200 aparelhos é do lado russo e não foi confirmado por Kiev.",
+    "## Trens suspensos",
+    "A Companhia Suburbana de Passageiros do Sul, que opera trens locais na região, informou que as composições entre Kerch, na Crimeia, e Taman, no lado russo do estreito, foram suspensas temporariamente, segundo a TASS. A agência registra que o trânsito de carros na ponte está interrompido desde 16 de novembro e que, desde então, os passageiros atravessam em trens locais e de longa distância. Segundo o portal ucraniano RBC-Ucrânia, a imprensa russa também relatou a suspensão dos trens de passageiros, sem prazo para a volta.",
+    "As autoridades russas abriram um processo criminal por ato de terrorismo, com base no artigo 205 do Código Penal russo, informou a TASS. A agência também publicou, entre as manchetes relacionadas, que um vice-primeiro-ministro russo disse que o trecho ferroviário não sofreu dano no ataque de domingo e que a recuperação da ponte segue o cronograma. O porta-voz do Kremlin, Dmitri Peskov, disse que a ponte é usada só para fins pacíficos, segundo outra manchete da TASS.",
+    "## A versão de Kiev",
+    "Do lado ucraniano, o Estado-Maior descreveu uma operação em várias etapas, segundo a rádio britânica LBC e o MLQ.ai. Pelo relato militar, os ataques danificaram um arco, um pilar de sustentação, uma junta da estrutura e os trilhos. A LBC registra a frase do comando segundo a qual todas as ligações de transporte com a Crimeia \"foram completamente interrompidas\".",
+    "O ministro da Defesa da Ucrânia, Yevhenii Khmara, assumiu a autoria do ataque. Segundo a LBC e o MLQ.ai, ele disse que o lugar da ponte é o fundo do Mar Negro e que o país avança de forma constante para esse objetivo.",
+    "Na véspera, o comandante das Forças de Sistemas Não Tripulados da Ucrânia, Robert Brovdi, conhecido como Magyar, disse ao Kyiv Independent que a campanha para isolar a Crimeia está em curso há seis meses, com o nome de Operação Garras do Grifo, e tem como meta desmilitarizar a península, segundo o MLQ.ai.",
+    "Durante a madrugada, canais de monitoramento no Telegram relataram explosões em Kerch, disparos intensos da defesa antiaérea e falta de luz em partes da Crimeia. O Kyiv Independent informou que não conseguiu verificar os relatos e que não estava claro se a ponte tinha sido atingida. O RBC-Ucrânia citou relatos de usuários de redes sociais sobre um ataque a um depósito de combustível perto do porto pesqueiro de Kerch, que canais russos identificaram como um terminal de transbordo de petróleo. Não houve confirmação oficial.",
+    "## A ponte e a ferrovia",
+    "A ponte tem 19 quilômetros e liga a região russa de Krasnodar à Crimeia, segundo o MLQ.ai. A península foi anexada pela Rússia em 2014. A Al Jazeera descreve a obra como uma das principais rotas de abastecimento militar russo e um símbolo da anexação.",
+    "O trecho rodoviário está interditado desde um ataque em novembro, segundo a TASS, que dá 16 de novembro como início da interdição. Desde então, a ferrovia é a ligação que resta. Segundo o site americano The War Zone, especializado em assuntos militares, as alternativas para Moscou são a balsa no estreito de Kerch e as rotas por terra em volta do mar de Azov, que já são alvo frequente de drones ucranianos. A revista avalia que o arco ferroviário é mais difícil de derrubar do que o rodoviário, porque foi feito para aguentar trens pesados.",
+    "O ataque de domingo foi o segundo em três dias. Na sexta-feira (18), a ponte já tinha sido atingida, e a circulação de trens parou por algumas horas. O vice-primeiro-ministro russo Marat Khusnullin disse naquele dia que não houve dano crítico, e o Ministério dos Transportes informou a volta dos trens, segundo o Kyiv Independent. Imagens de satélite divulgadas por um canal ucraniano no Telegram e compartilhadas pelo Centro de Comunicações Estratégicas da Ucrânia mostrariam novo dano na parte sul do arco ferroviário, segundo o The War Zone, que não conseguiu confirmar o material. Imagens de sábado (19) mostravam obras de reparo, de acordo com a Euronews.",
+    "Na mesma madrugada de sexta, o Ministério da Defesa russo disse ter interceptado 341 drones ucranianos sobre a Crimeia e outras regiões, segundo a Al Jazeera, com base nas agências AFP e Reuters. Depois dos ataques de novembro, o presidente russo, Vladimir Putin, prometeu uma resposta dura.",
+    "## Ataques russos no mesmo dia",
+    "A Rússia também atacou. Segundo a Força Aérea ucraniana, Moscou lançou 311 drones de longo alcance na madrugada de domingo, 125 deles com motor a jato; 230 foram derrubados, e houve impactos em 12 pontos, de acordo com o MLQ.ai. Autoridades regionais contaram sete mortos e pelo menos 88 feridos, entre eles quatro crianças.",
+    "Só na região de Zaporíjia, o governador Ivan Fedorov informou quatro mortos e 65 feridos e disse que as forças russas fizeram 755 ataques contra 47 localidades. O presidente da Ucrânia, Volodymyr Zelensky, escreveu no X que uma subestação atingida deixou mais de 40 mil famílias sem luz na região, segundo a Euronews.",
+    "Zelensky disse ainda que, na última semana, a Rússia lançou cerca de 2.200 drones de ataque, mais de mil bombas aéreas e 25 mísseis, incluindo balísticos, e pediu aos aliados que acelerem a entrega de mísseis de interceptação. Ele citou ataques em sete regiões durante a madrugada, contra a ferrovia em Nikopol, as comunicações móveis em Rivne e a subestação em Zaporíjia.",
+    "## Trégua a quatro dias",
+    "Os ataques ocorreram quatro dias antes da trégua de Natal acertada com mediação americana. Segundo a Al Jazeera, Rússia e Ucrânia vão observar três cessar-fogos separados, de 48 horas cada, entre 24 de dezembro e 8 de janeiro, para o Natal ocidental, o Ano Novo e o Natal ortodoxo. A primeira pausa começa à 0h01 de 24 de dezembro, no horário de Moscou, e vai até o dia 26, segundo a rede France 24, citada pelo MLQ.ai.",
+    "O Mar Negro segue fora do acordo, na versão de Moscou, apesar do pedido de Zelensky para incluí-lo, como A Nevasca noticiou no sábado (19). Segundo a LBC, o esforço americano por um acordo de paz não trouxe resultado significativo até aqui. A guerra começou com a invasão russa em fevereiro de 2022 e vai completar cinco anos. Até a noite de domingo, as reportagens consultadas não registravam reação do Kremlin à afirmação ucraniana de que o transporte para a Crimeia parou por completo."
+   ],
+   "fontes": [
+    {
+     "nome": "TASS",
+     "url": "https://tass.com/emergencies/2238431"
+    },
+    {
+     "nome": "Euronews",
+     "url": "https://www.euronews.com/2026/12/20/ukraine-launches-fresh-attack-on-crimean-bridge-russia-says"
+    },
+    {
+     "nome": "RBC-Ucrânia",
+     "url": "https://newsukraine.rbc.ua/news/russian-occupation-authorities-confirm-attack-1797750723.html"
+    },
+    {
+     "nome": "LBC",
+     "url": "https://www.lbc.co.uk/article/ukrainian-strikes-halt-crimea-bridge-traffic-5Hjdpj4_2/"
+    },
+    {
+     "nome": "MLQ.ai",
+     "url": "https://mlq.ai/news/russia-says-ukraine-fired-over-200-drones-and-missiles-at-crimean-bridge/"
+    },
+    {
+     "nome": "Kyiv Independent",
+     "url": "https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+    },
+    {
+     "nome": "The War Zone",
+     "url": "https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span"
+    }
+   ]
+  },
+  {
+   "secao": "Israel",
+   "titulo": "Ato convocado por Netanyahu em Tel Aviv deixa 43 policiais feridos e 45 presos, e Eisenkot diz que violência cruzou a linha vermelha",
+   "linhaFina": "Foi o maior e mais violento dos protestos contra o novo governo, segundo o Times of Israel; houve ataques a motoristas árabes, e o ministro Yair Golan acusa o ex-premiê de incitar a violência",
+   "resumo": "O protesto convocado por Benjamin Netanyahu em Tel Aviv, no sábado, terminou com 43 policiais feridos e 45 presos, segundo a polícia. No domingo, o primeiro-ministro Gadi Eisenkot disse que a violência cruzou uma linha vermelha e que o governo não vai permitir que ela continue. Netanyahu promete seguir nas ruas até derrubar o governo.",
+   "porQueImporta": "Eisenkot governa com minoria no Parlamento, com 54 das 120 cadeiras, e depende do apoio de fora de partidos árabes e ultraortodoxos. Netanyahu, que segue à frente do maior partido, usa justamente esse apoio árabe para contestar a legitimidade do governo. A violência nas ruas, com ataques a cidadãos árabes, pressiona os dois lados: o governo precisa conter a violência sem parecer que reprime a oposição.",
+   "texto": [
+    "Um protesto convocado pelo ex-premiê Benjamin Netanyahu em Tel Aviv deixou 43 policiais feridos e 45 presos na noite de sábado (19), segundo a polícia israelense. O balanço saiu no domingo (20), e 13 dos policiais foram levados a hospitais, informaram a Jewish Telegraphic Agency (JTA) e o site World Israel News.",
+    "Foi a segunda grande manifestação em Tel Aviv contra o governo de Gadi Eisenkot, empossado em 10 de dezembro. No sábado anterior (12), o ato da direita no mesmo local tinha deixado cinco policiais feridos e cerca de 30 presos, segundo o Jerusalem Post e o Ynet; a agência EFE, em texto publicado pela Gazeta do Povo, falou em cinco presos. Netanyahu diz que os protestos vão continuar até a queda do governo.",
+    "No domingo, na reunião do gabinete, Eisenkot afirmou que protestar é desejável numa democracia, mas que a violência precisa ser condenada. Segundo a JTA, ele disse que agredir policiais é uma linha que não pode ser cruzada e que o governo não vai permitir que isso aconteça.",
+    "## Como foi a noite",
+    "O ato tinha o lema “Lutando por nosso lar, um Estado judeu”, segundo a revista indiana The Week, e reuniu manifestantes na rua Kaplan e na avenida Begin. O World Israel News fala em dezenas de milhares de pessoas; a The Week, em milhares. A própria The Week cita o Times of Israel, para quem foi o maior e o mais violento dos atos contra o novo governo.",
+    "Segundo a polícia, manifestantes atiraram pedras contra os agentes, lançaram fogos de artifício, acenderam fogueiras na rodovia Ayalon, que corta a cidade, e incendiaram uma viatura. A polícia usou cavalaria, canhões de água e granadas de efeito moral para dispersar a multidão. As vias foram liberadas na madrugada de domingo.",
+    "O serviço de emergência Magen David Adom informou que, até a 1h, tinha levado 34 feridos a três hospitais da região, entre eles nove policiais. Três estavam em estado moderado: um jovem de 25 anos com ferimento na cabeça e dois adolescentes de 17 anos, aparentemente atingidos por fogos, de acordo com o World Israel News. O número de policiais feridos subiu ao longo da madrugada, até os 43 do balanço oficial.",
+    "A The Week relata que manifestantes pisotearam fotos de Eisenkot e gritaram “morte aos árabes”. Vídeos mostraram tentativas de agressão a motoristas árabes em Tel Aviv e no entroncamento de Karkur, no norte do país, e um motorista de ônibus foi espancado e precisou de atendimento médico. Jornalistas também foram alvo.",
+    "Houve atos em outros pontos. Na entrada de Jerusalém, manifestantes bloquearam o trânsito em intervalos. Em Bnei Dekalim, no sul, um grupo cercou por mais de três horas o carro do presidente do Knesset, o Parlamento israelense, Matan Kahana, do partido de Eisenkot, até que forças especiais o retirassem do local, segundo a JTA.",
+    "## O que disse Netanyahu",
+    "Em vídeo transmitido ao vivo para o ato, Netanyahu acusou o governo de mentira, fraude e quebra de confiança, segundo a JTA. Pela The Week, ele disse que vai lutar “no Knesset, nas ruas e em todo lugar” pela identidade e pela existência do país, e afirmou que um governo de esquerdistas e de apoiadores do terrorismo tomou o poder. Antes, ele já tinha defendido um governo sem apoio de partidos árabes, com uma “sólida maioria judaica”.",
+    "Depois do ato, segundo a JTA, Netanyahu chamou o ministro da Segurança Pública, Yair Golan, de fascista e disse que ele quer transformar a polícia na Basij, a milícia do regime iraniano. O Likud, partido de Netanyahu, acusa Golan de ter ordenado uso excessivo de força, inclusive contra menores, segundo o World Israel News.",
+    "Itamar Ben-Gvir, ex-ministro que comandava a polícia no governo anterior, foi derrubado no chão durante o ato. Ele disse que a polícia não tinha base legal para agir com tanta dureza e prometeu lutar até a queda do governo, segundo a JTA.",
+    "## A resposta do governo",
+    "Golan, líder do partido de esquerda Democratas, chamou os protestos de “intifada de Netanyahu” e acusou o ex-premiê de incitar a população contra os policiais. Segundo a The Week, ele disse que não vai deixar Netanyahu arrastar Israel para uma guerra civil por não aceitar a perda do poder, e que há uma linha clara entre protesto e linchamento. Ao World Israel News, prometeu que a polícia vai agir de forma profissional e com contenção para garantir o direito de protestar.",
+    "Na sexta-feira (18), véspera do ato, Eisenkot já tinha falado em uma campanha violenta contra os cidadãos árabes de Israel e dito que o governo não ficaria parado, segundo o Ynet. Ele afirmou que o direito de protestar não dá o direito de atacar e intimidar cidadãos.",
+    "## Uma semana de violência",
+    "O ato de sábado fechou uma semana de confrontos. Na quinta-feira (17), um protesto em Jerusalém terminou com 11 presos, suspeitos de atirar pedras em policiais, e dois jornalistas da emissora pública Kan foram agredidos, segundo a Al Jazeera. A polícia disse que manifestantes queimaram pontos de ônibus e lixeiras e danificaram três veículos, de acordo com o site JNS.",
+    "No mesmo dia, a deputada Limor Son Har-Melech, do partido de Ben-Gvir, foi derrubada por um policial e diz ter fraturado o pulso. A polícia afirmou que o agente não a reconheceu, segundo o JNS. Ben-Gvir acusou Golan de conduzir uma política que levará a derramamento de sangue.",
+    "Na mesma quinta, ministros e políticos acusaram Netanyahu e seus aliados de alimentar a violência racista contra cidadãos árabes, informou a Al Jazeera. Golan escreveu que o ex-premiê tem responsabilidade pública total pelos ataques. O prefeito de Jerusalém, Moshe Lion, que é do Likud, condenou a violência racista, e seu gabinete classificou os ataques a árabes de desumanos, segundo o Ynet. Ele mandou as escolas da cidade dedicarem a primeira aula de domingo ao tema.",
+    "Netanyahu condenou a violência em vídeo e pediu aos apoiadores que não a usassem, mas, segundo o site Al-Monitor, não citou os cidadãos árabes como principais alvos e criticou a cobertura da imprensa.",
+    "## Como Eisenkot chegou ao poder",
+    "A coalizão de direita de Netanyahu perdeu a eleição de 27 de outubro, segundo a Al Jazeera. Nenhum bloco saiu com maioria clara, e Eisenkot, ex-chefe do Estado-Maior do Exército e líder do partido Yashar, montou uma coalizão que vai do partido de esquerda Democratas, de Golan, a deputados ultraortodoxos do Judaísmo Unido da Torá.",
+    "O governo foi aprovado no Knesset em 10 de dezembro por 58 votos a 50, segundo a Gazeta do Povo, com base na agência EFE. A coalizão tem 54 das 120 cadeiras e depende do apoio externo do partido árabe Ra'am, que votou a favor sem integrar o governo, e de parte dos deputados ultraortodoxos, de acordo com a Al Jazeera. A posse encerrou o período de Netanyahu no poder, que começou em 1996, com intervalos.",
+    "Netanyahu segue no comando do Likud, o maior partido do Parlamento, e responde a processo por corrupção. Para o analista Nimrod Flaschenberg, ouvido pela Al Jazeera, o governo é vulnerável, mas ficará difícil derrubá-lo se chegar a março com o Orçamento aprovado.",
+    "## Serviço militar",
+    "Enquanto isso, o Exército voltou a pedir que o serviço militar obrigatório dos homens passe de 32 para 36 meses, segundo o Ynet. O chefe do Estado-Maior, Eyal Zamir, apresentou a necessidade ao ministro da Defesa, Avigdor Liberman, e o Exército fala na falta de 12 mil soldados, cerca de 8 mil deles de combate. Não há decisão do governo: a lei em vigor, aprovada em julho, mantém os 32 meses até junho de 2029."
+   ],
+   "fontes": [
+    {
+     "nome": "Jewish Telegraphic Agency (JTA)",
+     "url": "https://www.jta.org/2026/12/20/israel/eisenkot-condemns-violent-anti-government-protests-after-dozens-of-police-officers-injured"
+    },
+    {
+     "nome": "World Israel News",
+     "url": "https://worldisraelnews.com/45-arrested-dozens-of-cops-injured-as-police-crackdown-on-mass-anti-eisenkot-protest/"
+    },
+    {
+     "nome": "The Week",
+     "url": "https://www.theweek.in/news/middle-east/2026/12/20/dozens-injured-arrested-after-netanyahus-anti-government-rally-turns-violent-in-tel-aviv.html"
+    },
+    {
+     "nome": "Ynet (Eisenkot e a violência contra árabes)",
+     "url": "https://www.ynetnews.com/article/h1fge6zbxe"
+    },
+    {
+     "nome": "Ynet (serviço militar)",
+     "url": "https://www.ynetnews.com/article/h1lsmpxzmg"
+    },
+    {
+     "nome": "Ynet (protesto de 12/12)",
+     "url": "https://www.ynetnews.com/article/bkmbyjogxg"
+    },
+    {
+     "nome": "Al Jazeera (18/12)",
+     "url": "https://aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent"
+    },
+    {
+     "nome": "Al Jazeera (15/12)",
+     "url": "https://aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot"
+    },
+    {
+     "nome": "Al-Monitor",
+     "url": "https://al-monitor.com/originals/2026/12/israels-eisenkot-urges-calm-after-violent-protests"
+    },
+    {
+     "nome": "JNS",
+     "url": "https://www.jns.org/news/israel-news/protests-against-eisenkot-government-continue-across-israel"
+    },
+    {
+     "nome": "The Jerusalem Post",
+     "url": "https://www.jpost.com/israel-news/article-917956"
+    },
+    {
+     "nome": "Gazeta do Povo (EFE)",
+     "url": "https://www.gazetadopovo.com.br/mundo/policia-prende-cinco-em-protesto-da-direita-contra-governo-eisenkot-em-tel-aviv/"
+    },
+    {
+     "nome": "SpaceMoney",
+     "url": "https://www.spacemoney.com.br/economia/exterior/protesto-direita-tel-aviv-governo-eisenkot/"
+    }
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "O saldo do ato de sábado em Tel Aviv",
+    "subtitulo": "Balanço da polícia israelense divulgado no domingo (20)",
+    "prefixo": "",
+    "sufixo": "",
+    "casas": 0,
+    "dados": [
+     {
+      "rotulo": "Policiais feridos",
+      "valor": 43,
+      "destaque": true
+     },
+     {
+      "rotulo": "Policiais hospitalizados",
+      "valor": 13
+     },
+     {
+      "rotulo": "Presos",
+      "valor": 45
+     }
+    ],
+    "fonte": {
+     "nome": "Polícia de Israel, via Jerusalem Post e World Israel News",
+     "url": "https://worldisraelnews.com/45-arrested-dozens-of-cops-injured-as-police-crackdown-on-mass-anti-eisenkot-protest/"
+    }
+   },
+   "imagem": {
+    "arquivo": "img/ed-2026-12-16/mundo-3.jpg",
+    "legenda": "Gadi Eisenkot em retrato divulgado por sua assessoria, em foto de arquivo de 7 de junho de 2026.",
+    "credito": "Yahav Trudler – Yahav Studio",
+    "origem": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2.jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "rotuloLicenca": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "secao": "EUA",
+   "titulo": "Câmara dos EUA rejeita lei de Defesa de US$ 1,15 trilhão por 216 a 205, e democratas exigem freio à guerra com o Irã",
+   "linhaFina": "Se nada for aprovado até 3 de janeiro, será a primeira vez em 65 anos que um Congresso termina sem a lei; aumento dos militares e obras ficam em espera, e o novo Congresso, de maioria democrata, pode votá-la em janeiro",
+   "resumo": "A Câmara dos Estados Unidos rejeitou por 216 a 205 a lei anual de Defesa, de 1,15 trilhão de dólares. Os democratas querem limites à guerra com o Irã, e 15 republicanos também votaram contra. Sem a lei, o aumento dos militares fica em espera. O texto deve voltar em janeiro, com o novo Congresso.",
+   "porQueImporta": "A lei não paga as contas do Pentágono, que seguem garantidas por outro projeto, mas define o aumento dos soldados, bônus, obras e regras de compras. O impasse mostra que a guerra com o Irã virou o principal ponto de choque entre a Casa Branca e os democratas, que assumem as duas Casas em 3 de janeiro e terão a lei nas mãos.",
+   "texto": [
+    "A Câmara dos Estados Unidos rejeitou por 216 votos a 205 a lei anual de autorização da Defesa, a NDAA, que prevê US$ 1,15 trilhão para o setor militar. A votação foi na noite de quarta-feira (16), e até domingo (20) as reportagens lidas pela Nevasca não registravam nova tentativa de votação.",
+    "Foi a terceira derrota do projeto na Câmara em dezembro, segundo a Al Jazeera e a revista Roll Call. Sem acordo até a troca de legislatura, em 3 de janeiro, será a primeira vez em 65 anos que um Congresso americano termina sem aprovar a lei, de acordo com a agência Reuters. Os democratas, que assumem o controle das duas Casas nessa data, dizem que vão aprovar uma nova versão.",
+    "A oposição foi liderada pelos democratas, que se recusam a aprovar o texto sem limites à guerra com o Irã, iniciada por Donald Trump ao lado de Israel em 28 de fevereiro, sem autorização do Congresso, segundo a Reuters. Só quatro democratas votaram a favor. Do lado republicano, 15 deputados votaram contra, alguns por discordar do aumento de gastos com o deficit público alto.",
+    "## Como foi a votação",
+    "O projeto foi levado ao plenário por um rito sumário, chamado de suspensão das regras, que proíbe emendas e exige dois terços dos votos. O texto não alcançou nem a maioria simples, segundo a Roll Call. A Roll Call registra ainda o voto a favor do deputado independente Kevin Kiley, da Califórnia.",
+    "Antes disso, a Câmara já tinha derrubado as regras de votação do projeto duas vezes. Na terça-feira (15), a votação de procedimento terminou em 212 a 216, com quatro republicanos ao lado de todos os democratas presentes, segundo a rede ABC. A primeira derrota tinha sido em 10 de dezembro, de acordo com a Roll Call. Os republicanos têm maioria apertada na Casa, de 218 a 213, segundo a Reuters.",
+    "No Senado, a lei também está parada. Em 14 de julho, os democratas barraram a abertura do debate: a votação ficou em 50 a 46, abaixo dos 60 votos necessários, segundo o site The Hill e a rede CBS. Nas matérias lidas pela Nevasca, publicadas até quinta-feira (17), não há registro de nova votação no Senado em dezembro. O líder da maioria, o republicano John Thune, disse que aprovar o texto exigiria mudanças importantes e que a Casa Branca teria de concordar com algumas coisas, segundo a Roll Call.",
+    "## Quem votou contra e por quê",
+    "O democrata Adam Smith, que vai presidir a Comissão das Forças Armadas da Câmara a partir de janeiro, citou a guerra com o Irã, os ataques a barcos suspeitos de levar drogas nas Américas e a demissão de oficiais de alto escalão. Segundo a Roll Call, ele disse que, sob o secretário de Defesa, Pete Hegseth, o Congresso deveria apenas “assinar o cheque”.",
+    "No Senado, o democrata Tim Kaine, da Virgínia, disse que não vota em uma NDAA sem restrições à guerra, segundo a Roll Call. Ao jornal Deseret News, ele afirmou que democratas e Casa Branca concordavam em limitar os gastos, mas não nos valores. Segundo relatos citados pelo mesmo jornal, Trump sinalizou que vetaria qualquer versão da lei que restringisse o dinheiro para a guerra.",
+    "Entre os republicanos, as razões variaram. O deputado Tim Burchett, do Tennessee, que votou contra as regras de votação, reclamou que recebeu um projeto de 4.110 páginas com 12 horas para ler, segundo o jornal militar Stars and Stripes, e citou à Al Jazeera os US$ 800 milhões previstos para a Ucrânia. A deputada Victoria Spartz votou contra porque, segundo a Al Jazeera, foi retirado do texto um trecho que devolvia aposentadorias a ex-funcionários da fabricante de autopeças Delphi.",
+    "O presidente da Comissão das Forças Armadas, o republicano Mike Rogers, do Alabama, culpou os democratas e “vários” republicanos e chamou a derrota de antipatriótica e sem precedentes, segundo a ABC.",
+    "## O que acontece com os militares",
+    "A NDAA autoriza programas, mas não libera dinheiro; o orçamento do Pentágono depende de outra lei, de apropriações. Por isso, o Departamento de Defesa não vai parar, segundo a Reuters. Os democratas ajudaram a aprovar uma lei provisória que financia o governo até março de 2027 e evita a paralisação, de acordo com a revista Reason.",
+    "O que fica em espera é o que só a NDAA autoriza. Segundo a Reuters, o aumento salarial dos militares, as novas obras e as mudanças de regras ficam suspensos. A versão do Senado previa reajuste de 3,6% para a tropa, além de verbas para educação, moradia, saúde e creches para as famílias de militares, segundo a CBS.",
+    "Rogers listou à ABC o que deixa de vir: o aumento do adicional de risco e do auxílio-moradia e a ampliação de saúde e creches. O senador democrata Jack Reed, que vai presidir a Comissão das Forças Armadas do Senado, disse que a derrota não vai acabar com a guerra e lembrou que pagamentos especiais, bônus e obras militares dependem da lei, segundo a Roll Call. O senador republicano Roger Wicker afirmou ao Deseret News que mudanças nas regras de compras de armas só valem com a lei aprovada.",
+    "Há efeitos também para aliados. O Jerusalem Post informa que programas de cooperação com Israel, como o do sistema antimísseis Domo de Ferro e o de detecção de túneis, podem atrasar. Pela rede coreana SBS, ficam pendentes os limites à redução das tropas americanas na Coreia do Sul.",
+    "## A sequência de 65 anos",
+    "A lei é aprovada todos os anos desde 1961. A revista Reason faz uma ressalva: em seis anos (1995, 2005, 2007, 2010, 2012 e 2020), a NDAA só foi sancionada no ano seguinte. Pela leitura da revista, o fato inédito seria um Congresso que sai deixando a lei inteira para o sucessor.",
+    "O presidente da Câmara, o republicano Mike Johnson, disse que deixar de aprovar a lei pela primeira vez em 65 anos, junto com a renovação dos poderes de vigilância do governo, era algo “inimaginável” para os republicanos, segundo o Deseret News.",
+    "## Próximos passos",
+    "Johnson deixou os deputados de sobreaviso: eles podem ser chamados de volta a Washington com 72 horas de antecedência antes de 3 de janeiro, se o Senado aprovar uma versão, segundo a Roll Call e a ABC. As matérias consultadas não trazem data para essa votação.",
+    "Uma das saídas discutidas é uma lei enxuta, que apenas renove autorizações essenciais do Pentágono e garanta o aumento dos militares. Smith disse à Reuters que apoiaria essa versão, embora lamente ter chegado a esse ponto. Se nada passar até 3 de janeiro, caberá ao novo Congresso, com maioria democrata nas duas Casas, decidir se vota rapidamente uma lei reduzida ou se negocia um texto completo, segundo a Roll Call.",
+    "A deputada democrata Debbie Wasserman Schultz disse ao Jerusalem Post que os democratas vão aprovar uma lei de Defesa depois de assumir o controle em janeiro. A Nevasca noticiou em 15 de dezembro que Trump ameaçava vetar o texto se ele restringisse a guerra; até agora, nenhuma versão chegou à mesa do presidente."
+   ],
+   "fontes": [
+    {
+     "nome": "Reuters (via Cyprus Mail)",
+     "url": "https://cyprus-mail.com/2026/12/17/opposition-to-iran-war-puts-65-year-us-defence-bill-tradition-at-risk"
+    },
+    {
+     "nome": "Roll Call",
+     "url": "https://rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house"
+    },
+    {
+     "nome": "ABC News (ABC7)",
+     "url": "https://abc7news.com/story/house-fails-pass-key-annual-defense-policy-bill/20172379/"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time"
+    },
+    {
+     "nome": "Stars and Stripes",
+     "url": "https://www.stripes.com/theaters/us/2026-12-17/ndaa-iran-war-epstein-congress-house-23782938.html"
+    },
+    {
+     "nome": "Deseret News",
+     "url": "https://deseret.com/politics/2026/12/16/congress-risk-breaking-ndaa-streak"
+    },
+    {
+     "nome": "Reason",
+     "url": "https://reason.com/2026/12/16/congress-fails-to-pass-military-budget-bill/"
+    },
+    {
+     "nome": "The Jerusalem Post",
+     "url": "https://jpost.com/american-politics/article-918615"
+    },
+    {
+     "nome": "SBS News",
+     "url": "https://news.sbs.co.kr/english/endPagePrintPopup.do?news_id=N1008898186"
+    },
+    {
+     "nome": "The Hill (votação no Senado, julho)",
+     "url": "https://thehill.com/policy/defense/5967878-senate-democrats-block-ndaa/amp/"
+    },
+    {
+     "nome": "CBS News (votação no Senado, julho)",
+     "url": "https://www.cbsnews.com/news/senate-democrats-ndaa-iran/"
+    }
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "Como a Câmara votou a lei de Defesa",
+    "subtitulo": "Votação de 16 de dezembro de 2026",
+    "dados": [
+     {
+      "rotulo": "Contra",
+      "valor": 216,
+      "destaque": true
+     },
+     {
+      "rotulo": "A favor",
+      "valor": 205
+     },
+     {
+      "rotulo": "Republicanos contra",
+      "valor": 15
+     },
+     {
+      "rotulo": "Democratas a favor",
+      "valor": 4
+     }
+    ],
+    "fonte": {
+     "nome": "Reuters, via Cyprus Mail",
+     "url": "https://cyprus-mail.com/2026/12/17/opposition-to-iran-war-puts-65-year-us-defence-bill-tradition-at-risk"
+    }
+   },
+   "imagem": {
+    "arquivo": "img/ed-2026-12-18/mundo-2.jpg",
+    "legenda": "Fachada oeste do Capitólio dos Estados Unidos, em Washington, em foto de arquivo.",
+    "credito": "Architect of the Capitol/Wikimedia Commons",
+    "rotuloLicenca": "Domínio público",
+    "origem": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_West_Front_in_March.jpg"
+   }
+  }
+ ],
+ "cultura": [
+  {
+   "secao": "Games",
+   "titulo": "Irã proíbe a venda de GTA VI em lojas e sites e cita “violência intensa e realista” e nudez",
+   "linhaFina": "Decisão de comitê ligado à Procuradoria-Geral foi anunciada no sábado (19); o jogo segue à venda nas lojas digitais dos consoles, e o Iraque já tinha vetado o título em 9 de dezembro",
+   "resumo": "O Irã proibiu a venda de GTA VI em lojas físicas e sites do país. O órgão que regula os games citou violência intensa e realista, nudez e relacionamentos não convencionais. O jogo continua disponível nas lojas digitais dos consoles, e o Iraque já tinha tomado medida parecida.",
+   "porQueImporta": "O Irã se junta ao Iraque, que barrou o jogo em 9 de dezembro, enquanto Jordânia e Egito estudam medidas. A proibição alcança o comércio local, mas não as lojas digitais internacionais dos consoles, o que, segundo a Exame e o InfoMoney, pode dificultar o cumprimento.",
+   "texto": [
+    "O Irã proibiu a venda de Grand Theft Auto VI em lojas físicas e sites do país. O anúncio foi feito no sábado (19) pela Fundação Nacional de Jogos de Computador, órgão que regula o setor de games iraniano.",
+    "A proibição alcança o comércio dentro do Irã, mas o jogo continua à venda nas lojas digitais internacionais acessadas pelos próprios consoles, segundo a Exame e o InfoMoney. As reportagens não informam como o governo pretende fiscalizar essas compras.",
+    "## Quem decidiu e por quê",
+    "Quem anunciou a medida foi Reza Ahmadi, vice-diretor de supervisão da fundação. Segundo ele, a decisão partiu do Comitê para a Determinação de Instâncias de Conteúdo Criminoso, ligado à Procuradoria-Geral do Irã. De acordo com o InfoMoney, que publicou o caso com informações da agência AFP, esse comitê responde por boa parte da censura à internet no país.",
+    "Ahmadi afirmou que, por decisão do comitê, \"o lançamento e a publicação deste jogo em sites e estabelecimentos comerciais estão proibidos\", segundo a Exame. Na justificativa, disse que o jogo traz de forma recorrente \"violência intensa e realista\", além de nudez, conteúdo sexual, uso de álcool e drogas e cenas de atividade criminosa.",
+    "O vice-diretor também citou \"relacionamentos não convencionais\" entre os motivos e afirmou que esse conteúdo não é adequado para crianças e adolescentes, de acordo com o InfoMoney. Ele mencionou ainda que outros países aplicam restrições de idade ao jogo.",
+    "Segundo o InfoMoney, a fundação disse que vai trabalhar com os varejistas para reduzir o impacto econômico da proibição sobre as lojas. O texto não detalha que tipo de ajuda será oferecida.",
+    "## A ordem que veio antes",
+    "A decisão nacional foi precedida por uma medida regional. Na quinta-feira (17), o procurador da província de Kerman, no sudeste do país, Mehdi Bakhshi, mandou a polícia monitorar lojas de videogame e agir contra quem vendesse a Ultimate Edition do jogo para PlayStation 5.",
+    "Segundo o site Caspian Post, que citou a emissora Iran International, o procurador se baseou numa orientação da fundação para suspender as vendas dessa edição. O caso foi encaminhado à polícia de inteligência e segurança pública da província. A Al-Monitor, com base na AFP, também registrou a ordem de Kerman, sem informar se valeria para o resto do país.",
+    "Até a sexta-feira (18), não havia proibição oficial em Teerã. Hamed Azizi, gerente de um café de jogos na capital, disse à AFP que não tinha recebido nenhuma ordem para barrar o jogo, segundo a Euronews em persa. Mesmo assim, ele não permite GTA VI no estabelecimento e chamou o título de \"genuinamente um jogo para maiores de 18 anos\", de acordo com a Al-Monitor.",
+    "A Euronews registrou ainda que a agência Tasnim, próxima da Guarda Revolucionária, já tinha alertado para o conteúdo violento e adulto do jogo. A Tasnim citou a classificação M, para maiores de 17 anos, dada nos Estados Unidos pela ESRB, entidade que classifica os games por idade.",
+    "Depois da ordem de Kerman, algumas lojas virtuais de jogos no Irã foram bloqueadas e outras retiraram o título de seus sites, segundo relatos reunidos pelo InfoMoney.",
+    "## Um jogo popular no país",
+    "O Irã tem pelo menos 29 milhões de jogadores, cerca de um terço da população, segundo a agência oficial IRNA, citada pela Euronews e pela Al-Monitor. GTA e Call of Duty estão entre os títulos mais populares, de acordo com a AFP.",
+    "Uma pesquisa da própria fundação, referente ao ano iraniano encerrado em março de 2024, colocou GTA em terceiro lugar entre os jogos preferidos de quem joga no computador e no console, atrás dos jogos de futebol e de Call of Duty. Um levantamento do portal Namafar feito em novembro contou quase 238 milhões de visualizações de vídeos sobre GTA no Aparat, plataforma iraniana de vídeos. Os dois dados são do InfoMoney.",
+    "Os jogadores iranianos vinham comprando o jogo desde o lançamento por cerca de US$ 100 a cópia, segundo a Exame. A Al-Monitor informa que esse valor supera um salário mínimo mensal no Irã, onde o rial bateu recordes de baixa durante o bloqueio americano aos portos do país.",
+    "PlayStation e Xbox são bloqueados no Irã por causa das sanções, de acordo com a Al-Monitor. Um jogador ouvido pela publicação disse ter levado dez dias para baixar o jogo; a reportagem não explica por qual meio.",
+    "## Precedentes no Irã",
+    "Não é a primeira vez que o país barra um jogo. Em 2011, o Irã proibiu Battlefield 3, que mostrava soldados americanos em combate em Teerã, segundo a BBC, citada pela Exame.",
+    "O antecessor também foi proibido. GTA V foi vetado por cenas de nudez e relações sexuais, violência explícita, uso de drogas e cultura de gangues, segundo a revista iraniana Donya-ye Bazi, citada pela Al-Monitor. A publicação diz ainda que as autoridades já haviam barrado a série antes por preocupação com a influência cultural do Ocidente.",
+    "## Outros países da região",
+    "O Iraque tomou medida semelhante na quarta-feira, 9 de dezembro. A Comissão de Comunicações e Mídia, órgão regulador iraquiano, proibiu a venda e a distribuição do jogo e fixou multa de 30 milhões de dinares, cerca de US$ 20 mil, para cada infração, segundo o jornal The National, de Abu Dhabi, e a Al Jazeera.",
+    "A comissão iraquiana disse que pretende proteger a sociedade, \"particularmente as crianças\", de conteúdo digital nocivo, de acordo com a Al Jazeera. Também afirmou que procuraria a Rockstar Games para interromper as vendas no país.",
+    "Na Jordânia, a comissão reguladora de telecomunicações trabalha num bloqueio formal, segundo o The National. No Egito, uma comissão do Parlamento recomendou medidas legais para barrar o jogo enquanto os reguladores de mídia analisam o conteúdo.",
+    "Outros países escolheram caminhos diferentes. Os Emirados Árabes Unidos não proibiram o jogo, mas o classificaram para maiores de 21 anos e divulgaram orientações aos pais. Em Catar, Kuwait, Bahrein, Omã e Líbano, o jogo não aparece nas lojas do PlayStation, mas não houve proibição formal, segundo o The National. Na Arábia Saudita, não foi anunciado veto.",
+    "Fora do Oriente Médio, o Japão não proibiu o jogo, mas censura cenas de nudez e violência, segundo a Al Jazeera, com base no site Video Games Chronicle. Na China, o jogo foi banido das principais plataformas de transmissão ao vivo, como A Nevasca registrou em 18 de dezembro.",
+    "## O tamanho do lançamento",
+    "GTA VI foi lançado em 19 de novembro para PlayStation 5 e Xbox Series. O jogo é da Rockstar Games, que pertence à Take-Two Interactive. Segundo a Rockstar, citada pelo InfoMoney, as vendas no varejo chegaram a US$ 3,79 bilhões nas primeiras 24 horas, depois de US$ 1,65 bilhão em pré-vendas.",
+    "Nos Estados Unidos, foi a maior estreia de um videogame já registrada em valor de vendas, segundo a consultoria Circana, como esta edição mostrou em 18 de dezembro. A versão para computador ainda não tem data.",
+    "## O que falta saber",
+    "Nem a fundação nem o comitê informaram, segundo as reportagens, como pretendem impedir as compras feitas diretamente nas lojas digitais dos consoles. As reportagens consultadas não trazem comentário da Rockstar ou da Take-Two sobre a proibição iraniana."
+   ],
+   "fontes": [
+    {
+     "nome": "InfoMoney (com AFP)",
+     "url": "https://www.infomoney.com.br/mundo/ira-proibe-venda-de-gta-6-por-violencia-nudez-e-relacionamentos-nao-convencionais/"
+    },
+    {
+     "nome": "Exame",
+     "url": "https://exame.com/mundo/gta-vi-ira-proibe-venda-do-jogo-por-conter-violencia-intensa-e-realista/"
+    },
+    {
+     "nome": "Al-Monitor (com AFP)",
+     "url": "https://al-monitor.com/originals/2026/12/break-everything-gta-gives-iranian-gamers-respite-war"
+    },
+    {
+     "nome": "Euronews em persa",
+     "url": "https://parsi.euronews.com/2026/12/18/tehran-gaming-cafe-bars-gta-vi-with-no-official-ban-as-iran-gamers-face-high-inflation"
+    },
+    {
+     "nome": "Caspian Post",
+     "url": "https://caspianpost.com/iran/iran-orders-crackdown-on-sales-of-restricted-gta-vi"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi"
+    },
+    {
+     "nome": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/09/iraq-bans-gta-6-and-threatens-30-million-dinar-fines-for-sellers/"
+    }
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "GTA VI: vendas antes e no primeiro dia",
+    "subtitulo": "Em bilhões de dólares, segundo a Rockstar",
+    "prefixo": "US$ ",
+    "sufixo": " bi",
+    "casas": 2,
+    "dados": [
+     {
+      "rotulo": "Pré-vendas",
+      "valor": 1.65
+     },
+     {
+      "rotulo": "Primeiras 24 horas",
+      "valor": 3.79,
+      "destaque": true
+     }
+    ],
+    "fonte": {
+     "nome": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/ira-proibe-venda-de-gta-6-por-violencia-nudez-e-relacionamentos-nao-convencionais/"
+    }
+   },
+   "imagem": {
+    "arquivo": "img/2026-12-05-cultura-1.jpg",
+    "legenda": "Captura de GTA VI divulgada pela Rockstar Games.",
+    "credito": "Divulgação/Rockstar Games",
+    "origem": "https://www.rockstargames.com/VI/media/screenshots",
+    "rotuloLicenca": "Material promocional oficial"
+   }
+  }
+ ],
+ "breves": [
+  {
+   "texto": "Agro. Morreu aos 95 anos o economista Eliseu Alves, um dos fundadores da Embrapa, segundo a Revista Oeste e a CNN Brasil, que noticiaram a morte no sábado (19). Ele fez parte da primeira diretoria da empresa, de 1973 a 1979, e a presidiu de 1979 a 1985.",
+   "fonte": {
+    "nome": "Revista Oeste",
+    "url": "https://revistaoeste.com/agronegocio/morre-eliseu-alves-um-dos-fundadores-da-embrapa-aos-95-anos/"
+   }
+  },
+  {
+   "texto": "Judô. Nauana Silva ganhou no sábado (19) o ouro da categoria até 70 kg no World Masters, em Duchambé, no Tajiquistão, ao vencer a russa Madina Taimazova na final. David Lima, dos 81 kg, perdeu a disputa do bronze para o belga Matthias Casse.",
+   "fonte": {
+    "nome": "CNN Brasil",
+    "url": "https://www.cnnbrasil.com.br/esportes/outros-esportes/nauana-silva-vence-russa-e-conquista-ouro-no-world-masters-de-judo/"
+   }
+  },
+  {
+   "texto": "Saúde. O Brasil teve cerca de 95,6 mil notificações de malária até 8 de dezembro e pode fechar 2026 abaixo de 100 mil casos, o menor número em 48 anos, segundo o Ministério da Saúde. Em 2025 foram cerca de 118 mil.",
+   "fonte": {
+    "nome": "SBT News",
+    "url": "https://sbtnews.sbt.com.br/noticia/saude/brasil-pode-ter-menor-numero-de-casos-de-malaria-em-48-anos"
+   }
+  },
+  {
+   "texto": "Verão. A estação começa nesta segunda-feira (21), às 17h50, e vai até 20 de março, segundo o Inmet, o Instituto Nacional de Meteorologia. A previsão é de temperaturas mais altas e chuva mais forte em grande parte do país, sobretudo no Centro-Oeste, no Sudeste e no Norte.",
+   "fonte": {
+    "nome": "Exame (com dados do Inmet)",
+    "url": "https://exame.com/brasil/verao-comeca-nesta-segunda-feira-com-calor-acima-da-media-em-quase-todo-o-pais/"
+   }
+  },
+  {
+   "texto": "Chile. O presidente José Antonio Kast fez na sexta-feira (18) a quarta reforma ministerial desde a posse, em março, a segunda em nove dias. O deputado Diego Schalper assumiu o Trabalho no lugar de Tomás Rau, que renunciou, e Ximena Rincón trocou a Energia pela Economia.",
+   "fonte": {
+    "nome": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com.br/internacional/deterioracao-da-economia-chilena-pressiona-governo-e-leva-kast-a-mudar-sua-equipe/"
+   }
+  }
+ ],
+ "paraEntender": {
+  "titulo": "As datas que vêm por aí",
+  "itens": [
+   "21 de dezembro. A Câmara analisa o texto da lei da inteligência artificial, numa sessão marcada para as 10h.",
+   "22 de dezembro. O Senado faz sessão de votações na véspera do recesso. Davi Alcolumbre quer votar a lei da inteligência artificial, se os deputados mudarem o texto.",
+   "23 de dezembro. Começa o recesso do Congresso. Até a volta, só uma comissão representativa, com poderes limitados, funciona.",
+   "24 de dezembro. Começa a primeira pausa de Natal nos combates entre Rússia e Ucrânia anunciada por Moscou. Outras duas pausas estão marcadas para o Ano Novo e o Natal ortodoxo.",
+   "5 de janeiro. Posse de Lula para o novo mandato e nomeação dos ministros.",
+   "1º de fevereiro. Tomam posse os deputados e senadores eleitos em 2026, e a Câmara e o Senado elegem seus presidentes, em voto secreto."
+  ],
+  "fontes": [
+   {
+    "nome": "Revista Oeste",
+    "url": "https://revistaoeste.com/no-ponto/senado-marca-sessao-na-semana-do-natal-e-pode-voltar-a-votar-marco-da-ia/"
+   },
+   {
+    "nome": "Revista Oeste (calendário da semana)",
+    "url": "https://revistaoeste.com/politica/votacoes-no-congresso-semana-do-natal/"
+   },
+   {
+    "nome": "Midiamax",
+    "url": "https://midiamax.com.br/politica/2026/congresso-entra-recesso-dia-23-apos-aprovacao-ajuste-fiscal/"
+   },
+   {
+    "nome": "Gazeta do Povo",
+    "url": "https://www.gazetadopovo.com.br/mundo/russia-anuncia-cessar-fogo-na-ucrania-para-natal-catolico-e-ortodoxo/"
+   },
+   {
+    "nome": "CNN Brasil",
+    "url": "https://www.cnnbrasil.com.br/politica/lula-confirma-marcio-elias-rosa-para-o-comando-do-ministerio-da-defesa/"
+   },
+   {
+    "nome": "Gazeta do Povo",
+    "url": "https://www.gazetadopovo.com.br/republica/senadores-que-expuserem-escolha-na-eleicao-para-a-presidencia-da-casa-podem-ter-voto-questionado/"
+   }
+  ]
+ },
+ "tecnologia": [
+  {
+   "secao": "Inteligência artificial",
+   "titulo": "OpenAI diz ter provado a conjectura de Beal, de prêmio de US$ 1 milhão, mas a prova escrita ainda não foi revisada",
+   "linhaFina": "Matemático do MIT confirmou que a versão em linguagem de computador passa em todas as checagens; o argumento do artigo depende de revisão humana, e o prêmio exige publicação e dois anos de exame",
+   "resumo": "A OpenAI diz que um modelo interno de inteligência artificial provou a conjectura de Beal, problema aberto desde 1993 e com prêmio de 1 milhão de dólares. Um matemático do MIT conferiu a versão formal da prova e não achou erro. O texto escrito ainda não passou por revisão independente.",
+   "porQueImporta": "É mais uma alegação, neste ano, de solução de um problema matemático com prêmio milionário, e nenhuma delas foi validada pela comunidade matemática até agora. A checagem por computador reduz a chance de erro lógico, mas não substitui a revisão por especialistas nem os prazos exigidos para o prêmio.",
+   "texto": [
+    "A OpenAI afirma que um de seus modelos de inteligência artificial, ainda não lançado, provou a conjectura de Beal. O problema matemático está aberto desde 1993 e é ligado a um prêmio de US$ 1 milhão. A alegação ainda não foi verificada de forma independente na sua forma completa.",
+    "Segundo o site The Neuron, a empresa publicou na segunda-feira (14) quatro artigos de matemática num repositório público, um deles com a suposta prova. O anúncio foi feito na terça-feira (15), segundo a agência AFP. A OpenAI não deu nome ao modelo e chama os artigos de dados brutos de pesquisa, com o aviso de que resultados sem verificação formal podem conter erros.",
+    "## O que é o problema",
+    "A conjectura foi formulada pelo banqueiro e matemático amador Andrew Beal. Ela generaliza o Último Teorema de Fermat: diz que, se a soma de duas potências inteiras, com expoentes maiores que 2, resultar em outra potência, as três bases terão um fator primo em comum.",
+    "O prêmio de US$ 1 milhão é administrado pela Sociedade Americana de Matemática (AMS, na sigla em inglês). Ele não faz parte dos sete Problemas do Milênio do Instituto Clay, segundo o The Neuron e a versão da AFP publicada pelo jornal paquistanês Dawn. Outras versões do texto da AFP, publicadas na Malásia, chamaram a conjectura de Beal de um dos Problemas do Milênio.",
+    "## O que já foi checado",
+    "A prova foi traduzida para o Lean, linguagem de computador que confere cada passo de um raciocínio matemático. O matemático Andrew Sutherland, do MIT, examinou os arquivos na terça-feira (15): segundo o The Neuron, foram mais de 176 mil linhas de código em 925 módulos, e todas as checagens passaram.",
+    "Sutherland também confirmou que o enunciado formal corresponde à versão da conjectura registrada numa biblioteca de matemática já estabelecida. Uma prova formal do Último Teorema de Fermat, entregue junto, também passou na checagem.",
+    "A ressalva veio do próprio Sutherland. Segundo a AFP, ele disse que saber se a prova é mesmo o que os artigos afirmam “é outra questão, não resolvida por essas checagens”. A documentação da OpenAI informa que a prova em Lean usa um argumento diferente do que está no artigo escrito, e esse texto ainda precisa de revisão humana.",
+    "## Regras do prêmio",
+    "Pelas regras da AMS descritas pelo The Neuron, a solução precisa sair numa publicação de matemática respeitada e revisada por especialistas. Depois disso, a comunidade tem pelo menos dois anos para examinar e aceitar o resultado, e um comitê decide se o prêmio é pago. Até quarta-feira (16), o prêmio seguia sem dono.",
+    "## As alegações anteriores",
+    "Em setembro, a OpenAI disse ter resolvido o problema de Navier-Stokes, sobre o movimento de fluidos, este sim um dos Problemas do Milênio. Segundo o site The Next Web, a empresa afirmou que cerca de 10 mil agentes de IA trabalharam por 88 horas e declarou que não pretende reivindicar o prêmio do Instituto Clay por esse resultado. Segundo o mesmo site, o ponto em discussão é que a prova inclui uma força externa aplicada ao fluido.",
+    "O resultado também gerou disputa de autoria. Segundo o site Decrypt, o matemático Tristan Buckmaster, da Universidade de Nova York, disse ter terminado com o pesquisador Levent Alpöge um trabalho relacionado antes da publicação da OpenAI. Alpöge trabalha na Anthropic, concorrente da OpenAI. No fim de novembro, ele publicou uma prova da hipótese de Riemann, outro Problema do Milênio, que também não foi verificada de forma independente, segundo a AFP.",
+    "Até hoje, o único Problema do Milênio com solução validada era a conjectura de Poincaré, provada pelo russo Grigori Perelman em 2002, lembra a AFP. Nenhum dos veículos consultados registrou manifestação do Instituto Clay ou da AMS sobre a nova alegação da OpenAI."
+   ],
+   "fontes": [
+    {
+     "nome": "Dawn (AFP)",
+     "url": "https://www.dawn.com/news/2051649"
+    },
+    {
+     "nome": "The Neuron",
+     "url": "https://www.theneuron.ai/news/openai-beal-conjecture-million-dollar-math-problem/"
+    },
+    {
+     "nome": "Malay Mail (AFP)",
+     "url": "https://www.malaymail.com/news/life/2026/12/16/openai-says-ai-cracked-beal-conjecture-one-of-seven-us1m-maths-challenges/247340"
+    },
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/openai-navier-stokes-proof-published-millennium-prize"
+    },
+    {
+     "nome": "Decrypt",
+     "url": "https://decrypt.co/378551/openai-progress-second-millennium-prize-math-problem"
+    }
+   ]
+  }
+ ],
+ "negocios": [
+  {
+   "secao": "Bancos",
+   "titulo": "Santander faz sua primeira operação com duplicata escritural na Núclea e prepara oferta no aplicativo",
+   "linhaFina": "O mercado de duplicatas movimenta cerca de R$ 10 trilhões por ano; o banco espera volume pequeno até o boleto dinâmico, que o Banco Central adiou para abril",
+   "resumo": "O Santander concluiu a primeira operação de desconto de duplicata escritural, a versão eletrônica do título que as empresas usam para antecipar vendas a prazo. O teste foi feito com ajuda de um gerente, e o banco quer levar o produto ao aplicativo. O volume deve ficar pequeno até abril, quando sai o boleto dinâmico.",
+   "porQueImporta": "A duplicata escritural muda quem enxerga os recebíveis das empresas: hoje só o banco que faz a cobrança vê o título, e com o registro eletrônico outros financiadores podem disputar a operação. A adesão é opcional no começo e passa a ser obrigatória em etapas a partir de julho de 2027, segundo a B3.",
+   "texto": [
+    "O Santander concluiu sua primeira operação de desconto de duplicata escritural. É a versão eletrônica do título de crédito que as empresas usam para receber antes o dinheiro das vendas a prazo. A informação foi publicada no domingo (20) pela Agência Estado, e reproduzida pelo Jornal do Brasil e pelo SpaceMoney.",
+    "A operação foi feita no balcão da Núclea, uma das empresas autorizadas a registrar esses títulos, e o Santander é o primeiro grande banco a operar nesse ambiente. Segundo a Agência Estado, o PicPay havia estreado no mês passado no ambiente da B3, que também registra duplicatas. O banco não informou o valor da operação nem o nome da empresa cliente.",
+    "## Teste assistido",
+    "O piloto foi feito no formato assistido, com um gerente comercial conduzindo a operação. O passo seguinte, segundo o banco, é oferecer a ferramenta no internet banking e no aplicativo, para acelerar a migração dos clientes antes dos prazos fixados pela regulação. De acordo com o SpaceMoney, o Santander diz ter redesenhado o processo numa plataforma mais simples.",
+    "Paulo Duailibi, diretor de produtos para pessoa jurídica do Santander, disse à Agência Estado que o banco precisa se posicionar agora. “As instituições que não se posicionarem dessa forma vão perder uma janela muito importante”, afirmou.",
+    "## O tamanho do mercado",
+    "O mercado de duplicatas movimenta cerca de R$ 10 trilhões por ano e está concentrado em poucas instituições, segundo a Agência Estado. Hoje, só o banco que faz a cobrança de um título consegue vê-lo. Com o registro eletrônico, as duplicatas ficam visíveis para outros financiadores, como bancos, fintechs e fundos de recebíveis.",
+    "Pelas regras de mercado descritas pela B3, quem emite a duplicata é o vendedor, quem paga é o comprador, e as escrituradoras guardam uma única versão válida de cada título. As registradoras dão transparência a quem financia a operação.",
+    "## O boleto que falta",
+    "O principal obstáculo, segundo as reportagens, é o boleto dinâmico, que troca automaticamente o beneficiário do pagamento de acordo com quem detém a duplicata naquele momento. O Banco Central adiou a entrada em produção dessa ferramenta de fevereiro para abril de 2027. Até lá, o Santander espera volume limitado, e financiadores sem acesso ao boleto dinâmico ficam fora do novo sistema.",
+    "Rodrigo Furiato, vice-presidente de Negócios da Núclea, disse que, sem uma forma eficaz de garantir que o dinheiro das duplicatas chegue com segurança ao financiador, a operação fica mais complexa. Segundo o Jornal do Brasil, a Núclea estuda alternativas, mas avalia que o mercado só ganha escala com o boleto dinâmico.",
+    "## Próximos passos",
+    "A implantação começa em janeiro, em caráter opcional. A obrigatoriedade virá em etapas a partir de meados de 2027. Pelo calendário divulgado pela B3 em novembro, os grandes emissores passam a ser obrigados em julho de 2027, as médias empresas em janeiro de 2028 e as pequenas em julho de 2028, depois de um período de produção assistida.",
+    "Segundo o Jornal do Brasil, o banco também relaciona a mudança à reforma tributária e ao pagamento dividido de impostos, o chamado split payment, que trazem novas exigências às empresas."
+   ],
+   "fontes": [
+    {
+     "nome": "A Crítica de Campo Grande (Agência Estado)",
+     "url": "https://acritica.net/economia/santander-primeira-operacao-duplicata-escritural-oferta-digital/"
+    },
+    {
+     "nome": "Jornal do Brasil",
+     "url": "https://www.jb.com.br/economia/2026/12/1061913-santander-conclui-primeira-operacao-de-desconto-de-duplicata-escritural.html"
+    },
+    {
+     "nome": "SpaceMoney",
+     "url": "https://www.spacemoney.com.br/credito/santander-duplicata-escritural-oferta-digital"
+    },
+    {
+     "nome": "B3",
+     "url": "https://www.b3.com.br/pt_br/noticias/duplicata-escritural-8AE490C9A1A0BDDC01A1C0996B20700E.htm"
+    }
+   ]
+  }
+ ],
+ "marketing": [],
+ "moda": [],
+ "capaOrdem": [
+  "politica-1",
+  "destaque-1",
+  "mundo-1",
+  "politica-2",
+  "destaque-2"
+ ]
+}
