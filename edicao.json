@@ -1033,7 +1033,15 @@
      "nome": "Catholic World Report (EWTN)",
      "url": "https://www.catholicworldreport.com/2026/12/16/cuban-government-to-release-hundreds-of-prisoners-by-christmas-after-dialogue-with-pope-leo-xiv/"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-12-21/mundo-1.jpg",
+    "legenda": "Miguel Díaz-Canel, presidente de Cuba, em 7 de julho de 2025, em foto de arquivo.",
+    "credito": "Ricardo Stuckert/PR",
+    "origem": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
+    "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rotuloLicenca": "CC BY-SA 4.0"
+   }
   },
   {
    "secao": "Ucrânia",
@@ -1103,7 +1111,15 @@
      "nome": "Ministério da Defesa da Ucrânia (nomeação de Khmara)",
      "url": "https://mod.gov.ua/en/news/312-votes-in-favor-verkhovna-rada-approves-evgeniy-khmara-as-minister-of-defence-of-ukraine"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-12-21/mundo-2.jpg",
+    "legenda": "A ponte da Crimeia, que liga a península à Rússia pelo estreito de Kerch, em 2019, em foto de arquivo.",
+    "credito": "Rosavtodor/Wikimedia Commons",
+    "origem": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_%28%D0%A0%D0%BE%D1%81%D0%B0%D0%B2%D1%82%D0%BE%D0%B4%D0%BE%D1%80%29_5.jpg",
+    "licenca": "https://creativecommons.org/licenses/by/4.0/",
+    "rotuloLicenca": "CC BY 4.0"
+   }
   },
   {
    "secao": "Israel",
@@ -1575,7 +1591,13 @@
      "nome": "Unite.AI",
      "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-12-21/tecnologia-1.jpg",
+    "legenda": "Logotipo da OpenAI.",
+    "credito": "Reprodução/OpenAI",
+    "origem": "https://commons.wikimedia.org/wiki/File:OpenAI_Blossom_and_wordmark_combination_2025.svg"
+   }
   }
  ],
  "negocios": [
@@ -1618,7 +1640,15 @@
      "nome": "B3",
      "url": "https://www.b3.com.br/pt_br/noticias/duplicata-escritural-8AE490C9A1A0BDDC01A1C0996B20700E.htm"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-12-21/negocios-1.jpg",
+    "legenda": "Agência do Banco Santander projetada por Ruy Ohtake, em São Paulo, em 2011, em foto de arquivo.",
+    "credito": "André Deak/Arte Fora do Museu",
+    "origem": "https://commons.wikimedia.org/wiki/File:Ag%C3%AAncia_do_Banco_Santander,_Ruy_Ohtake_(5877932083).jpg",
+    "licenca": "https://creativecommons.org/licenses/by/2.0/",
+    "rotuloLicenca": "CC BY 2.0"
+   }
   }
  ],
  "marketing": [
@@ -1658,7 +1688,13 @@
      "nome": "Meio & Mensagem (campanhas de Natal)",
      "url": "https://www.meioemensagem.com.br/comunicacao/campanhas-de-natal-de-papais-noeis-a-memorias-afetivas"
     }
-   ]
+   ],
+   "imagem": {
+    "arquivo": "img/ed-2026-12-21/marketing-1.jpg",
+    "legenda": "Papais Noéis na ceia de Natal do McDonald's no Méqui 1000, na Avenida Paulista, em imagem de divulgação da campanha.",
+    "credito": "Divulgação/McDonald's",
+    "origem": "https://livemarketing.com.br/ceia-de-natal-do-mcdonalds-papais-noeis-mequi-1000"
+   }
   }
  ],
  "moda": [],
