@@ -25,6 +25,7 @@ LIMPA = "highpass=f=80,afftdn=nf=-25,acompressor=threshold=-20dB:ratio=3:attack=
 NIVELA = "loudnorm=I=-16:TP=-1.5:LRA=9"
 SEPARADOR_MIN = 1.6   # silêncio a partir disto separa blocos (pedimos 3 s)
 REFAZER_MIN = 5.5     # silêncio a partir disto = "errei, vou repetir" (pedimos 8 s)
+FOLGA_FIM = 0.45      # segundos mantidos depois do fim detectado de cada bloco (0,12 s cortava finais de frase, 22/12/2026)
 
 
 def ff(*args):
@@ -118,8 +119,8 @@ def separado(grav_j, grav_m, roteiro_json, data, saida, pendentes=""):
             if t:
                 a, z = t[0][0], t[-1][1]
                 arq = f"{tmp}/{quem}-{meus[0]['n']:02d}.wav"
-                ff("-i", wav, "-ss", f"{max(0, a - 0.08):.3f}", "-to", f"{z + 0.12:.3f}",
-                   "-af", "afade=t=in:d=0.03,areverse,afade=t=in:d=0.05,areverse", arq)
+                ff("-i", wav, "-ss", f"{max(0, a - 0.08):.3f}", "-to", f"{z + FOLGA_FIM:.3f}",
+                   "-af", "afade=t=in:d=0.03,areverse,afade=t=in:d=0.15,areverse", arq)
                 blocos[(quem, meus[0]["n"])] = arq
                 continue
         trechos, desc, info = melhor_corte(wav, len(meus))
@@ -132,9 +133,9 @@ def separado(grav_j, grav_m, roteiro_json, data, saida, pendentes=""):
             avisos.append(f"{quem.capitalize()}: {desc} trecho(s) repetido(s) descartado(s) (pausa de 8 s).")
         for b, (a, z) in zip(meus, trechos):
             arq = f"{tmp}/{quem}-{b['n']:02d}.wav"
-            ini, fim = max(0, a - 0.08), z + 0.12      # folga para não cortar a respiração/final da palavra
+            ini, fim = max(0, a - 0.08), z + FOLGA_FIM  # folga para não cortar o final da palavra (o fim da fala é mais baixo e o detector o conta como silêncio)
             ff("-i", wav, "-ss", f"{ini:.3f}", "-to", f"{fim:.3f}",
-               "-af", "afade=t=in:d=0.03,areverse,afade=t=in:d=0.05,areverse", arq)
+               "-af", "afade=t=in:d=0.03,areverse,afade=t=in:d=0.15,areverse", arq)
             palavras = len(b["texto"].split())
             seg_por_palavra = (fim - ini) / max(palavras, 1)
             if not b.get("livre") and not 0.22 <= seg_por_palavra <= 0.75:
