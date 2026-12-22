@@ -1,0 +1,1251 @@
+{
+  "data": "2026-12-23",
+  "dataExtenso": "Quarta-feira, 23 de dezembro de 2026",
+  "numero": 36,
+  "indicadores": [
+    {
+      "rotulo": "Dólar",
+      "valor": "R$ 5,66",
+      "nota": "Fechamento de terça (22/12): R$ 5,655, queda de 0,02%, quarta baixa seguida (BPMoney; mesmo valor na Gazeta Brasil)"
+    },
+    {
+      "rotulo": "Ibovespa",
+      "valor": "165.945 pontos",
+      "nota": "Fechamento de terça (22/12): 165.944,87 pontos, queda de 0,86% (BPMoney e Jovem Pan)"
+    },
+    {
+      "rotulo": "Selic",
+      "valor": "13,75% ao ano",
+      "nota": "Mantida pelo Copom em 9/12; próxima reunião em 26 e 27 de janeiro (Agência Brasil)"
+    },
+    {
+      "rotulo": "IPCA 2027 (Focus)",
+      "valor": "5,38%",
+      "nota": "Projeção do boletim Focus de 21/12, ante 5,32% na semana anterior (Banco Central, via Agência Brasil)"
+    }
+  ],
+  "manchete": {
+    "secao": "Caso Master",
+    "titulo": "Vorcaro autorizou repasses de ao menos R$ 43,7 milhões à empresa da cunhada de Hugo Motta, mostram mensagens obtidas pela PF",
+    "linhaFina": "Segundo O Globo, a dívida da empresa com o Banco Master chegou a R$ 86,8 milhões em outubro de 2025; o presidente da Câmara, investigado em inquérito autorizado por André Mendonça, diz que a apuração mostrará sua correção",
+    "resumo": "Mensagens do celular de Daniel Vorcaro, reveladas nesta terça pelo jornal O Globo, indicam que o ex-dono do Banco Master autorizou repasses de pelo menos 43,7 milhões de reais à empresa da cunhada de Hugo Motta. A Polícia Federal investiga se o presidente da Câmara favoreceu o banco no Congresso. Motta nega irregularidades.",
+    "porQueImporta": "O caso chega a Motta seis semanas antes da eleição de 1º de fevereiro, em que ele busca a reeleição com o apoio de 15 partidos. O inquérito está na fase de investigação: não há denúncia, e Motta não é réu. O ponto central para a PF é demonstrar se houve contrapartida no Congresso pelo crédito, ligação que as reportagens ainda não comprovam.",
+    "texto": [
+      "Mensagens obtidas pela Polícia Federal (PF) mostram que Daniel Vorcaro autorizou repasses de pelo menos R$ 43,7 milhões à empresa da cunhada de Hugo Motta. A ETC Participações pertencia a Bianca Medeiros, irmã da mulher do presidente da Câmara (Republicanos-PB), e tinha com o Master um contrato de empréstimo de R$ 66 milhões. As conversas, extraídas do celular do ex-banqueiro, foram reveladas nesta terça-feira (22) pela colunista Malu Gaspar, do jornal O Globo.",
+      "A PF investiga se Motta atuou a favor de interesses do banco no Congresso como contrapartida pelo crédito, hipótese que ainda não foi comprovada. Na sexta-feira (18), o ministro André Mendonça, do Supremo Tribunal Federal (STF), autorizou a abertura de inquérito sobre a relação entre os dois, a pedido da PF e com manifestação favorável da Procuradoria-Geral da República (PGR). O caso corre sob sigilo. Motta é investigado; não há denúncia contra ele.",
+      "O valor de R$ 43,7 milhões reúne duas liberações citadas nas mensagens: R$ 35 milhões em março de 2024 e R$ 8,7 milhões em dezembro do mesmo ano, segundo o Jornal Opção e o Diário do Poder. Pela conta da Nevasca, as duas parcelas somam exatamente R$ 43,7 milhões. A Revista Oeste arredondou o número para R$ 44 milhões no título e fala em “quase R$ 45 milhões” no texto; a Nevasca usa o piso informado na reportagem original. O valor divulgado inicialmente era bem menor: pelo menos R$ 22 milhões, noticiado em março pela Folha de S.Paulo e citado em junho, quando o STF tirou o sigilo de relatórios da PF sobre o caso.",
+      "Motta nega irregularidades. Em nota divulgada na segunda-feira (21), disse que o inquérito “servirá para demonstrar o que venho afirmando” e que sua conduta sempre foi pautada pela correção e pela ética. Em março, quando a Folha revelou o empréstimo, ele afirmou não ter vínculo societário com a ETC nem associação financeira direta com o Master. A assessoria de Bianca Medeiros declarou na época que o financiamento seguiu condições usuais de mercado e que a empresa não tem ligação societária, comercial ou de gestão com o deputado. Segundo o Diário do Poder e o Jornal da Paraíba, a coluna de O Globo não conseguiu falar com ela nesta terça.",
+      "## O que dizem as mensagens",
+      "A primeira conversa citada é de 7 de março de 2024. Vorcaro avisou a superintendente comercial do banco, Adriana Solano, que havia uma operação de uma empresa para um “negócio na Paraíba” e que era preciso liquidar R$ 35 milhões até o dia 14. Adriana alertou que a transferência da empresa para Bianca ainda tinha exigências pendentes na Junta Comercial e que faltava o dossiê de crédito. Segundo O Globo, citado pela Revista Oeste e pelo Times Brasil, Vorcaro pediu rapidez e mandou que a garantia se limitasse às ações da própria ETC. Ele classificou a operação como “importante demais”.",
+      "Bianca comprou todas as cotas da ETC em 8 de março de 2024, segundo a Gazeta do Povo, quando a empresa tinha capital social de R$ 100 mil. No dia seguinte, segundo o Diário do Poder, Motta, então líder do Republicanos na Câmara, escreveu a Vorcaro que os documentos de transferência da empresa para a cunhada já estavam assinados e pediu orientação sobre o formato da sociedade; o banqueiro respondeu que fariam uma operação rápida e acertariam a questão societária depois. O contrato foi assinado em 15 de março, segundo a Gazeta. O dinheiro serviu para comprar, em abril, uma área de mais de 400 hectares onde funcionava uma fábrica de cimento em João Pessoa, destinada a um novo bairro. Segundo a Folha, citada pela Gazeta, o terreno custou cerca de R$ 45 milhões no total. Em junho, o Estadão já tinha revelado mensagens em que Motta pedia a Vorcaro a liberação do crédito; a novidade desta terça é o valor autorizado e as ordens do banqueiro à equipe.",
+      "Em dezembro de 2024, uma transferência de R$ 8,7 milhões ficou retida na tesouraria do Master. Depois de uma cobrança de Bianca, Vorcaro mandou fazer o pagamento imediatamente, mostram as mensagens. Em 4 de outubro de 2025, uma executiva informou ao banqueiro que o saldo devedor da ETC havia chegado a R$ 86,8 milhões, enquanto a empresa tinha R$ 4,4 milhões disponíveis. O Diário do Poder afirma que o empréstimo não foi quitado; em junho, Motta disse à imprensa que a empresa estava pagando as parcelas, segundo a Gazeta do Povo. Vorcaro foi preso em 17 de novembro de 2025, e a liquidação do Master foi decretada no dia seguinte.",
+      "## O que a PF investiga",
+      "Segundo O Globo, os investigadores analisam três assuntos de interesse do banco que aparecem nas conversas: o Fundo Garantidor de Créditos (FGC), que protege depósitos em caso de quebra de banco, e para o qual Motta se ofereceu para levar à Câmara um estudo do Master; um projeto sobre créditos de carbono; e a negociação de venda do Master ao Banco de Brasília (BRB). No caso do carbono, a Gazeta do Povo lembra que Motta apresentou, em dezembro de 2023, uma emenda que obrigava seguradoras e outras entidades a aplicar parte das reservas na compra desses créditos, setor em que atuavam empresas ligadas à família Vorcaro. O STF derrubou a regra por unanimidade em maio deste ano. Quando a suspeita veio a público, Motta disse que a emenda resultou de um acordo partidário. A PF também examina pedidos de uso de avião, convites para eventos e encontros em hotéis; segundo relatório da PF divulgado em junho e citado por O Antagonista, Vorcaro custeou R$ 18,2 mil em hospedagens em Lisboa para Motta e para o senador Ciro Nogueira (PP-PI). Motta disse que se tratava de um evento corporativo.",
+      "## A eleição na Câmara",
+      "O inquérito foi aberto a pouco mais de seis semanas da eleição para a presidência da Câmara, marcada para 1º de fevereiro de 2027. Motta disputa a reeleição com o apoio de 15 partidos, entre eles o PT, que somam 366 deputados, segundo o Times Brasil e o Jornal da Paraíba. O Novo lançou o deputado Paulo Martins (Novo-PR) como candidato em novembro. No PL, maior bancada, com 121 deputados, Luiz Philippe de Orléans e Bragança (PL-SP) mantém a candidatura e se opõe a um acordo com Motta, segundo a Gazeta do Povo. Até a noite desta terça, os veículos consultados pela Nevasca não registravam pedido formal de afastamento de Motta por causa das novas mensagens. O pedido de CPI do Master, protocolado em 2 de fevereiro com 200 assinaturas, segue na fila da Câmara, segundo a Revista Oeste. Em 18 de dezembro, o ministro Gilmar Mendes validou, em outro processo, o critério de ordem cronológica que Motta usa para as CPIs, mas ressalvou que a análise não pode ser adiada indefinidamente. Agora, a PF conduz o inquérito sob supervisão de Mendonça; só ao fim dele a PGR decide se apresenta denúncia, e não há prazo definido."
+    ],
+    "grafico": {
+      "tipo": "barras",
+      "titulo": "O empréstimo do Master à empresa da cunhada de Motta",
+      "subtitulo": "Valores do contrato, dos repasses autorizados por Vorcaro e do saldo devedor, em milhões de reais, segundo as mensagens reveladas por O Globo",
+      "prefixo": "R$ ",
+      "sufixo": " mi",
+      "casas": 1,
+      "dados": [
+        {
+          "rotulo": "Contrato de empréstimo",
+          "valor": 66.0
+        },
+        {
+          "rotulo": "Repasses autorizados (mar. e dez. 2024)",
+          "valor": 43.7,
+          "destaque": true
+        },
+        {
+          "rotulo": "Saldo devedor (out. 2025)",
+          "valor": 86.8
+        }
+      ],
+      "fonte": {
+        "nome": "O Globo, via Revista Oeste",
+        "url": "https://revistaoeste.com/politica/vorcaro-deu-aval-a-repasse-de-r-44-mi-a-empresa-ligada-a-motta/"
+      }
+    },
+    "imagem": {
+      "arquivo": "img/ed-2026-12-23/manchete.jpg",
+      "legenda": "Hugo Motta preside sessão no plenário da Câmara dos Deputados, em foto de arquivo.",
+      "credito": "Kayo Magalhães/Câmara dos Deputados",
+      "origem": "https://www.camara.leg.br/noticias/1325930-motta-comemora-aprovacao-do-projeto-de-lei-dos-mercados-digitais",
+      "licenca": "https://www.camara.leg.br/noticias/59026-agencia-camara-inaugura-banco-de-imagens",
+      "rotuloLicenca": "Reprodução autorizada com crédito"
+    },
+    "fontes": [
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/vorcaro-deu-aval-a-repasse-de-r-44-mi-a-empresa-ligada-a-motta/"
+      },
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/investigado-no-caso-master-motta-nega-irregularidades/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/mendonca-autoriza-pf-a-investigar-motta-no-caso-master/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/cunhada-de-motta-que-emprestou-r-22-milhoes-de-vorcaro-tinha-empresa-de-r-100-mil/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/gilmar-valida-criterio-usado-por-motta-para-adiar-cpi-do-master/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/novo-lancara-paulo-martins-a-presidencia-da-camara-dos-deputado/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/luiz-philippe-rejeita-alianca-com-hugo-motta-e-sustenta-disputa-na-camara/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/hugo-motta-perde-margem-de-articulacao-na-camara-apos-ser-ligado-ao-master/"
+      },
+      {
+        "nome": "Times Brasil/CNBC",
+        "url": "https://timesbrasil.com.br/brasil/politica/motta-vorcaro-emprestimo-cunhada-banco-master/"
+      },
+      {
+        "nome": "Diário do Poder",
+        "url": "https://diariodopoder.com.br/brasil-e-regioes/ttc-brasil/ex-banqueiro-fraudador-pagou-ao-menos-r437-milhoes-a-empresa-em-nome-da-cunhada-de-hugo-motta"
+      },
+      {
+        "nome": "Jornal da Paraíba",
+        "url": "https://jornaldaparaiba.com.br/politica/pleno-poder/vorcaro-autorizou-repasses-de-pelo-menos-r-437-milhoes-a-empresa-de-cunhada-de-hugo-motta"
+      },
+      {
+        "nome": "Jornal Opção",
+        "url": "https://tocantins.jornalopcao.com.br/noticias/vorcaro-autorizou-r-437-milhoes-em-repasses-a-empresa-de-cunhada-de-hugo-motta-607171/"
+      },
+      {
+        "nome": "O Antagonista",
+        "url": "https://oantagonista.com.br/brasil/o-repasse-milionario-de-vorcaro-para-a-cunhada-de-hugo-motta/"
+      },
+      {
+        "nome": "CartaCapital",
+        "url": "https://www.cartacapital.com.br/politica/motta-alega-nao-temer-investigacao-da-pf-no-caso-master/"
+      },
+      {
+        "nome": "Metrópoles",
+        "url": "https://www.metropoles.com/brasil/motta-pediu-a-vorcaro-que-master-liberasse-emprestimo-a-empresa-de-cunhada"
+      }
+    ]
+  },
+  "editorial": {
+    "secao": "Editorial",
+    "linhaFina": "Opinião",
+    "titulo": "[Aguardando o editorial do Junior]",
+    "resumo": "Opinião",
+    "texto": [
+      "Falta o texto do editorial do Junior: este espaço será preenchido quando ele enviar."
+    ]
+  },
+  "destaques": [
+    {
+      "secao": "Reforma tributária",
+      "titulo": "Dino leva ao plenário físico do STF o adiamento da reforma tributária, e cobrança em 1º de março segue valendo",
+      "linhaFina": "Pedido de destaque zerou o placar virtual de 3 a 0 a favor do acordo homologado por Toffoli; julgamento presencial só deve ocorrer a partir de fevereiro, e o impacto fiscal estimado é de R$ 8,8 bilhões a R$ 11,3 bilhões em 2027, segundo a Folha",
+      "resumo": "O ministro Flávio Dino tirou do plenário virtual o julgamento do acordo que adia para março a cobrança dos novos impostos da reforma tributária. O caso vai ao plenário físico do Supremo, ainda sem data. Até lá, vale a decisão de Toffoli, e janeiro e fevereiro seguem com os tributos atuais.",
+      "porQueImporta": "Para empresas e consumidores, nada muda no curto prazo: os tributos de hoje continuam em janeiro e fevereiro, e a CBS e o IBS começam em 1º de março. A dúvida é o que acontece se a maioria do plenário rejeitar o acordo quando o caso voltar, depois do recesso, com a cobrança prevista para dali a poucas semanas.",
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Quanto o adiamento pode custar aos cofres públicos",
+        "subtitulo": "Estimativas de impacto fiscal, em bilhões de reais",
+        "prefixo": "R$ ",
+        "sufixo": " bi",
+        "casas": 1,
+        "dados": [
+          {
+            "rotulo": "Adiamento de 2 meses (piso)",
+            "valor": 8.8,
+            "destaque": true
+          },
+          {
+            "rotulo": "Adiamento de 2 meses (teto)",
+            "valor": 11.3,
+            "destaque": true
+          },
+          {
+            "rotulo": "Fazenda, adiamento de 12 meses (ofício de dezembro)",
+            "valor": 65.5
+          }
+        ],
+        "fonte": {
+          "nome": "Folha de S.Paulo, via Jornal de Brasília",
+          "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/dino-leva-ao-plenario-fisico-do-stf-acao-sobre-reforma-tributaria-mas-adiamento-para-marco-segue-valendo/"
+        }
+      },
+      "texto": [
+        "Flávio Dino levou ao plenário físico do Supremo Tribunal Federal (STF) o julgamento do acordo que adia para março a cobrança dos novos impostos da reforma. Ele pediu destaque na noite de segunda-feira (21), cerca de duas horas depois de aberta a sessão virtual, segundo a Agência Brasil.",
+        "O adiamento continua valendo. A decisão do relator, Dias Toffoli, que homologou o acordo, tem efeito imediato e não é suspensa pelo destaque, segundo a Agência Brasil, o Metrópoles e a Gazeta do Povo. O que fica em aberto é a data do julgamento presencial, que depende do presidente do STF, Edson Fachin, e ainda não foi marcada.",
+        "Antes do pedido, o placar estava em 3 votos a 0 para manter a decisão: Toffoli, Luiz Fux e André Mendonça. Pelo regimento, o destaque zera a contagem, e o julgamento recomeça do início no plenário presencial, segundo a Gazeta do Povo e o Correio Braziliense. A sessão virtual extraordinária, convocada por Fachin, ia das 18h de segunda às 18h de terça (22).",
+        "## O que muda para o contribuinte",
+        "Por enquanto, nada. Pelo acordo, a CBS, que substitui PIS e Cofins, o IBS, que substitui aos poucos ICMS e ISS, e o Imposto Seletivo só passam a ser cobrados em 1º de março de 2027, e não mais em 1º de janeiro. Em janeiro e fevereiro, seguem valendo PIS/Pasep, Cofins, IPI, IOF-Seguros, ICMS e ISS, segundo o Metrópoles e a Gazeta do Povo.",
+        "O ConJur informa que o plenário físico só volta a se reunir em 1º de fevereiro, depois do recesso. Se o caso for pautado logo na volta, o julgamento ficará a poucas semanas da nova data de início da cobrança. Até lá, ministros podem antecipar votos, mas a contagem só recomeça na sessão presencial, segundo a Gazeta do Povo, e a decisão de Toffoli só deixa de valer se uma maioria se formar contra ela.",
+        "## Os argumentos de Dino",
+        "Dino apontou três problemas no acordo: insegurança jurídica, ausência do Congresso Nacional, que aprovou a emenda constitucional da reforma, e possível extrapolação dos limites de soluções negociadas em ações de controle concentrado de constitucionalidade, segundo o ConJur e o Jornal de Brasília, que reproduziu reportagem da Folha de S.Paulo.",
+        "Para o ministro, suspender os efeitos de uma emenda constitucional sem deliberação do Legislativo pressupõe alguma inconstitucionalidade, ou indícios plausíveis dela, o que não teria sido demonstrado nos autos. Ele lembrou que a reforma resultou de quase três décadas de discussão no Congresso e escreveu que \"o Plenário presencial parece-me o mais adequado para balizar o tema\", segundo o ConJur. A Revista Oeste resumiu a dúvida de Dino como saber se o STF pode mudar prazos de uma emenda por meio de acordo judicial, sem o Congresso.",
+        "Dino também registrou que, dias antes, o Ministério da Fazenda, a Procuradoria-Geral da Fazenda Nacional (PGFN) e a Procuradoria-Geral da República (PGR) tinham se manifestado contra o adiamento, segundo o Jornal de Brasília. Na sexta-feira (18), o plenário havia rejeitado, por 7 votos a 3, os pedidos de liminar das confederações empresariais para adiar o calendário. Ficaram vencidos Fux, Mendonça e Nunes Marques; Dino votou com a maioria, segundo a Agência Brasil.",
+        "## Como se chegou ao acordo",
+        "A mudança de posição do governo ocorreu no fim de semana. No sábado (19), a Advocacia-Geral da União (AGU) levou ao STF um acordo fechado entre a União, o Comitê Gestor do IBS e entidades do setor produtivo, depois de empresas relatarem dificuldades para adaptar sistemas de emissão de notas fiscais, segundo o Metrópoles e a Revista Oeste. O caso corre nas ações diretas de inconstitucionalidade (ADIs) 8.053 e 8.071, ações de confederações da agricultura, do comércio, dos transportes e dos serviços.",
+        "Toffoli homologou o acordo na segunda-feira e chamou o adiamento de excepcional, único e improrrogável. Segundo a Folha, reproduzida pelo Jornal de Brasília, segundo a Folha, reproduzida pelo Jornal de Brasília, ele deixou de fora uma cláusula, pedida pelas empresas, que permitiria novos adiamentos. A Agência Brasil descreve de outra forma: Toffoli não validou o compromisso de não apresentar novos pedidos de suspensão, que continuam possíveis se surgirem fatos relevantes; a Gazeta do Povo registra a ressalva de que não haverá novas prorrogações. O relator também determinou medidas para ajustar o Orçamento de 2027 aos efeitos da mudança, segundo o Metrópoles, e 2027 passa a ser tratado como período de adaptação, com conformidade assistida, segundo a Agência Brasil.",
+        "Fux acompanhou o relator no plenário virtual, mas manteve sua posição sobre o mérito: para ele, o cronograma original da CBS não respeita a noventena, o prazo constitucional mínimo de 90 dias entre a publicação de uma norma e a cobrança do tributo. A alíquota de referência da CBS só foi definida recentemente, segundo a Gazeta do Povo.",
+        "## A conta do adiamento",
+        "O adiamento pode ter impacto fiscal de R$ 8,8 bilhões a R$ 11,3 bilhões em 2027, valor reduzido pelo adiamento de repasses a dois fundos de compensação, segundo a Folha. Em ofício do início de dezembro, a Fazenda calculava perda de R$ 65,5 bilhões caso o adiamento fosse de 12 meses. A Folha registra ainda que a alíquota de 10,5% da CBS fixada pelo Senado é vista pelo governo como insuficiente para o Orçamento de 2027.",
+        "Do lado das empresas, a Confederação Nacional do Comércio (CNC) estima custo adicional de R$ 10,4 bilhões em 2027 para o comércio e os serviços, por incertezas no aproveitamento de créditos tributários, segundo a Gazeta do Povo. Ouvidos pelo Correio Braziliense, advogados tributaristas apontaram efeitos opostos: quem contava com créditos da CBS a partir de janeiro terá dois meses sob as regras mais restritivas de PIS e Cofins, enquanto quem esperava aumento de carga ganha tempo.",
+        "A Confederação Nacional de Dirigentes Lojistas (CNDL) disse ao Correio Braziliense que mais de 90% do varejo é formado por micro e pequenas empresas, que precisam de capacitação, e cobrou do governo as definições ainda pendentes.",
+        "## Próximo passo",
+        "O caso aguarda a marcação de data por Fachin. Até o julgamento presencial, vale a decisão de Toffoli, e a cobrança da CBS, do IBS e do Imposto Seletivo fica marcada para 1º de março de 2027. A homologação não encerra a discussão sobre a constitucionalidade das regras questionadas pelas confederações, cujo mérito continua em análise, segundo a Agência Brasil."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/dino-leva-reforma-tributaria-ao-plenario-fisico-do-supremo-adiamento-de-toffoli-segue-em-vigor/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/dino-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
+        },
+        {
+          "nome": "ConJur",
+          "url": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/manoela-alcantara/stf-reforma-tributaria-julgamento-virtual"
+        },
+        {
+          "nome": "Jornal de Brasília (Folhapress)",
+          "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/dino-leva-ao-plenario-fisico-do-stf-acao-sobre-reforma-tributaria-mas-adiamento-para-marco-segue-valendo/"
+        },
+        {
+          "nome": "Correio Braziliense",
+          "url": "https://correiobraziliense.com.br/economia/2026/12/7558126-entenda-como-fica-julgamento-da-reforma-tributaria-apos-destaque-de-dino.html"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-23/destaque-1.jpg",
+        "legenda": "O ministro Flávio Dino durante sessão plenária do STF em 11 de junho de 2026, em foto de arquivo.",
+        "credito": "Victor Piemonte/STF",
+        "origem": "https://www.flickr.com/photos/supremotribunalfederal/55329451725/",
+        "rotuloLicenca": "Reprodução autorizada com crédito"
+      }
+    },
+    {
+      "secao": "Emprego",
+      "titulo": "Primeiro emprego com FGTS de 2% a 6% não tem data para valer, diz Ministério do Trabalho",
+      "linhaFina": "Congresso derrubou o veto de Lula ao contrato para jovens de 18 a 29 anos sem carteira assinada, com INSS patronal de 10%; texto vai à promulgação e, segundo o ministério, depende de regulamentação",
+      "resumo": "O contrato de primeiro emprego para jovens de 18 a 29 anos vai virar lei, depois que o Congresso derrubou o veto de Lula. O FGTS pago pela empresa cai de 8% para 6%, 4% ou 2%, conforme o porte da empresa,, e o INSS patronal, de 20% para 10%. O Ministério do Trabalho diz que ainda não há previsão para as regras começarem a valer.",
+      "porQueImporta": "Para quem contrata, cada jovem nessa modalidade custa menos em encargos sobre o salário. Para o jovem, o depósito mensal no FGTS fica menor. A aplicação depende de dois passos que ainda não ocorreram: a publicação da lei no Diário Oficial e, segundo o Ministério do Trabalho, uma regulamentação sem data para sair.",
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Quanto a empresa deposita de FGTS no primeiro emprego",
+        "subtitulo": "Percentual do salário do jovem, por tipo de empregador, comparado à regra geral",
+        "sufixo": "%",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Regra geral (CLT)",
+            "valor": 8
+          },
+          {
+            "rotulo": "Primeiro emprego: demais empresas",
+            "valor": 6,
+            "destaque": true
+          },
+          {
+            "rotulo": "Primeiro emprego: pequenas empresas e entidades sem fins lucrativos",
+            "valor": 4,
+            "destaque": true
+          },
+          {
+            "rotulo": "Primeiro emprego: microempresas",
+            "valor": 2,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/retomada-lei-do-primeiro-emprego-com-encargo-menor-na-contratacao-de-jovens"
+        }
+      },
+      "texto": [
+        "O contrato de primeiro emprego, que reduz de 8% para 2% a 6% o FGTS pago pela empresa, não tem data para começar a valer. O Ministério do Trabalho e Emprego afirmou que a modalidade, criada para jovens de 18 a 29 anos sem carteira assinada, depende de regulamentação específica, sem previsão de conclusão, segundo a Revista Oeste nesta terça-feira (22).",
+        "\"No momento, não há previsão para a conclusão desse processo nem para o início da aplicação das novas regras\", disse o ministério à Oeste. A Agência Senado também registra que o governo federal terá de regulamentar a lei, definindo, entre outros pontos, os casos de rescisão e as faltas disciplinares.",
+        "A lei nasce da derrubada do veto do presidente Luiz Inácio Lula da Silva (PT) ao projeto, na sessão conjunta do Congresso de quinta-feira (17). Na Câmara, foram 317 votos pela derrubada e 145 pela manutenção do veto; no Senado, 49 a 17, segundo o Metrópoles e a Oeste. O texto ainda precisa ser promulgado e publicado no Diário Oficial da União.",
+        "## O que muda no custo da contratação",
+        "Para o jovem contratado nessa modalidade, o empregador deposita 6% do salário no FGTS, e não 8%. O percentual cai para 4% nas empresas de pequeno porte e nas entidades sem fins lucrativos, como associações e sindicatos, e para 2% nas microempresas, segundo a Agência Senado e o Metrópoles. A contribuição previdenciária patronal sobre a folha do jovem cai de 20% para 10%. Segundo o Metrópoles, esse corte não vale para o microempreendedor individual (MEI) nem para empresas do Simples Nacional.",
+        "Pela conta da Nevasca, num salário de R$ 2.000, o depósito mensal de FGTS de uma empresa comum cai de R$ 160 (8%) para R$ 120 (6%), e o de uma microempresa, para R$ 40 (2%). A contribuição patronal ao INSS, nas empresas em que o corte se aplica, passa de R$ 400 (20%) para R$ 200 (10%). O valor de R$ 2.000 é só um exemplo para facilitar a leitura; a lei não fixa salário.",
+        "## Quem pode ser contratado",
+        "A modalidade vale para jovens de 18 a 29 anos que nunca tiveram carteira assinada. Contratos de experiência, trabalho intermitente e trabalho avulso não contam como vínculo anterior, segundo a Agência Senado. O jovem precisa ter se matriculado, em algum momento, no ensino superior, na educação profissional e tecnológica ou na Educação de Jovens e Adultos (EJA). Quem não concluiu o curso tem dois meses depois da contratação para se matricular, sob pena de a empresa perder os benefícios, segundo o Metrópoles.",
+        "O contrato dura de seis meses a dois anos e pode ser renovado até três vezes. Ao fim, a empresa pode manter o empregado em contrato comum, sem os descontos. O número de jovens nessa modalidade fica limitado a 10% do total de empregados; empresas com até 10 funcionários podem contratar um jovem, e as de 11 a 20, até dois, segundo o Metrópoles. A regra não se aplica a trabalho doméstico, rural, intermitente nem ao emprego público, e não alcança contratos já em vigor, segundo a Oeste.",
+        "Na demissão sem justa causa, o jovem não recebe a indenização de metade dos salários restantes do contrato, mas mantém aviso prévio, saldo de salário, 13º proporcional, férias com um terço e a multa de 40% sobre o FGTS depositado, segundo o Metrópoles.",
+        "## O veto e os argumentos",
+        "O projeto, o PL 5.228/2019, é do senador Irajá (PSD-TO). O Senado aprovou o substitutivo da Câmara em 27 de maio, com relatoria do senador Renan Calheiros (MDB-AL), e o governo vetou o texto inteiro em 18 de junho, segundo a Agência Senado.",
+        "Na justificativa do veto, o governo disse que a jornada prevista era incompatível com o estudo e que o projeto reduzia garantias trabalhistas, segundo a Agência Senado. O Metrópoles acrescenta que o Planalto apontou a menor proteção ao jovem com depósitos menores no FGTS e o impacto da contribuição patronal reduzida nas contas da Previdência.",
+        "Segundo a Agência Senado, Irajá disse que a lei vai dar um empurrão à contratação de jovens, porque os empregadores evitavam oferecer a primeira vaga a quem não tinha experiência. A senadora Leany Lemos (PSB-DF) afirmou que o texto cria duas categorias de trabalhadores, com direitos diferentes para quem tem até 29 anos e para quem tem mais.",
+        "A jornada é outro ponto em aberto. O texto aprovado prevê até 8 horas diárias e 44 semanais, com até duas horas extras por dia. Segundo o Metrópoles, a Constituição limita a jornada a 42 horas semanais desde 16 de dezembro, e o limite cai para 40 horas em dezembro de 2027.",
+        "## Próximos passos",
+        "Com o veto derrubado, o texto segue para promulgação e publicação no Diário Oficial. O Metrópoles informa que o contrato será incluído na Consolidação das Leis do Trabalho (CLT) e passa a valer com a publicação. O Ministério do Trabalho, porém, afirma que a aplicação depende de regulamentação, ainda sem prazo, segundo a Oeste. Até essa definição, empresas e jovens não têm data para usar a nova modalidade."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/congresso-derruba-veto-e-reduz-fgts-do-1o-emprego-para-jovens/"
+        },
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/retomada-lei-do-primeiro-emprego-com-encargo-menor-na-contratacao-de-jovens"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/congresso-derruba-veto-e-cria-contrato-de-primeiro-emprego-com-fgts-menor"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-23/destaque-2.jpg",
+        "legenda": "Sessão conjunta do Congresso Nacional, em foto de arquivo de 19 de dezembro de 2025.",
+        "credito": "Carlos Moura/Agência Senado",
+        "origem": "https://www12.senado.leg.br/noticias/materias/2025/12/19/congresso-aprova-orcamento-de-r-6-5-trilhoes-e-r-61-bilhoes-em-emendas",
+        "licenca": "https://www12.senado.leg.br/assessoria-de-imprensa/politica-de-uso",
+        "rotuloLicenca": "Reprodução autorizada com crédito"
+      }
+    },
+    {
+      "secao": "Fazenda",
+      "titulo": "Trabuco deve indicar Santoro, Salto e Pessôa para a cúpula da Fazenda e deve levar os nomes a Lula nesta quarta",
+      "linhaFina": "Santoro e Pessôa aparecem na CNN; Salto, na Bloomberg e na Folha; os nomes ainda dependem do aval de Lula",
+      "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, deve levar a Lula nesta quarta os nomes da sua equipe, segundo a imprensa. George Santoro iria para a Secretaria-Executiva, Felipe Salto para o Tesouro e Samuel Pessôa para a Política Econômica. Os nomes ainda dependem do presidente.",
+      "porQueImporta": "As três secretarias citadas cuidam do dia a dia da política fiscal: o Tesouro administra a dívida e o caixa, a Política Econômica faz as projeções e propostas, e a Secretaria-Executiva coordena o ministério. Os nomes indicam com quem Trabuco pretende conduzir o ajuste das contas em 2027, mas só valem depois do aval de Lula e da nomeação.",
+      "texto": [
+        "O futuro ministro da Fazenda, Luiz Carlos Trabuco, deve apresentar a Lula nesta quarta-feira (23) os nomes escolhidos para os principais cargos da equipe econômica. A reunião está prevista para Brasília, segundo a Exame e a Folha de S.Paulo, reproduzida pelo NSC Total. As indicações ainda dependem do aval do presidente, segundo a CNN Brasil.",
+        "Três nomes aparecem nas reportagens publicadas nesta terça-feira (22). George Santoro, atual ministro dos Transportes, iria para a Secretaria-Executiva da Fazenda, o segundo posto do ministério. Samuel Pessôa, pesquisador do BTG Pactual e do Ibre-FGV, iria para a Secretaria de Política Econômica (SPE). Felipe Salto, ex-diretor-executivo da Instituição Fiscal Independente (IFI) do Senado, iria para o Tesouro Nacional, segundo a Bloomberg, publicada pelo InvestNews, e a Folha.",
+        "Nenhum dos nomes foi anunciado oficialmente. A CNN trata Santoro e Pessôa como indicações, e a Exame cita Santoro que Trabuco levará ao presidente; a Bloomberg cita pessoas a par do assunto, não identificadas, e diz que o anúncio deve ocorrer nesta semana. A equipe assume em janeiro de 2027, no quarto mandato de Lula.",
+        "## Quem são os indicados",
+        "Santoro comandou a Secretaria da Fazenda de Alagoas de 2015 a 2023, foi subsecretário de Política Fiscal do Rio de Janeiro e secretário-executivo do Ministério dos Transportes na gestão de Renan Filho (MDB-AL), segundo a Bloomberg e a Exame. Nos Transportes, participou da estruturação das concessões de rodovias e ferrovias, segundo a Exame. Na Secretaria-Executiva, caberia a ele coordenar as demais secretarias e a agenda econômica do ministério.",
+        "Pessôa é doutor em economia pela Universidade de São Paulo (USP). Segundo a Bloomberg, defende mudanças na regra de reajuste do salário mínimo e nos gastos obrigatórios com saúde e educação. Em artigo na Folha publicado em setembro, escreveu que reduzir o crescimento do gasto primário é condição necessária para a queda do juro real.",
+        "Salto foi o primeiro diretor-executivo da IFI, de 2016 a 2022, e secretário da Fazenda e Planejamento de São Paulo de abril de 2022 a janeiro de 2023, no governo Rodrigo Garcia. Ele deixou o cargo de economista-chefe da Warren Investimentos em 9 de dezembro para integrar a equipe de transição de Trabuco, segundo a Revista Oeste. A Bloomberg informa que Salto defende superávit primário de 2% do Produto Interno Bruto (PIB) até 2030.",
+        "À época, a Oeste registrou que Salto apoiou o pacote de ajuste do governo, apelidado de plano Moretti, em referência ao ministro do Planejamento, Bruno Moretti, mas disse que ele precisa ser ampliado aos poucos. O economista afirmou que os juros cairão em etapas, citou a dívida pública em cerca de 83% do PIB, com projeção do Fundo Monetário Internacional (FMI) de até 94%, e avaliou que o Brasil pode evitar uma crise como a de 2015.",
+        "## Quem fica",
+        "Segundo a Folha, reproduzida pelo NSC Total, Robinson Barreirinhas continua no comando da Receita Federal e cuidará da implantação da reforma tributária, incluindo a CBS. Anelize Lenzi Ruas de Almeida segue como procuradora-geral da Fazenda Nacional, cargo que ocupa desde 2023. A Folha cita ainda a economista Laura Carvalho, professora da USP, como possibilidade para a Secretaria de Reformas Econômicas, numa etapa posterior.",
+        "Se as indicações forem confirmadas, Salto substituirá Rogério Ceron, atual secretário do Tesouro, segundo a Oeste.",
+        "## O pano de fundo",
+        "As conversas avançaram depois que o Congresso aprovou, na semana passada, medidas de ajuste das contas públicas e aumento de tributos, segundo a Exame. Para a Bloomberg, o pacote pouco tranquilizou investidores, que seguem céticos sobre a capacidade de estabilizar a dívida e criticam o uso de aumento de impostos no lugar de cortes estruturais de despesas. A dívida bruta chegou a 84% do PIB em outubro, o maior nível em cinco anos, segundo dados do Banco Central citados pela agência.",
+        "Trabuco, de 75 anos, entrou no Bradesco aos 17, como escriturário, foi presidente do banco de 2009 a 2018 e, desde então, presidia o conselho de administração, segundo a Gazeta do Povo. Integra o Conselhão, o conselho de desenvolvimento econômico e social da Presidência, desde 2023, e em novembro assumiu a presidência do conselho superior do Movimento Brasil Competitivo (MBC). Segundo a Bloomberg, os ativos brasileiros se valorizaram depois que Lula o escolheu, com a expectativa de que ele moderasse a política econômica. A Bloomberg avalia que parte desse entusiasmo perdeu força, à espera de sinais de como o futuro ministro vai conciliar as prioridades sociais de Lula com a disciplina fiscal.",
+        "Trabuco também apareceu em outra frente da Fazenda nesta semana. Segundo a Folha, reproduzida pelo Jornal de Brasília, ele foi considerado decisivo para convencer Lula a aceitar o acordo que adiou para 1º de março a cobrança dos novos impostos da reforma tributária.",
+        "## Próximo passo",
+        "A reunião com Lula está prevista para esta quarta-feira. Os nomes só passam a valer com o aval do presidente e a publicação das nomeações, e a equipe assume em janeiro, com a posse do novo governo."
+      ],
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/blogs/larissa-rodrigues/economia/money/macroeconomia/trabuco-indicara-george-santoro-e-samuel-pessoa-para-equipe-na-fazenda/"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/brasil/trabuco-avanca-na-montagem-da-fazenda-com-nomes-de-george-santoro/"
+        },
+        {
+          "nome": "InvestNews (Bloomberg)",
+          "url": "https://investnews.com.br/economia/trabuco-deve-anunciar-equipe-com-samuel-pessoa-e-george-santoro-diz-bloomberg/"
+        },
+        {
+          "nome": "NSC Total (Folha de S.Paulo)",
+          "url": "https://www.nsctotal.com.br/economia/futuro-ministro-da-fazenda-trabuco-escolhe-nomes-para-cargos-estrategicos-do-governo-lula-saiba-quem-sao"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/economia/economista-felipe-salto-deixa-corretora-e-vai-para-equipe-de-transicao-de-trabuco/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/economia/quem-e-luiz-carlos-trabuco-cotado-para-assumir-o-ministerio-da-fazenda-no-governo-lula/"
+        },
+        {
+          "nome": "Jornal de Brasília (Folhapress)",
+          "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/dino-leva-ao-plenario-fisico-do-stf-acao-sobre-reforma-tributaria-mas-adiamento-para-marco-segue-valendo/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-23/destaque-3.jpg",
+        "legenda": "Luiz Carlos Trabuco fala no almoço anual da Febraban de 1º de dezembro de 2026, em foto de arquivo.",
+        "credito": "Paulo Pinto/Agência Brasil",
+        "origem": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-ajustes-continuos-e-preve-divida-mais-barata",
+        "licenca": "https://agenciabrasil.ebc.com.br/sobre",
+        "rotuloLicenca": "Reprodução jornalística com crédito"
+      }
+    }
+  ],
+  "politica": [
+    {
+      "secao": "STF",
+      "titulo": "Fachin diz que a vista de Mendonça não o impede de agir contra a disputa entre decisões individuais no STF",
+      "linhaFina": "Julgamento da proposta de Gilmar Mendes parou empatado em 1 a 1; Mendonça promete apresentar um parecer só na abertura do ano judiciário de 2027",
+      "resumo": "O presidente do Supremo, Edson Fachin, disse nesta terça que o pedido de vista de André Mendonça não o impede de agir contra a disputa entre decisões individuais de ministros. Ele vai conversar com os colegas. A proposta de Gilmar Mendes para limitar essas decisões parou empatada em 1 a 1.",
+      "porQueImporta": "A proposta de Gilmar trata de quem pode rever a decisão de um ministro: o colegiado ou outro ministro sozinho. A dúvida surgiu no caso da diplomação de Deltan Dallagnol, em que Luiz Fux derrubou uma ordem de Flávio Dino sobre a diplomação de Deltan Dallagnol. Fachin não disse que medidas pode tomar.",
+      "texto": [
+        "Edson Fachin, presidente do STF, disse nesta terça (22) que o pedido de vista de André Mendonça não o impede de agir contra o conflito entre decisões individuais. Em nota, o presidente do Supremo Tribunal Federal afirmou que vai conversar com os colegas e tomar as providências que couberem à Presidência.",
+        "Fachin não disse quais seriam essas medidas. Mendonça interrompeu na segunda-feira (21) o julgamento de uma questão de ordem proposta pelo decano, Gilmar Mendes, que discute se um ministro pode derrubar sozinho a decisão individual de outro. O placar estava empatado em 1 a 1, segundo a Gazeta do Povo.",
+        "## O que diz a nota",
+        "Fachin reconheceu que o pedido de vista tem base no regimento interno, mas disse que ele não paralisa as funções da Presidência. Segundo a Gazeta do Povo, o texto afirma que o papel do presidente \"não pode ficar condicionado às vicissitudes da tramitação de um processo\". Na versão publicada pela Revista Oeste, a nota diz que \"o fato processual não suspende as responsabilidades institucionais da presidência\".",
+        "A nota acrescenta que todos os ministros respondem pela unidade e pela autoridade do tribunal, mas que cabe à Presidência liderar o esforço para preservá-las, segundo a Oeste. Fachin disse ainda que pretende \"construir consensos mínimos indispensáveis\" com os colegas, de acordo com o Estadão Conteúdo, republicado pelo InfoMoney.",
+        "Segundo a nota, citada pela Gazeta do Povo e pelo InfoMoney, a sessão virtual extraordinária sobre o tema continua aberta até 8 de janeiro, apesar do pedido de vista. Pelo regimento do STF, o ministro que pede vista tem 90 dias para devolver o processo, mas pode fazê-lo antes.",
+        "## Os dois votos",
+        "Gilmar Mendes, autor da proposta, votou para que a revisão de decisões individuais fique, em regra, com os órgãos colegiados do tribunal, com exceção dos casos urgentes. Ele advertiu para o risco de \"autofagia institucional\" se os ministros continuarem a derrubar as ordens uns dos outros, segundo a Gazeta do Povo.",
+        "Luiz Fux divergiu. Segundo a Oeste, ele apoiou a ideia de limitar as decisões individuais, mas criticou o procedimento e defendeu que qualquer mudança valha para todos os ministros. Para Fux, segundo a Gazeta, o tema deve ser discutido em sessão presencial e entrar no regimento interno do tribunal.",
+        "Mendonça anunciou que vai apresentar um parecer sobre o assunto na abertura do ano judiciário de 2027, com regras para evitar novos conflitos entre decisões individuais, segundo a Gazeta do Povo.",
+        "## A origem: o caso Dallagnol",
+        "A proposta nasceu da disputa de decisões sobre a diplomação do senador eleito Deltan Dallagnol (Novo-PR). Na quarta-feira (16), Flávio Dino suspendeu a diplomação até o Tribunal Superior Eleitoral (TSE) concluir a análise dos recursos contra o registro da candidatura. Horas depois, Fux derrubou a ordem de Dino, segundo o Times Brasil, licenciado da CNBC.",
+        "No dia 17, quatro dos sete ministros do TSE votaram contra o registro de Dallagnol, mas Mendonça pediu vista e o julgamento não terminou. O Tribunal Regional Eleitoral do Paraná fez a diplomação no mesmo dia. Logo depois, o relator no TSE, Floriano de Azevedo Marques, suspendeu os efeitos do diploma. À noite, Fux restabeleceu esses efeitos. Na decisão, escreveu que o relator do TSE deu a um julgamento inacabado o efeito de um julgamento concluído, segundo o Times Brasil.",
+        "No mesmo dia 17, Gilmar pediu uma sessão extraordinária urgente para impedir que um ministro derrube sozinho a decisão de outro. Segundo o Times Brasil, ele disse que erros devem ser corrigidos pelo colegiado competente e lembrou que as duas turmas do STF podem dar decisões opostas sem hierarquia entre elas. Gilmar também criticou o uso de um processo sobre a responsabilidade das plataformas digitais para decidir a diplomação de um senador. Segundo o site, ele disse que a comparação do STF a um arquipélago de 11 ilhas corre o risco de ser generosa, porque ilhas ao menos não suspendem as decisões umas das outras. Fachin marcou o julgamento virtual para a segunda-feira (21), segundo a Oeste.",
+        "## Três pedidos de vista em uma semana",
+        "O pedido de segunda-feira foi o terceiro de Mendonça em julgamentos ligados a Dallagnol em uma semana, segundo a Gazeta do Povo: na Segunda Turma do STF, no dia 16; no TSE, no dia 17; e no plenário do Supremo, no dia 21.",
+        "Enquanto isso, Dallagnol segue diplomado, mas sem posse garantida. O novo Senado toma posse em 1º de fevereiro, e a decisão definitiva sobre a elegibilidade dele pode sair só depois dessa data, segundo o Times Brasil. Um analista jurídico ouvido pelo site afirmou que, se a maioria formada no TSE for confirmada, Dallagnol perde o mandato e os eleitores do Paraná voltam às urnas.",
+        "## Próximos passos",
+        "A sessão virtual com a proposta de Gilmar vai até 8 de janeiro. Fachin disse que vai ouvir os demais ministros antes de decidir o que fazer, e Mendonça prometeu o parecer para a abertura do ano judiciário. Até lá, nenhuma regra nova sobre decisões individuais está em vigor."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/fachin-sinaliza-nao-aguardara-mendonca-conter-guerra-decisoes-stf/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/edson-fachin-diz-que-pedido-de-vista-de-mendonca-no-caso-da-guerra-de-liminares-nao-o-impede-de-agir-se-necessario/"
+        },
+        {
+          "nome": "InfoMoney (Estadão Conteúdo)",
+          "url": "https://www.infomoney.com.br/politica/fachin-diz-que-buscara-consensos-sobre-proposta-para-restringir-decisoes-individuais/"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/brasil/confronto-de-decisoes-diplomacao-de-dallagnol-abre-nova-crise-no-stf-e-expoe-disputa-de-poder/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-23/politica-1.jpg",
+        "legenda": "Edson Fachin, presidente do STF, durante sessão plenária em 28 de outubro de 2026, em foto de arquivo.",
+        "credito": "Victor Piemonte/STF",
+        "origem": "https://www.flickr.com/photos/supremotribunalfederal/55618191004/",
+        "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rotuloLicenca": "Domínio público"
+      }
+    },
+    {
+      "secao": "Planalto",
+      "titulo": "Presidente do Republicanos recusa ministério de Lula uma semana depois de Tarcísio se dizer \"absolutamente contra\"",
+      "linhaFina": "Marcos Pereira diz que decidiu por respeito ao eleitor de centro-direita e nega pressão; o partido ainda tenta ficar com Portos e Aeroportos por meio de outro nome",
+      "resumo": "Marcos Pereira, presidente do Republicanos, recusou nesta terça o convite de Lula para o Ministério de Portos e Aeroportos. Ele disse que respeita o eleitor do partido, de centro-direita, e negou ter sofrido pressão. Uma semana antes, o governador Tarcísio de Freitas tinha se dito contra a entrada do partido no governo.",
+      "porQueImporta": "O Republicanos terá 41 deputados e cinco senadores a partir de 2027, segundo o Estadão. Lula tenta ampliar a base antes da posse, em 5 de janeiro, e só oito ministros foram confirmados oficialmente. A recusa não encerra a negociação: o partido ainda quer a pasta com outro nome, que enfrenta resistência no PT.",
+      "texto": [
+        "Marcos Pereira, presidente nacional do Republicanos, recusou nesta terça-feira (22) o convite de Lula para comandar o Ministério de Portos e Aeroportos. Deputado federal por São Paulo, ele disse em vídeo nas redes sociais que decidiu por respeito ao eleitor do partido, que descreveu como majoritariamente de centro-direita.",
+        "A recusa veio uma semana depois de o governador de São Paulo, Tarcísio de Freitas (Republicanos), dizer que era contra a entrada do partido no governo. O Republicanos, porém, ainda quer ficar com a pasta e tenta emplacar outro nome, segundo o Estadão.",
+        "## O que disse Pereira",
+        "No vídeo, Pereira negou ter cedido a pressões de qualquer lado e disse que \"um convite não significa necessariamente um aceite\", segundo o Metrópoles. Ele afirmou torcer para que o governo dê certo, porque isso seria bom para o país, e disse que poderia contribuir, mas que pôs o interesse coletivo do partido à frente do pessoal.",
+        "Segundo o Estadão, ele resumiu a escolha assim: \"Antes de pensar em mim, eu penso no coletivo\". A coluna de Vinicius Passarelli no Metrópoles registrou que Pereira não mencionou Tarcísio no vídeo.",
+        "A Gazeta do Povo informou que o nome de Pereira chegou a ser cogitado também para o Ministério do Desenvolvimento, Indústria e Comércio. O Estadão e o Metrópoles citam apenas Portos e Aeroportos como a pasta oferecida a ele.",
+        "## O convite e a reação de Tarcísio",
+        "Lula fez o convite em reunião no Palácio da Alvorada no sábado, 12 de dezembro, segundo o SBT News, e Pereira pediu tempo para pensar. Participaram do encontro também o presidente do PT, Edinho Silva, e o presidente da Câmara, Hugo Motta, segundo o Times Brasil. Segundo o SBT News, Lula passou a negociar o apoio diretamente com os presidentes dos partidos do centrão; no terceiro mandato, a conversa era com os líderes no Congresso. Antes disso, ele tinha indicado para a pasta um aliado, Anderson Pomini, presidente da Autoridade Portuária de Santos. Segundo o SBT News, o governo resistiu ao nome porque Pomini foi alvo de busca e apreensão em novembro de 2025 na Operação Sem Desconto, que apura fraudes no INSS. Ele não foi denunciado.",
+        "Três dias depois do convite, Tarcísio disse em entrevista em São Paulo que era \"absolutamente contra\" o Republicanos assumir um ministério no governo federal, segundo o Times Brasil. Ele afirmou também que não gostaria de ver o presidente do partido como ministro de Lula e que já tinha comunicado essa posição à legenda. Na mesma entrevista, chamou de \"absolutamente inadequado\" que partidos peçam ministérios.",
+        "Segundo fontes ouvidas pela coluna do Metrópoles, Tarcísio poderia considerar deixar o Republicanos se Pereira virasse ministro. O governador faz oposição a Lula e apoiou a candidatura do senador Flávio Bolsonaro (PL-RJ) à Presidência, segundo a Gazeta do Povo. O Estadão o descreve como possível candidato da direita ao Planalto em 2030.",
+        "## A pasta continua em disputa",
+        "Com a recusa, o partido volta a defender Pomini, segundo o Estadão. O nome enfrenta resistência de uma ala do PT, que prefere manter Silvio Costa Filho (Republicanos-PE) na pasta, segundo o Metrópoles. Costa Filho comandou Portos e Aeroportos no terceiro mandato e saiu para disputar uma vaga na Câmara; o partido decidiu não indicá-lo de novo, segundo o SBT News.",
+        "O Republicanos terá a quinta maior bancada da Câmara a partir de 2027, com 41 deputados, além de cinco senadores, segundo o Estadão. O partido também tem o presidente da Câmara, Hugo Motta (Republicanos-PB), que deve ter o apoio do PT para a reeleição em fevereiro, segundo a Revista Oeste.",
+        "## Como está a Esplanada",
+        "Até esta terça, Lula tinha confirmado oficialmente oito ministros, segundo o Estadão: Alexandre Padilha (Saúde), Esther Dweck (Gestão e Inovação), Luiz Marinho (Trabalho), Geraldo Alckmin (Segurança Pública), Luiz Carlos Trabuco (Fazenda), Márcio Elias Rosa (Defesa), Margareth Menezes (Cultura) e Audo Araújo Faleiro (Relações Exteriores).",
+        "Outros acertos foram anunciados pelos partidos, mas ainda não oficializados. O MDB confirmou três nomes: Isnaldo Bulhões na Secretaria de Relações Institucionais, Renan Filho nos Transportes e Jader Filho nas Comunicações. Segundo o Estadão, Gilberto Kassab, presidente do PSD, vai para Cidades; Renata Abreu, presidente do Podemos, para o Empreendedorismo; e o União Brasil terá ao menos Turismo e Integração e Desenvolvimento Regional. O PP deve indicar Aguinaldo Ribeiro para o Desenvolvimento, Indústria e Comércio.",
+        "Segundo a Revista Oeste, o número de ministérios do centrão deve subir de 8 para 11. A revista afirma que Lula começa o quarto mandato sem maioria no Congresso: o PL terá 121 deputados, e a federação formada por PT, PCdoB e PV, 88. O presidente do PT, Edinho Silva, avisou que partidos podem perder cargos se deixarem de votar com o governo, segundo a Oeste.",
+        "A posse de Lula está marcada para 5 de janeiro. O novo Congresso toma posse em 1º de fevereiro, quando também serão eleitos os presidentes da Câmara e do Senado."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/apos-critica-tarcisio-republicanos-nega-convite-ministerio-lula/"
+        },
+        {
+          "nome": "Estadão (via Terra)",
+          "url": "https://www.terra.com.br/noticias/brasil/politica/marcos-pereira-presidente-do-republicanos-recusa-convite-para-ser-ministro-de-lula,c615e4225987e12a1fa787115c783ea5qjjnr70r.html"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/vinicius-passarelli/sem-mencionar-tarcisio-chefe-do-republicanos-nega-pressao-sobre-ministerio"
+        },
+        {
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/lula-convida-marcos-pereira-para-ser-ministro-de-portos-e-aeroportos"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/brasil/politica/tarcisio-rejeita-entrada-do-republicanos-no-governo-lula/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/primeiros-100-dias-de-lula-congresso-ajuste-fiscal/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-23/politica-2.jpg",
+        "legenda": "Lula e Geraldo Alckmin chegam ao Congresso Nacional para a posse presidencial em 1º de janeiro de 2023, em foto de arquivo.",
+        "credito": "Ricardo Stuckert/PR",
+        "origem": "https://www.flickr.com/photos/palaciodoplanalto/52622116378/",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
+      }
+    },
+    {
+      "secao": "8 de Janeiro",
+      "titulo": "Moraes revisa as penas de mais 50 condenados pelo 8 de janeiro e chega a 220 casos analisados pela Lei da Dosimetria",
+      "linhaFina": "Prioridade é para quem está preso e para as penas menores; entre os casos desta terça, o ministro manteve em 5 anos a pena de um líder de bloqueios em Santa Catarina",
+      "resumo": "O ministro Alexandre de Moraes assinou nesta terça mais 50 decisões que revisam penas de condenados pelo 8 de janeiro. Com elas, chega a 220 o número de casos analisados desde que o Supremo validou a Lei da Dosimetria. Quem está preso e quem tem pena menor vem primeiro.",
+      "porQueImporta": "A lei mudou a forma de calcular as penas de golpe de Estado e de abolição violenta do Estado Democrático de Direito, e o STF decidiu que ela vale para condenações já existentes. Cada revisão depende de uma decisão individual de Moraes. As reportagens não informam quantos processos ainda faltam.",
+      "texto": [
+        "Alexandre de Moraes, do STF, assinou nesta terça (22) mais 50 decisões que revisam penas de condenados pelo 8 de janeiro de 2023. Com elas, chega a 220 o número de execuções penais analisadas com base na Lei da Dosimetria, segundo a Revista Oeste e o jornal A Crítica, de Campo Grande, que cita o portal do STF.",
+        "As decisões saem todos os dias desde quinta-feira (17), dois dias depois de o plenário concluir o julgamento que validou a lei. Foram 37 no dia 17, 29 no dia 18, 40 no dia 19, 64 na segunda-feira (21) e 50 nesta terça, segundo a Oeste e o Congresso em Foco. Nem todas resultaram em redução: entre os casos detalhados nesta terça, um teve a pena mantida.",
+        "Segundo o gabinete do ministro, a prioridade é para os condenados que continuam presos e para os que receberam as penas mais baixas. O STF publica em seu portal a lista dos processos já analisados, atualizada à medida que as decisões saem. As reportagens não informam quantos casos ainda faltam nem quantos condenados seguem presos.",
+        "## Os casos desta terça",
+        "O STF detalhou seis decisões desta terça sobre pessoas apontadas como líderes regionais, financiadores e organizadores, segundo A Crítica. Em cinco, a pena caiu. Camila Mendonça Marques e Rieny Munhoz Marçula Teixeira tiveram a pena reduzida de 17 anos para 14 anos e 9 meses. Segundo a decisão, Camila entrou no Palácio do Planalto e esteve em acampamentos em Brasília e em Tubarão (SC); Rieny é descrita como organizadora e financiadora que usou redes sociais e grupos de WhatsApp.",
+        "Pedro Luís Kurunczi, que contratou quatro ônibus para levar passageiros de Londrina (PR) a Brasília, também passou de 17 anos para 14 anos e 9 meses. Clodoaldo Cabral e Elielda Soares dos Santos tiveram as penas reduzidas de 14 para 12 anos. Clodoaldo é apontado na decisão como o principal líder regional em Uberaba (MG), com participação em incitação, financiamento, bloqueios de rodovias e na invasão de 8 de janeiro. Elielda ajudou a contratar um ônibus que levou 42 pessoas a Brasília, com embarque em Araxá e Uberlândia (MG) e em Catalão (GO); quatro passageiros foram presos em flagrante, segundo A Crítica.",
+        "Moraes manteve em 5 anos a pena de Willian Frederico Jaeger. Segundo a decisão, ele liderou bloqueios na BR-470, em Rio do Sul (SC), e não agiu em contexto de multidão, condição que a nova lei exige para a redução especial.",
+        "## Casos conhecidos",
+        "Nas decisões dos primeiros dias, Moraes revisou as penas de alguns dos condenados mais conhecidos do 8 de janeiro. Antônio Cláudio Alves Ferreira, que destruiu um relógio histórico no Palácio do Planalto, teve a pena reduzida de 17 anos para 11 anos e 6 meses. Débora Rodrigues dos Santos, que escreveu \"Perdeu, mané!\" com batom na estátua da Justiça, em frente ao STF, passou de 14 anos para 9 anos e 6 meses.",
+        "Maria de Fátima Mendonça Jacinto, conhecida como Fátima de Tubarão, teve a pena de 17 anos substituída por 10 anos de reclusão e 1 ano e 6 meses de detenção. Nelson Ribeiro Fonseca Júnior, condenado também por levar da Câmara dos Deputados uma bola autografada por Neymar, passou de 17 anos para 12 anos e 6 meses, segundo a Oeste e o Congresso em Foco.",
+        "## O que muda com a lei",
+        "A Lei da Dosimetria (Lei 15.402/2026) altera o Código Penal e a Lei de Execução Penal. Quando os crimes de golpe de Estado e de abolição violenta do Estado Democrático de Direito são cometidos no mesmo contexto, as penas deixam de ser somadas: vale só a mais grave, aumentada de um sexto até a metade.",
+        "Quem cometeu esses crimes em contexto de multidão, sem papel de liderança ou de financiamento, tem redução de um terço a dois terços. A lei também mudou as regras de progressão para regimes menos rigorosos e permite que condenados em prisão domiciliar reduzam a pena com trabalho ou estudo.",
+        "## Do veto ao julgamento",
+        "O presidente do Congresso, Davi Alcolumbre (União Brasil-AP), promulgou a lei em maio, depois que deputados e senadores derrubaram o veto do presidente Lula. No mesmo mês, Moraes suspendeu a aplicação da norma até o STF julgar quatro ações diretas de inconstitucionalidade contra ela, as ADIs 7.966, 7.967, 7.968 e 7.969, segundo o Congresso em Foco.",
+        "O julgamento virtual começou em 4 de dezembro e terminou em 15 de dezembro. A maioria acompanhou Moraes, relator, e validou a lei. Prevaleceu o entendimento de que o Congresso pode mudar os critérios de cálculo das penas sem que isso seja anistia, e de que a regra mais benéfica vale para condenações anteriores. Fachin e Fux divergiram em parte; Flávio Dino e André Mendonça acompanharam o relator com ressalvas, segundo a Oeste e o Congresso em Foco.",
+        "## Próximos passos",
+        "Moraes deve continuar assinando novas decisões, e a lista no portal do STF será atualizada à medida que forem publicadas. Nenhuma das reportagens informa um calendário para os casos restantes."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/moraes-reduz-penas-de-220-condenados-pelo-8-de-janeiro/"
+        },
+        {
+          "nome": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132696/lei-da-dosimetria-moraes-ja-recalculou-170-penas-pelo-8-de-janeiro"
+        },
+        {
+          "nome": "A Crítica (Campo Grande)",
+          "url": "https://acritica.net/justica/moraes-revisa-mais-50-penas-8-de-janeiro-220-execucoes-lei-da-dosimetria/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-23/politica-3.jpg",
+        "legenda": "Alexandre de Moraes, relator das execuções penais do 8 de janeiro, em sessão plenária do STF em 15 de setembro de 2026, em foto de arquivo.",
+        "credito": "Rosinei Coutinho/STF",
+        "origem": "https://www.flickr.com/photos/supremotribunalfederal/55530502380/",
+        "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rotuloLicenca": "Domínio público"
+      }
+    },
+    {
+      "secao": "Senado",
+      "titulo": "Senado aprova o primeiro reajuste das custas da Justiça do Trabalho desde 2002 e aprova a criação de 48 vagas de desembargador federal",
+      "linhaFina": "Os dois projetos vão à sanção de Lula; o dos tribunais federais cria também 1.594 cargos de servidores, e a despesa pode chegar a R$ 377 milhões por ano, pela estimativa do jornal O Tempo",
+      "resumo": "O Senado aprovou na segunda o primeiro reajuste das custas da Justiça do Trabalho desde 2002, que passam a ser corrigidas todo ano pela inflação. Também aprovou a criação de 48 vagas de desembargador nos tribunais regionais federais. Os dois textos vão à sanção do presidente Lula.",
+      "porQueImporta": "As custas trabalhistas são pagas por quem perde a ação, e quem tem justiça gratuita continua isento. O projeto dos tribunais federais não traz estimativa de custo, e as nomeações dependem de dinheiro no Orçamento. Lula pode sancionar ou vetar os dois textos, no todo ou em parte.",
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Quanto sobem algumas custas da Justiça do Trabalho",
+        "subtitulo": "Valores fixos, antes e depois do reajuste aprovado pelo Senado",
+        "prefixo": "R$ ",
+        "casas": 2,
+        "dados": [
+          {
+            "rotulo": "Piso da custa principal: hoje",
+            "valor": 10.64
+          },
+          {
+            "rotulo": "Piso da custa principal: novo",
+            "valor": 12.02,
+            "destaque": true
+          },
+          {
+            "rotulo": "Agravo de instrumento ou de petição: hoje",
+            "valor": 44.26
+          },
+          {
+            "rotulo": "Agravo de instrumento ou de petição: novo",
+            "valor": 50.0,
+            "destaque": true
+          },
+          {
+            "rotulo": "Recurso de revista: hoje",
+            "valor": 55.35
+          },
+          {
+            "rotulo": "Recurso de revista: novo",
+            "valor": 63.8,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "Gazeta do Povo e O Tempo",
+          "url": "https://www.gazetadopovo.com.br/republica/senado-aprova-aumento-taxas-justica-do-trabalho/"
+        }
+      },
+      "texto": [
+        "O Senado aprovou na segunda (21) o primeiro reajuste das custas da Justiça do Trabalho desde 2002 e a criação de 48 vagas de desembargador federal. Os dois projetos seguem para a sanção do presidente Lula. A votação ocorreu dois dias antes do recesso parlamentar, que começa nesta quarta-feira (23).",
+        "O reajuste das custas foi aprovado em votação simbólica, segundo a Gazeta do Povo, e ficou bem abaixo do que o Tribunal Superior do Trabalho (TST) tinha pedido. Já o projeto dos tribunais federais não informa quanto vai custar. Pela estimativa do jornal O Tempo, a despesa pode chegar a R$ 377 milhões por ano com todos os cargos ocupados.",
+        "## Custas corrigidas pela inflação",
+        "O projeto das custas (PL 1.290/2022) foi enviado pelo TST e aprovado pela Câmara em setembro. O texto original previa correção de cerca de 236%, a inflação acumulada até abril de 2022. Os deputados contaram só a inflação dos 12 meses anteriores à apresentação do projeto, o que deu menos de 13%, e o Senado manteve essa versão, segundo a Gazeta do Povo e O Tempo. Depois desse primeiro ajuste, os valores passam a ser corrigidos todo ano pelo IPCA, o índice oficial de inflação.",
+        "A custa principal continua em 2% do valor da condenação ou do acordo. O que muda é o piso, que passa de R$ 10,64 para R$ 12,02 e só pesa em causas de até cerca de R$ 601, segundo O Tempo. Uma condenação de R$ 10 mil segue pagando R$ 200. O agravo de instrumento e o agravo de petição sobem de R$ 44,26 para R$ 50, e o recurso de revista, de R$ 55,35 para R$ 63,80. A diligência de oficial de Justiça vai de R$ 11,06 para R$ 12,49 na área urbana e de R$ 22,13 para R$ 25 na rural.",
+        "Pela CLT, quem paga as custas é a parte que perde a ação e, na execução, o devedor. Os beneficiários da justiça gratuita continuam isentos. Em setembro, o STF decidiu que quem ganha até R$ 5 mil por mês tem presunção de falta de recursos; acima disso, precisa provar que não pode pagar, segundo O Tempo.",
+        "O texto cria o Fundo Especial da Justiça do Trabalho, ligado ao TST, para pagar obras, equipamentos, tecnologia e capacitação. O dinheiro não pode bancar despesas com pessoal, salvo o treinamento de juízes e servidores, e o fundo começa a funcionar em 1º de janeiro de 2028. Os novos valores das custas valem a partir do ano seguinte ao da publicação da lei, com prazo mínimo de 90 dias: se ela sair ainda em 2026, as custas mudam em 2027; se sair em janeiro, só em 2028.",
+        "## Quem defendeu e quem criticou",
+        "O relator, senador Eduardo Gomes (PL-TO), argumentou que os usuários podem arcar com parte do custo da Justiça do Trabalho sem jogar toda a conta no orçamento público, e que um reajuste moderado não restringe o acesso à Justiça, segundo a Gazeta do Povo. Segundo ele, os valores estavam congelados desde agosto de 2002. Gomes defendeu a correção anual para evitar longos períodos de congelamento seguidos de aumentos bruscos.",
+        "O senador Magno Malta (PL-ES) se opôs ao projeto, citando o aperto fiscal e a alta dos preços, segundo O Tempo. O sindicato de servidores Sisejufe alertou que a correção automática pode dificultar o acesso dos trabalhadores à Justiça.",
+        "## Os tribunais federais",
+        "O outro projeto cria 48 vagas de desembargador em cinco tribunais regionais federais (TRFs), a segunda instância da Justiça Federal. O TRF-1, com sede em Brasília, fica com 21, e as seis primeiras vão para duas turmas no Amazonas. O TRF-4, do Sul, recebe 9; o TRF-3, de São Paulo e Mato Grosso do Sul, 8; o TRF-5, do Nordeste, 6; e o TRF-2, do Rio de Janeiro e do Espírito Santo, 4. O TRF-6, de Minas Gerais, não ganha desembargadores, segundo O Tempo.",
+        "O texto cria ainda 1.594 cargos de analista e técnico judiciário e 810 cargos em comissão e funções comissionadas. O Superior Tribunal de Justiça (STJ) propôs o projeto em 2014. A Câmara reduziu de 82 para 48 o número de vagas de desembargador, e o texto passou pelas duas Casas no mesmo dia. O relator na Câmara, deputado João Carlos Bacelar (PL-BA), justificou os cargos com dados do Conselho Nacional de Justiça (CNJ): 4,5 milhões de processos novos em 2025 e 10,8 milhões à espera de conclusão.",
+        "O Tempo estimou o custo em cerca de R$ 1 milhão por ano por desembargador, com base na média paga no TRF-1 em setembro, já descontado o abate-teto e sem o 13º salário. Isso daria cerca de R$ 48 milhões por ano para as 48 vagas. Somados os servidores (R$ 276,3 milhões) e os cargos em comissão (R$ 52,6 milhões), a conta do jornal chega a cerca de R$ 377 milhões por ano. As nomeações serão graduais e dependem de dotação no Orçamento.",
+        "O salário-base de desembargador federal é de R$ 41.845,49. Segundo dados do CNJ analisados pelo O Tempo, a média líquida paga no TRF-1 ficou acima do teto constitucional em todos os meses de janeiro a setembro. A Associação dos Juízes Federais do Brasil (Ajufe) afirmou ao jornal que a Justiça Federal cumpre as determinações do STF.",
+        "## Negociação com servidores volta à Câmara",
+        "Na mesma sessão, o Senado aprovou o projeto do governo que garante a servidores e empregados públicos ao menos uma rodada anual de negociação com a administração sobre salários, carreira e condições de trabalho (PL 1.893/2026). O texto prevê mesas permanentes de negociação e licença remunerada para servidores federais com mandato sindical. Como o relator, Randolfe Rodrigues (PT-AP), aceitou uma emenda, o projeto volta à Câmara, segundo a Rádio Senado e O Tempo.",
+        "Também foram à sanção a política Mais Cultura nas Escolas, relatada por Humberto Costa (PT-PE), e o projeto que conta como magistério, para a aposentadoria, o trabalho de formar professores e planejar programas de ensino, relatado por Flávio Arns (PSB-PR), segundo a Rádio Senado. O Congresso volta a votar em 2 de fevereiro."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/senado-aprova-aumento-taxas-justica-do-trabalho/"
+        },
+        {
+          "nome": "O Tempo (custas)",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/12/21/senado-aprova-reajuste-de-13-nas-custas-da-justica-do-trabalho-e-envia-texto-para-sancao-de-lula"
+        },
+        {
+          "nome": "O Tempo (desembargadores)",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/12/21/senado-aprova-48-cargos-de-desembargador-federal-que-podem-custar-r-48-milhoes-por-ano"
+        },
+        {
+          "nome": "Rádio Senado (Boletim.leg)",
+          "url": "https://www12.senado.leg.br/radio/1/boletim.leg/2026/12/21/boletim-leg-edicao-das-22h"
+        },
+        {
+          "nome": "Rádio Senado",
+          "url": "https://www12.senado.leg.br/radio/1/noticia/2026/12/21/plenario-aprova-garantia-de-negociacao-trabalhista-no-setor-publico"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/votacoes-no-congresso-semana-do-natal/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-23/politica-4.jpg",
+        "legenda": "Vista do plenário do Senado Federal, em Brasília, em foto de arquivo.",
+        "credito": "Marcos Oliveira/Agência Senado",
+        "origem": "https://commons.wikimedia.org/wiki/File:PlenarioSenadoFederal.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "mundo": [
+    {
+      "secao": "Israel",
+      "titulo": "Eisenkot leva o Irã a Trump em Mar-a-Lago, e Netanyahu diz ter ordenado um ataque que o novo governo nega ter cancelado",
+      "linhaFina": "Ministro da Defesa, Avigdor Liberman, chama a ordem atribuída ao ex-premiê de \"manifestamente ilegal\"; Irã promete \"dolorosa vingança\" depois de dois atentados que mataram cinco iranianos",
+      "resumo": "O primeiro-ministro de Israel, Gadi Eisenkot, chegou à Flórida nesta terça para encontrar Donald Trump, com o Irã no topo da pauta. Na véspera, Benjamin Netanyahu disse ter mandado o Exército preparar um ataque ao Irã antes de deixar o cargo. O novo governo nega ter cancelado qualquer operação.",
+      "porQueImporta": "É o primeiro encontro pessoal de Trump com um premiê israelense que não seja Netanyahu. Eisenkot chega com posição diferente da do antecessor: segundo seu gabinete, quer destruir o programa nuclear iraniano, mas avalia que o regime não cai só com bombardeios. A disputa interna sobre a suposta ordem de ataque e os atentados contra iranianos aumentam a pressão sobre a conversa.",
+      "texto": [
+        "O primeiro-ministro de Israel, Gadi Eisenkot, desembarcou nesta terça-feira (22) na Flórida para seu primeiro encontro com Donald Trump, com o Irã no topo da pauta. A reunião em Mar-a-Lago, fechada à imprensa, estava marcada para as 19h de Brasília e incluía Gaza e a ajuda militar americana. Até o fechamento desta edição, nenhum dos dois governos havia divulgado o resultado.",
+        "A viagem foi feita sob uma disputa aberta em Israel. Na segunda-feira (21), o ex-premiê Benjamin Netanyahu, hoje líder da oposição, afirmou que mandou as Forças Armadas prepararem um grande ataque ao Irã um dia antes de deixar o cargo, e que o novo governo desistiu da ofensiva. O partido de Eisenkot chamou a versão de mentira.",
+        "## A pauta de Eisenkot",
+        "É o primeiro encontro pessoal de Trump, como presidente, com um primeiro-ministro israelense que não seja Netanyahu. Eisenkot tomou posse em 10 de dezembro, depois da eleição inconclusiva de 27 de outubro, segundo a Revista Oeste e a Al Jazeera. Os dois conversaram pela primeira vez por telefone em 1º de dezembro, segundo a Oeste.",
+        "Antes de embarcar, Eisenkot chamou Trump de um dos \"maiores amigos de Israel\" e disse que o Irã é o tema central da conversa, segundo a agência judaica JTA. Ele voltaria a Israel na mesma noite. Na sua ausência, Liberman responde interinamente pelo governo.",
+        "Um integrante do gabinete do premiê disse ao Times of Israel que Eisenkot levaria a Trump uma posição clara: o regime iraniano não pode ser derrubado apenas por ataques aéreos. Segundo esse relato, a prioridade é destruir o programa nuclear, a começar pelos cerca de 440 quilos de urânio enriquecido, e depois os mísseis. \"Não haverá concessões nesse tema\", afirmou Eisenkot, sobre impedir que o Irã obtenha armas de destruição em massa.",
+        "Gaza também está na lista. O mesmo integrante do gabinete disse que o atraso de Netanyahu em aplicar o plano de 20 pontos de Trump resultou em \"oito meses de tempo perdido\" e num Hamas mais forte, segundo o Times of Israel. Liberman deu ao Conselho da Paz, órgão criado pelo plano americano, 90 dias para garantir o desarmamento do Hamas e avisou que Israel usará \"todos os meios\" se isso não ocorrer, segundo a Al Jazeera.",
+        "Há ainda a ajuda militar. Em 3 de novembro, Trump anunciou que a ajuda financeira anual a Israel terminaria no fim de 2026, embora as vendas de armas continuem. O memorando em vigor, de 38 bilhões de dólares, vale até setembro de 2028. Segundo a Al Jazeera e a emissora israelense Canal 12, citada pelo Times of Israel, Eisenkot pediria de cinco a dez anos a mais de apoio.",
+        "## A ordem de ataque",
+        "A disputa sobre o Irã começou na segunda-feira. Em reunião da bancada do Likud, no Parlamento, Netanyahu disse que, em 9 de dezembro, ele e o então ministro da Defesa, Israel Katz, ordenaram às Forças Armadas que se preparassem para atacar o Irã em poucos dias, segundo a JTA. Numa publicação no X, foi além e disse ter ordenado o próprio ataque, cancelado por Eisenkot e Liberman.",
+        "Segundo o Times of Israel, Netanyahu disse que estava disposto a agir mesmo sem a participação dos Estados Unidos. Ele não detalhou quais capacidades iranianas motivaram a ordem. Nesta terça, repetiu a versão em entrevista à Fox News, horas antes do encontro em Mar-a-Lago. \"A hora está próxima. É preciso agir\", afirmou.",
+        "O partido de Eisenkot, o Yashar, negou que o premiê tenha cancelado o ataque ou os preparativos e disse que os chefes da segurança podem confirmar isso. Eisenkot afirmou que Netanyahu não lhe falou de nenhuma operação iminente na transmissão do cargo e pediu que uma comissão do Parlamento investigue as declarações, segundo o Times of Israel.",
+        "Liberman respondeu de outra forma. Ele chamou a ordem atribuída a Netanyahu de \"manifestamente ilegal\" e disse que ela teria levado à morte de milhares de civis e soldados israelenses. Afirmou que o caso será examinado pelas autoridades competentes e que o ex-premiê terá de prestar contas. Para a JTA, a fala de Liberman pareceu confirmar que a ordem existiu; o Times of Israel registrou que ele não confirmou nem negou isso de forma explícita.",
+        "O porta-voz de Netanyahu afirmou que o chefe do Estado-Maior, Eyal Zamir, informou Liberman de uma ordem escrita e que o ministro emitiu outro documento para revogá-la. Já a rádio do Exército relatou que Zamir se opunha a um ataque isolado e nunca deu uma ordem explícita de preparação. O Canal 12 disse que as tropas ficaram em alerta elevado, mas sem ordem formal de ataque.",
+        "Do lado americano, um funcionário da Casa Branca disse ao Times of Israel que o governo \"não está prestando atenção\" às afirmações de Netanyahu. \"Nosso trabalho é com o atual primeiro-ministro, não com o anterior\", afirmou. Trump disse ao site Axios que não assistiu à entrevista.",
+        "## Os atentados contra iranianos",
+        "Enquanto isso, o Irã prometeu retaliar. Mohsen Rezaei, secretário do Conselho Supremo de Segurança Nacional, escreveu no X que os inimigos que recorreram a \"assassinatos apressados\" sofrerão uma \"dolorosa vingança\", segundo a agência EFE, publicada pela Gazeta do Povo.",
+        "A ameaça veio depois de dois ataques. No domingo (20), um carro explodiu em Safadasht, a oeste de Teerã, e matou duas pessoas. Segundo o site Axios, uma delas era o pesquisador de química Reza Shahrabi Farahani, que comandaria um suposto programa de armas químicas. Teerã nega ter esse tipo de programa, e ninguém assumiu o atentado.",
+        "Na noite de segunda-feira, um drone atingiu um veículo na província de Dhi Qar, no sul do Iraque, e matou três iranianos e um iraquiano. A milícia pró-Irã Kataib Hezbollah disse que os quatro eram seus membros. O Irã culpou os Estados Unidos. Segundo a ABC News e o Axios, um funcionário americano disse que a ação foi das forças dos EUA, o que Washington não confirmou oficialmente. O primeiro-ministro iraquiano, Ali al-Zaidi, mandou investigar.",
+        "Os ataques ocorrem dez meses depois do início da guerra entre Estados Unidos, Israel e Irã, em 28 de fevereiro, que ainda não terminou, segundo a Al Jazeera. Segundo o Times of Israel, o gabinete de Eisenkot prevê uma segunda visita a Washington, mais longa, nas próximas semanas."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/mundo/ira-promete-dolorosa-vinganca-apos-morte-de-cinco-iranianos-em-dois-atentados/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/mundo/lider-israelense-conversa-com-trump-sobre-ira-e-hamas/"
+        },
+        {
+          "nome": "Times of Israel",
+          "url": "https://www.timesofisrael.com/after-netanyahu-claims-his-iran-attack-plan-was-nixed-liberman-says-ex-pm-gave-idf-illegal-order/"
+        },
+        {
+          "nome": "Times of Israel",
+          "url": "https://www.timesofisrael.com/eisenkot-to-tell-trump-iranian-regime-cant-be-toppled-from-the-air-pms-office/"
+        },
+        {
+          "nome": "JTA",
+          "url": "https://www.jta.org/2026/12/21/israel/netanyahu-accuses-eisenkot-and-liberman-of-nixing-iran-strike"
+        },
+        {
+          "nome": "JTA",
+          "url": "https://www.jta.org/2026/12/22/israel/trump-to-welcome-eisenkot-to-mar-a-lago"
+        },
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-23/mundo-1.jpg",
+        "legenda": "Gadi Eisenkot em retrato divulgado por sua assessoria, em foto de arquivo de 7 de junho de 2026.",
+        "credito": "Yahav Trudler – Yahav Studio",
+        "origem": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "rotuloLicenca": "CC BY-SA 3.0"
+      }
+    },
+    {
+      "secao": "ONU",
+      "titulo": "Conselho de Segurança indica Catherine Pollard, da Guiana, para chefiar a ONU por dois meses após 11 votações sem acordo",
+      "linhaFina": "Se a Assembleia Geral confirmar, ela será a primeira mulher no comando da organização e a primeira chefe interina da ONU desde 1961; impasse entre as potências com veto impede a escolha do sucessor de Guterres",
+      "resumo": "O Conselho de Segurança indicou nesta segunda a guianense Catherine Pollard para comandar a ONU de forma interina em janeiro e fevereiro. A ONU não tinha um chefe interino desde 1961. A Assembleia Geral ainda precisa aprovar o nome.",
+      "porQueImporta": "A solução ganha dois meses para as cinco potências com veto chegarem a um nome. Nem a costarriquenha Rebeca Grynspan nem a emiradense Lana Nusseibeh reuniram o apoio necessário. Em 1º de janeiro, o Conselho troca cinco membros rotativos, o que pode mudar a conta. Pollard não poderá concorrer ao cargo definitivo.",
+      "texto": [
+        "O Conselho de Segurança das Nações Unidas indicou nesta segunda-feira (21) a guianense Catherine Pollard, de 66 anos, para chefiar a organização de forma interina. O mandato vai de 1º de janeiro a 28 de fevereiro de 2027, e a decisão veio depois de 11 votações informais sem consenso sobre o sucessor de António Guterres, cujo mandato termina em 31 de dezembro.",
+        "O nome ainda depende da Assembleia Geral, que reúne os 193 países-membros. Os países se reuniram nesta terça-feira (22) para discutir os próximos passos, e diplomatas esperavam uma votação formal até quinta-feira, segundo a Al Jazeera. Se for confirmada, Pollard será a primeira mulher a comandar a ONU em seus 81 anos de história.",
+        "## Como foi a decisão",
+        "A resolução foi aprovada por aclamação, sem votação nominal, numa reunião fechada, anunciou o embaixador da Libéria, Lewis Brown, que preside o Conselho neste mês, segundo a Al Jazeera e o jornal The National, de Abu Dhabi. A proposta partiu dos cinco membros permanentes, com poder de veto: Estados Unidos, Rússia, China, Reino Unido e França. O texto ficou em \"procedimento de silêncio\" durante o fim de semana, prazo em que qualquer país poderia apresentar objeção.",
+        "O texto diz que Pollard não poderá ser considerada para o cargo definitivo, segundo o The National. A interinidade dá ao Conselho cerca de dois meses a mais para chegar a um acordo.",
+        "Os poderes da secretária interina não estão claros. A Carta da ONU não trata da vacância do cargo, e nenhum secretário-geral havia deixado o posto sem sucessor, segundo a agência Reuters, publicada pelo SBT News. \"Está entendido que ela cuidará dos assuntos do dia a dia\", disse à Al Jazeera o embaixador do Paquistão, Syed Haider Shah. Diplomatas ouvidos pela agência AP, em texto publicado pelo jornal argentino La Nación, disseram que não se espera que ela faça nomeações nem tome iniciativas diplomáticas.",
+        "## Quem é Pollard",
+        "Pollard nasceu em Georgetown, na Guiana, em 1960, e é contadora de formação. Entrou na ONU em 1989, no Programa das Nações Unidas para o Desenvolvimento (PNUD), e passou às operações de paz em 1993, onde chefiou o orçamento das missões na antiga Iugoslávia, segundo a Al Jazeera.",
+        "Em 2008, tornou-se secretária-geral assistente para recursos humanos. A partir de 2015, comandou o departamento responsável pela Assembleia Geral e pelas conferências. Desde 2019, é subsecretária-geral para estratégia, política e conformidade de gestão, área que inclui a supervisão do orçamento. Fontes internas citadas pela Reuters a descrevem como direta e lhe atribuem papel na travessia de uma grave crise de caixa da organização.",
+        "\"Pollard é uma veterana da ONU que sabe navegar pelo labirinto da burocracia\", disse Daniel Forti, analista do International Crisis Group, à agência AFP, segundo a Al Jazeera.",
+        "## O impasse",
+        "A escolha do novo secretário-geral está travada desde julho. Um candidato precisa de 9 dos 15 votos do Conselho e de nenhum veto entre os cinco membros permanentes. Nenhum dos sete candidatos conseguiu isso, segundo a AP.",
+        "A ex-vice-presidente da Costa Rica Rebeca Grynspan, que chefia a agência da ONU para comércio e desenvolvimento, liderou quase todas as votações informais. Segundo a Al Jazeera, ela tem o apoio de Reino Unido, França e China, mas enfrenta a oposição de Rússia e Estados Unidos.",
+        "A diplomata Lana Nusseibeh, dos Emirados Árabes Unidos, que entrou na disputa em outubro, ficou em segundo lugar na última rodada, segundo a AP. Ela teria o apoio de Estados Unidos e Rússia, segundo a Al Jazeera. O Reino Unido se opõe, em parte por acusações de que os Emirados forneceram armas às Forças de Apoio Rápido, grupo paramilitar que combate no Sudão. Os Emirados negam.",
+        "Havia expectativa de que a vez fosse da América Latina e do Caribe, região que teve quatro dos sete candidatos. Também havia pressão para que uma mulher fosse escolhida, segundo a AP.",
+        "O embaixador do Panamá, Eloy Alfaro de Alba, admitiu o fracasso na semana passada. Segundo a AP, ele disse que o processo \"não funcionou\" e que isso só enfraquece a imagem da organização.",
+        "## O precedente de 1961",
+        "A última vez que a ONU teve um chefe interino foi em 1961. Naquele ano, o sueco Dag Hammarskjöld morreu num acidente aéreo durante uma missão de paz no atual Congo. A União Soviética defendeu que a organização passasse a ser comandada por um grupo de três pessoas, o que travou a escolha, segundo a AP. A Assembleia Geral nomeou então o birmanês U Thant secretário-geral interino, e ele foi depois efetivado.",
+        "A troca ocorre num ano difícil para a ONU, que perdeu espaço na mediação de guerras e enfrenta cortes de grandes doadores, segundo a Reuters. Os Estados Unidos devem mais de 3 bilhões de dólares em contribuições atrasadas, segundo a Al Jazeera.",
+        "## O próximo passo",
+        "Depois da votação na Assembleia Geral, a disputa volta ao Conselho de Segurança com outra composição. Em 1º de janeiro, saem Dinamarca, Grécia, Paquistão, Panamá e Somália, e entram Áustria, Portugal, Quirguistão, Trinidad e Tobago e Zimbábue. Segundo a Al Jazeera, Dinamarca e Somália se opunham a Nusseibeh, o que pode favorecê-la, embora a oposição britânica continue."
+      ],
+      "fontes": [
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next"
+        },
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
+        },
+        {
+          "nome": "The National",
+          "url": "https://thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim"
+        },
+        {
+          "nome": "La Nación (AP)",
+          "url": "https://www.lanacion.com.ar/usa/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader-nid18122026/"
+        },
+        {
+          "nome": "SBT News (Reuters)",
+          "url": "https://sbtnews.sbt.com.br/noticia/mundo/onu-tera-secretario-geral-interino-apos-impasse-sobre-sucessor-de-guterres"
+        }
+      ]
+    },
+    {
+      "secao": "EUA",
+      "titulo": "Deputados republicanos pedem a volta do Congresso dos EUA depois que o Senado barrou a lei militar de US$ 1,15 trilhão, aprovada todos os anos há 65 anos",
+      "linhaFina": "Sem a lei, o reajuste dos militares em janeiro cai para 3,6%, e bônus e adicionais de risco perdem a base legal em 31 de dezembro; democratas exigiam limites à guerra contra o Irã",
+      "resumo": "Um grupo de deputados republicanos pediu nesta terça que o Congresso americano volte do recesso para aprovar a lei anual de defesa, de 1,15 trilhão de dólares. O Senado barrou o texto no domingo, e a lei pode não sair pela primeira vez em 65 anos. Sem ela, os militares terão reajuste menor em janeiro.",
+      "porQueImporta": "A lei de defesa é aprovada desde o ano fiscal de 1962 e costuma unir os dois partidos. A guerra contra o Irã quebrou esse acordo: os democratas querem limitar novas ofensivas, e Trump ameaça vetar restrições. Em 3 de janeiro, os democratas assumem as duas Casas e passam a ditar o texto.",
+      "texto": [
+        "Um grupo de deputados republicanos pediu nesta terça-feira (22) que o Congresso dos Estados Unidos volte do recesso para aprovar a lei anual de defesa. O texto autoriza 1,15 trilhão de dólares em gastos militares e foi barrado no Senado na madrugada de domingo (20), por 56 votos a 42. Eram necessários 60 votos para levá-lo adiante.",
+        "Se o texto não for aprovado até 3 de janeiro, quando termina a atual legislatura, o Congresso deixará de aprovar a lei pela primeira vez em 65 anos. Segundo o Serviço de Pesquisa do Congresso, citado pelo site Military.com, a lei, conhecida pela sigla NDAA, foi aprovada em todos os anos fiscais desde 1962.",
+        "## O pedido dos republicanos",
+        "Segundo o jornal The Hill, ao menos seis republicanos, cinco deles da Comissão de Forças Armadas da Câmara, fizeram o apelo. O presidente da comissão, Mike Rogers, do Alabama, que deixa o cargo, disse que o Congresso não terminou \"o trabalho\" e que deixar a lei de lado abandonaria as tropas. Bob Latta, de Ohio, disse que votaria \"com prazer\" no Natal e no Ano-Novo.",
+        "O pedido é dirigido principalmente ao presidente da Câmara, Mike Johnson. Os deputados Carlos Gimenez, da Flórida, e Jeff Crank, do Colorado, também citaram o líder da maioria no Senado, John Thune. Don Bacon, de Nebraska, defendeu aprovar a lei agora e discutir o Irã em separado. Até a tarde desta terça, o The Hill não havia registrado resposta de Johnson ou de Thune.",
+        "## Por que o texto parou",
+        "A votação de domingo seguiu em grande parte a divisão partidária, segundo a agência AP, publicada pelo South China Morning Post. Os democratas lideraram a oposição porque queriam incluir limites a novas ações militares ofensivas contra o Irã, guerra que Trump iniciou no fim de fevereiro sem autorização do Congresso, segundo o SBT News.",
+        "Apenas cinco senadores da bancada democrata votaram para abrir o debate: Jack Reed, Jeanne Shaheen, John Fetterman, Sheldon Whitehouse e o independente Angus King, segundo o jornal USA Today. Os senadores Tim Kaine e Tammy Duckworth negociaram com a Casa Branca uma emenda que avançaria rumo ao fim das operações contra o Irã, mas a conversa terminou sem acordo.",
+        "Trump disse que a lei é necessária para \"terminar o trabalho\" no Irã e ameaçou vetá-la se ela trouxer restrições desse tipo, segundo o The Hill. Thune culpou os democratas e disse que eles iriam \"arrastar\" o debate o máximo possível, segundo o USA Today.",
+        "A resistência também existe na Câmara. Segundo o Military.com, os deputados tentaram aprovar o texto três vezes neste mês. Na última, em 16 de dezembro, por um rito que exige dois terços, o placar foi de 205 a 216. Quinze republicanos votaram contra, e quatro democratas, a favor. O deputado democrata Adam Smith, de Washington, citou o custo de 1,15 trilhão, a falta de um dispositivo para encerrar a guerra contra o Irã e a pouca transparência do Pentágono.",
+        "## O que muda para os militares",
+        "O efeito mais imediato é no salário. Sem a lei, todos os militares recebem em 1º de janeiro o reajuste automático de 3,6%, previsto na fórmula legal, segundo o USA Today. O texto barrado previa até 6% para praças, suboficiais e oficiais até o posto de capitão, e 5% para os postos acima. Trump propôs um plano ainda maior, de até 7% para os praças de graduação mais baixa, segundo o Military.com. O Pentágono não informou qual tabela vai aplicar.",
+        "Outros pagamentos perdem a base legal em 31 de dezembro. Entre eles estão os bônus de alistamento e de reengajamento, incentivos a oficiais da área nuclear e o adicional por serviço perigoso, segundo o Military.com. O senador republicano Roger Wicker, presidente da Comissão de Forças Armadas do Senado, alertou que o adicional pago a tropas em áreas de risco, inclusive nas operações contra o Irã, será afetado. Os contratos já assinados não são cancelados.",
+        "Os salários regulares continuam em dia, porque o Pentágono tem verba garantida até 19 de março por outra lei. A lei de defesa autoriza gastos e define a política militar; o dinheiro em si sai das leis de orçamento. Também dependem dela cerca de 14 bilhões de dólares em obras militares em 40 estados e a criação de um comando de guerra autônoma, segundo o Military.com.",
+        "Pelas contas do Escritório de Orçamento do Congresso, de junho, o texto autorizaria 252 bilhões de dólares a mais em gastos discricionários de defesa do que a lei anterior, alta de 28%, segundo o SBT News, com base na agência Reuters. O Pentágono gastou quase 900 bilhões de dólares no ano passado.",
+        "## O próximo passo",
+        "Em 3 de janeiro, toma posse o novo Congresso, com maioria democrata na Câmara e no Senado, conquistada nas eleições de novembro. Os projetos que não forem aprovados até lá perdem a validade e precisam ser reapresentados, embora o texto negociado possa ser reaproveitado, segundo o Military.com.",
+        "Thune disse que a lei pode ser retomada no ano novo. Adam Smith defende uma versão enxuta no início de janeiro, só com o reajuste das tropas e as obras militares, segundo o USA Today. Houve um precedente: em novembro de 2021, uma votação de procedimento também fracassou, e a lei acabou aprovada em dezembro daquele ano."
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Reajuste dos militares americanos em 1º de janeiro, em três hipóteses",
+        "subtitulo": "Teto do reajuste, em %, para os praças de graduação mais baixa (cinco primeiros níveis)",
+        "sufixo": "%",
+        "casas": 1,
+        "dados": [
+          {
+            "rotulo": "Sem a lei (fórmula automática)",
+            "valor": 3.6,
+            "destaque": true
+          },
+          {
+            "rotulo": "Lei barrada no Senado",
+            "valor": 6
+          },
+          {
+            "rotulo": "Plano de Trump",
+            "valor": 7
+          }
+        ],
+        "fonte": {
+          "nome": "Military.com",
+          "url": "https://www.military.com/senate-failure-advance-defense-bill-ndaa-may-impact-what-pay-raise-troops-get-january-1"
+        }
+      },
+      "fontes": [
+        {
+          "nome": "The Hill (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/politics/articles/growing-bloc-house-republicans-urges-164216767.html"
+        },
+        {
+          "nome": "Military.com",
+          "url": "https://www.military.com/senate-failure-advance-defense-bill-ndaa-may-impact-what-pay-raise-troops-get-january-1"
+        },
+        {
+          "nome": "USA Today (via Yahoo News)",
+          "url": "https://ca.news.yahoo.com/gop-controlled-senate-heads-home-175235658.html"
+        },
+        {
+          "nome": "SBT News (Reuters)",
+          "url": "https://sbtnews.sbt.com.br/noticia/mundo/senado-dos-eua-trava-projeto-de-defesa-de-us-1-15-trilhao-de-trump"
+        },
+        {
+          "nome": "South China Morning Post (AP)",
+          "url": "https://scmp.com/news/world/united-states-canada/article/3378755/us-breaks-65-year-streak-does-not-approve-us1-trillion-defence-budget"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-23/mundo-3.jpg",
+        "legenda": "Fachada oeste do Capitólio dos Estados Unidos, em Washington, em foto de arquivo.",
+        "credito": "Architect of the Capitol/Wikimedia Commons",
+        "rotuloLicenca": "Domínio público",
+        "origem": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_West_Front_in_March.jpg"
+      }
+    },
+    {
+      "secao": "Argentina",
+      "titulo": "Senado argentino adia por falta de quórum o acordo comercial de Milei com os EUA, e Lula convida a vice Villarruel para a posse",
+      "linhaFina": "Governo cita as tempestades e o pouco tempo de debate para explicar as ausências, e votação deve ficar para fevereiro ou março; Milei, que não reconheceu a vitória de Lula, segue fora da lista de convidados da posse",
+      "resumo": "O Senado argentino não conseguiu reunir os 37 senadores necessários e adiou nesta terça a votação do acordo comercial com os Estados Unidos, prioridade de Javier Milei. No mesmo dia, veio a público que Lula convidou a vice-presidente Victoria Villarruel, rompida com Milei, para a posse de 5 de janeiro. Milei segue fora da lista.",
+      "porQueImporta": "O acordo com Washington é peça central da política externa de Milei, e o adiamento mostra que o governo ainda depende de aliados no Senado. O convite a Villarruel, rompida com o presidente desde o primeiro ano de governo, é mais um capítulo de uma crise que levou o Brasil a retirar seu embaixador de Buenos Aires.",
+      "texto": [
+        "O Senado da Argentina adiou nesta terça-feira (22) a votação do acordo comercial com os Estados Unidos, prioridade de Javier Milei no Congresso. A sessão, marcada para o meio-dia, não conseguiu reunir os 37 senadores necessários para abrir os trabalhos, e o tema deve voltar só em fevereiro ou março.",
+        "No mesmo dia, a imprensa argentina confirmou que o presidente Luiz Inácio Lula da Silva convidou a vice-presidente Victoria Villarruel para sua posse, em 5 de janeiro, em Brasília. Milei, com quem Villarruel está rompida, continua fora da lista de convidados.",
+        "## A sessão que não aconteceu",
+        "Meia hora depois do horário marcado, o painel do Senado mostrava zero presentes e 72 ausentes, segundo o jornal El Litoral. O líder do bloco peronista, José Mayans, anunciou o encerramento da sessão por falta de quórum. O acordo era o único item da pauta, e a sessão podia ser a última do ano na Casa, segundo o Infobae.",
+        "A líder do bloco governista A Liberdade Avança, Patricia Bullrich, apresentou dois motivos: o pouco tempo de debate sobre o acordo e as tempestades que impediram alguns senadores de chegar das províncias. Segundo a revista Perfil, havia previsão de temporais fortes em províncias como Corrientes e Santa Fé. A sessão foi adiada para \"continuar trabalhando sobre o tema\", disse Bullrich.",
+        "A Perfil e o canal Telesur registraram que as dificuldades eram anteriores ao mau tempo. Três senadores do bloco Convicção Federal e da União Cívica Radical (UCR) anunciaram que não ocupariam suas cadeiras. A UCR liberou seus senadores para votar como quisessem, e os kirchneristas avisaram que só entrariam no plenário se o governo reunisse o quórum sozinho, segundo o Infobae.",
+        "O bloco da UCR, liderado por Leonel Chiarella, chamou o texto de \"acordo desequilibrado\". O partido contou 113 obrigações para a Argentina e 10 para os Estados Unidos, segundo o Infobae. Aliados haviam pedido mais tempo para estudar o texto, enquanto a Casa Rosada pressionava pela votação antes do fim do ano, segundo a Perfil. O Congresso pode aprovar ou rejeitar o acordo, mas não pode modificá-lo.",
+        "## O que diz o acordo",
+        "O Acordo sobre Comércio e Investimento Recíprocos (ARTI, na sigla em espanhol) foi assinado em 5 de fevereiro, em Washington, pelo chanceler argentino, Pablo Quirno, e pelo representante comercial americano, Jamieson Greer. Um protocolo de emenda foi acrescentado em 14 de outubro. Não é um tratado de livre comércio, segundo o Infobae.",
+        "Pelo texto, os Estados Unidos aplicarão a tarifa geral de nação mais favorecida a 1.675 posições de produtos argentinos, que correspondem a cerca de 3,5% das exportações do país para o mercado americano. A Argentina zerará as tarifas de importação de 221 produtos americanos, como máquinas, equipamentos médicos e químicos, e reduzirá a 2% a tarifa de outras 20 posições, a maioria autopeças. O texto também prevê cotas para veículos, carne e outros produtos agropecuários.",
+        "O governo anunciou a ampliação da cota de carne bovina argentina nos Estados Unidos, de 20 mil para 100 mil toneladas, mas a medida não está escrita como obrigação no acordo, segundo o Infobae. Há ainda compromissos regulatórios: a Argentina aceitará, como regra geral, as autorizações da FDA, a agência sanitária americana, para remédios e equipamentos médicos.",
+        "Os críticos dizem que parte das reduções pode contrariar a Tarifa Externa Comum do Mercosul; o governo afirma que o acordo respeita as regras do bloco. Pablo Lavigne, coordenador de produção do governo, disse que o texto melhora o acesso da carne e do alumínio argentinos, segundo a Telesur. O ex-chanceler peronista Jorge Taiana o chamou de acordo \"de segunda categoria\".",
+        "## O convite de Lula",
+        "A notícia do convite a Villarruel saiu numa coluna da jornalista Janaína Figueiredo, no UOL, e foi confirmada pelo jornal El Cronista com fontes da presidência do Senado argentino, que Villarruel comanda. Segundo o Infobae, o convite foi enviado à embaixada do Brasil em Buenos Aires, e uma cópia formal deve ser entregue à vice. Ela ainda não confirmou presença.",
+        "Também foram convidados o governador da província de Buenos Aires, Axel Kicillof, a ex-presidente Cristina Kirchner, o ex-ministro Sergio Massa e os ex-presidentes Mauricio Macri, Alberto Fernández e Eduardo Duhalde, segundo o Infobae e o El Cronista. Cristina cumpre prisão domiciliar e precisaria de autorização judicial para viajar, segundo a Perfil.",
+        "Villarruel e Milei estão rompidos desde o primeiro ano de governo, segundo o Infobae. A vice tem divergências públicas com o presidente e foi afastada das decisões centrais. Na visita do papa Leão XIV à Argentina, ela não participou dos encontros oficiais e teve uma audiência separada.",
+        "## A crise com o Brasil",
+        "A exclusão de Milei foi decidida em novembro, segundo uma fonte do governo brasileiro ouvida pela AFP, em texto publicado pela Folha de Pernambuco. Milei não reconheceu a vitória de Lula sobre Flávio Bolsonaro em outubro, questionou o sistema eleitoral brasileiro e, em agosto, chamou Lula de \"ladrão\" e \"presidiário\". O Brasil retirou o embaixador Julio Bitelli de Buenos Aires e é representado por um encarregado de negócios.",
+        "Na cúpula do Mercosul em Montevidéu, no início de dezembro, os dois presidentes não se cumprimentaram, segundo a Perfil. Lula criticou os acordos comerciais individuais da Argentina e disse que \"se está cruzando uma linha vermelha\", segundo o Infobae.",
+        "## O próximo passo",
+        "Sem data para o acordo, Milei tinha discurso em cadeia nacional marcado para a noite de terça, às 20h30, para fazer um balanço de 2026, segundo o jornal La Nación. Em entrevista prévia, o presidente admitiu que este foi \"um ano difícil\" e que a economia cresceu \"menos do que o esperado\"."
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "O que cada lado concede no acordo Argentina-EUA",
+        "subtitulo": "Número de posições tarifárias beneficiadas",
+        "dados": [
+          {
+            "rotulo": "Produtos argentinos com tarifa de nação mais favorecida nos EUA",
+            "valor": 1675,
+            "destaque": true
+          },
+          {
+            "rotulo": "Produtos americanos com tarifa zero na Argentina",
+            "valor": 221
+          },
+          {
+            "rotulo": "Produtos americanos com tarifa reduzida a 2% na Argentina",
+            "valor": 20
+          }
+        ],
+        "fonte": {
+          "nome": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/22/que-es-el-arti-los-puntos-clave-del-acuerdo-comercial-entre-argentina-y-los-eeuu-que-trata-hoy-el-senado/"
+        }
+      },
+      "fontes": [
+        {
+          "nome": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/22/lula-da-silva-invito-a-victoria-villarruel-a-su-asuncion-y-mantiene-excluido-a-javier-milei-por-la-crisis-bilateral/"
+        },
+        {
+          "nome": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/22/que-es-el-arti-los-puntos-clave-del-acuerdo-comercial-entre-argentina-y-los-eeuu-que-trata-hoy-el-senado/"
+        },
+        {
+          "nome": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/22/senado-en-vivo-las-ultimas-noticias-sobre-el-debate-del-acuerdo-comercial-entre-argentina-y-estados-unidos/"
+        },
+        {
+          "nome": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/lula-invito-a-victoria-villarruel-a-su-asuncion-y-deja-afuera-a-milei-en-medio-de-la-tension-bilateral/"
+        },
+        {
+          "nome": "El Litoral",
+          "url": "https://www.ellitoral.com/politica/senadodelanacion-arti-estadosunidos-quorum-javiermilei-patriciabullrich-josemayans-acuerdocomercial_0_PQhakEHIgw.html"
+        },
+        {
+          "nome": "Perfil",
+          "url": "https://perfil.com/politica/el-oficialismo-culpo-a-las-intensas-tormentas-por-la-ausencia-de-senadores-para-votar-el-acuerdo-con-ee.uu.-auSMH0W5YJNh"
+        },
+        {
+          "nome": "Telesur",
+          "url": "https://www.telesurtv.net/senado-argentina-sin-quorum-debate-acuerdo-eeuu/"
+        },
+        {
+          "nome": "La Nación",
+          "url": "https://www.lanacion.com.ar/politica/a-que-hora-es-la-cadena-nacional-de-javier-milei-hoy-martes-22-de-diciembre-nid22122026/"
+        },
+        {
+          "nome": "Folha de Pernambuco (AFP)",
+          "url": "https://www.folhape.com.br/politica/milei-nao-sera-convidado-para-a-posse-do-presidente-lula/526463/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-23/mundo-4.jpg",
+        "legenda": "Javier Milei na cerimônia de transmissão da presidência do Mercosul, em Montevidéu, em foto de arquivo.",
+        "credito": "Casa Rosada",
+        "licenca": "https://creativecommons.org/licenses/by/2.5/ar/",
+        "rotuloLicenca": "CC BY 2.5 AR"
+      }
+    }
+  ],
+  "cultura": [
+    {
+      "secao": "Cinema",
+      "titulo": "Nintendo mostra o primeiro trailer do filme de \"Zelda\" e confirma Sam Neill como o rei de Hyrule",
+      "linhaFina": "Prévia de pouco mais de dois minutos saiu numa transmissão especial nesta terça; Shigeru Miyamoto diz que o longa está na fase final de edição e estreia em 29 de abril no Brasil",
+      "resumo": "A Nintendo exibiu nesta terça-feira as primeiras cenas de The Legend of Zelda, a versão com atores da série de games. O trailer apresentou o elenco de apoio, com Sam Neill no papel do rei de Hyrule. O filme, dirigido por Wes Ball, estreia no Brasil em 29 de abril.",
+      "porQueImporta": "Segundo o GameSpot, é a primeira adaptação com atores de um jogo da Nintendo desde \"Super Mario Bros.\", de 1993, e a empresa banca mais da metade do orçamento. As animações de Mario passaram de US$ 1 bilhão de bilheteria cada uma, e agora a Nintendo leva para o cinema com atores a sua outra franquia mais conhecida.",
+      "texto": [
+        "A Nintendo divulgou nesta terça-feira (22) o primeiro trailer de \"The Legend of Zelda\", filme com atores baseado na sua série de videogames. A prévia tem pouco mais de dois minutos e foi exibida numa transmissão especial da empresa, o Nintendo Direct, às 11h de Brasília, segundo o Omelete e o Notebookcheck.",
+        "Na mesma apresentação, o criador da série e produtor do longa, Shigeru Miyamoto, disse que o filme está \"na fase final de edição\". O trailer também apresentou o elenco de apoio, até então mantido em segredo. O longa estreia em 30 de abril de 2027 nos Estados Unidos; no Brasil, a data informada pelo Omelete é 29 de abril.",
+        "## O que o trailer mostra",
+        "As imagens começam com os Koroks, pequenos espíritos da floresta, e com a Lua de Sangue, elementos que remetem a \"Breath of the Wild\", jogo de 2017, segundo o site GameSpot. De acordo com o Notebookcheck, a narração fica a cargo da Grande Árvore Deku, que alerta para o avanço de um mal e explica o que é a Triforça, o artefato que move a história da série.",
+        "O trailer passa ainda pelos povos de Hyrule, como Gorons, Zoras e Ritos, pelo Castelo de Hyrule, pela Espada Mestra e por ilhas que flutuam no céu, outra referência aos jogos mais recentes, segundo o mesmo site. A trilha usa o tema principal da série, e Link, o protagonista, não fala, como nos games, de acordo com o site VGTimes.",
+        "A Nintendo não revelou o enredo nem disse em qual jogo o filme se baseia. Segundo o VGTimes, Miyamoto descreveu a obra como uma história original que aproveita ideias de quatro décadas da franquia. De acordo com o Notebookcheck, ele disse que o filme acompanha o despertar de três personagens: Zelda, ligada à sabedoria; Ganondorf, ao poder; e Link, à coragem.",
+        "## O elenco",
+        "Os protagonistas já eram conhecidos desde julho de 2025. Benjamin Evan Ainsworth faz Link, e Bo Bragason interpreta a princesa Zelda. Os dois apareceram pela primeira vez caracterizados em fotos divulgadas pela Nintendo em novembro do ano passado, segundo o site Quartz.",
+        "A transmissão desta terça confirmou o papel de outros atores. Uli Latukefu interpreta Ganondorf, o vilão da série, e Dichen Lachman vive Impa, protetora da princesa. Simon Helberg faz Beedle, um mercador ambulante. Sam Neill, de \"Jurassic Park\", interpreta o rei Rhoam, pai de Zelda, segundo o GameSpot e o Notebookcheck.",
+        "Neill morreu em julho deste ano, aos 78 anos, segundo o Omelete. De acordo com o Quartz e o Notebookcheck, ele concluiu as filmagens antes de morrer, e o filme está entre seus últimos trabalhos. Yvonne Strahovski e Lydia Peckham também estão no elenco, segundo o Game Informer, mas seus papéis não foram revelados.",
+        "## Quem faz o filme",
+        "A direção é de Wes Ball, da trilogia \"Maze Runner\" e de \"Planeta dos Macacos: O Reinado\". Miyamoto divide a produção com o americano Avi Arad. O roteiro é de T.S. Nowlin, a partir de um argumento de Derek Connolly, segundo o Notebookcheck.",
+        "A produção é da Nintendo e da Arad Productions. A Sony Pictures cuida da distribuição nos cinemas do mundo todo e participa do financiamento, mas a Nintendo responde por mais da metade dos recursos, segundo comunicado da própria empresa japonesa divulgado em setembro.",
+        "O projeto foi anunciado por Miyamoto em 7 de novembro de 2023, segundo o Quartz. As filmagens, na Nova Zelândia, já tinham terminado em maio deste ano. Em maio, a estreia foi antecipada em uma semana, de 7 de maio para 30 de abril de 2027, sem explicação oficial, de acordo com o mesmo site.",
+        "## A aposta da Nintendo no cinema",
+        "Segundo o GameSpot, \"The Legend of Zelda\" é a primeira adaptação com atores de um jogo da Nintendo desde \"Super Mario Bros.\", de 1993. Nos últimos anos, a empresa levou seus personagens às salas de cinema em animações feitas com a Illumination e a Universal.",
+        "\"Super Mario Bros.: O Filme\", de 2023, arrecadou US$ 1,36 bilhão no mundo, e \"Super Mario Galaxy: O Filme\" foi o primeiro longa de 2026 a passar de US$ 1 bilhão, segundo o site TheWrap. A Nintendo trata o cinema como uma forma de levar suas marcas a quem não joga videogame, como disse em nota ao anunciar o filme de \"Zelda\", em 2023, segundo o Quartz.",
+        "A transmissão desta terça foi dedicada só ao filme. Ela havia sido anunciada na semana passada pelo próprio Miyamoto, na conta oficial da Nintendo no X, com a promessa de \"uma primeira visão do mundo de The Legend of Zelda\", segundo o Omelete. Conforme o Game Informer havia antecipado, a empresa não trouxe novidades sobre os jogos da série.",
+        "## Próximos passos",
+        "A estreia mundial está marcada para o fim de abril. Segundo o Notebookcheck, o filme chega aos cinemas da França e da Coreia do Sul em 28 de abril; do Japão, da Alemanha e da Austrália em 29 de abril; e dos Estados Unidos, do Canadá e do Reino Unido em 30 de abril. A Nintendo não informou se haverá novos trailers antes do lançamento."
+      ],
+      "fontes": [
+        {
+          "nome": "GameSpot",
+          "url": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/"
+        },
+        {
+          "nome": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Nintendo-drops-first-The-Legend-of-Zelda-movie-trailer-and-cast.1486529.0.html"
+        },
+        {
+          "nome": "Quartz",
+          "url": "https://qz.com/live-action-legend-of-zelda-films-path-from-nov-7-2023"
+        },
+        {
+          "nome": "Omelete",
+          "url": "https://www.omelete.com.br/filmes/the-legend-of-zelda-anuncio-nintendo-direct-dez-trailer"
+        },
+        {
+          "nome": "VGTimes",
+          "url": "https://vgtimes.com/movies-and-tv-series/178478-nintendo-reveals-first-trailer-for-the-legend-of-zelda-movie-featuring-ganondorf-impa-and-king-of-hyrule.html"
+        },
+        {
+          "nome": "Game Informer",
+          "url": "https://gameinformer.com/2026/12/18/the-first-footage-of-legend-of-zelda-movie-will-premiere-in-a-nintendo-direct-next-week"
+        },
+        {
+          "nome": "Nintendo (comunicado de 8/9/2026)",
+          "url": "https://www.nintendo.co.jp/corporate/release/en/2026/260908.html"
+        },
+        {
+          "nome": "TheWrap",
+          "url": "https://www.thewrap.com/creative-content/movies/super-mario-galaxy-movie-1-billion/"
+        },
+        {
+          "nome": "Omelete (Sam Neill)",
+          "url": "https://www.omelete.com.br/filmes/the-legend-of-zelda-live-action-sera-ultimo-trabalho-de-sam-neill"
+        }
+      ]
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Consumidor. A Câmara aprovou na segunda (21), em votação simbólica, o projeto que inclui a obsolescência programada entre as práticas abusivas do Código de Defesa do Consumidor. O texto, que já tinha passado pelo Senado, obriga fabricantes a oferecer peças, ferramentas e manuais por pelo menos cinco anos e segue para sanção do presidente Lula, segundo a Gazeta do Povo.",
+      "fonte": {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/congresso-aprova-projeto-contra-obsolescencia-programada-produtos/"
+      }
+    },
+    {
+      "texto": "Igreja. O papa Leão XIV nomeou nesta terça (22) o cardeal Sergio da Rocha, de 67 anos, novo arcebispo de São Paulo. Ele deixa a Arquidiocese de Salvador e substitui o cardeal Odilo Scherer, de 77 anos, que comandava a arquidiocese havia mais de 19 anos, segundo o Vatican News.",
+      "fonte": {
+        "nome": "Vatican News",
+        "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-nomeia-cardeal-sergio-da-rocha-arcebispo-de-sao-paulo-br.html"
+      }
+    },
+    {
+      "texto": "Saúde. O Brasil registrou 3.379 casos de mpox em 2026, com cinco mortes, três no Rio de Janeiro e duas em São Paulo, segundo o Ministério da Saúde. O ministro Alexandre Padilha disse nesta terça (22) que os casos desaceleram nos estados mais atingidos, mas sobem levemente em parte do Nordeste e do Centro-Oeste e no Rio Grande do Sul, segundo a Agência Brasil.",
+      "fonte": {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao"
+      }
+    },
+    {
+      "texto": "Cuba. O deputado democrata Gregory Meeks, da Comissão de Relações Exteriores da Câmara dos EUA, acusou em nota na segunda (21) Donald Trump, Marco Rubio e Pete Hegseth de planejar uma operação militar contra Cuba, que chamou de \"ilegal e desnecessária\". Ele promete propor no novo Congresso um projeto para barrar verbas para a ação.",
+      "fonte": {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/mundo/democratas-da-camara-dos-eua-acusam-trump-de-conspirar-por-operacao-militar-em-cuba/"
+      }
+    },
+    {
+      "texto": "Imposto de Renda. A Receita Federal abriu nesta terça (22) a consulta ao lote de restituição de quem saiu da malha fina. São R$ 498,5 milhões para 141.594 contribuintes, com pagamento em 30 de dezembro, segundo a Agência Brasil.",
+      "fonte": {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda"
+      }
+    }
+  ],
+  "paraEntender": {
+    "titulo": "As datas que vêm por aí",
+    "itens": [
+      "23 de dezembro. O IBGE divulga às 9h o IPCA-15 de dezembro, a prévia da inflação oficial.",
+      "24 de dezembro. Começa a primeira das três tréguas de fim de ano anunciadas pela Rússia na guerra da Ucrânia, que vai até 26 de dezembro. As outras estão previstas de 31 de dezembro a 2 de janeiro e de 6 a 8 de janeiro.",
+      "5 de janeiro. Posse de Lula para o quarto mandato, em Brasília.",
+      "8 de janeiro. Ao meio-dia, termina a sessão virtual extraordinária em que o STF julga os limites das decisões individuais dos ministros.",
+      "27 de janeiro. O Copom anuncia a primeira decisão de 2027 sobre a taxa Selic, ao fim da reunião iniciada no dia 26.",
+      "1º de fevereiro. Tomam posse os deputados federais eleitos em outubro.",
+      "1º de março. Data prevista para o início da cobrança da CBS, do IBS e do Imposto Seletivo, pelo acordo homologado em 21 de dezembro pelo ministro Dias Toffoli, do STF."
+    ],
+    "fontes": [
+      {
+        "nome": "BP Money",
+        "url": "https://bpmoney.com.br/economia/ipca-15-inflacao-eua-agenda-economica-semana-natal/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/mundo/russia-anuncia-cessar-fogo-na-ucrania-para-natal-catolico-e-ortodoxo/"
+      },
+      {
+        "nome": "InvestNews",
+        "url": "https://investnews.com.br/economia/posse-de-lula-data-horario-shows/"
+      },
+      {
+        "nome": "Jovem Pan",
+        "url": "https://jovempan.com.br/politica/fachin-convoca-sessao-extraordinaria-do-stf-sobre-decisoes-monocraticas/"
+      },
+      {
+        "nome": "InvestNews",
+        "url": "https://investnews.com.br/economia/calendario-do-copom-2027-selic-juros/"
+      },
+      {
+        "nome": "Tribuna de Minas",
+        "url": "https://tribunademinas.com.br/maistendencias/quando-comeca-o-mandato-dos-deputados-federais-eleitos-nas-eleicoes-de-2026"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/toffoli-homologa-acordo-que-adia-reforma-tributaria-para-marco-de-2027/"
+      }
+    ]
+  },
+  "tecnologia": [
+    {
+      "secao": "Games",
+      "titulo": "Governo americano processa a Roblox e o presidente da empresa sob acusação de enganar pais sobre a segurança de crianças",
+      "linhaFina": "Ação da FTC com a Pensilvânia e Utah acusa a plataforma de não proteger menores de predadores; Roblox chama as acusações de \"falhas\" e diz que vai se defender",
+      "resumo": "A FTC, agência americana de defesa do consumidor, processou a Roblox e o presidente-executivo David Baszucki. A agência e dois estados acusam a plataforma de enganar os pais sobre a segurança das crianças. A Roblox discorda e diz que tem certificação de um programa aprovado pela própria FTC.",
+      "porQueImporta": "A Roblox já era alvo de ações de estados americanos, mas agora o processo vem do governo federal e inclui o presidente da empresa como réu. A plataforma aceita usuários a partir de 5 anos, e o resultado pode obrigar mudanças nos controles para pais e no bate-papo.",
+      "texto": [
+        "A Comissão Federal de Comércio dos Estados Unidos (FTC) processou a Roblox e o presidente-executivo, David Baszucki, por supostamente enganar pais sobre a segurança infantil. A ação foi apresentada na segunda-feira (21) num tribunal federal de Utah, ao lado dos estados da Pensilvânia e de Utah, segundo o TechCrunch e a ABC7.",
+        "Segundo a acusação, a Roblox não protegeu crianças e adolescentes de predadores sexuais e enganou pais e usuários sobre suas medidas de segurança. A empresa teria afirmado que os pais podiam limitar com quem os filhos conversam ou desligar o bate-papo, mas a FTC classifica essas afirmações como \"falsas ou enganosas\".",
+        "A queixa diz que o chat de texto funciona sem filtro em vários espaços da plataforma e que o chat de voz também não é filtrado. Afirma ainda que a Roblox não avisa os pais nem pede consentimento antes de adolescentes mais novos usarem a voz, e que não oferece meio de desligar esse recurso, de acordo com o TechCrunch.",
+        "## Privacidade de menores",
+        "A ação também acusa a empresa de violar a COPPA, a regra americana de proteção da privacidade de crianças na internet. Segundo a ABC7, a Roblox teria coletado dados pessoais sem avisar os pais nem obter o consentimento deles, e deixado os controles parentais e a exclusão de contas difíceis de achar e de usar. Os autores pedem julgamento por júri, multas e restituição de valores.",
+        "O presidente da FTC, Andrew Ferguson, disse em nota que a Roblox sabe \"há anos\" que falha em dar aos pais meios reais de supervisão, segundo o TechCrunch.",
+        "## A resposta da empresa",
+        "A Roblox afirmou discordar do que chamou de \"alegações falhas\". A empresa diz ter certificação, há anos, de um programa de privacidade infantil aprovado pela própria FTC, e afirma ter sido uma das primeiras a exigir verificação real de idade antes do bate-papo. Diz ainda que vai continuar a reforçar as proteções e que quer trabalhar com os reguladores numa norma de segurança que inclua checagem de idade para recursos de maior risco.",
+        "Segundo a ABC7, a Roblox tem pelo menos 130 milhões de usuários ativos por dia e aceita jogadores a partir de 5 anos. Os procuradores-gerais do Texas e da Louisiana já tinham processado a empresa por questões de segurança infantil, segundo o TechCrunch. Não há data para a primeira audiência."
+      ],
+      "fontes": [
+        {
+          "nome": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+        },
+        {
+          "nome": "ABC7 Los Angeles",
+          "url": "https://abc7.com/story/ftc-sues-roblox-alleging-misled-parents-child-safety/20188040/"
+        }
+      ]
+    }
+  ],
+  "negocios": [
+    {
+      "secao": "Varejo",
+      "titulo": "Casas Bahia apresenta plano de recuperação judicial e propõe corte de 80% para credores que não aderirem",
+      "linhaFina": "Grupo deve R$ 17,3 bilhões e quer transformar parte das dívidas em ações; credores ainda vão votar a proposta, em assembleia sem data marcada",
+      "resumo": "O Grupo Casas Bahia entregou à Justiça de São Paulo o plano para renegociar dívidas de R$ 17,3 bilhões. Os credores que se tornarem parceiros podem receber até 100% do valor em títulos conversíveis em ações. Os demais teriam desconto de 80% e quase 11 anos de carência. O plano ainda precisa ser aprovado pelos credores.",
+      "porQueImporta": "Trabalhadores, fornecedores e bancos estão entre os credores, e a proposta troca parte da dívida por participação na empresa. O resultado da votação vai definir quanto cada grupo recebe e quem passa a ser sócio da varejista.",
+      "texto": [
+        "O Grupo Casas Bahia apresentou na segunda-feira (21) à Justiça de São Paulo o plano de recuperação judicial para renegociar dívidas de R$ 17,3 bilhões. O documento foi divulgado em fato relevante à Comissão de Valores Mobiliários, segundo O Globo e a Exame.",
+        "O plano divide os credores em dois grupos. Os chamados credores parceiros podem receber até 100% do que têm a receber em debêntures, títulos de dívida que podem ser convertidos em ações no fim do terceiro ano do plano. Quem não aderir teria desconto de 80% sobre o valor devido e carência de 131 meses, quase 11 anos, antes de começar a receber, segundo O Globo e o site SpaceMoney.",
+        "## Trabalhadores e fornecedores",
+        "Os créditos trabalhistas seriam pagos em dinheiro até o limite de R$ 70 mil por pessoa. O que passar disso entraria nas condições gerais, com o desconto de 80% e a mesma carência, segundo o SpaceMoney e o site Gazeta Mercantil. Pelos exemplos do SpaceMoney, um crédito de R$ 1 milhão teria R$ 70 mil pagos em dinheiro, e os R$ 930 mil restantes cairiam para R$ 186 mil, antes da correção.",
+        "Fornecedores que continuarem a vender para a rede poderiam receber o valor cheio em debêntures conversíveis, com prazo mínimo de 120 dias para o pagamento das novas compras, segundo a Gazeta Mercantil. O plano prevê ainda captar R$ 2 bilhões em recursos novos ao longo de 2027, de acordo com O Globo.",
+        "## O tamanho do problema",
+        "A empresa pediu recuperação judicial em 16 de agosto, e a Justiça aceitou o processamento em 21 de outubro. O plano trata de R$ 17,3 bilhões; no balanço do terceiro trimestre, segundo a Exame, as dívidas sujeitas à recuperação somavam R$ 15,5 bilhões, e as fontes não detalham a diferença. No mesmo período, a companhia teve prejuízo de cerca de R$ 4,5 bilhões, e a receita caiu 38% em relação a um ano antes, segundo o SpaceMoney.",
+        "As ações (BHIA3) eram negociadas a R$ 0,60 na tarde desta terça-feira (22), alta de 1,69%, segundo o SpaceMoney. A advogada Giovanna Michelleto, do MIT Advogados, ouvida pelo site, estimou que, com esse preço e a conversão prevista a R$ 3,71 por ação, cada R$ 100 mil em dívida convertida valeria hoje cerca de R$ 15,9 mil em ações.",
+        "A assembleia de credores que vai votar o plano ainda não tem data. Se aprovado, ele precisa ser homologado pela Justiça, e os termos podem mudar durante a negociação, segundo a Exame."
+      ],
+      "fontes": [
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/invest/mercados/casas-bahia-plano-recuperacao-judicial-credores-acoes/"
+        },
+        {
+          "nome": "O Globo (reproduzido pela Tribuna do Sertão)",
+          "url": "https://www.tribunadosertao.com.br/financas/2026/12/22/1051186-casas-bahia-apresenta-plano-para-renegociar-divida-de-r-173-bilhoes"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://spacemoney.com.br/investimentos/acoes/casas-bahia-recuperacao-judicial-credores-trabalhadores"
+        },
+        {
+          "nome": "Gazeta Mercantil",
+          "url": "https://gazetamercantil.com/casas-bahia-plano-recuperacao-judicial-dividas-credores"
+        }
+      ]
+    }
+  ],
+  "marketing": [
+    {
+      "secao": "Mídia",
+      "titulo": "Só 7% dos fãs da Copa ouvidos pela Forrester nos EUA assinariam a Netflix pelo torneio, aponta pesquisa da Forrester",
+      "linhaFina": "Plataforma comprou os direitos das Copas de 2030 e 2034 nos EUA; consultoria diz que a receita de publicidade não paga o investimento e sugere versão gratuita com anúncios",
+      "resumo": "A Netflix comprou os direitos exclusivos das Copas de 2030 e 2034 nos Estados Unidos. Uma pesquisa da consultoria Forrester indica que só 7% dos fãs assinariam o serviço por causa do torneio. Mais da metade prefere assistir de graça, com anúncios.",
+      "porQueImporta": "A Copa é um dos eventos que mais atraem anunciantes na televisão. Se os jogos ficarem só para assinantes, a audiência e a receita de publicidade podem encolher, segundo a Forrester, o que pressiona a Netflix a pensar num modelo gratuito com anúncios.",
+      "texto": [
+        "Só 7% dos americanos que acompanham a Copa do Mundo assinariam ou voltariam a assinar a Netflix para ver o torneio, segundo pesquisa da consultoria Forrester. A plataforma confirmou em 17 de dezembro que tem os direitos exclusivos das Copas de 2030 e 2034 nos Estados Unidos, em inglês e espanhol. A análise dos números foi repercutida nesta segunda-feira (21) pelo site Marketing Dive.",
+        "O levantamento ouviu 238 adultos americanos que assistem a jogos da Copa pelo menos de vez em quando, entre 14 e 16 de dezembro. Os dados não são ponderados para representar toda a população, segundo a própria Forrester.",
+        "Se os jogos de 2030 exigirem assinatura, 55% veriam com a conta que já têm. Outros 12% assistiriam em bares ou telões, e 12% deixariam de ver o torneio. Quando a pergunta é sobre o modelo preferido, 58% querem todas as partidas de graça, com anúncios, e 19% preferem só os jogos principais abertos.",
+        "## A conta da publicidade",
+        "A Netflix não divulgou quanto pagou. Relatos da imprensa americana, citados pela Marketing Dive, falam em valores entre US$ 3,75 bilhões e US$ 4 bilhões, numa disputa vencida contra a Fox Sports, que transmitia o torneio desde 2015. Segundo a Forrester, a Copa de 2026 rendeu cerca de US$ 1,19 bilhão em publicidade nos Estados Unidos, somando Fox, Telemundo e Peacock.",
+        "A consultoria calcula que, mesmo repetindo esse valor nos dois torneios, a receita de anúncios cobriria só cerca de 60% de um investimento de US$ 4 bilhões. Para o analista Mike Proulx, autor do estudo, o acordo provavelmente não vai trazer ganho duradouro de assinantes, porque quem entrar pela Copa tende a cancelar depois.",
+        "A Forrester sugere que a Netflix crie uma faixa gratuita com anúncios, para ampliar a audiência oferecida aos anunciantes. A empresa diz que transmitirá as 104 partidas de cada Copa em todos os planos de assinatura, segundo o site Sports Video Group. Segundo o diretor de conteúdo da Netflix, Peter Rice, a proposta é oferecer \"todas as partidas, em vários idiomas, num só lugar\". A empresa já tem os direitos das Copas femininas de 2027 e 2031 nos Estados Unidos e no Canadá e os da Copa masculina de 2030 na Espanha e em Andorra, segundo o mesmo site."
+      ],
+      "fontes": [
+        {
+          "nome": "Marketing Dive",
+          "url": "https://www.marketingdive.com/news/netflixs-world-cup-deal-could-shrink-viewership-ad-revenue-forrester/886402/"
+        },
+        {
+          "nome": "Forrester",
+          "url": "https://www.forrester.com/blogs/netflixs-world-cup-bet-has-a-paywall-problem/"
+        },
+        {
+          "nome": "Sports Video Group",
+          "url": "https://www.sportsvideo.org/2026/12/17/netflix-lands-exclusive-u-s-media-rights-to-2030-and-2034-fifa-world-cups/"
+        }
+      ]
+    }
+  ],
+  "moda": [
+    {
+      "secao": "Luxo",
+      "titulo": "Dona da Gucci reconhece perda de 1,2 bilhão de euros com a fatia que comprou na Valentino",
+      "linhaFina": "Kering pagou 1,7 bilhão de euros por 30% da grife italiana em 2023 e agora vai rever também o valor das opções sobre os outros 70%",
+      "resumo": "A Kering, dona da Gucci, vai registrar uma perda de cerca de 1,2 bilhão de euros com a participação de 30% na Valentino. O grupo francês pagou 1,7 bilhão de euros por essa fatia há três anos. A empresa diz que a baixa não afeta o caixa nem os dividendos.",
+      "porQueImporta": "A baixa contábil mostra que a Valentino vale hoje bem menos do que a Kering pagou. O grupo ainda tem opções ligadas aos outros 70% da grife, que podem ser exercidas em 2028 e 2029, e a revisão desse valor vai aparecer no balanço de fevereiro.",
+      "texto": [
+        "A Kering, dona da Gucci, vai registrar uma baixa contábil de cerca de 1,2 bilhão de euros na participação de 30% que tem na Valentino. O grupo francês fez o anúncio na segunda-feira (21). A perda entra no balanço de 2026, que será divulgado em 10 de fevereiro, segundo comunicado da empresa e a agência Reuters.",
+        "A Kering comprou os 30% da grife italiana em 2023, por 1,7 bilhão de euros em dinheiro, do fundo Mayhoola, do Catar, segundo a Bloomberg, em reportagem publicada pelo InvestNews. Pela conta da Nevasca, a baixa equivale a cerca de 70% do valor pago (1,2 bilhão dividido por 1,7 bilhão).",
+        "## O que diz o grupo",
+        "No comunicado, a Kering diz que a decisão se baseia na avaliação mais recente da trajetória da Valentino e nas premissas usadas para calcular o valor do investimento. A empresa não detalha os motivos. A reportagem da Bloomberg associa a queda à desaceleração do mercado de luxo e à redução dos gastos com produtos de alto padrão.",
+        "Segundo o grupo, a baixa não envolve saída de dinheiro, não afeta a dívida líquida e não muda o cálculo dos dividendos, que se baseia no lucro líquido recorrente. No ano passado, a Kering vendeu sua divisão de beleza à L'Oréal por 4 bilhões de euros, negócio concluído no início deste ano, segundo o InvestNews.",
+        "## Os outros 70%",
+        "A Kering também vai rever, no fechamento do ano, o valor das opções de venda ligadas aos 70% restantes da Valentino, que pertencem ao Mayhoola. Esses compromissos ficam fora do balanço e podem ser exercidos em 2028 e 2029, segundo o comunicado.",
+        "As ações da Kering chegaram a subir 2% no início do pregão de Paris na segunda, segundo o InvestNews. No ano, porém, acumulam queda de quase 50% e caminham para o pior desempenho desde 2008. O estilista Alessandro Michele é diretor criativo da Valentino desde 2024. Em setembro de 2025, a Bloomberg noticiou que a grife negociava com seus credores."
+      ],
+      "fontes": [
+        {
+          "nome": "Kering (comunicado)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3424873/0/fr/kering-kering-actualise-la-valorisation-de-sa-participation-dans-valentino.html"
+        },
+        {
+          "nome": "Reuters (via Boursorama)",
+          "url": "https://www.boursorama.com/bourse/actualites/kering-annonce-une-depreciation-de-sa-participation-dans-valentino-7096087c519adc5452c4b3ef2b28dc38"
+        },
+        {
+          "nome": "InvestNews (Bloomberg)",
+          "url": "https://investnews.com.br/negocios/dona-da-gucci-registra-perda-de-us-128-bilhao-com-participacao-na-valentino/"
+        }
+      ]
+    }
+  ],
+  "capaOrdem": [
+    "politica-1",
+    "destaque-1",
+    "mundo-1",
+    "politica-2",
+    "destaque-2"
+  ]
+}
