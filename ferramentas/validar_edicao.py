@@ -269,6 +269,12 @@ def _alteracoes_sem_correcao(anterior, atual):
         a, b = anterior.get(chave), atual.get(chave)
         if a == b:
             continue
+        # Acrescentar o dia da semana à data por extenso não muda matéria
+        # (autorizado pelo Junior em 22/12/2026): "21 de dezembro de 2026" ->
+        # "Segunda-feira, 21 de dezembro de 2026".
+        if (chave == "dataExtenso" and isinstance(a, str) and isinstance(b, str)
+                and b.endswith(", " + a)):
+            continue
         if (isinstance(a, list) and isinstance(b, list) and len(a) == len(b)
                 and all(isinstance(x, dict) for x in a + b)):
             for i, (x, y) in enumerate(zip(a, b)):
