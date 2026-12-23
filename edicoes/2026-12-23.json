@@ -1035,6 +1035,12 @@
         "youtubeId": "gKKxeAz9Wmk",
         "legenda": "O primeiro trailer do filme The Legend of Zelda, divulgado pela Nintendo nesta terça (22).",
         "credito": "Divulgação/Nintendo"
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-23/cultura-1.jpg",
+        "legenda": "Link, o protagonista, em cena do primeiro trailer de The Legend of Zelda, divulgado nesta terça (22).",
+        "credito": "Divulgação/Nintendo",
+        "origem": "https://www.youtube.com/watch?v=gKKxeAz9Wmk"
       }
     }
   ],
