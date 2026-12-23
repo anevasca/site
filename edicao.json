@@ -1025,8 +1025,17 @@
         {
           "nome": "Omelete (Sam Neill)",
           "url": "https://www.omelete.com.br/filmes/the-legend-of-zelda-live-action-sera-ultimo-trabalho-de-sam-neill"
+        },
+        {
+          "nome": "Trailer oficial (YouTube)",
+          "url": "https://www.youtube.com/watch?v=gKKxeAz9Wmk"
         }
-      ]
+      ],
+      "video": {
+        "youtubeId": "gKKxeAz9Wmk",
+        "legenda": "O primeiro trailer do filme The Legend of Zelda, divulgado pela Nintendo nesta terça (22).",
+        "credito": "Divulgação/Nintendo"
+      }
     }
   ],
   "breves": [
