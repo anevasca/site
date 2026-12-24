@@ -1,0 +1,1523 @@
+{
+  "data": "2026-12-25",
+  "dataExtenso": "Sexta-feira, 25 de dezembro de 2026",
+  "numero": 38,
+  "indicadores": [
+    {
+      "rotulo": "Dólar",
+      "valor": "R$ 5,65",
+      "nota": "Fechamento de quarta (23/12), último pregão antes do Natal: R$ 5,6492, queda de 0,10% (CNN Brasil; a Exame registra R$ 5,6475 no dólar à vista). A B3 não abriu em 24 e 25/12 e volta na segunda (28)"
+    },
+    {
+      "rotulo": "Ibovespa",
+      "valor": "166.987 pontos",
+      "nota": "Fechamento de quarta (23/12), último pregão antes do Natal: 166.987,43 pontos, alta de 0,63% (CNN Brasil e Exame); sem pregão em 24 e 25/12"
+    },
+    {
+      "rotulo": "Selic",
+      "valor": "13,75% ao ano",
+      "nota": "Mantida pelo Copom em 9/12, por unanimidade; próxima reunião em 26 e 27 de janeiro (InvestNews e Bora Investir/B3)"
+    },
+    {
+      "rotulo": "Notas de R$ 50, R$ 100 e R$ 200",
+      "valor": "R$ 364,2 bilhões",
+      "nota": "93% dos R$ 391,7 bilhões em papel-moeda em circulação, segundo dados do Banco Central de dezembro citados no projeto que propõe extinguir essas cédulas, apresentado em 22/12 (Câmara dos Deputados e Revista Oeste)"
+    }
+  ],
+  "manchete": {
+    "secao": "Caso Master",
+    "titulo": "Gonet pede a Fachin que tire Mendonça de novo do caso Master e aponta risco de anulação da investigação",
+    "linhaFina": "Procurador-geral quer decisão imediata, sujeita ao Plenário, ou novo sorteio sem Mendonça, Moraes, Toffoli e Nunes Marques; na véspera, a PGR foi contra devolver R$ 12,2 bilhões ao BRB e defendeu manter preso o primo de Vorcaro",
+    "resumo": "O procurador-geral Paulo Gonet pediu a Edson Fachin que retome já todos os processos do caso Master, tirando de novo a relatoria de André Mendonça. Ele vê risco de anulação da investigação. Se Fachin recusar, quer novo sorteio sem quatro ministros citados em mensagens de Vorcaro.",
+    "porQueImporta": "Traduzindo: o chefe do Ministério Público diz que, se o caso Master continuar com Mendonça, as defesas podem tentar derrubar a investigação alegando que o relator não foi imparcial. Isso é argumento da PGR, não decisão: Fachin ainda não respondeu, e a PF não viu relevância penal nas menções a Mendonça. Está em jogo uma investigação sobre fraudes de dezenas de bilhões de reais, com presos, e o dinheiro que o BRB, banco público do Distrito Federal, tenta recuperar.",
+    "texto": [
+      "O procurador-geral da República, Paulo Gonet, pediu nesta quinta (24) a Edson Fachin, presidente do Supremo Tribunal Federal (STF), que retome todos os processos do caso Master. Se atendido, o pedido tira outra vez a relatoria do ministro André Mendonça, que recebeu o caso de volta há duas semanas, em 10 de dezembro. Fachin ainda não havia decidido até a publicação das reportagens desta quinta, segundo o Metrópoles e o portal ND+.",
+      "A manifestação, de 21 páginas segundo a CNN Brasil e o jornal A Tarde, está na Petição 16.662. Gonet pede uma decisão cautelar e imediata, \"ainda que ad referendum do Plenário\", segundo o Migalhas: Fachin decidiria sozinho e os demais ministros confirmariam ou não depois. A ideia é que ele fique com os processos até o Plenário julgar a questão de ordem sobre a condução do caso e, se possível, em definitivo, segundo o Metrópoles. Se Fachin não reassumir, a Procuradoria-Geral da República (PGR) pede novo sorteio sem quatro ministros: Mendonça, Alexandre de Moraes, Dias Toffoli e Nunes Marques, segundo a Gazeta do Povo, o Metrópoles e o Migalhas.",
+      "O argumento central é o risco de anulação. Para Gonet, manter Mendonça abre espaço para que as defesas, inclusive a do banqueiro Daniel Vorcaro, contestem a imparcialidade do relator, segundo a CNN Brasil. O procurador-geral escreveu que a investigação do Master não está invalidada, mas que a permanência do ministro é um risco evitável, segundo o Metrópoles. Ele lembrou que o caso tem investigados presos e suspeitas de fraudes de dezenas de bilhões de reais, e que uma anulação por atuação com \"mira enviesada\" prejudicaria a imagem da Justiça e do Ministério Público, segundo a Gazeta e o Migalhas.",
+      "Na véspera, Gonet enviou a Mendonça, ainda como relator, dois pareceres sobre o mesmo caso. No primeiro, foi contra o pedido do governo do Distrito Federal para que o BRB, o banco público do DF, receba de volta R$ 12,2 bilhões repassados ao Master. No segundo, defendeu manter preso Felipe Vorcaro, primo de Daniel, segundo a Revista Oeste, a Jovem Pan e o SBT News.",
+      "## Lava Jato e a crise com a PF",
+      "Para sustentar o pedido, Gonet citou decisões do STF da época da Lava Jato, entre elas a que declarou a suspeição do ex-juiz Sergio Moro no caso do tríplex do Guarujá, segundo a CNN Brasil e o Metrópoles. Ele também usou relatos internos da Polícia Federal (PF) que embasaram a representação de Moraes contra Mendonça em setembro. Segundo esses relatos, o ministro teria direcionado apurações, escolhido alvos, participado de tratativas de delação premiada, mostrado interesse em investigar Moraes e mandado buscar indícios contra o presidente do Senado, Davi Alcolumbre (União-AP), segundo a CNN Brasil e A Tarde. Mendonça contestou a validade desses documentos e pediu o arquivamento da representação, segundo a CNN. Em outubro, a própria PGR arquivou o caso por não ver crime de abuso de autoridade, mas Gonet afirma agora que os fatos podem ter consequências no processo. Segundo A Tarde, ele disse respeitar Mendonça, mas que os episódios recomendam a troca.",
+      "O procurador-geral também atacou a decisão de 8 de setembro em que Mendonça afastou o diretor-geral da PF, Andrei Rodrigues, e o diretor de Inteligência Policial, Leandro Almada. Para Gonet, a medida não teve base legal e invadiu uma competência do presidente da República, segundo a CNN Brasil. Ele pede que o julgamento desse afastamento na Segunda Turma, em que Luiz Fux e Nunes Marques acompanharam Mendonça, seja declarado prejudicado, e que os processos do Master passem a ser julgados pelo Plenário, e não pela turma da qual Mendonça faz parte, segundo a CNN e o Metrópoles.",
+      "## Das mãos de Fachin de volta a Mendonça",
+      "O vaivém começou em 12 de setembro, quando Fachin levou para a Presidência do STF os processos do Master e das fraudes em descontos do INSS, depois que a PF encontrou citações a ministros do Supremo e que Moraes apontou supostas irregularidades na condução de Mendonça, segundo a Gazeta e o Migalhas. Três dias depois, o Plenário discutiu se os pedidos contra Moraes e contra Mendonça seriam julgados juntos, questão levantada por Gilmar Mendes; o placar estava em 4 a 3 pela análise separada quando Flávio Dino pediu vista, segundo o Migalhas e a CNN. A PF fez relatórios sobre dez ministros citados em mensagens de Vorcaro; Fachin arquivou seis e mandou à PGR os de Mendonça, Moraes, Toffoli e Nunes Marques, segundo o Diario de Pernambuco e a Gazeta. Sobre Mendonça, que confirmou ter se encontrado com Vorcaro em 2025 a pedido do empresário, a PF disse em 9 de dezembro não ver relevância penal nas menções, e no dia seguinte Fachin lhe devolveu o inquérito principal, citando o juiz natural e a segurança jurídica, segundo a Gazeta, a Oeste e o NC News. Com o fim do prazo da vista, Dino devolveu os autos e, no dia 17, Fachin pediu a opinião da PGR antes de retomar o julgamento, segundo o Migalhas e o JOTA. A manifestação desta quinta responde a esse pedido. Em 30 de novembro, Fachin tinha dito que o Plenário definiria a relatoria ainda neste ano, segundo a Gazeta; o tribunal está em recesso.",
+      "## BRB, primo de Vorcaro e o que vem agora",
+      "Nos pareceres de quarta-feira (23), Gonet chamou de \"prematuro\" o ressarcimento ao BRB, porque o prejuízo do banco ainda não foi calculado com precisão, e disse que o banco público não tem preferência sobre os demais credores do Master, segundo a Oeste e a Jovem Pan. Ele também quer manter bloqueados, até eventual condenação definitiva, R$ 2,2 bilhões em nome de Henrique Vorcaro, pai de Daniel, que o GDF e a empresa liquidante do Master disputam. Sobre Felipe Vorcaro, preso desde maio, Gonet apontou \"risco concreto de reiteração delitiva e fuga\"; a defesa contesta o risco de fuga e diz que documentos do BTG Pactual mostram que as operações dele não têm relação com o Master, segundo a Oeste e o SBT News. Mendonça ainda não decidiu esses pedidos.",
+      "Até o fechamento das reportagens desta quinta, Mendonça, Moraes, Fachin e a defesa de Vorcaro não haviam se manifestado publicamente sobre o pedido de troca de relator, segundo o ND+; a Nevasca também não encontrou reação de parlamentares. Em setembro, 17 deputados do PT, PCdoB, PSol e Rede já tinham pedido que a PGR buscasse a suspeição de Mendonça, segundo o Diário do Grande ABC. Também nesta quinta, ao jornal O Globo, segundo a Gazeta, Fachin disse que não confunde \"defesa institucional com blindagem\". O próximo passo é dele: pode decidir a cautelar durante o recesso, como sugere a PGR, segundo a CartaCapital, e levá-la depois ao Plenário. Até lá, Mendonça segue como relator."
+    ],
+    "fontes": [
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/gonet-fachin-retire-novamente-mendonca-relatoria-caso-master/"
+      },
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/gonet-pede-que-caso-master-volte-ao-comando-de-fachin"
+      },
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/caso-master-gonet-se-opoe-a-pedido-de-r-122-bilhoes-ao-brb/"
+      },
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/caso-master-pgr-defende-prisao-de-felipe-vorcaro/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/lava-jato-mira-enviesada-e-crise-com-a-pf-os-recados-de-gonet-ao-pedir-saida-de-andre-mendonca-do-caso-master/"
+      },
+      {
+        "nome": "Metrópoles",
+        "url": "https://www.metropoles.com/colunas/manoela-alcantara/gonet-pede-retirada-imediata-do-caso-master-das-maos-de-andre-mendonca"
+      },
+      {
+        "nome": "Metrópoles",
+        "url": "https://www.metropoles.com/colunas/manoela-alcantara/gonet-alerta-para-risco-de-anulacao-do-caso-master-por-mira-enviesada"
+      },
+      {
+        "nome": "Metrópoles",
+        "url": "https://www.metropoles.com/colunas/manoela-alcantara/gonet-quer-excluir-ministros-de-eventual-novo-sorteio-do-caso-master"
+      },
+      {
+        "nome": "Migalhas",
+        "url": "https://migalhas.com.br/quentes/471201/gonet-pede-que-fachin-reassuma-imediatamente-a-relatoria-do-caso-master"
+      },
+      {
+        "nome": "Migalhas",
+        "url": "https://www.migalhas.com.br/quentes/470385/caso-master-prazo-de-vista-de-dino-sobre-investigacao-de-ministros-vence-na-terca"
+      },
+      {
+        "nome": "JOTA",
+        "url": "https://www.jota.info/stf/do-supremo/caso-master-fachin-pede-manifestacao-da-pgr-antes-de-retomar-o-julgamento-de-moraes"
+      },
+      {
+        "nome": "A Tarde",
+        "url": "https://atarde.com.br/politica/caso-master-pgr-pede-que-fachin-reassuma-investigacao-no-stf-1413767"
+      },
+      {
+        "nome": "CartaCapital",
+        "url": "https://www.cartacapital.com.br/justica/gonet-pede-que-fachin-reassuma-a-relatoria-do-caso-master-no-lugar-de-mendonca/"
+      },
+      {
+        "nome": "Diario de Pernambuco",
+        "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732423-gonet-quer-tirar-caso-master-de-mendonca-e-aponta-risco-de-investigacao-ser-anulada.html"
+      },
+      {
+        "nome": "NC News",
+        "url": "https://ncnews.com.br/2026/12/24/gonet-pede-que-fachin-reassuma-caso-master-e-propoe-novo-sorteio-sem-quatro-ministros/"
+      },
+      {
+        "nome": "ND+",
+        "url": "https://ndmais.com.br/justica/por-que-a-pgr-quer-tirar-mendonca-e-devolver-o-caso-master-a-fachin"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/fachin-diz-que-plenario-do-stf-definira-relatoria-do-caso-master-ainda-neste-ano/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/fachin-reconhece-crise-ministros-nega-blindagem-supremo/"
+      },
+      {
+        "nome": "Jovem Pan",
+        "url": "https://jovempan.com.br/politica/caso-master-pgr-e-contra-devolucao-de-r-122-bilhoes-ao-brb/"
+      },
+      {
+        "nome": "SBT News",
+        "url": "https://sbtnews.sbt.com.br/noticia/politica/caso-master-pgr-defende-manutencao-da-prisao-de-felipe-vorcaro"
+      },
+      {
+        "nome": "Diário do Grande ABC",
+        "url": "https://www.dgabc.com.br/Noticia/4344772/pt-pede-a-pgr-para-tirar-mendonca-da-relatoria-do-caso-master-no-stf"
+      }
+    ],
+    "grafico": {
+      "tipo": "barras",
+      "titulo": "O dinheiro em disputa nos pedidos sobre o BRB",
+      "subtitulo": "Valores em bilhões de reais; a PGR se opôs às duas destinações pedidas pelo GDF",
+      "prefixo": "R$ ",
+      "sufixo": " bi",
+      "casas": 1,
+      "dados": [
+        {
+          "rotulo": "Devolução ao BRB pedida pelo GDF",
+          "valor": 12.2,
+          "destaque": true
+        },
+        {
+          "rotulo": "Bloqueado em nome de Henrique Vorcaro",
+          "valor": 2.2
+        }
+      ],
+      "fonte": {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/caso-master-gonet-se-opoe-a-pedido-de-r-122-bilhoes-ao-brb/"
+      }
+    },
+    "imagem": {
+      "arquivo": "img/ed-2026-12-25/manchete.jpg",
+      "legenda": "O procurador-geral da República, Paulo Gonet, deixa o Senado após reunião com Davi Alcolumbre, em 18 de março de 2025, em foto de arquivo.",
+      "credito": "Lula Marques/Agência Brasil",
+      "origem": "https://agenciabrasil.ebc.com.br/justica/noticia/2025-11/stf-elogia-reconducao-de-gonet-para-comandar-pgr"
+    }
+  },
+  "editorial": {
+    "secao": "Editorial",
+    "linhaFina": "Opinião",
+    "titulo": "[Aguardando o editorial do Junior]",
+    "resumo": "Opinião",
+    "texto": [
+      "Falta o texto do editorial, que é escrito pelo Junior. Este aviso provisório não vai ao ar."
+    ]
+  },
+  "destaques": [
+    {
+      "secao": "Dívida dos estados",
+      "titulo": "Cleitinho anuncia acordo com a AGU para Minas receber quase R$ 19 bilhões da União e abater a dívida do estado",
+      "linhaFina": "Créditos do Fundef e da compensação previdenciária cobrem cerca de metade dos R$ 35,9 bilhões que o estado precisa amortizar no Propag; acordo ainda depende do STF",
+      "resumo": "O governador eleito de Minas, Cleitinho, anunciou um acordo para receber quase 19 bilhões de reais da União. O dinheiro vem de repasses da educação e da previdência que o estado cobra na Justiça. A ideia é usar os créditos para abater a dívida mineira, de cerca de 179 bilhões, mas o acordo ainda precisa passar pelo Supremo.",
+      "porQueImporta": "Traduzindo: Minas cobra da União dinheiro que diz não ter recebido e quer usá-lo para reduzir o que deve a ela. É fato que a AGU fechou o acerto sobre o Fundef; a parte da previdência ainda não está concluída, e o valor final segue em cálculo. Sem homologação do STF, nada é pago. Para o mineiro, o que está em jogo é quanto do orçamento do estado continuará indo para a dívida, e não para serviços e investimentos.",
+      "texto": [
+        "O governador eleito de Minas, Cleitinho Azevedo (Republicanos), anunciou na quarta-feira (23) um acordo para o estado receber quase R$ 19 bilhões da União. Os créditos, de ações que Minas move na Justiça, devem ser usados para abater a dívida mineira com o governo federal.",
+        "Nem tudo está fechado. Segundo a Revista Oeste, o advogado-geral da União, Jorge Messias, confirmou o acerto sobre os recursos da educação, mas a parte previdenciária ainda não foi concluída. E, para o dinheiro sair, o Supremo Tribunal Federal (STF) precisa homologar o acordo, segundo a Rádio Itatiaia.",
+        "O anúncio foi feito em um vídeo publicado nas redes sociais, no qual Cleitinho aparece em uma ligação com Messias. Na conversa, o governador eleito agradece ao presidente Lula (PT) e diz que \"a AGU, através do presidente Lula, autorizou esse pagamento\", segundo O Antagonista.",
+        "## De onde vem o dinheiro",
+        "Os valores reúnem dois créditos que Minas cobra da União na Justiça: repasses do Fundef, o antigo fundo de financiamento do ensino fundamental, e valores do Comprev, o sistema de compensação previdenciária entre regimes. A Itatiaia acrescenta que entram também \"outros ativos\" devidos pela União ao estado, sem detalhá-los.",
+        "O Fundef é a parte maior. Minas cobra até R$ 11 bilhões em repasses que não teriam sido feitos, segundo a Itatiaia. A ação foi aberta em 2002 e está na fase de cumprimento de sentença, em que se apura o valor exato devido. Segundo a Revista Fórum, o pedido trata de diferenças de repasses à educação básica mineira entre 1998 e 2006.",
+        "O processo do Fundef ficou sem relator no STF depois da aposentadoria do ministro Luís Roberto Barroso, em outubro de 2025. A Advocacia-Geral do Estado e a AGU pediram ao tribunal a redistribuição do caso e afirmaram, na petição, que as negociações estavam em estágio avançado, segundo a Itatiaia.",
+        "A segunda parte, do Comprev, envolve contribuições de servidores estaduais que pagaram o INSS antes de entrar no funcionalismo, segundo a Oeste. A Fórum estima esse crédito em cerca de R$ 5,7 bilhões e informa que a ação foi apresentada ao STF em maio de 2026. No vídeo, Messias disse que o governo pretende fechar um acordo semelhante para o Comprev, segundo a Itatiaia.",
+        "Os números ainda não estão fechados. Pela conta da Fórum, as duas ações somam cerca de R$ 16,7 bilhões, abaixo dos quase R$ 19 bilhões citados no anúncio, e o valor definitivo dos créditos ainda passa por fechamento técnico. O próprio Cleitinho, na gravação, fala em um alívio de \"quase R$ 20 bilhões\", segundo o Estado de Minas. O portal Acessa registra que não foram apresentados detalhes sobre como os créditos serão usados.",
+        "## O tamanho da dívida",
+        "A dívida de Minas com a União era de R$ 179,3 bilhões em dezembro de 2025, quando o estado aderiu ao Propag, o Programa de Pleno Pagamento de Dívidas dos Estados, segundo a Itatiaia. A Oeste cita um débito de R$ 189 bilhões, e Cleitinho fala em quase R$ 200 bilhões. A origem é de 1998, quando a União assumiu dívidas do estado e permitiu o pagamento parcelado; juros e pagamentos insuficientes fizeram o saldo crescer, segundo a Oeste.",
+        "Pelas regras do Propag, para manter os juros reais zerados, Minas precisa amortizar 20% do saldo, cerca de R$ 35,86 bilhões, segundo O Antagonista e a Fórum. Os créditos anunciados cobrem perto da metade dessa meta. A Fórum calcula que faltam cerca de R$ 19,16 bilhões, que a próxima gestão terá de buscar com federalização de ativos, privatizações ou nova negociação.",
+        "A Oeste descreve ainda o cronograma das parcelas: hoje o estado paga 20% do valor de cada prestação, passa a pagar 40% em 2027 e volta a pagar a parcela integral a partir de 2030.",
+        "## O que disseram",
+        "Messias afirmou que Lula determinou a busca de uma solução para Minas e que o governo federal trabalha em uma saída para o endividamento do estado. Ele citou o empenho da senadora eleita Marília Campos (PT) nas negociações com a AGU e disse a Cleitinho que \"foi feita justiça\", segundo O Antagonista.",
+        "Cleitinho também agradeceu a Marília Campos, que, segundo ele, fez a ponte com o governo federal. Ele disse que o dinheiro deve ampliar a capacidade de investimento do estado e que Minas será a prioridade dos seus quatro anos de mandato, segundo o Estado de Minas. Na gravação, afirmou ter reduzido a dívida estadual em quase 20% antes de assumir; a Itatiaia registra que a reportagem não traz dados que comprovem a conta.",
+        "Segundo Cleitinho, o acordo é resultado de conversas com o presidente. Os dois se reuniram com Lula no Palácio da Alvorada em 26 de novembro para tratar da dívida, segundo o portal Acessa e a Fórum, e, de acordo com o Estado de Minas, o governador eleito já tinha pedido a Lula alternativas para o problema. A Fórum registra que, depois desse encontro, o governador eleito passou a ser criticado por perfis bolsonaristas nas redes. Ele também esteve com o ministro do STF Gilmar Mendes para discutir a renegociação, segundo a Itatiaia.",
+        "## Próximo passo",
+        "Para ter efeito, o STF precisa homologar o acordo e expedir o precatório, a ordem de pagamento contra a União, até fevereiro de 2027. Esse é o prazo para que precatórios entrem no orçamento federal do ano seguinte, segundo relatório do Ministério do Planejamento citado pela Itatiaia. Até a publicação da reportagem da rádio, o tribunal não havia se manifestado."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/cleitinho-acordo-divida-minas-gerais-uniao/"
+        },
+        {
+          "nome": "Rádio Itatiaia",
+          "url": "https://www.itatiaia.com.br/politica/cleitinho-anuncia-acordo-para-pagamento-de-quase-r-19-bilhoes-da-uniao-a-minas-gerais/"
+        },
+        {
+          "nome": "Estado de Minas",
+          "url": "https://www.em.com.br/politica/2026/12/7559171-cleitinho-anuncia-autorizacao-para-repasse-de-quase-rs-19-bilhoes-a-minas.html"
+        },
+        {
+          "nome": "O Antagonista",
+          "url": "https://oantagonista.com.br/brasil/cleitinho-anuncia-acordo-de-r-19-bilhoes-com-a-uniao-para-aliviar-divida-de-mg/"
+        },
+        {
+          "nome": "Revista Fórum",
+          "url": "https://revistaforum.com.br/politica/cleitinho-liga-messias-agradece-lula-pela-mg/"
+        },
+        {
+          "nome": "Acessa.com",
+          "url": "https://www.acessa.com/politica/2026/12/346791-cleitinho-anuncia-negociacao-para-usar-cerca-de-rs19-bilhoes-em-creditos-no-abatimento-da-divida-de-minas-gerais.html"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Quanto os créditos cobrem da dívida de Minas",
+        "subtitulo": "Em R$ bilhões; os créditos anunciados são aproximados e ainda dependem de homologação do STF",
+        "prefixo": "R$ ",
+        "sufixo": " bi",
+        "casas": 1,
+        "dados": [
+          {
+            "rotulo": "Dívida com a União",
+            "valor": 179.3
+          },
+          {
+            "rotulo": "Amortização exigida pelo Propag (20%)",
+            "valor": 35.9
+          },
+          {
+            "rotulo": "Créditos anunciados (quase)",
+            "valor": 19,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "O Antagonista",
+          "url": "https://oantagonista.com.br/brasil/cleitinho-anuncia-acordo-de-r-19-bilhoes-com-a-uniao-para-aliviar-divida-de-mg/"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-25/destaque-1.jpg",
+        "legenda": "Moeda de real, calculadora e gráfico, em foto de arquivo.",
+        "credito": "Marcello Casal Jr./Agência Brasil"
+      }
+    },
+    {
+      "secao": "Dívida dos estados",
+      "titulo": "Fazenda retira punição ao RS pelo teto de gastos de 2025, e governo gaúcho diz evitar R$ 450 milhões a mais na dívida em 2027",
+      "linhaFina": "Tesouro tinha apontado estouro de R$ 218 milhões; o estado alegou gastos de R$ 531 milhões com saúde e educação fixados em acordos com o Ministério Público",
+      "resumo": "O Ministério da Fazenda reviu a punição ao Rio Grande do Sul por ter estourado o teto de gastos de 2025. Com a decisão, o estado segue regular no regime de recuperação fiscal. O governo gaúcho diz que evita pagar cerca de 450 milhões de reais a mais da dívida em 2027 e mantém dois empréstimos com o BID.",
+      "porQueImporta": "Traduzindo: o Tesouro tinha dito que o RS gastou acima do limite em 2025, e a Fazenda aceitou o argumento do estado de que parte da despesa foi imposta por acordos judiciais. É fato que a punição caiu; o valor poupado é estimativa do governo gaúcho. Para o contribuinte gaúcho, o que está em jogo é quanto do orçamento vai para a União a partir de 2027 e se o estado consegue os empréstimos do BID para enfrentar desastres.",
+      "texto": [
+        "O Ministério da Fazenda retirou a punição ao Rio Grande do Sul pelo estouro do teto de gastos de 2025 apontado pelo Tesouro. Com isso, o estado continua regular no Regime de Recuperação Fiscal (RRF). O despacho é de terça-feira (22) e foi publicado no Diário Oficial da União nesta quinta (24).",
+        "Segundo o governo gaúcho, a decisão evita que a parcela da dívida paga à União suba 10 pontos percentuais, o que custaria cerca de R$ 450 milhões a mais em 2027. A divergência de fundo, sobre o que entra no cálculo do teto, também está em uma ação no Supremo Tribunal Federal.",
+        "O despacho é assinado pelo ministro substituto da Fazenda, Rogério Ceron, e defere o pedido de revisão apresentado pelo estado com base na Lei Complementar 159, de 2017, que criou o RRF, segundo o Atlas Público, que reproduz o ato. A reconsideração se apoiou em manifestação favorável do Conselho de Supervisão do regime.",
+        "## O que estava em disputa",
+        "O RRF é o programa federal para estados em grave crise fiscal. Em troca de condições especiais para pagar a dívida com a União, o estado aceita regras, entre elas um teto que limita o crescimento anual das despesas primárias à inflação medida pelo IPCA, segundo o Atlas Público.",
+        "A Secretaria do Tesouro Nacional concluiu que o Rio Grande do Sul ultrapassou esse limite em 2025 em R$ 218 milhões, segundo o governo do estado e o Correio da Manhã. O Piratini contestou. Diz que fez R$ 531 milhões em despesas extras para cumprir acordos com o Ministério Público, homologados pela Justiça, que garantiram os gastos mínimos exigidos pela Constituição em saúde e educação. Pelas regras do RRF, segundo o estado, gastos impostos por decisão judicial não deveriam entrar na conta do teto.",
+        "O pedido de revisão foi protocolado em 12 de novembro, segundo a Secretaria da Fazenda gaúcha. No fim de novembro, o estado também recorreu ao STF, segundo o Jornal do Comércio, que informou no dia 8 de dezembro que o governo aguardava a análise do ministro Flávio Dino. A ação, de número 3774, cobre os anos de 2025 e 2026, segundo o governo gaúcho.",
+        "Em 3 de dezembro, o governador Eduardo Leite (PSD) levou o caso pessoalmente ao Ministério da Fazenda, em Brasília. O ministro Dario Durigan não participou do encontro por conflito de agenda, e a comitiva foi recebida por assessores e pelo secretário adjunto do Tesouro, David Athayde, segundo o governo do estado. Na ocasião, Leite disse que a defesa não buscava reverter um descumprimento do teto, e sim mostrar que ele não ocorreu.",
+        "## O que o estado evita",
+        "Além da alta na parcela da dívida, a inadimplência no RRF ameaçava duas operações de crédito com o Banco Interamericano de Desenvolvimento (BID), que somam até US$ 452 milhões, segundo a Secretaria da Fazenda e o jornal O Sul. São até US$ 332 milhões em uma linha para enfrentar calamidades públicas, como as enchentes de 2023 e 2024, e US$ 120 milhões para o Profisco III, programa de modernização da administração tributária.",
+        "Leite disse que a decisão \"reflete a responsabilidade com que temos tratado as contas públicas\", segundo a Secretaria da Fazenda. A secretária da Fazenda, Pricilla Santana, afirmou que o resultado concilia responsabilidade fiscal com os compromissos em saúde e educação e \"preserva nossa regularidade no RRF\", segundo O Sul.",
+        "## A dívida gaúcha",
+        "A dívida do Rio Grande do Sul com a União é de cerca de R$ 100 bilhões, com parcelas mensais de quase R$ 300 milhões, segundo o Jornal do Comércio. Os pagamentos estão suspensos desde a enchente de 2024 por uma lei complementar que adiou as parcelas por 36 meses, de maio de 2024 a abril de 2027, segundo o governo do estado. O dinheiro que iria para o Tesouro Nacional é aplicado no Fundo do Plano Rio Grande, que financia a reconstrução.",
+        "O estado também negocia a entrada no Propag, o programa federal de renegociação das dívidas estaduais. Na reunião de 3 de dezembro, o governo gaúcho propôs usar recebíveis futuros do Fundo de Participação dos Estados e créditos da imunidade tributária da Corsan para amortizar 20% da dívida, segundo o governo do estado e o Correio da Manhã. A Secretaria da Fazenda projeta economia nominal de R$ 42 bilhões até 2057, dos quais cerca de R$ 16 bilhões iriam para investimentos. As reportagens consultadas não registram resposta da União a essa proposta.",
+        "## Próximo passo",
+        "Com a regularidade mantida, o governo gaúcho diz que vai seguir com a contratação das duas operações com o BID. A meta declarada pelo estado é chegar à sustentabilidade fiscal até 2031. Leite, que encerra o mandato no início de 2027, disse que seguirá \"trabalhando até o último dia\", segundo O Sul."
+      ],
+      "fontes": [
+        {
+          "nome": "Secretaria da Fazenda do RS",
+          "url": "https://fazenda.rs.gov.br/governo-do-estado-obtem-decisao-favoravel-sobre-teto-de-gastos-e-mantem-regularidade-no-regime-de-recuperacao-fiscal"
+        },
+        {
+          "nome": "O Sul",
+          "url": "https://www.osul.com.br/com-decisao-favoravel-sobre-teto-de-gastos-rs-mantem-regularidade-no-regime-de-recuperacao-fiscal/"
+        },
+        {
+          "nome": "Atlas Público (Diário Oficial da União)",
+          "url": "https://atlaspublico.com.br/noticias/fazenda-defere-revisao-e-reconsidera-inadimplencia-do-rio-114987"
+        },
+        {
+          "nome": "Governo do Rio Grande do Sul",
+          "url": "https://estado.rs.gov.br/leite-apresenta-ao-ministerio-da-fazenda-propostas-para-avancar-na-adesao-do-rs-ao-propag-e-esclarece-situacao-do-teto-de-gastos"
+        },
+        {
+          "nome": "Correio da Manhã",
+          "url": "https://www.correiodamanha.com.br/nacional/sul/2026/12/340835-rs-apresenta-a-uniao-proposta-de-adesao-ao-propag.html"
+        },
+        {
+          "nome": "Jornal do Comércio",
+          "url": "https://www.jornaldocomercio.com/politica/2026/12/1273319-governo-gaucho-aguarda-analise-de-flavio-dino-sobre-possivel-inadimplencia-no-rrf.html"
+        },
+        {
+          "nome": "Jornal do Comércio",
+          "url": "https://www.jornaldocomercio.com/politica/2026/09/1262801-leite-defende-prorrogacao-da-suspensao-da-divida-para-financiar-irrigacao-no-rio-grande-do-sul.html"
+        },
+        {
+          "nome": "Governo do Rio Grande do Sul",
+          "url": "https://www.estado.rs.gov.br/governo-federal-sanciona-lei-que-suspende-pagamento-da-divida-publica-do-estado-por-36-meses"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Os números da disputa sobre o teto gaúcho",
+        "subtitulo": "Em R$ milhões; o custo evitado é estimativa do governo do RS",
+        "prefixo": "R$ ",
+        "sufixo": " mi",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Estouro apontado pelo Tesouro em 2025",
+            "valor": 218
+          },
+          {
+            "rotulo": "Gastos com acordos do Ministério Público",
+            "valor": 531
+          },
+          {
+            "rotulo": "Custo extra evitado em 2027",
+            "valor": 450,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "Governo do Rio Grande do Sul",
+          "url": "https://estado.rs.gov.br/leite-apresenta-ao-ministerio-da-fazenda-propostas-para-avancar-na-adesao-do-rs-ao-propag-e-esclarece-situacao-do-teto-de-gastos"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-25/destaque-2.jpg",
+        "legenda": "Fachada do Ministério da Fazenda, no Bloco P da Esplanada dos Ministérios, em Brasília, em janeiro de 2023, em foto de arquivo.",
+        "credito": "Pedro França/Agência Senado",
+        "origem": "https://commons.wikimedia.org/wiki/File:Imagens_de_Bras%C3%ADlia_(52652558481).jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
+      }
+    },
+    {
+      "secao": "Câmara",
+      "titulo": "Deputado do PT propõe acabar com as notas de R$ 50, R$ 100 e R$ 200, que somam 93% do dinheiro em papel no país",
+      "linhaFina": "Projeto de Paulo Teixeira faria da nota de R$ 20 a maior em circulação; as cédulas perderiam a validade em cerca de dois anos e meio, se o texto fosse aprovado",
+      "resumo": "O deputado Paulo Teixeira, do PT de São Paulo, apresentou um projeto para tirar de circulação as notas de 50, 100 e 200 reais. Elas somam 364 bilhões de reais, ou 93% do dinheiro em papel. A proposta acabou de chegar à Câmara e ainda precisa passar pelas duas Casas e pela sanção.",
+      "porQueImporta": "Traduzindo: um deputado quer que a maior nota do país passe a ser a de R$ 20. Por enquanto, é só um projeto: não foi votado, não tem data e nenhuma cédula perde valor. Se um dia avançar, mudaria a forma como milhões de brasileiros guardam e gastam dinheiro, inclusive os mais pobres, que usam mais o papel-moeda segundo pesquisa citada pela Oeste. O debate opõe o combate à lavagem de dinheiro à liberdade de usar dinheiro vivo.",
+      "texto": [
+        "O deputado federal Paulo Teixeira (PT-SP) apresentou na terça-feira (22) um projeto de lei para acabar com as cédulas de R$ 50, R$ 100 e R$ 200. Se aprovado, a maior nota em circulação no país passaria a ser a de R$ 20.",
+        "É uma proposta, e não uma regra em vigor. O Projeto de Lei 6.814/2026 acaba de chegar à Câmara e ainda não foi distribuído às comissões, segundo a Revista Oeste. Para valer, precisa ser aprovado pelos deputados e pelos senadores e sancionado pelo presidente. Até lá, todas as cédulas continuam válidas.",
+        "## O que diz o texto",
+        "O projeto prevê uma retirada em etapas. A emissão e a distribuição das três cédulas parariam 180 dias depois da publicação da lei. As notas já emitidas continuariam valendo para pagamentos, pelo valor de face, por mais dois anos, segundo o texto protocolado na Câmara.",
+        "Terminado esse prazo, as cédulas perderiam o curso legal, e o comércio deixaria de ser obrigado a aceitá-las, segundo a Oeste. Haveria então mais 180 dias para depositá-las ou trocá-las por notas menores em bancos e outras instituições autorizadas pelo Banco Central, pelo valor integral, observadas as normas de prevenção à lavagem de dinheiro. Pela conta da Nevasca, somando os três prazos do projeto, as notas deixariam de ser aceitas em pagamentos dois anos e meio depois da publicação da lei, e o último dia para trocá-las chegaria três anos depois dela.",
+        "O texto também obriga o Poder Executivo a garantir meios eletrônicos de pagamento gratuitos e acessíveis para a população de baixa renda, e a manter o abastecimento de cédulas de até R$ 20 e de moedas para o comércio local e para regiões com pouca conectividade. O projeto não prevê punições nem atribui tarefas específicas ao Banco Central, segundo o texto apresentado.",
+        "## A justificativa",
+        "Teixeira argumenta que as notas de alto valor facilitam \"o transporte, o armazenamento e a ocultação\" de grandes quantias de origem ilícita, segundo O Tempo. Para o deputado, a medida ajudaria a combater a sonegação fiscal, a lavagem de dinheiro, a corrupção e o financiamento de atividades criminosas. A justificativa também cita a popularização do Pix e a adaptação da população aos pagamentos digitais, segundo a Tribuna do Planalto.",
+        "A nota de R$ 50 entrou na lista, segundo o deputado, porque, sem ela, o dinheiro guardado em espécie tenderia a migrar para a cédula imediatamente abaixo da de R$ 100.",
+        "## Quanto dinheiro está nessas notas",
+        "A justificativa do projeto usa dados do Banco Central de dezembro de 2026. Há 2,37 bilhões de notas de R$ 100 em circulação, que somam R$ 236,97 bilhões; 1,74 bilhão de notas de R$ 50, com R$ 86,97 bilhões; e 201,2 milhões de notas de R$ 200, com R$ 40,24 bilhões.",
+        "Juntas, as três cédulas somam R$ 364,2 bilhões, cerca de 93% dos R$ 391,7 bilhões em papel-moeda que circulam no país. Só a nota de R$ 100 responde por mais de 60% do total. Pelo cálculo do texto, que usa a população estimada pelo IBGE em 213,4 milhões de pessoas, isso dá cerca de R$ 1.706 em notas de alto valor por habitante.",
+        "O único exemplo estrangeiro citado é a nota de 500 euros. O Banco Central Europeu decidiu descontinuá-la em 2016 e parou de emiti-la em 2019. A Oeste registra uma diferença: as notas de 500 euros continuam válidas por tempo indeterminado, enquanto as brasileiras perderiam a validade.",
+        "## Quem usa dinheiro vivo",
+        "A Oeste lembra uma pesquisa do Banco Central de 2024: 75% das pessoas com renda de até dois salários mínimos usam dinheiro em espécie, contra 58,3% entre as que ganham mais de dez salários. Nenhuma das reportagens consultadas trouxe manifestação do Banco Central, de outros parlamentares ou de especialistas sobre o projeto.",
+        "A ideia não é nova no partido. Em 2020, o deputado Reginaldo Lopes (PT-MG) propôs eliminar todo o papel-moeda em cinco anos, a começar pelas notas de R$ 50 ou mais, segundo a Oeste.",
+        "## Quem é o autor",
+        "Teixeira foi ministro do Desenvolvimento Agrário no governo Lula até março. Na eleição de outubro, recebeu cerca de 106 mil votos e ficou como suplente, segundo a Oeste. Como ainda não foi distribuído às comissões, o projeto não tem relator nem data para votação."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/deputado-do-pt-quer-acabar-com-as-notas-de-r-50-r-100-e-r-200/"
+        },
+        {
+          "nome": "Câmara dos Deputados (íntegra do PL 6.814/2026)",
+          "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220652&filename=PL+6814%2F2026"
+        },
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/12/24/deputado-petista-propoe-extinguir-as-notas-de-r-50-r-100-e-r-200"
+        },
+        {
+          "nome": "Tribuna do Planalto",
+          "url": "https://tribunadoplanalto.com.br/deputado-paulo-teixeira-pt-sp-quer-acabar-com-cedulas-de-r-50-r-100-ou-r-200-entenda/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "O dinheiro nas notas que o projeto quer extinguir",
+        "subtitulo": "Valor em circulação em dezembro de 2026, em R$ bilhões; o total de papel-moeda no país é de R$ 391,7 bilhões",
+        "prefixo": "R$ ",
+        "sufixo": " bi",
+        "casas": 2,
+        "dados": [
+          {
+            "rotulo": "Nota de R$ 50",
+            "valor": 86.97
+          },
+          {
+            "rotulo": "Nota de R$ 100",
+            "valor": 236.97,
+            "destaque": true
+          },
+          {
+            "rotulo": "Nota de R$ 200",
+            "valor": 40.24
+          }
+        ],
+        "fonte": {
+          "nome": "Banco Central, citado no PL 6.814/2026",
+          "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220652&filename=PL+6814%2F2026"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-25/destaque-3.jpg",
+        "legenda": "Cédulas de 100 reais no bolso de uma calça jeans, em foto de arquivo.",
+        "credito": "Rafa Neddermeyer/Agência Brasil",
+        "origem": "https://agenciabrasil.ebc.com.br/foto/2026-07/dinheiro-moeda-real-1783695571-2"
+      }
+    }
+  ],
+  "politica": [
+    {
+      "secao": "Planalto",
+      "titulo": "Lula escolhe advogado de Lulinha para a Justiça, segundo o Estadão, e chega a 18 ministros, 12 deles do PT",
+      "linhaFina": "Marco Aurélio de Carvalho enfrentou restrições de ministros do STF e do STJ, segundo o UOL; Camilo Santana vai para a Casa Civil, três deputadas do PT entram no primeiro escalão, e Lula promete tarifa zero nos fins de semana em pronunciamento de Natal",
+      "resumo": "Lula escolheu Marco Aurélio de Carvalho, advogado do filho Lulinha, para o Ministério da Justiça, segundo o Estadão. O presidente oficializou mais dez ministros, com Camilo Santana na Casa Civil, e chegou a 18 nomes. No pronunciamento de Natal, admitiu que o custo de vida está alto.",
+      "porQueImporta": "Traduzindo: Lula monta o novo governo com o PT no centro do Planalto e deve pôr na Justiça o advogado do próprio filho, alvo de investigações no Supremo. É fato que 18 ministros foram oficializados, 12 do PT segundo o Estadão. Ainda é dúvida o nome de Carvalho, que não foi anunciado e sofreu objeções de ministros de tribunais superiores. Está em jogo quem conduzirá a reforma do Judiciário e, no bolso, se promessas como a tarifa zero nos fins de semana terão financiamento definido.",
+      "texto": [
+        "O presidente Luiz Inácio Lula da Silva (PT) escolheu Marco Aurélio de Carvalho, advogado de seu filho Lulinha, para o Ministério da Justiça do quarto mandato, segundo o Estadão.",
+        "A informação foi confirmada por aliados do presidente, de forma reservada, ao UOL, segundo a Gazeta do Povo. O Planalto ainda não anunciou o nome, e, de acordo com o Estadão, não houve conversa definitiva com o atual ministro, Wellington César Lima e Silva. A indicação foi noticiada no mesmo dia em que Lula oficializou mais dez ministros e chegou a 18 nomes confirmados para o governo que começa em 5 de janeiro.",
+        "Carvalho fundou e coordena o Grupo Prerrogativas, formado por juristas críticos da Operação Lava Jato. Ele coordenou a campanha de reeleição de Lula em São Paulo, integrou o grupo de Justiça e Segurança Pública da transição de 2022 e é amigo do presidente e da primeira-dama, Janja, segundo a Gazeta do Povo. Em dezembro de 2023, já tinha sido cotado para a pasta, que acabou com Ricardo Lewandowski.",
+        "## Resistência no Judiciário",
+        "Ministros do Supremo Tribunal Federal (STF) e do Superior Tribunal de Justiça (STJ) levaram ao Planalto restrições ao nome, segundo o UOL, citado pela Gazeta do Povo. Uma das objeções era justamente a atuação de Carvalho na defesa de Lulinha, que é alvo de investigações no STF. Segundo a Folha de S.Paulo, integrantes do Judiciário também citavam as críticas do advogado à condenação de Lula na Lava Jato. O Metrópoles informou que ele conseguiu contornar essas resistências nos últimos dias.",
+        "Em 14 de dezembro, Carvalho disse à Folha que não tinha recebido convite e que apoiaria qualquer decisão do presidente. Uma carta assinada por pouco mais de 70 juristas defendeu a indicação; entre os signatários estão os advogados Antônio Carlos de Almeida Castro, o Kakay, e Roberto Podval. Segundo o Estadão, ao assumir o cargo, Carvalho deverá deixar o escritório de advocacia.",
+        "O ministério que ele deve receber será menor. A proposta de emenda à Constituição aprovada pelo Congresso prevê a criação do Ministério da Segurança Pública, que ficará com o vice-presidente Geraldo Alckmin (PSB) e terá o controle das prisões, das políticas penais e do combate ao crime. À Justiça devem caber a defesa do consumidor, as políticas sobre drogas, as garantias constitucionais, a cooperação jurídica internacional e a Agência Brasileira de Inteligência (Abin), além da condução da reforma do Judiciário, segundo o Estadão e a Gazeta do Povo.",
+        "## Mais dez ministros",
+        "Na quarta-feira (23), o Planalto oficializou dez nomes. O senador Camilo Santana (PT-CE), ex-ministro da Educação, vai para a Casa Civil. Rui Costa (PT-BA), que ocupou a Casa Civil durante boa parte do terceiro mandato, assume Minas e Energia no lugar de Alexandre Silveira. Miriam Belchior (PT), atual chefe da Casa Civil, passa a comandar a Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania.",
+        "O deputado federal Reginaldo Lopes (PT-MG) substitui Sidônio Palmeira na Secretaria de Comunicação Social. Nas redes sociais, Lula disse ter confiança de que ele \"dará uma importante contribuição\", segundo O Povo. Guilherme Boulos, que se filiou ao PT neste ano, continua na Secretaria-Geral da Presidência, e Jorge Messias e Vinicius Carvalho seguem, respectivamente, na Advocacia-Geral da União e na Controladoria-Geral da União.",
+        "Os outros oito ministros já tinham sido anunciados: Luiz Carlos Trabuco (Fazenda), Geraldo Alckmin (Segurança Pública), Márcio Elias Rosa (Defesa), Alexandre Padilha (Saúde), Luiz Marinho (Trabalho e Emprego), Margareth Menezes (Cultura), Esther Dweck (Gestão e Inovação) e o diplomata Audo Faleiro (Relações Exteriores).",
+        "## Três deputadas na Esplanada",
+        "A leva de quarta acomodou três deputadas federais do PT no primeiro escalão. Gleisi Hoffmann (PR) assume o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome, responsável pelo Bolsa Família, no lugar de Wellington Dias, que vai liderar o governo no Senado. Benedita da Silva (RJ) comandará o Ministério dos Direitos e Proteção à Pessoa Idosa, criado para o novo mandato. Jack Rocha (ES) fica com a Igualdade Racial, no lugar de Rachel Barros.",
+        "Gleisi e Benedita disputaram vagas no Senado em outubro e não se elegeram, segundo o Diario de Pernambuco. Nas redes sociais, Jack Rocha lembrou ter sido a primeira deputada federal negra eleita pelo Espírito Santo, de acordo com O Povo.",
+        "## O PT na cozinha do Planalto",
+        "Dos 18 ministros confirmados, 12 são filiados ao PT, segundo levantamento do Estadão reproduzido pelo portal JMais. Os petistas ocupam as pastas instaladas no próprio Palácio do Planalto, a chamada cozinha do governo: Casa Civil, Secretaria-Geral, Secretaria de Comunicação e Secretaria de Projetos Estratégicos.",
+        "A exceção é a articulação com o Congresso. Lula escolheu o deputado Isnaldo Bulhões (MDB-AL), líder do MDB na Câmara, para a Secretaria de Relações Institucionais, pasta comandada por petistas desde 2023, segundo o Metrópoles. Pelo mesmo levantamento, seis partidos de centro devem somar 11 ministérios, e a nomeação de parte deles ainda depende de negociação. O Estadão prevê que o total de pastas passe de 40.",
+        "## Pronunciamento de Natal",
+        "Na noite desta quinta-feira (24), véspera de Natal, Lula fez pronunciamento em rede nacional de rádio e televisão, às 20h30, com balanço do terceiro mandato e promessas para o quarto. Ele reconheceu o peso das despesas no orçamento das famílias. \"Sei que o custo de vida ainda está alto\", disse, segundo a CNN Brasil.",
+        "Para aliviar as contas, o presidente citou a isenção do Imposto de Renda para quem ganha até R$ 5 mil, a gratuidade da luz e do gás de cozinha para famílias de baixa renda e o fim da cobrança de impostos sobre a cesta básica a partir de 2027, segundo a CNN Brasil e a Jovem Pan. Lula também prometeu implantar no próximo ano a tarifa zero nos fins de semana em todo o transporte público do país, metrô incluído, de acordo com o SBT News e a Jovem Pan. A Jovem Pan registrou que ele não explicou como a medida será financiada nem como será negociada com estados e municípios.",
+        "No balanço, Lula comemorou o fim da escala de trabalho 6x1 e a proibição das apostas on-line, as bets. \"Fomos o primeiro país do mundo a proibir esse pesadelo\", afirmou, segundo o SBT News. Ele também citou a queda do desemprego e a volta dos reajustes do salário mínimo acima da inflação, e prometeu que nenhum trabalhador, na ativa ou aposentado, perderá direitos enquanto ele for presidente. Segundo a Jovem Pan, o presidente disse que mais de 10 milhões de vagas foram criadas no terceiro mandato.",
+        "Para a educação, Lula anunciou a intenção de estender o Pé-de-Meia a toda a rede pública de ensino médio, criar um Pé-de-Meia Universitário para alunos de baixa renda das universidades públicas e universalizar o ensino em tempo integral, segundo o SBT News e a Jovem Pan. Na segurança, defendeu a integração entre União, estados e municípios no combate ao crime organizado. Segundo a CNN Brasil, o presidente apontou como desafios reduzir a espera por atendimento no SUS, combater a criminalidade e melhorar a qualidade dos empregos. Pelas reportagens consultadas, a fala não tratou dos nomes do novo ministério.",
+        "Segundo o Estadão, Lula passa o Natal em repouso e volta a Brasília no fim da sexta-feira (25). O anúncio oficial de Carvalho deve ocorrer nos próximos dias, segundo o jornal; o Metrópoles fala em janeiro."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/lula-escolhe-advogado-de-lulinha-para-comandar-ministerio-da-justica/"
+        },
+        {
+          "nome": "Terra (Estadão/Broadcast)",
+          "url": "https://www.terra.com.br/noticias/brasil/politica/advogado-de-lulinha-sera-ministro-da-justica-no-governo-lula-4,32482d7f4b4b518a06fa1e12e72395ed5m0jv7dp.html"
+        },
+        {
+          "nome": "Folha Vitória (Estadão)",
+          "url": "https://www.folhavitoria.com.br/politica/lula-escolhe-advogado-de-lulinha-para-comandar-ministerio-da-justica/"
+        },
+        {
+          "nome": "Diario de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732359-lula-define-10-novos-ministros-e-da-mais-espaco-ao-pt-no-quarto-mandato.html"
+        },
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/politica/2026/12/23/lula-anuncia-mais-9-ministros-para-proximo-mandado-veja-lista.html"
+        },
+        {
+          "nome": "Estado de Minas (Correio Braziliense)",
+          "url": "https://em.com.br/politica/2026/12/7559038-camilo-gleisi-boulos-messias-e-outros-lula-confirma-mais-dez-ministros.html"
+        },
+        {
+          "nome": "Gazeta Mercantil",
+          "url": "https://gazetamercantil.com/lula-anuncia-dez-ministros-governo-2027-2"
+        },
+        {
+          "nome": "JMais (resumo do Estadão)",
+          "url": "https://www.jmais.com.br/quinta-24-12-lula-da-12-pastas-ao-pt-partido-domina-a-cozinha-do-planalto/"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/pt-amplia-espaco-no-lula-4-mas-perde-poder-sem-articulacao-politica-na-mao"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/veja-os-ministros-confirmados-para-o-governo-lula-4/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/lula-pronunciamento-quinta-24-feitos-governo-4o-mandato/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/em-pronunciamento-lula-admite-custo-de-vida-alto-e-comemora-fim-das-bets-e-da-escala-6x1/"
+        },
+        {
+          "nome": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/em-pronunciamento-de-natal-lula-promete-tarifa-zero-e-celebra-fim-da-6x1-mas-admite-custo-de-vida-alto/"
+        },
+        {
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-promete-impedir-volta-do-pesadelo-das-bets-em-discurso-de-natal"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/pronunciamento-natal-lula"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-25/politica-1.jpg",
+        "legenda": "Luiz Inácio Lula da Silva durante pronunciamento no Palácio do Planalto, em foto de arquivo.",
+        "credito": "Ricardo Stuckert/PR",
+        "origem": "https://commons.wikimedia.org/wiki/File:06.09.2025_%E2%80%93_Pronunciamento_%C3%A0_na%C3%A7%C3%A3o.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "secao": "Pesquisa",
+      "titulo": "Datafolha mostra que 35% esperam governo ruim ou péssimo no quarto mandato de Lula, a maior taxa entre presidentes eleitos",
+      "linhaFina": "Expectativa negativa sobe 9 pontos em relação ao início do terceiro mandato; 43% ainda esperam gestão ótima ou boa, e só a de Michel Temer, que não foi eleito, começou pior",
+      "resumo": "Pesquisa Datafolha mostra que 35% dos brasileiros esperam um governo ruim ou péssimo no quarto mandato de Lula, que começa em 5 de janeiro. É a maior taxa entre presidentes eleitos. Outros 43% esperam uma gestão ótima ou boa.",
+      "porQueImporta": "Traduzindo: Lula começa o novo mandato com mais gente desconfiada do que em qualquer outro início de governo eleito medido pelo Datafolha. É fato que a expectativa negativa subiu de 26% para 35% em quatro anos, e que 43% ainda esperam uma gestão ótima ou boa. Resta saber se o novo governo muda esse humor nos primeiros meses. Para o leitor, a pesquisa mostra que inflação e preços altos seguem no centro da cobrança, e que o país chega dividido à posse.",
+      "texto": [
+        "O Datafolha registra que 35% dos brasileiros esperam que o quarto mandato do presidente Luiz Inácio Lula da Silva (PT) seja ruim ou péssimo. É a maior expectativa negativa já medida pelo instituto para um presidente eleito.",
+        "Ao mesmo tempo, 43% dos entrevistados esperam um governo ótimo ou bom, e 21% projetam uma gestão regular. A distância entre os dois extremos ficou em 8 pontos percentuais, e a parcela que espera um governo melhor do que o atual empata, dentro da margem de erro, com a que espera um governo pior.",
+        "A pesquisa ouviu 2.002 pessoas com 16 anos ou mais em 117 municípios, nos dias 16 e 17 de dezembro. A margem de erro é de 2 pontos percentuais, para mais ou para menos. Os resultados foram divulgados pela Folha de S.Paulo na quarta-feira (23) e reproduzidos por outros veículos nesta quinta (24). A posse do novo mandato está marcada para 5 de janeiro de 2027.",
+        "## Comparação com outros inícios de governo",
+        "Há quatro anos, antes do terceiro mandato, o quadro era mais favorável a Lula: 49% esperavam uma gestão ótima ou boa, e 26% uma gestão ruim ou péssima, segundo a Gazeta do Povo, o Times Brasil e a Rádio 98 FM Natal. Pela conta da Nevasca, a expectativa positiva caiu 6 pontos (de 49% para 43%) e a negativa subiu 9 pontos (de 26% para 35%).",
+        "Outros presidentes reeleitos também começaram o segundo mandato com expectativa negativa menor. Antes do segundo governo de Fernando Henrique Cardoso (PSDB), 41% esperavam uma gestão ótima ou boa e 23%, ruim ou péssima. Antes do segundo governo de Dilma Rousseff (PT), os números eram 50% e 21%, respectivamente.",
+        "O único caso com percentual negativo nominalmente maior é o de Michel Temer (MDB), em 2016, quando 38% esperavam um governo ruim ou péssimo. Temer assumiu a Presidência depois do impeachment de Dilma e não foi eleito para o cargo, o que leva os veículos a tratar os 35% de Lula como o maior índice entre presidentes eleitos desde o início da série, no governo de Fernando Collor.",
+        "## Quem espera mais e quem espera menos",
+        "A expectativa positiva varia bastante entre os grupos. No Nordeste, 57% esperam um governo ótimo ou bom; no Sul, 37%. Entre os entrevistados com menor escolaridade, a taxa é de 54%; entre os que têm ensino médio, 39%; e entre os de nível superior, 38%.",
+        "Por renda, 48% dos mais pobres esperam uma boa gestão, contra 33% de quem ganha cinco salários mínimos ou mais. As mulheres estão mais otimistas (47%) do que os homens (38%). Entre os católicos, 48% esperam um governo ótimo ou bom; entre os evangélicos, 30%.",
+        "Na comparação direta com a gestão atual, 36% acham que o próximo governo será melhor, 35% acham que será pior e 26% não esperam diferença. Somadas, as respostas \"melhor\" e \"igual\" chegam a 62%, segundo o Brasil 247.",
+        "## Promessas de campanha",
+        "O Datafolha também perguntou se Lula vai cumprir o que prometeu na campanha. Para 52%, ele cumprirá parte das promessas; 21% acham que cumprirá a maioria; e 25% dizem que ele não cumprirá nenhuma, segundo O Tempo e a TV Sim Brasil.",
+        "Há quatro anos, antes do terceiro mandato, 16% diziam que nenhuma promessa seria cumprida, 58% esperavam o cumprimento de parte delas e 24% da maioria, de acordo com O Tempo. A parcela que não espera nenhuma promessa cumprida subiu 9 pontos no período.",
+        "## Avaliação do governo que termina",
+        "A expectativa para o novo mandato fica acima da avaliação do governo atual. Na mesma pesquisa, 36% consideram a gestão ótima ou boa. A fatia que a considera ruim ou péssima aparece como 38% na Gazeta do Povo e na TV Sim Brasil e como 39% no Times Brasil e na Rádio 98 FM Natal.",
+        "A diferença entre o fim do terceiro mandato e o do segundo é grande. Em dezembro de 2010, quando deixou a Presidência pela primeira vez, Lula tinha 83% de avaliação positiva, segundo a Gazeta do Povo e o Brasil 247.",
+        "## Economia no centro das queixas",
+        "O mesmo levantamento de 16 e 17 de dezembro, divulgado na terça-feira (22), mediu a percepção sobre a economia. Apenas 16% disseram que a economia do país melhorou nos últimos meses, contra 22% em junho e 24% em março. Para 43%, ela piorou, e 39% avaliaram que ficou igual, segundo O Povo.",
+        "Inflação e preços altos foram o problema mais citado, por 23% dos entrevistados. Para os próximos meses, 41% esperam melhora da economia do país e 33% esperam piora. Na situação econômica pessoal, 55% projetam melhora; em dezembro de 2022, antes da posse do terceiro mandato, eram 59%.",
+        "Lula deve tomar posse em 5 de janeiro com parte do ministério ainda em montagem. Até a quarta-feira (23), o presidente havia confirmado 18 nomes para o primeiro escalão."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/datafolha-aponta-pessimismo-recorde-sobre-inicio-do-quarto-mandato-de-lula/"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/brasil/politica/lula-quarto-mandato-expectativa-datafolha/"
+        },
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/governo/2026/12/24/pesquisa-maioria-ve-lula-4-cumprindo-parte-das-promessas-mas-35-creem-que-sera-ruim-ou-pessimo"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/eleicoes-2026/noticia/2026/12/24/pessimismo-4-mandato-lula-chega-35-recorde-datafolha"
+        },
+        {
+          "nome": "Rádio 98 FM Natal",
+          "url": "https://98fmnatal.com.br/destaque_mais/datafolha-expectativa-governo-lula-4-35-por-cento-ruim-pessimo-recorde/429754/"
+        },
+        {
+          "nome": "Brasil 247",
+          "url": "https://brasil247.com/poder/datafolha-43-esperam-um-otimo-ou-bom-governo-de-lula-e-21-projetam-gestao-regular"
+        },
+        {
+          "nome": "O Povo",
+          "url": "https://opovo.com.br/noticias/economia/2026/12/22/datafolha-apenas-16-dos-brasileiros-avaliam-que-economia-melhorou-nos-ultimos-meses.html"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Expectativa de governo ruim ou péssimo antes do mandato",
+        "subtitulo": "Datafolha, % dos entrevistados; pesquisa mais recente feita em 16 e 17/12/2026",
+        "sufixo": "%",
+        "dados": [
+          {
+            "rotulo": "FHC, 2º mandato",
+            "valor": 23
+          },
+          {
+            "rotulo": "Dilma, 2º mandato",
+            "valor": 21
+          },
+          {
+            "rotulo": "Temer (não eleito)",
+            "valor": 38
+          },
+          {
+            "rotulo": "Lula, 3º mandato",
+            "valor": 26
+          },
+          {
+            "rotulo": "Lula, 4º mandato",
+            "valor": 35,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "Datafolha, via Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/datafolha-aponta-pessimismo-recorde-sobre-inicio-do-quarto-mandato-de-lula/"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-25/politica-2.jpg",
+        "legenda": "Lula discursa na solenidade de diplomação do presidente e do vice-presidente eleitos, no Tribunal Superior Eleitoral, em 10 de dezembro de 2026, em foto de arquivo.",
+        "credito": "Leobark Rodrigues/TSE",
+        "origem": "https://www.flickr.com/photo.gne?id=55700630307",
+        "rotuloLicenca": "Reprodução autorizada com crédito"
+      }
+    },
+    {
+      "secao": "Câmara",
+      "titulo": "Presidente do PL-RJ, Altineu Côrtes, defende entrada no bloco de Hugo Motta e diverge de Flávio Bolsonaro",
+      "linhaFina": "Fora da frente de 15 partidos e 366 deputados, o PL, que terá a maior bancada, com 121, fica com a 16ª escolha nas comissões; a eleição para a presidência da Câmara é em 1º de fevereiro",
+      "resumo": "O deputado Altineu Côrtes, presidente do PL no Rio, criticou a decisão do partido de ficar fora do bloco de Hugo Motta. Para ele, o PL abre mão de comissões e de cargos na Mesa. A posição contraria o senador Flávio Bolsonaro, que rejeita apoiar Motta. A eleição é em 1º de fevereiro.",
+      "porQueImporta": "Traduzindo: o maior partido da Câmara está fora do grupo que vai dividir os cargos de comando da Casa, e parte da própria cúpula do PL acha que isso foi um erro. O fato é que o bloco de Motta já soma 366 deputados; a dúvida é quantos votarão nele no voto secreto. Quem preside a Câmara e as comissões de Justiça e Segurança decide o que vai à votação em 2027, inclusive pautas da oposição.",
+      "texto": [
+        "O deputado Altineu Côrtes, presidente do PL no Rio de Janeiro, criticou nesta quarta-feira (23) a decisão do partido de ficar fora do bloco de Hugo Motta. Côrtes defende a adesão ao grupo que apoia a reeleição de Motta (Republicanos-PB) à presidência da Câmara e diz que o PL ficou isolado.",
+        "A posição de Côrtes diverge da do senador Flávio Bolsonaro (PL-RJ), que em novembro rejeitou apoiar Motta. A frente de Motta já reúne 15 partidos e 366 deputados eleitos, e a votação está marcada para 1º de fevereiro de 2027. O PL, que terá a maior bancada da próxima legislatura, com 121 deputados, ainda não lançou candidato próprio.",
+        "As declarações foram dadas em entrevista ao programa Agenda do Poder na TV, exibido pela Rede CNT, e repercutidas pela Revista Oeste. Côrtes, que é o atual primeiro vice-presidente da Câmara, disse que a decisão foi tomada pelo líder do partido, Sóstenes Cavalcante (RJ), e pela maioria da bancada, e afirmou que é contra ela e que defendeu internamente a adesão ao bloco.",
+        "## O que o PL pode perder",
+        "O argumento de Côrtes é que entrar no bloco não obrigaria os deputados do PL a votar em Motta, porque a eleição é secreta, mas daria ao partido poder de negociação sobre cargos. Segundo ele, a sigla deve perder as presidências das comissões de Segurança Pública, Saúde, Minas e Energia e de Constituição e Justiça, além da relatoria do Orçamento da União e de postos na Mesa Diretora. \"Nós fizemos a maior bancada e não vamos exercer a nossa força\", disse.",
+        "A conta tem base no regimento. Como os blocos parlamentares são tratados como uma força única na escolha das comissões, o grupo de Motta escolhe primeiro, e o PL, sozinho, passaria a ser a 16ª força na fila, segundo a Gazeta do Povo. A reportagem calcula que, se tivesse aderido, o PL levaria o bloco a 487 deputados, seria a maior bancada do grupo, à frente do PT, com 70, e poderia negociar até sete colegiados. Côrtes considera a decisão irreversível.",
+        "Na entrevista, o deputado também defendeu o presidente nacional do partido, Valdemar Costa Neto, que chegou a marcar um encontro com o presidente Luiz Inácio Lula da Silva (PT) e recuou depois de críticas internas. Ele disse ainda que a permanência de Flávio e de Eduardo Bolsonaro no exterior dificulta a atuação política do dia a dia.",
+        "## A divisão dentro do PL",
+        "Flávio Bolsonaro, que está nos Estados Unidos desde a derrota na eleição presidencial, rejeitou em novembro, em transmissão no YouTube, apoiar Motta. Na ocasião, acusou o presidente da Câmara de não cumprir promessas sobre os condenados pelo 8 de Janeiro. \"Ele prometeu anistia, não entregou\", disse o senador, segundo a Revista Oeste.",
+        "A ala mais à direita e a maioria da bancada rejeitam alianças que envolvam o PT, enquanto Valdemar defende uma postura institucional para garantir espaços na Mesa e nas comissões, segundo a Gazeta do Povo. Em novembro, Sóstenes afirmou que havia consenso na bancada para não apoiar a reeleição de Motta e que o partido não formaria bloco com ele, segundo o portal ND Mais.",
+        "Dentro do PL, há nomes que se apresentam para a disputa. O deputado Luiz Philippe de Orleans e Bragança (PL-SP) reafirmou em 7 de dezembro que é candidato, lançou a plataforma digital \"O Motta Não\" e cita a anistia aos condenados do 8 de Janeiro entre as prioridades, segundo a Gazeta do Povo. Em novembro, o deputado Zé Trovão (PL-SC) disse em vídeo nas redes sociais que lançaria candidatura se o partido não apresentasse um nome, segundo o Poder360. A Gazeta do Povo também cita Sóstenes e Nikolas Ferreira (PL-MG) entre os possíveis candidatos. O partido não escolheu nenhum deles.",
+        "Fora do PL, o Novo anunciou em novembro a candidatura do deputado eleito Paulo Martins (Novo-PR), ex-vice-prefeito de Curitiba, segundo a Gazeta do Povo.",
+        "## A frente de Motta",
+        "O bloco de Motta foi anunciado em 16 de dezembro, em ato com líderes de PT, PCdoB, PV, União Brasil, PP, MDB, Republicanos, PSD, Podemos, PSB, PDT, PSDB, Avante, PRD e Solidariedade. Ficaram de fora PL, Novo, PSOL, Rede e Missão, segundo o Estadão Conteúdo. Os 366 deputados do grupo são 109 a mais que os 257 da maioria absoluta da Casa. O líder do União Brasil, Pedro Lucas Fernandes (MA), disse esperar até 464 votos.",
+        "Pelo acordo anunciado, o PSD fica com a primeira vice-presidência, o União Brasil com a segunda, o PT com a primeira secretaria, e PP, Podemos e MDB com as demais secretarias. A divisão das presidências das comissões ficará para as negociações de janeiro e fevereiro, segundo a Gazeta do Povo. Ao anunciar a frente, Motta disse que a estabilidade na Câmara permitiu ao presidente Lula governar e que manteve diálogo com governistas e oposicionistas.",
+        "Em 2025, a situação era outra. Motta foi eleito com 444 votos, com apoio do PT e de aliados de Jair Bolsonaro, e o PL ficou com a primeira vice-presidência, ocupada por Côrtes. Pelo acordo para 2027, esse posto passa ao PSD.",
+        "## A investigação sobre Motta",
+        "Dois dias depois do anúncio do bloco, em 18 de dezembro, o ministro André Mendonça, do Supremo Tribunal Federal, autorizou a abertura de inquérito para apurar a relação de Motta com Daniel Vorcaro, ex-controlador do Banco Master, a pedido da Polícia Federal e com parecer favorável da Procuradoria-Geral da República, segundo a Gazeta do Povo.",
+        "Segundo o jornal O Globo, citado pela Revista Oeste, mensagens extraídas pela PF do celular de Vorcaro indicam que ele autorizou repasses de ao menos 43,7 milhões de reais à ETC Participações, empresa atribuída a Bianca Medeiros, cunhada de Motta. Segundo o Estadão, citado pela CNN Brasil, Motta teria pedido a Vorcaro a liberação de ao menos 22 milhões de reais do banco para a empresa em março de 2024.",
+        "Motta nega irregularidades. Em nota ao Globo, disse que a investigação vai mostrar que sua conduta sempre foi correta e ética. Bianca Medeiros afirmou que o empréstimo seguiu condições de mercado e que a empresa não tem vínculo societário nem comercial com o deputado. A eleição na Câmara é por voto secreto, e o apoio formal dos partidos não garante o voto de cada deputado."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/presidente-do-pl-rj-defende-adesao-a-bloco-de-motta-e-diverge-de-flavio-bolsonaro/"
+        },
+        {
+          "nome": "Agenda do Poder",
+          "url": "https://agendadopoder.com.br/altineu-critica-isolamento-do-pl-na-camara-jogamos-fora-aquilo-que-conquistamos-nas-urnas"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/blocao-de-hugo-motta-exclui-pl-da-cupula-da-camara-e-isola-partido/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/governo-acordo-centrao-reeleger-motta-presidencia-camara-isola-pl/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/motta-articula-com-o-centrao-para-manter-comando-da-camara-apos-investigacao/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/luiz-philippe-rejeita-alianca-com-hugo-motta-e-sustenta-disputa-na-camara/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/novo-lancara-paulo-martins-a-presidencia-da-camara-dos-deputado/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/com-motta-na-presidencia-pl-e-pt-ficam-com-os-principais-cargos-na-mesa-da-camara/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/no-ponto/em-demonstracao-de-forca-motta-reune-15-partidos-pela-reeleicao-sem-o-pl/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/no-ponto/a-articulacao-por-tras-do-encontro-de-valdemar-e-lula/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/vorcaro-deu-aval-a-repasse-de-r-44-mi-a-empresa-ligada-a-motta/"
+        },
+        {
+          "nome": "O Liberal (Estadão Conteúdo)",
+          "url": "https://www.oliberal.com/politica/lideres-de-15-partidos-anunciam-apoio-a-motta-para-reconducao-a-presidencia-da-camara-1.1204957"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/hugo-pediu-a-vorcaro-emprestimo-do-master-a-empresa-de-cunhada-diz-jornal/"
+        },
+        {
+          "nome": "ND Mais",
+          "url": "https://ndmais.com.br/politica/hugo-motta-afasta-bolsonaristas-por-impasse-sobre-anistia/"
+        },
+        {
+          "nome": "Poder360 (reproduzido pelo Prensa Mercosur)",
+          "url": "https://prensamercosur.org/2026/11/02/ze-trovao-anuncia-candidatura-a-presidencia-da-camara-contra-motta/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Como ficam os 513 deputados na disputa pela Câmara",
+        "subtitulo": "Deputados eleitos para a legislatura que começa em 2027; a maioria absoluta é de 257 votos. 'Demais partidos' é conta da Nevasca (513 menos 366 menos 121)",
+        "dados": [
+          {
+            "rotulo": "Bloco de Motta (15 partidos)",
+            "valor": 366,
+            "destaque": true
+          },
+          {
+            "rotulo": "PL",
+            "valor": 121
+          },
+          {
+            "rotulo": "Demais partidos (Novo, PSOL, Rede, Missão)",
+            "valor": 26
+          }
+        ],
+        "fonte": {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/governo-acordo-centrao-reeleger-motta-presidencia-camara-isola-pl/"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-25/politica-3.jpg",
+        "legenda": "Hugo Motta preside sessão no plenário da Câmara dos Deputados, em foto de arquivo.",
+        "credito": "Kayo Magalhães/Câmara dos Deputados",
+        "origem": "https://www.camara.leg.br/noticias/1325930-motta-comemora-aprovacao-do-projeto-de-lei-dos-mercados-digitais",
+        "licenca": "https://www.camara.leg.br/noticias/59026-agencia-camara-inaugura-banco-de-imagens",
+        "rotuloLicenca": "Reprodução autorizada com crédito"
+      }
+    },
+    {
+      "secao": "STF",
+      "titulo": "Moraes reduz penas de mais 57 condenados do 8 de Janeiro, e revisões pela Lei da Dosimetria passam de 330; Daniel Silveira pede indulto",
+      "linhaFina": "Em uma semana, o ministro analisou 337 execuções penais e manteve só uma pena; o ex-deputado, excluído do perdão de Natal de Lula pelos crimes contra o Estado Democrático de Direito, quer o benefício para a parte da pena por coação",
+      "resumo": "Na véspera de Natal, o ministro Alexandre de Moraes reduziu as penas de mais 57 condenados pelo 8 de Janeiro. Em uma semana de revisões pela Lei da Dosimetria, 336 tiveram a pena diminuída. O ex-deputado Daniel Silveira, fora do indulto de Lula, pediu a Moraes o perdão de parte da pena.",
+      "porQueImporta": "Traduzindo: uma lei aprovada pelo Congresso e validada pelo Supremo está diminuindo, caso a caso, as penas dos condenados pelo 8 de Janeiro, e o ritmo é de dezenas de decisões por dia. O que é fato: 336 penas reduzidas em uma semana, uma mantida. O que segue em aberto: o pedido da defesa de Bolsonaro e o de Daniel Silveira, que Moraes ainda não decidiu. Está em jogo quanto tempo de prisão essas pessoas ainda cumprem.",
+      "texto": [
+        "O ministro Alexandre de Moraes, do Supremo, reduziu nesta quinta-feira (24) as penas de mais 57 condenados pelo 8 de Janeiro, com base na Lei da Dosimetria. As decisões, assinadas na véspera de Natal, ampliam uma série de revisões iniciada há uma semana.",
+        "Com a nova leva, chega a 336 o número de condenados que tiveram a pena diminuída desde 17 de dezembro, segundo a Revista Oeste. O UOL, citado pela Exame, contabiliza 337 condenações recalculadas, número que inclui o único caso em que a pena foi mantida. Ainda sem decisão de Moraes estão o pedido da defesa do ex-presidente Jair Bolsonaro e um pedido do ex-deputado Daniel Silveira, que tenta obter o indulto de Natal do qual foi excluído.",
+        "## O ritmo das revisões",
+        "Moraes começou a rever as penas em 17 de dezembro, dois dias depois de o plenário do Supremo Tribunal Federal (STF) concluir o julgamento que validou a lei. Naquele dia, foram 37 decisões. Vieram depois 29 na sexta (18), 40 no sábado (19), 64 na segunda (21) e 50 na terça (22), segundo a Revista Oeste, o que levou o total a 220. Na quarta (23), o STF informou que 280 execuções penais já tinham sido revisadas, segundo a Exame. O ministro tem dado prioridade aos condenados que estão presos e aos que receberam as menores penas.",
+        "Entre os beneficiados da nova leva está Aildo Francisco Lima, cuja pena caiu de 14 anos para 9 anos e 6 meses. Ele foi preso pela Polícia Federal em setembro de 2023 e está foragido depois de descumprir medidas cautelares, segundo a Exame. Vitório Campos da Silva e Vilmar José Fortuna, também foragidos, tiveram as penas fixadas em 9 anos e 6 meses.",
+        "Nas levas anteriores, a cabeleireira Débora Rodrigues dos Santos, que escreveu com batom na estátua A Justiça, teve a pena reduzida de 14 anos para 9 anos e 6 meses. Antônio Cláudio Alves Ferreira, condenado por destruir um relógio histórico no Palácio do Planalto, passou de 17 anos para 11 anos e 6 meses, segundo a Revista Oeste.",
+        "Também tiveram redução, em decisões de 22 de dezembro, cinco dos seis condenados apontados como líderes, organizadores ou financiadores. Três penas passaram de 17 anos para 14 anos e 9 meses, e duas, de 14 para 12 anos, segundo o portal Migalhas. O desconto previsto para quem agiu em multidão não vale para líderes nem financiadores, segundo a lei. A única pena mantida foi a de Willian Frederico Jaeger, em 5 anos, porque a conduta, num bloqueio da BR-470, não ocorreu em contexto de multidão, segundo o Migalhas.",
+        "## O que diz a lei",
+        "A Lei 15.402/2026, a Lei da Dosimetria, foi promulgada em maio pelo presidente do Congresso, Davi Alcolumbre (União-AP), depois de o Congresso derrubar o veto do presidente Luiz Inácio Lula da Silva (PT). Ela impede que as penas por golpe de Estado e por abolição violenta do Estado Democrático de Direito sejam somadas quando os crimes ocorrem no mesmo contexto. Nesses casos, aplica-se a pena mais grave, aumentada de um sexto até a metade.",
+        "A lei também prevê redução de um terço a dois terços para quem cometeu esses crimes em contexto de multidão, desde que não tenha exercido liderança nem financiado os atos. Permite ainda a progressão para regime menos rigoroso após o cumprimento de um sexto da pena e a redução da pena por trabalho ou estudo para quem está em prisão domiciliar.",
+        "Moraes havia suspendido a aplicação da lei em maio, até o julgamento das ações que questionavam a norma. Em 15 de dezembro, o plenário validou a lei por 8 votos a 2, segundo a Gazeta do Povo. Luiz Fux e Edson Fachin divergiram em parte, e Flávio Dino e André Mendonça acompanharam o relator com ressalvas. A decisão permite aplicar as novas regras a condenações anteriores à lei, porque a lei penal mais benéfica retroage.",
+        "A defesa de Bolsonaro, condenado a 27 anos e 3 meses, pediu em 17 de dezembro que a pena seja reduzida para 22 anos e 1 mês. Até a publicação das reportagens consultadas, Moraes não havia decidido.",
+        "## O pedido de Daniel Silveira",
+        "Na quarta-feira (23), poucas horas depois da publicação do decreto de indulto de Natal assinado por Lula, em edição extra do Diário Oficial da União, a defesa do ex-deputado federal Daniel Silveira pediu a Moraes que aplique o benefício a ele, segundo a Gazeta do Povo e o Metrópoles. Moraes é o relator da ação penal que condenou Silveira.",
+        "O decreto deixa de fora condenados por crimes contra o Estado Democrático de Direito, o que inclui Bolsonaro e os condenados pelo 8 de Janeiro, além de autores de violência contra a mulher e líderes de facções criminosas. As revisões feitas com base na Lei da Dosimetria não têm relação com o indulto, segundo a Exame.",
+        "Silveira foi condenado pelo STF em 2022 a 8 anos e 9 meses de prisão: 5 anos e 3 meses por crimes da antiga Lei de Segurança Nacional e 3 anos e 6 meses por coação no curso do processo. A defesa argumenta que a coação não está entre os crimes excluídos pelo decreto. \"O crime de coação no curso do processo não está incluído em nenhum dos incisos\", diz a petição, segundo a Gazeta do Povo.",
+        "Os advogados se apoiam numa regra do decreto que permite perdoar a pena de um crime não excluído quando o condenado já cumpriu ao menos dois terços da pena do crime excluído. Pelas contas da defesa, Silveira terá cumprido 5 anos, 5 meses e 5 dias até esta sexta-feira (25), e restam 3 anos, 3 meses e 25 dias, saldo que seria perdoado.",
+        "O ex-deputado cumpre pena em regime aberto desde setembro de 2025, com tornozeleira eletrônica, em Petrópolis (RJ), e não teve faltas disciplinares desde então, segundo a defesa. Se Moraes reconhecer o cumprimento integral da pena, os advogados pedem a retirada da tornozeleira e o fim das restrições do regime aberto, segundo o Metrópoles. Até a publicação das reportagens, o ministro não havia analisado o pedido."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/no-ponto/lei-da-dosimetria-moraes-reduz-penas-de-mais-57-condenados-na-vespera-de-natal/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/moraes-reduz-penas-de-220-condenados-pelo-8-de-janeiro/"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/brasil/moraes-reduz-penas-de-mais-57-condenados-pelo-8-de-janeiro-na-vespera-de-natal/"
+        },
+        {
+          "nome": "Migalhas",
+          "url": "https://www.migalhas.com.br/quentes/471111/moraes-reduz-penas-de-lideres-e-financiadores-da-tentativa-de-golpe"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://gazetadopovo.com.br/republica/stf-valida-lei-da-dosimetria-e-abre-caminho-para-reduzir-pena-de-bolsonaro"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/excluido-do-decreto-de-lula-daniel-silveira-pede-a-moraes-concessao-de-indulto/"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/manoela-alcantara/apos-restricao-de-lula-daniel-silveira-pede-a-moraes-concessao-de-indulto"
+        }
+      ],
+      "grafico": {
+        "tipo": "linha",
+        "titulo": "Penas do 8 de Janeiro revisadas por Moraes com a Lei da Dosimetria",
+        "subtitulo": "Total acumulado de execuções penais revisadas, por dia de decisão. Até 22/12, Revista Oeste; 23/12, dado do STF citado pela Exame; 24/12, levantamento do UOL citado pela Exame (336 com pena reduzida e 1 mantida)",
+        "dados": [
+          {
+            "rotulo": "17/12",
+            "valor": 37
+          },
+          {
+            "rotulo": "18/12",
+            "valor": 66
+          },
+          {
+            "rotulo": "19/12",
+            "valor": 106
+          },
+          {
+            "rotulo": "21/12",
+            "valor": 170
+          },
+          {
+            "rotulo": "22/12",
+            "valor": 220
+          },
+          {
+            "rotulo": "23/12",
+            "valor": 280
+          },
+          {
+            "rotulo": "24/12",
+            "valor": 337,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "Revista Oeste e Exame",
+          "url": "https://revistaoeste.com/politica/moraes-reduz-penas-de-220-condenados-pelo-8-de-janeiro/"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-25/politica-4.jpg",
+        "legenda": "Alexandre de Moraes, relator das execuções penais do 8 de Janeiro, em sessão plenária do STF em 15 de setembro de 2026, em foto de arquivo.",
+        "credito": "Rosinei Coutinho/STF",
+        "origem": "https://www.flickr.com/photos/supremotribunalfederal/55530502380/",
+        "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rotuloLicenca": "Domínio público"
+      }
+    }
+  ],
+  "mundo": [
+    {
+      "secao": "Ucrânia",
+      "titulo": "Trégua de Natal reduz ataques na Ucrânia, mas Kiev acusa a Rússia de mais de 100 violações, e Moscou aponta 346 do lado ucraniano",
+      "linhaFina": "Primeira de três pausas de 48 horas mediadas pelos EUA não teve mísseis nem bombardeio em massa; Kramatorsk ficou sem luz, água e gás, e o Kremlin diz que não há conversa sobre estender o cessar-fogo",
+      "resumo": "A primeira trégua de Natal na guerra da Ucrânia trouxe calma à maior parte do front, mas não parou os combates. Kiev acusa a Rússia de mais de 100 violações nas primeiras horas, e Moscou diz ter contado 346 do lado ucraniano. A pausa, mediada pelos Estados Unidos, dura 48 horas.",
+      "porQueImporta": "Traduzindo: as armas não se calaram, mas baixaram o volume. É fato que não houve mísseis nem ataques em massa com drones no primeiro dia, e é fato que houve mortos perto do front. As contagens de violações são de cada lado e não foram verificadas por ninguém. A dúvida é se as três pausas viram ponto de partida para negociar ou só um intervalo. Está em jogo o primeiro teste concreto da mediação de Trump, com conversas prometidas para depois do Ano-Novo.",
+      "texto": [
+        "A primeira das três tréguas de Natal mediadas pelos Estados Unidos reduziu os ataques na Ucrânia, mas não interrompeu os combates. O governo ucraniano acusa a Rússia de mais de 100 violações nas primeiras horas desta quinta-feira (24), e Moscou afirma ter registrado 346 violações do lado ucraniano.",
+        "O cessar-fogo começou às 21h01 de quarta-feira (23) no horário de Greenwich, 18h01 em Brasília, e vale por 48 horas, segundo a Al Jazeera. Ainda está em aberto o que acontece depois: Kiev propôs manter a pausa por duas semanas seguidas, até 7 de janeiro, e o Kremlin diz que não há conversa sobre isso.",
+        "## O que diz Kiev",
+        "Segundo a Revista Oeste, o governo ucraniano contou mais de 100 violações russas logo no começo do dia. Mais da metade envolveu artilharia; o restante, morteiros, drones e armas leves. A maior parte ocorreu na região de Donetsk, no leste, mas houve registros também em Zaporizhzhia, Dnipropetrovsk, Sumy, Kharkiv e Luhansk.",
+        "O presidente Volodymyr Zelensky afirmou nas redes sociais que a Rússia não fez ataques com mísseis, bombas aéreas nem ataques em massa com drones desde o início da trégua, e que a maior parte do front estava calma. Segundo a agência EFE, em texto publicado pela Gazeta do Povo, ele listou como violações ataques com drones de visão em primeira pessoa, os chamados FPV, disparos de artilharia, munições lançadas de drones e tiros de armas leves, concentrados em cidades e vilarejos perto da linha de contato. Zelensky disse que houve mortos e feridos entre civis, sem informar números.",
+        "Relatos de soldados reunidos pelo site ucraniano Hromadske, citados pela Oeste, descrevem um quadro desigual. Um comandante em Sumy disse que as tropas russas usaram a pausa para reabastecer e reforçar posições. Uma fonte do 7º Corpo de Assalto Aéreo relatou baixas em violações isoladas em Huliaipole, no sudeste. Em Dobropillia e Kostiantynivka, na região de Donetsk, militares disseram que drones e infantaria russos continuaram em movimento. Um soldado no setor de Oleksandrivka afirmou que o cessar-fogo \"existe apenas no papel\".",
+        "O grupo ucraniano de mapeamento DeepState, que acompanha o front com dados abertos, afirmou que a Rússia viola a trégua de forma sistemática, com mais registros no sul, segundo a agência Reuters, em texto publicado pela emissora australiana SBS.",
+        "## Kramatorsk sem luz, água e gás",
+        "O caso mais grave fora da linha de frente ocorreu em Kramatorsk, cidade da parte da região de Donetsk ainda controlada pela Ucrânia. Oleksandr Honcharenko, chefe da administração militar local, disse que um ataque russo à infraestrutura deixou a cidade sem gás, somado à falta de energia elétrica e de água que já existia, segundo a Gazeta do Povo e a Reuters. Em Zaporizhzhia, a cerca de 20 quilômetros do front, houve sirenes e explosões, e a agência estatal Ukrinform informou que pelo menos um drone russo atingiu a cidade.",
+        "## O que diz Moscou",
+        "O Ministério da Defesa da Rússia afirmou que suas tropas cumprem o cessar-fogo de forma estrita e que registrou 346 violações ucranianas, segundo a agência russa Interfax, citada pela Reuters. O ministério não descreveu os episódios. A pasta também prometeu uma \"resposta apropriada\" a qualquer violação, segundo a Al Jazeera. Pelas regras anunciadas por Moscou em 14 de dezembro, a pausa só vale enquanto a Ucrânia fizer o mesmo.",
+        "O presidente Vladimir Putin disse que a trégua foi respeitada \"no geral\", com infrações menores, e que não houve ataques de artilharia, mísseis ou aviação no interior dos dois países. Ele também afirmou que as tropas russas avançam em Donetsk de forma consistente, segundo a Reuters. As forças ucranianas não responderam diretamente à contagem russa e disseram estar protegendo suas posições. A Reuters informou não ter conseguido verificar de forma independente os relatos dos dois lados.",
+        "## Quem fiscaliza",
+        "Zelensky confirmou que os Estados Unidos criaram um canal para acompanhar o cessar-fogo. Segundo o deputado David Arakhamia, negociador ucraniano, o mecanismo depende do Comando Europeu das Forças Armadas americanas, o Eucom, que deve enviar relatórios várias vezes por dia e receber os registros documentados de violações, segundo a EFE. O porta-voz do Kremlin, Dmitri Peskov, disse em entrevista diária que Moscou não sabe nada sobre esse mecanismo.",
+        "Zelensky agradeceu a Washington pelas três pausas e pediu que os americanos pressionem Moscou a cumprir o acordo. O presidente dos EUA, Donald Trump, escreveu na noite de quarta-feira, na rede Truth Social, que espera que os dois lados honrem integralmente os compromissos, segundo a Al Jazeera. Segundo a Oeste, ele chamou a trégua de presente de Natal e lembrou a troca de prisioneiros da semana anterior, que descreveu como a maior da guerra.",
+        "## Os próximos passos",
+        "As três pausas foram acertadas depois de telefonemas de Trump com Zelensky e com Putin em 11 de dezembro, segundo a Al Jazeera. Kirill Dmitriev, enviado do Kremlin, disse na época que a Rússia agia a pedido de Trump. A segunda trégua cai no Ano-Novo, e a terceira, no Natal ortodoxo, comemorado na Rússia em 7 de janeiro. As datas exatas variam entre os veículos.",
+        "A União Europeia e o grupo europeu conhecido como E5 saudaram o início da pausa e disseram que ela poderia ser ampliada, segundo a EFE. Peskov negou que haja plano de estender o cessar-fogo e disse que a Rússia entende que foram acertadas apenas as três tréguas. Putin afirmou que não recebeu proposta para ir além dos três períodos de dois dias. A chefe da diplomacia europeia, Kaja Kallas, disse que o mundo vai observar como a Rússia respeita o acordo.",
+        "Em quase cinco anos de guerra, Rússia e Ucrânia declararam cinco tréguas, todas em datas religiosas ou no 9 de maio, segundo a EFE. Nas anteriores, cada lado acusou o outro de violações. A negociação de paz conduzida pelos Estados Unidos avançou pouco além das trocas de prisioneiros, segundo a Reuters, e Peskov disse esperar que as conversas sejam retomadas depois do Ano-Novo."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/mundo/ucrania-acusa-russia-de-mais-de-100-violacoes-da-tregua-de-natal/"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://gazetadopovo.com.br/mundo/primeiro-dia-de-tregua-em-natal-tem-calma-no-front-mas-tambem-violacoes-mortos-e-cidade-sem-luz"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/kremlin-desconhece-plano-de-kiev-para-esticar-a-tregua-de-natal-e-so-conta-com-tres-pausas-de-48-horas/"
+        },
+        {
+          "nome": "SBS News (Reuters)",
+          "url": "https://sbs.com.au/news/article/christmas-truce-holds-despite-russia-and-ukraine-accusing-each-other-of-violations/j1gf86oe8"
+        },
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+        },
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-25/mundo-1.jpg",
+        "legenda": "Volodymyr Zelensky discursa ao Parlamento alemão em 17 de março de 2022, em foto de arquivo.",
+        "credito": "Gabinete do Presidente da Ucrânia/President.gov.ua",
+        "origem": "https://commons.wikimedia.org/wiki/File:Address_by_President_of_Ukraine_Volodymyr_Zelenskyy_to_the_Bundestag.jpg",
+        "licenca": "https://creativecommons.org/licenses/by/4.0/",
+        "rotuloLicenca": "CC BY 4.0"
+      }
+    },
+    {
+      "secao": "EUA",
+      "titulo": "Trump sanciona lei agrícola de quase US$ 1,4 trilhão em dez anos, libera gasolina com 15% de etanol o ano todo e assina ordem contra fraude no vale-alimentação",
+      "linhaFina": "Primeira lei agrícola completa desde 2018 adia por dois anos a divisão do custo do vale-alimentação com os estados; minutos antes, ordem executiva mandou cobrar deles os pagamentos feitos com erro, e democratas reagiram",
+      "resumo": "Donald Trump sancionou na quarta-feira a nova lei agrícola dos Estados Unidos, que vale por cinco anos. Os programas cobertos devem custar quase 1,4 trilhão de dólares em dez anos. A lei libera a gasolina com 15% de etanol o ano todo, e Trump assinou junto uma ordem contra fraudes no vale-alimentação.",
+      "porQueImporta": "Traduzindo: um concorrente direto do agro brasileiro renovou por cinco anos a rede de proteção dos seus produtores e reforçou o dinheiro para vender lá fora. Fato: a lei foi sancionada e o etanol a 15% está liberado o ano todo. Ainda é dúvida quanto do milho americano vai virar combustível e quanto isso mexe com o preço lá fora. Para o Brasil, que disputa mercado em soja, milho, algodão e carne, as regras do jogo mudaram.",
+      "texto": [
+        "O presidente Donald Trump sancionou na quarta-feira (23) a nova lei agrícola dos Estados Unidos, que vale por cinco anos. Ela fixa a política para o campo e para a assistência alimentar, e os programas cobertos devem custar quase US$ 1,4 trilhão em dez anos.",
+        "A cerimônia, em Mar-a-Lago, a residência de Trump em Palm Beach, na Flórida, teve um segundo ato. Minutos antes de sancionar a lei, o presidente assinou uma ordem executiva sobre o vale-alimentação que, segundo os democratas, enfraquece a principal concessão que eles tinham arrancado no texto aprovado pelo Congresso.",
+        "## Primeira lei completa desde 2018",
+        "A lei tem cerca de 1.370 páginas e é a primeira lei agrícola completa desde 2018, segundo The Hill, a Farm Progress e a States Newsroom, rede de jornalismo republicada pelo CT Mirror. A anterior venceu em 2023 e vinha sendo prorrogada, segundo a Forbes Brasil. A Câmara aprovou o texto por 376 votos a 43 no início de dezembro, e o Senado, por 88 a 9 em 18 de dezembro, com apoio dos dois partidos.",
+        "Trump disse que a lei dá \"certeza e apoio\" a agricultores e pecuaristas pelos próximos cinco anos e que a vitória foi bipartidária, segundo a States Newsroom. Ele contou ter falado naquele dia com os futuros líderes democratas Chuck Schumer, no Senado, e Hakeem Jeffries, na Câmara. Os democratas assumem maioria nas duas Casas em janeiro.",
+        "## Para onde vai o dinheiro",
+        "Segundo números do Serviço de Pesquisa do Congresso americano compilados pela Forbes Brasil, os gastos obrigatórios previstos de 2027 a 2036 somam US$ 1,374 trilhão. O vale-alimentação, chamado SNAP, fica com US$ 985,4 bilhões, ou 71,7% do total. A agricultura recebe US$ 388,2 bilhões, dos quais US$ 155,5 bilhões vão para o seguro agrícola, US$ 142,6 bilhões para o apoio aos preços das safras e US$ 73 bilhões para programas de conservação. A CBS News publicou números equivalentes.",
+        "A lei amplia o crédito direto ao produtor. O limite dos empréstimos de custeio do governo sobe de US$ 400 mil para US$ 750 mil, e o de financiamento de terras, de US$ 600 mil para US$ 850 mil. O dinheiro para promover produtos americanos no exterior passa de US$ 255 milhões por ano para US$ 490 milhões em 2027 e US$ 545 milhões anuais de 2028 a 2031, segundo a Forbes Brasil. Os preços de referência que servem de piso para o apoio aos produtores tinham sido elevados no ano passado, em outra lei; o da soja passou de US$ 8,40 para US$ 10 por bushel, alta de 19%.",
+        "## Etanol a 15% o ano todo",
+        "A mudança mais disputada foi a autorização permanente para vender, o ano todo e em todo o país, gasolina com até 15% de etanol, a chamada E15. Hoje a maior parte da gasolina americana leva 10%, e a mistura maior em geral não pode ser vendida no verão sem licença da agência ambiental, segundo a CBS News. O líder da maioria republicana no Senado, John Thune, disse que a medida aumenta a oferta de combustível e baixa o preço na bomba, segundo a agência AP.",
+        "O senador John Barrasso, do Wyoming, número dois dos republicanos no Senado, votou contra a lei. Ele afirmou que a E15 ameaça pequenas refinarias de petróleo do seu estado e os empregos ligados a elas. As entidades dos produtores de milho e do setor de etanol estimam que a mistura em escala nacional pode criar demanda adicional de cerca de 35,6 milhões de toneladas de milho por ano, segundo a Forbes Brasil. A adoção depende dos postos e da oferta de etanol.",
+        "## Rótulo de origem para a carne",
+        "A lei manda o Departamento de Agricultura voltar a exigir rótulo com o país de origem da carne bovina importada no ponto de venda. A carne moída com matéria-prima importada terá de listar todas as origens possíveis. Uma regra parecida foi revogada em 2015, depois de decisões da Organização Mundial do Comércio favoráveis a Canadá e México, que tinham retaliado os Estados Unidos, segundo a AP. A lei também endurece a declaração de terras agrícolas compradas ou arrendadas por estrangeiros, segundo a Farm Progress.",
+        "## A briga do vale-alimentação",
+        "O texto adia por dois anos, de 2027 para 2029, a regra que obriga os estados a pagar parte do vale-alimentação quando a taxa de pagamentos errados passa de 6%. A regra veio da lei de impostos e gastos aprovada pelos republicanos em julho de 2025. Os democratas disseram que o adiamento era condição para apoiar a lei. A senadora Amy Klobuchar, democrata de Minnesota, diz que a medida poupa mais de US$ 10 bilhões aos contribuintes locais.",
+        "A ordem executiva de Trump determina que o governo federal cobre dos estados o valor dos pagamentos feitos com erro, segundo a States Newsroom. Trump classificou o adiamento como um ponto fraco da lei e disse que a ordem abre uma campanha federal contra a fraude no vale-alimentação. Schumer escreveu no X que Trump dá mais um passo para dificultar o acesso das famílias à comida. A deputada Angie Craig, principal democrata na Comissão de Agricultura da Câmara, chamou a ordem de ataque aos americanos com fome.",
+        "Na mesma cerimônia, Trump anunciou a prorrogação por seis meses de um acordo comercial com a China, segundo a States Newsroom. O texto não detalhou os termos. Em 10 de dezembro, Trump já tinha dito que estenderia a trégua comercial com Pequim, que vence em 10 de janeiro, e que os chineses iam comprar muito mais soja, segundo a S&P Global.",
+        "## O que olhar do Brasil",
+        "Em análise publicada pela Forbes Brasil, a liberação da E15 pode reduzir o milho americano disponível para exportação e mexer com o preço internacional do grão. O reforço da verba de promoção comercial interessa ao Brasil, concorrente direto dos Estados Unidos em soja, milho, algodão e carnes, e o rótulo de origem afeta frigoríficos brasileiros que vendem carne para a indústria de hambúrguer americana, segundo a mesma análise."
+      ],
+      "fontes": [
+        {
+          "nome": "Forbes Brasil",
+          "url": "https://forbes.com.br/forbes-agro/2026/12/eua-aprova-nova-farm-bill-e-reforca-a-protecao-ao-agro/"
+        },
+        {
+          "nome": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6300512-trump-farm-bill-executive-order-fraud/amp/"
+        },
+        {
+          "nome": "CT Mirror (States Newsroom)",
+          "url": "https://ctmirror.org/2026/12/24/trump-signs-farm-bill-along-with-order-weakening-snap-provision/"
+        },
+        {
+          "nome": "CBS News",
+          "url": "https://cbsnews.com/news/trump-farm-bill-2026"
+        },
+        {
+          "nome": "ABC7 (AP)",
+          "url": "https://abc7news.com/story/senate-passes-5-year-farm-bill-shore-food-agriculture-support-trump-says-hell-sign/20175636/"
+        },
+        {
+          "nome": "Farm Progress",
+          "url": "https://www.farmprogress.com/farm-policy/senate-passes-farm-bill-88-9"
+        },
+        {
+          "nome": "S&P Global",
+          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/121026-trump-says-us-china-to-extend-trade-truce-beyond-jan-10"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Vale-alimentação fica com mais de 70% da nova lei agrícola dos EUA",
+        "subtitulo": "Gastos obrigatórios previstos de 2027 a 2036, em bilhões de dólares",
+        "prefixo": "US$ ",
+        "sufixo": " bi",
+        "casas": 1,
+        "dados": [
+          {
+            "rotulo": "Vale-alimentação (SNAP)",
+            "valor": 985.4,
+            "destaque": true
+          },
+          {
+            "rotulo": "Seguro agrícola",
+            "valor": 155.5
+          },
+          {
+            "rotulo": "Apoio aos preços das safras",
+            "valor": 142.6
+          },
+          {
+            "rotulo": "Conservação",
+            "valor": 73.0
+          }
+        ],
+        "fonte": {
+          "nome": "Serviço de Pesquisa do Congresso dos EUA, via Forbes Brasil",
+          "url": "https://forbes.com.br/forbes-agro/2026/12/eua-aprova-nova-farm-bill-e-reforca-a-protecao-ao-agro/"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-25/mundo-2.jpg",
+        "legenda": "Donald Trump fala com jornalistas na Casa Branca, em foto de arquivo.",
+        "credito": "Official White House Photo"
+      }
+    },
+    {
+      "secao": "Arábia Saudita",
+      "titulo": "Houthis dizem ter atingido refinarias em Riad e Yanbu e uma usina na capital saudita; coalizão relata míssil e quatro drones derrubados",
+      "linhaFina": "Grupo iemenita aliado do Irã fala em retaliação a 156 bombardeios sauditas em 24 horas; nenhum dos lados teve as alegações verificadas, e o Iêmen soma pelo menos 13 mil mortos neste ano",
+      "resumo": "Os houthis, do Iêmen, dizem ter atacado duas refinarias e uma usina elétrica na Arábia Saudita. A coalizão liderada pelos sauditas informa apenas que derrubou um míssil e quatro drones, sem feridos. É a mais recente rodada de uma guerra que voltou em julho e já matou pelo menos 13 mil pessoas no Iêmen neste ano.",
+      "porQueImporta": "Traduzindo: o maior exportador de petróleo do mundo está sob ataque frequente, e o alvo agora são refinarias e usinas. Fato: a coalizão saudita confirma ter derrubado um míssil e quatro drones. Dúvida: se as refinarias foram mesmo atingidas, como dizem os houthis, porque ninguém verificou. Estão em jogo as instalações de energia do maior exportador de petróleo e uma crise humanitária no Iêmen, com mais de 400 mil deslocados desde agosto.",
+      "texto": [
+        "Os houthis, grupo armado do Iêmen, reivindicaram nesta quinta-feira (24) ataques a duas refinarias e uma usina elétrica na Arábia Saudita. A coalizão liderada pelos sauditas diz ter derrubado um míssil balístico e quatro drones, sem feridos.",
+        "As versões não se encontram. A coalizão não comentou as alegações sobre as refinarias, e o site The Defense Post afirma que nenhuma das alegações dos houthis pôde ser verificada de forma independente. A Al Jazeera também diz não ter conseguido verificar os relatos dos dois lados.",
+        "## O que dizem os houthis",
+        "O porta-voz militar dos houthis, Yahya Saree, disse em canais do grupo no Telegram que os ataques atingiram a usina elétrica número 10 de Riad, a refinaria da capital e uma torre de destilação da refinaria de Yanbu, no litoral do mar Vermelho, que segundo ele pegou fogo. Saree também falou em ataque a uma usina de gás em Shedgum, na Província Oriental, com grandes incêndios, segundo o Defense Post.",
+        "O grupo apresentou os ataques como retaliação a 156 bombardeios aéreos e com mísseis da coalizão em 24 horas sobre Sanaa, a capital iemenita controlada pelos houthis, e sobre as províncias de Al-Jawf, Taiz, Saada, Ibb, Dhale e Lahj. Segundo os houthis, dezenas de pessoas morreram ou ficaram feridas, entre elas mulheres e crianças. O número não foi verificado.",
+        "## O que diz a coalizão",
+        "O porta-voz da coalizão, Turki al-Maliki, escreveu no X que as forças sauditas interceptaram um míssil balístico lançado contra o leste do reino e que os destroços caíram sem ferir ninguém. Antes, segundo ele, quatro drones disparados contra Riad tinham sido derrubados. Al-Maliki não mencionou refinarias nem a usina.",
+        "Do lado iemenita, Osama al-Sharabi, porta-voz do governo da província de Taiz, disse que ataques feriram 14 civis, entre eles seis crianças e duas mulheres, segundo a Al Jazeera. Em Sanaa, bombardeios atingiram na quarta-feira (23) fábricas, mercados e casas, com dezenas de vítimas, segundo a emissora.",
+        "## Uma semana de ataques",
+        "A nova rodada fecha uma semana de escalada. Na sexta-feira (18), um ataque houthi a uma estação de distribuição de energia em Jazan, no sul saudita, causou incêndio e cortou a luz por algum tempo, segundo a Al Jazeera e a agência Reuters. No sábado (19), a coalizão atacou três embarcações que acusou de contrabandear suprimentos para Ras Isa, principal porto de entrada de combustível nas áreas houthis. No mesmo dia, Saree ameaçou atacar o porto de Jidá e os demais portos sauditas no mar Vermelho e pediu que empresas de navegação retirassem seus navios e que trabalhadores e moradores próximos deixassem a área.",
+        "No domingo (20), a coalizão informou que um drone houthi atingiu a Khazeen, empresa de armazenamento e envase de gás de cozinha em Jidá. Al-Maliki disse na ocasião que os ataques contra civis e a infraestrutura civil teriam \"resposta firme\". Os houthis não reivindicaram esse ataque, e não houve informação sobre vítimas, segundo a Reuters.",
+        "## A guerra que voltou",
+        "Os combates entre os houthis e a coalizão saudita recomeçaram em julho, depois da calma que se seguiu à trégua mediada pela ONU em 2022. Desde então, os houthis tomaram boa parte do litoral iemenita no mar Vermelho, avançaram em direção ao estreito de Bab el-Mandeb, rota marítima estratégica, e cercaram a cidade de Taiz. Eles têm atacado aeroportos, portos, instalações de energia e prédios comerciais sauditas. A Arábia Saudita, maior exportadora de petróleo do mundo, intensificou os bombardeios no Iêmen.",
+        "Segundo a Reuters, os confrontos fazem parte de uma guerra regional mais ampla, desencadeada pelos ataques dos Estados Unidos e de Israel ao Irã. Os houthis, que controlam boa parte do noroeste do Iêmen, são aliados de Teerã. A Arábia Saudita apoia o governo iemenita reconhecido internacionalmente, que perdeu Sanaa para os houthis em 2014; a coalizão entrou na guerra em 2015.",
+        "## Taiz cercada",
+        "A frente mais dura em terra está em Taiz. Fontes militares disseram à Al Jazeera que os houthis tomaram Al-Arous, no topo do monte Sabr, que domina a cidade, embora as forças do governo ainda controlem colinas em volta. O governo iemenita afirmou no X que repele ataques ao sul de Taiz e que \"neutralizou\" 649 combatentes houthis em poucas horas, número que não foi verificado. Segundo a ONU, cerca de 1 milhão de pessoas estão presas na cidade sob o cerco.",
+        "O custo humano subiu rápido. A organização ACLED, que monitora conflitos armados, contou pelo menos 13 mil mortos no Iêmen neste ano, contra 3 mil no ano passado, a maioria em Taiz e Lahj, segundo a Al Jazeera. O Alto Comissariado da ONU para Refugiados diz que mais de 400 mil pessoas foram deslocadas dentro do país desde o início de agosto e que o número pode passar de 800 mil até maio, se o ritmo continuar. Cerca de 6 mil iemenitas buscaram proteção no Djibuti e na Somália desde setembro."
+      ],
+      "fontes": [
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+        },
+        {
+          "nome": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/24/houthis-strikes-saudi-refineries/"
+        },
+        {
+          "nome": "Cyprus Mail (Reuters)",
+          "url": "https://cyprus-mail.com/2026/12/20/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah"
+        },
+        {
+          "nome": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Mortes no Iêmen quadruplicam com a volta da guerra",
+        "subtitulo": "Pessoas mortas no conflito por ano, segundo a ACLED",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "2025",
+            "valor": 3000
+          },
+          {
+            "rotulo": "2026 (até dezembro)",
+            "valor": 13000,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "ACLED, via Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+        }
+      }
+    },
+    {
+      "secao": "Paquistão",
+      "titulo": "Homem-bomba mata pelo menos 27 pessoas em funeral no noroeste do Paquistão; polícia culpa o Talibã paquistanês, que nega",
+      "linhaFina": "Ataque ocorreu um dia depois de bombardeios paquistaneses no Afeganistão; ministro da Informação diz que os autores agiram a partir do território afegão, sem apresentar provas",
+      "resumo": "Um homem-bomba matou pelo menos 27 pessoas durante um funeral no noroeste do Paquistão, perto da fronteira com o Afeganistão. A polícia culpa o Talibã paquistanês, que nega o ataque. O atentado ocorreu um dia depois de bombardeios paquistaneses em território afegão.",
+      "porQueImporta": "Traduzindo: um atentado contra pessoas que rezavam num enterro matou pelo menos 27, e ninguém assumiu. É fato que foi um ataque suicida; ainda não se sabe quem mandou, porque a polícia culpa o Talibã paquistanês, ele nega, e o governo aponta o Afeganistão sem provas. Está em jogo uma fronteira em que Paquistão e Afeganistão já trocam bombardeios, com mediação do Catar e da China sem trégua duradoura.",
+      "texto": [
+        "Um homem-bomba matou pelo menos 27 pessoas durante um funeral nesta quinta-feira (24) no noroeste do Paquistão, perto da fronteira afegã. Cerca de 20 ficaram feridas, e ninguém assumiu o ataque.",
+        "A polícia atribuiu o atentado ao Talibã paquistanês, que negou participação. O ministro da Informação, Attaullah Tarar, disse que os autores agiram a partir do Afeganistão, sem apresentar provas, segundo a agência AP. O número de mortos pode subir, porque parte dos feridos está em estado crítico.",
+        "## Como foi o ataque",
+        "O homem-bomba detonou um colete de explosivos entre as pessoas que rezavam no funeral, na vila de Qambar Khel, na região de Bara, distrito de Khyber, na província de Khyber Pakhtunkhwa, perto de Peshawar. O enterro era de Mustafa Khan, morto a tiros por desconhecidos no dia anterior, segundo a AP, em texto publicado pelo jornal Irish News.",
+        "Umar Khan, de 25 anos, morador da cidade vizinha de Bara, estava na primeira fila, rezando pelo parente. Ele contou à AP que a explosão ocorreu por volta das 11h, quando as orações terminavam, e que foi arremessado a vários metros. Ele era atendido no Complexo Médico Hayatabad, em Peshawar. Vídeos que circularam nas redes sociais mostravam pessoas chorando e correndo e outras caídas no chão, feridas.",
+        "As autoridades falaram primeiro em 14 mortos. Depois de visitar um hospital, Samar Haroon Bilour, porta-voz do governo provincial, informou que o número chegou a 27, segundo a AP, em texto reproduzido pelo site cingalês Ada Derana. Bilal Faizi, porta-voz dos serviços de emergência paquistaneses, disse que o total pode aumentar. A agência turca Anadolu, citada pela TRT World, também registrou pelo menos 27 mortos e dezenas de feridos, levados para hospitais de Peshawar, capital da província.",
+        "Mahmood Jan Babar, assessor do governo provincial, disse que foi decretada emergência nos hospitais da região, com férias de médicos canceladas e ordem de volta imediata ao trabalho.",
+        "## Quem foi acusado",
+        "Em nota, a polícia provincial culpou os \"khawarij\", termo usado pelo governo para se referir ao Talibã paquistanês, conhecido pela sigla TTP, e a outros grupos armados. O TTP negou envolvimento, condenou o ataque e disse que seus alvos são as forças de segurança e seus colaboradores, segundo a AP. O grupo afirmou que se opõe a ataques em locais públicos, como mesquitas, hospitais e funerais.",
+        "O TTP é separado do Talibã que governa o Afeganistão desde 2021, mas é aliado próximo dele. O Paquistão acusa o governo afegão de abrigar militantes do TTP, o que Cabul nega. A AP descreve o atentado como um dos mais letais no Paquistão nos últimos anos e lembra que ataques a funerais são raros no país, embora atentados a tiros e a bomba sejam comuns.",
+        "O presidente Asif Ali Zardari classificou o ataque contra pessoas de luto como \"um ato de extrema covardia e desumanidade\". O primeiro-ministro Shehbaz Sharif pediu atendimento imediato aos feridos e chamou os autores de inimigos da humanidade, que não merecem clemência. O ministro do Interior, Mohsin Naqvi, também condenou o atentado.",
+        "## Um dia depois de bombardeios no Afeganistão",
+        "O ataque ocorreu um dia depois de bombardeios aéreos do Paquistão no leste do Afeganistão. Na madrugada de quarta-feira (23), aviões paquistaneses atingiram o distrito de Barmal, na província de Paktika. O governo afegão disse que 12 pessoas morreram, a maioria mulheres e crianças, e cerca de 20 ficaram feridas, segundo a AP, em texto publicado pelo Washington Times.",
+        "O Paquistão nega ter atingido civis e diz que o alvo era um centro de treinamento onde se montavam bombas e coletes suicidas. As contas do governo paquistanês variam: o ministério da Informação falou em mais de 21 militantes mortos, segundo a AP, e Tarar citou pelo menos 19 integrantes do TTP, segundo o site americano Long War Journal. A missão da ONU no Afeganistão confirmou pelo menos 8 civis mortos e 19 feridos, entre eles crianças. Hamdullah Fitrat, vice-porta-voz do governo afegão, chamou o bombardeio de crime hediondo.",
+        "No mesmo dia, o Ministério da Defesa do Talibã afegão disse ter atacado com drones uma instalação de inteligência no Waziristão do Norte, no lado paquistanês da fronteira, segundo o Long War Journal. A alegação não foi verificada.",
+        "## Um mês de escalada",
+        "Foi o segundo bombardeio paquistanês em território afegão neste mês. Em 7 de dezembro, o Paquistão atacou a província de Nimroz, no sudoeste afegão, e disse ter matado mais de três dezenas de militantes; um policial afegão disse que os ataques atingiram um posto de segurança e mataram três agentes, segundo a AP.",
+        "Segundo o Long War Journal, o Paquistão disse que os alvos em Nimroz eram militantes ligados ao ataque de 5 de dezembro ao projeto de mineração de Reko Diq, no Baluchistão, que deixou oito mortos, entre eles três estrangeiros. O grupo separatista Frente de Libertação do Baluchistão assumiu a autoria. Em 21 de dezembro, o porta-voz militar paquistanês, general Ahmed Sharif Chaudhry, apresentou o que disse serem comunicações interceptadas e registros financeiros ligando a inteligência indiana e o Talibã afegão ao ataque. Índia e Afeganistão negam.",
+        "A tensão entre os dois vizinhos, antes aliados, virou conflito aberto ao longo do ano, com centenas de mortos, segundo a AP. A missão da ONU no Afeganistão registrou mais de 1.100 civis mortos ou feridos na violência de fronteira até setembro. A mediação do Catar e da China ainda não produziu uma trégua duradoura."
+      ],
+      "fontes": [
+        {
+          "nome": "Irish News (AP)",
+          "url": "https://www.irishnews.com/news/world/at-least-27-mourners-killed-as-suicide-bomber-detonates-device-at-funeral-XA5RZMAEEVLLZBOPTE5WQFN7BY/"
+        },
+        {
+          "nome": "Ada Derana (AP)",
+          "url": "https://adaderana.lk/news/253870"
+        },
+        {
+          "nome": "TRT World (Anadolu)",
+          "url": "https://www.trtworld.com/article/5c99b0100cdc"
+        },
+        {
+          "nome": "Washington Times (AP)",
+          "url": "https://www.washingtontimes.com/news/2026/dec/23/pakistan-carries-airstrikes-eastern-afghanistan-causing-multiple/"
+        },
+        {
+          "nome": "FDD's Long War Journal",
+          "url": "https://www.longwarjournal.org/archives/2026/12/pakistan-and-the-taliban-exchange-airstrikes-for-second-time-this-month.php"
+        }
+      ]
+    }
+  ],
+  "cultura": [
+    {
+      "secao": "Cinema",
+      "titulo": "Vingadores: Doutor Destino passa de US$ 1 bilhão em seis dias e bate recorde de estreia no Brasil",
+      "linhaFina": "Filme da Marvel fez a maior abertura da história nos Estados Unidos e vendeu cerca de 4,3 milhões de ingressos no Brasil, mas tem a pior nota da crítica entre os filmes do estúdio",
+      "resumo": "Vingadores: Doutor Destino passou de 1 bilhão de dólares no mundo em seis dias, segundo a Disney. No Brasil, fez a maior estreia em um único dia, com quase 41 milhões de reais. A crítica, porém, deu ao filme a pior nota da história da Marvel.",
+      "texto": [
+        "Vingadores: Doutor Destino ultrapassou US$ 1 bilhão em bilheteria mundial em seis dias de exibição, segundo comunicado da Disney publicado na terça-feira (22). O filme da Marvel divide com Homem-Aranha: Um Novo Dia o posto de segundo mais rápido a chegar à marca.",
+        "Só Vingadores: Ultimato, de 2019, foi mais veloz: levou cinco dias, segundo o site Gizmodo. O público lotou as salas, mas a crítica não acompanhou. No agregador Rotten Tomatoes, o novo filme tem 40% de avaliações positivas, a pior nota entre todos os lançamentos da Marvel, segundo a agência AP.",
+        "## A estreia",
+        "No primeiro fim de semana, o filme arrecadou US$ 975 milhões no mundo, segundo a revista Variety e a AP. É a segunda maior abertura global da história, atrás apenas de Ultimato, que fez cerca de US$ 1,2 bilhão. O número foi depois atualizado para cerca de US$ 977 milhões, segundo o site Omelete.",
+        "Nos Estados Unidos e no Canadá, foram US$ 365 milhões em três dias, a maior estreia já registrada nesse mercado. O recorde anterior era de Homem-Aranha: Um Novo Dia com US$ 360 milhões, segundo a AP. O mercado externo somou US$ 610 milhões.",
+        "Segundo a publicação especializada Box Office Pro, o filme estreou em 4.020 cinemas norte-americanos. As sessões de pré-estreia da quinta-feira (17) renderam US$ 75 milhões, também um recorde. A sexta-feira somou US$ 180 milhões, o sábado US$ 100 milhões e o domingo US$ 85 milhões.",
+        "Na segunda-feira (21), o filme arrecadou US$ 47,1 milhões na América do Norte, segundo dados do site Deadline citados pelo Gizmodo e pelo Legião dos Heróis. É o maior resultado já registrado numa segunda-feira, US$ 100 mil acima do anterior, de Homem-Aranha: Um Novo Dia.",
+        "Entre os mercados fora dos Estados Unidos, a China liderou a abertura, com US$ 120,9 milhões, seguida do Reino Unido (US$ 55,9 milhões), da Índia (US$ 41,6 milhões) e do México (US$ 39,1 milhões), segundo a Variety.",
+        "## O desempenho no Brasil",
+        "No Brasil, o filme estreou na quarta-feira (16), um dia antes dos Estados Unidos. No primeiro dia, levou 1,58 milhão de pessoas aos cinemas e arrecadou R$ 40,92 milhões, contando as pré-estreias, segundo a empresa de medição Rentrak. Os sites Omelete, Critical Hits e AdoroCinema registraram o número como a maior arrecadação de um lançamento em um único dia no país.",
+        "Segundo dados abertos da Ancine, a agência reguladora do cinema, compilados pelo InfoMoney e reproduzidos pelos sites BP Money e SpaceMoney, o filme vendeu cerca de 4,3 milhões de ingressos nos primeiros dias, de 16 a 21 de dezembro. Na abertura, o Brasil rendeu cerca de US$ 27,5 milhões, segundo o site The Numbers, citado pelo AdoroCinema.",
+        "O resultado ajuda um ano já forte para os cinemas brasileiros. Até 16 de dezembro, o painel da Ancine registrava cerca de 128 milhões de ingressos vendidos em 2026, número ainda preliminar. Os dois sites projetam que o ano passe de 130 milhões de espectadores, o que superaria os 125,3 milhões de 2024, o melhor ano desde a pandemia. Em 2025, foram 112,8 milhões.",
+        "O líder do ano no país continua sendo Homem-Aranha: Um Novo Dia, com quase 20 milhões de espectadores, segundo os mesmos levantamentos. Toy Story 5 vem a seguir, com 8,5 milhões, e Michael, cinebiografia de Michael Jackson, com 7 milhões.",
+        "## O filme",
+        "Dirigido pelos irmãos Anthony e Joe Russo, o filme traz Robert Downey Jr. de volta à Marvel, agora no papel do vilão Doutor Destino. A produção reúne personagens dos Vingadores, dos X-Men e do Quarteto Fantástico, segundo o Legião dos Heróis. A estreia estava prevista para maio e foi adiada para dezembro por atrasos na produção, segundo a AP.",
+        "Segundo a Variety, o filme custou cerca de US$ 400 milhões para ser produzido, além de pelo menos US$ 150 milhões em marketing. A continuação, Vingadores: Guerras Secretas, está marcada para 17 de dezembro de 2027.",
+        "Com a nova marca, a Marvel passa a ter 13 filmes acima de US$ 1 bilhão, segundo a Disney. A companhia diz que Doutor Destino é o sexto filme de 2026 a atingir esse valor e o quarto maior do ano até aqui. Os cinco maiores fins de semana de estreia no mundo são todos de filmes da Marvel, segundo a Variety, citada pela Rolling Stone Brasil e pelo Ingresso.com.",
+        "## Público e crítica",
+        "A recepção do público foi melhor que a da crítica, mas abaixo do padrão de outros filmes da franquia. O filme recebeu nota B na CinemaScore, pesquisa feita com espectadores na saída das sessões, e 61% dos compradores de ingressos disseram que o recomendariam com certeza, segundo a PostTrak, citada pela AP.",
+        "Doug Creutz, analista da corretora TD Cowen, disse à AP que as críticas ruins podem desgastar ainda mais a marca Marvel. David A. Gross, que publica o boletim de bilheteria FranchiseRe, afirmou à agência que a franquia volta a ter sucesso em pouco mais da metade das vezes.",
+        "## Duna e o fim de semana recorde",
+        "O fim de semana também marcou a estreia de Duna: Parte Três, da Warner Bros., que fez US$ 78 milhões nos Estados Unidos e outros US$ 103 milhões no exterior, segundo a AP. O filme de Denis Villeneuve teve avaliação melhor: 77% de críticas positivas no Rotten Tomatoes e nota A- na CinemaScore.",
+        "Os dois lançamentos levaram o mercado norte-americano ao maior fim de semana de sua história. Segundo a Box Office Pro, os cinemas dos Estados Unidos e do Canadá somaram US$ 462,3 milhões em três dias, cerca de US$ 25 milhões acima do recorde anterior. A AP, com dados da Rentrak, fala em cerca de US$ 465 milhões.",
+        "A disputa por salas continua no Natal. Nos Estados Unidos, a lista de estreias do período inclui o terceiro filme de Angry Birds, da Paramount, e Jumanji: Open World, da Sony, segundo a Box Office Pro."
+      ],
+      "fontes": [
+        {
+          "nome": "The Walt Disney Company",
+          "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-one-billion-global-box-office/"
+        },
+        {
+          "nome": "AP (via ABC7)",
+          "url": "https://abc7.com/story/doomsday-breaks-box-office-record-despite-bad-reviews-dune-scores-audiences/20182726/"
+        },
+        {
+          "nome": "Variety",
+          "url": "https://au.variety.com/2026/film/news/avengers-doomsday-global-box-office-opening-second-biggest-43880/"
+        },
+        {
+          "nome": "Gizmodo",
+          "url": "https://gizmodo.com/avengers-doomsday-just-crossed-the-1-billion-mark-2000855304"
+        },
+        {
+          "nome": "Box Office Pro",
+          "url": "https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/"
+        },
+        {
+          "nome": "Omelete",
+          "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-estreia-historica-brasil"
+        },
+        {
+          "nome": "Critical Hits",
+          "url": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-registra-a-maior-estreia-no-brasil/"
+        },
+        {
+          "nome": "AdoroCinema",
+          "url": "https://www.adorocinema.com/noticias/filmes/noticia-1000238253/"
+        },
+        {
+          "nome": "BP Money",
+          "url": "https://bpmoney.com.br/negocios/vingadores-doutor-destino-cinema-brasil-melhor-ano-pos-pandemia-2026/"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/cultura-e-entretenimento/filmes/vingadores-doutor-destino-melhor-bilheteria-pos-pandemia-brasil/"
+        },
+        {
+          "nome": "Rolling Stone Brasil",
+          "url": "https://rollingstone.com.br/cinema/vingadores-doutor-destino-se-torna-a-maior-bilheteria-na-historia-dos-cinemas-norte-americanos/"
+        },
+        {
+          "nome": "Ingresso.com",
+          "url": "https://www.ingresso.com/noticias/filme-vingadores-doutor-destino-confira-os-principais-recordes-de-bilheteria"
+        },
+        {
+          "nome": "Legião dos Heróis",
+          "url": "https://www.legiaodosherois.com.br/2026/vingadores-doutor-destino-ultrapassa-us-1-bilhao-e-quebra-novo-recorde.html"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "As cinco maiores estreias mundiais do cinema",
+        "subtitulo": "Arrecadação no primeiro fim de semana, em milhões de dólares",
+        "prefixo": "US$ ",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Vingadores: Ultimato (2019)",
+            "valor": 1220
+          },
+          {
+            "rotulo": "Vingadores: Doutor Destino (2026)",
+            "valor": 975,
+            "destaque": true
+          },
+          {
+            "rotulo": "Homem-Aranha: Um Novo Dia (2026)",
+            "valor": 932
+          },
+          {
+            "rotulo": "Vingadores: Guerra Infinita (2018)",
+            "valor": 640.5
+          },
+          {
+            "rotulo": "Homem-Aranha: Sem Volta para Casa (2021)",
+            "valor": 600.8
+          }
+        ],
+        "fonte": {
+          "nome": "Ingresso.com, com dados da Variety",
+          "url": "https://www.ingresso.com/noticias/filme-vingadores-doutor-destino-confira-os-principais-recordes-de-bilheteria"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-25/cultura-1.jpg",
+        "legenda": "Cartaz oficial de Vingadores: Doutor Destino (Avengers: Doomsday).",
+        "credito": "Divulgação/Marvel Studios",
+        "origem": "https://press.disney.co.uk/press-kit/avengers-doomsday-press-kit"
+      }
+    }
+  ],
+  "filosofia": [
+    {
+      "secao": "Teologia & Filosofia",
+      "titulo": "Leão XIV cita Tertuliano e pede à Cúria que trate a gratidão como forma de caridade",
+      "linhaFina": "No discurso de Natal aos colaboradores, papa descreve a Igreja como organismo vivo e cobra ação coordenada contra abusos",
+      "resumo": "O papa Leão XIV fez nesta semana o tradicional discurso de Natal à Cúria Romana. Ele descreveu a Igreja como um organismo vivo, chamou a gratidão de forma de caridade e citou o escritor cristão Tertuliano. Também pediu ação coordenada contra os abusos.",
+      "texto": [
+        "O papa Leão XIV disse à Cúria Romana, na segunda-feira (21), que a Igreja é um organismo vivo, e não apenas um aparelho administrativo. A fala abriu o tradicional encontro de Natal com seus colaboradores mais próximos, no Vaticano.",
+        "Foi o segundo discurso de Natal de Leão XIV à Cúria, o conjunto de órgãos que ajudam o papa a governar a Igreja. Segundo o Vatican News, ele afirmou que a unidade da Igreja vem da presença de Cristo e da ação do Espírito Santo.",
+        "## Comunhão e esperança",
+        "O papa retomou o Concílio Vaticano II, que ensinou a ver a Igreja como \"mistério de comunhão\". Para ele, as instituições valem porque dão estrutura a essa comunhão. Pediu que cada um trabalhe como parte de um todo, conforme a constituição Praedicate Evangelium, de Francisco.",
+        "Leão XIV também perguntou aos presentes se ainda conservam a esperança. Lembrou o Jubileu da Esperança, encerrado em janeiro deste ano, e pediu mais cuidado nas relações entre colegas e mais diálogo entre os dicastérios, como são chamados os ministérios do Vaticano.",
+        "## A gratidão e Tertuliano",
+        "A parte mais teológica do discurso tratou da gratidão, que o papa definiu como \"uma forma de caridade\". Parafraseando a primeira carta de São João, disse que não se pode agradecer a Deus sem agradecer aos irmãos, segundo o jornal argentino La Nación.",
+        "Em seguida, citou Tertuliano, escritor cristão dos séculos 2 e 3. Por volta do ano 197, ele registrou o espanto dos pagãos diante da caridade entre os primeiros cristãos. O papa propôs a frase como exame de consciência: quem está fora da Igreja diria hoje \"como essas pessoas se querem bem\"?",
+        "## Abusos",
+        "Leão XIV pediu que a Cúria continue, sem poupar esforços, a prevenção e o combate aos abusos sexuais, de poder e de consciência, com ação conjunta de dicastérios, dioceses, institutos religiosos e associações. Segundo o La Nación, ele retomou um relatório da comissão pontifícia para a proteção de menores que, no início de dezembro, cobrou definição das competências de cada órgão por causa de atrasos nos casos.",
+        "O papa agradeceu ainda as orações durante a cirurgia em que retirou um tumor no pulmão, em outubro. Como presente, deu aos colaboradores um livro com seus discursos sobre a paz desde a eleição, em maio de 2025."
+      ],
+      "fontes": [
+        {
+          "nome": "Vatican News",
+          "url": "https://www.vaticannews.va/it/papa/news/2026-12/papa-leone-xiv-auguri-natale-curia-romana-2026.html"
+        },
+        {
+          "nome": "La Nación",
+          "url": "https://www.lanacion.com.ar/el-mundo/leon-xiv-pidio-redoblar-los-esfuerzos-contra-los-abusos-y-deslizo-criticas-a-las-internas-en-la-nid21122026/"
+        }
+      ]
+    }
+  ],
+  "tecnologia": [
+    {
+      "secao": "Tecnologia",
+      "titulo": "Tribunal holandês manda Meta parar de vender óculos inteligentes na Holanda",
+      "linhaFina": "Decisão provisória também proíbe usar gravações de moradores do país para treinar IA; Meta diz que vai recorrer",
+      "resumo": "Um tribunal de Amsterdã mandou a Meta parar imediatamente de vender seus óculos com câmera na Holanda. A decisão é provisória e prevê multa de 100 mil euros por dia a partir de janeiro. A Meta diz que vai recorrer.",
+      "texto": [
+        "O Tribunal Distrital de Amsterdã mandou a Meta parar imediatamente de vender seus óculos inteligentes com câmera na Holanda, nesta quinta-feira (24). A decisão é provisória, e a empresa já anunciou que vai recorrer.",
+        "Se não cumprir a ordem, a Meta pagará multa de 100 mil euros, cerca de US$ 107 mil, por dia a partir de 18 de janeiro, até o teto de 10 milhões de euros, segundo a rede Al Jazeera e a CNN. O tribunal também proibiu a empresa de usar gravações de pessoas que vivem na Holanda para treinar modelos de inteligência artificial.",
+        "## Quem processou",
+        "A ação foi movida pela associação de consumidores Consumentenbond e pelos grupos de direitos digitais Offlimits e The Firewall. A Offlimits, que trabalha com segurança na internet, foi procurada primeiro por vítimas de gravações feitas por baixo da roupa, muitas delas mulheres jovens, segundo a CNN.",
+        "## Os argumentos",
+        "Para o tribunal, os óculos parecem óculos comuns e a luz que indica a gravação é insuficiente, o que aumenta o risco de alguém ser filmado sem saber, segundo a Al Jazeera. A corte considerou \"suficientemente plausível\" que o aparelho seja usado para gravar outras pessoas sem que elas percebam, segundo a CNN, e rejeitou o argumento de que a responsabilidade pelo mau uso é só do usuário.",
+        "A Meta disse discordar \"fundamentalmente\" da decisão, que estaria baseada numa avaliação incorreta de como seus produtos e proteções de privacidade funcionam. A empresa afirma que os óculos têm salvaguardas superiores às de um celular e cumprem as leis europeias de proteção de dados.",
+        "Os óculos são vendidos com as marcas Ray-Ban e Oakley. Mais de 7 milhões de pares foram vendidos no ano passado, segundo a AP, citada pela Al Jazeera.",
+        "Robbert Hoving, presidente da Offlimits, disse à CNN que a ação busca evitar um \"tsunami de futuras vítimas\". Eric Smit, presidente da The Firewall, pediu aos políticos uma proibição mais ampla de dispositivos de vigilância vestíveis. Em outubro, a Noruega propôs vetar temporariamente os óculos em locais como escolas, hospitais e academias com vestiário, sem proibir a venda."
+      ],
+      "fontes": [
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+        },
+        {
+          "nome": "CNN (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/world/articles/dutch-court-orders-meta-stop-162550294.html"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-25/tecnologia-1.jpg",
+        "legenda": "Placa na entrada da sede da Meta, em Menlo Park, na Califórnia, em foto de arquivo.",
+        "credito": "Nokia621/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:Meta_Headquarters_Sign.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "negocios": [
+    {
+      "secao": "Varejo",
+      "titulo": "Varejo chega ao Natal com vendas em queda, e economista da Stone prevê começo de 2027 fraco",
+      "linhaFina": "Índice da empresa registrou recuo de 2,9% em novembro, o maior desde dezembro de 2024; para o pesquisador, crédito caro e endividamento recorde seguram o consumo",
+      "resumo": "As vendas do varejo caíram 1% em novembro na comparação com o ano passado, segundo a Stone. Foi a primeira queda anual desde fevereiro. O economista da empresa diz que 2027 começa com vendas em baixa e crédito ainda caro.",
+      "texto": [
+        "O varejo brasileiro vendeu 1% menos em novembro do que no mesmo mês de 2025, segundo o Índice do Varejo Stone. É a primeira queda nessa comparação desde fevereiro.",
+        "Frente a outubro, o recuo foi de 2,9%, já descontados os efeitos sazonais, o maior desde dezembro de 2024. O índice saiu em 16 de dezembro. Nesta terça-feira (22), em entrevista ao Times Brasil, o economista Guilherme Freitas, pesquisador da Stone, disse não esperar \"um alívio rápido\" em 2027.",
+        "## O que caiu",
+        "Os oito segmentos acompanhados recuaram no mês, segundo o site Central do Varejo e o portal Bahia Notícias. Supermercados e alimentos caíram 6,2%. Na comparação anual, tecidos, vestuário e calçados recuaram 11%, e só materiais de construção cresceram, 0,4%.",
+        "Os segmentos que dependem mais da renda, como supermercados, farmácias e vestuário, caíram 5,6% no mês, a maior queda da série da Stone. Para Freitas, isso indica aperto no orçamento das famílias, inclusive nas compras feitas sem financiamento. O índice usa transações com cartão, voucher e Pix feitas nas máquinas do grupo.",
+        "## O cenário para 2027",
+        "Na entrevista, Freitas listou os fatores que, para ele, pesam sobre o consumo: os juros reais de cerca de 7,8% ao ano, pela conta do economista, e o comprometimento de 29% da renda das famílias com dívidas em setembro, o maior da série do Banco Central. O Copom manteve a Selic em 13,75% em 9 de dezembro.",
+        "Ele também citou a queda de 0,4% do PIB no terceiro trimestre, divulgada pelo IBGE, e o segundo recuo seguido no consumo das famílias. O desemprego, de 5,1%, está no menor nível da série. \"Ter emprego e renda não significa estar disposto ou em condições de gastar\", disse o economista.",
+        "No acumulado de janeiro a novembro, as vendas ainda sobem 3,6%. Freitas recomendou aos lojistas revisar o planejamento: segundo ele, não basta supor que as vendas continuarão crescendo porque o ano foi positivo."
+      ],
+      "fontes": [
+        {
+          "nome": "Times Brasil (CNBC)",
+          "url": "https://timesbrasil.com.br/empresas-e-negocios/servicos-e-varejo/varejo-2027-vendas-credito-guilherme-freitas-stone/"
+        },
+        {
+          "nome": "Central do Varejo",
+          "url": "https://centraldovarejo.com.br/varejo-recua-29-em-novembro-maior-queda-mensal-desde-dezembro-de-2024-aponta-indice-do-varejo-stone/"
+        },
+        {
+          "nome": "Bahia Notícias",
+          "url": "https://www.bahianoticias.com.br/noticia/324760-varejo-brasileiro-registra-maior-queda-mensal-desde-2024-segundo-stone"
+        }
+      ]
+    }
+  ],
+  "marketing": [
+    {
+      "secao": "Publicidade",
+      "titulo": "Anúncios de Natal na TV somam R$ 68,8 milhões em duas semanas, e beleza passa alimentos pela primeira vez",
+      "linhaFina": "Levantamento da Tunad mostra alta de 123% sobre 2025, liderada por O Boticário e Natura, enquanto as buscas por \"Natal\" no Google caem 17,5%",
+      "resumo": "As marcas gastaram 68,8 milhões de reais em anúncios de Natal na TV nas duas primeiras semanas de dezembro. O valor é mais que o dobro do ano passado, segundo a Tunad. Pela primeira vez, a categoria de beleza superou a de alimentos.",
+      "texto": [
+        "Os anúncios com tema de Natal na TV brasileira somaram R$ 68,8 milhões entre 1º e 14 de dezembro, alta de 123% sobre o mesmo período de 2025. Os dados são da empresa de monitoramento Tunad, divulgados na terça-feira (22).",
+        "O valor fica 1,4% abaixo de 2024, o melhor ano da série, iniciada em 2023. O interesse do público, medido pelas buscas no Google, foi na direção contrária e caiu, segundo o estudo.",
+        "## Quem anunciou",
+        "Pela primeira vez, a categoria de beleza e estética liderou, com R$ 23,9 milhões, 34,7% do total. Alimentos, que estavam na frente desde 2023, ficaram com R$ 15 milhões. O Boticário investiu R$ 13,6 milhões e a Natura, R$ 10,3 milhões, segundo o Times Brasil e o site Grandes Nomes da Propaganda.",
+        "Completam a lista dos dez maiores Cacau Show, Bauducco, Dolly, Amazon, que estreou na lista, Coca-Cola, Bolão na Rede, Natal Sem Fome e Mercado Livre. Juntas, as dez marcas concentram 83% do investimento, contra 76% em 2025. Redes varejistas aumentaram os gastos em 217%, e bebidas não alcoólicas, em 190%.",
+        "## Buscas em queda",
+        "As buscas por \"Natal\" no Google somaram 255 mil nos primeiros 14 dias do mês, queda de 17,5% sobre 2025 e de 26% sobre 2023. Ricardo Monteiro, diretor de operações da Tunad, disse que mais presença na mídia não garante, na mesma proporção, interesse espontâneo do consumidor.",
+        "A empresa projeta que o investimento chegue a cerca de R$ 144 milhões até o dia 25, numa faixa de R$ 131 milhões a R$ 165 milhões, o que seria o maior valor da série. A conta divide o gasto das duas primeiras semanas pela fatia média que esse período representou de 2023 a 2025.",
+        "Os valores são estimados com base em tabelas de preços de mídia, e não no que os anunciantes de fato pagaram. A Tunad monitora mais de 150 canais de TV aberta e paga e identifica os anúncios por reconhecimento de áudio."
+      ],
+      "fontes": [
+        {
+          "nome": "Times Brasil (CNBC)",
+          "url": "https://timesbrasil.com.br/entretenimento/midia-e-publicidade/natal-publicidade-tv-investimento-beleza-boticario-natura-tunad/"
+        },
+        {
+          "nome": "Grandes Nomes da Propaganda",
+          "url": "https://grandesnomesdapropaganda.com.br/mercado/publicidade-de-natal-na-tv-cresce-123-aponta-levantamento-da-tunad/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Anúncios de Natal na TV",
+        "subtitulo": "Investimento estimado de 1º a 14 de dezembro, em milhões de reais",
+        "prefixo": "R$ ",
+        "casas": 1,
+        "dados": [
+          {
+            "rotulo": "2023",
+            "valor": 51.0
+          },
+          {
+            "rotulo": "2024",
+            "valor": 69.8
+          },
+          {
+            "rotulo": "2025",
+            "valor": 30.8
+          },
+          {
+            "rotulo": "2026",
+            "valor": 68.8,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "Tunad, via Times Brasil",
+          "url": "https://timesbrasil.com.br/entretenimento/midia-e-publicidade/natal-publicidade-tv-investimento-beleza-boticario-natura-tunad/"
+        }
+      }
+    }
+  ],
+  "moda": [
+    {
+      "secao": "Luxo",
+      "titulo": "Dona da Gucci, Kering registra perda de 1,2 bilhão de euros com a Valentino e ação cai à mínima em 10 anos",
+      "linhaFina": "Baixa contábil corta em cerca de 70% o valor da fatia de 30% na grife italiana e deve levar o grupo a prejuízo em 2026",
+      "resumo": "O grupo francês Kering, dono da Gucci, vai reconhecer uma perda de 1,2 bilhão de euros com sua participação na Valentino. A baixa deve levar a empresa a fechar 2026 no prejuízo. Na quarta-feira, a ação caiu ao menor nível em dez anos.",
+      "texto": [
+        "O grupo francês de luxo Kering, dono da Gucci, vai lançar uma perda contábil de 1,2 bilhão de euros sobre sua fatia de 30% na grife italiana Valentino. O anúncio, noticiado pela agência Reuters na segunda-feira (22), corta em cerca de 70% o valor da participação.",
+        "A baixa deve levar a Kering a fechar 2026 com prejuízo, segundo a Reuters, citada pelo site Business Today. Analistas ouvidos pela Visible Alpha esperavam lucro líquido de 569 milhões de euros. A empresa diz que a perda não envolve caixa e não afeta a dívida nem o cálculo dos dividendos.",
+        "## A compra da Valentino",
+        "A Kering pagou 1,7 bilhão de euros pela fatia em 2023 e se comprometeu a comprar os outros 70% do fundo catariano Mayhoola mais tarde. Em setembro de 2025, as duas partes adiaram para 2028 e 2029 o direito do fundo de vender o restante, com preço ajustado ao desempenho da grife. A Valentino teve prejuízo operacional de 103 milhões de euros no ano passado.",
+        "Luca Solca, analista da Bernstein, chamou a medida de \"mais um passo\" para arrumar o balanço e disse que faria sentido o grupo registrar prejuízo em 2026.",
+        "## A ação",
+        "As ações subiram 3% na segunda-feira, mas na quarta-feira (23) caíram ao menor nível em dez anos, tocando 149,16 euros, segundo o site Investing.com. Desde 22 de outubro, quando a Gucci divulgou resultados fracos, a queda é de 30%.",
+        "Naquele trimestre, as vendas da Gucci caíram 6% em moeda constante, para 1,29 bilhão de euros. A recuperação da marca foi adiada para 2027, e a Kering acelerou o fechamento de lojas, com meta de 125 até o fim do ano. A corretora Jefferies disse que a conversa com a direção antes do balanço confirmou um fim de 2026 fraco.",
+        "O presidente-executivo Luca de Meo, ex-Renault, quer dobrar até o fim da década a margem de lucro de 11,1% registrada em 2025, com corte de custos e de lojas. As ações europeias de luxo perderam US$ 375 bilhões em valor de mercado neste ano, com demanda fraca nos Estados Unidos e na China, segundo o Business Today."
+      ],
+      "fontes": [
+        {
+          "nome": "Business Today (com Reuters)",
+          "url": "https://www.businesstoday.in/latest/corporate/story/gucci-owner-kering-takes-eu1-2-billion-hit-on-valentino-stake-as-luxury-sales-remain-weak-in-us-china-574950-2026-12-22"
+        },
+        {
+          "nome": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/kering-drops-to-10year-low-as-investors-lose-patience-with-gucci-turnaround-5102100"
+        }
+      ]
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Vaticano. Na Missa da Noite de Natal, celebrada nesta quinta (24) na Basílica de São Pedro, o papa Leão XIV disse que \"o caminho da vida está na caridade, na humildade e no dom\" e pediu aos fiéis que sirvam ao próximo onde a humanidade é \"ferida e humilhada\", segundo o Metrópoles. É o segundo Natal dele como papa.",
+      "fonte": {
+        "nome": "Metrópoles",
+        "url": "https://www.metropoles.com/mundo/na-missa-do-galo-papa-leao-xiv-diz-que-caminho-da-vida-esta-na-caridade"
+      }
+    },
+    {
+      "texto": "Cultura. Está em vigor o novo Plano Nacional de Cultura, com diretrizes até 2036. A partir de 2028, estados, municípios e o Distrito Federal terão de aderir ao Sistema Nacional de Cultura para receber recursos da Política Nacional Aldir Blanc, segundo a Rádio Senado. O texto foi aprovado pelo Senado em novembro, com relatoria de Humberto Costa (PT-PE).",
+      "fonte": {
+        "nome": "Rádio Senado",
+        "url": "https://www12.senado.leg.br/radio/1/voz-do-brasil/2026/12/24/jornal-do-senado"
+      }
+    },
+    {
+      "texto": "Idosos. Foi sancionada a lei que garante às pessoas idosas acesso e treinamento em tecnologias de informação e comunicação, com o objetivo declarado de reduzir o isolamento social. A regra entra no Estatuto da Pessoa Idosa e passa a valer em 180 dias, segundo a Rádio Senado.",
+      "fonte": {
+        "nome": "Rádio Senado",
+        "url": "https://www12.senado.leg.br/radio/1/voz-do-brasil/2026/12/24/jornal-do-senado"
+      }
+    },
+    {
+      "texto": "Segurança. A Comissão de Segurança Pública do Senado aprovou projeto de Fabiano Contarato (PT-ES) que eleva a pena do roubo simples para 6 a 12 anos de reclusão e a do latrocínio para 30 a 40 anos. O texto segue para a Comissão de Constituição e Justiça (CCJ), segundo a Rádio Senado.",
+      "fonte": {
+        "nome": "Rádio Senado",
+        "url": "https://www12.senado.leg.br/radio/1/voz-do-brasil/2026/12/24/jornal-do-senado"
+      }
+    },
+    {
+      "texto": "Mpox. O Brasil somava 3.185 casos confirmados de mpox e 5 mortes em 2026 até 18 de dezembro, ante 1.081 casos em todo o ano de 2025. O Ministério da Saúde pediu à Organização Pan-Americana da Saúde (Opas) mais 127 mil doses da vacina, com lotes previstos a partir de janeiro, segundo o Correio da Manhã.",
+      "fonte": {
+        "nome": "Correio da Manhã",
+        "url": "https://www.correiodamanha.com.br/nacional/sao-paulo/estado-de-sao-paulo/2026/12/amp/345206-deputados-cobram-explicacoes-sobre-vacinas-contra-mpox-em-sao-paulo.html"
+      }
+    }
+  ],
+  "paraEntender": {
+    "titulo": "Relator, sorteio, suspeição e questão de ordem: como o STF decide quem conduz um caso",
+    "itens": [
+      "O relator. No STF, cada processo tem um ministro relator, que conduz a investigação ou a ação: autoriza diligências, decide pedidos urgentes e leva o caso a julgamento na Turma ou no Plenário. No caso Master, o relator hoje é André Mendonça.",
+      "O sorteio. A regra é a distribuição por sorteio eletrônico entre os ministros. O pedido da PGR é que, se houver novo sorteio, ficem de fora os quatro ministros citados em mensagens de Daniel Vorcaro: Mendonça, Alexandre de Moraes, Dias Toffoli e Nunes Marques.",
+      "Suspeição e impedimento. São as situações em que a lei considera que o juiz pode não ser imparcial. Quando uma delas é reconhecida, os atos do juiz podem ser anulados. É esse o risco que Paulo Gonet diz querer evitar ao pedir a troca de relator.",
+      "Ad referendum. Uma decisão tomada sozinha pelo presidente do tribunal, ou por um relator, que depois precisa ser confirmada pelo colegiado. Gonet pede que Fachin reassuma o caso assim, sujeito ao aval do Plenário.",
+      "Questão de ordem. É uma dúvida sobre o andamento do processo levada ao Plenário. No caso Master, o STF ainda precisa decidir como e por quem os pedidos contra Moraes e Mendonça serão analisados; o julgamento parou em setembro, com placar de 4 a 3, por um pedido de vista de Flávio Dino.",
+      "O recesso. O Judiciário está em recesso até o início de janeiro. Nesse período, o presidente do STF decide os pedidos urgentes, e é por isso que a PGR dirigiu o pedido a Fachin."
+    ],
+    "fontes": [
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/gonet-fachin-retire-novamente-mendonca-relatoria-caso-master/"
+      },
+      {
+        "nome": "Migalhas",
+        "url": "https://migalhas.com.br/quentes/471201/gonet-pede-que-fachin-reassuma-imediatamente-a-relatoria-do-caso-master"
+      },
+      {
+        "nome": "CartaCapital",
+        "url": "https://www.cartacapital.com.br/justica/gonet-pede-que-fachin-reassuma-a-relatoria-do-caso-master-no-lugar-de-mendonca/"
+      }
+    ]
+  },
+  "capaOrdem": [
+    "politica-1",
+    "politica-2",
+    "destaque-1",
+    "mundo-1",
+    "politica-3"
+  ]
+}
