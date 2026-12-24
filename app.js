@@ -980,7 +980,7 @@
   rota();
 })();
 
-// Doodle de Natal no logo (estrela de Belém, pisca-pisca enrolado no nome, neve e vilarejo).
+// Doodle de Natal no logo (estrela de Belém, pisca-pisca enrolado no nome e ligado na tomada, neve e vilarejo).
 // Só aparece de 24/12/2026 a 5/1/2027, no horário de Brasília: em 6/1, Dia de Reis,
 // o logo volta sozinho ao normal, sem precisar mexer no site. Para ver fora dessas
 // datas, abra qualquer página com ?natal=1 no endereço.
@@ -1007,7 +1007,7 @@
     ".natal .n-chao svg{position:absolute;bottom:0}" +
     ".natal .n-monte{left:0;width:100%;height:100%}" +
     ".natal .n-vila{width:calc(var(--est,90px)*.93);height:auto}" +
-    ".natal .n-vila.e{left:11%}.natal .n-vila.d{right:11%}" +
+    ".natal .n-vila.e{left:11%}" +
     ".natal.estreito .n-vila{display:none}" +
     ".natal .n-janela{animation:n-janela 2.4s ease-in-out infinite}" +
     "html[data-tema] .natal{--n-floco:rgba(255,255,255,.75);--n-monte:rgba(255,255,255,.13);--n-casa:rgba(255,255,255,.22);--n-fio-cor:#6f8f76}" +
@@ -1023,35 +1023,90 @@
   var CORES = ["#e0302b", "#f2b630", "#2f9e57", "#2f7de0", "#f07ad0"];
   function el(nome, at, pai){ var e = document.createElementNS(NS, nome); for(var k in at) e.setAttribute(k, at[k]); if(pai) pai.appendChild(e); return e; }
 
-  // pisca-pisca: um fio que dá voltas no nome, passando ora por trás, ora pela frente das letras
+  // pisca-pisca: o fio dá voltas no nome, ora por trás, ora pela frente das letras,
+  // desce do último "a", fica enrolado no chão e termina numa tomada ligada a uma extensão
+  // cujo fio sai pela direita da tela.
   function luzes(hd, mk, tras, frente){
     var hb = hd.getBoundingClientRect(), sp = mk.children;
     if(!sp.length) return;
     var a = sp[0].getBoundingClientRect(), b = sp[sp.length-1].getBoundingClientRect();
-    var fs = a.height, x0 = a.left - hb.left - fs*.12, x1 = b.right - hb.left + fs*.12;
-    var meio = a.top - hb.top + fs*.56, A = fs*.40, P = fs*1.45, W = hd.clientWidth, H = hd.clientHeight;
+    var fs = a.height, W = hd.clientWidth, H = hd.clientHeight;
+    var est = parseFloat(hd.style.getPropertyValue("--est")) || 90;
+    var x0 = a.left - hb.left - fs*.1, x1 = b.right - hb.left + fs*.04;
+    var meio = a.top - hb.top + fs*.56, A = fs*.40;
     [tras, frente].forEach(function(s){ s.setAttribute("width", W); s.setAttribute("height", H); s.setAttribute("viewBox", "0 0 " + W + " " + H); s.innerHTML = ""; });
-    var fio = "var(--n-fio-cor,#1f4a30)";
-    var yAt = function(x){ return meio + A*Math.sin((x - x0)/P*2*Math.PI - Math.PI/2); };
-    var meia = P/2, n = 0, r = Math.max(2.6, fs*.055);
-    for(var xs = x0, k = 0; xs < x1; xs += meia, k++){
-      var xe = Math.min(x1, xs + meia), alvo = (k % 2) ? frente : tras;
-      var dd = "M" + xs.toFixed(1) + " " + yAt(xs).toFixed(1);
-      for(var x = xs + 3; x <= xe; x += 3) dd += "L" + x.toFixed(1) + " " + yAt(x).toFixed(1);
-      el("path", {d: dd, fill: "none", style: "stroke:" + fio, "stroke-width": Math.max(1.4, fs*.025).toFixed(1), "stroke-linecap": "round"}, alvo);
-      // lâmpadas: duas por meia volta, penduradas no fio
-      [0.3, 0.75].forEach(function(f){
-        var bx = xs + meia*f; if(bx > x1) return;
-        var by = yAt(bx), g = el("g", {class: "n-luzes", style: "animation-delay:" + ((n % 3)*0.5).toFixed(1) + "s"}, alvo), c = CORES[n % CORES.length];
-        var ang = (n % 2 ? 14 : -14);
-        g.setAttribute("transform", "translate(" + bx.toFixed(1) + " " + by.toFixed(1) + ") rotate(" + ang + ")");
-        el("circle", {cx: 0, cy: r*1.6, r: r*2.6, fill: c, opacity: ".22"}, g);
-        el("rect", {x: -r*.55, y: -r*.2, width: r*1.1, height: r*.9, rx: r*.2, style: "fill:" + fio}, g);
-        el("ellipse", {cx: 0, cy: r*1.65, rx: r*.8, ry: r*1.25, fill: c}, g);
-        el("ellipse", {cx: -r*.28, cy: r*1.25, rx: r*.22, ry: r*.42, fill: "#fff", opacity: ".7"}, g);
-        n++;
+    var fio = "var(--n-fio-cor,#1f4a30)", larg = Math.max(1.4, fs*.025).toFixed(1), r = Math.max(2.4, fs*.05), n = 0;
+    var linha = function(pts, alvo){
+      var dd = "M" + pts[0][0].toFixed(1) + " " + pts[0][1].toFixed(1);
+      for(var i = 1; i < pts.length; i++) dd += "L" + pts[i][0].toFixed(1) + " " + pts[i][1].toFixed(1);
+      el("path", {d: dd, fill: "none", style: "stroke:" + fio, "stroke-width": larg, "stroke-linecap": "round", "stroke-linejoin": "round"}, alvo);
+    };
+    var lampada = function(x, y, ang, alvo, esc){
+      var c = CORES[n % CORES.length], q = r*(esc || 1)*(0.9 + ((n*37) % 5)*0.05);
+      var g = el("g", {class: "n-luzes", style: "animation-delay:" + (((n*7) % 5)*0.3).toFixed(1) + "s;animation-duration:" + (1.2 + ((n*13) % 4)*0.25).toFixed(2) + "s"}, alvo);
+      g.setAttribute("transform", "translate(" + x.toFixed(1) + " " + y.toFixed(1) + ") rotate(" + ang.toFixed(0) + ")");
+      el("circle", {cx: 0, cy: q*1.6, r: q*2.6, fill: c, opacity: ".22"}, g);
+      el("rect", {x: -q*.55, y: -q*.2, width: q*1.1, height: q*.9, rx: q*.2, style: "fill:" + fio}, g);
+      el("ellipse", {cx: 0, cy: q*1.65, rx: q*.8, ry: q*1.25, fill: c}, g);
+      el("ellipse", {cx: -q*.28, cy: q*1.25, rx: q*.22, ry: q*.42, fill: "#fff", opacity: ".7"}, g);
+      n++;
+    };
+    // 1) voltas no nome: uma hélice com voltas um pouco desiguais, como fio enrolado à mão
+    var P0 = fs*1.45, k = Math.max(1, Math.round(((x1 - x0)/P0*2*Math.PI - Math.PI)/(2*Math.PI)));
+    var dTh = Math.PI*(2*k + 1), P = (x1 - x0)*2*Math.PI/dTh;
+    var pt = function(th){
+      var amp = A*(1 + .13*Math.sin(.7*th + 1) + .07*Math.sin(1.9*th));
+      return [x0 + (th + Math.PI/2)/(2*Math.PI)*P + fs*.05*Math.sin(1.3*th + .5),
+              meio + fs*.06*Math.sin(.35*th) + amp*Math.sin(th) + (Math.cos(th) > 0 ? fs*.02 : 0)];
+    };
+    for(var j = 0; j < 2*k + 1; j++){
+      var ta = -Math.PI/2 + j*Math.PI, tb = ta + Math.PI, alvo = (j % 2) ? frente : tras, pts = [];
+      for(var th = ta; th <= tb + 1e-6; th += Math.PI/24) pts.push(pt(th));
+      linha(pts, alvo);
+      [.28, .72].forEach(function(f){
+        var t = ta + Math.PI*f, p = pt(t), q = pt(t + .01), ang = Math.atan2(q[1] - p[1], q[0] - p[0])*57.3;
+        lampada(p[0], p[1], ang*.35 + ((n % 2) ? 12 : -12), alvo);
       });
     }
+    // 2) desce até o chão e fica enrolado ali
+    var E = pt(-Math.PI/2 + dTh), gy = H - 30 - est*.18;
+    var gs = Math.max(.45, Math.min(1, (W - x1 + fs*1.5)/(fs*3.85))), u = fs*gs;
+    var Sx = W - u*2.2, rx = u*.5, ry = u*.13, drift = u*.3;
+    var G1x = Sx - u*1.6, cx = G1x + rx, desce = [];
+    for(var t = 0; t <= 1.0001; t += .05){
+      var mt = 1 - t;
+      desce.push([mt*mt*mt*E[0] + 3*mt*mt*t*(E[0] + fs*.25) + 3*mt*t*t*(G1x - fs*.1) + t*t*t*G1x,
+                  mt*mt*mt*E[1] + 3*mt*mt*t*(E[1] + fs*.25) + 3*mt*t*t*gy + t*t*t*gy]);
+    }
+    linha(desce, frente);
+    var rolo = [], tf = 5*Math.PI;
+    for(var tt = 0; tt <= tf + 1e-6; tt += Math.PI/16)
+      rolo.push([cx - rx*Math.cos(tt) + drift*tt/tf, gy + ry*Math.sin(tt)*(1 - .25*tt/tf)]);
+    linha(rolo, frente);
+    [.7, 2.1, 3.3, 4.6].forEach(function(tt, i){
+      lampada(cx - rx*Math.cos(tt) + drift*tt/tf, gy + ry*Math.sin(tt), [78, -95, 102, -70][i], frente, .9);
+    });
+    // 3) fio liso até a tomada, encaixada na extensão
+    var fimRolo = rolo[rolo.length - 1], hx = u*.26, Px = Sx + u*.32, alt = u*.26, topo = gy - alt;
+    var ate = [];
+    for(var t2 = 0; t2 <= 1.0001; t2 += .1){
+      var m2 = 1 - t2;
+      ate.push([m2*m2*fimRolo[0] + 2*m2*t2*(Px - hx*1.6) + t2*t2*(Px - hx*.5), m2*m2*fimRolo[1] + 2*m2*t2*(gy + ry) + t2*t2*(topo - u*.16)]);
+    }
+    linha(ate, frente);
+    var ext = el("g", {}, frente);
+    el("rect", {x: Sx, y: topo, width: u*1.6, height: alt, rx: alt*.3, fill: "#eceae4", stroke: "#4a4a4a", "stroke-width": Math.max(1, u*.02).toFixed(1)}, ext);
+    [0, 1, 2].forEach(function(i){
+      var sx = Sx + u*(.32 + i*.36);
+      if(i) [-1, 1].forEach(function(lado){ el("circle", {cx: sx + lado*u*.05, cy: topo + alt*.5, r: u*.025, fill: "#4a4a4a"}, ext); });
+    });
+    el("rect", {x: Sx + u*1.3, y: topo + alt*.22, width: u*.18, height: alt*.56, rx: u*.03, fill: "#b81f1f"}, ext);
+    el("circle", {class: "n-luzes", cx: Sx + u*1.39, cy: topo + alt*.5, r: u*.12, fill: "#ff3b2f", opacity: ".35", style: "animation-duration:2.4s"}, ext);
+    el("rect", {x: Px - hx*.5, y: topo - u*.3, width: hx, height: u*.34, rx: u*.05, fill: "#2d2d2d"}, ext);
+    el("rect", {x: Px - hx*.3, y: topo - u*.36, width: hx*.6, height: u*.08, rx: u*.03, fill: "#2d2d2d"}, ext);
+    var cabo = [], ex = Sx + u*1.6, ey = topo + alt*.55, fora = Math.max(W + 40, document.documentElement.clientWidth - hb.left + 30);
+    for(var t3 = 0; t3 <= 1.0001; t3 += .1) cabo.push([ex + (fora - ex)*t3, ey + Math.sin(t3*Math.PI)*u*.12 + t3*u*.08]);
+    el("path", {d: "M" + cabo.map(function(p){ return p[0].toFixed(1) + " " + p[1].toFixed(1); }).join("L"), fill: "none", stroke: "#4a4a4a", "stroke-width": (Math.max(1.6, u*.035)).toFixed(1), "stroke-linecap": "round"}, frente);
   }
 
   function natal(hd){
@@ -1076,8 +1131,6 @@
     chao.innerHTML =
       '<svg class="n-vila e" viewBox="0 0 104 46"><g fill="' + casa + '"><rect x="0" y="20" width="34" height="26"/><path d="M0 20Q17 2 34 20Z"/><rect x="40" y="28" width="26" height="18"/><rect x="72" y="22" width="30" height="24"/></g>' +
         '<g class="n-janela" fill="#e6b93c"><rect x="13" y="30" width="7" height="8"/><rect x="81" y="30" width="6" height="7"/></g></svg>' +
-      '<svg class="n-vila d" viewBox="0 0 104 46"><g fill="' + casa + '"><rect x="0" y="24" width="30" height="22"/><rect x="36" y="14" width="22" height="32"/><path d="M36 14Q47 0 58 14Z"/><rect x="64" y="26" width="34" height="20"/></g>' +
-        '<g class="n-janela" fill="#e6b93c"><rect x="44" y="24" width="6" height="8"/><rect x="76" y="32" width="6" height="6"/></g></svg>' +
       '<svg class="n-monte" viewBox="0 0 1192 30" preserveAspectRatio="none"><path d="M0 30L0 14Q120 0 240 12Q360 24 480 8Q600 -4 720 10Q840 24 960 8Q1080 -4 1192 12L1192 30Z" fill="var(--n-monte,#e4ebf1)"/></svg>';
     var estrela = document.createElement("div");
     estrela.innerHTML =
