@@ -28,11 +28,11 @@
     "secao": "Indulto",
     "titulo": "Indulto de Natal de Lula barra Bolsonaro e os condenados do 8 de Janeiro no decreto que também exclui líderes de facções",
     "linhaFina": "Decreto 13.218 mantém pela quarta vez o veto ao perdão para crimes contra o Estado Democrático de Direito e soma as restrições da Lei Antifacção; mães, idosos, doentes graves e presos por crimes sem violência podem ter a pena perdoada, se o juiz aprovar",
-    "resumo": "Lula publicou nesta quarta o indulto de Natal de 2026. Pelo quarto ano, os condenados pelo 8 de Janeiro, entre eles Jair Bolsonaro, ficam de fora, no mesmo decreto que exclui líderes de facções. Para eles, resta a Lei da Dosimetria, com a qual Moraes já revisou 220 penas.",
-    "porQueImporta": "O decreto fecha a porta que o PL e um deputado aliado do governo tentaram abrir para Bolsonaro e os presos do 8 de Janeiro. Por ora, a redução da pena deles passa pelas revisões feitas por Moraes com a Lei da Dosimetria. Para os demais presos, o perdão só sai depois que cada juiz analisar o pedido.",
+    "resumo": "Lula publicou nesta quarta o indulto de Natal de 2026. Pelo quarto ano, os condenados pelo 8 de Janeiro, entre eles Jair Bolsonaro, ficam de fora, no mesmo decreto que exclui líderes de facções. A exclusão não impede a revisão das penas pela Lei da Dosimetria, com a qual Moraes já revisou 220 delas.",
+    "porQueImporta": "O decreto fecha a porta que o PL e um deputado aliado do governo tentaram abrir para Bolsonaro e os presos do 8 de Janeiro. A exclusão não impede as revisões de pena que Moraes vem fazendo com base na Lei da Dosimetria, segundo a Oeste. Para os demais presos, o perdão só sai depois que cada juiz analisar o pedido.",
     "texto": [
       "Lula (PT) publicou nesta quarta-feira (23) o indulto de Natal de 2026 e excluiu Jair Bolsonaro (PL) e os condenados pelo 8 de Janeiro. O Decreto nº 13.218 saiu em edição extra do Diário Oficial da União e repete, pela quarta vez seguida, a proibição de perdão para crimes contra o Estado Democrático de Direito, segundo a Revista Oeste. A Gazeta do Povo destacou que o mesmo decreto também exclui os líderes de facções criminosas, por força da Lei Antifacção.",
-      "Bolsonaro foi condenado pelo Supremo Tribunal Federal (STF) a 27 anos e 3 meses de prisão e cumpre a pena em prisão domiciliar, segundo o Metrópoles e o Estadão Conteúdo. O decreto o impede de receber tanto o perdão quanto a comutação, que é a redução da pena por decisão do presidente, segundo a Oeste. Para os condenados do 8 de Janeiro, o caminho que segue aberto é a Lei da Dosimetria. Na véspera do decreto, o ministro Alexandre de Moraes chegou a 220 penas revistas com base nela, e a exclusão do indulto não impede essas revisões, segundo a Oeste e o G1, citado pelo portal Imirante.",
+      "Bolsonaro foi condenado pelo Supremo Tribunal Federal (STF) a 27 anos e 3 meses de prisão e cumpre a pena em prisão domiciliar, segundo o Metrópoles e o Estadão Conteúdo. O decreto o impede de receber tanto o perdão quanto a comutação, que é a redução da pena por decisão do presidente, segundo a Oeste. Para os condenados do 8 de Janeiro, segue aberta a revisão das penas pela Lei da Dosimetria. Na véspera do decreto, o ministro Alexandre de Moraes chegou a 220 penas revisadas com base nela, e a exclusão do indulto não impede essas revisões, segundo a Oeste e o G1, citado pelo portal Imirante.",
       "Fora das exceções, o indulto alcança, por exemplo, quem foi condenado a até 8 anos por crime sem violência ou grave ameaça e já cumpriu um quinto da pena, ou um terço, se for reincidente. Há regras próprias para mães e avós responsáveis por crianças, idosos, pessoas com deficiência e presos com doenças graves, segundo a Agência Brasil e a Oeste. O perdão não é automático: cada caso passa pelo juiz da execução penal.",
       "A mudança em relação ao decreto de 2025 vem da Lei Antifacção, sancionada em março. O indulto passa a excluir crimes previstos nela, como ataques a instituições financeiras, bloqueios de vias para intimidar a população ou favorecer facções, e a promoção ou o favorecimento de facções, milícias e grupos paramilitares, segundo a Oeste, o InfoMoney e o Diário do Grande ABC.",
       "## Quem fica de fora",
@@ -50,7 +50,7 @@
     ],
     "grafico": {
       "tipo": "barras",
-      "titulo": "Penas do 8 de Janeiro revistas por Moraes com a Lei da Dosimetria",
+      "titulo": "Penas do 8 de Janeiro revisadas por Moraes com a Lei da Dosimetria",
       "subtitulo": "Decisões por dia, de 17 a 22 de dezembro de 2026; total de 220",
       "prefixo": "",
       "sufixo": "",
@@ -198,7 +198,7 @@
     {
       "secao": "Inflação",
       "titulo": "Prévia da inflação sobe 0,67% em dezembro e fecha 2026 em 5,08%, acima do teto da meta",
-      "linhaFina": "Alimentos sobem 1,34% no mês e 8,13% no ano; é o maior resultado anual do IPCA-15 desde 2022, e o IPCA oficial sai em 12 de janeiro",
+      "linhaFina": "Alimentação e bebidas sobem 1,34% no mês e 8,13% no ano; é o maior resultado anual do IPCA-15 desde 2022, e o IPCA oficial sai em 12 de janeiro",
       "resumo": "A prévia da inflação subiu 0,67% em dezembro e fechou 2026 em 5,08%, segundo o IBGE. O número fica acima do teto da meta, de 4,5%. Os alimentos puxaram a alta, com tomate e carnes entre os itens que mais subiram; as passagens aéreas tiveram o maior impacto individual.",
       "porQueImporta": "O IPCA-15 antecipa o IPCA oficial, que define se a meta foi cumprida e sai em 12 de janeiro, uma semana depois da posse do novo governo. Com os preços acima do teto e as projeções para 2027 subindo, o Copom, que manteve a Selic em 13,75%, volta a se reunir em 26 e 27 de janeiro.",
       "texto": [
@@ -213,7 +213,7 @@
         "Houve quedas pontuais. O leite longa vida caiu 2,11%, o café moído, 0,99%, e a gasolina, 0,09%, segundo o Times Brasil. O etanol, por outro lado, subiu 4,03%.",
         "## O ano grupo a grupo",
         "Em 12 meses, alimentação e bebidas acumularam alta de 8,13%, a maior entre os nove grupos. Depois vêm educação (5,96%), despesas pessoais (5,82%), saúde e cuidados pessoais (5,38%), comunicação (4,37%) e habitação (4,30%). Artigos de residência (2,99%), vestuário (2,97%) e transportes (2,61%) ficaram abaixo do índice geral, segundo a Agência Brasil.",
-        "A Oeste dá outro recorte para a comida: a alimentação no domicílio subiu 8,8% no ano, e a refeição fora de casa, 6,5%. A revista não explica a diferença em relação aos 8,13% do grupo inteiro, que inclui também as bebidas.",
+        "A Oeste dá outro recorte, pelos dois subgrupos de alimentação e bebidas: os alimentos consumidos em casa subiram 8,8% no ano, e as refeições fora do domicílio, 6,5%. Os 8,13% do grupo combinam os dois subgrupos, e por isso o número fica entre eles.",
         "## Quatro anos de comparação",
         "O IPCA-15 de dezembro tinha sido de 0,40% em 2023, de 0,34% em 2024 e de 0,25% em 2025, segundo o IBGE. Os fechamentos anuais foram de 4,72%, 4,71% e 4,41%, nessa ordem. Em 2026, a tendência de queda dos três primeiros anos do governo foi interrompida, registra a Oeste.",
         "Somados, os quatro anos dão alta de cerca de 20,3% nos preços, pela conta da revista: o que custava R$ 1.000 no fim de 2022 passou a custar perto de R$ 1.203. A Nevasca refez a conta multiplicando os quatro fechamentos (1,0472 x 1,0471 x 1,0441 x 1,0508) e chegou ao mesmo número.",
@@ -304,6 +304,10 @@
         {
           "nome": "BPMoney",
           "url": "https://bpmoney.com.br/mercado/ibovespa-sobe-063-fecha-166-mil-pontos-dolar-cai-564/"
+        },
+        {
+          "nome": "Banco Central (Relatório de Política Monetária, dez. 2025, boxe sobre a meta contínua)",
+          "url": "https://www.bcb.gov.br/content/ri/relatorioinflacao/202512/rpm202512b7p.pdf"
         }
       ]
     },
@@ -384,14 +388,14 @@
     },
     {
       "secao": "Pix",
-      "titulo": "Banco Central informa exposição de dados de 471 mil chaves Pix de clientes da Neon",
+      "titulo": "Banco Central informa exposição de dados de quase 472 mil chaves Pix de clientes da Neon",
       "linhaFina": "Nome, CPF e dados da conta ficaram expostos de agosto a novembro, sem senhas nem saldos; é o 7º incidente com chaves Pix em 2026 e o maior do ano",
-      "resumo": "O Banco Central informou que dados ligados a 471 mil chaves Pix de clientes da Neon ficaram expostos entre agosto e novembro. Ficaram expostos nome, CPF e dados da conta, mas não senhas nem saldos. A Neon diz não ter identificado vazamento de dados sensíveis. Os afetados serão avisados só pelo aplicativo.",
+      "resumo": "O Banco Central informou que dados ligados a quase 472 mil chaves Pix de clientes da Neon ficaram expostos entre agosto e novembro. Ficaram expostos nome, CPF e dados da conta, mas não senhas nem saldos. A Neon diz não ter identificado vazamento de dados sensíveis. Os afetados serão avisados somente pelo aplicativo ou pelo internet banking da instituição.",
       "porQueImporta": "Os dados expostos não permitem mexer na conta, segundo o BC, mas servem para golpes em que o criminoso se passa pelo banco. O BC vai investigar a Neon, que pode ser multada, suspensa ou excluída do Pix. O caso é o maior de 2026 entre os 27 incidentes com chaves registrados desde 2020.",
       "texto": [
         "O Banco Central informou na noite de terça-feira (22) que dados de 471.843 chaves Pix de clientes da Neon ficaram expostos entre agosto e novembro. A exposição durou de 1º de agosto a 27 de novembro, e o BC atribuiu o caso a \"falhas pontuais\" nos sistemas da instituição.",
         "A Neon contesta que tenha havido vazamento. Em nota, a empresa disse ter identificado um \"padrão incomum de consultas a chaves Pix\", mas afirmou não ter encontrado exposição de dados sensíveis ou protegidos por sigilo bancário, segundo o Metrópoles e o Tecnoblog.",
-        "É o sétimo incidente com chaves Pix em 2026 e o 27º desde o lançamento do sistema, em novembro de 2020, segundo a Agência Brasil, citada pelo O Antagonista e pelo Tecnoblog. Pelo número de chaves, é o maior caso do ano.",
+        "É o sétimo incidente com chaves Pix em 2026 e o 27º desde o lançamento do sistema, em novembro de 2020, segundo a Agência Brasil, citada por O Antagonista e pelo Tecnoblog. Pelo número de chaves, é o maior caso do ano.",
         "O BC informou que vai investigar o episódio e que podem ser aplicadas as sanções previstas na regulação. Pela lei, as punições vão de multa a suspensão ou exclusão do Pix, conforme a gravidade, segundo O Antagonista.",
         "## O que ficou exposto",
         "Segundo o comunicado do BC, reproduzido pelo Metrópoles e pelo Tecnoblog, ficaram expostos o nome do usuário, o CPF, a instituição de relacionamento, o número da agência, o número e o tipo da conta, as próprias chaves Pix e estatísticas de fraude dos clientes.",
@@ -495,11 +499,11 @@
       "titulo": "Lula fecha acordo com o Republicanos, e Murilo Galdino e Anderson Pomini devem assumir a Pesca e Portos e Aeroportos",
       "linhaFina": "Partido de Tarcísio, que apoiou Flávio Bolsonaro no segundo turno, deve comandar duas pastas no quarto mandato; a Esplanada pode reunir 11 partidos, o maior número entre os governos Lula, segundo a Revista Oeste",
       "resumo": "Lula fechou acordo com o Republicanos para o quarto mandato. O deputado Murilo Galdino deve assumir a Pesca, e Anderson Pomini, presidente do Porto de Santos, o Ministério de Portos e Aeroportos. O acordo foi comunicado na noite de terça, depois de o presidente do partido, Marcos Pereira, recusar o cargo.",
-      "porQueImporta": "Com duas pastas, o Republicanos amplia o espaço que tem hoje na Esplanada, mas as reportagens indicam que a bancada deve seguir dividida no Congresso. O acordo contraria o governador Tarcísio de Freitas, principal nome do partido, e testa a cobrança de fidelidade nas votações que o próprio governo diz que vai fazer.",
+      "porQueImporta": "Se as duas indicações forem confirmadas, o Republicanos amplia o espaço que tem hoje na Esplanada, mas as reportagens indicam que a bancada deve seguir dividida no Congresso. O acordo contraria o governador Tarcísio de Freitas, principal nome do partido, e testa a cobrança de fidelidade nas votações que o próprio governo diz que vai fazer.",
       "texto": [
         "O presidente Luiz Inácio Lula da Silva (PT) fechou acordo com o Republicanos e aceitou os dois nomes indicados pelo partido para o quarto mandato. O deputado federal Murilo Galdino (PB) deve assumir o Ministério da Pesca e Aquicultura, e o advogado Anderson Pomini, o de Portos e Aeroportos, segundo a Jovem Pan e o Diario de Pernambuco.",
         "A decisão foi comunicada na noite de terça-feira (22), depois de uma reunião no Palácio da Alvorada com o presidente nacional do partido, Marcos Pereira, e com o próprio Pomini, segundo o Diario de Pernambuco. Até a noite desta quarta-feira (23), os dois nomes ainda não constavam da lista oficial de 18 ministros anunciados, segundo o Metrópoles. Nas reportagens consultadas, a acomodação não garante o voto de toda a bancada do partido no Congresso.",
-        "O fato novo é o acordo. Na semana passada, Marcos Pereira recusou o convite de Lula para comandar Portos e Aeroportos, e o governador de São Paulo, Tarcísio de Freitas (Republicanos), disse ser contra a entrada do partido no governo. Com a recusa de Pereira, Lula cedeu ao nome que o Republicanos defendia desde o início.",
+        "O fato novo é o acordo. Na terça (22), Marcos Pereira anunciou publicamente que recusava o convite de Lula para comandar Portos e Aeroportos, segundo O Globo, citado pelo Brasil 247. Na semana anterior, aliados já davam a recusa como certa, e o governador de São Paulo, Tarcísio de Freitas (Republicanos), tinha dito ser contra a entrada do partido no governo. Com a recusa de Pereira, Lula cedeu ao nome que o Republicanos defendia desde o início.",
         "## Quem são os indicados",
         "Pomini preside a Autoridade Portuária de Santos desde abril de 2023. Segundo o Diario de Pernambuco, o complexo movimentou 186,4 milhões de toneladas em 2025 e teve lucro recorrente de R$ 938,9 milhões. Ele é aliado de Márcio França (PSB-SP) e continuou no porto quando Silvio Costa Filho (Republicanos-PE) assumiu o ministério, de acordo com o Brasil 247, que cita o jornal O Globo.",
         "Lula resistiu ao nome de Pomini e preferia Silvio Costa Filho, que comandou Portos e Aeroportos de setembro de 2023 a março de 2026 e saiu para disputar a eleição, segundo a Jovem Pan e o Diario de Pernambuco. Petistas paulistas associavam Pomini a um apoio a Flávio Bolsonaro (PL) na eleição de 2026, segundo O Globo, citado pelo Brasil 247.",
@@ -581,6 +585,10 @@
         {
           "nome": "Metrópoles",
           "url": "https://metropoles.com/brasil/lula-4-ja-tem-18-ministros-anunciados-veja-todos-os-nomes"
+        },
+        {
+          "nome": "NC News",
+          "url": "https://ncnews.com.br/2026/12/17/marcos-pereira-recusa-ministerio-lula/"
         }
       ],
       "imagem": {
@@ -602,7 +610,7 @@
         "O senador Flávio Bolsonaro (PL-RJ) acusa Alexandre de Moraes de perseguição e descarta voltar dos EUA depois das buscas da Polícia Federal em sua casa. Moraes, do Supremo Tribunal Federal (STF), autorizou a operação, que incluiu o escritório que o senador mantém em casa, em Brasília. \"Eu não posso ficar no Brasil esperando o Alexandre de Moraes invadir a minha casa\", disse em vídeo nas redes sociais, segundo o Metrópoles.",
         "As buscas da Operação Aposta Fugaz, feitas na terça-feira (22), já tinham sido noticiadas; a operação apura suspeita de lavagem de dinheiro ligada ao advogado Willer Tomaz. Nesta quarta (23), o Metrópoles relatou que a operação, somada à recusa de Flávio em voltar, enfraquece sua tentativa de liderar a oposição, e o Correio Braziliense detalhou a apreensão de R$ 110 mil num hangar ligado a Tomaz no aeroporto de Brasília. No vídeo, segundo o Correio, o senador disse que Moraes quer acusá-lo falsamente de lavagem para criar obstáculos ao seu visto americano e que as buscas foram feitas sem indícios prévios. Ao Metrópoles, ele afirmou que pretende liderar a oposição a partir do exterior. A Revista Oeste também registrou que ele nega crimes e vê perseguição.",
         "Carlos Bolsonaro, vereador no Rio e senador eleito por Santa Catarina pelo PL, publicou no X que saiu da casa do irmão \"revirada de cabeça para baixo\", segundo a Oeste. Escreveu que o pai, ele e agora Flávio foram todos alvos de buscas, acusou o \"sistema\" de agir de forma coordenada contra a família e defendeu a permanência do irmão nos Estados Unidos. Também reclamou de aliados que se beneficiaram da popularidade de Flávio e se calaram depois das medidas judiciais.",
-        "O caso está na fase de inquérito: não há denúncia, e nenhum dos envolvidos é réu. Nem Flávio nem Tomaz foram alvos diretos dos mandados, porque os dois estão no exterior, segundo o Metrópoles e o Congresso em Foco. Ambos negam irregularidades.",
+        "O caso está na fase de inquérito: não há denúncia, e nenhum dos envolvidos é réu. Flávio e Tomaz estão no exterior, e não houve mandados expedidos diretamente contra eles; as buscas atingiram endereços ligados aos dois, como os escritórios, e o de Flávio fica na casa dele em Brasília, segundo o Metrópoles e o Congresso em Foco. O Metrópoles atribui a ausência de mandados contra eles ao fato de estarem fora do país. Ambos negam irregularidades.",
         "## O PL e o passaporte",
         "No PL, a operação chega num momento de divisão. O Metrópoles relata que o presidente do partido, Valdemar Costa Neto, foi aos Estados Unidos no início de dezembro para tentar convencer Flávio a voltar ao Brasil e reduzir atritos internos, e que o senador recusou. O site cita ainda as trocas de ataques entre Eduardo Bolsonaro e o deputado Nikolas Ferreira (PL-MG), que, segundo interlocutores, isolam os irmãos no partido.",
         "Flávio viajou aos Estados Unidos com a mulher e as filhas poucos dias depois do segundo turno da eleição presidencial, que perdeu para Lula, segundo a Oeste. Moraes havia mandado entregar os passaportes; Flávio não os entregou, e a PF cancelou os documentos. Ele não é considerado foragido, porque não há mandado de prisão contra ele.",
@@ -775,7 +783,7 @@
         "Segundo a CartaCapital, a PF afirma que Guedes não se limitou a consultorias e palestras, como alegou a defesa, e atuou com o dono do grupo, o empresário Fábio Lino de Almeida, para captar clientes e reforçar a reputação da Onil. Os investigadores citam reuniões reservadas com investidores e encontros na sede da empresa, segundo a Gazeta do Povo.",
         "Fábio Lino também foi indiciado, por crime contra o sistema financeiro e lavagem transnacional de dinheiro ligada à compra de um avião, segundo o InfoMoney. Ele foi preso na operação, mas o Superior Tribunal de Justiça (STJ) o soltou em 18 de dezembro, com tornozeleira eletrônica, segundo a CartaCapital e o WSCOM. Os nomes dos outros 13 indiciados não foram divulgados nas reportagens.",
         "## O dinheiro",
-        "A consultoria de Guedes, a PG&A, firmou com a Onil um contrato de R$ 10,8 milhões, segundo a PF. O valor equivale a mais de 75% dos R$ 14,3 milhões que o grupo gastou com publicidade, patrocínios, eventos e consultorias, segundo a Gazeta do Povo e a CartaCapital. O acordo foi assinado em julho de 2025 e previa ainda pagamentos adicionais de até R$ 4 milhões por mês se os negócios crescessem, segundo a NC News, que cita O Globo e o Metrópoles.",
+        "A consultoria de Guedes, a PG&A, firmou com a Onil um contrato de R$ 10,8 milhões, segundo a PF. As reportagens não informam quanto desse valor foi efetivamente pago. Pelo relatório, o contrato equivale a mais de 75% dos R$ 14,3 milhões que o grupo teria destinado a publicidade, patrocínios, eventos e consultorias, segundo a Gazeta do Povo e a CartaCapital. O acordo foi assinado em julho de 2025 e previa ainda pagamentos adicionais de até R$ 4 milhões por mês se os negócios crescessem, segundo a NC News, que cita O Globo e o Metrópoles.",
         "A movimentação financeira investigada chega à casa dos bilhões de reais, segundo a Gazeta do Povo, que ressalta que esse número não corresponde necessariamente ao prejuízo dos investidores. A PF também suspeita de lavagem de dinheiro com criptomoedas, possivelmente usada na compra de imóveis e carros de luxo.",
         "## O esquema, segundo a PF",
         "O grupo oferecia produtos ligados a criptoativos com promessa de rendimentos mensais altos e constantes, muito acima da renda fixa e sem meses negativos, segundo a PF, citada pelo WSCOM. Para os investigadores, houve operações reais com criptoativos, mas elas não eram compatíveis com os rendimentos prometidos nem com as comissões pagas. A suspeita é de esquema Ponzi, em que o dinheiro de novos clientes paga os antigos, segundo o InfoMoney e a CartaCapital.",
@@ -850,12 +858,12 @@
     {
       "secao": "Diplomacia",
       "titulo": "Brasil aceita embaixador de Trump, e EUA vão devolver visto de Viotti após mais de quatro meses de impasse",
-      "linhaFina": "Mauro Vieira e Marco Rubio fecharam o acordo por telefone; ainda faltam o visto de Daniel Perez e a formalização do visto da embaixadora brasileira, sem prazo anunciado",
+      "linhaFina": "Mauro Vieira e Marco Rubio fecharam o acordo por telefone; ainda faltam o agrément formal e o visto de Daniel Perez, a cargo do Brasil, e a formalização do visto da embaixadora brasileira, sem prazo anunciado",
       "resumo": "O governo Lula vai conceder o aval ao embaixador indicado por Trump, Daniel Perez. Em troca, os Estados Unidos vão devolver o visto da embaixadora brasileira em Washington, Maria Luiza Viotti. O acordo foi fechado por telefone nesta terça e encerra uma disputa que começou em agosto.",
-      "porQueImporta": "O acordo devolve aos dois países embaixadores em funcionamento, coisa que os EUA não têm em Brasília desde janeiro de 2025. Pela nota do Departamento de Estado e pelo Itamaraty, ele abre conversas sobre comércio, crime transnacional e vistos de outras autoridades brasileiras. As tarifas sobre produtos brasileiros não entraram no anúncio, e Lula toma posse em 5 de janeiro.",
+      "porQueImporta": "Se for formalizado, o acordo deve devolver aos dois países embaixadores em funcionamento, coisa que os EUA não têm em Brasília desde janeiro de 2025. Pela nota do Departamento de Estado e pelo Itamaraty, ele abre conversas sobre comércio, crime transnacional e vistos de outras autoridades brasileiras. As tarifas sobre produtos brasileiros não entraram no anúncio, e Lula toma posse em 5 de janeiro.",
       "texto": [
-        "O Brasil vai aprovar Daniel Perez, indicado por Donald Trump, como embaixador dos EUA em Brasília. Em troca, Washington restabelece o visto da embaixadora brasileira Maria Luiza Ribeiro Viotti. A aprovação, chamada agrément, é o aval formal que o país anfitrião dá antes de um embaixador assumir o posto.",
-        "O acordo foi fechado nesta terça-feira (22), em telefonema entre o chanceler Mauro Vieira e o secretário de Estado americano, Marco Rubio, segundo a Gazeta do Povo, o colunista Jamil Chade, do ICL Notícias, e o portal SpaceMoney. Ainda faltam dois passos: o governo americano precisa emitir o visto definitivo de Perez e formalizar a devolução do visto de Viotti. Nenhum dos dois governos informou prazo, de acordo com a TV Sim Brasil, que reuniu informações do g1, da CNN Brasil e do Metrópoles.",
+        "O Brasil vai aprovar Daniel Perez, indicado por Donald Trump, como embaixador dos EUA em Brasília. Em troca, Washington vai restabelecer o visto da embaixadora brasileira Maria Luiza Ribeiro Viotti. A aprovação, chamada agrément, é o aval formal que o país anfitrião dá antes de um embaixador assumir o posto.",
+        "O acordo foi fechado nesta terça-feira (22), em telefonema entre o chanceler Mauro Vieira e o secretário de Estado americano, Marco Rubio, segundo a Gazeta do Povo, o colunista Jamil Chade, do ICL Notícias, e o portal SpaceMoney. Ainda faltam passos formais: o governo brasileiro precisa oficializar o agrément e emitir o visto de Perez, e o americano, formalizar a devolução do visto de Viotti. Nenhum dos dois governos informou prazo, de acordo com a TV Sim Brasil, que reuniu informações do g1, da CNN Brasil e do Metrópoles.",
         "## O que cada governo disse",
         "Segundo Chade, a nota do Departamento de Estado confirmou os termos e diz que os dois países vão trabalhar para fortalecer os laços comerciais e ampliar a cooperação contra o crime transnacional. O Itamaraty afirmou que a chegada de Perez deve abrir tratativas para regularizar os vistos de outras autoridades brasileiras e retomar negociações comerciais e de cooperação contra o crime organizado transnacional, segundo o SpaceMoney e o Metrópoles, citado pela TV Sim Brasil.",
         "Perez comemorou na noite de terça. Ao compartilhar no X um post do porta-voz do Departamento de Estado, Tommy Pigott, escreveu em português que ele e a família \"mal podem esperar\" para ir ao Brasil e conhecer o país, segundo a Gazeta do Povo.",
@@ -872,7 +880,7 @@
         "Rubio cobrou o Brasil publicamente na reunião de chanceleres do G7, em novembro. Segundo a BBC, disse que o Brasil tem uma embaixadora nos EUA e que, \"em algum ponto, esse desequilíbrio não pode continuar\". Os EUA estão sem embaixador no Brasil desde janeiro de 2025. Diplomatas ouvidos pela BBC viam, depois da derrota republicana nas eleições de meio de mandato, uma janela para normalizar as relações.",
         "## O pano de fundo",
         "A disputa dos embaixadores foi um capítulo de uma crise mais longa. Em julho de 2025, Trump anunciou tarifas contra produtos brasileiros e as ligou ao processo que levou à condenação de Jair Bolsonaro, em setembro daquele ano. Os EUA também revogaram vistos de ministros do STF, como Alexandre de Moraes e Flávio Dino, e aplicaram a Moraes sanções da Lei Magnitsky, depois revogadas, segundo a BBC. O governo brasileiro também quer a retirada das tarifas que ainda incidem sobre seus produtos, segundo a mesma reportagem.",
-        "Depois da eleição de outubro, Trump disse que a disputa brasileira \"pareceu mais uma eleição fraudada\", sem apresentar provas, segundo a BBC. Lula toma posse do novo mandato em 5 de janeiro, em Brasília, e o governo planejava convidar Trump para a cerimônia, segundo o jornal O Estado de S. Paulo, citado pelo O Hoje. O acordo é um dos últimos atos de Vieira no cargo: Lula escolheu o diplomata Audo Faleiro para comandar o Itamaraty a partir de 2027.",
+        "Depois da eleição de outubro, Trump disse que a disputa brasileira \"pareceu mais uma eleição fraudada\", sem apresentar provas, segundo a BBC. Lula toma posse do novo mandato em 5 de janeiro, em Brasília, e o governo planejava convidar Trump para a cerimônia, segundo o jornal O Estado de S. Paulo, citado pelo jornal O Hoje. O acordo é um dos últimos atos de Vieira no cargo: Lula escolheu o diplomata Audo Faleiro para comandar o Itamaraty a partir de 2027.",
         "Pela conta da Nevasca, o impasse aberto com a revogação do visto de Viotti, em 4 de agosto, durou quatro meses e meio até o telefonema desta terça. Contada a partir da indicação de Perez, em junho, a espera pelo agrément chegou a cerca de seis meses."
       ],
       "fontes": [
@@ -1085,7 +1093,7 @@
     },
     {
       "secao": "EUA",
-      "titulo": "PCE sobe 3,8% em 12 meses e mantém o Fed no rumo de novas altas de juros; PIB americano cresce 4,3%",
+      "titulo": "PCE sobe 3,8% em 12 meses, e mercado aposta em nova alta de juros do Fed em janeiro; PIB americano cresce 4,3%",
       "linhaFina": "Núcleo da inflação chega a 3,4%, o maior em três anos; vendas de moradias novas caem 11,1% em novembro, e o mercado vê cerca de 85% de chance de alta de juros em janeiro",
       "resumo": "A inflação americana medida pelo PCE, a preferida do Fed, subiu 3,8% em 12 meses até novembro, um pouco acima do esperado. A economia cresceu 4,3% em ritmo anual no terceiro trimestre. Com a inflação acima da meta, o mercado aposta em nova alta de juros nos Estados Unidos já em janeiro.",
       "porQueImporta": "Juros americanos mais altos por mais tempo reduzem a diferença entre a Selic e a taxa dos EUA, o que, segundo analistas ouvidos pelo InfoMoney, tira atratividade da renda fixa brasileira e limita o espaço do Banco Central para cortar juros. A próxima decisão do Fed sai em 27 de janeiro.",
@@ -1104,7 +1112,7 @@
         "O setor de moradias foi na direção contrária. As vendas de casas novas caíram 11,1% em novembro ante outubro, para um ritmo anual de 562 mil unidades, segundo o Departamento de Comércio. Analistas consultados pela FactSet esperavam queda de 7,3%. O número de outubro foi revisado para baixo, de 701 mil para 632 mil.",
         "Na comparação com novembro de 2025, a queda foi de 25,8%. É o menor ritmo de vendas desde setembro de 2022, segundo o Diario Las Américas, com informações da AFP. As vendas de imóveis usados também recuaram, 6,2%, mais do que o esperado. O jornal atribui a fraqueza aos juros altos.",
         "## O que o Fed já sinalizou",
-        "O Fed subiu os juros em 0,25 ponto em 9 de dezembro, para a faixa de 4% a 4,25% ao ano, por unanimidade. Foi a segunda alta de 2026, segundo o InfoMoney. A mediana das projeções dos dirigentes aponta juros de 4,6% no fim de 2027, o que equivale a mais duas altas de 0,25 ponto. Oito dos 18 dirigentes projetam 4,75%. Os cortes ficaram para 2028. O Fed é presidido por Kevin Warsh.",
+        "O Fed subiu os juros em 0,25 ponto em 9 de dezembro, para a faixa de 4% a 4,25% ao ano, por unanimidade. Foi a segunda alta de 2026, segundo o InfoMoney. A mediana das projeções dos dirigentes aponta juros de 4,6% no fim de 2027, o que equivale a mais duas altas de 0,25 ponto. Oito dos 18 dirigentes projetam 4,75%. Pelas projeções, os cortes só viriam em 2028. O Fed é presidido por Kevin Warsh.",
         "Nas mesmas projeções, o núcleo do PCE termina 2026 em 3,3% e 2027 em 2,7%. Segundo a Reuters, além da alta em janeiro, o mercado já dá mais de 50% de chance de outra em março. Os pedidos de auxílio-desemprego seguem em níveis historicamente baixos, segundo a mesma reportagem. O rendimento do título do Tesouro americano de dez anos estava acima de 5,02%, segundo o Times Brasil.",
         "## O que muda para o Brasil",
         "A trajetória dos juros americanos limita o espaço do Banco Central para cortar a Selic, segundo economistas ouvidos pelo InfoMoney na decisão de 9 de dezembro. Com a Selic em 13,75%, a diferença em relação aos juros americanos caiu de 9,75 para 9,50 pontos, segundo Gustavo Assis, da Asset. Para ele, isso reduz a atratividade da renda fixa brasileira para o capital estrangeiro.",
@@ -1279,7 +1287,7 @@
       }
     },
     {
-      "texto": "Petrobras. A estatal paga nesta quarta (23), em parcela única, R$ 15,6 bilhões em dividendos extraordinários, cerca de R$ 1,21 por ação. Têm direito os acionistas que tinham os papéis em 7 de dezembro. O pagamento foi aprovado em novembro e será descontado da remuneração referente a 2026, segundo a Jovem Pan e o Seu Dinheiro.",
+      "texto": "Petrobras. Estava previsto para esta quarta (23) o pagamento, em parcela única, de R$ 15,6 bilhões em dividendos extraordinários, cerca de R$ 1,21 por ação. Têm direito os acionistas que tinham os papéis em 7 de dezembro. O pagamento foi aprovado em novembro e será descontado da remuneração referente a 2026, segundo a Jovem Pan e o Seu Dinheiro.",
       "fonte": {
         "nome": "Jovem Pan",
         "url": "https://jovempan.com.br/economia/petrobras-aprova-pagamento-de-r-15-6-bilhoes-a-acionistas/"
