@@ -980,7 +980,8 @@
   rota();
 })();
 
-// Doodle de Natal no logo (estrela de Belém, pisca-pisca enrolado no nome e ligado na tomada, neve e vilarejo).
+// Doodle de Natal no logo: a arte natalina do logo (estrela, neve nas letras e pisca-pisca),
+// com a estrela brilhando, as luzinhas piscando e neve caindo.
 // Só aparece de 24/12/2026 a 5/1/2027, no horário de Brasília: em 6/1, Dia de Reis,
 // o logo volta sozinho ao normal, sem precisar mexer no site. Para ver fora dessas
 // datas, abra qualquer página com ?natal=1 no endereço.
@@ -989,171 +990,73 @@
   var y = br.getUTCFullYear(), m = br.getUTCMonth()+1, d = br.getUTCDate();
   var epoca = (y === 2026 && m === 12 && d >= 24) || (y === 2027 && m === 1 && d <= 5);
   if(!epoca && !/[?&]natal=1\b/.test(location.search)) return;
-  var NS = "http://www.w3.org/2000/svg";
+  var ARTE = "/img/natal/logo-natal-2026.webp";
+  // lâmpadas da arte: posição (% da largura e da altura) e cor
+  var LAMPADAS = [[1.6,94.9,"#ff3b2f"],[5.2,83.6,"#39d36a"],[9.1,58.7,"#ff3b2f"],[17.2,93.4,"#ffd23f"],[24.1,81.8,"#ffd23f"],[38.7,91.2,"#ff3b2f"],
+                  [49.2,83.5,"#ffd23f"],[67.4,95.3,"#ffd23f"],[74.6,85.7,"#ff3b2f"],[80.7,52.7,"#ffd23f"],[94.0,81.3,"#ff3b2f"],[98.1,93.9,"#39d36a"]];
   var css = document.createElement("style");
   css.textContent =
-    "header.masthead.natal{position:relative;padding-top:calc(var(--est,90px)*.5)}" +
-    ".natal .n-estrela{position:absolute;left:50%;top:calc(var(--est,90px)*-.2);width:var(--est,90px);height:var(--est,90px);margin-left:calc(var(--est,90px)/-2);pointer-events:none}" +
-    ".natal .n-raios{animation:n-gira 24s linear infinite;transform-origin:center;transform-box:fill-box}" +
-    ".natal .n-halo{animation:n-brilho 3s ease-in-out infinite;transform-origin:center;transform-box:fill-box}" +
-    ".natal .marca-link,.natal .lema{position:relative;z-index:1}" +
-    ".natal .marca span{display:inline-block;animation:n-luz 4s ease-in-out infinite}" +
-    ".natal .n-fio{position:absolute;left:0;top:0;pointer-events:none;overflow:visible}" +
-    ".natal .n-fio.frente{z-index:2}" +
-    ".natal .n-luzes{animation:n-pisca 1.5s ease-in-out infinite}" +
+    ".natal .n-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}" +
+    ".natal .marca{line-height:0;margin:4px 0 0}" +
+    ".natal .n-arte{position:relative;display:inline-block;width:min(580px,94%);aspect-ratio:2086/685;vertical-align:top}" +
+    ".natal .n-arte img{position:relative;display:block;width:100%;height:100%}" +
+    ".natal .n-brilho{position:absolute;left:51.6%;top:28.3%;width:30%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,214,102,.75) 0%,rgba(255,196,64,.32) 30%,rgba(255,196,64,0) 68%);animation:n-pulsa 3s ease-in-out infinite;pointer-events:none}" +
+    ".natal .n-raios{position:absolute;left:51.6%;top:28.3%;width:46%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:repeating-conic-gradient(rgba(255,210,90,.28) 0deg 4deg,rgba(255,210,90,0) 4deg 22.5deg);-webkit-mask:radial-gradient(circle,#000 18%,transparent 70%);mask:radial-gradient(circle,#000 18%,transparent 70%);animation:n-gira 40s linear infinite;pointer-events:none}" +
+    ".natal .n-faisca{position:absolute;left:51.6%;top:28.3%;width:7%;aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,#fff 0 8%,rgba(255,255,255,0) 30%),linear-gradient(90deg,transparent 46%,rgba(255,255,255,.95) 50%,transparent 54%),linear-gradient(0deg,transparent 46%,rgba(255,255,255,.95) 50%,transparent 54%);animation:n-faisca 3s ease-in-out infinite;pointer-events:none}" +
+    ".natal .n-lamp{position:absolute;width:5.2%;aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none}" +
+    ".natal .n-lamp::before{content:'';position:absolute;inset:-60%;border-radius:50%;background:radial-gradient(circle,var(--c) 0%,transparent 62%);opacity:.6;animation:n-acende var(--t,1.6s) ease-in-out infinite;animation-delay:var(--d,0s)}" +
+    ".natal .n-lamp::after{content:'';position:absolute;inset:22%;border-radius:50%;background:radial-gradient(circle,rgba(30,18,10,.85),rgba(30,18,10,0) 75%);opacity:0;animation:n-apaga var(--t,1.6s) ease-in-out infinite;animation-delay:var(--d,0s)}" +
     ".natal .n-neve{position:absolute;inset:0;overflow:hidden;pointer-events:none}" +
     ".natal .n-neve b{position:absolute;top:-8px;border-radius:50%;background:var(--n-floco,#b9c8d6);animation:n-cai linear infinite}" +
-    ".natal .n-chao{position:absolute;left:0;right:0;bottom:30px;height:calc(var(--est,90px)*.5);pointer-events:none}" +
-    ".natal .n-chao svg{position:absolute;bottom:0}" +
-    ".natal .n-monte{left:0;width:100%;height:100%}" +
-    ".natal .n-vila{width:calc(var(--est,90px)*.93);height:auto}" +
-    ".natal .n-vila.e{left:11%}" +
-    ".natal.estreito .n-vila{display:none}" +
-    ".natal .n-janela{animation:n-janela 2.4s ease-in-out infinite}" +
-    "html[data-tema] .natal{--n-floco:rgba(255,255,255,.75);--n-monte:rgba(255,255,255,.13);--n-casa:rgba(255,255,255,.22);--n-fio-cor:#6f8f76}" +
-    "@keyframes n-gira{to{transform:rotate(360deg)}}" +
-    "@keyframes n-brilho{0%,100%{opacity:.35;transform:scale(.85)}50%{opacity:.8;transform:scale(1.1)}}" +
-    "@keyframes n-luz{0%,70%,100%{color:var(--tinta)}35%{color:#b8901c}}" +
-    "@keyframes n-pisca{0%,100%{opacity:1}50%{opacity:.18}}" +
+    ".natal .marca-link{position:relative;z-index:1}" +
+    ".natal .lema{position:relative;z-index:1;font-family:'Source Serif 4',Georgia,serif;font-weight:700;letter-spacing:.18em;color:var(--n-lema,#9e1f24);font-size:clamp(12px,1.6vw,17px)}" +
+    "html[data-tema] .natal{--n-floco:rgba(255,255,255,.75);--n-lema:#ff8f86}" +
+    "html[data-tema] .natal .n-arte img{filter:drop-shadow(0 0 1px rgba(255,255,255,.55)) drop-shadow(0 0 12px rgba(255,255,255,.16))}" +
+    "@keyframes n-pulsa{0%,100%{opacity:.55;transform:translate(-50%,-50%) scale(.88)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.08)}}" +
+    "@keyframes n-gira{to{transform:translate(-50%,-50%) rotate(360deg)}}" +
+    "@keyframes n-faisca{0%,100%{opacity:0;transform:translate(-50%,-50%) scale(.4) rotate(0)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.1) rotate(45deg)}}" +
+    "@keyframes n-acende{0%,100%{opacity:.7}50%{opacity:.05}}" +
+    "@keyframes n-apaga{0%,100%{opacity:0}50%{opacity:.75}}" +
     "@keyframes n-cai{to{transform:translate(var(--dx,8px),var(--h,260px))}}" +
-    "@keyframes n-janela{0%,100%{opacity:1}50%{opacity:.4}}" +
-    "@media (prefers-reduced-motion:reduce){.natal .n-raios,.natal .n-halo,.natal .marca span,.natal .n-janela,.natal .n-luzes{animation:none}.natal .n-neve{display:none}}";
-  document.head.appendChild(css);
+    "@media (prefers-reduced-motion:reduce){.natal .n-brilho,.natal .n-raios,.natal .n-faisca,.natal .n-lamp::before,.natal .n-lamp::after{animation:none}.natal .n-faisca,.natal .n-lamp::after{opacity:0}.natal .n-neve{display:none}}";
 
-  var CORES = ["#e0302b", "#f2b630", "#2f9e57", "#2f7de0", "#f07ad0"];
-  function el(nome, at, pai){ var e = document.createElementNS(NS, nome); for(var k in at) e.setAttribute(k, at[k]); if(pai) pai.appendChild(e); return e; }
-
-  // pisca-pisca: o fio dá voltas no nome, ora por trás, ora pela frente das letras,
-  // desce do último "a", fica enrolado no chão e termina numa tomada ligada a uma extensão
-  // cujo fio sai pela direita da tela.
-  function luzes(hd, mk, tras, frente){
-    var hb = hd.getBoundingClientRect(), sp = mk.children;
-    if(!sp.length) return;
-    var a = sp[0].getBoundingClientRect(), b = sp[sp.length-1].getBoundingClientRect();
-    var fs = a.height, W = hd.clientWidth, H = hd.clientHeight;
-    var est = parseFloat(hd.style.getPropertyValue("--est")) || 90;
-    var x0 = a.left - hb.left - fs*.1, x1 = b.right - hb.left + fs*.04;
-    var meio = a.top - hb.top + fs*.56, A = fs*.40;
-    [tras, frente].forEach(function(s){ s.setAttribute("width", W); s.setAttribute("height", H); s.setAttribute("viewBox", "0 0 " + W + " " + H); s.innerHTML = ""; });
-    var fio = "var(--n-fio-cor,#1f4a30)", larg = Math.max(1.4, fs*.025).toFixed(1), r = Math.max(2.4, fs*.05), n = 0;
-    var linha = function(pts, alvo){
-      var dd = "M" + pts[0][0].toFixed(1) + " " + pts[0][1].toFixed(1);
-      for(var i = 1; i < pts.length; i++) dd += "L" + pts[i][0].toFixed(1) + " " + pts[i][1].toFixed(1);
-      el("path", {d: dd, fill: "none", style: "stroke:" + fio, "stroke-width": larg, "stroke-linecap": "round", "stroke-linejoin": "round"}, alvo);
-    };
-    var lampada = function(x, y, ang, alvo, esc){
-      var c = CORES[n % CORES.length], q = r*(esc || 1)*(0.9 + ((n*37) % 5)*0.05);
-      var g = el("g", {class: "n-luzes", style: "animation-delay:" + (((n*7) % 5)*0.3).toFixed(1) + "s;animation-duration:" + (1.2 + ((n*13) % 4)*0.25).toFixed(2) + "s"}, alvo);
-      g.setAttribute("transform", "translate(" + x.toFixed(1) + " " + y.toFixed(1) + ") rotate(" + ang.toFixed(0) + ")");
-      el("circle", {cx: 0, cy: q*1.6, r: q*2.6, fill: c, opacity: ".22"}, g);
-      el("rect", {x: -q*.55, y: -q*.2, width: q*1.1, height: q*.9, rx: q*.2, style: "fill:" + fio}, g);
-      el("ellipse", {cx: 0, cy: q*1.65, rx: q*.8, ry: q*1.25, fill: c}, g);
-      el("ellipse", {cx: -q*.28, cy: q*1.25, rx: q*.22, ry: q*.42, fill: "#fff", opacity: ".7"}, g);
-      n++;
-    };
-    // 1) voltas no nome: uma hélice com voltas um pouco desiguais, como fio enrolado à mão
-    var P0 = fs*1.45, k = Math.max(1, Math.round(((x1 - x0)/P0*2*Math.PI - Math.PI)/(2*Math.PI)));
-    var dTh = Math.PI*(2*k + 1), P = (x1 - x0)*2*Math.PI/dTh;
-    var pt = function(th){
-      var amp = A*(1 + .13*Math.sin(.7*th + 1) + .07*Math.sin(1.9*th));
-      return [x0 + (th + Math.PI/2)/(2*Math.PI)*P + fs*.05*Math.sin(1.3*th + .5),
-              meio + fs*.06*Math.sin(.35*th) + amp*Math.sin(th) + (Math.cos(th) > 0 ? fs*.02 : 0)];
-    };
-    for(var j = 0; j < 2*k + 1; j++){
-      var ta = -Math.PI/2 + j*Math.PI, tb = ta + Math.PI, alvo = (j % 2) ? frente : tras, pts = [];
-      for(var th = ta; th <= tb + 1e-6; th += Math.PI/24) pts.push(pt(th));
-      linha(pts, alvo);
-      [.28, .72].forEach(function(f){
-        var t = ta + Math.PI*f, p = pt(t), q = pt(t + .01), ang = Math.atan2(q[1] - p[1], q[0] - p[0])*57.3;
-        lampada(p[0], p[1], ang*.35 + ((n % 2) ? 12 : -12), alvo);
-      });
-    }
-    // 2) desce até o chão e fica enrolado ali
-    var E = pt(-Math.PI/2 + dTh), gy = H - 30 - est*.18;
-    var gs = Math.max(.45, Math.min(1, (W - x1 + fs*1.5)/(fs*3.85))), u = fs*gs;
-    var Sx = W - u*2.2, rx = u*.5, ry = u*.13, drift = u*.3;
-    var G1x = Sx - u*1.6, cx = G1x + rx, desce = [];
-    for(var t = 0; t <= 1.0001; t += .05){
-      var mt = 1 - t;
-      desce.push([mt*mt*mt*E[0] + 3*mt*mt*t*(E[0] + fs*.25) + 3*mt*t*t*(G1x - fs*.1) + t*t*t*G1x,
-                  mt*mt*mt*E[1] + 3*mt*mt*t*(E[1] + fs*.25) + 3*mt*t*t*gy + t*t*t*gy]);
-    }
-    linha(desce, frente);
-    var rolo = [], tf = 5*Math.PI;
-    for(var tt = 0; tt <= tf + 1e-6; tt += Math.PI/16)
-      rolo.push([cx - rx*Math.cos(tt) + drift*tt/tf, gy + ry*Math.sin(tt)*(1 - .25*tt/tf)]);
-    linha(rolo, frente);
-    [.7, 2.1, 3.3, 4.6].forEach(function(tt, i){
-      lampada(cx - rx*Math.cos(tt) + drift*tt/tf, gy + ry*Math.sin(tt), [78, -95, 102, -70][i], frente, .9);
-    });
-    // 3) fio liso até a tomada, encaixada na extensão
-    var fimRolo = rolo[rolo.length - 1], hx = u*.26, Px = Sx + u*.32, alt = u*.26, topo = gy - alt;
-    var ate = [];
-    for(var t2 = 0; t2 <= 1.0001; t2 += .1){
-      var m2 = 1 - t2;
-      ate.push([m2*m2*fimRolo[0] + 2*m2*t2*(Px - hx*1.6) + t2*t2*(Px - hx*.5), m2*m2*fimRolo[1] + 2*m2*t2*(gy + ry) + t2*t2*(topo - u*.16)]);
-    }
-    linha(ate, frente);
-    var ext = el("g", {}, frente);
-    el("rect", {x: Sx, y: topo, width: u*1.6, height: alt, rx: alt*.3, fill: "#eceae4", stroke: "#4a4a4a", "stroke-width": Math.max(1, u*.02).toFixed(1)}, ext);
-    [0, 1, 2].forEach(function(i){
-      var sx = Sx + u*(.32 + i*.36);
-      if(i) [-1, 1].forEach(function(lado){ el("circle", {cx: sx + lado*u*.05, cy: topo + alt*.5, r: u*.025, fill: "#4a4a4a"}, ext); });
-    });
-    el("rect", {x: Sx + u*1.3, y: topo + alt*.22, width: u*.18, height: alt*.56, rx: u*.03, fill: "#b81f1f"}, ext);
-    el("circle", {class: "n-luzes", cx: Sx + u*1.39, cy: topo + alt*.5, r: u*.12, fill: "#ff3b2f", opacity: ".35", style: "animation-duration:2.4s"}, ext);
-    el("rect", {x: Px - hx*.5, y: topo - u*.3, width: hx, height: u*.34, rx: u*.05, fill: "#2d2d2d"}, ext);
-    el("rect", {x: Px - hx*.3, y: topo - u*.36, width: hx*.6, height: u*.08, rx: u*.03, fill: "#2d2d2d"}, ext);
-    var cabo = [], ex = Sx + u*1.6, ey = topo + alt*.55, fora = Math.max(W + 40, document.documentElement.clientWidth - hb.left + 30);
-    for(var t3 = 0; t3 <= 1.0001; t3 += .1) cabo.push([ex + (fora - ex)*t3, ey + Math.sin(t3*Math.PI)*u*.12 + t3*u*.08]);
-    el("path", {d: "M" + cabo.map(function(p){ return p[0].toFixed(1) + " " + p[1].toFixed(1); }).join("L"), fill: "none", stroke: "#4a4a4a", "stroke-width": (Math.max(1.6, u*.035)).toFixed(1), "stroke-linecap": "round"}, frente);
-  }
-
-  function natal(hd){
+  function natal(hd, arte){
     var mk = hd && hd.querySelector(".marca");
     if(!mk || hd.classList.contains("natal")) return;
-    hd.classList.add("natal");
-    mk.innerHTML = Array.prototype.map.call(mk.textContent, function(c, i){
-      return '<span style="animation-delay:' + (i*0.15).toFixed(2) + 's">' + (c === " " ? "&nbsp;" : c) + "</span>";
-    }).join("");
-    var lema = hd.querySelector(".lema");
-    if(lema) lema.textContent = "Feliz Natal · Soli Deo Gloria";
-    var casa = "var(--n-casa,#c7d1da)";
-    var neve = document.createElement("div"); neve.className = "n-neve"; neve.setAttribute("aria-hidden", "true");
-    var flocos = "";
-    for(var i = 0; i < 18; i++){
-      var z = (2 + Math.random()*4).toFixed(1);
-      flocos += '<b style="left:' + (Math.random()*100).toFixed(1) + '%;width:' + z + 'px;height:' + z + 'px;--dx:' + (Math.random()*30-15).toFixed(0) +
-        'px;animation-duration:' + (7 + Math.random()*5).toFixed(1) + 's;animation-delay:-' + (Math.random()*10).toFixed(1) + 's;opacity:' + (0.5 + Math.random()*0.5).toFixed(2) + '"></b>';
-    }
-    neve.innerHTML = flocos;
-    var chao = document.createElement("div"); chao.className = "n-chao"; chao.setAttribute("aria-hidden", "true");
-    chao.innerHTML =
-      '<svg class="n-vila e" viewBox="0 0 104 46"><g fill="' + casa + '"><rect x="0" y="20" width="34" height="26"/><path d="M0 20Q17 2 34 20Z"/><rect x="40" y="28" width="26" height="18"/><rect x="72" y="22" width="30" height="24"/></g>' +
-        '<g class="n-janela" fill="#e6b93c"><rect x="13" y="30" width="7" height="8"/><rect x="81" y="30" width="6" height="7"/></g></svg>' +
-      '<svg class="n-monte" viewBox="0 0 1192 30" preserveAspectRatio="none"><path d="M0 30L0 14Q120 0 240 12Q360 24 480 8Q600 -4 720 10Q840 24 960 8Q1080 -4 1192 12L1192 30Z" fill="var(--n-monte,#e4ebf1)"/></svg>';
-    var estrela = document.createElement("div");
-    estrela.innerHTML =
-      '<svg class="n-estrela" aria-hidden="true" viewBox="0 0 120 120"><circle class="n-halo" cx="60" cy="60" r="26" fill="#f3e2a6"/>' +
-      '<g class="n-raios" stroke="#c9a227" stroke-width="1.6" stroke-linecap="round"><path d="M60 6L60 24M60 96L60 114M6 60L24 60M96 60L114 60M22 22L32 32M88 88L98 98M98 22L88 32M22 98L32 88"/></g>' +
-      '<path d="M60 34L64 54L84 60L64 66L60 86L56 66L36 60L56 54Z" fill="#c9a227"/><path d="M60 46L62 58L72 60L62 62L60 74L58 62L48 60L58 58Z" fill="#fff6d6"/></svg>';
-    var link = mk.closest(".marca-link") || mk;
-    var tras = el("svg", {class: "n-fio", "aria-hidden": "true"}), frente = el("svg", {class: "n-fio frente", "aria-hidden": "true"});
-    hd.insertBefore(chao, hd.firstChild);
-    hd.insertBefore(neve, hd.firstChild);
-    hd.insertBefore(tras, link);
-    hd.insertBefore(frente, link.nextSibling);
-    hd.appendChild(estrela.firstChild);
-    var medir = function(){
-      var w = hd.clientWidth;
-      hd.style.setProperty("--est", Math.max(64, Math.min(112, w*.1)).toFixed(0) + "px");
-      hd.classList.toggle("estreito", w < 520);
-      hd.style.setProperty("--h", (hd.clientHeight + 16) + "px");
-      luzes(hd, mk, tras, frente);
+    var img = new Image();
+    img.alt = "";
+    img.decoding = "async";
+    img.onload = function(){
+      if(!css.parentNode) document.head.appendChild(css);
+      hd.classList.add("natal");
+      var nome = mk.textContent;
+      mk.innerHTML = '<span class="n-sr">' + nome + '</span><span class="n-arte" aria-hidden="true"><span class="n-raios"></span><span class="n-brilho"></span></span>';
+      var box = mk.querySelector(".n-arte");
+      box.appendChild(img);
+      var f = document.createElement("span"); f.className = "n-faisca"; box.appendChild(f);
+      LAMPADAS.forEach(function(l, i){
+        var e = document.createElement("span"); e.className = "n-lamp";
+        // pisca em sequência, em três grupos, como pisca-pisca de verdade
+        e.style.cssText = "left:" + l[0] + "%;top:" + l[1] + "%;--c:" + l[2] + ";--d:" + ((i % 3)*0.55).toFixed(2) + "s;--t:1.65s";
+        box.appendChild(e);
+      });
+      var lema = hd.querySelector(".lema");
+      if(lema) lema.textContent = "Feliz Natal · Soli Deo Gloria";
+      var neve = document.createElement("div"); neve.className = "n-neve"; neve.setAttribute("aria-hidden", "true");
+      var flocos = "";
+      for(var i = 0; i < 18; i++){
+        var z = (2 + Math.random()*4).toFixed(1);
+        flocos += '<b style="left:' + (Math.random()*100).toFixed(1) + '%;width:' + z + 'px;height:' + z + 'px;--dx:' + (Math.random()*30-15).toFixed(0) +
+          'px;animation-duration:' + (7 + Math.random()*5).toFixed(1) + 's;animation-delay:-' + (Math.random()*10).toFixed(1) + 's;opacity:' + (0.5 + Math.random()*0.5).toFixed(2) + '"></b>';
+      }
+      neve.innerHTML = flocos;
+      if(getComputedStyle(hd).position === "static") hd.style.position = "relative";
+      hd.insertBefore(neve, hd.firstChild);
+      var medir = function(){ hd.style.setProperty("--h", (hd.clientHeight + 16) + "px"); };
+      medir();
+      if(window.ResizeObserver) new ResizeObserver(medir).observe(hd); else window.addEventListener("resize", medir);
     };
-    medir();
-    if(window.ResizeObserver) new ResizeObserver(medir).observe(hd); else window.addEventListener("resize", medir);
-    if(document.fonts && document.fonts.ready) document.fonts.ready.then(medir);
+    img.src = arte || ARTE;
   }
   window.nevascaNatal = natal;
   natal(document.querySelector("header.masthead"));
