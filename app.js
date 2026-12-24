@@ -979,3 +979,74 @@
   window.addEventListener("hashchange", rota);
   rota();
 })();
+
+// Doodle de Natal no logo (estrela de Belém, neve e vilarejo).
+// Só aparece de 24/12/2026 a 5/1/2027, no horário de Brasília: em 6/1, Dia de Reis,
+// o logo volta sozinho ao normal, sem precisar mexer no site. Para ver fora dessas
+// datas, abra qualquer página com ?natal=1 no endereço.
+(function(){
+  var br = new Date(Date.now() - 3*3600*1000);
+  var y = br.getUTCFullYear(), m = br.getUTCMonth()+1, d = br.getUTCDate();
+  var epoca = (y === 2026 && m === 12 && d >= 24) || (y === 2027 && m === 1 && d <= 5);
+  if(!epoca && !/[?&]natal=1\b/.test(location.search)) return;
+  var hd = document.querySelector("header.masthead");
+  var mk = hd && hd.querySelector(".marca");
+  if(!mk || hd.classList.contains("natal")) return;
+  var css = document.createElement("style");
+  css.textContent =
+    "header.masthead.natal{position:relative;--est:clamp(64px,10vw,112px);padding-top:calc(var(--est)*.5)}" +
+    ".natal .n-estrela{position:absolute;left:50%;top:calc(var(--est)*-.2);width:var(--est);height:var(--est);margin-left:calc(var(--est)/-2);pointer-events:none}" +
+    ".natal .n-raios{animation:n-gira 24s linear infinite;transform-origin:center;transform-box:fill-box}" +
+    ".natal .n-halo{animation:n-brilho 3s ease-in-out infinite;transform-origin:center;transform-box:fill-box}" +
+    ".natal .marca-link,.natal .lema{position:relative;z-index:1}" +
+    ".natal .marca span{display:inline-block;animation:n-luz 4s ease-in-out infinite}" +
+    ".natal .n-neve{position:absolute;inset:0;overflow:hidden;pointer-events:none}" +
+    ".natal .n-neve b{position:absolute;top:-8px;border-radius:50%;background:var(--n-floco,#b9c8d6);animation:n-cai linear infinite}" +
+    ".natal .n-chao{position:absolute;left:0;right:0;bottom:30px;height:clamp(30px,4.5vw,58px);pointer-events:none}" +
+    ".natal .n-chao svg{position:absolute;bottom:0}" +
+    ".natal .n-monte{left:0;width:100%;height:100%}" +
+    ".natal .n-vila{width:clamp(48px,9vw,104px);height:auto}" +
+    ".natal .n-vila.e{left:11%}.natal .n-vila.d{right:11%}" +
+    ".natal .n-janela{animation:n-janela 2.4s ease-in-out infinite}" +
+    "html[data-tema] .natal{--n-floco:rgba(255,255,255,.75);--n-monte:rgba(255,255,255,.13);--n-casa:rgba(255,255,255,.22)}" +
+    "@keyframes n-gira{to{transform:rotate(360deg)}}" +
+    "@keyframes n-brilho{0%,100%{opacity:.35;transform:scale(.85)}50%{opacity:.8;transform:scale(1.1)}}" +
+    "@keyframes n-luz{0%,70%,100%{color:var(--tinta)}35%{color:#b8901c}}" +
+    "@keyframes n-cai{to{transform:translate(var(--dx,8px),var(--h,260px))}}" +
+    "@keyframes n-janela{0%,100%{opacity:1}50%{opacity:.4}}" +
+    "@media (max-width:520px){.natal .n-vila{display:none}}" +
+    "@media (prefers-reduced-motion:reduce){.natal .n-raios,.natal .n-halo,.natal .marca span,.natal .n-janela{animation:none}.natal .n-neve{display:none}}";
+  document.head.appendChild(css);
+  hd.classList.add("natal");
+  mk.innerHTML = Array.prototype.map.call(mk.textContent, function(c, i){
+    return '<span style="animation-delay:' + (i*0.15).toFixed(2) + 's">' + (c === " " ? "&nbsp;" : c) + "</span>";
+  }).join("");
+  var lema = hd.querySelector(".lema");
+  if(lema) lema.textContent = "Feliz Natal · Soli Deo Gloria";
+  var casa = "var(--n-casa,#c7d1da)";
+  var neve = document.createElement("div"); neve.className = "n-neve"; neve.setAttribute("aria-hidden", "true");
+  var flocos = "";
+  for(var i = 0; i < 18; i++){
+    var z = (2 + Math.random()*4).toFixed(1);
+    flocos += '<b style="left:' + (Math.random()*100).toFixed(1) + '%;width:' + z + 'px;height:' + z + 'px;--dx:' + (Math.random()*30-15).toFixed(0) +
+      'px;animation-duration:' + (7 + Math.random()*5).toFixed(1) + 's;animation-delay:-' + (Math.random()*10).toFixed(1) + 's;opacity:' + (0.5 + Math.random()*0.5).toFixed(2) + '"></b>';
+  }
+  neve.innerHTML = flocos;
+  var chao = document.createElement("div"); chao.className = "n-chao"; chao.setAttribute("aria-hidden", "true");
+  chao.innerHTML =
+    '<svg class="n-vila e" viewBox="0 0 104 46"><g fill="' + casa + '"><rect x="0" y="20" width="34" height="26"/><path d="M0 20Q17 2 34 20Z"/><rect x="40" y="28" width="26" height="18"/><rect x="72" y="22" width="30" height="24"/></g>' +
+      '<g class="n-janela" fill="#e6b93c"><rect x="13" y="30" width="7" height="8"/><rect x="81" y="30" width="6" height="7"/></g></svg>' +
+    '<svg class="n-vila d" viewBox="0 0 104 46"><g fill="' + casa + '"><rect x="0" y="24" width="30" height="22"/><rect x="36" y="14" width="22" height="32"/><path d="M36 14Q47 0 58 14Z"/><rect x="64" y="26" width="34" height="20"/></g>' +
+      '<g class="n-janela" fill="#e6b93c"><rect x="44" y="24" width="6" height="8"/><rect x="76" y="32" width="6" height="6"/></g></svg>' +
+    '<svg class="n-monte" viewBox="0 0 1192 30" preserveAspectRatio="none"><path d="M0 30L0 14Q120 0 240 12Q360 24 480 8Q600 -4 720 10Q840 24 960 8Q1080 -4 1192 12L1192 30Z" fill="var(--n-monte,#e4ebf1)"/></svg>';
+  var estrela = document.createElement("div"); estrela.setAttribute("aria-hidden", "true");
+  estrela.innerHTML =
+    '<svg class="n-estrela" viewBox="0 0 120 120"><circle class="n-halo" cx="60" cy="60" r="26" fill="#f3e2a6"/>' +
+    '<g class="n-raios" stroke="#c9a227" stroke-width="1.6" stroke-linecap="round"><path d="M60 6L60 24M60 96L60 114M6 60L24 60M96 60L114 60M22 22L32 32M88 88L98 98M98 22L88 32M22 98L32 88"/></g>' +
+    '<path d="M60 34L64 54L84 60L64 66L60 86L56 66L36 60L56 54Z" fill="#c9a227"/><path d="M60 46L62 58L72 60L62 62L60 74L58 62L48 60L58 58Z" fill="#fff6d6"/></svg>';
+  hd.insertBefore(chao, hd.firstChild);
+  hd.insertBefore(neve, hd.firstChild);
+  hd.appendChild(estrela.firstChild);
+  var medir = function(){ hd.style.setProperty("--h", (hd.clientHeight + 16) + "px"); };
+  medir(); window.addEventListener("resize", medir);
+})();
