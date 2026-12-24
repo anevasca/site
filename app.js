@@ -448,7 +448,7 @@
     h += '</div>';
     if(a.video && /^[A-Za-z0-9_-]{11}$/.test(a.video.youtubeId||"")) h += '<figure class="video"><div class="video-quadro"><iframe src="https://www.youtube-nocookie.com/embed/'+a.video.youtubeId+'" title="'+esc(a.video.legenda||a.titulo)+'" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>'+esc(a.video.legenda||"")+(a.video.credito?' <span>'+esc(a.video.credito)+'</span>':'')+'</figcaption></figure>';
     if(a.editorial) h += '<p class="nota">Este texto expressa a posição editorial de A Nevasca.</p>';
-    if(a.pqi) h += '<aside class="pqi"><h2>O que isso significa</h2><p>'+esc(a.pqi)+'</p></aside>';
+    if(a.pqi) h += '<aside class="pqi"><h2>Não entendeu a matéria? A Nevasca explica</h2><p>'+esc(a.pqi)+'</p></aside>';
     var rel = (relacionadasDe(ed, a) || []).map(function(c){ return artigos(ed).filter(function(x){ return x.id === "ed-"+ed.data+"-"+c; })[0]; }).filter(Boolean);
     if(rel.length) h += '<div class="fontes">Leia também nesta edição: ' + rel.map(function(x){ return '<a href="#'+x.id+'">'+esc(x.titulo)+'</a>'; }).join("; ") + '</div>';
     h += fontes(a.fontes) + share(a.id, (a.editorial?"Editorial: ":"")+a.titulo) + comente(a.id) + '</article>';
