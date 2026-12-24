@@ -20,7 +20,7 @@ def mat(id,nome,x):
     if v: o.append(f'<p class="r"><b>Vídeo:</b> {e(v.get("legenda",""))} <a href="https://www.youtube.com/watch?v={e(v["youtubeId"])}">https://www.youtube.com/watch?v={e(v["youtubeId"])}</a> Crédito: {e(v.get("credito",""))}</p>')
     g=x.get('grafico')
     if g: o.append(f'<table><caption>Gráfico: {e(g["titulo"])}. {e(g.get("subtitulo",""))} Fonte: {e(g["fonte"]["nome"])}</caption>'+''.join(f'<tr><td>{e(d["rotulo"])}</td><td>{e(g.get("prefixo",""))}{str(d["valor"]).replace(".",",")}{e(g.get("sufixo",""))}</td></tr>' for d in g['dados'])+'</table>')
-    if x.get('porQueImporta'): o.append(f'<p class="r"><b>O que isso significa:</b> {e(x["porQueImporta"])}</p>')
+    if x.get('porQueImporta'): o.append(f'<p class="r"><b>Explicando a notícia:</b> {e(x["porQueImporta"])}</p>')
     o.append(f'<h3>Fontes</h3><ul>{links(x.get("fontes"))}</ul></article>'); return ''.join(o)
 L=[('manchete','Manchete',ed['manchete'])]
 for k,nm,pre in [('destaques','Economia','destaque'),('politica','Política','politica'),('mundo','Mundo','mundo'),('cultura','Cultura & Games','cultura'),('tecnologia','Tecnologia','tecnologia'),('negocios','Negócios','negocios'),('marketing','Marketing & Publicidade','marketing'),('moda','Moda','moda'),('filosofia','Teologia & Filosofia','filosofia')]:

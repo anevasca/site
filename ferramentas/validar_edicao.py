@@ -133,10 +133,10 @@ def validar_materia(item, contexto, checar_fontes=True):
             if re.search(r"<[^>]+>|\*\*|\[[^\]]+\]\(", pqi):
                 erro(f"{nome}: 'porQueImporta' deve ser texto puro, sem HTML nem markdown")
             palavras = len(pqi.split())
-            if palavras < 15 or palavras > 90:
-                aviso(f"{nome}: 'porQueImporta' tem {palavras} palavras (o ideal é de 30 a 70)")
-            if pqi.strip().lower().startswith(("o que isso significa", "por que importa")):
-                aviso(f"{nome}: 'porQueImporta' não precisa repetir o rótulo (O que isso significa); o site já o coloca")
+            if palavras < 40 or palavras > 110:
+                aviso(f"{nome}: 'porQueImporta' tem {palavras} palavras (o ideal é de 60 a 90, 5 a 6 linhas)")
+            if pqi.strip().lower().startswith(("explicando a notícia", "o que isso significa", "por que importa", "entenda o que muda")):
+                aviso(f"{nome}: 'porQueImporta' não precisa repetir o rótulo (Explicando a notícia); o site já o coloca")
     img = item.get("imagem")
     if isinstance(img, dict):
         arq = img.get("arquivo")
