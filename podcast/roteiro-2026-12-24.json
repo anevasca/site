@@ -1,0 +1,114 @@
+{
+ "data": "2026-12-24",
+ "blocos": [
+  {
+   "quem": "maressa",
+   "texto": "Bom dia! Eu sou Maressa Neves.",
+   "secao": "Abertura"
+  },
+  {
+   "quem": "junior",
+   "texto": "E eu sou Junior Neves."
+  },
+  {
+   "quem": "maressa",
+   "texto": "Hoje é quinta-feira, 24 de dezembro, e está no ar A Nevasca em 10 Minutos. Lula mantém a exclusão dos condenados do 8 de Janeiro do indulto de Natal. A prévia da inflação fecha o ano acima do teto da meta. E o Brasil e os Estados Unidos avançam na normalização das relações diplomáticas. No fim, o editorial, com o Neves."
+  },
+  {
+   "quem": "junior",
+   "texto": "Pelo quarto ano consecutivo, o presidente Lula excluiu do indulto de Natal os condenados por crimes contra o Estado Democrático de Direito. A medida deixa de fora Jair Bolsonaro e os condenados do 8 de Janeiro. O decreto também estabelece restrições para integrantes de organizações criminosas, em dispositivos distintos.",
+   "secao": "Manchete"
+  },
+  {
+   "quem": "maressa",
+   "texto": "O indulto extingue a pena nas condições previstas pelo decreto. Já a comutação reduz a pena. Entre os possíveis beneficiários estão condenados por crimes sem violência, desde que cumpram os requisitos estabelecidos, além de pessoas em determinadas condições de saúde. Cabe à Justiça verificar cada caso."
+  },
+  {
+   "quem": "junior",
+   "texto": "A exclusão foi mantida apesar dos pedidos de parlamentares. Paralelamente, a Lei da Dosimetria permitiu a revisão de penas relacionadas ao 8 de Janeiro. No caso de Débora Rodrigues dos Santos, a pena passou de 14 anos para 9 anos e 6 meses. A revisão das penas não equivale a uma anistia."
+  },
+  {
+   "quem": "maressa",
+   "texto": "A prévia da inflação, medida pelo IPCA-15, subiu 0,67% em dezembro e encerrou 2026 em 5,08%. O resultado supera o teto de 4,5% da meta, embora o índice oficial do ano ainda seja divulgado em janeiro. Alimentação e bebidas tiveram alta de 1,34% no mês. O tomate e as passagens aéreas estão entre os destaques. A Selic permanece em 13,75% ao ano.",
+   "secao": "Economia"
+  },
+  {
+   "quem": "junior",
+   "texto": "O futuro ministro da Fazenda, Trabuco, confirmou George Santoro como secretário-executivo. Felipe Salto vai para o Tesouro Nacional, Samuel Pessôa para a Secretaria de Política Econômica e Laura Carvalho para a área de reformas econômicas. A equipe reúne economistas com diferentes visões sobre gastos públicos, tributação e equilíbrio fiscal."
+  },
+  {
+   "quem": "maressa",
+   "texto": "O Banco Central informou a exposição de dados relacionados a quase 472 mil chaves Pix de clientes da Neon. Entre as informações estão nomes, CPFs e dados de contas. Segundo o Banco Central, não foram expostos saldos, senhas ou movimentações financeiras. Os clientes afetados devem ser avisados pelo aplicativo ou internet banking. Desconfie de mensagens e ligações que solicitem dados pessoais."
+  },
+  {
+   "quem": "junior",
+   "texto": "Lula fechou um acordo com o Republicanos para ampliar a participação do partido no governo. Murilo Galdino deve assumir o Ministério da Pesca, e Anderson Pomini, o de Portos e Aeroportos. As indicações ainda dependem de formalização. A negociação ocorre apesar da oposição do governador de São Paulo, Tarcísio de Freitas, à entrada do partido no governo.",
+   "secao": "Política"
+  },
+  {
+   "quem": "maressa",
+   "texto": "Flávio Bolsonaro acusou Alexandre de Moraes de perseguição e afirmou que não pretende voltar ao Brasil neste momento. A declaração veio após buscas da Polícia Federal em endereços ligados ao senador, numa investigação sobre suspeitas de lavagem de dinheiro envolvendo o advogado Willer Tomaz. Ambos negam irregularidades. A investigação não equivale a uma condenação."
+  },
+  {
+   "quem": "junior",
+   "texto": "A Polícia Civil do Distrito Federal realizou buscas em uma investigação contra 15 suspeitos de planejar ataques relacionados à posse de Lula. A operação ocorreu em 8 estados. Segundo a polícia, também são investigadas ameaças contra ministros do Supremo. O Planalto informou que os preparativos de segurança para a posse estão em andamento."
+  },
+  {
+   "quem": "maressa",
+   "texto": "A Polícia Federal indiciou o ex-ministro Paulo Guedes e outras 14 pessoas no caso Onil, investigado por suspeita de pirâmide financeira envolvendo criptoativos. A defesa de Guedes afirma que ele prestou serviços legítimos de consultoria econômica. O relatório segue para análise do Ministério Público, que poderá oferecer denúncia, solicitar novas diligências ou pedir o arquivamento."
+  },
+  {
+   "quem": "junior",
+   "texto": "Brasil e Estados Unidos anunciaram um entendimento para superar o impasse diplomático dos últimos meses. O Brasil concordou em aceitar Daniel Perez como embaixador americano, enquanto os Estados Unidos se comprometeram a restabelecer o visto da embaixadora brasileira Maria Luiza Viotti. A formalização das medidas ainda está pendente.",
+   "secao": "Mundo"
+  },
+  {
+   "quem": "maressa",
+   "texto": "Donald Trump afirmou não ver uma situação imediata para uma ação militar contra Cuba, mas condicionou sua posição à questão da presença de armas na ilha. O presidente cubano Miguel Díaz-Canel criticou as sanções americanas e declarou disposição para o diálogo, desde que respeitada a soberania do país."
+  },
+  {
+   "quem": "junior",
+   "texto": "Na Ucrânia, um ataque russo deixou pelo menos 19 mortos, segundo informações divulgadas pela imprensa, antes do início da trégua de Natal. A pausa anunciada tem duração de 48 horas e depende do cumprimento pelos dois lados. Também foram anunciadas tréguas para o Ano-Novo e o Natal ortodoxo."
+  },
+  {
+   "quem": "maressa",
+   "texto": "Nos Estados Unidos, a inflação medida pelo índice PCE chegou a 3,8% em 12 meses. O PIB cresceu a uma taxa anualizada de 4,3% no terceiro trimestre. Os dados reforçaram as expectativas de uma nova alta dos juros americanos em janeiro. Essa possibilidade também pode dificultar a redução dos juros no Brasil."
+  },
+  {
+   "quem": "junior",
+   "texto": "A família de Clint Eastwood anunciou a morte do ator e diretor aos 96 anos, na Califórnia. Conhecido pelos faroestes e pela série Dirty Harry, Eastwood conquistou 4 Oscars como diretor e produtor de Os Imperdoáveis e Menina de Ouro. Sua carreira atravessou cerca de 7 décadas.",
+   "secao": "Cultura"
+  },
+  {
+   "quem": "maressa",
+   "texto": "O Deezer lançou um filtro que permite esconder dos resultados de busca músicas produzidas inteiramente por inteligência artificial. Segundo a plataforma, cerca de 90 mil faixas desse tipo chegam ao serviço diariamente. A opção é facultativa e amplia o controle dos ouvintes sobre o conteúdo que desejam encontrar."
+  },
+  {
+   "quem": "junior",
+   "texto": "A Havan chegou a 203 lojas e projeta faturar 22 bilhões de reais em 2026, contra 18,5 bilhões no ano anterior. A rede abriu 16 unidades neste ano e passou a estar presente em todos os estados brasileiros.",
+   "secao": "Negócios"
+  },
+  {
+   "quem": "maressa",
+   "texto": "A Corona, marca da Ambev, vai substituir a Heineken como cerveja oficial do Rock in Rio nas edições de 2028 a 2032. Os valores do contrato não foram divulgados. As primeiras ações da nova parceria estão previstas para 2027."
+  },
+  {
+   "quem": "junior",
+   "texto": "As 10 maiores empresas europeias de artigos de luxo perderam cerca de 350 bilhões de euros em valor de mercado em 2026, segundo levantamento divulgado pela imprensa. A desaceleração da demanda na China e nos Estados Unidos está entre os fatores apontados para a queda."
+  },
+  {
+   "quem": "junior",
+   "texto": "O editorial de hoje tem o título: Antes do perdão, a justiça. A Nevasca defende a punição dos responsáveis pela depredação do patrimônio público, mas questiona o enquadramento das condutas dos manifestantes nos crimes contra a ordem constitucional. O texto também discute a competência do Supremo para julgar cidadãos sem foro privilegiado e a necessidade de individualizar as responsabilidades. À luz de Provérbios 17, versículo 15, lembramos que tanto absolver o culpado quanto condenar o justo são injustiças. O indulto é uma prerrogativa presidencial. O devido processo legal é um direito. E direitos não são presentes de Natal. Leia o editorial completo em nosso site.",
+   "secao": "Editorial"
+  },
+  {
+   "quem": "junior",
+   "texto": "Nesta véspera de Natal, desejamos que você e sua família celebrem com alegria o nascimento de Jesus Cristo. Obrigado pela companhia. Que Deus abençoe o seu dia. Feliz Natal e até amanhã!",
+   "secao": "Encerramento"
+  },
+  {
+   "quem": "maressa",
+   "texto": "A Nevasca é feita com a ajuda da inteligência artificial. Conheça nosso processo de produção na página Como fazemos, em nosso site, onde você também encontra as matérias completas, com todas as fontes e referências. Siga A Nevasca no X e no WhatsApp e acompanhe nosso podcast no Spotify e no YouTube. Obrigada pela companhia, um feliz Natal e até amanhã!"
+  }
+ ]
+}
