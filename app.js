@@ -991,6 +991,10 @@
   var epoca = (y === 2026 && m === 12 && d >= 24) || (y === 2027 && m === 1 && d <= 5);
   if(!epoca && !/[?&]natal=1\b/.test(location.search)) return;
   var ARTE = "/img/natal/logo-natal-2026.webp";
+  // Capa de Natal do podcast no rodapé, no mesmo período (o feed usa a mesma arte até 5/1).
+  document.querySelectorAll('img[src*="podcast-logo-v2.webp"]').forEach(function(im){
+    im.src = im.getAttribute("src").replace("podcast-logo-v2.webp", "img/natal/podcast-natal-2026.webp");
+  });
   // lâmpadas da arte: posição (% da largura e da altura) e cor
   var LAMPADAS = [[1.6,94.9,"#ff3b2f"],[5.2,83.6,"#39d36a"],[9.1,58.7,"#ff3b2f"],[17.2,93.4,"#ffd23f"],[24.1,81.8,"#ffd23f"],[38.7,91.2,"#ff3b2f"],
                   [49.2,83.5,"#ffd23f"],[67.4,95.3,"#ffd23f"],[74.6,85.7,"#ff3b2f"],[80.7,52.7,"#ffd23f"],[94.0,81.3,"#ff3b2f"],[98.1,93.9,"#39d36a"]];
