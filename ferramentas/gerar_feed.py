@@ -123,6 +123,9 @@ for arq in sorted(glob.glob(f"{site}/audio/pod-*.mp3"), reverse=True)[:120]:
 sobre = ("O resumo diário do jornal A Nevasca: a manchete e as principais notícias do Brasil e do mundo, "
          "apresentado por Junior Neves e Maressa Neves. As notícias são checadas em pelo menos dois veículos, com as "
          f"fontes no site. Saiba como fazemos: {BASE}/#como-fazemos")
+# Capa de Natal até 5/1/2027 (Dia de Reis volta a capa normal sozinha, na publicação de 6/1).
+_hoje_br = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=3)).date()
+CAPA = "podcast-capa-natal-2026.jpg" if _hoje_br <= datetime.date(2027, 1, 5) else "podcast-capa-v3.jpg"
 xml = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
@@ -134,8 +137,8 @@ xml = f"""<?xml version="1.0" encoding="UTF-8"?>
     <itunes:summary>{e(sobre)}</itunes:summary>
     <itunes:author>A Nevasca · Junior Neves e Maressa Neves</itunes:author>
     <itunes:owner><itunes:name>A Nevasca</itunes:name><itunes:email>redacaoanevasca@gmail.com</itunes:email></itunes:owner>
-    <itunes:image href="{BASE}/podcast-capa-v3.jpg"/>
-    <image><url>{BASE}/podcast-capa-v3.jpg</url><title>Nevasca em 10 minutos</title><link>{BASE}/</link></image>
+    <itunes:image href="{BASE}/{CAPA}"/>
+    <image><url>{BASE}/{CAPA}</url><title>Nevasca em 10 minutos</title><link>{BASE}/</link></image>
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
