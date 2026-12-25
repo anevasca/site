@@ -1475,7 +1475,12 @@
           "nome": "Investing.com",
           "url": "https://www.investing.com/news/stock-market-news/kering-drops-to-10year-low-as-investors-lose-patience-with-gucci-turnaround-5102100"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-25/moda-1.jpg",
+        "legenda": "Modelo apresenta um conjunto preto da Gucci na passarela, em imagem de divulgação.",
+        "credito": "Divulgação/Gucci"
+      }
     }
   ],
   "breves": [
