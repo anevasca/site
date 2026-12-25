@@ -115,3 +115,7 @@ Valem para todos os textos do jornal (matérias, títulos, linhas finas, resumos
 8. Toda conta feita pela redação é identificada no texto ("pela conta da Nevasca"), com os números usados, para o leitor conferir.
 9. Pauta antiga só entra se houver fato ou informação nova, e o texto diz qual é ("o acordo já tinha sido noticiado em 2 de dezembro; nesta sexta, foram divulgados os detalhes do contrato").
 10. Revisão de prévia não é correção. Mudanças feitas antes de a edição ir ao ar não levam nota pública. Depois de publicada, qualquer mudança numa matéria leva nota que começa com "Correção", e o validador (ferramentas/validar_edicao.py) trava a publicação sem ela. "Publicada" quer dizer que a edição já estava na main.
+
+## 11. Pautas da tradição católica romana (regra do Junior, 25/12/2026)
+
+A Nevasca não publica notícias da tradição católica romana (papa, Vaticano, Cúria, missas, documentos da Igreja Católica), em nenhuma seção, breves incluídas. A exceção é a notícia que interfira de fato no contexto reformado ou evangélico: um ataque, uma citação ou um fato com relação direta com ele. Na dúvida, deixe de fora e avise o Junior.
