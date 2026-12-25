@@ -119,3 +119,7 @@ Valem para todos os textos do jornal (matérias, títulos, linhas finas, resumos
 ## 11. Pautas da tradição católica romana (regra do Junior, 25/12/2026)
 
 A Nevasca não publica notícias da tradição católica romana (papa, Vaticano, Cúria, missas, documentos da Igreja Católica), em nenhuma seção, breves incluídas. A exceção é a notícia que interfira de fato no contexto reformado ou evangélico: um ataque, uma citação ou um fato com relação direta com ele. Na dúvida, deixe de fora e avise o Junior.
+
+## 12. Links do podcast nos posts (Junior, 25/12/2026)
+
+Todo post do podcast, no X e no WhatsApp, leva os três links, cada um numa linha com o rótulo: "Spotify: https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL", "YouTube: https://www.youtube.com/@anevascajornal" e "Amazon Music: https://music.amazon.com.br/podcasts/1b37fe37-1554-483f-af5d-a11604e3870d/nevasca-em-10-minutos". Nunca use link de playlist do YouTube. No X, conte os três links no tamanho real; se passar de 280, encurte o texto, nunca os links.
