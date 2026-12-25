@@ -1278,6 +1278,42 @@
       }
     }
   ],
+  "filosofia": [
+    {
+      "secao": "Igreja perseguida",
+      "titulo": "Cristãos da Nigéria chegam ao Natal sob ameaça, três semanas depois do massacre de ao menos 134 fiéis no Advento",
+      "linhaFina": "Ataques no estado de Plateau deixaram mais de 1.950 deslocados; nos EUA, o Senado confirmou Cissie Graham Lynch, neta de Billy Graham, como embaixadora para a liberdade religiosa",
+      "resumo": "Cristãos do estado de Plateau, na Nigéria, passam o Natal com medo de novos ataques. No início do Advento, ao menos 134 pessoas foram mortas em cerca de dez comunidades. Nos Estados Unidos, o Senado confirmou a neta de Billy Graham para cuidar da liberdade religiosa no mundo.",
+      "texto": [
+        "Comunidades cristãs do estado de Plateau, no centro da Nigéria, chegam ao Natal temendo uma nova onda de violência. Entre 2 e 5 de dezembro, na primeira semana do Advento, ataques a cerca de dez comunidades de maioria cristã deixaram ao menos 134 mortos e 155 feridos, segundo relatório conjunto de uma comissão ligada à Igreja, da agência nigeriana de emergências e da Cruz Vermelha local, citado pela Gazeta do Povo.",
+        "Mais de 1.950 pessoas foram deslocadas. Sobreviventes ouvidos pelo jornal nigeriano The Punch relataram crianças e grávidas entre as vítimas e mais de mil construções incendiadas, entre elas locais de culto. Vários relatos atribuem os ataques a milicianos da etnia fulani, em sua maioria muçulmanos.",
+        "## O medo de uma segunda onda",
+        "Em artigo publicado na terça-feira (22) no site americano The Daily Signal, o advogado Sean Nelson, da Alliance Defending Freedom, escreveu que as forças locais tinham sido avisadas e chegaram a repelir a primeira investida, mas não tinham recursos. Segundo ele, cerca de mil agressores dominaram a segurança no segundo dia, os reforços federais levaram cinco dias para chegar e as comunidades se preparam para a possibilidade de novos ataques.",
+        "O governo americano condenou o massacre e cobrou do governo nigeriano proteção aos cristãos e punição dos culpados, segundo a Gazeta. O deputado republicano Chris Smith disse que as autoridades nigerianas podem e devem fazer muito mais. Em 8 de dezembro, o presidente Bola Tinubu sancionou uma lei que permite aos estados criar polícias próprias.",
+        "## Nova embaixadora",
+        "Nos Estados Unidos, o Senado confirmou em 20 de dezembro Cissie Graham Lynch como embaixadora para a liberdade religiosa internacional, cargo que assessora o presidente e o Departamento de Estado sobre perseguição religiosa no exterior, segundo os sites Crosswalk e Charisma. Ela é filha do evangelista Franklin Graham, neta de Billy Graham e trabalhou 16 anos na Samaritan's Purse e na Associação Evangelística Billy Graham.",
+        "Ao comentar a confirmação, ela escreveu que levará para o cargo \"os rostos e as histórias\" das pessoas que conheceu pelo mundo, segundo o Crosswalk. Em outubro de 2025, o governo Trump incluiu a Nigéria na lista americana de países de particular preocupação por violações da liberdade religiosa, segundo a Gazeta."
+      ],
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/mundo/militantes-massacram-mais-de-130-cristaos-na-nigeria-durante-o-advento/"
+        },
+        {
+          "nome": "The Daily Signal",
+          "url": "https://dailysignal.com/2026/12/22/christmas-nigeria-persecuted/"
+        },
+        {
+          "nome": "Crosswalk",
+          "url": "https://www.crosswalk.com/headlines/contributors/milton-quintanilla/franklin-grahams-daughter-cissie-graham-lynch-confirmed-as-us-religious-freedom-ambassador.html"
+        },
+        {
+          "nome": "Charisma",
+          "url": "https://mycharisma.com/news/billy-grahams-granddaughter-now-us-religious-freedom-ambassador-power-of-peoples-prayers/"
+        }
+      ]
+    }
+  ],
   "tecnologia": [
     {
       "secao": "Tecnologia",
