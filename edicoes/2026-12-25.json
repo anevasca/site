@@ -1307,7 +1307,12 @@
           "nome": "Charisma",
           "url": "https://mycharisma.com/news/billy-grahams-granddaughter-now-us-religious-freedom-ambassador-power-of-peoples-prayers/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-25/filosofia-1.jpg",
+        "legenda": "Cristãos nigerianos durante um encontro de igreja, em foto representativa de arquivo.",
+        "credito": "Portas Abertas"
+      }
     }
   ],
   "tecnologia": [
