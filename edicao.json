@@ -684,9 +684,9 @@
       ],
       "imagem": {
         "arquivo": "img/ed-2026-12-26/politica-3.jpg",
-        "legenda": "A escultura A Justiça diante do prédio do Supremo Tribunal Federal, em Brasília, em foto de arquivo.",
-        "credito": "Gustavo Moreno/STF",
-        "origem": "https://anevasca.com.br/img/2026-11-24-politica-4.jpg"
+        "legenda": "Culto num templo da Assembleia de Deus em Alagoas, em foto de arquivo de divulgação.",
+        "credito": "Divulgação/Assembleia de Deus em Alagoas",
+        "origem": "https://adalagoas.com.br"
       }
     },
     {
@@ -935,7 +935,13 @@
           "nome": "Israel Hayom",
           "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22118184"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-26/mundo-2.jpg",
+        "legenda": "O primeiro-ministro Petteri Orpo, à esquerda, e o presidente Alexander Stubb em entrevista coletiva na Embaixada da Finlândia em Washington, em foto de arquivo.",
+        "credito": "Reprodução/Yle",
+        "origem": "https://yle.fi"
+      }
     },
     {
       "secao": "EUA",
@@ -1142,6 +1148,12 @@
           "nome": "La Nación (Paraguai) e ABC Color, com dados da ANNP",
           "url": "https://www.lanacion.com.py/pais/2026/12/21/rio-paraguay-cinco-siglos-de-inundaciones-y-un-record-historico-en-riesgo/"
         }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-26/mundo-4.jpg",
+        "legenda": "Moradores atravessam de barco uma rua alagada no Paraguai, em foto de arquivo de uma enchente anterior.",
+        "credito": "Reprodução/La Prensa (Panamá)",
+        "origem": "https://www.prensa.com"
       }
     }
   ],
@@ -1175,7 +1187,13 @@
           "nome": "CNN Brasil (Reuters)",
           "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/ataque-hacker-com-ia-expoe-dados-de-860-mil-viajantes-na-coreia-do-sul/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-26/tecnologia-1.jpg",
+        "legenda": "Viajantes usam o aplicativo de declaração do Serviço de Alfândega da Coreia do Sul num aeroporto, em foto de arquivo de 2023.",
+        "credito": "Reprodução/Kukmin Ilbo",
+        "origem": "https://www.kmib.co.kr"
+      }
     }
   ],
   "negocios": [
@@ -1233,6 +1251,12 @@
           "nome": "Secex, via Jornal de Brasília e Gazeta do Povo",
           "url": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/brasil-sera-o-maior-exportador-de-sorgo-do-mundo-em-2026-27/"
         }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-26/negocios-1.jpg",
+        "legenda": "Colheita em lavoura de sorgo, em foto de arquivo.",
+        "credito": "Reprodução/Portal do Agronegócio",
+        "origem": "https://www.portaldoagronegocio.com.br"
       }
     }
   ],
@@ -1291,6 +1315,12 @@
           "nome": "Ipsos-Ipec/Estadão, via Terra",
           "url": "https://www.terra.com.br/economia/bets-no-brasil-em-9-graficos-o-que-os-brasileiros-pensam-sobre-a-proibicao-e-o-impacto-das-apostas,9d618c2ddfcb48fbb801dfd149955a3cs8y778ic.html"
         }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-26/marketing-1.jpg",
+        "legenda": "Celular com aplicativo de apostas esportivas, em imagem ilustrativa.",
+        "credito": "Reprodução/Folha BV",
+        "origem": "https://folhabv.com.br"
       }
     }
   ],
@@ -1332,8 +1362,9 @@
       ],
       "imagem": {
         "arquivo": "img/ed-2026-12-26/moda-1.jpg",
-        "legenda": "Modelo apresenta um conjunto preto da Gucci na passarela, em imagem de divulgação de arquivo.",
-        "credito": "Divulgação/Gucci"
+        "legenda": "Francesca Bellettini, presidente e executiva-chefe da Gucci, em retrato de arquivo.",
+        "credito": "Reprodução/L'Utopia Magazine",
+        "origem": "https://lutopiamagazine.com"
       }
     }
   ],
