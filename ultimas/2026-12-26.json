@@ -36,7 +36,13 @@
       }
     ],
     "urgente": false,
-    "grafico": null
+    "grafico": null,
+    "imagem": {
+      "arquivo": "img/ultimas-2026-12-26/live-lula.jpg",
+      "legenda": "O presidente Lula durante a live com André Janones em que anunciou Fátima Bezerra e Gilberto Kassab, neste sábado (26).",
+      "credito": "Reprodução/YouTube (canal de Lula)",
+      "origem": "https://www.youtube.com/watch?v=FD9lRANwsgI"
+    }
   },
   {
     "hora": "15h10",
@@ -70,7 +76,13 @@
       }
     ],
     "urgente": false,
-    "grafico": null
+    "grafico": null,
+    "imagem": {
+      "arquivo": "img/ultimas-2026-12-26/live-lula.jpg",
+      "legenda": "O presidente Lula durante a live deste sábado (26), que abriu com o incêndio em Porto Belo.",
+      "credito": "Reprodução/YouTube (canal de Lula)",
+      "origem": "https://www.youtube.com/watch?v=FD9lRANwsgI"
+    }
   },
   {
     "hora": "15h10",
@@ -134,6 +146,12 @@
         "nome": "MEC/Censo Escolar, via A Gazeta (Folhapress)",
         "url": "https://www.agazeta.com.br/es/cotidiano/abandono-no-ensino-medio-cai-34-apos-pe-de-meia-e-chega-a-menor-nivel-desde-0626"
       }
+    },
+    "imagem": {
+      "arquivo": "img/ultimas-2026-12-26/live-lula.jpg",
+      "legenda": "O presidente Lula durante a live com André Janones neste sábado (26), em que criticou a imprensa.",
+      "credito": "Reprodução/YouTube (canal de Lula)",
+      "origem": "https://www.youtube.com/watch?v=FD9lRANwsgI"
     }
   }
 ]
