@@ -120,10 +120,10 @@
       }
     },
     "imagem": {
-      "arquivo": "img/ed-2026-12-26/manchete.jpg",
-      "legenda": "O presidente Lula durante pronunciamento à nação no Palácio do Planalto, em setembro de 2025, em foto de arquivo.",
+      "arquivo": "img/ed-2026-12-26/manchete-v2.jpg",
+      "legenda": "O presidente Lula durante entrevista, em 10 de setembro de 2026, em foto de arquivo.",
       "credito": "Ricardo Stuckert/Presidência da República",
-      "origem": "https://commons.wikimedia.org/wiki/File:06.09.2025_%E2%80%93_Pronunciamento_%C3%A0_na%C3%A7%C3%A3o.jpg",
+      "origem": "https://commons.wikimedia.org",
       "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
       "rotuloLicenca": "CC BY-SA 4.0"
     }
