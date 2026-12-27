@@ -729,10 +729,9 @@
         }
       ],
       "imagem": {
-        "arquivo": "img/ed-2026-12-27/live-lula.jpg",
-        "legenda": "O presidente Lula durante a live com André Janones, neste sábado (26).",
-        "credito": "Reprodução/YouTube (canal de Lula)",
-        "origem": "https://www.youtube.com/watch?v=FD9lRANwsgI"
+        "arquivo": "img/ed-2026-12-27/politica-5.jpg",
+        "legenda": "Ilustração gerada por IA: estudantes do ensino médio em sala de aula, com um cofrinho sobre a carteira; não mostra uma cena real.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
       },
       "grafico": {
         "tipo": "barras",
