@@ -49,9 +49,15 @@ existe justamente para o jornal nunca atrasar além das 5h.
    mundo, negócios, tecnologia, cultura e games, marketing e publicidade, moda, teologia e
    filosofia). O editorial é lido só pelo resumo, em 2 ou 3 frases.
 5. **Pessoas privadas** (gente comum, vídeos de humor) não viram personagem de matéria.
-6. **Imagens:** nunca gere ou baixe foto de pessoa real. Cite a imagem pelo nome do
-   arquivo em `img/` só se ela já existir; senão deixe o campo de imagem vazio (o site
-   gera um cartão automático com o título).
+6. **Imagens (regra do editor, 26/12/2026):** matérias da edição e de "Últimas notícias"
+   podem e devem ter foto, inclusive de pessoas públicas. Valem: fotos oficiais de uso livre
+   (Agência Brasil, Agência Senado, Câmara, STF, Planalto, Casa Branca, Wikimedia Commons com
+   licença livre), material de divulgação oficial e **print de transmissão pública** (live,
+   pronunciamento, sessão, entrevista coletiva), que equivale a uma foto tirada no local, com
+   crédito "Reprodução/<canal ou emissora>" e legenda dizendo o que mostra e quando. Fotos
+   mandadas pelo editor têm prioridade. Proibido: imagem gerada por IA e foto de agência
+   comercial (Reuters, AP, AFP, Getty, Folhapress, Estadão Conteúdo). Sem foto que sirva,
+   deixe o campo vazio (o site gera um cartão automático com o título).
 7. **Transparência:** o jornal é produzido com ajuda de IA. Matéria sobre a própria
    Anthropic, OpenAI, Google ou Microsoft deve ser ainda mais neutra.
 
