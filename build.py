@@ -534,7 +534,7 @@ def pagina(template, pid, titulo, desc, img, artigo, rotulo, data):
 <script type="application/ld+json">{jsonld}</script>"""
     html_pagina = montar(template, meta, pid)
     linha_fina = f'<p class="fina">{e(deck)}</p>' if deck else ""
-    texto_assinatura = f'<p class="assinatura">{e(autoria or "Da redação")} · {e(data)}</p>'
+    texto_assinatura = f'<p class="assinatura">{e(autoria or ("Apuração própria | Redação A Nevasca" if isinstance(artigo, dict) and artigo.get("exclusivo") else "Da redação"))} · {e(data)}</p>'
     migalha = '<p class="migalha"><a href="/">Capa</a></p>'
     if pid.startswith("coluna-"):
         p = perfil_de(autoria, ler_colunistas())
