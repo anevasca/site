@@ -55,8 +55,11 @@ existe justamente para o jornal nunca atrasar além das 5h.
    licença livre), material de divulgação oficial e **print de transmissão pública** (live,
    pronunciamento, sessão, entrevista coletiva), que equivale a uma foto tirada no local, com
    crédito "Reprodução/<canal ou emissora>" e legenda dizendo o que mostra e quando. Fotos
-   mandadas pelo editor têm prioridade. Proibido: imagem gerada por IA e foto de agência
-   comercial (Reuters, AP, AFP, Getty, Folhapress, Estadão Conteúdo). Sem foto que sirva,
+   mandadas pelo editor têm prioridade. Ilustração gerada por IA é permitida quando
+   identificada na legenda ("Ilustração gerada por IA: ...; não mostra uma cena real") e no
+   crédito ("Imagem gerada por IA (ferramenta)"); ela nunca retrata pessoa real nem simula foto
+   de um fato (decisão do editor, 27/12/2026). Proibido: foto de agência comercial (Reuters,
+   AP, AFP, Getty, Folhapress, Estadão Conteúdo). Sem foto que sirva,
    deixe o campo vazio (o site gera um cartão automático com o título).
 7. **Transparência:** o jornal é produzido com ajuda de IA. Matéria sobre a própria
    Anthropic, OpenAI, Google ou Microsoft deve ser ainda mais neutra.
