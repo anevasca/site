@@ -118,14 +118,15 @@
     }).join("") + '</ul>';
   }
 
+  function SEL(x){ return (x && x.exclusivo) ? '<span class="selo-urg selo-exc" style="display:inline-block;background:var(--azul,#1d3a6e);color:#fff;font-family:var(--sans,sans-serif);font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:2px 6px;margin-right:6px;vertical-align:1px">Apuração própria</span>' : ''; }
   function artigos(ed){
     var pre = "ed-" + ed.data + "-", L = [], m = ed.manchete, e = ed.editorial;
-    L.push({id:pre+"manchete", chave:"manchete", secao:m.secao, titulo:m.titulo, fina:m.linhaFina, resumo:m.resumo, img:m.imagem, video:m.video, graf:m.grafico, texto:m.texto, fontes:m.fontes, pqi:m.porQueImporta, aba:(/^(games|cinema|séries|series|música|musica|livros|cultura|tv|streaming)$/i.test(String(m.secao||"").trim()) ? "cultura" : "politica")});
-    (ed.politica||[]).forEach(function(a,i){ L.push({id:pre+"politica-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, video:a.video, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, pqi:a.porQueImporta, aba:"politica"}); });
-    (ed.destaques||[]).forEach(function(a,i){ L.push({id:pre+"destaque-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, video:a.video, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, pqi:a.porQueImporta, aba:"economia"}); });
-    (ed.mundo||[]).forEach(function(a,i){ L.push({id:pre+"mundo-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, video:a.video, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, pqi:a.porQueImporta, aba:"mundo"}); });
-    (ed.cultura||[]).forEach(function(a,i){ L.push({id:pre+"cultura-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, video:a.video, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, pqi:a.porQueImporta, aba:"cultura"}); });
-    NOVAS.forEach(function(k){ (ed[k]||[]).forEach(function(a,i){ L.push({id:pre+k+"-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, video:a.video, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, pqi:a.porQueImporta, aba:k}); }); });
+    L.push({id:pre+"manchete", chave:"manchete", secao:m.secao, titulo:m.titulo, fina:m.linhaFina, resumo:m.resumo, img:m.imagem, video:m.video, graf:m.grafico, texto:m.texto, fontes:m.fontes, pqi:m.porQueImporta, exclusivo:m.exclusivo, aba:(/^(games|cinema|séries|series|música|musica|livros|cultura|tv|streaming)$/i.test(String(m.secao||"").trim()) ? "cultura" : "politica")});
+    (ed.politica||[]).forEach(function(a,i){ L.push({id:pre+"politica-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, video:a.video, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, pqi:a.porQueImporta, exclusivo:a.exclusivo, aba:"politica"}); });
+    (ed.destaques||[]).forEach(function(a,i){ L.push({id:pre+"destaque-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, video:a.video, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, pqi:a.porQueImporta, exclusivo:a.exclusivo, aba:"economia"}); });
+    (ed.mundo||[]).forEach(function(a,i){ L.push({id:pre+"mundo-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, video:a.video, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, pqi:a.porQueImporta, exclusivo:a.exclusivo, aba:"mundo"}); });
+    (ed.cultura||[]).forEach(function(a,i){ L.push({id:pre+"cultura-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, video:a.video, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, pqi:a.porQueImporta, exclusivo:a.exclusivo, aba:"cultura"}); });
+    NOVAS.forEach(function(k){ (ed[k]||[]).forEach(function(a,i){ L.push({id:pre+k+"-"+(i+1), secao:a.secao, titulo:a.titulo, fina:a.linhaFina, resumo:a.resumo, img:a.imagem, video:a.video, graf:a.grafico, texto:(a.texto&&a.texto.length?a.texto:[a.resumo]), fontes:a.fontes, pqi:a.porQueImporta, exclusivo:a.exclusivo, aba:k}); }); });
     L.push({id:pre+"editorial", chave:"editorial", secao:"Editorial", titulo:e.titulo, texto:e.texto, resumo:e.resumo, fontes:e.fontes, aba:"opiniao", editorial:true});
     return L;
   }
@@ -217,7 +218,7 @@
   }
   function cartao(a, grande){
     var tem = a.img && a.img.arquivo;
-    return '<article class="cartao'+(grande?" grande":"")+(tem?" com-foto":"")+'">'+(tem?chamadaFoto(a.img, a.id):'')+'<p class="kicker'+(a.editorial?"":" azul")+'">'+esc(a.secao)+'</p><h2><a href="#'+a.id+'">'+esc(a.titulo)+'</a></h2>'+
+    return '<article class="cartao'+(grande?" grande":"")+(tem?" com-foto":"")+'">'+(tem?chamadaFoto(a.img, a.id):'')+'<p class="kicker'+(a.editorial?"":" azul")+'">'+SEL(a)+esc(a.secao)+'</p><h2><a href="#'+a.id+'">'+esc(a.titulo)+'</a></h2>'+
       (a.fina?'<p class="fina-c">'+esc(a.fina)+'</p>':'')+'<p>'+esc(grande? a.texto[0] : a.texto[0])+'</p>'+
       '<a class="leia" href="#'+a.id+'">Ler matéria completa →</a>'+fontes(a.fontes)+share(a.id, a.titulo)+'</article>';
   }
@@ -249,7 +250,7 @@
     var lay2 = ed.data >= "2026-12-12";
     var destInner = (ed.destaques||[]).map(function(x, i){
       var id = pre + "destaque-" + (i+1);
-      return '<article class="destaque">'+(x.imagem&&x.imagem.arquivo?'<a href="#'+id+'"><img class="thumb" src="'+esc(x.imagem.arquivo)+'" alt="'+esc(x.imagem.legenda)+'" loading="lazy"></a>':'')+'<p class="kicker azul">'+esc(x.secao)+'</p><h2><a href="#'+id+'">'+esc(x.titulo)+'</a></h2><p>'+esc(x.resumo)+'</p>'+grafico(x.grafico, true)+fontes(x.fontes)+'</article>';
+      return '<article class="destaque">'+(x.imagem&&x.imagem.arquivo?'<a href="#'+id+'"><img class="thumb" src="'+esc(x.imagem.arquivo)+'" alt="'+esc(x.imagem.legenda)+'" loading="lazy"></a>':'')+'<p class="kicker azul">'+SEL(x)+esc(x.secao)+'</p><h2><a href="#'+id+'">'+esc(x.titulo)+'</a></h2><p>'+esc(x.resumo)+'</p>'+grafico(x.grafico, true)+fontes(x.fontes)+'</article>';
     }).join("") + (novo && ed.mundo && ed.mundo.length ? (function(x){
       var id = pre + "mundo-1";
       return '<article class="destaque">'+(x.imagem&&x.imagem.arquivo?'<a href="#'+id+'"><img class="thumb" src="'+esc(x.imagem.arquivo)+'" alt="'+esc(x.imagem.legenda)+'" loading="lazy"></a>':'')+'<p class="kicker azul">Mundo</p><h2><a href="#'+id+'">'+esc(x.titulo)+'</a></h2><p>'+esc(x.resumo)+'</p></article>';
@@ -259,13 +260,13 @@
     if(lay2){
       ARTS = (ed.destaques||[]).map(function(x, i){
         var id = pre + "destaque-" + (i+1);
-        return '<article class="destaque">'+(x.imagem&&x.imagem.arquivo?'<a href="#'+id+'"><img class="thumb" src="'+esc(x.imagem.arquivo)+'" alt="'+esc(x.imagem.legenda)+'" loading="lazy"></a>':'')+'<p class="kicker azul">'+esc(x.secao)+'</p><h2><a href="#'+id+'">'+esc(x.titulo)+'</a></h2><p>'+esc(x.resumo)+'</p>'+grafico(x.grafico, true)+fontes(x.fontes)+'</article>';
+        return '<article class="destaque">'+(x.imagem&&x.imagem.arquivo?'<a href="#'+id+'"><img class="thumb" src="'+esc(x.imagem.arquivo)+'" alt="'+esc(x.imagem.legenda)+'" loading="lazy"></a>':'')+'<p class="kicker azul">'+SEL(x)+esc(x.secao)+'</p><h2><a href="#'+id+'">'+esc(x.titulo)+'</a></h2><p>'+esc(x.resumo)+'</p>'+grafico(x.grafico, true)+fontes(x.fontes)+'</article>';
       });
       if(ed.mundo && ed.mundo.length){ var xm = ed.mundo[0], idm = pre + "mundo-1";
         ARTS.push('<article class="destaque">'+(xm.imagem&&xm.imagem.arquivo?'<a href="#'+idm+'"><img class="thumb" src="'+esc(xm.imagem.arquivo)+'" alt="'+esc(xm.imagem.legenda)+'" loading="lazy"></a>':'')+'<p class="kicker azul">Mundo</p><h2><a href="#'+idm+'">'+esc(xm.titulo)+'</a></h2><p>'+esc(xm.resumo)+'</p></article>'); }
       // capaOrdem (opcional): ordem dos destaques da capa definida na edição, com ids como "mundo-1"
       if(ed.capaOrdem && ed.capaOrdem.length) ARTS = ed.capaOrdem.map(function(c){ return byId[pre+c]; }).filter(Boolean).map(function(x){
-        return '<article class="destaque">'+(x.img&&x.img.arquivo?'<a href="#'+x.id+'"><img class="thumb" src="'+esc(x.img.arquivo)+'" alt="'+esc(x.img.legenda)+'" loading="lazy"></a>':'')+'<p class="kicker azul">'+esc(x.secao)+'</p><h2><a href="#'+x.id+'">'+esc(x.titulo)+'</a></h2><p>'+esc(x.resumo)+'</p>'+grafico(x.graf, true)+fontes(x.fontes)+'</article>'; });
+        return '<article class="destaque">'+(x.img&&x.img.arquivo?'<a href="#'+x.id+'"><img class="thumb" src="'+esc(x.img.arquivo)+'" alt="'+esc(x.img.legenda)+'" loading="lazy"></a>':'')+'<p class="kicker azul">'+SEL(x)+esc(x.secao)+'</p><h2><a href="#'+x.id+'">'+esc(x.titulo)+'</a></h2><p>'+esc(x.resumo)+'</p>'+grafico(x.graf, true)+fontes(x.fontes)+'</article>'; });
       // distribuição: 2 sob o editorial, 2 sob a manchete, o resto sob os colunistas
       destInner = ARTS.slice(0,2).join("") + '<a class="mais-secao" href="'+linkSecao(ed,"economia")+'">Mais em Economia →</a>';
     }
@@ -274,7 +275,7 @@
          '<a class="leia" href="#'+pre+'editorial">Ler o editorial completo →</a></aside>'+(lay2?'<div class="abaixo-editorial">'+destInner+'</div>':'<div id="destaque-coluna"></div>')+'</div>';
     var naCapa = function(c){ return !!(ed.capaOrdem && ed.capaOrdem.indexOf(c) >= 0); };
     h += '<section class="capa">' + (lay2 ? colEd : colDest);
-    h += '<div class="col centro"><article class="manchete"><p class="kicker">'+esc(m.secao)+'</p><h1><a href="#'+pre+'manchete">'+esc(m.titulo)+'</a></h1><p class="fina">'+esc(m.linhaFina)+'</p><p class="assinatura">Da redação · '+esc(ed.dataExtenso)+'</p>'+(m.imagem&&m.imagem.arquivo?'<figure class="foto"><a href="#'+pre+'manchete"><img src="'+esc(m.imagem.arquivo)+'" alt="'+esc(m.imagem.legenda||m.titulo)+'"></a><figcaption>'+esc(m.imagem.legenda||"")+creditoFoto(m.imagem)+'</figcaption></figure>':'')+'<div class="texto">'+
+    h += '<div class="col centro"><article class="manchete"><p class="kicker">'+SEL(m)+esc(m.secao)+'</p><h1><a href="#'+pre+'manchete">'+esc(m.titulo)+'</a></h1><p class="fina">'+esc(m.linhaFina)+'</p><p class="assinatura">Da redação · '+esc(ed.dataExtenso)+'</p>'+(m.imagem&&m.imagem.arquivo?'<figure class="foto"><a href="#'+pre+'manchete"><img src="'+esc(m.imagem.arquivo)+'" alt="'+esc(m.imagem.legenda||m.titulo)+'"></a><figcaption>'+esc(m.imagem.legenda||"")+creditoFoto(m.imagem)+'</figcaption></figure>':'')+'<div class="texto">'+
          ps(m.texto.slice(0,nPar)) + '</div>' + grafico(m.grafico) + (m.texto.length>nPar?'<p class="leia"><a href="#'+pre+'manchete">Leia a matéria completa →</a></p>':'') + fontes(m.fontes) + share(pre+"manchete", m.titulo) + '</article>' + (lay2 && ARTS.length>2 ? '<div class="sob-manchete">'+ARTS.slice(2,4).join("")+'</div>' : '') + '</div>';
     h += (lay2 ? '<div class="col"><div id="colunas-capa"></div>'+(ARTS.length>4?'<div class="sob-colunas">'+ARTS.slice(4).join("")+'</div>':'')+'</div>' : colEd);
     h += '</section>';
@@ -284,7 +285,7 @@
       h += '<section class="secao"><h3><a href="'+linkSecao(ed,"politica")+'">Brasília →</a> <small>Congresso, STF e partidos</small></h3><div class="grade4 n'+Math.min(ed.politica.filter(function(a,i){ return !naCapa("politica-"+(i+1)); }).length,4)+'">' + ed.politica.map(function(a, i){
         var id = pre + "politica-" + (i+1);
         if(naCapa("politica-"+(i+1))) return "";
-        return '<article'+((!a.imagem||!a.imagem.arquivo)?' class="sem-foto"':'')+'>'+chamadaFoto(a.imagem,id)+'<p class="kicker">'+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
+        return '<article'+((!a.imagem||!a.imagem.arquivo)?' class="sem-foto"':'')+'>'+chamadaFoto(a.imagem,id)+'<p class="kicker">'+SEL(a)+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
       }).join("") + '</div></section>';
     }
     h += '<div class="wrap"><div class="anuncio" id="anuncio-1"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2999691612248366" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true"></ins></div></div>';
@@ -293,21 +294,21 @@
       h += '<section class="secao"><h3><a href="'+linkSecao(ed,"mundo")+'">Mundo →</a> <small>O que mexe com o Ocidente</small></h3><div class="grade4 n'+Math.min(mundoRest.filter(function(a,i){ return !naCapa("mundo-"+(i+1+mundoOff)); }).length,4)+'">' + mundoRest.map(function(a, i){
         var id = pre + "mundo-" + (i+1+mundoOff);
         if(naCapa("mundo-"+(i+1+mundoOff))) return "";
-        return '<article'+((!a.imagem||!a.imagem.arquivo)?' class="sem-foto"':'')+'>'+chamadaFoto(a.imagem,id)+'<p class="kicker azul">'+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
+        return '<article'+((!a.imagem||!a.imagem.arquivo)?' class="sem-foto"':'')+'>'+chamadaFoto(a.imagem,id)+'<p class="kicker azul">'+SEL(a)+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
       }).join("") + '</div></section>';
       h += '<div class="wrap"><div class="anuncio" id="anuncio-2"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2999691612248366" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true"></ins></div></div>';
     }
     if(ed.cultura && ed.cultura.length){
       h += '<section class="secao"><h3><a href="'+linkSecao(ed,"cultura")+'">Cultura &amp; Games →</a> <small>Games, filmes, séries, música e livros</small></h3><div class="grade4 n'+Math.min(ed.cultura.length,4)+'">' + ed.cultura.map(function(a, i){
         var id = pre + "cultura-" + (i+1);
-        return '<article>'+(a.imagem&&a.imagem.arquivo?'<a href="#'+id+'"><img class="thumb" src="'+esc(a.imagem.arquivo)+'" alt="" loading="lazy"></a>':'')+'<p class="kicker azul">'+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
+        return '<article>'+(a.imagem&&a.imagem.arquivo?'<a href="#'+id+'"><img class="thumb" src="'+esc(a.imagem.arquivo)+'" alt="" loading="lazy"></a>':'')+'<p class="kicker azul">'+SEL(a)+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
       }).join("") + '</div></section>';
     }
     NOVAS.forEach(function(k){
       if(!(ed[k] && ed[k].length)) return;
       h += '<section class="secao"><h3><a href="'+linkSecao(ed,k)+'">'+esc(SECOES[k].nome).replace("&amp;amp;","&amp;")+' →</a> <small>'+esc(SECOES[k].sub)+'</small></h3><div class="grade4 n'+Math.min(ed[k].length,4)+'">' + ed[k].map(function(a, i){
         var id = pre + k + "-" + (i+1);
-        return '<article>'+(a.imagem&&a.imagem.arquivo?'<a href="#'+id+'"><img class="thumb" src="'+esc(a.imagem.arquivo)+'" alt="" loading="lazy"></a>':'')+'<p class="kicker azul">'+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
+        return '<article>'+(a.imagem&&a.imagem.arquivo?'<a href="#'+id+'"><img class="thumb" src="'+esc(a.imagem.arquivo)+'" alt="" loading="lazy"></a>':'')+'<p class="kicker azul">'+SEL(a)+esc(a.secao)+'</p><h4><a href="#'+id+'">'+esc(a.titulo)+'</a></h4><p>'+esc(a.resumo)+'</p></article>';
       }).join("") + '</div></section>';
     });
     h += contextoHTML(ed);
@@ -419,7 +420,7 @@
     setMeta(a.titulo + " — A Nevasca", a.fina || a.resumo || a.titulo);
     var h = aviso(ed) + '<article class="artigo-pag'+(a.editorial?" editorial-pag":"")+'">';
     h += '<p class="migalha"><a href="'+linkCapa(ed)+'">Capa</a> › <a href="'+linkSecao(ed,a.aba)+'">'+SECOES[a.aba].nome+'</a></p>';
-    h += a.editorial ? '<div class="selo"><span>Editorial</span><em>Opinião do jornal</em></div>' : '<p class="kicker">'+esc(a.secao)+'</p>';
+    h += a.editorial ? '<div class="selo"><span>Editorial</span><em>Opinião do jornal</em></div>' : '<p class="kicker">'+SEL(a)+esc(a.secao)+'</p>';
     h += '<h1>'+esc(a.titulo)+'</h1>' + (a.fina ? '<p class="fina">'+esc(a.fina)+'</p>' : '');
     h += '<p class="assinatura">'+(a.editorial?"Editorial":"Da redação")+' · '+esc(ed.dataExtenso)+(a.hora?' · Publicado às '+esc(a.hora):'')+'<span id="leituras-mat"></span></p>';
     if(a.img && a.img.arquivo) h += '<figure class="foto"><img src="'+esc(a.img.arquivo)+'" alt="'+esc(a.img.legenda||a.titulo)+'" loading="lazy"><figcaption>'+esc(a.img.legenda||"")+creditoFoto(a.img)+'</figcaption></figure>';

@@ -15,6 +15,13 @@ e = lambda s: html.escape(str(s or ""), quote=True)
 _ROTULO_FALA = re.compile(r"^(Junior Neves|Reverendo Jeferson):\s")
 
 
+
+def selo_exc(artigo):
+    """Selo de apuração própria (campo "exclusivo": true na matéria)."""
+    if isinstance(artigo, dict) and artigo.get("exclusivo"):
+        return '<span class="selo-urg selo-exc" style="display:inline-block;background:var(--azul,#1d3a6e);color:#fff;font-family:var(--sans,sans-serif);font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:2px 6px;margin-right:6px;vertical-align:1px">Apuração própria</span>'
+    return ""
+
 def par(texto):
     """Parágrafo em HTML; em entrevistas, o nome de quem fala vai em negrito."""
     m = _ROTULO_FALA.match(str(texto or ""))
@@ -530,7 +537,7 @@ def pagina(template, pid, titulo, desc, img, artigo, rotulo, data):
     else:
         assinatura = texto_assinatura
     conteudo = (f'<article class="artigo-pag">{migalha}'
-                f'<p class="kicker">{e(rotulo)}</p><h1>{e(titulo)}</h1>{linha_fina}'
+                f'<p class="kicker">{selo_exc(artigo)}{e(rotulo)}</p><h1>{e(titulo)}</h1>{linha_fina}'
                 f'{assinatura}'
                 f'{figura(artigo.get("imagem"))}<div class="corpo">{corpo(artigo)}</div>{video(artigo.get("video"))}{relacionadas(artigo, pid)}</article>')
     if pid.startswith("coluna-"):
@@ -772,19 +779,19 @@ def capa_estatica(ed):
         link = f'<a href="/m/{e(pid)}.html">{e(titulo)}</a>'
         if pid.endswith("-manchete"):
             texto = "".join(f'<p>{e(p)}</p>' for p in artigo["texto"][:3])
-            centro = (f'<article class="manchete"><p class="kicker">{e(artigo.get("secao"))}</p>'
+            centro = (f'<article class="manchete"><p class="kicker">{selo_exc(artigo)}{e(artigo.get("secao"))}</p>'
                       f'<h1>{link}</h1><p class="fina">{e(desc)}</p>{figura(artigo.get("imagem"))}'
                       f'<div class="texto">{texto}</div></article>')
         elif pid.endswith("-editorial"):
             editorial = (f'<aside class="editorial"><div class="selo"><span>Editorial</span>'
                          f'<em>Opinião do jornal</em></div><h2>{link}</h2><p>{e(desc)}</p></aside>')
         elif "-destaque-" in pid:
-            esquerda.append(f'<article class="destaque"><p class="kicker azul">{e(artigo.get("secao"))}</p>'
+            esquerda.append(f'<article class="destaque"><p class="kicker azul">{selo_exc(artigo)}{e(artigo.get("secao"))}</p>'
                             f'<h2>{link}</h2><p>{e(desc)}</p></article>')
         else:
             grupo = next((n for k, n in NOVAS_SECOES if f"-{k}-" in pid), None) or (
                 "Política" if "-politica-" in pid else "Mundo" if "-mundo-" in pid else "Cultura & Games")
-            grupos[grupo].append(f'<article><p class="kicker azul">{e(artigo.get("secao"))}</p>'
+            grupos[grupo].append(f'<article><p class="kicker azul">{selo_exc(artigo)}{e(artigo.get("secao"))}</p>'
                                  f'<h4>{link}</h4><p>{e(desc)}</p></article>')
     _ANUNCIO = ('<div class="wrap"><div class="anuncio">'
                 '<ins class="adsbygoogle" style="display:block"'
