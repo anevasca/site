@@ -1173,6 +1173,23 @@
           "nome": "O Tempo",
           "url": "https://www.otempo.com.br/opiniao/rangel-querino/2026/12/26/em-carta-aberta-roupa-nova-anuncia-fim-do-grupo-e-deixa-fas-chocados-momento-de-parar"
         }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-27/cultura-1.jpg",
+        "legenda": "Os integrantes do Roupa Nova, de costas para a câmera, diante do público, na arte da carta aberta em que a banda anunciou o fim da carreira.",
+        "credito": "Divulgação/Roupa Nova"
+      },
+      "ilustracoes": [
+        {
+          "apos": 1,
+          "fotos": [
+            {
+              "arquivo": "img/ed-2026-12-27/cultura-1-carta.jpg",
+              "legenda": "A carta aberta em que o Roupa Nova anunciou que vai encerrar a carreira nos palcos.",
+              "credito": "Divulgação/Roupa Nova"
+            }
+          ]
+        }
       ]
     }
   ],
