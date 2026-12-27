@@ -447,6 +447,7 @@
       h += ps(a.texto);
     }
     h += '</div>';
+    if(a.video && /^https:\/\/www\.facebook\.com\//.test(a.video.facebookUrl||"")) h += '<figure class="video"><div class="video-quadro"'+(a.video.vertical?' style="aspect-ratio:9/16;max-width:360px;margin:0 auto;padding:0;height:auto"':'')+'><iframe src="https://www.facebook.com/plugins/video.php?href='+encodeURIComponent(a.video.facebookUrl)+'&show_text=false" title="'+esc(a.video.legenda||a.titulo)+'" loading="lazy" style="border:0;width:100%;height:100%" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div><figcaption>'+esc(a.video.legenda||"")+(a.video.credito?' <span>'+esc(a.video.credito)+'</span>':'')+'</figcaption></figure>';
     if(a.video && /^[A-Za-z0-9_-]{11}$/.test(a.video.youtubeId||"")) h += '<figure class="video"><div class="video-quadro"><iframe src="https://www.youtube-nocookie.com/embed/'+a.video.youtubeId+'" title="'+esc(a.video.legenda||a.titulo)+'" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>'+esc(a.video.legenda||"")+(a.video.credito?' <span>'+esc(a.video.credito)+'</span>':'')+'</figcaption></figure>';
     if(a.editorial) h += '<p class="nota">Este texto expressa a posição editorial de A Nevasca.</p>';
     if(a.pqi) h += '<aside class="pqi"><h2>Não entendeu a matéria? A Nevasca explica</h2><p>'+esc(a.pqi)+'</p></aside>';

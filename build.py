@@ -318,6 +318,16 @@ def figura(foto):
 def video(v):
     """Player do YouTube (youtube-nocookie) para matéria com campo opcional "video"."""
     import re
+    if v and re.match(r"https://www\.facebook\.com/", v.get("facebookUrl") or ""):
+        from urllib.parse import quote
+        estilo = ' style="aspect-ratio:9/16;max-width:360px;margin:0 auto;padding:0;height:auto"' if v.get("vertical") else ""
+        legenda = e(v.get("legenda"))
+        credito = e(v.get("credito"))
+        return (f'<figure class="video"><div class="video-quadro"{estilo}><iframe '
+                f'src="https://www.facebook.com/plugins/video.php?href={quote(v["facebookUrl"], safe="")}&amp;show_text=false" '
+                f'title="{legenda}" loading="lazy" style="border:0;width:100%;height:100%" '
+                'allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>'
+                f'<figcaption>{legenda}{(" <span>" + credito + "</span>") if credito else ""}</figcaption></figure>')
     if not v or not re.fullmatch(r"[A-Za-z0-9_-]{11}", v.get("youtubeId") or ""):
         return ""
     legenda = e(v.get("legenda"))

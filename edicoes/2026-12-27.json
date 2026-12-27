@@ -938,7 +938,13 @@
             }
           ]
         }
-      ]
+      ],
+      "video": {
+        "facebookUrl": "https://www.facebook.com/InfoMoney/videos/news-02_verticalmp4/1646580130554764/",
+        "vertical": true,
+        "legenda": "Vídeo gravado por passageiro de cruzeiro mostra o navio de guerra americano perto da costa de Cuba.",
+        "credito": "Vídeo: InfoMoney/Facebook"
+      }
     },
     {
       "secao": "Bolívia",
