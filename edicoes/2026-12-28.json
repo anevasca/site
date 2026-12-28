@@ -239,6 +239,12 @@
           "nome": "ONS, via O Povo (Agência Estado)",
           "url": "https://www.opovo.com.br/noticias/economia/2026/12/24/consumo-de-energia-deve-crescer-81-em-todo-pais-na-proxima-semana-preve-ons.html"
         }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-28/destaque-1.jpg",
+        "legenda": "Eletricistas trabalham na rede de distribuição de energia, em foto de arquivo.",
+        "credito": "Agência Brasil",
+        "origem": "Enviada pelo editor"
       }
     },
     {
@@ -285,7 +291,13 @@
           "nome": "A Crítica (Campo Grande)",
           "url": "https://acritica.net/economia/pl-3951-proibe-dinheiro-vivo-compra-imoveis-camara-comissoes/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-28/destaque-2.jpg",
+        "legenda": "Cédulas de 100 reais, em foto de arquivo.",
+        "credito": "Agência Brasil",
+        "origem": "Enviada pelo editor"
+      }
     },
     {
       "secao": "China",
@@ -1100,7 +1112,13 @@
           "nome": "Gazeta do Povo (Agência EFE, com informações da Caixin)",
           "url": "https://www.gazetadopovo.com.br/economia/hackers-usam-ia-para-atacar-contas-de-mais-de-50-empresas-de-pagamento-na-china/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-28/tecnologia-1.jpg",
+        "legenda": "Corredor de servidores num centro de dados, em foto de arquivo.",
+        "credito": "Wikimedia Commons",
+        "origem": "Enviada pelo editor"
+      }
     }
   ],
   "negocios": [
@@ -1130,7 +1148,13 @@
           "nome": "Passageiro de Primeira",
           "url": "https://passageirodeprimeira.com/azul-conecta-tera-voos-ineditos-para-angra-dos-reis-a-partir-de-sp-bh-rj/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-28/negocios-1.jpg",
+        "legenda": "Aviões de pequeno porte no pátio do Aeroporto Campo de Marte, na zona norte de São Paulo, em foto de arquivo.",
+        "credito": "Divulgação/PAX Aeroportos",
+        "origem": "Enviada pelo editor"
+      }
     }
   ],
   "marketing": [
@@ -1160,7 +1184,13 @@
           "nome": "Mercado & Consumo",
           "url": "https://mercadoeconsumo.com.br/06/11/2026/mc-capital/allos-tem-lucro-liquido-de-r-2736-milhoes-no-3o-trimestre-salto-de-151-em-um-ano/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-28/marketing-1.jpg",
+        "legenda": "Túnel de painéis de LED da helloo num shopping, em imagem de divulgação.",
+        "credito": "Divulgação/helloo",
+        "origem": "Enviada pelo editor"
+      }
     }
   ],
   "moda": [],
