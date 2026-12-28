@@ -128,10 +128,23 @@
     ],
     "imagem": {
       "arquivo": "img/ed-2026-12-28/manchete.jpg",
-      "legenda": "Lelê Villar com a camisa da seleção brasileira de futebol de areia, em foto de arquivo.",
-      "credito": "Divulgação/BSWW",
-      "origem": "https://beachsoccer.com/player/leticia-villar-pais/results"
-    }
+      "legenda": "Sergey Cherkasov, que vivia no Brasil com a identidade falsa de Victor Muller Ferreira, em foto do sistema penitenciário federal, em foto de arquivo.",
+      "credito": "Divulgação/Depen",
+      "origem": "https://pt.wikipedia.org/wiki/Sergey_Vladimirovich_Cherkasov"
+    },
+    "ilustracoes": [
+      {
+        "apos": 5,
+        "fotos": [
+          {
+            "arquivo": "img/ed-2026-12-28/manchete-lele.jpg",
+            "legenda": "Lelê Villar com a camisa da seleção brasileira de futebol de areia, em foto de arquivo.",
+            "credito": "Divulgação/BSWW",
+            "origem": "https://beachsoccer.com/player/leticia-villar-pais/results"
+          }
+        ]
+      }
+    ]
   },
   "editorial": {
     "secao": "Editorial",
