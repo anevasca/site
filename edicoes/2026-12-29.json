@@ -1,0 +1,962 @@
+{
+  "data": "2026-12-29",
+  "dataExtenso": "Terça-feira, 29 de dezembro de 2026",
+  "numero": 42,
+  "indicadores": [
+    {
+      "rotulo": "Dólar",
+      "valor": "R$ 5,68",
+      "nota": "Fechamento de segunda (28/12), alta de 0,02%, num dia em que a moeda chegou a subir pela manhã com o ataque a Cuba (Metrópoles e CNN Brasil)"
+    },
+    {
+      "rotulo": "Ibovespa",
+      "valor": "166.997 pontos",
+      "nota": "Fechamento de segunda (28/12): 166.996,88 pontos, praticamente estável, com variação de 0,01% (Metrópoles)"
+    },
+    {
+      "rotulo": "IPCA de 2026 (Focus)",
+      "valor": "5,21%",
+      "nota": "Projeção do mercado no último Boletim Focus do ano, divulgado em 28/12, acima do teto da meta, de 4,5% (IstoÉ Dinheiro e Agência Brasil)"
+    },
+    {
+      "rotulo": "Dívida bruta em 2031",
+      "valor": "92,1% do PIB",
+      "nota": "Pico projetado pelo Tesouro Nacional no Relatório de Projeções Fiscais de 28/12; em junho, o pico previsto era de 87,9% em 2029 (Times Brasil e Estadão Conteúdo)"
+    }
+  ],
+  "manchete": {
+    "secao": "Brasil e Cuba",
+    "titulo": "Lula condena ataque dos EUA a Cuba e prepara carta à ONU; Motta também condena, e o PL comemora",
+    "linhaFina": "Itamaraty fala em \"flagrante violação\" do direito internacional, e Amorim anuncia carta aberta ao Conselho de Segurança; deputados e senadores do PL veem no bombardeio uma chance de libertar a ilha",
+    "resumo": "O governo Lula condenou o bombardeio americano a Havana e prepara uma carta aberta ao Conselho de Segurança da ONU. O presidente da Câmara, Hugo Motta, também chamou o ataque de injustificado. Deputados e senadores do PL comemoraram e acusaram o Planalto de defender a ditadura cubana.",
+    "texto": [
+      "O governo Lula condenou nesta segunda-feira (28) o bombardeio americano a Havana e prepara uma carta ao Conselho de Segurança da ONU. Em nota, o Itamaraty chamou o ataque de \"flagrante violação do direito internacional e da Carta das Nações Unidas\". A reação dividiu Brasília: o presidente da Câmara, Hugo Motta (Republicanos-PB), também condenou a ofensiva, enquanto deputados e senadores do PL comemoraram e acusaram o Planalto de proteger a ditadura cubana.",
+      "O ataque foi feito na madrugada por quatro caças F-35 americanos contra um estaleiro naval no porto de Havana, segundo militares dos EUA ouvidos pelo site USNI News. O presidente Donald Trump disse que o objetivo era eliminar o programa cubano de drones e mísseis e ameaçou um ataque \"muito mais poderoso\" se Cuba reagir. O governo cubano relatou um ferido e rompeu relações diplomáticas com Washington. Segundo a Al Jazeera, é a segunda intervenção militar americana na América Latina neste ano, depois da captura do venezuelano Nicolás Maduro, em 3 de janeiro.",
+      "A nota do Itamaraty rejeita \"qualquer tentativa de ingerência em assuntos internos mediante o uso ou a ameaça do uso da força\", manifesta preocupação com as consequências humanitárias e pede o fim imediato das hostilidades. O texto também cobra o \"imediato levantamento do bloqueio econômico, comercial e financeiro contra Cuba\" e descreve a América Latina como \"zona de paz\". Depois da nota, Lula reuniu o assessor especial Celso Amorim e o embaixador Audo Faleiro, escolhido para chefiar o Itamaraty a partir de janeiro.",
+      "## A carta ao Conselho de Segurança",
+      "Em entrevista à GloboNews, reproduzida pelo InfoMoney, Amorim disse que Lula vai divulgar uma carta aberta aos membros do Conselho de Segurança com uma \"conclamação\" contra o ataque. Segundo a CNN Brasil, o governo avalia ainda pedir uma reunião de emergência do conselho, o que até a noite de segunda não estava confirmado. Lula também telefonou para o presidente do Uruguai, Yamandú Orsi, que preside a Celac, a comunidade dos países latino-americanos e caribenhos; Amorim chamou a ligação de \"um início de articulação internacional\".",
+      "Na mesma entrevista, Amorim afirmou que Cuba não teria condições de ameaçar os Estados Unidos, por causa da fragilidade econômica e militar que atribuiu às sanções americanas, e criticou o que a Casa Branca chama de \"Doutrina Donroe\", uma referência à Doutrina Monroe. Para ele, a escolha do momento tem relação com a troca de comando no Congresso americano, que passa a ter maioria democrata nas duas Casas em janeiro.",
+      "Ministros e dirigentes do PT seguiram a mesma linha. \"Atacar Cuba é atacar a soberania de toda a América Latina\", escreveu o ministro das Relações Institucionais, José Guimarães. Gleisi Hoffmann, anunciada para o Ministério do Desenvolvimento Social, falou em \"total repúdio\". O presidente do PT, Edinho Silva, chamou o ataque de \"criminoso\", e a bancada do partido na Câmara pediu reação da Celac. A ex-ministra Marina Silva (Rede) disse que nenhuma crítica ao governo cubano dá ao presidente americano \"o direito de atacar\".",
+      "## Motta fica com a diplomacia; o PL, com Trump",
+      "Também em nota, Motta classificou os ataques como \"injustificados e condenáveis\" e disse que eles \"contrariam tratados internacionais e ferem os princípios da Carta das Nações Unidas\". O presidente da Câmara defendeu a soberania de Cuba, afirmou confiar na diplomacia brasileira para ajudar a encerrar as hostilidades e repetiu que América Latina e Caribe devem continuar uma zona de paz.",
+      "No PL, a leitura foi oposta. O líder do partido na Câmara, Sóstenes Cavalcante (RJ), escreveu que \"a história prova que ajuda externa pode ajudar na libertação e democratização de um povo\" e disse que Lula é \"rápido para defender os tiranos\", segundo a Gazeta do Povo. Nikolas Ferreira (MG) ironizou: \"O exército do Lula vai deixar Cuba na mão?\". A deputada Carol De Toni (SC) publicou \"A liberdade está próxima!\", e o senador Jorge Seif (SC) compartilhou vídeo de cubanos comemorando em Miami. O senador Magno Malta (ES) divulgou um vídeo antigo em que Lula escreve \"Viva Fidel\". O ex-deputado Eduardo Bolsonaro, que teve o mandato cassado, também comemorou nas redes.",
+      "O deputado Luiz Philippe de Orléans e Bragança (PL-SP), que preside a Comissão de Relações Exteriores e de Defesa Nacional da Câmara, disse à Revista Oeste que a operação expõe a falência da política externa de Lula. \"O Brasil apostou seu capital diplomático na sobrevivência de regimes que estão perdendo relevância geopolítica\", escreveu no X. Do outro lado, o deputado André Janones (Rede-MG) respondeu à provocação de Nikolas: \"O Exército do Lula é um exército de paz\".",
+      "A proximidade de Lula com Havana é antiga. A Oeste lembra que ele se aproximou de Fidel Castro em 1985, ainda como dirigente sindical, assinou 12 acordos de cooperação com Cuba no primeiro mandato e, no terceiro, criticou o embargo americano na cúpula do G77 em Havana, quando também defendeu tirar Cuba da lista americana de países que patrocinam o terrorismo.",
+      "## O que vem agora",
+      "Cuba pediu sessões extraordinárias do Conselho de Segurança e da Assembleia Geral da ONU, segundo o chanceler Bruno Rodríguez. A carta de Lula deve sair nos próximos dias, e Faleiro assume o Itamaraty em janeiro, mesmo mês em que Lula toma posse para o quarto mandato, no dia 5. Em Washington, o secretário de Estado, Marco Rubio, deve explicar o ataque à Comissão de Relações Exteriores do Senado americano em 27 de janeiro. Trump disse que \"Cuba será livre\" e que os Estados Unidos podem \"ir até o fim\"."
+    ],
+    "porQueImporta": "Traduzindo: os Estados Unidos bombardearam um país do continente, e o Brasil tomou posição. É fato que o ataque aconteceu, que o governo Lula o condenou e prepara uma carta à ONU, e que o PL comemorou. Ainda é dúvida se Trump fará novos ataques e como Washington vai receber a carta de Lula. Para o brasileiro, está em jogo o tom da relação do quarto mandato com o governo Trump, que já usou a força duas vezes na região neste ano, e o lugar do Brasil num continente dividido.",
+    "fontes": [
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/direita-brasileira-celebra-ataque-dos-eua-a-ditadura-cubana-e-critica-reacao-do-governo-lula/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/motta-defende-soberania-da-ditadura-cubana-apos-ofensiva-dos-eua/"
+      },
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/luiz-philippe-operacao-em-cuba-expoe-a-falencia-da-politica-externa-de-lula/"
+      },
+      {
+        "nome": "InfoMoney (Estadão Conteúdo)",
+        "url": "https://www.infomoney.com.br/politica/lula-divulgara-carta-aberta-a-conselho-de-seguranca-da-onu-sobre-ataque-a-cuba/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/lula-pretende-mandar-carta-ao-conselho-da-onu-sobre-ataques-dos-eua-a-cuba/"
+      },
+      {
+        "nome": "O Tempo",
+        "url": "https://www.otempo.com.br/politica/governo/2026/12/28/governo-lula-condena-ataque-dos-eua-a-cuba-flagrante-violacao-do-direito-internacional"
+      },
+      {
+        "nome": "ND Mais",
+        "url": "https://ndmais.com.br/politica/motta-condena-ataque-dos-eua-a-cuba-nesta-segunda-28/"
+      },
+      {
+        "nome": "Alagoas 24 Horas (com g1)",
+        "url": "https://www.alagoas24horas.com.br/1783308/aliados-de-bolsonaro-celebram-ataque-a-cuba-ministros-de-lula-e-liderancas-da-esquerda-criticam-veja-reacoes/"
+      },
+      {
+        "nome": "USNI News",
+        "url": "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say"
+      },
+      {
+        "nome": "RTP",
+        "url": "https://www.rtp.pt/noticias/mundo/cuba-anuncia-rotura-de-relacoes-diplomaticas-com-os-eua_e1788000"
+      },
+      {
+        "nome": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+      }
+    ],
+    "imagem": {
+      "arquivo": "img/ed-2026-12-29/manchete.jpg",
+      "legenda": "O presidente Lula durante entrevista, em 10 de setembro de 2026, em foto de arquivo.",
+      "credito": "Ricardo Stuckert/Presidência da República",
+      "origem": "https://commons.wikimedia.org",
+      "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rotuloLicenca": "CC BY-SA 4.0"
+    }
+  },
+  "editorial": {
+    "secao": "Editorial",
+    "linhaFina": "Opinião",
+    "titulo": "[Aguardando o editorial do Junior]",
+    "resumo": "Opinião",
+    "texto": [
+      "Falta o texto do editorial do Junior para esta edição."
+    ]
+  },
+  "destaques": [
+    {
+      "secao": "Contas públicas",
+      "titulo": "Tesouro passa a projetar pico da dívida em 2031, a 92,1% do PIB, e aponta os juros como causa",
+      "linhaFina": "Relatório projeta dívida bruta de 83,8% do PIB neste ano e queda só a partir de 2032; estimativa subiu em média 4 pontos em relação a junho",
+      "resumo": "O Tesouro Nacional piorou a projeção para a dívida pública. A dívida bruta deve chegar a 92,1% do PIB em 2031, e não mais ter o pico em 2029. O principal motivo, segundo o relatório, são os juros altos.",
+      "texto": [
+        "O Tesouro Nacional projeta que a dívida bruta do governo geral chegue a 92,1% do PIB em 2031. O pico previsto antes era em 2029. Os números estão na nona edição do Relatório de Projeções Fiscais, divulgada nesta segunda-feira (28). A dívida só começaria a cair em 2032 e terminaria 2036 em 88% do PIB, ainda acima do nível atual.",
+        "Na edição de junho, o Tesouro previa pico de 87,9% do PIB em 2029 e queda até 83,1% em 2036, segundo o Estadão Conteúdo, publicado pelo Terra. A diferença entre os dois relatórios chega, portanto, a 4,9 pontos em 2036, pela conta da Nevasca (88% menos 83,1%).",
+        "A dívida bruta do governo geral, conhecida pela sigla DBGG, soma o que União, estados e municípios devem. Para 2026, o Tesouro estima 83,8% do PIB, ante 83,5% previstos em junho e alta de 5,6 pontos percentuais sobre 2025. Em média, as projeções ficaram 4 pontos do PIB acima das da edição de junho, segundo o Times Brasil.",
+        "## Juros pesam mais que o resto",
+        "O relatório aponta o nível dos juros nominais como causa principal da piora. Segundo o Estadão Conteúdo, publicado pelo Canal Rural, só a troca da projeção de juros básicos de junho pela de dezembro acrescenta 4 pontos à dívida até 2036. O cenário do Tesouro considera despesa com juros de 7,5% do PIB por ano. A taxa Selic foi mantida em 13,75% ao ano pelo Copom em 9 de dezembro. O relatório afirma que os juros \"seguem pressionando a dívida nos anos seguintes\" e que a expectativa de primários positivos e de queda da conta de juros em relação ao PIB será \"determinante\" para a dívida recuar no médio prazo.",
+        "O documento diz que a nova grade de parâmetros traz crescimento um pouco mais favorável, mas inflação e juros menos benignos. Os gastos obrigatórios sujeitos ao limite de despesas crescem, em média, 2,8% ao ano acima da inflação, enquanto os discricionários, que incluem investimentos e custeio da máquina, caem 3% ao ano em termos reais.",
+        "## O tamanho do esforço",
+        "Para 2026, o Tesouro projeta déficit primário de 0,6% do PIB no governo central, ou seja, gasto maior que a arrecadação antes do pagamento de juros. O relatório calcula que, para estabilizar a dívida já neste ano, seria preciso um superávit de 5,1% do PIB. Para 2027, o esforço exigido seria de 4,1% do PIB, segundo o Estadão Conteúdo.",
+        "O cenário de referência supõe que o governo cumpra as metas fiscais da Lei de Diretrizes Orçamentárias de 2027, sem contar as despesas que ficam fora da apuração, e faça um esforço adicional médio de 1% do PIB ao ano entre 2027 e 2036. Na edição anterior, esse esforço era de 1,2%. Com isso, o governo central sairia do déficit de 0,6% em 2026 para um superávit de 1,5% em 2036.",
+        "Pelas projeções, a receita líquida do governo central passa de 19,1% do PIB em 2026 para 20,1% entre 2030 e 2032 e recua a 18,5% em 2036. A despesa primária cai de 19,7% para 17% do PIB no mesmo período. O relatório também incorpora os efeitos da reforma tributária, como a Contribuição sobre Bens e Serviços (CBS) e o Imposto Seletivo.",
+        "## Cenários mais duros",
+        "Quando o Tesouro usa as projeções do mercado financeiro colhidas pelo Banco Central no Boletim Focus, a dívida não para de subir até 2035 e chega a 114,7% do PIB, informou o Estadão Conteúdo. Num cenário de choque negativo, a dívida termina o período em 106,4% do PIB. Num cenário favorável, com primário maior, juros menores e PIB mais forte, o pico viria em 2028 e a dívida cairia a 71,9% em 2036.",
+        "A Instituição Fiscal Independente (IFI), órgão do Senado que acompanha as contas públicas, tem números mais pessimistas: dívida de 93,7% do PIB em 2030 e 109,7% em 2037, segundo o Estadão Conteúdo. O Tesouro informou que o relatório não incorporou o efeito do pacote fiscal aprovado pelo Congresso, porque o texto foi fechado antes da aprovação.",
+        "As projeções foram feitas a partir do relatório de avaliação de receitas e despesas do quinto bimestre e do cenário macroeconômico de novembro da Secretaria de Política Econômica do Ministério da Fazenda. A pasta muda de comando em janeiro, quando assume o futuro ministro Luiz Carlos Trabuco, que já anunciou o economista Felipe Salto para o Tesouro Nacional, segundo o InvestNews."
+      ],
+      "porQueImporta": "Traduzindo: o governo deve cada vez mais, e os juros que paga sobre essa dívida são o principal motor da alta. É fato que a projeção piorou e que o pico ficou para 2031. É dúvida se o próximo governo fará o ajuste que o próprio Tesouro diz ser necessário. Para o leitor, dívida alta costuma significar juros altos por mais tempo, crédito caro e menos espaço no Orçamento para serviços.",
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Dívida bruta do governo geral",
+        "subtitulo": "Projeção do Tesouro, em % do PIB",
+        "prefixo": "",
+        "sufixo": "%",
+        "casas": 1,
+        "dados": [
+          {
+            "rotulo": "2026",
+            "valor": 83.8
+          },
+          {
+            "rotulo": "2031 (pico)",
+            "valor": 92.1,
+            "destaque": true
+          },
+          {
+            "rotulo": "2036",
+            "valor": 88.0
+          }
+        ],
+        "fonte": {
+          "nome": "Tesouro Nacional, via Times Brasil",
+          "url": "https://timesbrasil.com.br/brasil/tesouro-projeta-alta-da-divida-publica-para-921-do-pib-em-2031-com-recuo-para-88-em-2036/"
+        }
+      },
+      "fontes": [
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/brasil/tesouro-projeta-alta-da-divida-publica-para-921-do-pib-em-2031-com-recuo-para-88-em-2036/"
+        },
+        {
+          "nome": "Canal Rural (Estadão Conteúdo)",
+          "url": "https://www.canalrural.com.br/economia/tesouro-adia-para-2031-pico-da-divida-bruta-e-projeta-dbgg-em-921-do-pib/"
+        },
+        {
+          "nome": "Terra (Estadão Conteúdo)",
+          "url": "https://www.terra.com.br/economia/tesouro-piora-projecoes-para-divida-publica-e-ve-trajetoria-de-alta-ate-2031,146f7a5acddda41b4b1ac201189c29aec9c8nj6m.html"
+        },
+        {
+          "nome": "InvestNews",
+          "url": "https://investnews.com.br/economia/trabuco-lula-nomes-fazenda-cotados/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-29/destaque-1.jpg",
+        "legenda": "Fachada do Ministério da Fazenda, no Bloco P da Esplanada dos Ministérios, em Brasília, em foto de arquivo.",
+        "credito": "Pedro França/Agência Senado",
+        "origem": "https://commons.wikimedia.org/wiki/File:Imagens_de_Bras%C3%ADlia_(52652558481).jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
+      }
+    },
+    {
+      "secao": "Inflação",
+      "titulo": "Mercado fecha o ano prevendo inflação de 5,21% em 2026, acima do teto, e corta o PIB",
+      "linhaFina": "Último Boletim Focus do ano eleva a projeção do IPCA, reduz o crescimento para 1,67% e mantém a previsão de Selic de 12,75% no fim de 2027",
+      "resumo": "O último Boletim Focus de 2026 elevou a previsão de inflação deste ano para 5,21%, acima do teto da meta, de 4,5%. A estimativa de crescimento caiu para 1,67%. Para 2027, o mercado vê inflação de 5,38% e juros de 12,75% no fim do ano.",
+      "texto": [
+        "O mercado elevou para 5,21% a previsão de inflação de 2026, acima do teto da meta, de 4,5%. A estimativa está no Boletim Focus divulgado nesta segunda-feira (28), o último do ano; na semana anterior, a projeção era de 5,20% e, quatro semanas antes, de 5,17%, segundo a Agência Brasil. No mesmo levantamento, a previsão de crescimento da economia em 2026 caiu de 1,69% para 1,67%.",
+        "O Focus reúne as projeções de bancos, corretoras e consultorias. A meta de inflação é de 3%, com tolerância de 1,5 ponto percentual para cima ou para baixo. A meta é medida pela inflação acumulada em 12 meses e é considerada descumprida quando o índice fica seis meses seguidos fora do intervalo, explica a Agência Brasil. Se o IPCA, o índice oficial de inflação medido pelo IBGE, fechar o ano em 5,21%, ficará 0,71 ponto acima do teto, pela conta da Nevasca (5,21 menos 4,5).",
+        "A prévia oficial já apontava nessa direção. O IPCA-15 de dezembro, divulgado pelo IBGE em 23 de dezembro, subiu 0,67%, depois de 0,22% em novembro, e acumulou 5,08% em 2026, segundo o Correio Braziliense. Alimentação e bebidas subiram 1,34% no mês e transportes, 0,78%; com habitação, esses grupos responderam por cerca de 82% da alta.",
+        "## O que o mercado espera para 2027",
+        "Para 2027, a previsão do IPCA ficou em 5,38%, a mesma da semana anterior. Quatro semanas antes, era de 5,19%, segundo a IstoÉ Dinheiro. Entre as estimativas enviadas nos últimos dias, que o Banco Central separa como mais atualizadas, a mediana para 2027 subiu de 5,41% para 5,43%. Para 2028, a projeção passou de 4,07% para 4,10%, e para 2029 ficou em 4%, estável pela sétima semana.",
+        "Pelas projeções, a inflação ficaria acima do teto por dois anos seguidos, com 5,21% em 2026 e 5,38% em 2027, como registra a Agência Brasil. A de 2028, de 4,10%, já voltaria para dentro do intervalo de tolerância, mas ainda acima do centro da meta, de 3%.",
+        "Nas estimativas mais recentes, a mediana do IPCA de 2026 passou de 5,22% para 5,23%, entre 92 respostas. Para o PIB de 2026, a mediana das 65 estimativas mais recentes ficou em 1,65%, abaixo da mediana geral, informou a IstoÉ Dinheiro.",
+        "A previsão de crescimento de 2026 caiu pela segunda semana seguida; quatro semanas antes, o mercado esperava alta de 1,70% do PIB. Para 2027, o Focus prevê crescimento de 0,60%, bem abaixo dos 0,90% esperados quatro semanas antes, segundo a Agência Brasil. Para 2028, a previsão é de 1,60%.",
+        "## Juros e dólar",
+        "O Copom, comitê do Banco Central que define os juros, manteve a taxa Selic em 13,75% ao ano em 9 de dezembro. O Focus prevê Selic de 12,75% no fim de 2027, sem mudança na semana. Para o fim de 2028, a projeção caiu de 11,25% para 11%, e para 2029, de 10,75% para 10,50%.",
+        "A previsão para o dólar no fim de 2026 ficou em R$ 5,68, mesma da semana anterior; quatro semanas antes, era de R$ 5,60. Para o fim de 2027, subiu de R$ 5,50 para R$ 5,55. Na segunda-feira, a moeda americana fechou exatamente em R$ 5,68, com alta de 0,02%, segundo o Metrópoles, num dia em que o mercado reagiu ao ataque dos Estados Unidos a Cuba. O Ibovespa terminou praticamente estável, em 166.997 pontos.",
+        "O dia começou tenso: pela manhã, o dólar chegou a subir depois das notícias do bombardeio em Havana, segundo a CNN Brasil. O petróleo do tipo Brent chegou a US$ 89 o barril e, às 18h15, era negociado a US$ 88,19, segundo o Metrópoles. Ao longo da tarde, a bolsa e o câmbio se recuperaram. Para 2028 e 2029, o Focus prevê dólar de R$ 5,60 e R$ 5,61.",
+        "## Inflação e dívida",
+        "A Selic é a principal ferramenta do Banco Central contra a inflação: juros mais altos encarecem o crédito e esfriam a demanda e os preços, mas também podem frear o crescimento, resume a Agência Brasil. Inflação e juros também pesam nas contas públicas. No mesmo dia do Focus, o Tesouro Nacional projetou dívida bruta de 92,1% do PIB em 2031 e citou inflação e juros menos favoráveis entre as razões da piora, segundo o Estadão Conteúdo."
+      ],
+      "porQueImporta": "Traduzindo: o país deve fechar 2026 com a inflação acima do limite que o próprio governo fixou, e o mercado não vê melhora em 2027. É fato que a projeção subiu e o PIB perdeu força. É dúvida quando os juros vão cair de forma consistente. Para o leitor, preço subindo acima do previsto corrói salário e aposentadoria, e a Selic de 13,75% encarece a compra a prazo, o financiamento da casa e o crédito para quem empreende.",
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Inflação esperada pelo mercado",
+        "subtitulo": "Projeção do IPCA no Boletim Focus de 28/12/2026, em %",
+        "prefixo": "",
+        "sufixo": "%",
+        "casas": 2,
+        "dados": [
+          {
+            "rotulo": "2026",
+            "valor": 5.21,
+            "destaque": true
+          },
+          {
+            "rotulo": "2027",
+            "valor": 5.38
+          },
+          {
+            "rotulo": "2028",
+            "valor": 4.1
+          },
+          {
+            "rotulo": "2029",
+            "valor": 4.0
+          },
+          {
+            "rotulo": "Teto da meta",
+            "valor": 4.5
+          }
+        ],
+        "fonte": {
+          "nome": "Banco Central (Boletim Focus), via IstoÉ Dinheiro",
+          "url": "https://istoedinheiro.com.br/boletim-focus-ipca-pib-selic-dolar-28-12-2026"
+        }
+      },
+      "fontes": [
+        {
+          "nome": "IstoÉ Dinheiro",
+          "url": "https://istoedinheiro.com.br/boletim-focus-ipca-pib-selic-dolar-28-12-2026"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/bolsa-e-dolar-se-recuperam-e-fecham-estaveis-em-dia-de-ataque-a-cuba"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/ibovespa-dolar-hoje-28-dezembr-2026/"
+        },
+        {
+          "nome": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/economia/2026/12/7558730-previa-da-inflacao-acelera-em-dezembro-e-2026-fecha-em-508.html"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-29/destaque-2.jpg",
+        "legenda": "Moeda de real, calculadora e gráfico, em foto de arquivo.",
+        "credito": "Marcello Casal Jr./Agência Brasil"
+      }
+    },
+    {
+      "secao": "Pix",
+      "titulo": "BC exige autorização do cliente e espera de 24 horas para oferta de empréstimo no Pix",
+      "linhaFina": "Novas regras valem a partir de 1º de julho de 2027 e exigem que o aplicativo mostre o custo total do crédito antes da contratação; Pix Automático chega à conta-salário",
+      "resumo": "O Banco Central mudou as regras do empréstimo oferecido na hora de pagar com Pix. O banco só poderá mostrar a oferta a quem autorizar antes, e terá de esperar 24 horas após essa autorização. As exigências valem a partir de julho de 2027.",
+      "texto": [
+        "O Banco Central determinou que bancos e fintechs só poderão oferecer empréstimo durante um Pix a quem autorizar a oferta antes. Depois dessa autorização, terão de esperar pelo menos 24 horas. As regras estão na versão 8.0 do manual de experiência do usuário do Pix, divulgada nesta segunda-feira (28). As instituições têm até 1º de julho de 2027 para se adaptar.",
+        "O chamado empréstimo no Pix funciona assim: na hora de pagar, o cliente que não tem saldo pode contratar um crédito; quem recebe o Pix ganha o valor integral na hora, e a dívida fica com quem pagou. Pelas regras novas, a contratação no meio do pagamento deixa de funcionar para quem não deu o consentimento prévio, segundo a SpaceMoney.",
+        "## O que o aplicativo terá de mostrar",
+        "Antes de fechar o empréstimo, o aplicativo deverá informar o valor do crédito, as condições de pagamento, o valor de cada parcela, o total a pagar e o Custo Efetivo Total (CET), que soma juros, tarifas e impostos da operação. A oferta não poderá ter mais destaque do que o pagamento com o saldo da conta nem ser apresentada de forma a induzir o cliente a contratar, informou o Finsiders Brasil.",
+        "Cada aplicativo terá uma área chamada \"Empréstimo no Pix\", com simulações, consulta de contratos, acompanhamento das dívidas e alertas sobre riscos de endividamento e atrasos. Se uma compra paga com empréstimo for devolvida, o cliente terá de receber informações claras sobre o que acontece com a dívida. Segundo o Banco Central, o crédito não afasta as proteções do Pix, como as regras de segurança e de devolução.",
+        "Em nota citada pelo Estadão Conteúdo, o BC disse que \"é importante assegurar que o consumidor compreenda que está contratando um empréstimo\". Segundo o órgão, a modalidade amplia as opções de pagamento, e a medida faz parte da agenda de proteção ao consumidor financeiro e busca reduzir o endividamento excessivo, informou o Finsiders Brasil. Algumas instituições já oferecem esse tipo de crédito, mas o BC não divulgou quantas, nem o volume emprestado.",
+        "A espera de 24 horas vale mesmo para quem já deu o consentimento: a primeira oferta só pode aparecer depois desse prazo, informou o Olhar Digital. A ideia, segundo o BC, é conciliar as novas funções do Pix com segurança, transparência e proteção ao consumidor.",
+        "## Boleto, agendamento e conta-salário",
+        "O manual também muda a cobrança híbrida, aquela que pode ser paga por Pix ou por boleto. O aplicativo terá de avisar quando o Pix deixar de estar disponível, por exemplo porque o boleto já foi pago no todo ou em parte. Quem agendou um Pix será avisado se o pagamento não acontecer por esse motivo, e a mensagem de devolução do dinheiro terá de explicar a razão. O objetivo, segundo o Estadão Conteúdo, é reduzir pagamentos indevidos, sobretudo os feitos em duplicidade.",
+        "O Pix Automático, usado em pagamentos recorrentes como mensalidades e assinaturas, passa a ser oferecido também na conta-salário. Nenhum débito poderá ocorrer sem autorização prévia do titular, que poderá acompanhar os pagamentos, consultar limites, gerenciar permissões e contestar transações pelo Mecanismo Especial de Devolução (MED). Essa parte se apoia na Resolução BCB nº 587, de setembro, com início previsto também para julho de 2027.",
+        "Outra mudança tira dos aplicativos o campo em que o pagador digitava o nome do recebedor ao informar os dados da conta de destino. A versão 8.0 do manual foi trazida pela Instrução Normativa BCB nº 801, que complementa as Resoluções nº 587 e nº 603, esta de outubro, segundo a SpaceMoney.",
+        "## Inadimplência em recorde",
+        "As regras chegam num momento de inadimplência alta. Segundo dados do Banco Central publicados pela Forbes Brasil nesta segunda, a inadimplência no crédito com recursos livres ficou em 6,8% em novembro, o nível mais alto da série histórica, iniciada em março de 2011. Um ano antes, era de 5,6%. Entre as pessoas físicas, chegou a 8,4%, ante 6,9% em novembro de 2025, segundo a Reuters, publicada pelo Terra.",
+        "Os juros médios do crédito livre subiram 1,1 ponto em novembro e chegaram a 50,4% ao ano, o primeiro patamar acima de 50% desde março de 2017. O estoque total de crédito somou R$ 7,517 trilhões. O BC não relacionou os dados de inadimplência às regras do manual do Pix, que, segundo o órgão, \"integram o processo contínuo de evolução do Pix\"."
+      ],
+      "porQueImporta": "Traduzindo: o banco não vai mais poder empurrar um empréstimo no meio do Pix para quem não pediu. É fato que as regras foram publicadas e valem a partir de julho de 2027. É dúvida se a espera de 24 horas e o aviso do custo total vão de fato reduzir o endividamento, num momento em que a inadimplência bateu recorde em novembro. Para o leitor, a mudança dá mais tempo para pensar antes de assumir uma dívida e obriga o aplicativo a mostrar quanto ela custa de verdade.",
+      "fontes": [
+        {
+          "nome": "Finsiders Brasil",
+          "url": "https://finsidersbrasil.com.br/regulamentacao/bc-muda-regras-para-emprestimos-boletos-e-pix-automatico/"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/tecnologia/pix-novas-regras-emprestimo-2027"
+        },
+        {
+          "nome": "Terra (Estadão Conteúdo)",
+          "url": "https://www.terra.com.br/economia/bc-estabelece-requisitos-minimos-para-oferta-de-credito-em-transacoes-pix,93894b4f223c57edc732961c03579a29c8owdm3e.html"
+        },
+        {
+          "nome": "Olhar Digital",
+          "url": "https://olhardigital.com.br/2026/12/28/pro/pix-tera-novas-regras-para-emprestimos-boletos-e-contas-salario-em-2027-veja-mudancas"
+        },
+        {
+          "nome": "Forbes Brasil",
+          "url": "https://forbes.com.br/forbes-money/2026/12/inadimplencia-segue-em-alta-no-brasil-e-atinge-recorde-em-novembro-mostra-bc/"
+        },
+        {
+          "nome": "Terra (Reuters)",
+          "url": "https://www.terra.com.br/economia/inadimplencia-segue-em-alta-no-brasil-e-atinge-recorde-de-68-em-novembro-mostra-bc,ce57214ff68c4257818ac42df33f221bci9ofo2a.html"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-29/destaque-3.jpg",
+        "legenda": "Cédulas de 100 reais no bolso de uma calça jeans, em foto de arquivo.",
+        "credito": "Rafa Neddermeyer/Agência Brasil",
+        "origem": "https://agenciabrasil.ebc.com.br/foto/2026-07/dinheiro-moeda-real-1783695571-2"
+      }
+    }
+  ],
+  "politica": [
+    {
+      "secao": "STF",
+      "titulo": "Fachin propõe proibir que ministro do STF derrube sozinho a decisão de um colega",
+      "linhaFina": "Rascunho de mudança no regimento manda liminares individuais a julgamento em cinco dias e vem depois da disputa entre Dino e Fux sobre a diplomação de Deltan Dallagnol",
+      "resumo": "O presidente do STF, Edson Fachin, enviou aos colegas uma proposta para impedir que um ministro anule, sozinho, a decisão de outro. As liminares individuais teriam de ir a julgamento em até cinco dias. O texto ainda precisa passar por uma comissão e pelo plenário.",
+      "texto": [
+        "O presidente do STF, Edson Fachin, propôs mudar o regimento da corte para impedir que um ministro derrube sozinho a ordem de um colega. O texto foi enviado nesta segunda-feira (28) aos outros nove ministros. Ainda é um rascunho: Fachin pediu sugestões antes de levar a proposta à Comissão de Regimento e, depois, à votação.",
+        "Pela proposta, uma decisão individual tomada em outro processo não poderá \"suspender, cassar, reformar, modificar ou neutralizar, direta ou indiretamente\" o efeito da decisão de outro ministro ou de um colegiado, segundo a Gazeta do Povo. A revisão só poderá ocorrer pelos recursos próprios ou por reconsideração de quem decidiu. O ministro que pretender decidir em sentido contrário ao de um colega terá de levar a questão antes à turma ou ao plenário.",
+        "## Prazo para as liminares",
+        "O texto também cria prazos para as decisões provisórias. As medidas cautelares concedidas por um só ministro entrariam automaticamente na pauta da sessão virtual seguinte ou da primeira sessão presencial, e o julgamento teria de começar em até cinco dias corridos, segundo a coluna de Manoela Alcântara, no Metrópoles.",
+        "Se um ministro pedir vista, ou seja, mais tempo para analisar o caso, e o julgamento não terminar em dez dias corridos depois do fim do prazo regimental, a liminar perde a validade, sem efeito retroativo. No referendo de liminares, haveria um único pedido de vista coletivo, para evitar pedidos sucessivos. Mesmo com a vista, o colegiado poderia decidir provisoriamente qual decisão continua valendo.",
+        "A proposta organiza ainda os conflitos de competência. O plenário julgaria choques entre ministros de turmas diferentes, entre as duas turmas ou entre um ministro e uma turma da qual não faz parte. A relatoria seria sorteada, sem os ministros envolvidos. O texto diz que divergência de interpretação, sozinha, não caracteriza conflito: é preciso que os efeitos das decisões sejam incompatíveis na prática.",
+        "## A guerra de liminares",
+        "A iniciativa vem depois do que a imprensa chamou de \"guerra de liminares\" no caso de Deltan Dallagnol (Novo), eleito senador pelo Paraná. O ministro Flávio Dino suspendeu a diplomação de Deltan, e a Primeira Turma confirmou a decisão por unanimidade. Depois, o ministro Luiz Fux derrubou a ordem de Dino e autorizou a diplomação, segundo a Jovem Pan. Fux levou sua decisão à Segunda Turma, mas um pedido de vista do ministro André Mendonça interrompeu o julgamento e manteve a liminar. Deltan foi diplomado em 17 de dezembro.",
+        "Não foi o primeiro choque do ano. Em setembro, no caso do Banco Master, Mendonça afastou o diretor-geral da Polícia Federal, Andrei Rodrigues, e no dia seguinte Dino revogou a ordem, lembra a Gazeta do Povo. Em outubro, Dino derrubou uma decisão de Mendonça, então no Tribunal Superior Eleitoral, sobre a publicação de um humorista ligada à família Bolsonaro; o plenário do TSE manteve a decisão de Mendonça.",
+        "O episódio de Deltan levou o decano, Gilmar Mendes, a pedir uma sessão extraordinária sobre os limites das decisões individuais. Para ele, a decisão de Fux tinha \"grave potencial de desestabilização institucional\". O julgamento começou em 21 de dezembro, durante o recesso, com voto de Gilmar a favor de restringir esse tipo de decisão. No dia 22, Mendonça pediu vista e suspendeu a análise por até 90 dias, prazo que começa a contar em 1º de fevereiro.",
+        "## O que vem agora",
+        "Depois das sugestões dos gabinetes, o texto segue para a comissão de alteração do regimento, formada por Luiz Fux, Alexandre de Moraes e Nunes Marques. Para valer, a mudança precisa ser aprovada pelos ministros em sessão administrativa, com pelo menos seis votos, a maioria absoluta da corte; depois de aprovada, a regra tem força de lei, segundo a Agência Brasil, reproduzida pelo Hoje em Dia. Fachin pode convocar essa sessão a qualquer momento. Não há data marcada.",
+        "A questão de ordem de Gilmar segue no plenário virtual, com placar de 2 a 1 a favor da proposta dele, acompanhada por Cristiano Zanin. Fux votou contra e defendeu que o tema fosse tratado por emenda ao regimento, caminho que Fachin agora propõe. Em setembro, no caso de Andrei Rodrigues, foi o próprio Fachin quem suspendeu as liminares contraditórias de Mendonça e Dino.",
+        "Em nota, a Presidência do STF disse que a proposta leva em conta a experiência da corte em 2026, busca fortalecer a colegialidade e a segurança jurídica e preserva a independência dos ministros. Nenhum outro ministro havia se manifestado publicamente sobre o texto até a noite de segunda-feira."
+      ],
+      "porQueImporta": "Traduzindo: hoje, um ministro do Supremo pode desfazer sozinho o que outro decidiu, e o país assiste a decisões que se anulam. É fato que Fachin mandou a proposta aos colegas. É dúvida se ela terá votos, já que a ideia parecida de Gilmar Mendes está parada por um pedido de vista. Para o cidadão, está em jogo a segurança jurídica: saber qual decisão vale, num tribunal que decide sobre eleições, impostos e liberdades, sem depender de quem assinou por último.",
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://gazetadopovo.com.br/republica/fachin-propoe-proibir-que-ministros-do-stf-derrubem-decisoes-de-colegas"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/manoela-alcantara/fachin-faz-proposta-para-impedir-guerra-de-liminares-entre-ministros-do-stf"
+        },
+        {
+          "nome": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/fachin-propoe-mudar-regimento-do-stf-para-evitar-nova-guerra-de-liminares/"
+        },
+        {
+          "nome": "Hoje em Dia (Agência Brasil)",
+          "url": "https://www.hojeemdia.com.br/politica/fachin-prop-e-mudar-regimento-para-conter-guerra-de-liminares-no-stf-1.1145941"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-29/politica-1.jpg",
+        "legenda": "O presidente do STF, Edson Fachin, no plenário da Corte, em foto de arquivo.",
+        "credito": "Antonio Cruz/Agência Brasil",
+        "origem": "https://commons.wikimedia.org/wiki/File:Edson_Fachin.jpg",
+        "licenca": "https://creativecommons.org/licenses/by/3.0/br/",
+        "rotuloLicenca": "CC BY 3.0 BR"
+      }
+    },
+    {
+      "secao": "STF",
+      "titulo": "Moraes reduz pena de mais 47 do 8 de Janeiro, mas nega alívio a Daniel Silveira e veta visita de Malafaia",
+      "linhaFina": "Com a Lei da Dosimetria, revisões chegam a 384; ministro vê \"finalidade política\" no pedido de encontro do pastor com Bolsonaro",
+      "resumo": "Alexandre de Moraes reduziu as penas de mais 47 condenados pelo 8 de Janeiro com base na Lei da Dosimetria, e o total chegou a 384. No mesmo dia, negou o benefício ao ex-deputado Daniel Silveira e proibiu a visita do pastor Silas Malafaia a Jair Bolsonaro.",
+      "texto": [
+        "O ministro Alexandre de Moraes, do STF, reduziu nesta segunda-feira (28) as penas de mais 47 condenados pelo 8 de Janeiro. Com essas decisões, chega a 384 o número de execuções penais em que ele aplicou a Lei da Dosimetria. No mesmo dia, Moraes negou o benefício ao ex-deputado Daniel Silveira e proibiu a visita do pastor Silas Malafaia ao ex-presidente Jair Bolsonaro.",
+        "A Lei 15.402/2026 foi promulgada pelo Congresso em maio, depois que deputados e senadores derrubaram o veto integral do presidente Lula. Em 15 de dezembro, o STF validou a lei por 8 votos a 2, com Moraes como relator das ações contra ela. Ele começou as revisões em 17 de dezembro e tem dado prioridade a presos e a condenados a penas menores, segundo a Gazeta do Povo.",
+        "## Como a pena é recalculada",
+        "A lei prevê redução de um terço a dois terços da pena para crimes cometidos em contexto de multidão, desde que o condenado não tenha liderado nem financiado os atos, segundo o Estadão Conteúdo, publicado pelo Terra. Moraes tem aplicado o mínimo, um terço. A lei também impede somar as penas por golpe de Estado e por abolição violenta do Estado Democrático de Direito quando os crimes foram cometidos no mesmo ato: prevalece o mais grave, com acréscimo de um sexto até a metade. Nesse ponto, o ministro tem aplicado o máximo, a metade.",
+        "A Gazeta do Povo calcula que critérios mais favoráveis aos réus poderiam ter somado mais de 2 mil anos de redução. Um levantamento do jornal publicado em 23 de dezembro identificou redução acumulada de 1.233 anos e 10 meses nas penas de 274 condenados até então.",
+        "Entre os beneficiados desta segunda está Marcelo Lopes do Carmo, de Goiás, cuja pena caiu de 16 anos e 6 meses para 11 anos e 6 meses. Ana Paula Neubaner Rodrigues, ex-candidata a vereadora em Ipatinga (MG), e a cabeleireira Alethea Verusca Soares, de São José dos Campos (SP), tiveram redução de cinco anos cada uma. Alethea fugiu para o Uruguai em 2024 depois de romper a tornozeleira; a defesa nega que ela tenha participado da depredação. Moraes ainda não revisou as penas do chamado núcleo central da trama golpista, que inclui Bolsonaro e ex-ministros.",
+        "## O caso de Daniel Silveira",
+        "A defesa de Daniel Silveira pediu que a pena de 8 anos e 9 meses caísse para 5 anos e 3 meses, o que encerraria o cumprimento, já que ele ficou preso por 5 anos e 5 meses, segundo a NSC Total. Moraes negou. Para o ministro, o benefício vale para quem foi condenado, no mesmo contexto, por golpe de Estado e por abolição violenta do Estado Democrático de Direito, e Silveira não foi condenado por golpe.",
+        "Moraes argumentou que os crimes ligados à tentativa de impedir o funcionamento do Judiciário já tinham sido considerados em conjunto e que a soma das penas veio só do crime de coação no curso do processo, que não está na regra nova. Silveira foi condenado por ameaçar ministros do STF e defender o fechamento da corte em vídeos nas redes sociais. Ele cumpre a pena em regime aberto, com tornozeleira eletrônica.",
+        "## Malafaia barrado",
+        "A defesa de Bolsonaro pediu autorização para que ele recebesse o pastor Silas Malafaia e um padre de Pirenópolis (GO). Moraes autorizou só a visita do padre, nesta terça-feira (29), das 14h às 16h. \"Não há, portanto, qualquer dúvida sobre a finalidade política da reunião solicitada com o pastor Silas Malafaia\", escreveu o ministro, segundo o Mais Goiás.",
+        "Moraes lembrou que uma decisão de 16 de novembro proibiu visitas com finalidade político-partidária, porque o condenado com sentença definitiva tem os direitos políticos suspensos, e disse que a defesa não apresentou fundamentos específicos para o pedido. O ministro citou como \"fato notório\" a disputa no campo político de Bolsonaro, mencionando a troca de críticas entre Malafaia e o vereador Carlos Bolsonaro, segundo o portal Atlas Público.",
+        "Malafaia criticou Moraes no X, reafirmou a amizade com o ex-presidente e lembrou as manifestações que organizou em defesa dele. Bolsonaro cumpre pena de 27 anos e 3 meses por tentativa de golpe de Estado, em prisão domiciliar numa residência em Brasília."
+      ],
+      "porQueImporta": "Traduzindo: a lei aprovada pelo Congresso está diminuindo as penas do 8 de Janeiro, mas é Moraes quem decide quanto, e ele tem escolhido o desconto menor que a lei permite. É fato que 384 condenados já tiveram pena revista. É dúvida como ficará a pena de Bolsonaro e do núcleo central. O veto ao pastor mostra até onde vai o controle do ministro sobre quem visita o ex-presidente, O veto ao pastor, justificado pela \"finalidade política\" do encontro, mostra até onde vai o controle do ministro sobre quem visita o ex-presidente.",
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/moraes-reduz-pena-de-mais-47-condenados-pelo-8-de-janeiro/"
+        },
+        {
+          "nome": "Terra (Estadão Conteúdo)",
+          "url": "https://www.terra.com.br/noticias/brasil/politica/moraes-reduz-pena-de-mais-47-condenados-em-atos-do-8-de-janeiro-total-de-beneficiados-chega-a-384,81338296d79e1101cdd9feb2e38998a3sidmtwoy.html"
+        },
+        {
+          "nome": "NSC Total",
+          "url": "https://www.nsctotal.com.br/politica/moraes-nega-aplicar-lei-da-dosimetria-a-daniel-silveira-e-mantem-pena-de-8-anos-e-9-meses-de-prisao"
+        },
+        {
+          "nome": "Mais Goiás",
+          "url": "https://www.maisgoias.com.br/politica/moraes-nega-visita-de-silas-malafaia-a-bolsonaro-mas-autoriza-a-de-padre-de-goias/"
+        },
+        {
+          "nome": "Atlas Público",
+          "url": "https://atlaspublico.com.br/stf/noticias/moraes-nega-visita-de-silas-malafaia-a-bolsonaro-e-autoriza-115445"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-29/politica-2.jpg",
+        "legenda": "Alexandre de Moraes, relator das ações sobre a Lei da Dosimetria, em sessão plenária do STF, em foto de arquivo.",
+        "credito": "Rosinei Coutinho/STF",
+        "origem": "https://www.flickr.com/photos/supremotribunalfederal/55530502380/",
+        "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rotuloLicenca": "Domínio público"
+      }
+    },
+    {
+      "secao": "Planalto",
+      "titulo": "Lula chega a 20 ministros e promete o restante até 1º de janeiro; Esplanada pode ter 41 pastas",
+      "linhaFina": "Educação, Justiça e Agricultura estão entre as pastas ainda sem titular; número final pode superar os 39 do segundo governo Dilma",
+      "resumo": "Lula já anunciou 20 ministros para o quarto mandato e disse que vai divulgar os demais entre 31 de dezembro e 1º de janeiro. Educação, Justiça e Agricultura estão entre as pastas sem nome. A Esplanada pode chegar a 41 ministérios, um recorde.",
+      "texto": [
+        "Lula chegou nesta segunda-feira (28) a 20 ministros anunciados para o quarto mandato, segundo o portal Imirante. Ele disse que vai divulgar os demais entre 31 de dezembro e 1º de janeiro. A posse está marcada para 5 de janeiro. Educação, Justiça e Agricultura estão entre as pastas sem titular, e a Esplanada pode chegar a 41 ministérios, o maior número desde a redemocratização.",
+        "Os veículos divergem sobre o tamanho atual do governo. A Gazeta do Povo conta 38 ministérios hoje; o Metrópoles conta 39, incluindo o Ministério da Segurança Pública, oficializado no fim de 2026 e entregue ao vice-presidente Geraldo Alckmin (PSB). Nas duas contas, a marca de 41 superaria o recorde de 39 do segundo mandato de Dilma Rousseff, interrompido pelo impeachment.",
+        "## As pastas novas",
+        "Duas estruturas novas já têm nome. O Ministério dos Direitos e Proteção à Pessoa Idosa ficará com a deputada federal Benedita da Silva (PT-RJ). A Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania, ligada à Presidência e com status de ministério, será chefiada por Miriam Belchior (PT). A Gazeta inclui também a Segurança Pública entre as novidades do quarto mandato. Segundo o Metrópoles, essa pasta foi oficializada no fim de 2026, mas só deve começar a funcionar em janeiro. Na lista da Gazeta, o ministro dos Povos Indígenas, Eloy Terena, e o do Gabinete de Segurança Institucional, Marcos Antônio Amaro, aparecem como atuais titulares que podem ser substituídos.",
+        "## Quem já foi anunciado",
+        "A lista do Imirante reúne Jorge Messias na Advocacia-Geral da União, o senador Camilo Santana (PT-CE) na Casa Civil, Gilberto Kassab, presidente do PSD, nas Cidades, Vinicius Carvalho na Controladoria-Geral da União, Margareth Menezes na Cultura e Márcio Elias Rosa na Defesa. Gleisi Hoffmann (PT) vai para o Desenvolvimento e Assistência Social, Família e Combate à Fome, e o banqueiro Luiz Carlos Trabuco, para a Fazenda.",
+        "Estão também na lista Esther Dweck na Gestão e Inovação, Jack Rocha na Igualdade Racial, Rui Costa (PT) em Minas e Energia, a governadora do Rio Grande do Norte, Fátima Bezerra (PT), nas Mulheres, o embaixador Audo Faleiro nas Relações Exteriores e Alexandre Padilha na Saúde. Reginaldo Lopes vai para a Secretaria de Comunicação Social, Guilherme Boulos fica na Secretaria-Geral da Presidência e Luiz Marinho segue no Trabalho e Emprego.",
+        "O ritmo dos anúncios acelerou na semana do Natal. Até 24 de dezembro, o Metrópoles contava 18 nomes, dez deles anunciados na quarta-feira (23). Na Fazenda, Trabuco já apresentou parte da equipe: George Santoro, atual ministro dos Transportes, como secretário-executivo; o economista Felipe Salto no Tesouro Nacional; Samuel Pessôa na Secretaria de Política Econômica; e Laura Carvalho, professora da USP sugerida pelo próprio Lula, na Secretaria de Reformas Econômicas, segundo o InvestNews.",
+        "No Itamaraty, Faleiro assume em janeiro já com uma crise nas mãos. Na segunda-feira, ele foi chamado por Lula, ao lado do assessor Celso Amorim, para discutir a resposta do Brasil ao bombardeio americano em Havana, segundo a CNN Brasil.",
+        "Sete dos anunciados continuam nos cargos que já ocupam: Padilha, Dweck, Marinho, Margareth Menezes, Boulos, Messias e Vinicius Carvalho. Os anúncios mais recentes foram feitos no sábado (26), quando Lula confirmou Kassab e Fátima Bezerra durante uma transmissão ao vivo.",
+        "## O que falta",
+        "Entre as pastas ainda sem titular, o Imirante cita Educação, Justiça, Transportes, Turismo, Meio Ambiente, Agricultura, Previdência Social e Comunicações. Parte desses cargos deve ir para partidos do Centrão, cujos nomes ainda não foram anunciados, informou o Metrópoles. A lista publicada pela Gazeta do Povo traz nomes cotados para essas pastas, mas não diferencia os confirmados dos que ainda estão em negociação, e cita partidos como MDB, União Brasil, PP e Republicanos.",
+        "## A crítica da oposição",
+        "Quando a ampliação da Esplanada começou a ser discutida, em novembro, depois da reeleição, líderes da oposição criticaram o que chamaram de inchaço. O senador Rogério Marinho (PL-RN) escreveu no X: \"Lula e seus 40 ministros. Deus salve o Brasil\". O deputado Sóstenes Cavalcante (PL-RJ) disse que Lula \"confundiu o Palácio do Planalto com o palácio de um sultão\", e Lucas Pavanato (PL-SP) ironizou: \"Calma… é tudo pela democracia!\", segundo a Gazeta do Povo.",
+        "Nenhum dos veículos consultados informou o custo da nova estrutura. Pelo calendário anunciado por Lula, a composição completa deve ser conhecida a quatro dias da posse."
+      ],
+      "porQueImporta": "Traduzindo: Lula pode começar o quarto mandato com a maior Esplanada desde 1985, e ainda falta preencher pastas centrais, como Educação e Justiça. É fato que há 20 nomes anunciados e posse em 5 de janeiro. É dúvida quanto a estrutura maior vai custar e quanto do ministério ficará com o Centrão. Para o contribuinte, a pergunta que fica sem resposta é quanto custa cada pasta nova, e a oposição já chama a Esplanada de inchada.",
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/lula-tera-41-ministerios-no-quarto-mandato-e-vai-bater-recorde-de-dilma/"
+        },
+        {
+          "nome": "Imirante",
+          "url": "https://m.imirante.com/noticias/brasil/2026/12/28/ipolitica-lula-anunciou-20-ministros-veja-lista"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/lula-4-pode-chegar-a-41-ministerios-e-bater-recorde-do-governo-dilma"
+        },
+        {
+          "nome": "InvestNews",
+          "url": "https://investnews.com.br/economia/trabuco-lula-nomes-fazenda-cotados/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/lula-pretende-mandar-carta-ao-conselho-da-onu-sobre-ataques-dos-eua-a-cuba/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-29/politica-3.jpg",
+        "legenda": "Prédios da Esplanada dos Ministérios, em Brasília, em foto de arquivo.",
+        "credito": "Rafa Neddermeyer/Agência Brasil"
+      }
+    },
+    {
+      "secao": "Pesquisa",
+      "titulo": "Lula fecha o terceiro mandato com 49% de aprovação e 47% de desaprovação, diz Nexus",
+      "linhaFina": "Avaliação ruim ou péssima cai de 43% para 38% em um mês, mas a pesquisa trocou o telefone pela entrevista presencial; segurança pública lidera a lista de problemas",
+      "resumo": "Pesquisa Nexus divulgada nesta segunda mostra 49% de aprovação e 47% de desaprovação ao governo Lula. A avaliação ruim ou péssima caiu de 43% para 38%, mas o levantamento mudou de método. Segurança pública é o maior problema do país para 21% dos entrevistados.",
+      "texto": [
+        "O governo Lula termina o terceiro mandato aprovado por 49% dos brasileiros e desaprovado por 47%, segundo pesquisa Nexus divulgada nesta segunda-feira (28). A diferença, de dois pontos, está dentro da margem de erro, de 2,2 pontos percentuais para mais ou para menos, o que configura empate técnico. A rodada de dezembro, porém, foi feita com entrevistas presenciais, enquanto a de novembro foi por telefone, o que pode afetar a comparação entre as duas, como observa o Money Times.",
+        "Na avaliação do governo, a parcela que o considera ruim ou péssimo caiu de 43% em novembro para 38% em dezembro, com 10% de ruim e 28% de péssimo. A fatia que o considera ótimo ou bom ficou estável, de 38% para 37%, e a avaliação regular subiu de 19% para 24%, segundo a CartaCapital. O Diário de Pernambuco registra que os números de aprovação e desaprovação ficaram estáveis em relação ao mês anterior.",
+        "## Economia e bolso",
+        "A economia do país é vista como ruim ou péssima por 49% dos entrevistados, regular por 31% e ótima ou boa por 18%. A situação financeira pessoal é melhor avaliada: 38% a consideram ótima ou boa, seis pontos a mais que em outubro, 44% regular, quatro pontos a menos, e 18% ruim ou péssima, um ponto a menos, segundo o Estadão Conteúdo, publicado pelo O Povo.",
+        "Comparando com o governo de Jair Bolsonaro, 43% dizem que a própria situação financeira melhorou, 22% que piorou e 33% que não mudou. Sobre a economia do país, as respostas se dividem mais: 34% veem melhora, 38% veem piora e 24% acham que ficou igual.",
+        "## Otimismo para os próximos anos",
+        "Para os próximos seis meses, 56% esperam melhora nas finanças pessoais e 16% esperam piora. Sobre a economia do país, 43% preveem melhora e 33%, piora. Em relação aos próximos quatro anos, 54% se dizem otimistas com o Brasil, sendo 25% muito e 29% um pouco, e 34% se dizem pessimistas. O otimismo com a própria vida e a família chega a 67%.",
+        "Perguntados sobre o quarto mandato, de 2027 a 2030, 40% acham que será melhor que o atual, 24% que será igual e 33% que será pior. Somados, os que esperam um governo igual ou melhor chegam a 64%, pela conta da Nevasca (40% mais 24%), contra um terço que prevê piora.",
+        "## Os problemas do país",
+        "Na pergunta aberta sobre os principais problemas do Brasil, com até duas menções, segurança pública e violência lideram, com 21%. Depois vêm saúde pública, com 17%, e inflação ou custo de vida, impostos e corrupção, com 13% cada. Juros aparecem com 9%, e desemprego, com 6%. Isoladamente, nenhum tema econômico supera a segurança pública; somados, porém, os assuntos ligados à economia aparecem em 45% das respostas, segundo a CartaCapital.",
+        "Também foram citados desigualdade e pobreza e fome, com 7% cada, gastos públicos e a classe política, com 6% cada, e moradia, com 5%. Saneamento, dívida pública e educação ficaram com 4% cada.",
+        "## Outra pesquisa, outro retrato",
+        "O levantamento saiu um dia depois de o Datafolha mostrar que a parcela de brasileiros que acham o Brasil ótimo ou bom para viver caiu para 52%, a menor desde abril de 2018, segundo a Revista Oeste e o Times Brasil. Na pesquisa do Datafolha, 34% avaliaram o país como regular e 14% como ruim ou péssimo, e só 37% dos jovens de 16 a 24 anos deram nota positiva. As duas pesquisas medem coisas diferentes: uma avalia o governo, e a outra, o país como lugar para viver.",
+        "## Aprovação e voto",
+        "O diretor-executivo da Nexus, Marcelo Tokarski, comparou os números com a eleição de outubro, quando Lula teve 40,5% dos votos do eleitorado, Flávio Bolsonaro, 37,7%, e 21,8% não votaram ou anularam o voto. Segundo ele, cerca de 9% dos entrevistados não votaram em Lula, mas aprovam o governo, e outros cerca de 9% não votaram em Flávio, mas desaprovam a gestão, informou o Diário de Pernambuco.",
+        "O instituto, Nexus - Pesquisa e Inteligência de Dados, ouviu 2.006 pessoas com 16 anos ou mais, em todo o país, entre os dias 20 e 23 de dezembro, em entrevistas presenciais. O nível de confiança é de 95%. As reportagens consultadas não informam quem contratou o levantamento."
+      ],
+      "porQueImporta": "Traduzindo: o país chega à posse dividido quase ao meio sobre o governo Lula, e a leve melhora de dezembro precisa ser lida com cuidado, porque a pesquisa mudou de método. É fato que a segurança pública é a maior preocupação dos entrevistados. É dúvida se o otimismo com o próprio bolso resiste num país em que quase metade dos entrevistados vê a economia como ruim ou péssima. Para o próximo governo, o recado é que violência, saúde e custo de vida pesam mais que qualquer bandeira ideológica.",
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Avaliação do governo Lula em dezembro",
+        "subtitulo": "Pesquisa Nexus, entrevistas de 20 a 23 de dezembro de 2026, em %",
+        "prefixo": "",
+        "sufixo": "%",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Ótimo ou bom",
+            "valor": 37
+          },
+          {
+            "rotulo": "Regular",
+            "valor": 24
+          },
+          {
+            "rotulo": "Ruim ou péssimo",
+            "valor": 38,
+            "destaque": true
+          }
+        ],
+        "fonte": {
+          "nome": "Nexus, via CartaCapital",
+          "url": "https://www.cartacapital.com.br/politica/lula-3-encerra-mandato-com-aprovacao-majoritaria-e-forte-otimismo/"
+        }
+      },
+      "fontes": [
+        {
+          "nome": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/politica/lula-3-encerra-mandato-com-aprovacao-majoritaria-e-forte-otimismo/"
+        },
+        {
+          "nome": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732628-nexus-terceiro-governo-lula-chega-a-reta-final-com-49-de-aprovacao-e-47-de-desaprovacao.html"
+        },
+        {
+          "nome": "O Povo (Estadão Conteúdo)",
+          "url": "https://www.opovo.com.br/noticias/politica/2026/12/28/lula-3-termina-com-49-de-aprovacao-e-47-de-desaprovacao-mostra-pesquisa-nexus.html"
+        },
+        {
+          "nome": "Money Times",
+          "url": "https://www.moneytimes.com.br/governo-lula-termina-2026-com-49-de-aprovacao-e-47-de-desaprovacao-aponta-nexus-mlim/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/brasil/satisfacao-de-viver-no-brasil-cai-a-52-e-e-a-pior-desde-2018-mostra-datafolha/"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/brasil/satisfacao-viver-no-brasil-datafolha/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-29/politica-4.jpg",
+        "legenda": "O presidente Lula durante pronunciamento no Palácio do Planalto, em foto de arquivo.",
+        "credito": "Ricardo Stuckert/Presidência da República",
+        "origem": "https://commons.wikimedia.org/wiki/File:06.09.2025_%E2%80%93_Pronunciamento_%C3%A0_na%C3%A7%C3%A3o.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "mundo": [
+    {
+      "secao": "Cuba",
+      "titulo": "Quatro F-35 americanos bombardeiam Havana, e Cuba rompe relações com os Estados Unidos",
+      "linhaFina": "Trump diz ter destruído o programa cubano de drones e admite que não havia sinal de ataque iminente; Havana relata um ferido e suspende voos de deportados",
+      "resumo": "Caças americanos bombardearam um estaleiro naval em Havana na madrugada de segunda-feira. Trump disse que destruiu o programa cubano de drones e ameaçou um ataque maior se houver reação. Cuba relatou um ferido, rompeu relações com Washington e pediu sessões de emergência na ONU.",
+      "texto": [
+        "Quatro caças F-35A dos Estados Unidos bombardearam na madrugada de segunda-feira (28) instalações militares no porto de Havana. Segundo a Al Jazeera, é o ataque americano mais direto contra Cuba desde a invasão da Baía dos Porcos, em 1961. O governo cubano relatou um ferido e rompeu relações diplomáticas com Washington horas depois. O presidente Donald Trump ameaçou um ataque \"muito mais poderoso\" se a ilha reagir.",
+        "Segundo militares americanos ouvidos pelo site USNI News, especializado em assuntos navais, os F-35A usaram bombas guiadas de pequeno diâmetro GBU-39 contra instalações de sistemas não tripulados do estaleiro naval de Havana e contra instalações de mísseis que não foram especificadas. Aviões-tanque KC-46 e KC-135 e caças F-15E e A-10 deram apoio à operação e ficaram de prontidão para uma eventual resposta cubana. Nenhum navio participou diretamente do ataque, segundo um oficial ouvido pelo USNI News.",
+        "## A justificativa de Washington",
+        "O chefe do Estado-Maior Conjunto, general Dan Caine, disse que o objetivo principal era destruir o programa cubano de armas não tripuladas. Segundo ele, o mau tempo e o aviso prévio dado a Cuba reduziram os danos colaterais, e as tropas cubanas não dispararam contra os aviões americanos. Os objetivos secundários eram defender a base naval de Guantánamo e retirar o pessoal da embaixada americana caso Cuba reagisse. O secretário de Defesa, Pete Hegseth, escreveu no X que Cuba vinha \"adquirindo, montando, armazenando e testando esses drones de ataque de forma encoberta\", informou a Gazeta do Povo, com a agência EFE, e avisou que \"qualquer represália será respondida com força avassaladora\". A Al Jazeera ressaltou que nenhuma prova foi apresentada.",
+        "Trump chamou a operação de \"um sucesso completo\" e falou numa \"nova e mortal ameaça\". Mas disse que a inteligência americana não mostrava um ataque iminente de Cuba, apenas que \"algo teria acontecido em algum momento\", segundo a CBS News. O secretário de Estado, Marco Rubio, classificou a capacidade de drones cubana como \"simplesmente intolerável\". O embaixador americano na ONU, Mike Waltz, citou o risco para o porto de Nova Orleans e para o Canal do Panamá.",
+        "No comunicado em que anunciou o ataque, Trump chamou Cuba de \"ditadura brutal\" e disse que o regime \"não deveria ter permissão para continuar existindo\", segundo a tradução publicada pela Revista Oeste. Mais tarde, afirmou que \"Cuba será livre\" e que os Estados Unidos podem \"ir até o fim\". Trump também disse que Rubio terá conversas com líderes cubanos. Rubio afirmou que o processo de mudança em Cuba \"precisa começar\", segundo a Al Jazeera.",
+        "## A resposta de Havana",
+        "O presidente cubano, Miguel Díaz-Canel, chamou o bombardeio de \"ataque completamente injustificado\" e disse que foi atingida uma instalação do sistema empresarial das Forças Armadas Revolucionárias. Segundo ele, houve um ferido e um pequeno incêndio, já apagado. Díaz-Canel afirmou que o governo fará \"todo o possível para evitar uma escalada militar\", mas responderá com força a novos ataques. As Forças Armadas cubanas foram postas em prontidão total de combate.",
+        "O chanceler Bruno Rodríguez anunciou em entrevista coletiva o rompimento das relações diplomáticas e disse que será fixado um prazo para a saída dos diplomatas americanos, segundo a RTP. Ele também suspendeu os voos de repatriação de migrantes cubanos vindos dos Estados Unidos e pediu sessões extraordinárias do Conselho de Segurança e da Assembleia Geral da ONU. Cuba quer as reuniões nesta terça-feira (29), segundo a Al Jazeera.",
+        "## Voos cancelados e alerta a americanos",
+        "A embaixada americana em Havana mandou cidadãos dos Estados Unidos ficarem abrigados onde estavam e suspendeu os serviços consulares de rotina até 1º de janeiro. A agência americana de aviação, a FAA, fechou o espaço aéreo cubano para as companhias dos Estados Unidos até as 9h desta terça, no horário da costa leste americana. A American Airlines cancelou 24 voos, e a Delta cancelou a ida e volta entre Miami e Havana, segundo a CBS. Em Little Havana, bairro cubano de Miami, houve comemorações.",
+        "O ataque ocorre menos de um ano depois da captura do venezuelano Nicolás Maduro, em 3 de janeiro, a primeira intervenção militar americana na América Latina em 2026, lembra a Al Jazeera. A partir de 3 de janeiro, o Congresso americano passa a ter maioria democrata nas duas Casas, e os democratas prometem votar limites às ações militares de Trump."
+      ],
+      "porQueImporta": "Traduzindo: os Estados Unidos bombardearam Cuba para destruir drones que dizem ser uma ameaça, e o próprio Trump admitiu que não havia ataque iminente. É fato que houve o bombardeio, um ferido e o rompimento de relações. É dúvida se haverá novos ataques ou uma negociação, que Rubio diz querer. Para o mundo, está em jogo até onde vai o uso da força no continente. Para o brasileiro, o caso testa a diplomacia do país e mexe com o petróleo, que chegou a subir com a notícia.",
+      "fontes": [
+        {
+          "nome": "USNI News",
+          "url": "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say"
+        },
+        {
+          "nome": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+        },
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+        },
+        {
+          "nome": "RTP",
+          "url": "https://www.rtp.pt/noticias/mundo/cuba-anuncia-rotura-de-relacoes-diplomaticas-com-os-eua_e1788000"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/hegseth-diz-que-ataque-dos-eua-em-havana-destruiu-drones-aereos-e-maritimos-de-cuba/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/mundo/foi-e-continua-sendo-uma-ditadura-brutal-leia-o-comunicado-de-trump-sobre-ataque-a-cuba/"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/bolsa-e-dolar-se-recuperam-e-fecham-estaveis-em-dia-de-ataque-a-cuba"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-29/mundo-1.jpg",
+        "legenda": "Miguel Díaz-Canel, presidente de Cuba, em 7 de julho de 2025, em foto de arquivo.",
+        "credito": "Ricardo Stuckert/PR",
+        "origem": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "secao": "Estados Unidos",
+      "titulo": "Democratas prometem frear Trump assim que assumirem o Congresso, e Rubio vai depor sobre Cuba",
+      "linhaFina": "Nova maioria toma posse em 3 de janeiro; republicanos se dividem entre o apoio ao ataque e a cobrança por autorização, e até democratas admitem que o poder de barrar o presidente é limitado",
+      "resumo": "Os democratas, que assumem o controle do Congresso americano em 3 de janeiro, prometem votar limites às ações militares de Trump depois do ataque a Cuba. Alguns republicanos também cobraram explicações. Rubio vai depor no Senado em 27 de janeiro.",
+      "texto": [
+        "Os democratas prometeram votar limites às ações militares de Donald Trump depois do bombardeio a Cuba nesta segunda-feira (28). Eles assumem o controle das duas Casas do Congresso americano em 3 de janeiro. O secretário de Estado, Marco Rubio, aceitou depor sobre o ataque à Comissão de Relações Exteriores do Senado em 27 de janeiro. Mas os próprios democratas admitem que o poder de barrar o presidente é limitado.",
+        "\"A partir de 3 de janeiro, Donald Trump vai enfrentar um Senado muito diferente\", disse o senador Chuck Schumer, que será o líder da maioria, segundo a ABC News. Ele afirmou que nem ele nem o Congresso foram consultados. Hakeem Jeffries, que deve assumir a presidência da Câmara, chamou os ataques de \"aventureirismo militar imprudente\" e disse que os democratas vão apresentar uma resolução de poderes de guerra na semana que vem, segundo a CBS News.",
+        "## O que os democratas querem fazer",
+        "O senador Tim Kaine, da Virgínia, disse que a nova maioria vai agir \"rapidamente\" para encerrar guerras não autorizadas, com resoluções de poderes de guerra sobre quatro operações e com corte de verbas do Pentágono para guerras não autorizadas, segundo a ABC News. O senador Adam Schiff, da Califórnia, afirmou que o Congresso precisa reafirmar seu poder como único órgão capaz de autorizar o uso da força militar.",
+        "O senador Chris Coons, de Delaware, que vai presidir a Comissão de Relações Exteriores, confirmou o depoimento de Rubio e questionou por que a embaixada não foi esvaziada antes do ataque. Ele disse que Rubio lhe mandou uma mensagem às 2h da madrugada, antes do bombardeio. Mark Warner e Jim Himes, que vão presidir as comissões de inteligência do Senado e da Câmara, prometeram cobrar respostas; Himes chamou a ação de \"ilegal e injustificada\". O vice-presidente, JD Vance, \"não esteve muito envolvido\" no planejamento, segundo fontes ouvidas pela CBS.",
+        "## Republicanos divididos",
+        "Do lado republicano, o deputado Brian Fitzpatrick disse que a Lei dos Poderes de Guerra \"foi violada\", segundo a CBS. O senador Mike Lee, de Utah, disse aguardar explicações sobre por que os ataques eram necessários e por que não foi pedida autorização ao Congresso. Seu colega de estado, John Curtis, afirmou que um envolvimento maior do Congresso teria fortalecido a estratégia e que conflitos prolongados exigem autorização.",
+        "Outros republicanos defenderam o ataque. O deputado Jim Jordan, que vai liderar a bancada republicana na Câmara a partir de janeiro, apoiou a ofensiva, e o senador Bernie Moreno, de Ohio, chamou a ação de \"segurança nacional de bom senso\". O presidente da Câmara, Mike Johnson, e o líder da maioria no Senado, John Thune, disseram ter sido informados por Rubio antes do bombardeio. Na tarde de segunda, Rubio, Hegseth e o diretor da CIA, John Ratcliffe, informavam os oito principais líderes do Congresso sobre a operação.",
+        "## Os limites do Congresso",
+        "A Lei dos Poderes de Guerra, de 1973, exige que o presidente informe o Congresso em até 48 horas depois de iniciar uma ação militar e limita a operação a 60 dias sem autorização, com mais 30 dias para a retirada, explica a Revista Oeste. Trump disse ao site Politico que o Congresso recebeu um aviso pouco antes do ataque.",
+        "Os democratas sabem que a lei tem pouca força prática. \"Não temos um botão de desligar\", disse o deputado Adam Smith, que vai presidir a Comissão das Forças Armadas da Câmara, à revista Time. Em junho, uma resolução sobre a guerra com o Irã passou nas duas Casas, mas não tinha efeito obrigatório; Trump a chamou de \"sem sentido\" e a ignorou. Democratas e alguns republicanos também travaram por mais de um mês o orçamento anual de defesa, de 1,15 trilhão de dólares, por causa da guerra com o Irã, e o Congresso entrou em recesso sem aprová-lo. Segundo a ABC, foi a primeira vez em 65 anos que a lei não passou.",
+        "O governo americano é financiado por uma lei provisória só até março, segundo a Time. A revista contabiliza que Trump já mandou atacar oito países no segundo mandato. Até lá, o depoimento de Rubio, marcado para 27 de janeiro, é o próximo compromisso público do governo sobre Cuba no Congresso."
+      ],
+      "porQueImporta": "Traduzindo: a Constituição americana dá ao Congresso o poder de declarar guerra, mas os presidentes atacam primeiro e explicam depois. É fato que os democratas terão maioria a partir de 3 de janeiro e que alguns republicanos também cobraram autorização. É dúvida se conseguirão algo além de resoluções simbólicas, já que o próprio Trump ignorou a do Irã. Para o mundo, e para o Brasil, saber se há freio a Trump ajuda a medir o risco de novos ataques no continente.",
+      "fontes": [
+        {
+          "nome": "ABC News",
+          "url": "https://abcnews.com/US/wireStory/democrats-vow-quickly-restrain-trump-cuba-power-congress-139218879"
+        },
+        {
+          "nome": "Time",
+          "url": "https://time.com/article/2026/12/28/can-democrats-stop-trump-from-launching-unauthorized-military-strikes-/"
+        },
+        {
+          "nome": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/mundo/lei-limita-a-60-dias-acao-de-trump-em-cuba-sem-aval-do-congresso/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-29/mundo-2.jpg",
+        "legenda": "Fachada oeste do Capitólio dos Estados Unidos, em Washington, em foto de arquivo.",
+        "credito": "Architect of the Capitol/Wikimedia Commons",
+        "rotuloLicenca": "Domínio público",
+        "origem": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_West_Front_in_March.jpg"
+      }
+    },
+    {
+      "secao": "Ucrânia",
+      "titulo": "Ucrânia e Rússia vão trocar 700 prisioneiros cada nesta quarta, e Putin assume míssil abatido na Finlândia",
+      "linhaFina": "Terceira etapa da troca leva o total a 1.702 militares por lado; fim da trégua de Natal teve 197 drones russos e quatro mortos numa só noite",
+      "resumo": "Ucrânia e Rússia vão trocar 700 prisioneiros de guerra cada nesta quarta-feira, antes do Ano-Novo. Na mesma semana, Putin assumiu a responsabilidade pelo míssil derrubado pela Finlândia e disse que foi falha técnica. Depois da trégua de Natal, ataques russos voltaram a matar civis.",
+      "texto": [
+        "A Ucrânia e a Rússia vão trocar 700 prisioneiros de guerra cada nesta quarta-feira (30), anunciou nesta segunda (28) o negociador ucraniano David Arakhamia. \"Outros 700 heróis poderão receber o Ano-Novo em casa\", escreveu no Telegram, segundo a Gazeta do Povo. A troca é a terceira etapa de um acordo maior, enquanto os ataques russos com drones voltaram com força depois da trégua de Natal.",
+        "Arakhamia, líder da bancada governista no Parlamento ucraniano, disse que os negociadores conseguiram fechar as listas, segundo a agência estatal ucraniana Ukrinform. As duas primeiras etapas libertaram 500 e 502 militares de cada lado; a segunda ocorreu em 16 de dezembro. Com a nova troca, o total chega a 1.702 soldados por lado, número que já tinha sido anunciado pelo presidente americano, Donald Trump.",
+        "## Civis e troca de todos por todos",
+        "Kiev diz estar pronta para uma troca de todos os prisioneiros por todos e propôs que a Rússia devolva 989 militares ucranianos, segundo o Quartel-General de Coordenação para o Tratamento de Prisioneiros de Guerra. Arakhamia e o chefe do gabinete do presidente, Kyrylo Budanov, devem participar pessoalmente das negociações da próxima troca.",
+        "A Ucrânia também cobra a libertação de civis que a Rússia mantém detidos. O ouvidor ucraniano de direitos humanos, Dmitro Lubinets, entregou aos russos uma lista com 2 mil nomes e diz que o número real pode ser \"consideravelmente maior\". Desde a invasão em larga escala, em fevereiro de 2022, 10.998 ucranianos voltaram para casa, sendo 10.083 militares e 915 civis. Os prisioneiros ucranianos passaram a receber cartas de familiares e pacotes com roupas de inverno, alimentos e remédios, segundo a Gazeta.",
+        "## O fim da trégua",
+        "A Rússia e a Ucrânia tinham acertado, com mediação americana, uma trégua de Natal, que também previa a suspensão das hostilidades em 31 de dezembro e 1º de janeiro, segundo a RTP. No sábado (26), o presidente Volodimir Zelenski acusou a Rússia de ter atacado na véspera e logo depois do cessar-fogo e alertou para um ataque de grande escala \"alguns dias antes do Ano-Novo\". \"Putin não tem intenção de deixar as pessoas na Ucrânia respirar\", disse, ao acusá-lo de tentar desacreditar os esforços diplomáticos americanos. Segundo o Estado-Maior ucraniano, a Rússia violou a trégua 7.383 vezes; os números são da Ucrânia e não foram verificados de forma independente.",
+        "Na noite de domingo para segunda, a Rússia lançou 197 drones contra a Ucrânia, e 165 foram derrubados ou neutralizados, segundo a Força Aérea ucraniana, citada pela Gazeta do Povo com a agência EFE. Três pessoas morreram em Zaporíjia, onde uma casa foi destruída, e um homem de 55 anos morreu em Jitomir, num ataque a uma instalação de transporte. Kiev e cidades vizinhas, como Brovary, Boryspil, Vyshhorod e Bucha, tiveram desligamentos de energia de emergência.",
+        "## O míssil na Finlândia",
+        "O presidente russo, Vladimir Putin, assumiu a responsabilidade pelo míssil de cruzeiro KH-101 que entrou na Finlândia em 23 de dezembro e foi abatido pela Força Aérea finlandesa em Pyhäjärvi. Depois de uma reunião do Conselho de Segurança russo, Putin telefonou ao presidente finlandês, Alexander Stubb, atribuiu o caso a uma falha técnica e disse que não foi intencional, segundo a Gazeta do Povo. Ao negar que o míssil levasse carga especial, afirmou: \"A ogiva era explosiva\".",
+        "Segundo a Presidência finlandesa, o telefonema foi iniciativa de Putin, que \"admitiu que foi um míssil russo que entrou no espaço aéreo finlandês devido a uma falha técnica\", informou a CNN Portugal, com a EFE. Em entrevista coletiva, Putin disse que a Rússia compreende \"a responsabilidade e a gravidade do incidente\", que o míssil se desviou da trajetória prevista e que Moscou fará o possível para evitar casos parecidos. Ele afirmou ainda que a parte russa vai levar a investigação \"até ao fim\". A Finlândia recolheu destroços do míssil.",
+        "O KH-101 tem ogiva de 400 quilos e alcance de 2.800 quilômetros. Num episódio separado, um avião de transporte russo An-124 violou por cerca de três minutos o espaço aéreo finlandês sobre o Golfo da Finlândia, a caminho de Kaliningrado, e corrigiu o rumo depois de ser avisado. Stubb pediu \"explicações completas\" e informou os aliados da Otan, aliança militar que a Finlândia integra desde 2023."
+      ],
+      "porQueImporta": "Traduzindo: no meio de uma guerra que não para, os dois lados ainda conseguem trocar prisioneiros, e 700 famílias ucranianas devem ter um parente de volta no Ano-Novo. É fato que a troca foi marcada e que a trégua de Natal acabou com novos mortos. É dúvida se o acordo maior, de todos por todos, sai do papel. O míssil russo na Finlândia mostra que a guerra pode respingar num país da Otan, que precisou ser avisada pelo governo finlandês.",
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/mundo/700-herois-para-o-ano-novo-kiev-marca-a-terceira-etapa-da-troca-de-prisioneiros-com-a-russia/"
+        },
+        {
+          "nome": "Ukrinform",
+          "url": "https://www.ukrinform.net/rubric-society/4199667-ukrainerussia-pow-swap-set-for-december-30-700-defenders-to-return-home-arakhamia.html"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/tregua-de-natal-acaba-e-197-drones-miram-a-ucrania-com-quatro-mortos-e-cortes-de-energia/"
+        },
+        {
+          "nome": "CNN Portugal (EFE)",
+          "url": "https://cnnportugal.iol.pt/putin/finlandia/putin-admite-que-missil-que-violou-espaco-aereo-da-finlandia-era-russo-e-fala-em-falha-tecnica/20271228/6b329d940cf2c0fc744bb442"
+        },
+        {
+          "nome": "RTP",
+          "url": "https://www.rtp.pt/noticias/mundo/zelensky-apela-a-desescalada-e-alerta-para-possivel-grande-ataque-russo-ate-ao-final-do-ano_n1787834"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-29/mundo-3.jpg",
+        "legenda": "Volodimir Zelenski em encontro com líderes dos Bálcãs, em Kiev, em 15 de junho de 2022, em foto de arquivo.",
+        "credito": "Presidência da Ucrânia (site oficial)/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_2022.jpg",
+        "licenca": "https://creativecommons.org/licenses/by/4.0/",
+        "rotuloLicenca": "CC BY 4.0"
+      }
+    },
+    {
+      "secao": "Reações",
+      "titulo": "Milei aplaude e vai jantar com Trump; China, Rússia e França veem violação do direito internacional",
+      "linhaFina": "Guterres diz que o mundo não precisa de \"outro confronto militar\"; Reino Unido e Itália evitam condenar, e a venezuelana María Corina Machado apoia a ofensiva",
+      "resumo": "O ataque americano a Cuba dividiu o mundo. Javier Milei comemorou e voou para jantar com Trump na Flórida. China, Rússia, França e o secretário-geral da ONU falaram em violação do direito internacional. Reino Unido e Itália pediram calma sem condenar Washington.",
+      "texto": [
+        "O presidente argentino, Javier Milei, comemorou o bombardeio americano a Cuba e voou nesta segunda-feira (28) para jantar com Donald Trump na Flórida. China, Rússia e França, ao contrário, disseram que o ataque violou o direito internacional. O secretário-geral da ONU, António Guterres, condenou a ofensiva e pediu que Washington e Havana busquem uma saída diplomática.",
+        "O jantar de líderes, a convite de Trump, é em Mar-a-Lago. Milei respondeu com um \"EXCELENTE\" numa postagem no X, segundo a CNN Brasil. Antes da confirmação do ataque, ele já tinha defendido a \"libertação do povo cubano\", chamado o regime de \"tirania comunista\" e dito que a Argentina tem a obrigação moral de ajudar Cuba a recuperar a liberdade, informou a Gazeta do Povo. Os Estados Unidos são o maior investidor estrangeiro direto na Argentina, e Milei fez 22 viagens ao país desde dezembro de 2023.",
+        "## As condenações",
+        "O Ministério das Relações Exteriores da China \"condena veementemente\" os ataques e pediu que os Estados Unidos interrompam imediatamente as operações militares, segundo o jornal The National, dos Emirados Árabes Unidos. Para Pequim, os americanos \"mais uma vez usaram a força contra um país soberano\". Na Rússia, o assessor do Kremlin Yuri Ushakov chamou o bombardeio de \"ato de agressão não provocada\", e a chancelaria russa falou em ação \"irresponsável\".",
+        "O presidente francês, Emmanuel Macron, pediu moderação e disse que a ação americana \"foi realizada em violação ao direito internacional\". A África do Sul afirmou que o uso da força contra a integridade territorial de outro Estado é \"um crime de agressão\" pelo direito internacional. A presidente do México, Claudia Sheinbaum, também condenou os ataques, segundo a CBS News. O Brasil classificou a ação como \"flagrante violação\" do direito internacional.",
+        "Guterres falou na sede da ONU, em Nova York. \"A última coisa de que nosso mundo precisa é de outro confronto militar\", disse, segundo a Revista Oeste. Ele pediu que os dois países evitem novas ações militares. A Oeste observou que o secretário-geral não mencionou os presos políticos cubanos: a organização Prisoners Defenders contava 1.360 presos políticos e de consciência na ilha até o fim de novembro.",
+        "Na Argentina, a oposição reagiu ao apoio de Milei. O ex-presidente Alberto Fernández disse que o presidente demonstra \"indecência\" e \"desapego à lei\" ao celebrar \"um bombardeio a um povo\", segundo a Gazeta do Povo, com a EFE. A ex-presidente Cristina Kirchner também criticou Trump.",
+        "## Quem evitou condenar",
+        "O governo britânico disse estar \"preocupado com os acontecimentos da noite em Cuba\" e afirmou que o Reino Unido \"não participou da operação militar americana\", sem condenar Washington, segundo o The National. O chanceler italiano, Antonio Tajani, pediu diálogo e que se evite uma escalada, mas acrescentou que Cuba \"certamente não é um país democrático\", informou a CNN Brasil. A Polônia disse acompanhar a situação \"com preocupação\".",
+        "A chefe da diplomacia da União Europeia, Kaja Kallas, escreveu no X que \"uma escalada adicional em relação a Cuba deve ser evitada a todo custo\" e pediu que os dois lados voltem à diplomacia, segundo a CNN Brasil. Ela disse que a União Europeia quer mudanças em Cuba, inclusive a libertação imediata dos presos políticos, e lembrou que o bloco destinou 16 milhões de euros em ajuda humanitária à ilha neste ano.",
+        "A líder da oposição venezuelana María Corina Machado declarou apoio aos esforços dos Estados Unidos para \"restaurar a liberdade\" em Cuba, segundo a CNN Brasil. Em Miami, exilados cubanos foram às ruas de Little Havana para comemorar, de acordo com a CBS. Em Havana, o governo convocou um ato diante da embaixada americana, segundo a Oeste.",
+        "## Efeitos práticos",
+        "Nos Estados Unidos, a FAA, a agência de aviação civil, fechou o espaço aéreo cubano para as companhias americanas até a manhã desta terça. A American Airlines cancelou 24 voos, e a embaixada americana em Havana suspendeu os serviços consulares de rotina até 1º de janeiro, segundo a CBS.",
+        "Os pedidos de reunião vão testar a ONU nos próximos dias. Cuba pediu sessões extraordinárias do Conselho de Segurança e da Assembleia Geral, e o governo brasileiro prepara uma carta aberta aos membros do conselho. No Conselho de Segurança, os Estados Unidos têm poder de veto sobre qualquer resolução."
+      ],
+      "porQueImporta": "Traduzindo: o ataque a Cuba separou os governos entre quem aplaude, quem condena e quem prefere não se comprometer. É fato que Milei apoiou, que China, Rússia e França condenaram e que Reino Unido e Itália ficaram no meio. É dúvida se a ONU fará algo além de discursos, já que os Estados Unidos têm poder de veto no Conselho de Segurança. Para o Brasil, que condenou o ataque, o mapa mostra com quem o país está alinhado nesta crise e com quem não está.",
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/mundo-reage-apos-ataque-dos-eua-contra-cuba-veja-declaracoes-de-lideres-e-paises/"
+        },
+        {
+          "nome": "The National",
+          "url": "https://www.thenationalnews.com/news/2026/12/28/china-russia-and-france-condemn-us-attack-on-cuba-as-breach-of-international-law/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/mundo/milei-desembarca-nos-eua-para-encontro-estrategico-com-trump-apos-ataque-a-cuba/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/mundo/secretario-geral-onu-eua-cuba/"
+        },
+        {
+          "nome": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/chefe-da-diplomacia-da-uniao-europeia-pede-que-cuba-e-eua-retomem-o-dialogo-diplomatico/"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/cristina-e-alberto-fernandez-condenam-ataque-dos-eua-a-cuba-alberto-critica-milei/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/mundo/regime-cubano-convoca-protesto-em-frente-a-embaixada-dos-eua/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-29/mundo-4.jpg",
+        "legenda": "O presidente argentino Javier Milei em reunião com Donald Trump, em foto de arquivo.",
+        "credito": "Official White House Photo by Molly Riley"
+      }
+    }
+  ],
+  "cultura": [],
+  "filosofia": [],
+  "tecnologia": [
+    {
+      "secao": "Tecnologia",
+      "titulo": "Trump se recusa a assinar lei que restringe chips de IA para a China, mas deixa a norma entrar em vigor",
+      "linhaFina": "Congresso aprovou o texto por unanimidade no Senado e por 331 a 0 na Câmara; Pequim ameaça contramedidas",
+      "resumo": "Donald Trump disse que não vai assinar a lei que endurece a venda de chips avançados de inteligência artificial para a China, mas que vai deixá-la virar lei. O Congresso aprovou o texto sem nenhum voto contra. A China promete reagir.",
+      "texto": [
+        "Donald Trump disse no domingo (27) que não vai assinar a lei que restringe chips de inteligência artificial para a China. Mas vai deixá-la entrar em vigor. A Lei de Modernização dos Controles de Exportação de 2026 passou no Congresso sem votos contra. Na véspera de Natal, ele tinha dito que assinaria o texto, segundo a ABC News.",
+        "Trump escreveu que a lei \"causa sérios danos à nossa relação com a China\" e a chamou de \"legislação equivocada\". Ele argumentou que a norma vai levar os chineses a acelerar a produção própria de chips, prejudicar os agricultores americanos e que as leis atuais já dão ao governo os poderes necessários.",
+        "A lei divide os chips avançados em duas categorias. Os \"restritos\", como os Blackwell da Nvidia, não poderão ter licença de exportação para empresas da China. Os \"cobertos\", como os H200, mais antigos, poderão ser liberados pelo Departamento de Comércio, desde que o Congresso seja avisado com 15 dias de antecedência. O texto também limita o acesso de empresas chinesas a esses chips por meio de serviços de computação em nuvem e exige o rastreamento de chips de centros de dados de IA enviados ao exterior.",
+        "O Senado aprovou a lei por unanimidade, e a Câmara, por 331 votos a 0, um dia depois. Segundo a Gazeta do Povo, o texto também limita o fornecimento e a manutenção de equipamentos usados para fabricar semicondutores.",
+        "Em Pequim, a porta-voz do Ministério das Relações Exteriores, Mao Ning, disse que a lei \"contraria gravemente\" os consensos econômicos e comerciais entre os presidentes dos dois países, e a China reiterou que adotará contramedidas se ela entrar em vigor, informou a Gazeta. O governo chinês não detalhou que medidas seriam essas."
+      ],
+      "fontes": [
+        {
+          "nome": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/mundo/china-reitera-que-adotara-contramedidas-se-lei-dos-eua-sobre-chips-entrar-em-vigor/"
+        }
+      ]
+    }
+  ],
+  "negocios": [
+    {
+      "secao": "Agronegócio",
+      "titulo": "Filipinas, maior comprador da carne suína brasileira, prorrogam o veto às importações até 25 de fevereiro",
+      "linhaFina": "Medida de salvaguarda ganha mais 30 dias e libera só 9,1 mil toneladas para a indústria processadora; país comprou US$ 714,9 milhões do Brasil até novembro",
+      "resumo": "As Filipinas estenderam até 25 de fevereiro a suspensão das importações de carne suína, que afeta o principal destino da carne brasileira. Uma cota de 9,1 mil toneladas fica liberada só para a indústria. De janeiro a novembro, o Brasil vendeu 336,2 mil toneladas ao país.",
+      "texto": [
+        "As Filipinas prorrogaram por mais 30 dias, até 25 de fevereiro de 2027, a suspensão das importações de carne suína. A medida vale para carne fresca, refrigerada e congelada, incluindo carcaças, cortes e miúdos. A ordem foi assinada em 23 de dezembro pelo secretário de Agricultura, Francisco Tiu Laurel Jr., e estende a suspensão de 60 dias que terminaria em 25 de janeiro, segundo a CNN Brasil.",
+        "A medida é uma salvaguarda comercial temporária, que pode durar até 200 dias, enquanto o governo filipino investiga o efeito das importações sobre a produção local. Importadores e processadores habilitados poderão trazer, juntos, até 9,1 mil toneladas entre 26 de dezembro e 25 de fevereiro, desde que a carne vá só para o processamento industrial, sem venda direta ao consumidor. Tiu Laurel disse que o governo busca equilibrar a proteção aos criadores locais com o abastecimento da indústria.",
+        "As Filipinas são o principal destino da carne suína brasileira. Em 2025, o país comprou 381,2 mil toneladas, ou US$ 885,1 milhões, 25,9% dos embarques do setor. De janeiro a novembro de 2026, foram 336,2 mil toneladas e US$ 714,9 milhões, segundo o Ministério da Agricultura; a associação do setor, a ABPA, contabiliza 349,6 mil toneladas no período. As fontes não explicam a diferença entre os números.",
+        "A prorrogação foi decidida depois de conversas com Brasil e Estados Unidos, segundo a CNN. Em novembro, Donald Trump tinha afirmado que as Filipinas comprariam produtos agrícolas americanos a partir de 1º de janeiro, no lugar de outros fornecedores, incluindo o Brasil. Segundo a Reuters, publicada pelo InfoMoney, a restrição original, imposta em novembro, citava prejuízo de 27,9 bilhões de pesos aos produtores filipinos nos sete primeiros meses de 2026, e a ABPA não tinha comentado a prorrogação até a publicação."
+      ],
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/agro/apos-dialogo-com-brasil-e-eua-filipinas-voltam-a-prorrogar-embargo-a-carne-suina/"
+        },
+        {
+          "nome": "InfoMoney (Reuters)",
+          "url": "https://www.infomoney.com.br/mundo/filipinas-prorrogam-restricao-a-carne-suina-e-libera-isencoes-limitadas/"
+        }
+      ]
+    }
+  ],
+  "marketing": [
+    {
+      "secao": "Comércio digital",
+      "titulo": "TikTok Shop diz ter pago 1,2 milhão de criadores e somado 227 mil lojistas no Brasil em 2026",
+      "linhaFina": "Balanço da plataforma vai até 21 de dezembro e atribui o resultado à \"compra por descoberta\", que mistura vídeo e venda",
+      "resumo": "O TikTok Shop informou que 1,21 milhão de criadores tiveram renda pela plataforma no Brasil em 2026 e que 227 mil lojistas fizeram vendas. A loja do TikTok chegou ao país em maio de 2025.",
+      "texto": [
+        "O TikTok Shop, a loja do aplicativo TikTok, informou que 1,21 milhão de criadores tiveram renda pela plataforma no Brasil em 2026, segundo o Propmark. O balanço vai de 1º de janeiro a 21 de dezembro. No mesmo período, 227 mil lojistas registraram vendas, de pequenos empreendedores a grandes marcas.",
+        "Nos últimos 30 dias do período, 632 mil criadores receberam comissões por vendas feitas no aplicativo, o que equivale a 52% da base anual com renda, pela conta do portal Central do Varejo. A empresa atribui os resultados ao modelo que chama de \"compra por descoberta\", que junta entretenimento e comércio eletrônico em vídeos e transmissões ao vivo.",
+        "Segundo a plataforma, os principais parceiros de entrega dobraram o número de postos de trabalho em 2026, e os parceiros regionais aumentaram as equipes em mais de 50%. A empresa não divulgou o volume de vendas do ano.",
+        "O TikTok Shop começou a operar no Brasil em maio de 2025. No balanço do primeiro ano, divulgado em junho, a empresa disse ter 134 milhões de usuários do TikTok no país e um volume de vendas 102 vezes maior em maio de 2026 do que no primeiro mês, informou a Central do Varejo. Os números são da própria empresa e não foram auditados de forma independente."
+      ],
+      "fontes": [
+        {
+          "nome": "Propmark",
+          "url": "https://propmark.com.br/digital/tiktok-shop-registra-12-milhao-de-criadores-e-227-mil-lojistas-em-2026/"
+        },
+        {
+          "nome": "Central do Varejo",
+          "url": "https://centraldovarejo.com.br/tiktok-shop-tem-121-milhao-de-criadores-ativos-e-227-mil-lojistas-no-brasil-em-2026/"
+        }
+      ]
+    }
+  ],
+  "moda": [
+    {
+      "secao": "Calçados",
+      "titulo": "Trégua entre EUA e China poupa calçados chineses de novas tarifas até julho",
+      "linhaFina": "Prorrogação por seis meses afasta aumento de até 20% sobre sapatos chineses, mas outros países produtores ainda podem ser taxados",
+      "resumo": "Os Estados Unidos e a China estenderam a trégua comercial até 10 de julho de 2027. Com isso, as marcas de calçados não devem ter aumentos amplos de tarifa sobre sapatos feitos na China até lá, segundo a WWD.",
+      "texto": [
+        "Os Estados Unidos e a China prorrogaram por seis meses, até 10 de julho de 2027, a trégua comercial entre os dois países. Com isso, as marcas de calçados não devem ter aumentos amplos de tarifa sobre sapatos fabricados na China até essa data, segundo a publicação especializada WWD.",
+        "A prorrogação foi anunciada em 23 de dezembro pelo secretário do Tesouro americano, Scott Bessent, e confirmada no dia seguinte pelo Ministério do Comércio da China, que disse que a medida contribuirá para a estabilidade das relações econômicas, segundo a Exame. A pausa original, acertada em 2025, venceria em 10 de novembro de 2026 e já tinha sido estendida até 10 de janeiro. Antes do novo acordo, o setor temia um aumento de até 20% sobre as tarifas já cobradas dos calçados chineses.",
+        "Outros países produtores ainda podem ser atingidos por uma nova ação do Escritório do Representante Comercial dos Estados Unidos (USTR), que propõe aumentos de até 15% para a União Europeia e de até 35% para o Vietnã, embora um acordo em negociação deva limitar a taxa vietnamita a 20%. O USTR marcou audiência sobre a proposta para 25 de janeiro.",
+        "Segundo a WWD, o banco Goldman Sachs prevê que as novas tarifas comecem a valer no fim de fevereiro ou em março. As tarifas recíprocas criadas em abril de 2025 foram consideradas ilegais pela Suprema Corte americana em fevereiro deste ano."
+      ],
+      "fontes": [
+        {
+          "nome": "WWD",
+          "url": "https://wwd.com/footwear-news/shoe-industry-news/us-china-trade-truce-extension-shoe-brands-duties-tariffs-1239512974/"
+        },
+        {
+          "nome": "Yahoo Finance (WWD)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/shoe-firms-china-tariff-reprieve-193311941.html"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/mundo/china-e-eua-mantem-tarifas-congeladas-ate-julho-de-2027/"
+        }
+      ]
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Calor no Réveillon. Até o fim do ano, 953 municípios devem estar em alerta para excesso de calor, e 751 deles em situação severa ou extrema, segundo o Ministério da Saúde. O nível extremo indica risco de morte.",
+      "fonte": {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pais-tera-953-municipios-em-alerta-para-excesso-de-calor-nesta-semana"
+      }
+    },
+    {
+      "texto": "Insulina semanal. A Anvisa aprovou o registro do Onswick, insulina de ação prolongada aplicada uma vez por semana, indicada para adultos com diabetes tipo 2. A resolução saiu no Diário Oficial desta segunda-feira (28).",
+      "fonte": {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-registro-de-insulina-de-aplicacao-semanal"
+      }
+    },
+    {
+      "texto": "Temporais no Sul. Subiu para três o número de mortos após chuvas e vendavais no Rio Grande do Sul, onde mais de 34 mil pessoas foram afetadas; 243 estão desabrigadas e 900 desalojadas, segundo a Defesa Civil.",
+      "fonte": {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/sobe-para-tres-o-numero-de-mortes-apos-temporais-no-rio-grande-do-sul-mais-de-34-mil-pessoas-foram-afetadas/"
+      }
+    },
+    {
+      "texto": "Inmet amplia alerta. O Instituto Nacional de Meteorologia ampliou o alerta de calor extremo para 15 estados e o Distrito Federal. O novo aviso vale para quarta-feira (30), e capitais podem ter máximas de até 40 °C.",
+      "fonte": {
+        "nome": "Poder360",
+        "url": "https://www.poder360.com.br/poder-brasil/inmet-amplia-alerta-de-calor-extremo-para-15-estados-e-o-df/"
+      }
+    },
+    {
+      "texto": "5G em um quarto dos celulares. A rede 5G já atende 25% dos acessos móveis no Brasil, com mais de 72 milhões de conexões registradas em 2026, 31,4% a mais que em 2025, segundo o Ministério das Comunicações.",
+      "fonte": {
+        "nome": "Tecnoblog",
+        "url": "https://tecnoblog.net/noticias/rede-5g-ja-atende-25-dos-acessos-moveis-no-brasil/"
+      }
+    }
+  ],
+  "paraEntender": {
+    "titulo": "O que o Congresso americano pode fazer para frear um ataque",
+    "itens": [
+      "A Constituição. Nos Estados Unidos, só o Congresso pode declarar guerra, mas o presidente comanda as Forças Armadas e costuma agir antes, alegando ameaça à segurança nacional.",
+      "A Lei dos Poderes de Guerra. Aprovada em 1973, obriga o presidente a informar o Congresso em até 48 horas depois de iniciar uma ação militar e limita a operação a 60 dias sem autorização, com mais 30 dias para retirar as tropas, segundo a Revista Oeste.",
+      "As resoluções. Deputados e senadores podem votar resoluções para encerrar uma operação. Em junho, uma sobre o Irã passou nas duas Casas, mas não tinha efeito obrigatório, e Trump a ignorou, segundo a revista Time.",
+      "O dinheiro. A arma mais forte é o orçamento: o Congresso pode cortar verbas de operações não autorizadas. O senador democrata Tim Kaine já defendeu esse caminho, segundo a ABC News.",
+      "O calendário. A nova maioria democrata assume em 3 de janeiro. O governo é financiado só até março, e o secretário de Estado, Marco Rubio, depõe no Senado sobre Cuba em 27 de janeiro."
+    ],
+    "fontes": [
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/mundo/lei-limita-a-60-dias-acao-de-trump-em-cuba-sem-aval-do-congresso/"
+      },
+      {
+        "nome": "Time",
+        "url": "https://time.com/article/2026/12/28/can-democrats-stop-trump-from-launching-unauthorized-military-strikes-/"
+      },
+      {
+        "nome": "ABC News",
+        "url": "https://abcnews.com/US/wireStory/democrats-vow-quickly-restrain-trump-cuba-power-congress-139218879"
+      }
+    ]
+  },
+  "capaOrdem": [
+    "mundo-1",
+    "politica-2",
+    "mundo-2",
+    "politica-1",
+    "destaque-1"
+  ]
+}
