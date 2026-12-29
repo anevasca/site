@@ -1,0 +1,119 @@
+{
+ "data": "2026-12-29",
+ "blocos": [
+  {
+   "quem": "maressa",
+   "texto": "Oi, eu sou Maressa Neves.",
+   "secao": "Abertura"
+  },
+  {
+   "quem": "junior",
+   "texto": "E eu sou Junior Neves."
+  },
+  {
+   "quem": "maressa",
+   "texto": "Hoje é terça-feira, 29 de dezembro, e está no ar A Nevasca em 10 Minutos. Os Estados Unidos bombardeiam Havana, e o governo Lula condena o ataque. O Tesouro passa a projetar a dívida pública em mais de 92 por cento do PIB em 2031. O Banco Central muda as regras do empréstimo no Pix. E Moraes reduz mais penas do 8 de Janeiro, mas barra a visita de Silas Malafaia a Bolsonaro. No fim, o editorial, com o Neves."
+  },
+  {
+   "quem": "junior",
+   "texto": "Na madrugada de segunda-feira, quatro caças F-35 americanos atacaram um estaleiro naval no porto de Havana. Segundo o governo Trump, o alvo era o programa cubano de drones e mísseis, que Washington considera uma ameaça. Nenhuma prova foi apresentada publicamente. Cuba relatou um ferido e um pequeno incêndio, rompeu relações diplomáticas com Washington e pediu sessões de emergência na ONU.",
+   "secao": "Manchete"
+  },
+  {
+   "quem": "maressa",
+   "texto": "Aqui no Brasil, o Itamaraty chamou o bombardeio de flagrante violação do direito internacional e pediu o fim imediato das hostilidades. O assessor Celso Amorim disse que Lula vai divulgar uma carta aberta aos membros do Conselho de Segurança da ONU. Lula também telefonou para o presidente do Uruguai, Yamandú Orsi, que comanda a Celac, a comunidade dos países latino-americanos e caribenhos."
+  },
+  {
+   "quem": "junior",
+   "texto": "O presidente da Câmara, Hugo Motta, também condenou. Disse que os ataques são injustificados e ferem a Carta das Nações Unidas. Já parlamentares do PL comemoraram nas redes. O líder do partido na Câmara, Sóstenes Cavalcante, disse que Lula é rápido para defender os tiranos. E o deputado Luiz Philippe de Orléans e Bragança afirmou que a operação expõe a falência da política externa do governo."
+  },
+  {
+   "quem": "maressa",
+   "texto": "E o que vem agora? Trump ameaçou um ataque muito mais forte se Cuba reagir, e disse que a ilha será livre. O secretário de Estado, Marco Rubio, vai explicar o ataque ao Senado americano em 27 de janeiro. Um detalhe importante: o próprio Trump admitiu que a inteligência americana não mostrava um ataque iminente de Cuba."
+  },
+  {
+   "quem": "junior",
+   "texto": "E o ataque dividiu o mundo. O presidente argentino, Javier Milei, comemorou e voou para jantar com Trump na Flórida. China, Rússia e França falaram em violação do direito internacional. O secretário-geral da ONU, António Guterres, disse que a última coisa de que o mundo precisa é de outro confronto militar.",
+   "secao": "Mundo"
+  },
+  {
+   "quem": "maressa",
+   "texto": "Nos Estados Unidos, a oposição promete reagir. Os democratas assumem o controle das duas Casas do Congresso no dia 3 de janeiro e querem votar limites às ações militares de Trump. Mas eles mesmos admitem que o poder de barrar o presidente é limitado: em junho, uma resolução sobre o Irã passou nas duas Casas, mas não tinha efeito obrigatório, e Trump a ignorou."
+  },
+  {
+   "quem": "junior",
+   "texto": "Na guerra da Ucrânia, uma notícia de alívio para centenas de famílias. Ucranianos e russos vão trocar 700 prisioneiros de cada lado nesta quarta-feira, antes do Ano-Novo. E Vladimir Putin admitiu que o míssil abatido pela Finlândia na semana passada era russo. Ele falou em falha técnica."
+  },
+  {
+   "quem": "maressa",
+   "texto": "Mas a trégua de Natal acabou mal. Na noite de domingo para segunda, a Rússia lançou 197 drones contra a Ucrânia, segundo a Força Aérea ucraniana. Quatro pessoas morreram, três delas em Zaporíjia, e Kiev teve cortes de energia de emergência."
+  },
+  {
+   "quem": "junior",
+   "texto": "Na economia, a primeira notícia é sobre as contas do governo. O Tesouro Nacional agora projeta que a dívida pública chegue a 92 vírgula 1 por cento do PIB em 2031. Em junho, o pico previsto era menor e mais cedo, em 2029. O próprio relatório aponta os juros altos como o principal motivo da piora.",
+   "secao": "Economia"
+  },
+  {
+   "quem": "maressa",
+   "texto": "E a inflação também preocupa. No boletim Focus, a pesquisa do Banco Central com o mercado, a previsão de inflação para 2026 subiu para 5 vírgula 21 por cento, acima do teto da meta, de 4 e meio por cento. Para 2027, a previsão é ainda maior, de 5 vírgula 38. E a Selic, a taxa básica de juros, continua em 13 vírgula 75 por cento ao ano."
+  },
+  {
+   "quem": "junior",
+   "texto": "Agora, uma notícia para quem usa o Pix. A partir de julho de 2027, os bancos só vão poder oferecer empréstimo na hora do pagamento a quem autorizar antes, e terão de esperar 24 horas depois dessa autorização. O aplicativo também vai ter de mostrar o custo total do empréstimo."
+  },
+  {
+   "quem": "maressa",
+   "texto": "E as regras chegam num momento difícil para o bolso. Segundo o Banco Central, a inadimplência no crédito livre chegou a 6 vírgula 8 por cento em novembro, o nível mais alto da série histórica, que começou em 2011. E os juros médios dessas linhas passaram de 50 por cento ao ano pela primeira vez desde 2017."
+  },
+  {
+   "quem": "junior",
+   "texto": "Em Brasília, o presidente do Supremo, Edson Fachin, propôs proibir que um ministro derrube sozinho a decisão de um colega. A ideia surgiu depois da disputa entre os ministros Flávio Dino e Luiz Fux sobre a diplomação de Deltan Dallagnol. Para valer, a proposta ainda precisa ser aprovada pelos ministros.",
+   "secao": "Política"
+  },
+  {
+   "quem": "maressa",
+   "texto": "O ministro Alexandre de Moraes reduziu as penas de mais 47 condenados pelo 8 de Janeiro, com base na Lei da Dosimetria. Já são 384 execuções penais revistas. No mesmo dia, Moraes negou o benefício ao ex-deputado Daniel Silveira e proibiu a visita do pastor Silas Malafaia a Bolsonaro, por ver finalidade política no encontro."
+  },
+  {
+   "quem": "junior",
+   "texto": "Lula já anunciou 20 ministros para o quarto mandato e promete divulgar o restante até 1º de janeiro. A Esplanada pode chegar a 41 ministérios, o maior número desde a redemocratização. E uma pesquisa Nexus mostra 49 por cento de aprovação ao governo e 47 de desaprovação, um empate técnico."
+  },
+  {
+   "quem": "maressa",
+   "texto": "Na mesma pesquisa, segurança pública e violência aparecem como o maior problema do país, citadas por 21 por cento dos entrevistados. Depois vêm saúde, com 17, e, empatados, custo de vida, impostos e corrupção. Vale um cuidado: a rodada de novembro foi feita por telefone, e a de dezembro, com entrevistas presenciais, o que atrapalha a comparação entre os dois meses."
+  },
+  {
+   "quem": "junior",
+   "texto": "Nos negócios, um alerta para o agro. As Filipinas, maior compradora da carne suína brasileira, prorrogaram até 25 de fevereiro a suspensão das importações. Até novembro, o país tinha comprado mais de 700 milhões de dólares em carne suína do Brasil.",
+   "secao": "Negócios"
+  },
+  {
+   "quem": "maressa",
+   "texto": "No comércio digital, o TikTok Shop diz que 1 milhão e 200 mil criadores tiveram renda pela plataforma no Brasil em 2026, e que 227 mil lojistas fizeram vendas. Os números são da própria empresa.",
+   "secao": "Marketing"
+  },
+  {
+   "quem": "junior",
+   "texto": "E na tecnologia, Donald Trump disse que não vai assinar a lei que restringe a venda de chips de inteligência artificial para a China, mas vai deixar que ela vire lei. O Congresso americano aprovou o texto sem nenhum voto contra, e a China promete reagir. E na moda, a trégua comercial entre Estados Unidos e China foi prorrogada até julho de 2027. Com isso, as marcas de calçados não devem ter aumentos amplos de tarifa sobre os sapatos fabricados na China até lá.",
+   "secao": "Tecnologia"
+  },
+  {
+   "quem": "maressa",
+   "texto": "No editorial de hoje: A soberania pertence ao povo, não à ditadura. Com o Neves.",
+   "secao": "Editorial"
+  },
+  {
+   "quem": "junior",
+   "texto": "O governo brasileiro tem o direito de questionar a operação americana. Mas a Nevasca pergunta: quando será defendida, com a mesma indignação, a liberdade do próprio povo cubano? Cuba tinha 1.360 presos políticos e de consciência no fim de novembro, segundo a organização Prisoners Defenders. A tradição cristã reformada rejeita que qualquer autoridade terrena seja dona da consciência e da liberdade das pessoas. Defender Cuba é defender os cubanos. O editorial completo está no site."
+  },
+  {
+   "quem": "junior",
+   "texto": "A Nevasca é feita com ajuda de inteligência artificial, e o passo a passo está na página Como fazemos, no site. Lá você lê cada matéria inteira, com todas as fontes. Siga o jornal no X e no canal do WhatsApp, e procure este programa no Spotify, pra começar o dia muito mais informado!",
+   "secao": "Encerramento"
+  },
+  {
+   "quem": "maressa",
+   "texto": "Obrigada pela companhia e até amanhã!"
+  }
+ ]
+}
