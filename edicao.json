@@ -938,7 +938,13 @@
           "nome": "Club of Mozambique",
           "url": "https://clubofmozambique.com/news/mozambique-terrorists-attack-nipepe-district-in-niassa-again/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-30/mundo-3.jpg",
+        "legenda": "Insurgentes do grupo conhecido como Al-Shabaab, ligado ao Estado Islâmico, depois do ataque à cidade de Palma, em Cabo Delgado, no norte de Moçambique, em março de 2021. Imagem de arquivo divulgada pelo próprio grupo; não é do ataque de dezembro em Niassa.",
+        "credito": "Divulgação/ASWJ, via BBC",
+        "origem": "Imagem enviada pelo editor (publicada pela BBC)"
+      }
     },
     {
       "secao": "Ásia",
