@@ -1041,7 +1041,15 @@
           "nome": "Quartz",
           "url": "https://qz.com/google-hacker-stole-gemini-ai-model-code-122926"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-30/tecnologia-1.jpg",
+        "legenda": "Símbolo do Google Gemini, em imagem ilustrativa; não mostra o acesso indevido.",
+        "credito": "Rolexsyntax/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:Google-gemini-icon.svg",
+        "licenca": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "rotuloLicenca": "CC0 1.0"
+      }
     }
   ],
   "negocios": [
