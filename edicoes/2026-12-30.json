@@ -105,9 +105,11 @@
     ],
     "imagem": {
       "arquivo": "img/ed-2026-12-30/manchete.jpg",
-      "legenda": "O Congresso Nacional visto através dos arcos do Palácio do Itamaraty, sede do Ministério das Relações Exteriores, em Brasília, em foto de arquivo.",
-      "credito": "Rafa Neddermeyer/Agência Brasil",
-      "origem": "https://anevasca.com.br/img/2026-11-23-destaque-2.jpg"
+      "legenda": "A sala do Conselho de Segurança das Nações Unidas, em Nova York, vazia, em foto de arquivo feita antes de 2026. A imagem não registra a sessão sobre Cuba.",
+      "credito": "Patrick Gruban/Wikimedia Commons",
+      "origem": "https://commons.wikimedia.org/wiki/File:United_Nations_Security_Council.jpg",
+      "licenca": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
+      "rotuloLicenca": "CC BY-SA 2.0 (redimensionada)"
     }
   },
   "editorial": {
@@ -303,11 +305,6 @@
           "url": "https://www.correiobraziliense.com.br/economia/2026/12/7557626-mercado-eleva-projecao-da-inflacao-de-2027-e-reduz-pib-pela-10-semana-seguida.html"
         }
       ],
-      "imagem": {
-        "arquivo": "img/ed-2026-12-30/destaque-2.jpg",
-        "legenda": "Moeda de real, calculadora e gráfico, em foto de arquivo.",
-        "credito": "Marcello Casal Jr./Agência Brasil"
-      },
       "grafico": {
         "tipo": "linha",
         "titulo": "IGP-M acumulado em 12 meses",
@@ -421,12 +418,6 @@
           "url": "https://www.portaldoholanda.com.br/economia/receitas-extraordinarias-com-combustiveis-somam-r-79315-bilhoes-ate-novembro-mostra-tesouro"
         }
       ],
-      "imagem": {
-        "arquivo": "img/ed-2026-12-30/destaque-3.jpg",
-        "legenda": "Fachada do Ministério da Fazenda com o letreiro do órgão, na Esplanada dos Ministérios, em Brasília, em foto de arquivo.",
-        "credito": "Rafa Neddermeyer/Agência Brasil",
-        "origem": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-05/governo-bloqueia-r-221-bi-do-orcamento-de-2026"
-      },
       "grafico": {
         "tipo": "barras",
         "titulo": "Déficit primário do governo central",
@@ -514,14 +505,6 @@
           "url": "https://www.correiodamanha.com.br/economia/funcionalismo-publico/2026/12/345152-reajustes-no-funcionalismo-federal-avancam-ate-2029.html"
         }
       ],
-      "imagem": {
-        "arquivo": "img/ed-2026-12-30/politica-1.jpg",
-        "legenda": "Davi Alcolumbre, presidente do Senado, fala à imprensa, em foto de arquivo de 7 de outubro de 2025.",
-        "credito": "Jonas Pereira/Agência Senado",
-        "origem": "https://www.flickr.com/photos/agenciasenado/54839749780/",
-        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rotuloLicenca": "CC BY-SA 4.0"
-      },
       "grafico": {
         "tipo": "barras",
         "titulo": "Reajuste acumulado de servidores do Judiciário e do MPU",
@@ -607,11 +590,11 @@
       ],
       "imagem": {
         "arquivo": "img/ed-2026-12-30/politica-2.jpg",
-        "legenda": "O ministro Gilmar Mendes (à esquerda) ao lado de Celso de Mello na abertura do Ano Judiciário de 2017, no STF, em foto de arquivo.",
+        "legenda": "Gilmar Mendes (à esquerda) ouve o ministro Celso de Mello durante a sessão de abertura do Ano Judiciário no STF, em Brasília, em 1º de fevereiro de 2017, em foto de arquivo. A imagem não retrata o despacho sobre o TCDF.",
         "credito": "José Cruz/Agência Brasil",
         "origem": "https://commons.wikimedia.org/wiki/File:Gilmar_Mendes_e_Celso_de_Mello.jpg",
-        "licenca": "https://creativecommons.org/licenses/by/3.0/br/",
-        "rotuloLicenca": "CC BY 3.0 BR"
+        "licenca": "https://creativecommons.org/licenses/by/3.0/br/deed.pt_BR",
+        "rotuloLicenca": "CC BY 3.0 BR (redimensionada)"
       }
     },
     {
@@ -659,10 +642,10 @@
       ],
       "imagem": {
         "arquivo": "img/ed-2026-12-30/politica-3.jpg",
-        "legenda": "O ministro Alexandre de Moraes, relator da execução da pena de Daniel Silveira, em sessão plenária do STF em 15 de setembro de 2026, em foto de arquivo.",
+        "legenda": "Os ministros Alexandre de Moraes e Dias Toffoli durante sessão plenária do STF, em Brasília, em 12 de fevereiro de 2026, em foto de arquivo.",
         "credito": "Rosinei Coutinho/STF",
-        "origem": "https://www.flickr.com/photos/supremotribunalfederal/55530502380/",
-        "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "origem": "https://commons.wikimedia.org/wiki/File:Sess%C3%A3o_plen%C3%A1ria_do_STF_-_2026_02_12_(55092599809).jpg",
+        "licenca": "https://commons.wikimedia.org/wiki/Template:PD-author-FlickrPDM",
         "rotuloLicenca": "Domínio público"
       }
     },
@@ -719,8 +702,11 @@
       ],
       "imagem": {
         "arquivo": "img/ed-2026-12-30/politica-4.jpg",
-        "legenda": "Plenário da Câmara dos Deputados durante sessão deliberativa, em foto de arquivo.",
-        "credito": "Vinicius Loures/Câmara dos Deputados"
+        "legenda": "Anielle Franco, então ministra da Igualdade Racial, em cerimônia em Brasília, em janeiro de 2023, em foto de arquivo.",
+        "credito": "Ricardo Stuckert/PR",
+        "origem": "https://commons.wikimedia.org/wiki/File:2023-01-26_Anielle_Franco.JPG",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/deed.pt_BR",
+        "rotuloLicenca": "CC BY 2.0"
       }
     }
   ],
@@ -793,13 +779,7 @@
           "nome": "Jovem Pan",
           "url": "https://jovempan.com.br/mundo/trump-diz-que-governo-de-cuba-esta-disposto-a-falar-apos-ataque-dos-eua/"
         }
-      ],
-      "imagem": {
-        "arquivo": "img/ed-2026-12-30/mundo-1.jpg",
-        "legenda": "Donald Trump fala com jornalistas na Casa Branca, em foto de arquivo.",
-        "credito": "Official White House Photo",
-        "origem": "https://anevasca.com.br/img/ed-2026-12-13/mundo-1.jpg"
-      }
+      ]
     },
     {
       "secao": "Cuba",
@@ -1000,11 +980,11 @@
       ],
       "imagem": {
         "arquivo": "img/ed-2026-12-30/mundo-4.jpg",
-        "legenda": "Palácio Presidencial de Taiwan, em Taipé, em foto de arquivo.",
-        "credito": "CEphoto, Uwe Aranas/Wikimedia Commons",
-        "origem": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Presidential-Office-Building-01.jpg",
-        "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "rotuloLicenca": "CC BY-SA 3.0"
+        "legenda": "O presidente de Taiwan, Lai Ching-te, em foto de arquivo de 1º de outubro de 2024. A imagem não registra a resposta às declarações de Donald Trump.",
+        "credito": "Presidência de Taiwan (總統府)",
+        "origem": "https://commons.wikimedia.org/wiki/File:President_Lai_Ching-te_2024-10-01.jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/deed.en",
+        "rotuloLicenca": "CC BY 2.0 (redimensionada)"
       },
       "grafico": {
         "tipo": "barras",
@@ -1098,7 +1078,15 @@
           "nome": "Agora São Paulo",
           "url": "https://agorasp.com/magalu-mglu3-cai-mais-de-19-apos-negar-tratativas-com-jd-entenda-o-caso"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-30/negocios-1.jpg",
+        "legenda": "Frederico Trajano, CEO do Magazine Luiza, em retrato de arquivo publicado em 2021. A imagem não registra as negociações nem o pregão de 29 de dezembro.",
+        "credito": "Magazine Luiza - Magalu",
+        "origem": "https://commons.wikimedia.org/wiki/File:Magazine_Luiza_Frederico_Trajano_(51387342734).jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/deed.en",
+        "rotuloLicenca": "CC BY 2.0"
+      }
     }
   ],
   "marketing": [
@@ -1148,7 +1136,15 @@
           "nome": "ShreddER",
           "url": "https://shredder.news/billionaire-boys-club-store-closures/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-30/moda-1.jpg",
+        "legenda": "Pharrell Williams, cofundador da Billionaire Boys Club, em Berlim, em 27 de fevereiro de 2004, em foto de arquivo. A imagem não foi feita nas lojas que serão fechadas.",
+        "credito": "Matti Hillig (foto di matti)/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:PHARRELL_WILLIAMS_by_foto_di_matti.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "rotuloLicenca": "CC BY-SA 3.0"
+      }
     }
   ],
   "breves": [
@@ -1212,10 +1208,10 @@
     ]
   },
   "capaOrdem": [
-    "politica-1",
-    "mundo-2",
-    "mundo-1",
     "politica-2",
-    "destaque-2"
+    "politica-4",
+    "mundo-2",
+    "politica-3",
+    "mundo-4"
   ]
 }
