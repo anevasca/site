@@ -531,6 +531,12 @@
           "nome": "Gazeta do Povo e Correio da Manhã",
           "url": "https://www.gazetadopovo.com.br/republica/congresso-derruba-vetos-de-lula-a-reajustes-de-servidores-apos-aprovar-ajuste-fiscal/"
         }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2026-12-30/politica-1.jpg",
+        "legenda": "O presidente do Senado, Davi Alcolumbre, na Mesa do plenário, em foto de arquivo. A imagem não registra a promulgação dos reajustes.",
+        "credito": "Jonas Pereira/Agência Senado",
+        "origem": "Foto de arquivo enviada pelo editor"
       }
     },
     {
@@ -1227,10 +1233,10 @@
     ]
   },
   "capaOrdem": [
+    "politica-1",
     "politica-2",
     "politica-4",
     "mundo-2",
-    "politica-3",
-    "mundo-4"
+    "politica-3"
   ]
 }
