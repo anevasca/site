@@ -785,7 +785,12 @@
           "nome": "Jovem Pan",
           "url": "https://jovempan.com.br/mundo/trump-diz-que-governo-de-cuba-esta-disposto-a-falar-apos-ataque-dos-eua/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2026-12-30/mundo-1.jpg",
+        "legenda": "Ilustração gerada por inteligência artificial: silhueta de Donald Trump diante das bandeiras dos Estados Unidos e de Cuba e da orla de Havana. Não é uma fotografia.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
+      }
     },
     {
       "secao": "Cuba",
