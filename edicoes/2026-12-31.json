@@ -31,7 +31,7 @@
     "resumo": "Alexandre de Moraes negou o pedido da defesa de Jair Bolsonaro para reduzir a pena com base na Lei da Dosimetria. A condenação continua em 27 anos e 3 meses. O ministro aplicou só as regras novas de progressão de regime e de remição, e a oposição acusou o ministro de parcialidade.",
     "texto": [
       "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), nega o pedido de Jair Bolsonaro para reduzir a pena pela Lei da Dosimetria. A decisão é de quarta-feira (30), e a condenação do ex-presidente pela trama golpista continua em 27 anos e 3 meses.",
-      "A defesa queria baixar a pena para 22 anos, 1 mês e 10 dias. Moraes recusou o corte, mas aplicou dois pontos da lei que valem para todos os condenados: a fração menor para a progressão de regime e a remição, o desconto de pena por trabalho, estudo e leitura, também na prisão domiciliar. O novo cálculo do tempo que falta para Bolsonaro deixar o regime fechado ainda não foi feito.",
+      "A defesa queria baixar a pena para 22 anos, 1 mês e 10 dias. Moraes recusou o corte, mas aplicou as novas regras de progressão de regime e de remição previstas na lei: a fração menor para a progressão de regime e a remição, o desconto de pena por trabalho, estudo e leitura, também na prisão domiciliar. O novo cálculo do tempo que falta para Bolsonaro deixar o regime fechado ainda não foi feito.",
       "\"Mantenho integralmente a pena do sentenciado Jair Messias Bolsonaro fixada no acórdão condenatório\", escreveu o ministro na decisão de 43 páginas, segundo a Jovem Pan. A Revista Oeste informou que as penas dos outros integrantes do chamado núcleo crucial também foram mantidas, entre elas as de Walter Braga Netto (26 anos), Anderson Torres e Almir Garnier (24 anos cada) e Augusto Heleno (21 anos).",
       "Bolsonaro, de 71 anos, cumpre a pena em prisão domiciliar humanitária, por motivo de saúde. Segundo a decisão, ele já cumpriu 1 ano, 4 meses e 11 dias, sem nenhum desconto por remição homologado até agora.",
       "## O que a defesa pediu",
@@ -47,7 +47,7 @@
       "## O que muda na prática",
       "A lei fixou em um sexto da pena o tempo mínimo para a progressão de regime nos crimes contra o Estado Democrático de Direito. Antes, a exigência era de 25%, segundo a Jovem Pan. Moraes mandou aplicar a regra de imediato e reconheceu a possibilidade de remição durante a prisão domiciliar.",
       "A Vara de Execuções Penais do Distrito Federal terá cinco dias para refazer as contas e enviar ao STF um novo atestado de pena, mesmo durante o recesso do Judiciário. A decisão não diz quando Bolsonaro poderá pedir o semiaberto.",
-      "O resultado é diferente do que Moraes tem decidido para outros condenados. Segundo o Migalhas, Moraes já analisou 220 execuções penais com base na lei e assinou mais 50 decisões em 22 de dezembro; de acordo com o STF, a revisão prioriza presos e penas menores. Num desses lotes, ele reduziu as penas de cinco de seis condenados apontados como lideranças regionais, organizadores ou financiadores ligados ao 8 de Janeiro, segundo o Migalhas.",
+      "Em outras execuções penais analisadas com base na mesma lei, Moraes concedeu reduções de pena. Segundo o Migalhas, Moraes já analisou 220 execuções penais com base na lei e assinou mais 50 decisões em 22 de dezembro; de acordo com o STF, a revisão prioriza presos e penas menores. Num desses lotes, ele reduziu as penas de cinco de seis condenados apontados como lideranças regionais, organizadores ou financiadores ligados ao 8 de Janeiro, segundo o Migalhas.",
       "## A reação da oposição",
       "A decisão provocou reação imediata no PL. O senador Rogério Marinho (PL-RN), líder da oposição no Senado e candidato à presidência da Casa, disse em nota que Moraes \"jamais deveria ter julgado\" um processo em que se colocou como vítima e o acusou de parcialidade. \"O poder absoluto flerta com o autoritarismo e desequilibra a democracia\", escreveu, segundo a CNN Brasil.",
       "Marinho também defendeu, de acordo com a Revista Oeste, que o Senado retome o debate sobre anistia e examine possíveis crimes de responsabilidade de autoridades.",
@@ -56,7 +56,7 @@
       "Bolsonaro foi condenado pela Primeira Turma do STF em setembro de 2025, por 4 votos a 1, com divergência do ministro Luiz Fux. O Congresso aprovou a Lei da Dosimetria em dezembro de 2025, Lula a vetou por inteiro, o veto foi derrubado e o presidente do Senado, Davi Alcolumbre, promulgou a lei em 8 de maio de 2026.",
       "Moraes, relator das ações contra a lei, suspendeu seus efeitos até o julgamento. Em 15 de dezembro, o plenário validou a norma por maioria, com ressalvas do ministro Flávio Dino, que apontou falhas de redação e pediu ao Congresso que as corrija. O tribunal deixou claro que a aplicação não seria automática: cada execução penal seria analisada caso a caso."
     ],
-    "porQueImporta": "Traduzindo: o Congresso aprovou a Lei da Dosimetria, o STF a validou, e o relator decidiu que o principal condenado não tem direito ao corte de pena, só às regras novas de progressão e remição. É fato que a pena segue em 27 anos e 3 meses; ainda não se sabe quando Bolsonaro poderá pedir o semiaberto. A oposição acusa Moraes de parcialidade, e a decisão sobre quem cabe numa lei votada pelo Congresso ficou nas mãos de um só ministro. Agora, a Vara de Execuções refaz as contas.",
+    "porQueImporta": "Traduzindo: o Congresso aprovou a Lei da Dosimetria, o STF a validou, e o relator decidiu que o principal condenado não tem direito ao corte de pena, só às regras novas de progressão e remição. É fato que a pena segue em 27 anos e 3 meses; ainda não se sabe quando Bolsonaro poderá pedir o semiaberto. A oposição acusa Moraes de parcialidade, e a aplicação da lei ao caso foi decidida individualmente pelo relator, com recurso ainda possível. Agora, a Vara de Execuções refaz as contas.",
     "fontes": [
       {
         "nome": "Migalhas",
@@ -102,32 +102,32 @@
     "grafico": {
       "tipo": "barras",
       "titulo": "As penas de Bolsonaro, crime a crime",
-      "subtitulo": "Anos de prisão fixados pelo STF em 2025 e mantidos por Moraes (meses convertidos em fração de ano)",
+      "subtitulo": "Meses de prisão fixados pelo STF em 2025 e mantidos por Moraes; a soma dá 327 meses, ou 27 anos e 3 meses",
       "prefixo": "",
-      "sufixo": " anos",
-      "casas": 1,
+      "sufixo": " meses",
+      "casas": 0,
       "dados": [
         {
-          "rotulo": "Golpe de Estado",
-          "valor": 8.2,
+          "rotulo": "Golpe de Estado (8 anos e 2 meses)",
+          "valor": 98,
           "destaque": true
         },
         {
-          "rotulo": "Organização criminosa armada",
-          "valor": 7.6
+          "rotulo": "Organização criminosa armada (7 anos e 7 meses)",
+          "valor": 91
         },
         {
-          "rotulo": "Abolição violenta do Estado Democrático",
-          "valor": 6.5,
+          "rotulo": "Abolição violenta do Estado Democrático (6 anos e 6 meses)",
+          "valor": 78,
           "destaque": true
         },
         {
-          "rotulo": "Dano qualificado",
-          "valor": 2.5
+          "rotulo": "Dano qualificado (2 anos e 6 meses)",
+          "valor": 30
         },
         {
-          "rotulo": "Deterioração de patrimônio tombado",
-          "valor": 2.5
+          "rotulo": "Deterioração de patrimônio tombado (2 anos e 6 meses)",
+          "valor": 30
         }
       ],
       "fonte": {
@@ -156,7 +156,7 @@
   "destaques": [
     {
       "secao": "Emprego",
-      "titulo": "Brasil fecha 12,7 mil vagas formais em novembro, o pior resultado para o mês na série iniciada em 2020",
+      "titulo": "Brasil fecha 12.751 vagas formais em novembro, o pior resultado para o mês na série iniciada em 2020",
       "linhaFina": "Construção, indústria e agropecuária puxam o saldo negativo do Caged; no acumulado do ano, país ainda cria 1,25 milhão de postos, 34,3% a menos que no mesmo período de 2025",
       "resumo": "O Brasil fechou 12.751 vagas com carteira assinada em novembro, segundo o Caged. É o pior novembro da série atual, iniciada em 2020. No ano, o saldo ainda é positivo em 1,25 milhão de empregos, mas um terço menor que o de 2025.",
       "texto": [
@@ -164,7 +164,7 @@
         "É o pior resultado para novembro desde 2020, quando começou a série atual do Novo Caged, segundo O Tempo, a Gazeta do Povo e o InfoMoney. Na comparação com a série antiga, até 2019 e sem ajuste sazonal, foi o pior novembro desde 2016, segundo cálculo da agência Reuters citado pelo InfoMoney. O número contrariou a previsão de economistas ouvidos pela Reuters, que esperavam a criação líquida de 20 mil vagas.",
         "Em novembro de 2025, o saldo havia sido positivo em 79.641 vagas, de acordo com a Gazeta do Povo. Em outubro deste ano, o país já tinha criado só 3.271 postos, o pior outubro desde 2020, segundo O Tempo.",
         "## Construção e indústria lideram os cortes",
-        "Três dos cinco grandes setores fecharam vagas em novembro, segundo os dados do ministério publicados pela Agência Gov. A construção perdeu 41.933 postos; a indústria, 36.691; e a agropecuária, 19.323. Do outro lado, o comércio abriu 55.969 vagas e os serviços, 29.232.",
+        "Três dos cinco grandes setores fecharam vagas em novembro, segundo os dados do ministério publicados pela Agência Gov. A construção perdeu 41.933 postos; a indústria, 36.691; e a agropecuária, 19.323. Do outro lado, o comércio abriu 55.969 vagas e os serviços, 29.232. Pela conta da Nevasca, a soma dos cinco setores dá 12.746 vagas fechadas, cinco a menos que o saldo total; as fontes consultadas não explicam a diferença.",
         "Nos estados, 14 das 27 unidades da Federação terminaram o mês no negativo, segundo a Revista Oeste. Minas Gerais teve o pior saldo, com 12,9 mil vagas a menos, seguida por Goiás, com 10,2 mil, e Mato Grosso do Sul, com 8,6 mil, de acordo com O Tempo. São Paulo teve o melhor resultado, com 14.214 vagas criadas, à frente do Rio de Janeiro (8.482) e do Distrito Federal (3.682).",
         "O salário médio real de admissão, já descontada a inflação, ficou em R$ 2.414,72 em novembro. O valor é R$ 15,84 menor que o de outubro (queda de 0,65%) e R$ 9,03 menor que o de novembro de 2025 (queda de 0,37%), segundo o ministério. O estoque de empregos formais chegou a 48.359.047 vínculos.",
         "## Saldo do ano segue positivo, mas menor",
@@ -177,10 +177,10 @@
         "O ministro disse ainda não enxergar recessão em 2027 e esperar um mercado de trabalho parecido com o de 2026, segundo O Povo. Ele previu um número alto de demissões em dezembro, o que, segundo ele, ocorre todos os anos. Sobre o fim da escala 6x1, em vigor desde 16 de dezembro, afirmou que a relação da nova jornada com as demissões \"é zero\", segundo a Gazeta.",
         "## Analistas veem perda de fôlego",
         "Com ajuste sazonal, que desconta efeitos típicos de cada mês, o saldo passou de 8,8 mil vagas negativas em outubro para 13,9 mil positivas em novembro, segundo a ASA, citada pelo InfoMoney. Para o economista Leandro Padulla, da ASA, a melhora veio principalmente da queda dos desligamentos, e não de mais contratações. As admissões caíram pelo terceiro mês seguido.",
-        "A XP calcula que o ritmo de geração de vagas, na média de três meses com ajuste sazonal, é o mais lento desde julho de 2020. A corretora projeta saldo de cerca de 200 mil vagas em 2027, ante cerca de 600 mil em 2026, com projeção de crescimento de 0,3% do PIB. Para Antonio Ricciardi, do Daycoval, oito dos nove setores acompanhados pelo banco têm demanda fraca por trabalhadores.",
+        "A XP calcula que o ritmo de geração de vagas, na média de três meses com ajuste sazonal, é o mais lento desde julho de 2020. A corretora projeta saldo de cerca de 200 mil vagas em 2027, com projeção de crescimento de 0,3% do PIB. Para Antonio Ricciardi, do Daycoval, oito dos nove setores acompanhados pelo banco têm demanda fraca por trabalhadores.",
         "No mercado, as taxas dos contratos de juros futuros caíram depois da divulgação. Para Márcio Riauba, da StoneX, ouvido pelo InfoMoney, o Caged reforça os sinais de desaceleração da economia."
       ],
-      "porQueImporta": "Traduzindo: em novembro, mais brasileiros perderam o emprego com carteira do que conseguiram um, e quem foi contratado entrou ganhando um pouco menos. O ano ainda termina no azul, mas com um terço a menos de vagas que no mesmo período de 2025. O ministro culpa os juros e o fim da taxa das blusinhas; a própria Fazenda não confirma o segundo ponto. Para 2027, a XP projeta cerca de 200 mil vagas, e o ministro espera um ano parecido com 2026.",
+      "porQueImporta": "Traduzindo: em novembro, mais brasileiros perderam o emprego com carteira do que conseguiram um, e quem foi contratado entrou ganhando um pouco menos. O saldo acumulado até novembro segue positivo, mas cerca de um terço menor que no mesmo período de 2025. O ministro culpa os juros e o fim da taxa das blusinhas; a própria Fazenda não confirma o segundo ponto. Para 2027, a XP projeta cerca de 200 mil vagas, e o ministro espera um ano parecido com 2026.",
       "fontes": [
         {
           "nome": "Revista Oeste",
@@ -254,7 +254,7 @@
     {
       "secao": "Contas públicas",
       "titulo": "Dívida bruta sobe a 83,6% do PIB em novembro e atinge maior nível desde março de 2021",
-      "linhaFina": "Setor público tem déficit primário de R$ 12,4 bilhões no mês, acima do previsto, e paga R$ 101 bilhões em juros; Banco Central revisa outubro para 83,3%",
+      "linhaFina": "Setor público tem déficit primário de R$ 12,4 bilhões no mês, acima do previsto, e registra R$ 101 bilhões em juros nominais; Banco Central revisa outubro para 83,3%",
       "resumo": "A dívida bruta do governo chegou a 83,6% do PIB em novembro, o maior nível desde março de 2021, segundo o Banco Central. São quase 11,4 trilhões de reais. O setor público fechou o mês com déficit de 12,4 bilhões, e só os juros custaram 101 bilhões.",
       "texto": [
         "A dívida bruta do governo geral sobe a 83,6% do PIB em novembro, o maior nível desde março de 2021, segundo o Banco Central. Os dados foram divulgados na quarta-feira (30). Em valores nominais, a dívida chegou a R$ 11,379 trilhões, segundo a Agência Estado, em texto publicado pelo O Povo.",
@@ -263,7 +263,7 @@
         "## Alta de 5,4 pontos no ano",
         "Em dezembro de 2025, a dívida bruta estava em 78,2% do PIB, segundo o portal aRede. A alta acumulada em 11 meses é de 5,4 pontos percentuais, número também registrado pela Bloomberg Línea e pela Revista Oeste. A Oeste compara o dado com dezembro de 2022, fim do governo Bolsonaro, quando a dívida era de 71,7% do PIB: alta de 11,9 pontos no terceiro mandato de Lula (PT). O recorde da série é de 87,6% do PIB, em outubro de 2020.",
         "Segundo o BC, citado pelo aRede, os juros nominais acrescentaram 0,7 ponto à dívida em novembro, e a variação do câmbio, 0,1 ponto. O crescimento do PIB nominal, que aumenta o denominador da conta, reduziu a relação em 0,5 ponto.",
-        "A dívida líquida do setor público, que desconta ativos do governo como as reservas internacionais, foi de 69,3% para 69,6% do PIB, cerca de R$ 9,48 trilhões, segundo CNN Brasil e aRede. A Revista Oeste registra 69,7% para outubro, o que indicaria leve queda; os demais veículos apontam alta.",
+        "A dívida líquida do setor público, que desconta ativos do governo como as reservas internacionais, foi de 69,3% para 69,6% do PIB, cerca de R$ 9,48 trilhões, segundo CNN Brasil e aRede. O dado original de outubro, divulgado pelo Banco Central em 30 de novembro, era de 69,7%; com a revisão, outubro passou a 69,3%, segundo a CNN Brasil e o aRede, o que explica o número diferente citado pela Revista Oeste.",
         "## Déficit acima do esperado",
         "O setor público consolidado, que soma governo central, estados, municípios e estatais, teve déficit primário de R$ 12,4 bilhões em novembro. O resultado primário é a diferença entre receitas e despesas sem contar os juros da dívida. Em novembro de 2025, o déficit tinha sido de R$ 14,4 bilhões, segundo a Revista Oeste e o aRede.",
         "O rombo ficou acima das previsões. A pesquisa da Bloomberg News esperava déficit de R$ 10,8 bilhões, e o Itaú, de R$ 8,2 bilhões, segundo a Bloomberg Línea. O governo central respondeu pela maior parte, com déficit de R$ 10,2 bilhões. As estatais tiveram déficit de R$ 2,4 bilhões, e estados e municípios, juntos, um superávit de R$ 148 milhões, segundo a Oeste e o aRede.",
@@ -275,7 +275,7 @@
         "O Tesouro Nacional piorou suas projeções nesta semana. Prevê dívida bruta de 83,8% do PIB no fim de 2026 e alta contínua até 92,1% do PIB em 2031, segundo a CNN Brasil e a Reuters. Segundo a Bloomberg Línea, a projeção considera o cumprimento das metas fiscais.",
         "Luiz Carlos Trabuco, ex-presidente do conselho do Bradesco, indicado para o Ministério da Fazenda, deve tomar posse em janeiro. Segundo a Bloomberg Línea, ele prometeu respeitar as metas do Orçamento, conter despesas e estabilizar a dívida."
       ],
-      "porQueImporta": "Traduzindo: o governo deve cada vez mais, e só os juros dessa dívida custaram R$ 101 bilhões em um mês, mais de oito vezes o rombo das contas sem juros, pela conta da Nevasca (101 dividido por 12,4). Isso é fato. A promessa de Trabuco de estabilizar a dívida ainda é só promessa, e o próprio Tesouro projeta alta até 2031. Para o Goldman Sachs, a dívida só cairia com superávits acima de 2,5% do PIB, longe do déficit de hoje.",
+      "porQueImporta": "Traduzindo: o governo deve cada vez mais, e só os juros dessa dívida custaram R$ 101 bilhões em um mês, mais de oito vezes o rombo das contas sem juros, pela conta da Nevasca (101 dividido por 12,4). Trabuco afirmou que pretende estabilizar a dívida, enquanto o Tesouro projeta crescimento do endividamento até 2031. Para o Goldman Sachs, a dívida só cairia com superávits acima de 2,5% do PIB, longe do déficit de hoje.",
       "fontes": [
         {
           "nome": "Revista Oeste",
@@ -349,23 +349,24 @@
       "resumo": "A Bolsa brasileira terminou 2026 com alta de 4,33%, aos 168 mil pontos, bem longe do recorde de outubro. No último pregão do ano, na quarta-feira, o índice caiu 0,07%. O dólar subiu quase 1% no dia, fechou a 5 reais e 73 centavos e acumulou alta de 4,39% no ano.",
       "texto": [
         "O Ibovespa, principal índice da bolsa brasileira, fecha 2026 com alta acumulada de 4,33%, aos 168.104,04 pontos. No último pregão do ano, na quarta-feira (30), o índice caiu 0,07%, segundo o Agora SP e a Revista Oeste.",
-        "O mesmo fechamento aparece na Folha de S.Paulo, citada pela Cruzeiro FM, com 168.097 pontos, queda de 0,07% no dia e alta de 4,33% no ano. O portal BPMoney registrou números um pouco diferentes: 167.980 pontos, queda de 0,15% e ganho de cerca de 4,3% em 2026.",
+        "A variação do dia e a do ano são as mesmas na Folha de S.Paulo, citada pela Cruzeiro FM. A edição usa como referência o fechamento registrado pelo Agora SP e pela Revista Oeste, que coincidem.",
         "O resultado deixa o índice longe do pico do ano. Em outubro, o Ibovespa bateu o recorde de fechamento, com 209.066,90 pontos, e chegou a 209.713,45 pontos durante um pregão, segundo o InfoMoney. Pela conta da Nevasca, o fechamento de 168.104,04 pontos está 19,6% abaixo do recorde de fechamento. Só em dezembro, a bolsa recuou 5,74%, segundo o Agora SP.",
         "## Dólar fecha a R$ 5,73",
         "O dólar subiu cerca de 0,9% na quarta-feira e fechou a R$ 5,73, segundo o Money Times e o Agora SP. Com isso, a moeda americana acumulou alta de 4,39% sobre o real em 2026 e de 2,91% em dezembro. O SBT News registrou a mesma cotação e o mesmo ganho no ano, com alta de 0,91% no dia; durante a sessão, o dólar oscilou entre R$ 5,642 e R$ 5,741.",
-        "Os números variam um pouco entre os veículos. A Revista Oeste registrou fechamento de R$ 5,72, alta de 0,91% no dia e de 4,40% no ano. A Folha, citada pela Cruzeiro FM, apontou R$ 5,72, com alta de 0,89% no dia e de 4,37% no ano. O BPMoney registrou R$ 5,727, alta de 0,89% e ganho de 4,34% em 2026. Em 2025, o dólar tinha caído mais de 11%, segundo a Oeste.",
+        "A referência da edição é o dólar comercial no fechamento registrado pelo Money Times e pelo Agora SP; outros veículos, como a Revista Oeste, arredondaram a cotação para R$ 5,72, com alta de cerca de 4,4% no ano. Em 2025, o dólar tinha caído mais de 11%, segundo a Oeste.",
         "## Petrobras e ata do Fed pesam",
         "A bolsa chegou a subir pela manhã, mas perdeu força à tarde, pressionada pela queda da Petrobras, segundo a Revista Oeste. A ação preferencial da estatal, a PETR4, caiu 0,74%, a R$ 41,80, segundo o Agora SP. A Vale recuou 1,42%, a R$ 54,06. O petróleo Brent para março caiu 3,28%, a US$ 84,32, mas acumulou alta de 43,11% em 2026.",
-        "Na ponta positiva, a MBRF subiu 7,93%, a R$ 20,01, depois de o JP Morgan elevar a projeção de lucro operacional da empresa para 2027, segundo o Agora SP. A Magazine Luiza recuperou parte da queda de quase 20% da véspera, segundo o InfoMoney e o BPMoney.",
+        "Na ponta positiva, a MBRF subiu 7,93%, a R$ 20,01, depois de o JP Morgan elevar a projeção de lucro operacional da empresa para 2027, segundo o Agora SP.",
         "No exterior, a ata da última reunião do Federal Reserve, o banco central americano, indicou que a maioria dos dirigentes vê necessidade de novas altas de juros em 2027, segundo o InfoMoney. Na última reunião, o Fed subiu a taxa em 0,25 ponto, para a faixa de 4% a 4,25% ao ano, segundo o Money Times e a Oeste. Em Nova York, o Dow Jones caiu 0,98%; o S&P 500, 0,84%; e o Nasdaq, 0,83%.",
         "Para Rebecca Nossig, estrategista da Nomad, a alta do dólar refletiu a disputa técnica pela Ptax, a taxa de referência do Banco Central, no fim do mês e do ano, e o fortalecimento global da moeda americana, segundo a Oeste. Ela atribuiu a fraqueza do Ibovespa à Petrobras e aos dados fiscais do dia.",
         "## Dados domésticos do dia",
         "Os investidores também receberam o Caged de novembro, com o fechamento de 12.751 vagas formais, e os dados do Banco Central que mostraram a dívida bruta em 83,6% do PIB, maior nível desde março de 2021. As taxas dos contratos de juros futuros caíram após o Caged: o DI para janeiro de 2028 fechou em 13,365%, ante 13,419% na véspera, segundo o InfoMoney.",
+        "Mesmo com a queda do dia, os juros futuros terminam 2026 mais altos do que começaram. O DI para janeiro de 2028 acumulou alta de 0,19 ponto percentual no ano, e o de janeiro de 2035, que fechou a 13,735%, subiu 0,16 ponto, segundo o InfoMoney. Para Márcio Riauba, da StoneX, ouvido pelo site, o quadro fiscal ainda exige cautela, sobretudo nos vencimentos mais longos.",
         "O SBT News lista entre os fatores da alta do dólar no ano os juros americanos altos por mais tempo, as incertezas fiscais no Brasil e as saídas de recursos típicas do fim de ano, com remessas de dividendos e gastos de viagem. Segundo a emissora, o dólar subiu cerca de 9% na semana seguinte à eleição e caiu 7% na semana em que Luiz Carlos Trabuco foi indicado para o Ministério da Fazenda.",
         "## O que vem em 2027",
         "A mediana do Boletim Focus, pesquisa do Banco Central com o mercado, aponta dólar a R$ 5,55 no fim de 2027, com projeções entre R$ 5,30 e R$ 6, segundo o SBT News. Para Antonio Patrus, da Bossa Invest, ouvido pelo InfoMoney, o mercado deve seguir sensível ao Fed e à política fiscal no início do ano."
       ],
-      "porQueImporta": "Traduzindo: quem aplicou na bolsa em janeiro termina o ano com ganho pequeno, depois de ter visto o índice passar de 209 mil pontos em outubro. E o real perdeu valor: o dólar sobe 4,39% no ano. O que vem em 2027 depende de fatos ainda em aberto, como os juros nos EUA e a política fiscal do novo ministro da Fazenda.",
+      "porQueImporta": "No balanço do ano, a bolsa brasileira avançou 4,33%, mas terminou 19,6% abaixo do recorde de outubro e recuou 5,74% só em dezembro. O real também saiu de 2026 mais fraco: o dólar subiu 4,39% e fechou a R$ 5,73, depois de subir cerca de 9% na semana seguinte à eleição e cair 7% na semana da indicação de Trabuco, segundo o SBT News. Para 2027, a direção depende de pontos em aberto, como os juros americanos e a política fiscal do novo ministro.",
       "fontes": [
         {
           "nome": "Revista Oeste",
@@ -462,7 +463,7 @@
         "Em 17 de dezembro, na apresentação de 96 oficiais-generais recém-promovidos, em Brasília, Lula elogiou Múcio e disse contar com os militares para \"novas conquistas nos próximos 4 anos\", segundo nota do Ministério da Defesa citada pela Sociedade Militar. O Exército reúne 60% dos 374,5 mil militares brasileiros, segundo a Folha.",
         "As nomeações ainda dependem de atos oficiais. O próximo passo é a posse de Márcio Elias Rosa na Defesa, no dia 5, e a cerimônia de troca dos três comandos, no dia 7."
       ],
-      "porQueImporta": "Traduzindo: Lula pôs no comando do Exército um general próximo de Tomás Paiva, que vai para o GSI, em vez do primeiro da fila. É legal, já aconteceu com Dilma em 2015 e, na Marinha e na FAB, a regra foi seguida. O que ainda não se sabe é como os generais mais antigos vão reagir e quantos irão para a reserva. O primeiro teste é a troca dos três comandos, marcada para 7 de janeiro, dois dias depois da posse.",
+      "porQueImporta": "Traduzindo: Lula escolheu para comandar o Exército um general próximo de Tomás Paiva, que vai para o GSI, em vez do primeiro da fila. É legal, já aconteceu com Dilma em 2015 e, na Marinha e na FAB, a tradição da antiguidade foi mantida. O que ainda não se sabe é como os generais mais antigos vão reagir e quantos irão para a reserva. O primeiro teste é a troca dos três comandos, marcada para 7 de janeiro, dois dias depois da posse.",
       "fontes": [
         {
           "nome": "Gazeta do Povo",
@@ -583,9 +584,9 @@
         "Os atos também liberam o uso da cota para pagar serviços de inteligência artificial e computação em nuvem, por assinatura ou por consumo, de empresas brasileiras ou estrangeiras, segundo a Gazeta do Povo. O limite é de 25% do menor valor mensal da cota entre os estados. Essa regra já está em vigor. Pelo Estado de Minas, o teto para esses serviços passa de R$ 9,1 mil para R$ 9,8 mil em fevereiro, quando a cota mínima sobe.",
         "Nas compras no exterior, o gabinete fica dispensado de apresentar CNPJ e nota fiscal brasileira. O reembolso é feito em reais, com a fatura, mesmo em idioma estrangeiro, e o comprovante de pagamento, em nome do senador ou de servidor do gabinete. Taxas e impostos também são cobertos, segundo a Gazeta do Povo.",
         "## Quanto custa",
-        "Os dois reajustes somam despesa adicional estimada em R$ 3,2 milhões entre fevereiro e dezembro de 2027, segundo o Estado de Minas. A conta supõe que os 81 senadores usem toda a cota e que o número de beneficiários do auxílio-moradia continue o mesmo.",
+        "Os dois reajustes somam despesa adicional estimada em R$ 3,2 milhões entre fevereiro e dezembro de 2027, segundo o Estado de Minas, que diz considerar que os 81 senadores usem toda a cota e que o número de beneficiários do auxílio-moradia continue o mesmo; o jornal não detalha o cálculo.",
         "As datas dos atos variam entre os veículos. A Gazeta do Povo diz que eles foram publicados nos dias 22 e 23 de dezembro no Boletim Administrativo do Senado. O Diário do Comércio afirma que foram assinados em 17 e 21 de dezembro.",
-        "O reajuste se apoia numa exceção à proibição de reajustes incluída na Lei de Diretrizes Orçamentárias (LDO) de 2027, segundo o Estado de Minas. O Diário do Comércio informa que essa LDO ainda depende de sanção presidencial.",
+        "Segundo o Estado de Minas, o reajuste se apoia numa exceção à proibição de reajustes prevista no texto da Lei de Diretrizes Orçamentárias (LDO) de 2027 aprovado pelo Congresso. O Diário do Comércio informa que essa LDO ainda depende de sanção presidencial.",
         "## O pedido ao TCU",
         "Na representação, Cleitinho pede que o TCU verifique se o reajuste foi autorizado por norma válida e por autoridade competente, com motivação técnica, memória de cálculo transparente e respeito aos limites do orçamento, segundo a CNN Brasil. Ele quer que o Senado apresente pareceres técnicos e jurídicos e a estimativa de impacto, além do histórico de pagamentos desde 2015. Se o tribunal considerar a suspensão total desproporcional, o senador propõe manter o valor atual por enquanto ou pagar conforme a necessidade de cada parlamentar.",
         "Numa segunda representação, Cleitinho pede a suspensão do auxílio-mudança para deputados e senadores reeleitos que não mudaram de domicílio nem comprovaram gastos. O benefício é de R$ 46.366,19, equivale a um salário parlamentar e é pago no início e no fim de cada legislatura, com base no Decreto Legislativo 172/2022, segundo a CNN Brasil e o Estado de Minas. Ele cita decisão do STF de 2020 que excluiu do pagamento deputados estaduais reeleitos de Minas Gerais.",
@@ -651,7 +652,7 @@
     },
     {
       "secao": "Planalto",
-      "titulo": "Lula sanciona lei que cobra de 0,8% a 3% das plataformas de streaming e veta dispensas da cota nacional",
+      "titulo": "Lula sanciona lei que tributa plataformas de streaming em até 3% e veta dispensas da cota nacional",
       "linhaFina": "Lei 15.616 vale em um ano; governo também barra dedução para formação profissional, e associação das plataformas diz que os vetos comprometem o equilíbrio obtido no Congresso",
       "resumo": "Lula sancionou a lei que regulamenta e tributa as plataformas de streaming. Serviços como a Netflix vão pagar até 3% da receita no Brasil, e os de compartilhamento, como o YouTube, até 0,8%. O presidente vetou as dispensas da cota de obras nacionais e a dedução para formação profissional.",
       "texto": [
@@ -675,7 +676,7 @@
         "O texto nasceu do PL 2.331/2022, do senador Nelsinho Trad (PSD-MS), e foi aprovado pelo Senado em votação simbólica em 9 de dezembro, com relatoria de Eduardo Gomes (PL-TO). Na votação, Humberto Costa (PT-PE) disse que o texto \"ainda é insuficiente\", segundo a Teletime. Gomes respondeu que o país passaria a ter \"uma lei para aperfeiçoar\".",
         "A lei entra em vigor um ano após a publicação. Antes disso, os vetos vão à análise do Congresso, e a Ancine terá de regulamentar a cota."
       ],
-      "porQueImporta": "Traduzindo: Netflix e outros serviços de vídeo sob demanda vão pagar até 3% da receita no Brasil, ou 1,2% se investirem em obras nacionais, e plataformas como YouTube e TikTok, até 0,8%. Os catálogos terão cota de obras brasileiras, e Lula vetou as dispensas dessa cota e a dedução para cursos. As plataformas dizem que podem reduzir o conteúdo estrangeiro; se isso vai pesar na assinatura, nenhuma fonte diz. Agora o Congresso decide se mantém os vetos.",
+      "porQueImporta": "Traduzindo: Netflix e outros serviços de vídeo sob demanda vão pagar até 3% da receita no Brasil, com possibilidade de reduzir a alíquota efetiva máxima a 1,2% se aproveitarem toda a dedução por investimento em obras nacionais, e plataformas como YouTube e TikTok, até 0,8%. Os catálogos terão cota de obras brasileiras, e Lula vetou as dispensas dessa cota e a dedução para cursos. As plataformas dizem que podem reduzir o conteúdo estrangeiro; se isso vai pesar na assinatura, nenhuma fonte diz. Agora o Congresso decide se mantém os vetos.",
       "grafico": {
         "tipo": "barras",
         "titulo": "Quanto as plataformas pagam de Condecine",
@@ -685,7 +686,7 @@
         "casas": 1,
         "dados": [
           {
-            "rotulo": "Vídeo sob demanda, receita até R$ 96 mi",
+            "rotulo": "Vídeo sob demanda, acima da isenção e até R$ 96 mi",
             "valor": 1.5
           },
           {
@@ -742,7 +743,7 @@
   "mundo": [
     {
       "secao": "Cuba",
-      "titulo": "Trump e 13 aliados latino-americanos assinam declaração sobre drones de Cuba, e México rejeita aderir",
+      "titulo": "EUA e 13 países da América Latina e do Caribe assinam declaração sobre drones de Cuba, e México rejeita aderir",
       "linhaFina": "Texto do Escudo das Américas não cita o bombardeio a Havana; segundo o NYT e a CNN, Rubio telefonou ao neto de Raúl Castro para propor um acordo, e Díaz-Canel diz que Cuba não se rende",
       "resumo": "Os Estados Unidos e treze países do Escudo das Américas assinaram uma declaração que reconhece as preocupações de Washington com drones e mísseis em Cuba. O México recusou aderir ao grupo. Segundo o New York Times e a CNN, Marco Rubio ligou para o neto de Raúl Castro e propôs um acordo.",
       "texto": [
@@ -766,7 +767,7 @@
         "Nos EUA, uma pesquisa do Washington Post feita na segunda-feira (28) por mensagem de texto, com 1.019 adultos, mostra que 58% são contra os ataques a Cuba, 27% a favor e 15% não souberam responder, segundo a CNN Brasil e a Gazeta do Povo. A margem de erro é de 3,3 pontos percentuais, informa a Gazeta. Entre os republicanos, 60% apoiam a ação; entre os democratas, só 6%, e entre os independentes, 20%. A rejeição é maior que a registrada pelo mesmo jornal em fevereiro sobre os ataques ao Irã, quando 52% se opuseram. Cerca de seis em cada dez entrevistados apoiam limites do Congresso ao poder do presidente de lançar ataques.",
         "O próximo passo depende de Washington e de Havana. Trump não definiu publicamente uma estratégia de longo prazo para a ilha e diz que Rubio seguirá conversando com o alto escalão cubano, segundo o NYT. A Embaixada dos EUA em Havana pediu que cidadãos americanos fiquem em casa e suspendeu os serviços consulares até sexta-feira (1º), segundo a Gazeta do Povo."
       ],
-      "porQueImporta": "Trump reuniu 13 governos da região num texto que dá respaldo político à tese dos drones cubanos, sem endossar por escrito o bombardeio. A declaração, a recusa do México e a conversa de Rubio com o neto de Raúl Castro, relatada por NYT e CNN, são fatos; a ameaça em si continua contestada por especialistas. Para o Brasil, que ficou fora do bloco e defende a não intervenção, a vizinhança sai mais dividida sobre como lidar com a ditadura cubana e com Washington.",
+      "porQueImporta": "Os EUA e outros 13 governos da região assinaram uma declaração que reconhece as preocupações de Washington com drones e mísseis em Cuba, sem confirmar as alegações americanas nem endossar por escrito o bombardeio. A declaração e a recusa do México foram divulgadas publicamente; a conversa de Rubio com o neto de Raúl Castro foi relatada pelo New York Times e pela CNN, sem confirmação oficial. Para o Brasil, que ficou fora do bloco e defende a não intervenção, a vizinhança sai mais dividida sobre Cuba.",
       "fontes": [
         {
           "nome": "Gazeta do Povo (EFE)",
@@ -872,7 +873,7 @@
         "Os números divulgados por cada lado não coincidem, e a Ucrânia já anunciou uma nova troca para 7 de janeiro. Antes do cessar-fogo, Moscou lançou uma onda de mísseis e drones contra a rede elétrica ucraniana, e ataques que autoridades russas atribuem a Kiev mataram civis em regiões de fronteira.",
         "## Os números da troca",
         "O acordo foi anunciado por Donald Trump em 11 de dezembro: 3.404 detidos, 1.702 de cada país, segundo a Gazeta do Povo. As primeiras etapas, em meados de dezembro, libertaram 500 e depois 502 militares de cada lado, ou 1.002 por país, informou o negociador ucraniano David Arakhamia, chefe da bancada governista no Parlamento. A etapa final, de 700 por lado, foi dividida em duas levas de 350, na quarta (30) e na quinta (31), no posto de Novaya Guta, na região bielorrussa de Gomel, segundo o Ministério da Defesa russo.",
-        "Pela conta da Nevasca, 1.002 mais 700 dão 1.702 por lado, ou 3.404 no total, o número do acordo. As 1.400 pessoas das duas levas finais, somadas às 2.004 de dezembro, são as 3.404 que passam o Ano-Novo em casa, como resumiu a Gazeta do Povo a partir do assessor do Kremlin Yuri Ushakov. Kiev chama a leva de 30 e 31 de dezembro de terceira etapa, porque conta separadamente as levas de 500 e de 502; Ushakov a chama de segunda fase.",
+        "Pela conta da Nevasca, 1.002 mais 700 dão 1.702 por lado, ou 3.404 no total, o número do acordo. Se a última leva ocorrer como anunciado, as 1.400 pessoas das duas levas finais, somadas às 2.004 de dezembro, levam o total a 3.404, como resumiu a Gazeta do Povo a partir do assessor do Kremlin Yuri Ushakov. Kiev chama a leva de 30 e 31 de dezembro de terceira etapa, porque conta separadamente as levas de 500 e de 502; Ushakov a chama de segunda fase.",
         "Trump usou números um pouco diferentes. Em publicação na Truth Social, escreveu que Putin acabara de libertar mil prisioneiros e que haveria uma troca de 1.404, com 702 de cada lado, segundo a Jovem Pan e a Fox News. O InfoMoney registrou a mesma fala com 700 de cada lado. A diferença de dois prisioneiros por lado em relação aos números russos não é explicada pelas fontes, nem a que se refere exatamente o total de mil.",
         "Na quarta-feira (30), Arakhamia anunciou no Telegram uma nova troca, de 500 soldados de cada lado, em 7 de janeiro. As fontes não dizem se ela faz parte do acordo de Abu Dhabi; pela conta acima, os 3.404 já estariam completos com a leva desta quinta. O Ministério da Defesa russo disse que Emirados Árabes Unidos e Estados Unidos deram apoio ao processo. Os russos repatriados ficam primeiro em Belarus, sob atendimento da comissária russa de direitos humanos, Yana Lantratova.",
         "## O telefonema",
@@ -885,7 +886,7 @@
         "Do lado russo, o governador de Kursk, Alexandr Jinshtéin, disse que um ataque do Exército ucraniano matou dez pessoas, oito civis e dois policiais, e feriu 27 em Lgov, atingindo um mercado e uma delegacia. Em Briansk, o governador Yegor Kovalchuk relatou que um drone matou um homem de 58 anos e uma mulher de 48. As informações vêm de autoridades russas e não foram verificadas de forma independente. Segundo a EFE, 25 civis morreram na quarta em três regiões russas de fronteira. Kiev não comentou os casos nas matérias consultadas.",
         "A Lituânia convocou o encarregado de negócios russo em Vilnius e apresentou protesto formal por \"atos de agressão\" depois da trégua de Natal, segundo a Gazeta do Povo. O próximo teste é a segunda leva de 350 prisioneiros por lado, nesta quinta-feira (31), dentro do período de trégua, e a troca de 500 por lado marcada para 7 de janeiro. Território no Donbass e o controle da usina nuclear de Zaporíjia seguem como os principais obstáculos a um acordo de paz, segundo a Gazeta."
       ],
-      "porQueImporta": "A maior troca de prisioneiros da guerra está perto do fim, mas a paz não veio junto. Pelas contas oficiais, 3.404 soldados devem estar em casa até quinta, e as tréguas anunciadas são curtas, de dois dias. Segue em dúvida a vontade de paz que Trump atribui a Putin: na véspera do cessar-fogo, Moscou atacou a rede elétrica ucraniana e deixou dezenas de milhares no escuro. O próximo sinal é a troca de 7 de janeiro, que as fontes ainda não ligam ao acordo.",
+      "porQueImporta": "A maior troca de prisioneiros da guerra está perto do fim, mas a paz não veio junto. Pelas contas oficiais, 3.404 soldados devem estar em casa até quinta, e as tréguas anunciadas são curtas, de dois dias. Apesar da avaliação de Trump sobre Putin, não há acordo de cessar-fogo duradouro: na véspera do cessar-fogo, Moscou atacou a rede elétrica ucraniana e deixou dezenas de milhares no escuro. O próximo sinal é a troca de 7 de janeiro, que as fontes ainda não ligam ao acordo.",
       "fontes": [
         {
           "nome": "Gazeta do Povo",
@@ -987,7 +988,7 @@
     },
     {
       "secao": "Israel",
-      "titulo": "Eisenkot vive em hotel porque Netanyahu não deixa a residência oficial, diz a CNN",
+      "titulo": "Eisenkot vive em hotel enquanto Netanyahu permanece na residência oficial, diz a CNN",
       "linhaFina": "Ex-premiê alega esperar obras de segurança em casa e tem até 10 de janeiro para sair; no mesmo dia, Eisenkot se diz aberto a diálogo com a Síria e o Irã acusa Israel de matar um cientista",
       "resumo": "O novo primeiro-ministro de Israel, Gadi Eisenkot, está morando num hotel porque Benjamin Netanyahu ainda não deixou a residência oficial, segundo a CNN. Netanyahu alega razões de segurança e nega se recusar a sair. Ele tem até 10 de janeiro, pelo acordo entre os dois lados.",
       "texto": [
@@ -1004,12 +1005,12 @@
         "Agora líder da oposição, Netanyahu tem convocado protestos contra o novo governo, que, segundo a CNN, ele não pode frequentar pessoalmente por causa das ameaças. De acordo com o Metrópoles, ele diz que as eleições foram roubadas e acusa Eisenkot de depender de apoiadores do terrorismo, porque o governo precisou do apoio de partidos árabes para ter maioria no Parlamento. O site descreve os protestos como cada vez mais violentos, com dezenas de presos e feridos.",
         "## Síria, Irã e Gaza",
         "Também na quarta-feira (30), o gabinete de Eisenkot informou que ele está disposto a impulsionar um \"diálogo inicial\" com a Síria, a pedido de Donald Trump, segundo a agência EFE, publicada pela Gazeta do Povo. O comunicado nega que Israel planeje retirar tropas do sul da Síria e chama de falsas e sem fundamento as informações estrangeiras sobre uma retirada. Segundo o texto, não houve conversa com Damasco sobre posicionamento de forças nem segurança na fronteira.",
-        "Eisenkot e Trump se encontraram em Mar-a-Lago, na Flórida, em 22 de dezembro. Na ocasião, segundo a Reuters, publicada pela CNN Brasil, Trump disse acreditar que Israel devolverá território à Síria, e Eisenkot afirmou que Israel não tem reivindicações territoriais no país vizinho, mas não retirará tropas antes de acordos de segurança satisfatórios. Israel ocupa áreas no sul da Síria, além das Colinas de Golã, desde a queda de Bashar al-Assad, em dezembro de 2024.",
+        "Eisenkot e Trump se encontraram em Mar-a-Lago, na Flórida, em 22 de dezembro. Na ocasião, segundo a Reuters, publicada pela CNN Brasil, Trump disse acreditar que Israel devolverá território à Síria, e Eisenkot afirmou que Israel não tem reivindicações territoriais no país vizinho, mas não retirará tropas antes de acordos de segurança satisfatórios. Desde a queda de Bashar al-Assad, em dezembro de 2024, Israel passou a ocupar outras áreas no sul da Síria, além das Colinas de Golã.",
         "No Irã, autoridades acusaram Israel de matar o cientista Ali Asghar Abhari, de 67 anos, engenheiro químico ligado à milícia Basij, numa explosão em Safadasht, a cerca de 65 quilômetros de Teerã, segundo a EFE, publicada pela Gazeta do Povo e pela Infobae. A acusação foi feita por Ali Akbar Salmani, dirigente de uma fundação estatal de veteranos, à agência Tasnim, e repetida pela TV estatal. A explosão, de uma caminhonete estacionada à beira da estrada, foi em 20 de dezembro e matou outra pessoa. Israel não se pronunciou, e ninguém assumiu a autoria.",
         "Em Gaza, a TV israelense informou que o ministro da Defesa, Avigdor Lieberman, fixou 15 de abril de 2027 como prazo para o Hamas entregar as armas, sob pena de o Exército retomar a ofensiva, segundo a EFE. O governo não confirmou a data nas fontes consultadas.",
         "Na diplomacia, o chanceler Yair Lapid recebe em janeiro a ministra das Relações Exteriores da Áustria, Beate Meinl-Reisinger, no dia 5, e o da Alemanha, Johann Wadephul, no dia 6; o indiano Subrahmanyam Jaishankar também deve visitar o país, sem data definida, segundo a Gazeta do Povo. O prazo para Netanyahu deixar a residência oficial vence no dia 10."
       ],
-      "porQueImporta": "Na prática, Israel tem um primeiro-ministro que ainda despacha de um hotel, porque o antecessor não deixou a residência oficial e alega obras de segurança. O hotel, o prazo de 10 de janeiro e a versão de cada lado foram relatados pela CNN; se o prazo será cumprido, ninguém garante. Enquanto isso, o novo governo já se move na Síria, em Gaza e diante do Irã, e o prazo de 15 de abril para o Hamas entregar as armas segue sem confirmação oficial.",
+      "porQueImporta": "Na prática, Israel tem um primeiro-ministro hospedado num hotel enquanto o antecessor permanece na residência oficial e alega obras de segurança. O hotel, o prazo de 10 de janeiro e a versão de cada lado foram relatados pela CNN; se o prazo será cumprido, ninguém garante. Enquanto isso, o novo governo já se move na Síria, em Gaza e diante do Irã, e o prazo de 15 de abril para o Hamas entregar as armas segue sem confirmação oficial.",
       "fontes": [
         {
           "nome": "CNN Brasil",
@@ -1070,7 +1071,7 @@
         "Para Lim Eul-chul, da Universidade de Kyungnam, foi a declaração mais franca de Kim até agora, um alerta forte aos EUA de quem parece se sentir ameaçado pelos ataques a Cuba, segundo a Reuters. Song Seong-jong, da Universidade de Daejeon, avalia que Kim quer se encontrar com Trump em 2027 e pode buscar vantagem, já que o americano enfrenta pressões, entre elas a repercussão do ataque a Cuba. Cheong Seong-chang, do Instituto Sejong, considera improvável um acordo de desnuclearização mesmo que haja encontro.",
         "O próximo marco anunciado é a entrada em prontidão das duas novas unidades de mísseis, em janeiro, enquanto o encontro com Trump segue sem data."
       ],
-      "porQueImporta": "Kim usou o bombardeio de Havana como argumento, nas palavras dele, de que só armas nucleares protegem o regime de um ataque americano, e avisou que não abre mão delas. O discurso, as duas novas unidades de mísseis previstas para janeiro e a recusa em discutir desnuclearização são fatos. Segue em dúvida o encontro com Trump, ainda sem data. Para quem acompanha a crise de Cuba, o recado de Pyongyang é que o ataque americano endureceu, e não amaciou, os adversários de Washington.",
+      "porQueImporta": "Kim usou o bombardeio de Havana como argumento, nas palavras dele, de que só armas nucleares protegem o regime de um ataque americano, e avisou que não abre mão delas. O discurso é fato; as duas novas unidades de mísseis são um anúncio para janeiro, e a recusa em discutir desnuclearização foi dita com todas as letras. O encontro com Trump segue sem data. Para quem acompanha a crise de Cuba, o recado é que Kim usa a ação americana para justificar a ampliação do programa nuclear.",
       "fontes": [
         {
           "nome": "CNN Brasil (Reuters)",
@@ -1089,7 +1090,7 @@
     {
       "secao": "Tecnologia",
       "titulo": "Snap fecha acordo com estados americanos e aceita limite padrão de 90 minutos diários nos feeds para adolescentes",
-      "linhaFina": "Dona do aplicativo pagará cerca de US$ 350 milhões em oito parcelas; o valor pode subir até o teto de US$ 500 milhões se outros estados aderirem",
+      "linhaFina": "Acordo prevê pagamento de cerca de US$ 350 milhões em oito parcelas, que pode subir até o teto de US$ 500 milhões se outros estados aderirem, e ainda depende de aprovação judicial",
       "resumo": "A Snap, dona do Snapchat, fechou acordo com procuradores-gerais de dezenas de estados americanos sobre a segurança de adolescentes. O acordo, que ainda precisa ser aprovado pela Justiça de cada estado, prevê limite diário de 90 minutos nos feeds, bloqueio noturno e desfoque automático de nudez. O pagamento previsto é de cerca de 350 milhões de dólares, com teto de 500 milhões.",
       "texto": [
         "A Snap, dona do Snapchat, fecha acordo com procuradores-gerais de 38 estados e territórios americanos e da capital, Washington, sobre a segurança de adolescentes. O acordo foi assinado na terça-feira (29) e divulgado na quarta-feira (30), em comunicado à SEC, a comissão de valores mobiliários dos Estados Unidos. Nevada assinou em separado um acordo homologável na Justiça com os mesmos termos.",
@@ -1124,7 +1125,7 @@
   "negocios": [
     {
       "secao": "Negócios",
-      "titulo": "Brasil aciona Lei da Reciprocidade contra a União Europeia, que veta frango e mel brasileiros",
+      "titulo": "Brasil pede contramedidas contra restrições da União Europeia a frango e mel brasileiros",
       "linhaFina": "Governo pede contramedidas provisórias na véspera de a lei antidesmatamento europeia passar a valer para exportações de soja, carne e café",
       "resumo": "O governo brasileiro acionou a Lei da Reciprocidade Econômica contra a União Europeia, que tirou o Brasil da lista de exportadores autorizados de carne de aves e mel. Na quarta-feira, começou a valer a lei europeia contra o desmatamento, que exige comprovar a origem de soja, carne, café e outros produtos.",
       "texto": [
@@ -1133,7 +1134,7 @@
         "O governo chama a medida de injustificada, cita resultados favoráveis de uma auditoria da própria Comissão e aponta falta de transparência e tratamento discriminatório. Diz também que a lei brasileira já restringe antimicrobianos como promotores de crescimento. Em comunicado de 11 de novembro, a União Europeia afirmou que a volta das autorizações depende das garantias prestadas por cada setor, segundo a Agência Brasil.",
         "Segundo a nota, a via provisória serve para acelerar a resposta, reduzir perdas dos produtores e preservar o equilíbrio das concessões do acordo entre o Mercosul e a União Europeia. A Lei 15.122 foi sancionada em abril de 2025 e permite, entre outras medidas, mudar tarifas de importação e restringir a compra de bens e serviços.",
         "## Lei antidesmatamento",
-        "Na quarta-feira (30), depois de dois adiamentos, começou a valer para médias e grandes empresas o regulamento europeu contra o desmatamento, a EUDR. Micro e pequenas têm até 30 de junho de 2027. Quem vende à União Europeia carne bovina, soja, café, cacau, óleo de palma, madeira e borracha precisa provar que o produto não vem de área desmatada depois de 2020, mesmo que de forma legal.",
+        "Na quarta-feira (30), depois de dois adiamentos, começou a valer para médias e grandes empresas o regulamento europeu contra o desmatamento, a EUDR. Micro e pequenas têm até 30 de junho de 2027. Carne bovina, soja, café, cacau, óleo de palma, madeira e borracha vendidos à União Europeia terão de atender às exigências europeias de comprovação de origem e de ausência de desmatamento depois de 2020, mesmo que legal.",
         "Segundo a Jovem Pan, cerca de US$ 18 bilhões em exportações brasileiras de 2025 estão sob a regra. A Aprosoja Brasil estima custo extra de US$ 60 por tonelada onde for preciso separar cargas. A CNA, a Confederação da Agricultura, chama a norma de unilateral e protecionista. Em 2025, o bloco comprou 14,9% das exportações do agro brasileiro e ficou atrás só da China, informa a Agência Brasil."
       ],
       "fontes": [
@@ -1165,7 +1166,7 @@
       "texto": [
         "A Pague Menos define duas prioridades para 2027: integrar as lojas ao site e ao aplicativo e cuidar de quem usa medicamento de forma contínua. Os canais digitais já respondem por cerca de 26% das vendas da rede, segundo o Propmark.",
         "O vice-presidente de clientes e marketing, Marcel Desco, chama o digital de pilar da jornada omnichannel, a compra que mistura on-line e loja física. Duas modalidades fazem essa ponte: no Pagar em Loja, o cliente reserva o preço do site e paga na retirada; no Clique e Retire, paga antes e busca o produto.",
-        "A rede tem mais de 25 milhões de clientes ativos. Para os de cuidado contínuo, como hipertensos e diabéticos, envia lembretes dias antes de o remédio acabar, e o farmacêutico vê um aviso no balcão para oferecer medição de pressão ou glicemia. Segundo Desco, o uso dos dados depende da adesão ao programa de fidelidade e da autorização para receber mensagens, informa o Panorama Farmacêutico. Segundo Desco, em 2027 esse grupo deve orientar o estoque de cada loja.",
+        "A rede tem mais de 25 milhões de clientes ativos. Para os de cuidado contínuo, como hipertensos e diabéticos, envia lembretes dias antes de o remédio acabar, e o farmacêutico vê um aviso no balcão para oferecer medição de pressão ou glicemia. Segundo Desco, o uso dos dados depende da adesão ao programa de fidelidade e da autorização para receber mensagens, informa o Panorama Farmacêutico. Em 2027, de acordo com o executivo, esse grupo deve orientar o estoque de cada loja.",
         "Como a propaganda de remédios tem restrições, a marca fala dos serviços. \"Eu apresento a Pague Menos, eu não apresento o medicamento\", disse Desco ao Propmark. A campanha de verão vai de dezembro a fevereiro, com a cantora Juliette e a mãe, Dona Fátima.",
         "No terceiro trimestre, o último balanço divulgado, as vendas digitais somaram cerca de R$ 1,1 bilhão, alta de 32,8%, e chegaram a 24,6% da receita bruta, segundo o Mercado & Consumo. A rede tinha 1.705 lojas no fim de setembro."
       ],
@@ -1188,9 +1189,9 @@
   "moda": [
     {
       "secao": "Moda",
-      "titulo": "Chefe da Kering pede desculpas por chamar grandes clientes da Gucci de \"vacas\", e ação cai em Paris",
+      "titulo": "Chefe da Kering pede desculpas por comparar exploração de clientes da Gucci à ordenha de vacas, e ação cai em Paris",
       "linhaFina": "Luca de Meo diz no LinkedIn que algumas de suas palavras \"foram erradas\"; Antoine Arnault, da LVMH, diz que o grupo respeita e ama seus clientes",
-      "resumo": "Luca de Meo, presidente-executivo da Kering, dona da Gucci, pediu desculpas depois do vazamento de vídeos de uma reunião interna. Neles, chama os clientes que mais gastam de loucos e diz que são ordenhados como vacas. A ação da Kering caiu na Bolsa de Paris.",
+      "resumo": "Luca de Meo, presidente-executivo da Kering, dona da Gucci, pediu desculpas depois do vazamento de vídeos de uma reunião interna. Neles, chama os clientes que mais gastam de loucos e diz que são ordenhados como vacas. A ação da Kering chegou a cair na Bolsa de Paris durante o pregão.",
       "texto": [
         "Luca de Meo, presidente-executivo da Kering, dona da Gucci, pede desculpas depois de vazarem vídeos em que chama os maiores clientes de loucos. \"Algumas das minhas palavras, em especial sobre nossos clientes e nossas equipes, foram erradas\", disse no LinkedIn na quarta-feira (30), segundo a agência DPA.",
         "A gravação é de uma reunião de cerca de 90 minutos com funcionários da Gucci em Florença, no início de dezembro. Nela, De Meo fala dos clientes muito importantes, que gastam de 20 mil a 100 mil euros por ano, e diz que são explorados como vacas até a exaustão, segundo a Exame. Em outro trecho, atribui os maus resultados a uma equipe de lojas que descreve como deprimida, segundo a Fortune.",
@@ -1242,7 +1243,7 @@
       }
     },
     {
-      "texto": "Apagão no Rio. A Aneel, agência reguladora de energia, cobrou da Light explicações sobre a demora para religar a luz. Na noite de terça-feira (29), mais de 33 mil clientes estavam sem energia na área da empresa, 627 deles estavam sem luz havia mais de 48 horas.",
+      "texto": "Apagão no Rio. A Aneel, agência reguladora de energia, cobrou da Light explicações sobre a demora para religar a luz. Na noite de terça-feira (29), mais de 33 mil clientes estavam sem energia na área da empresa. Desses, 627 estavam sem luz havia mais de 48 horas.",
       "fonte": {
         "nome": "Gazeta Mercantil",
         "url": "https://gazetamercantil.com/aneel-light-apagoes-rio-de-janeiro"
@@ -1256,7 +1257,7 @@
       }
     },
     {
-      "texto": "Esplanada fechada. A Esplanada dos Ministérios, em Brasília, ficará fechada para carros das 23h de quarta-feira (30) até 6 de janeiro, por causa do Réveillon e das posses do presidente Lula, em 5 de janeiro, e da governadora Celina Leão (PP), no dia seguinte. Quem trabalha na Esplanada passa com credencial.",
+      "texto": "Esplanada fechada. A Esplanada dos Ministérios, em Brasília, está fechada para carros desde as 23h de quarta-feira (30), com interdição prevista até 6 de janeiro, por causa do Réveillon e das posses do presidente Lula, em 5 de janeiro, e da governadora Celina Leão (PP), no dia seguinte. Quem trabalha na Esplanada passa com credencial.",
       "fonte": {
         "nome": "Correio Braziliense",
         "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560635-gdf-decide-fechar-esplanada-a-partir-das-23h-do-dia-30-ate-6-de-janeiro.html"
@@ -1268,7 +1269,7 @@
     "itens": [
       "Sem soma de penas. Quando golpe de Estado e abolição violenta do Estado Democrático de Direito ocorrem no mesmo contexto, o juiz aplica a pena do crime mais grave, aumentada de um sexto até a metade, em vez de somar as duas. Moraes entendeu que, no caso de Bolsonaro, os dois crimes ocorreram em momentos diferentes, e por isso as penas continuam somadas.",
       "Multidão. Quem cometeu esses crimes em contexto de multidão pode ter a pena reduzida de um terço a dois terços. A redução não vale para quem financiou ou liderou os atos.",
-      "Progressão mais cedo. Nos crimes contra o Estado Democrático de Direito, o condenado pode pedir regime menos rigoroso depois de cumprir um sexto da pena, e não mais 25%. A lei também permite descontar pena com trabalho, estudo e leitura na prisão domiciliar.",
+      "Progressão mais cedo. Nos crimes contra o Estado Democrático de Direito, o requisito de tempo para pedir regime menos rigoroso passa a ser de um sexto da pena, e não mais 25%, sem dispensar os demais requisitos legais. A lei também permite descontar pena com trabalho, estudo e leitura na prisão domiciliar.",
       "Caso a caso. O STF validou a lei em 15 de dezembro, mas a aplicação não é automática: o relator analisa cada execução penal, e foi assim que Moraes negou o corte a Bolsonaro e reduziu penas de outros condenados."
     ],
     "fontes": [
