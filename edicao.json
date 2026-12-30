@@ -862,11 +862,8 @@
       ],
       "imagem": {
         "arquivo": "img/ed-2026-12-30/mundo-2.jpg",
-        "legenda": "Miguel Díaz-Canel, presidente de Cuba, em 7 de julho de 2025, em foto de arquivo.",
-        "credito": "Ricardo Stuckert/PR",
-        "origem": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
-        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rotuloLicenca": "CC BY-SA 4.0"
+        "legenda": "Ilustração gerada por inteligência artificial: mãos nas grades de uma cela ao lado da bandeira de Cuba, com a Casa Branca e a orla de Havana ao fundo. Não é uma fotografia.",
+        "credito": "Imagem gerada por IA (ChatGPT)"
       },
       "grafico": {
         "tipo": "barras",
