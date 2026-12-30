@@ -1119,7 +1119,12 @@
           "nome": "Geek Publicitário (GKPB)",
           "url": "https://gkpb.com.br/202993/comercial-caixa-ano-novo/"
         }
-      ]
+      ],
+      "video": {
+        "youtubeId": "V9pci9iK2O4",
+        "legenda": "O comercial da campanha de fim de ano da Caixa.",
+        "credito": "Vídeo: YouTube"
+      }
     }
   ],
   "moda": [
