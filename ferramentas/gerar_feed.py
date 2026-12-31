@@ -84,6 +84,38 @@ def capitulos(data, arq):
 
 
 e = lambda t: html.escape(str(t or ""), quote=True)
+LIMITE_TITULO = 100  # o YouTube corta título de episódio acima de 100 caracteres
+MIUDAS = {"de", "da", "do", "das", "dos", "a", "o", "as", "os", "e", "em", "no", "na", "nos", "nas",
+          "ao", "aos", "à", "às", "para", "por", "com", "que", "um", "uma", "mas"}
+
+
+def titulo_episodio(data_txt, man):
+    """Data + manchete em até 100 caracteres (limite do YouTube), sem cortar palavra."""
+    if not man:
+        return data_txt
+    titulo = f"{data_txt} — {man}"
+    if len(titulo) <= LIMITE_TITULO:
+        return titulo
+    # 1º: tirar o dia da semana ("Quarta, 23/12" -> "23/12") e manter a manchete inteira
+    data_curta = data_txt.split(", ")[-1]
+    if len(f"{data_curta} — {man}") <= LIMITE_TITULO:
+        return f"{data_curta} — {man}"
+    espaco = LIMITE_TITULO - len(data_curta) - 3  # " — "
+    # 2º: cortar numa pausa natural (vírgula ou ponto e vírgula), sem reticências
+    trecho = man[:espaco]
+    pausa = max(trecho.rfind(", "), trecho.rfind("; "))
+    antes = man[:pausa] if pausa > 0 else ""
+    fim_frase = re.split(r"\se,?\s", antes)[-1]  # a oração que a pausa fecha precisa estar completa
+    if pausa >= 35 and len(fim_frase) >= 15 and ", " not in fim_frase and antes.split(" ")[-1].lower() not in MIUDAS:
+        return f"{data_curta} — {antes}"
+    # 3º: cortar na última palavra inteira, com reticências, sem terminar em "de", "a", "para"...
+    palavras = man[:espaco].split(" ")[:-1]
+    while palavras and palavras[-1].lower().strip(",;:") in MIUDAS:
+        palavras.pop()
+    corte = " ".join(palavras).rstrip(" ,;:—-")
+    return f"{data_curta} — {corte}…"
+
+
 itens = []
 for arq in sorted(glob.glob(f"{site}/audio/pod-*.mp3"), reverse=True)[:120]:
     data = os.path.basename(arq)[4:14]
@@ -107,7 +139,7 @@ for arq in sorted(glob.glob(f"{site}/audio/pod-*.mp3"), reverse=True)[:120]:
     desc_html = "".join(partes_html)
     quando = email.utils.format_datetime(datetime.datetime(d.year, d.month, d.day, 5, 0,
                                                            tzinfo=datetime.timezone(datetime.timedelta(hours=-3))))
-    titulo = f"{DIAS[d.weekday()]}, {d.day:02d}/{d.month:02d}/{d.year}" + (f" — {man}" if man else "")
+    titulo = titulo_episodio(f"{DIAS[d.weekday()]}, {d.day:02d}/{d.month:02d}", man)
     itens.append(f"""    <item>
       <title>{e(titulo)}</title>
       <description>{e(desc)}</description>
