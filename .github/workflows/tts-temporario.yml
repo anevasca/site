@@ -1,0 +1,19 @@
+name: Vozes do podcast (temporário)
+on:
+  push:
+    branches: ["tts-*"]
+    paths: ["tts/roteiro.md", "tts/vozes_roteiro.py"]
+permissions:
+  contents: write
+jobs:
+  vozes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install edge-tts
+      - run: python tts/vozes_roteiro.py tts/roteiro.md tts/saida
+      - run: |
+          git config user.name "juniornevesart"; git config user.email "redacaoanevasca@gmail.com"
+          git add tts/saida && git commit -m "tts: vozes geradas" && git push
