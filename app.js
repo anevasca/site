@@ -265,7 +265,7 @@
       return '<article class="destaque">'+(x.imagem&&x.imagem.arquivo?'<a href="#'+id+'"><img class="thumb" src="'+esc(x.imagem.arquivo)+'" alt="'+esc(x.imagem.legenda)+'" loading="lazy"></a>':'')+'<p class="kicker azul">Mundo</p><h2><a href="#'+id+'">'+esc(x.titulo)+'</a></h2><p>'+esc(x.resumo)+'</p></article>';
     })(ed.mundo[0]) : '') + '<a class="mais-secao" href="'+linkSecao(ed,"economia")+'">Mais em Economia →</a>';
     var colDest = '<div class="col">' + destInner + '</div>';
-    var ARTS = [];
+    var ARTS = [], nEsq = 2, nCen = 2;
     if(lay2){
       ARTS = (ed.destaques||[]).map(function(x, i){
         var id = pre + "destaque-" + (i+1);
@@ -277,7 +277,9 @@
       if(ed.capaOrdem && ed.capaOrdem.length) ARTS = ed.capaOrdem.map(function(c){ return byId[pre+c]; }).filter(Boolean).map(function(x){
         return '<article class="destaque">'+(x.img&&x.img.arquivo?'<a href="#'+x.id+'"><img class="thumb" src="'+esc(x.img.arquivo)+'" alt="'+esc(x.img.legenda)+'" loading="lazy"></a>':'')+'<p class="kicker azul">'+SEL(x)+esc(x.secao)+'</p><h2><a href="#'+x.id+'">'+esc(x.titulo)+'</a></h2><p>'+esc(x.resumo)+'</p>'+grafico(x.graf, true)+fontes(x.fontes)+'</article>'; });
       // distribuição: 2 sob o editorial, 2 sob a manchete, o resto sob os colunistas
-      destInner = ARTS.slice(0,2).join("") + '<a class="mais-secao" href="'+linkSecao(ed,"economia")+'">Mais em Economia →</a>';
+      // com a mensagem especial do editor sob a manchete, o centro fica mais alto: 3 itens vão para a coluna do editorial
+      if(ed.mensagem && ed.mensagem.titulo){ nEsq = 3; nCen = 1; }
+      destInner = ARTS.slice(0,nEsq).join("") + '<a class="mais-secao" href="'+linkSecao(ed,"economia")+'">Mais em Economia →</a>';
     }
     var resumoEd = e.texto[0];
     var colEd = '<div class="col"><aside class="editorial"><div class="selo"><span>Editorial</span><em>Opinião do jornal</em></div><h2><a href="#'+pre+'editorial">'+esc(e.titulo)+'</a></h2><p>'+esc(resumoEd)+'</p>'+
@@ -285,8 +287,8 @@
     var naCapa = function(c){ return !!(ed.capaOrdem && ed.capaOrdem.indexOf(c) >= 0); };
     h += '<section class="capa">' + (lay2 ? colEd : colDest);
     h += '<div class="col centro"><article class="manchete"><p class="kicker">'+SEL(m)+esc(m.secao)+'</p><h1><a href="#'+pre+'manchete">'+esc(m.titulo)+'</a></h1><p class="fina">'+esc(m.linhaFina)+'</p><p class="assinatura">Da redação · '+esc(ed.dataExtenso)+'</p>'+(m.imagem&&m.imagem.arquivo?'<figure class="foto"><a href="#'+pre+'manchete"><img src="'+esc(m.imagem.arquivo)+'" alt="'+esc(m.imagem.legenda||m.titulo)+'"></a><figcaption>'+esc(m.imagem.legenda||"")+creditoFoto(m.imagem)+'</figcaption></figure>':'')+'<div class="texto">'+
-         ps(m.texto.slice(0,nPar)) + '</div>' + grafico(m.grafico) + (m.texto.length>nPar?'<p class="leia"><a href="#'+pre+'manchete">Leia a matéria completa →</a></p>':'') + fontes(m.fontes) + share(pre+"manchete", m.titulo) + '</article>' + (ed.mensagem && ed.mensagem.titulo ? mensagemEditor(ed.mensagem, ed.data) : '') + (lay2 && ARTS.length>2 ? '<div class="sob-manchete">'+ARTS.slice(2,4).join("")+'</div>' : '') + '</div>';
-    h += (lay2 ? '<div class="col"><div id="colunas-capa"></div>'+(ARTS.length>4?'<div class="sob-colunas">'+ARTS.slice(4).join("")+'</div>':'')+'</div>' : colEd);
+         ps(m.texto.slice(0,nPar)) + '</div>' + grafico(m.grafico) + (m.texto.length>nPar?'<p class="leia"><a href="#'+pre+'manchete">Leia a matéria completa →</a></p>':'') + fontes(m.fontes) + share(pre+"manchete", m.titulo) + '</article>' + (ed.mensagem && ed.mensagem.titulo ? mensagemEditor(ed.mensagem, ed.data) : '') + (lay2 && ARTS.length>nEsq && nCen ? (nCen===1?'<style>.sob-manchete.um{display:block}.sob-manchete.um svg{max-width:420px;display:block;margin:0 auto}</style>':'')+'<div class="sob-manchete'+(nCen===1?' um':'')+'">'+ARTS.slice(nEsq,nEsq+nCen).join("")+'</div>' : '') + '</div>';
+    h += (lay2 ? '<div class="col"><div id="colunas-capa"></div>'+(ARTS.length>nEsq+nCen?'<div class="sob-colunas">'+ARTS.slice(nEsq+nCen).join("")+'</div>':'')+'</div>' : colEd);
     h += '</section>';
     h += '<div id="podcast-capa"></div>';
     h += '<div id="ultimas-capa"></div>';
