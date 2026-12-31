@@ -146,23 +146,11 @@
   },
   "editorial": {
     "secao": "Editorial",
-    "linhaFina": "Uma mensagem do editor de A Nevasca",
-    "titulo": "Um novo ano, o mesmo compromisso",
-    "resumo": "Encerramos 2026 com um motivo muito especial para agradecer. Foi neste ano que nasceu A Nevasca, um projeto que ainda está dando seus primeiros passos, mas que carrega convicções muito bem definidas.",
+    "linhaFina": "Opinião",
+    "titulo": "[Aguardando o editorial do Junior]",
+    "resumo": "Opinião",
     "texto": [
-      "Encerramos 2026 com um motivo muito especial para agradecer. Foi neste ano que nasceu A Nevasca, um projeto que ainda está dando seus primeiros passos, mas que carrega convicções muito bem definidas.",
-      "Desde o início, nosso propósito foi construir um jornal comprometido com a verdade, que não escondesse sua visão de mundo, mas que também não permitisse que suas convicções alterassem os fatos.",
-      "Sabemos que temos muito a aprender e melhorar. Cada edição publicada representa uma oportunidade de aperfeiçoar nosso trabalho. E cada leitor que nos acompanha, compartilha nossas matérias ou aponta uma falha contribui para a construção deste projeto.",
-      "A todos vocês, nossa gratidão.",
-      "Entramos em 2027 sem a pretensão de saber o que o futuro nos reserva. Como cristãos, sabemos que a mudança no calendário não é garantia de dias mais fáceis. Nossa esperança não está na chegada de um novo ano, mas naquele que governa todos os anos.",
-      "Como nos ensina o Salmo 90:12:",
-      "“Ensina-nos a contar os nossos dias, para que alcancemos coração sábio.”",
-      "Que Deus nos conceda sabedoria para enfrentar os desafios, humildade para reconhecer nossos erros e coragem para permanecer firmes em nossas convicções.",
-      "Que em 2027 possamos continuar trabalhando, aprendendo e servindo aos nossos leitores com responsabilidade e honestidade.",
-      "Em nome de A Nevasca, desejo a você e à sua família um feliz e abençoado Ano-Novo.",
-      "Junior Neves",
-      "Editor de A Nevasca",
-      "Soli Deo Gloria."
+      "Falta o texto do editorial do Junior: este espaço será preenchido quando ele enviar."
     ]
   },
   "destaques": [
@@ -1309,5 +1297,27 @@
     "destaque-1",
     "politica-3",
     "mundo-1"
-  ]
+  ],
+  "mensagem": {
+    "kicker": "Mensagem do editor",
+    "titulo": "Um novo ano, o mesmo compromisso",
+    "linhaFina": "Uma mensagem do editor de A Nevasca",
+    "texto": [
+      "Encerramos 2026 com um motivo muito especial para agradecer. Foi neste ano que nasceu A Nevasca, um projeto que ainda está dando seus primeiros passos, mas que carrega convicções muito bem definidas.",
+      "Desde o início, nosso propósito foi construir um jornal comprometido com a verdade, que não escondesse sua visão de mundo, mas que também não permitisse que suas convicções alterassem os fatos.",
+      "Sabemos que temos muito a aprender e melhorar. Cada edição publicada representa uma oportunidade de aperfeiçoar nosso trabalho. E cada leitor que nos acompanha, compartilha nossas matérias ou aponta uma falha contribui para a construção deste projeto.",
+      "A todos vocês, nossa gratidão.",
+      "Entramos em 2027 sem a pretensão de saber o que o futuro nos reserva. Como cristãos, sabemos que a mudança no calendário não é garantia de dias mais fáceis. Nossa esperança não está na chegada de um novo ano, mas naquele que governa todos os anos.",
+      "Como nos ensina o Salmo 90:12:",
+      "“Ensina-nos a contar os nossos dias, para que alcancemos coração sábio.”",
+      "Que Deus nos conceda sabedoria para enfrentar os desafios, humildade para reconhecer nossos erros e coragem para permanecer firmes em nossas convicções.",
+      "Que em 2027 possamos continuar trabalhando, aprendendo e servindo aos nossos leitores com responsabilidade e honestidade.",
+      "Em nome de A Nevasca, desejo a você e à sua família um feliz e abençoado Ano-Novo."
+    ],
+    "assinatura": [
+      "Junior Neves",
+      "Editor de A Nevasca"
+    ],
+    "fecho": "Soli Deo Gloria."
+  }
 }

@@ -816,7 +816,17 @@ def capa_estatica(ed):
             grades_list.insert(pos, _ANUNCIO)
     grades = "".join(grades_list)
     ultimas = ultimas_estatico(ed["data"])
-    return (f'<section class="capa"><div class="col">{"".join(esquerda)}</div>'
+    msg = ""
+    m = ed.get("mensagem")
+    if m and m.get("titulo"):
+        ass = m.get("assinatura") or []
+        msg = ('<aside class="chamada-especial mensagem-editor" style="background:rgba(119,48,45,.06);padding:1.2rem 1.4rem;border-block:2px solid #77302d">'
+               f'<p class="kicker">{e(m.get("kicker") or "Mensagem do editor")}</p><h2>{e(m["titulo"])}</h2>'
+               + (f'<p class="fina"><em>{e(m["linhaFina"])}</em></p>' if m.get("linhaFina") else "")
+               + "".join(f'<p>{e(p)}</p>' for p in m.get("texto", []))
+               + (f'<p><strong>{e(ass[0])}</strong>' + (f'<br>{e(ass[1])}' if len(ass) > 1 else "") + '</p>' if ass else "")
+               + (f'<p><em>{e(m["fecho"])}</em></p>' if m.get("fecho") else "") + '</aside>')
+    return (f'{msg}<section class="capa"><div class="col">{"".join(esquerda)}</div>'
             f'<div class="col centro">{centro}</div><div class="col">{editorial}</div></section>'
             f'{ultimas}{grades}{_ANUNCIO}')
 

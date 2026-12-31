@@ -238,6 +238,15 @@
     return h + '</section>';
   }
 
+  // Mensagem do editor em destaque na capa (campo opcional "mensagem" da edição)
+  function mensagemEditor(m){
+    return '<aside class="chamada-especial mensagem-editor" style="background:rgba(119,48,45,.06);padding:1.2rem 1.4rem;border-block:2px solid #77302d">'+
+      '<p class="kicker">'+esc(m.kicker||"Mensagem do editor")+'</p><h2>'+esc(m.titulo)+'</h2>'+
+      (m.linhaFina?'<p class="fina"><em>'+esc(m.linhaFina)+'</em></p>':'')+
+      (m.texto||[]).map(function(p){ return '<p>'+esc(p)+'</p>'; }).join("")+
+      ((m.assinatura||[]).length?'<p><strong>'+esc(m.assinatura[0])+'</strong>'+(m.assinatura[1]?'<br>'+esc(m.assinatura[1]):'')+'</p>':'')+
+      (m.fecho?'<p><em>'+esc(m.fecho)+'</em></p>':'')+'</aside>';
+  }
   // ---------- CAPA ----------
   function capa(ed){
     topo(ed); nav(ed, "capa");
@@ -247,6 +256,7 @@
     var novo = ed.data >= "2026-12-02", nPar = ed.data === "2026-11-26" ? 5 : (novo ? 2 : 3);
     var h = aviso(ed) + '<div id="urgente"></div>' + indicadores(ed);
     if(ed.data === "2026-11-26") h += '<aside class="chamada-especial"><p class="kicker">Especial · Por Junior Neves</p><h2><a href="especial-acao-de-gracas.html">Dia de Ação de Graças: onde vive, o que come e por que agradece</a></h2><p>Das mesas dos Estados Unidos a uma igreja em Tupã, uma reportagem sobre as origens da celebração e suas raízes na fé cristã.</p></aside>';
+    if(ed.mensagem && ed.mensagem.titulo) h += mensagemEditor(ed.mensagem);
     var lay2 = ed.data >= "2026-12-12";
     var destInner = (ed.destaques||[]).map(function(x, i){
       var id = pre + "destaque-" + (i+1);
