@@ -242,9 +242,9 @@
   function mensagemEditor(m, data){
     var url = "m/ed-" + data + "-especial.html", t = m.texto || [];
     return '<article class="chamada-especial mensagem-editor" style="background:rgba(119,48,45,.06);padding:1rem 1.2rem;border-block:2px solid #77302d;margin:1.25rem 0">'+
-      '<p class="kicker">'+esc(m.kicker||"Especial")+'</p><h2><a href="'+url+'">'+esc(m.titulo)+'</a></h2>'+
+      (m.imagem&&m.imagem.arquivo?'<a href="'+url+'"><img class="thumb" src="'+esc(m.imagem.arquivo)+'" alt="'+esc(m.imagem.legenda||m.titulo)+'" loading="lazy" style="width:100%;display:block;margin-bottom:.8rem"></a>':'')+'<p class="kicker">'+esc(m.kicker||"Especial")+'</p><h2><a href="'+url+'">'+esc(m.titulo)+'</a></h2>'+
       (m.linhaFina?'<p class="fina"><em>'+esc(m.linhaFina)+'</em></p>':'')+
-      t.slice(0,2).map(function(p){ return '<p>'+esc(p)+'</p>'; }).join("")+
+      t.slice(0,(m.imagem&&m.imagem.arquivo)?1:2).map(function(p){ return '<p>'+esc(p)+'</p>'; }).join("")+
       '<p class="leia"><a href="'+url+'">Leia a mensagem completa →</a></p></article>';
   }
   // ---------- CAPA ----------

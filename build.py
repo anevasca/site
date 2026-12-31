@@ -821,9 +821,10 @@ def capa_estatica(ed):
     if m and m.get("titulo"):
         url = f'/m/ed-{ed["data"]}-especial.html'
         msg = ('<article class="chamada-especial mensagem-editor" style="background:rgba(119,48,45,.06);padding:1rem 1.2rem;border-block:2px solid #77302d;margin:1.25rem 0">'
-               f'<p class="kicker">{e(m.get("kicker") or "Especial")}</p><h2><a href="{url}">{e(m["titulo"])}</a></h2>'
+               + (f'<a href="{url}"><img class="thumb" src="/{e(m["imagem"]["arquivo"])}" alt="{e(m["imagem"].get("legenda") or m["titulo"])}" loading="lazy" style="width:100%;display:block;margin-bottom:.8rem"></a>' if (m.get("imagem") or {}).get("arquivo") else "")
+               + f'<p class="kicker">{e(m.get("kicker") or "Especial")}</p><h2><a href="{url}">{e(m["titulo"])}</a></h2>'
                + (f'<p class="fina"><em>{e(m["linhaFina"])}</em></p>' if m.get("linhaFina") else "")
-               + "".join(f'<p>{e(p)}</p>' for p in m.get("texto", [])[:2])
+               + "".join(f'<p>{e(p)}</p>' for p in m.get("texto", [])[:(1 if (m.get("imagem") or {}).get("arquivo") else 2)])
                + f'<p class="leia"><a href="{url}">Leia a mensagem completa →</a></p></article>')
     return (f'<section class="capa"><div class="col">{"".join(esquerda)}</div>'
             f'<div class="col centro">{centro}{msg}</div><div class="col">{editorial}</div></section>'
@@ -892,10 +893,10 @@ def main():
             continue
         pid = f"ed-{ed['data']}-especial"
         ass = m.get("assinatura") or []
-        art = {"linhaFina": m.get("linhaFina"), "autor": ass[0] if ass else None,
+        art = {"linhaFina": m.get("linhaFina"), "autor": ass[0] if ass else None, "imagem": m.get("imagem"),
                "texto": list(m.get("texto", [])) + ([" — ".join(ass)] if ass else []) + ([m["fecho"]] if m.get("fecho") else [])}
         rot = m.get("kicker") or "Especial"
-        img = cartao(pid, m["titulo"], rot, ed["data"])
+        img = (m.get("imagem") or {}).get("arquivo") or cartao(pid, m["titulo"], rot, ed["data"])
         open(f"m/{pid}.html", "w", encoding="utf-8").write(pagina(template, pid, m["titulo"], m.get("linhaFina") or m["titulo"], img, art, rot, ed["data"]))
         urls.append((f"{BASE}/m/{pid}.html", ed["data"])); n += 1
     # Matérias publicadas ao longo do dia: ultimas/AAAA-MM-DD.json (lista em ordem de publicação)
