@@ -194,11 +194,11 @@
     },
     "imagem": {
       "arquivo": "img/ed-2027-01-01/manchete.jpg",
-      "legenda": "Luiz Inácio Lula da Silva durante pronunciamento no Palácio do Planalto, em foto de arquivo.",
+      "legenda": "Presidente Luiz Inácio Lula da Silva em pronunciamento à Nação, em 5 de setembro de 2024, em foto de arquivo.",
       "credito": "Ricardo Stuckert/PR",
-      "origem": "https://commons.wikimedia.org/wiki/File:06.09.2025_%E2%80%93_Pronunciamento_%C3%A0_na%C3%A7%C3%A3o.jpg",
-      "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "rotuloLicenca": "CC BY-SA 4.0"
+      "origem": "https://commons.wikimedia.org/wiki/File:Luiz_In%C3%A1cio_Lula_da_Silva_(3x4_cropped).jpg",
+      "licenca": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "rotuloLicenca": "CC BY-SA 2.0"
     }
   },
   "editorial": {
@@ -305,6 +305,14 @@
           "nome": "Gazeta do Povo, com dados do Ministério da Fazenda",
           "url": "https://www.gazetadopovo.com.br/republica/governo-lula-reduz-desconto-na-gasolina-e-mantem-desoneracao-ate-janeiro/"
         }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2027-01-01/destaque-1.jpg",
+        "legenda": "Bombas de etanol e gasolina em posto no Brasil, em foto de arquivo. Os preços no visor não são os atuais.",
+        "credito": "Harry Wood/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:Ethanol_fuel_pump_Brazil.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "rotuloLicenca": "CC BY-SA 2.0"
       }
     },
     {
@@ -381,6 +389,14 @@
           "nome": "Agência Brasil",
           "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta"
         }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2027-01-01/destaque-2.jpg",
+        "legenda": "Feirante na feira livre da Saúde, em São Paulo, em março de 2017. Imagem de contexto.",
+        "credito": "Wilfredor/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:Vendor_in_Sa%C3%BAde_Street_Market,_S%C3%A3o_Paulo,_Brazil.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
       }
     },
     {
@@ -430,7 +446,15 @@
           "nome": "Aeroin",
           "url": "https://aeroin.net/companhias-aereas-dos-eua-pedem-que-trump-desista-de-tarifa-de-10-sobre-avioes-brasileiros/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2027-01-01/destaque-3.jpg",
+        "legenda": "Cátodos de cobre refinado, em foto de arquivo.",
+        "credito": "Xstrata Technology/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:Copper_cathode_from_copper_starter_sheets.png",
+        "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "rotuloLicenca": "CC BY-SA 3.0"
+      }
     }
   ],
   "politica": [
@@ -493,9 +517,9 @@
       ],
       "imagem": {
         "arquivo": "img/ed-2027-01-01/politica-1.jpg",
-        "legenda": "O ministro Alexandre de Moraes em sessão plenária do STF, em 15 de setembro de 2026, em foto de arquivo.",
+        "legenda": "Alexandre de Moraes durante sessão no STF, em 25 de fevereiro de 2026, em foto de arquivo.",
         "credito": "Rosinei Coutinho/STF",
-        "origem": "https://www.flickr.com/photos/supremotribunalfederal/55530502380/",
+        "origem": "https://commons.wikimedia.org/wiki/File:Terceira_Sess%C3%A3o_do_julgamento_do_caso_Marielle_Franco_no_STF_-_25_02_2026_(55115599958)_(3%C3%974_cropped).jpg",
         "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
         "rotuloLicenca": "Domínio público"
       }
@@ -554,8 +578,11 @@
       ],
       "imagem": {
         "arquivo": "img/ed-2027-01-01/politica-2.jpg",
-        "legenda": "Plenário do Senado Federal, em Brasília, em foto de arquivo.",
-        "credito": "Lula Marques/Agência Brasil"
+        "legenda": "O senador Flávio Bolsonaro (PL-RJ), em foto de arquivo de 2026.",
+        "credito": "Geraldo Magela/Agência Senado",
+        "origem": "https://commons.wikimedia.org/wiki/File:Fl%C3%A1vio_Bolsonaro_2026_(3x4).jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
       }
     },
     {
@@ -612,11 +639,11 @@
       ],
       "imagem": {
         "arquivo": "img/ed-2027-01-01/politica-3.jpg",
-        "legenda": "Edson Fachin, presidente do STF, durante sessão plenária em 28 de outubro de 2026, em foto de arquivo.",
-        "credito": "Victor Piemonte/STF",
-        "origem": "https://www.flickr.com/photos/supremotribunalfederal/55618191004/",
-        "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "rotuloLicenca": "Domínio público"
+        "legenda": "O ministro Edson Fachin durante sessão plenária do STF, em foto de arquivo.",
+        "credito": "Antonio Cruz/Agência Brasil",
+        "origem": "https://commons.wikimedia.org/wiki/File:Edson_Fachin_(3x4).jpg",
+        "licenca": "https://creativecommons.org/licenses/by/3.0/br/",
+        "rotuloLicenca": "CC BY 3.0 Brasil"
       }
     },
     {
@@ -671,9 +698,9 @@
       ],
       "imagem": {
         "arquivo": "img/ed-2027-01-01/politica-4.jpg",
-        "legenda": "Lula e Geraldo Alckmin chegam ao Congresso Nacional para a posse presidencial de 1º de janeiro de 2023, em foto de arquivo.",
+        "legenda": "Luiz Inácio Lula da Silva toma posse como presidente, em 1º de janeiro de 2023, em foto de arquivo.",
         "credito": "Ricardo Stuckert/PR",
-        "origem": "https://www.flickr.com/photos/palaciodoplanalto/52622116378/",
+        "origem": "https://commons.wikimedia.org/wiki/File:01.01.2023_-_Solenidade_de_Posse_Presidencial_39%C2%BA_presidente_do_Brasil_(52621121207).jpg",
         "licenca": "https://creativecommons.org/licenses/by/2.0/",
         "rotuloLicenca": "CC BY 2.0"
       }
@@ -743,9 +770,9 @@
       ],
       "imagem": {
         "arquivo": "img/ed-2027-01-01/mundo-1.jpg",
-        "legenda": "Miguel Díaz-Canel, presidente de Cuba, e Donald Trump, presidente dos Estados Unidos, em montagem de A Nevasca com fotos de arquivo.",
-        "credito": "Montagem: A Nevasca · Fotos: Ricardo Stuckert/PR (CC BY-SA 4.0) e Official White House Photo",
-        "origem": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
+        "legenda": "Miguel Díaz-Canel, presidente de Cuba, com Lula, em 16 de setembro de 2023, em foto de arquivo.",
+        "credito": "Ricardo Stuckert/PR",
+        "origem": "https://commons.wikimedia.org/wiki/File:16.09.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba,_Miguel_D%C3%ADaz-Canel_Berm%C3%BAdez_-_53193076184.jpg",
         "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
         "rotuloLicenca": "CC BY-SA 4.0"
       }
@@ -914,9 +941,9 @@
       },
       "imagem": {
         "arquivo": "img/ed-2027-01-01/mundo-3.jpg",
-        "legenda": "Volodymyr Zelensky discursa ao Parlamento alemão em 17 de março de 2022, em foto de arquivo.",
-        "credito": "Gabinete do Presidente da Ucrânia/President.gov.ua",
-        "origem": "https://commons.wikimedia.org/wiki/File:Address_by_President_of_Ukraine_Volodymyr_Zelenskyy_to_the_Bundestag.jpg",
+        "legenda": "Rua no centro de Kharkiv destruída por bombardeio russo, em 1º de março de 2022, em foto de arquivo.",
+        "credito": "Ministério do Interior da Ucrânia/Mvs.gov.ua",
+        "origem": "https://commons.wikimedia.org/wiki/File:Kharkiv_downtown_street_destroyed_by_Russian_bombardment.jpg",
         "licenca": "https://creativecommons.org/licenses/by/4.0/",
         "rotuloLicenca": "CC BY 4.0"
       }
@@ -996,11 +1023,11 @@
       },
       "imagem": {
         "arquivo": "img/ed-2027-01-01/mundo-4.jpg",
-        "legenda": "A sala do Conselho de Segurança das Nações Unidas, em Nova York, vazia, em foto de arquivo.",
-        "credito": "Patrick Gruban/Wikimedia Commons",
-        "origem": "https://commons.wikimedia.org/wiki/File:United_Nations_Security_Council.jpg",
-        "licenca": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
-        "rotuloLicenca": "CC BY-SA 2.0 (redimensionada)"
+        "legenda": "António Guterres discursa na Assembleia Geral da ONU, em 19 de setembro de 2017, em foto de arquivo.",
+        "credito": "John Gillespie/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:UN_Secretary-General_Ant%C3%B3nio_Guterres_(37184314591).jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "rotuloLicenca": "CC BY-SA 2.0"
       }
     }
   ],
@@ -1072,7 +1099,15 @@
           "nome": "Convergência Digital",
           "url": "https://convergenciadigital.com.br/seguranca/hackers-usaram-520-transferencias-pix-para-roubar-r-531-milhoes-no-brb/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2027-01-01/tecnologia-1.jpg",
+        "legenda": "Caixa eletrônico, em imagem ilustrativa. A foto não é do BRB.",
+        "credito": "Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:Person_covering_hand_at_ATM.jpg",
+        "licenca": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "rotuloLicenca": "CC0"
+      }
     }
   ],
   "negocios": [
@@ -1101,7 +1136,15 @@
           "nome": "eixos",
           "url": "https://eixos.com.br/energia-eletrica/mme-renova-contrato-de-concessao-da-enel-distribuicao-ceara-por-mais-30-anos/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2027-01-01/negocios-1.jpg",
+        "legenda": "Torres de transmissão na região de Itaipu, em imagem ilustrativa de infraestrutura elétrica. A foto não é do Ceará nem da Enel.",
+        "credito": "Leandro Neumann Ciuffo/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:Power_lines_and_Itaipu_lake_(8155778229)_(2).jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
+      }
     }
   ],
   "marketing": [
@@ -1129,7 +1172,15 @@
           "nome": "Exame",
           "url": "https://exame.com/esporte/corinthians-fecha-patrocinio-milionario-com-a-ademicon-por-tres-anos-veja-valor/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2027-01-01/marketing-1.jpg",
+        "legenda": "Jogador do Corinthians em partida de 2022, em foto de arquivo, com a camisa e os patrocinadores da época; a Ademicon ainda não aparece.",
+        "credito": "Fabio Giannelli/Soccer Digital",
+        "origem": "https://commons.wikimedia.org/wiki/File:Felipe_Augusto_-_S%C3%89RIE_A_-_CORINTHIANS_0_X_0_SANTOS_FC_-_52173243351_(cropped).jpg",
+        "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rotuloLicenca": "Domínio público"
+      }
     }
   ],
   "moda": [
@@ -1233,13 +1284,13 @@
   },
   "capaOrdem": [
     "politica-1",
-    "politica-2",
+    "politica-4",
     "destaque-2",
-    "mundo-1",
-    "politica-3",
-    "destaque-1",
     "mundo-2",
-    "destaque-3"
+    "destaque-3",
+    "destaque-1",
+    "mundo-4",
+    "mundo-1"
   ],
   "capaEsquerda": 4
 }
