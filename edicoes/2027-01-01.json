@@ -204,10 +204,25 @@
   "editorial": {
     "secao": "Editorial",
     "linhaFina": "Opinião",
-    "titulo": "[Aguardando o editorial do Junior]",
-    "resumo": "Opinião",
+    "titulo": "A eleição acabou. E os princípios?",
+    "resumo": "Dos 41 ministérios anunciados por Lula para seu quarto mandato, 11 foram destinados a cinco partidos do centrão. Nenhum deles apoiou oficialmente a reeleição do presidente no segundo turno. PP, União Brasil e Republicanos, inclusive, apoiaram formalmente a candidatura de Flávio Bolsonaro.",
     "texto": [
-      "Falta o texto do editorial do Junior: este espaço será preenchido quando ele enviar."
+      "Dos 41 ministérios anunciados por Lula para seu quarto mandato, 11 foram destinados a cinco partidos do centrão. Nenhum deles apoiou oficialmente a reeleição do presidente no segundo turno. PP, União Brasil e Republicanos, inclusive, apoiaram formalmente a candidatura de Flávio Bolsonaro.",
+      "Poucos meses depois, esses partidos passam a integrar o governo que ajudaram a combater nas urnas. A questão não é simplesmente participar de um governo adversário, mas saber quais compromissos estão dispostos a abandonar para participar dele.",
+      "Em um regime democrático, negociar é necessário. Nenhum presidente deveria governar ignorando o Congresso, assim como nenhum parlamentar deveria rejeitar uma boa proposta apenas porque ela partiu de um adversário político.",
+      "O problema começa quando a negociação deixa de ser sobre projetos e passa a ser sobre cargos.",
+      "O próprio Lula estabeleceu publicamente as condições para a participação dos partidos em seu governo. Quer que as bancadas apoiem seus projetos e admite retirar os ministros cujos partidos não cumpram esse compromisso.",
+      "É uma negociação bastante conveniente para o presidente. Mas o que exatamente os partidos negociaram em benefício de seus eleitores? Quais compromissos programáticos foram assumidos? Quais propostas defenderão dentro do governo? Em quais questões estarão dispostos a contrariar o Planalto, mesmo que isso lhes custe um ministério?",
+      "Essas são perguntas que os dirigentes partidários precisam responder.",
+      "Durante uma campanha eleitoral, os partidos apresentam propostas, apontam diferenças ideológicas e procuram convencer o cidadão de que determinado projeto político é melhor para o país. Se essas diferenças deixam de importar assim que os cargos são distribuídos, qual é o verdadeiro valor dos compromissos assumidos durante a campanha?",
+      "A responsabilidade, nesse caso, não é exclusivamente de Lula. Seria incoerente cobrar do presidente fidelidade aos princípios que os próprios partidos de oposição demonstram pouca disposição para defender.",
+      "A tradição política reformada compreende a autoridade pública como uma responsabilidade confiada ao governante, e não como propriedade pessoal ou partidária. O exercício do poder deve servir ao bem comum. Essa compreensão não elimina a necessidade de acordos políticos, mas estabelece limites para aquilo que pode ser negociado.",
+      "Um partido pode negociar a aprovação de uma reforma, a execução de um programa ou a implementação de uma política pública. Não deveria, entretanto, tratar a confiança de seus eleitores como parte do patrimônio disponível para negociação.",
+      "O Brasil inicia 2027 com a maior estrutura ministerial de sua história. Mais importante do que discutir quantos ministérios cada partido conquistou será fiscalizar o que essas estruturas efetivamente entregarão à população e quanto custarão ao contribuinte.",
+      "Também caberá aos parlamentares que integram a nova base governista demonstrar que sua independência não terminou com a nomeação de seus ministros.",
+      "A Nevasca não fará oposição automática às propostas do novo governo, tampouco poupará os partidos de direita e de centro quando suas decisões contrariarem os princípios que afirmam defender.",
+      "Afinal, os cargos pertencem temporariamente aos governantes. Os compromissos pertencem aos eleitores.",
+      "A eleição acabou. A obrigação de honrar a palavra dada, não."
     ]
   },
   "destaques": [
@@ -1220,10 +1235,11 @@
     "politica-1",
     "politica-2",
     "destaque-2",
-    "destaque-1",
-    "politica-3",
     "mundo-1",
-    "mundo-2"
+    "politica-3",
+    "destaque-1",
+    "mundo-2",
+    "destaque-3"
   ],
   "capaEsquerda": 4
 }
