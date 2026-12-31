@@ -102,31 +102,31 @@
     "grafico": {
       "tipo": "barras",
       "titulo": "As penas de Bolsonaro, crime a crime",
-      "subtitulo": "Meses de prisão fixados pelo STF em 2025 e mantidos por Moraes; a soma dá 327 meses, ou 27 anos e 3 meses",
+      "subtitulo": "Meses de prisão fixados pelo STF em 2025 e mantidos por Moraes: golpe, 8 anos e 2 meses; organização criminosa, 7 anos e 7 meses; abolição violenta, 6 anos e 6 meses; dano e patrimônio tombado, 2 anos e 6 meses cada. Soma: 327 meses, ou 27 anos e 3 meses",
       "prefixo": "",
       "sufixo": " meses",
       "casas": 0,
       "dados": [
         {
-          "rotulo": "Golpe de Estado (8 anos e 2 meses)",
+          "rotulo": "Golpe de Estado",
           "valor": 98,
           "destaque": true
         },
         {
-          "rotulo": "Organização criminosa armada (7 anos e 7 meses)",
+          "rotulo": "Org. criminosa armada",
           "valor": 91
         },
         {
-          "rotulo": "Abolição violenta do Estado Democrático (6 anos e 6 meses)",
+          "rotulo": "Abolição violenta",
           "valor": 78,
           "destaque": true
         },
         {
-          "rotulo": "Dano qualificado (2 anos e 6 meses)",
+          "rotulo": "Dano qualificado",
           "valor": 30
         },
         {
-          "rotulo": "Deterioração de patrimônio tombado (2 anos e 6 meses)",
+          "rotulo": "Patrimônio tombado",
           "valor": 30
         }
       ],
@@ -1309,7 +1309,7 @@
     "mundo-1"
   ],
   "mensagem": {
-    "kicker": "Mensagem do editor",
+    "kicker": "Especial · Mensagem do editor",
     "titulo": "Um novo ano, o mesmo compromisso",
     "linhaFina": "Uma mensagem do editor de A Nevasca",
     "texto": [

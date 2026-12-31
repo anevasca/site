@@ -239,13 +239,13 @@
   }
 
   // Mensagem do editor em destaque na capa (campo opcional "mensagem" da edição)
-  function mensagemEditor(m){
-    return '<aside class="chamada-especial mensagem-editor" style="background:rgba(119,48,45,.06);padding:1.2rem 1.4rem;border-block:2px solid #77302d">'+
-      '<p class="kicker">'+esc(m.kicker||"Mensagem do editor")+'</p><h2>'+esc(m.titulo)+'</h2>'+
+  function mensagemEditor(m, data){
+    var url = "m/ed-" + data + "-especial.html", t = m.texto || [];
+    return '<article class="chamada-especial mensagem-editor" style="background:rgba(119,48,45,.06);padding:1rem 1.2rem;border-block:2px solid #77302d;margin:1.25rem 0">'+
+      '<p class="kicker">'+esc(m.kicker||"Especial")+'</p><h2><a href="'+url+'">'+esc(m.titulo)+'</a></h2>'+
       (m.linhaFina?'<p class="fina"><em>'+esc(m.linhaFina)+'</em></p>':'')+
-      (m.texto||[]).map(function(p){ return '<p>'+esc(p)+'</p>'; }).join("")+
-      ((m.assinatura||[]).length?'<p><strong>'+esc(m.assinatura[0])+'</strong>'+(m.assinatura[1]?'<br>'+esc(m.assinatura[1]):'')+'</p>':'')+
-      (m.fecho?'<p><em>'+esc(m.fecho)+'</em></p>':'')+'</aside>';
+      t.slice(0,2).map(function(p){ return '<p>'+esc(p)+'</p>'; }).join("")+
+      '<p class="leia"><a href="'+url+'">Leia a mensagem completa →</a></p></article>';
   }
   // ---------- CAPA ----------
   function capa(ed){
@@ -256,7 +256,6 @@
     var novo = ed.data >= "2026-12-02", nPar = ed.data === "2026-11-26" ? 5 : (novo ? 2 : 3);
     var h = aviso(ed) + '<div id="urgente"></div>' + indicadores(ed);
     if(ed.data === "2026-11-26") h += '<aside class="chamada-especial"><p class="kicker">Especial · Por Junior Neves</p><h2><a href="especial-acao-de-gracas.html">Dia de Ação de Graças: onde vive, o que come e por que agradece</a></h2><p>Das mesas dos Estados Unidos a uma igreja em Tupã, uma reportagem sobre as origens da celebração e suas raízes na fé cristã.</p></aside>';
-    if(ed.mensagem && ed.mensagem.titulo) h += mensagemEditor(ed.mensagem);
     var lay2 = ed.data >= "2026-12-12";
     var destInner = (ed.destaques||[]).map(function(x, i){
       var id = pre + "destaque-" + (i+1);
@@ -286,7 +285,7 @@
     var naCapa = function(c){ return !!(ed.capaOrdem && ed.capaOrdem.indexOf(c) >= 0); };
     h += '<section class="capa">' + (lay2 ? colEd : colDest);
     h += '<div class="col centro"><article class="manchete"><p class="kicker">'+SEL(m)+esc(m.secao)+'</p><h1><a href="#'+pre+'manchete">'+esc(m.titulo)+'</a></h1><p class="fina">'+esc(m.linhaFina)+'</p><p class="assinatura">Da redação · '+esc(ed.dataExtenso)+'</p>'+(m.imagem&&m.imagem.arquivo?'<figure class="foto"><a href="#'+pre+'manchete"><img src="'+esc(m.imagem.arquivo)+'" alt="'+esc(m.imagem.legenda||m.titulo)+'"></a><figcaption>'+esc(m.imagem.legenda||"")+creditoFoto(m.imagem)+'</figcaption></figure>':'')+'<div class="texto">'+
-         ps(m.texto.slice(0,nPar)) + '</div>' + grafico(m.grafico) + (m.texto.length>nPar?'<p class="leia"><a href="#'+pre+'manchete">Leia a matéria completa →</a></p>':'') + fontes(m.fontes) + share(pre+"manchete", m.titulo) + '</article>' + (lay2 && ARTS.length>2 ? '<div class="sob-manchete">'+ARTS.slice(2,4).join("")+'</div>' : '') + '</div>';
+         ps(m.texto.slice(0,nPar)) + '</div>' + grafico(m.grafico) + (m.texto.length>nPar?'<p class="leia"><a href="#'+pre+'manchete">Leia a matéria completa →</a></p>':'') + fontes(m.fontes) + share(pre+"manchete", m.titulo) + '</article>' + (ed.mensagem && ed.mensagem.titulo ? mensagemEditor(ed.mensagem, ed.data) : '') + (lay2 && ARTS.length>2 ? '<div class="sob-manchete">'+ARTS.slice(2,4).join("")+'</div>' : '') + '</div>';
     h += (lay2 ? '<div class="col"><div id="colunas-capa"></div>'+(ARTS.length>4?'<div class="sob-colunas">'+ARTS.slice(4).join("")+'</div>':'')+'</div>' : colEd);
     h += '</section>';
     h += '<div id="podcast-capa"></div>';
@@ -893,6 +892,11 @@
             if(u) materia(ed, u); else capa(ed);
             window.scrollTo(0,0);
           });
+        }
+        else if(resto === "especial" && ed.mensagem){
+          // A mensagem especial do editor tem página própria (m/ed-AAAA-MM-DD-especial.html, gerada pelo build.py).
+          if(document.querySelector("#conteudo .artigo-pag")){ topo(ed); nav(ed, "especial"); }
+          else { location.href = "m/ed-" + ed.data + "-especial.html"; return; }
         }
         else if(resto){
           var a = artigos(ed).filter(function(x){ return x.id === "ed-"+ed.data+"-"+resto; })[0];
