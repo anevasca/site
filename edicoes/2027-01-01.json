@@ -1,0 +1,1229 @@
+{
+  "data": "2027-01-01",
+  "dataExtenso": "Sexta-feira, 1º de janeiro de 2027",
+  "numero": 45,
+  "indicadores": [
+    {
+      "rotulo": "Dólar",
+      "valor": "R$ 5,73",
+      "nota": "Fechamento de 30/12, último pregão de 2026 no Brasil; alta de 4,39% no ano (Money Times e Agora SP). A B3 não abriu em 31/12"
+    },
+    {
+      "rotulo": "Ibovespa",
+      "valor": "168.104 pontos",
+      "nota": "Fechamento do ano, em 30/12; alta de 4,33% em 2026 (Agora SP e Revista Oeste)"
+    },
+    {
+      "rotulo": "Petróleo Brent",
+      "valor": "US$ 90,33",
+      "nota": "Último fechamento de 2026, em 31/12; alta de 7,13% no dia, com temor de novos ataques ao Irã (Gazeta do Povo)"
+    },
+    {
+      "rotulo": "Ouro",
+      "valor": "-19,46%",
+      "nota": "Queda acumulada em 2026, segundo ranking da consultoria Elos Ayta (CNN Brasil); só o Bitcoin foi pior entre 13 indicadores"
+    }
+  ],
+  "manchete": {
+    "secao": "Planalto",
+    "titulo": "Lula entrega 11 dos 41 ministérios ao centrão e leva 14 parlamentares para a Esplanada",
+    "linhaFina": "Nenhum dos cinco partidos apoiou oficialmente a reeleição; advogado que defendeu Lulinha assume a Justiça com o grupo Prerrogativas, e Marina contesta fala de que estaria \"cansada\"",
+    "resumo": "Lula fecha o ministério do quarto mandato com 41 pastas, um recorde. O centrão fica com 11, e o PT, com 19. Em troca dos cargos, o presidente cobra votos no Congresso. A posse dos ministros é na terça-feira, dia 5.",
+    "texto": [
+      "Lula entrega 11 dos 41 ministérios do quarto mandato a cinco partidos do centrão: MDB, PSD, PP, União Brasil e Republicanos. Segundo a CNN Brasil, nenhum deles apoiou oficialmente a reeleição do presidente no segundo turno. A lista foi fechada na quarta-feira (30), numa transmissão ao vivo com o deputado André Janones (Rede-MG), e os ministros tomam posse com Lula na terça-feira, 5 de janeiro. O PT fica com 19 pastas. As 11 do centrão equivalem a 26,8% do primeiro escalão, a maior fatia do grupo nos governos de Lula, ainda segundo a CNN. PP, União Brasil e Republicanos apoiaram formalmente Flávio Bolsonaro no segundo turno. O MDB teve apoio majoritário a Flávio, com dissidências no Norte e no Nordeste. O PSD ficou oficialmente neutro, mas seu presidente, Ronaldo Caiado, declarou voto em Flávio.",
+      "Em troca dos cargos, Lula cobra votos. Segundo a Gazeta do Povo, ele disse que os ministros foram indicados pelos presidentes dos partidos e que quer o compromisso de toda a bancada com os projetos do governo: \"Aquele não votar, está rompido\". A CNN registra que, em outra transmissão, no sábado (26), o presidente já tinha dito que ministros seriam convidados a deixar o cargo se suas bancadas não votassem com o governo. Com 41 pastas, a Esplanada bate recorde. Pelos números da CNN, Dilma Rousseff teve 39 no segundo mandato, e o terceiro governo de Lula, 37. Há três estruturas novas, segundo a BBC News Brasil: o Ministério da Segurança Pública, separado da Justiça e entregue ao vice-presidente Geraldo Alckmin (PSB); o Ministério dos Direitos e Proteção da Pessoa Idosa, com Benedita da Silva (PT); e a Secretaria de Projetos Estratégicos, com Miriam Belchior (PT).",
+      "A escolha mais criticada é a do Ministério da Justiça. O advogado Marco Aurélio de Carvalho, amigo de Lula e da primeira-dama Janja, fundou em 2014 o grupo de juristas Prerrogativas e atuou na defesa de Fábio Luís Lula da Silva, o Lulinha, investigado por suspeitas de tráfico de influência e corrupção, segundo a Gazeta do Povo. Ele deixou a defesa durante a campanha, que coordenou em São Paulo. O líder do PL na Câmara, Sóstenes Cavalcante (RJ), vê conflito de interesses e diz que \"quem ganha um ministério é o advogado de Lulinha\". O senador eleito Deltan Dallagnol (Novo-PR) também ironizou a nomeação. Aliados do governo respondem que a Constituição dá ao presidente a prerrogativa de escolher ministros, que Carvalho deixará a advocacia privada e que a Polícia Federal ficará sob a Segurança Pública, de Alckmin. Mais de 70 juristas assinaram carta de apoio a ele.",
+      "No Meio Ambiente, Lula troca Marina Silva (Rede) por Jorge Viana (PT), ex-senador pelo Acre. Na mesma transmissão, o presidente disse que Marina estaria cansada de ser ministra \"porque ela apanha muito\" e que vai procurar um posto internacional para ela representar o Brasil. Marina respondeu nas redes, na noite de quarta-feira. Disse que nem sempre as circunstâncias do discurso favorecem a clareza, mas que não pode concordar com a explicação. Para ela, aceitar a ideia equivaleria a dizer que cansou de viver, como registraram a Revista Oeste e a BBC. Marina deixou o ministério em abril para disputar o Senado por São Paulo e não se elegeu. Viana escreveu no X que \"não haverá retrocessos na política ambiental\" e que contará com os conselhos da antecessora. Fernando Haddad (PT), Simone Tebet (PSB) e Márcio França (PSB), aliados de 2022, também ficaram de fora.",
+      "## Quem deixa o Congresso",
+      "Catorze dos ministros são parlamentares: 11 deputados federais e três senadores, segundo a CNN. Pela lista do canal, são cinco do PT, três do MDB, dois do PP, dois do União Brasil, um do PSD e um do Republicanos. Os senadores são Camilo Santana (PT-CE), que vai para a Casa Civil, Rui Costa (PT-BA), para Minas e Energia, e Renan Filho (MDB-AL), para os Transportes. Na vaga de Rui Costa entra o primeiro suplente, Ronaldo Carletto, presidente do Podemos na Bahia. Augusta Brito (PT-CE) assume a de Camilo, e Fernando Farias (MDB-AL), a de Renan. Na Câmara, Gilmar Machado (PT-MG) substitui Reginaldo Lopes, que vai para a Secretaria de Comunicação; Cacá Leão (PP-BA) entra no lugar de Cláudio Cajado, novo ministro do Esporte; e Tainá de Paula (PT-RJ) fica com a cadeira de Marcelo Freixo, que assume os Direitos Humanos. O deputado Isnaldo Bulhões (MDB-AL) será o articulador político, na Secretaria de Relações Institucionais.",
+      "## A equipe da Justiça",
+      "Na quinta-feira (31), vieram a público os primeiros nomes da equipe de Carvalho, vários deles do Prerrogativas. Segundo a Gazeta do Povo e a CNN, o coordenador adjunto do grupo, o criminalista Bruno Salles, vai conduzir a criação de uma secretaria de reforma do Judiciário. A advogada Dora Cavalcanti deve ir para a Secretaria Nacional de Justiça, Sheila de Carvalho fica no Acesso à Justiça e a procuradora federal Manuellita Hermes deve assumir a Ouvidoria. A CNN acrescenta a pesquisadora Mariana Valente nos Direitos Digitais. Para o segundo posto da pasta, a secretaria-executiva, a Jovem Pan e a Gazeta informam a escolha de Giuseppe Giamundo Neto, doutor em Direito pela USP e integrante do Conselhão, que terá de se afastar do próprio escritório. Mais cedo, a CNN havia informado, com base em interlocutores, que o cargo deveria ficar com uma mulher. A Gazeta lembra que advogados do grupo influenciaram decisões do Supremo que anularam condenações de Lula.",
+      "## Nomes novos e a sucessão",
+      "No agro, o deputado Domingos Neto (PSD-CE), de 38 anos, produtor rural e membro da Frente Parlamentar da Agropecuária, assume a Agricultura, segundo a CNN. O deputado Murilo Galdino (Republicanos-PB) vai para a Pesca e Aquicultura, e Fernanda Machiaveli, que comanda o Desenvolvimento Agrário desde março, foi mantida. O governador reeleito do Piauí, Rafael Fonteles (PT), vai para a Educação e chamou o convite de \"grande missão\". O vice, Washington Bandeira (PT), deve assumir o governo estadual. Para analistas ouvidos pela BBC, a ida de Camilo para a Casa Civil e a de Fonteles para o MEC testam possíveis candidatos do PT à sucessão de 2030. Na quinta-feira, a deputada Gleisi Hoffmann (PT-PR), escolhida para o Desenvolvimento Social, revelou em vídeo que passou por uma cirurgia para retirar um tumor e concluiu o tratamento. Ela disse que assumir a pasta é \"um grande desafio\", segundo a Jovem Pan.",
+      "Até a posse, segundo a Revista Oeste, a Casa Civil, com o Gabinete de Segurança Institucional, a Abin e a Polícia Federal, vai verificar a situação de cada indicado. A oficialização dos nomes fica para o dia 5. Pela primeira vez, por causa da Emenda Constitucional 111, de 2021, o presidente toma posse em 5 de janeiro, e não no dia 1º."
+    ],
+    "porQueImporta": "Sem maioria garantida no Congresso, Lula entrega mais de um quarto da Esplanada a partidos que, oficialmente, não pediram voto nele, e avisa que quem não votar com o governo perde o cargo. A lealdade virou contrato, e o leitor vai conferir no Congresso, votação a votação, se ele se cumpre. Na Justiça, o problema é outro: o novo ministro defendeu o filho do presidente, e a pasta passa a ser tocada pelo grupo que ajudou a impor derrotas à Lava Jato.",
+    "fontes": [
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/lula-fecha-lista-de-ministros-para-quarto-mandato-veja-nomes/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/novo-ministro-da-justica-distribui-cargos-a-integrantes-do-prerrogativas/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/advogado-de-lulinha-na-justica-coroa-uso-da-maquina-estatal-em-causa-propria/"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/lula-diz-que-marina-esta-cansada-por-apanhar-muito-no-ministerio-ex-ministra-reage/"
+      },
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/governo-divulga-nomes-dos-41-ministros-e-confirma-advogado-de-lulinha-na-justica/"
+      },
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/aliados-de-lula-ficam-de-fora-da-esplanada-dos-ministerios/"
+      },
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/marina-rebate-lula-sobre-estar-cansada-de-ser-ministra-nao-posso-concordar/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/lula-empodera-centrao-no-quarto-mandato-e-entrega-comando-de-11-ministerios/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/lula-indica-14-parlamentares-para-a-esplanada-veja-quem-assume-vagas-no-congresso/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/lula-entrega-seis-ministerios-a-partidos-que-apoiaram-flavio-bolsonaro-no-2o-turno/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/blogs/pedro-venceslau/politica/lula-4-bate-recorde-de-ministerios-pt-fica-com-19/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/novo-ministro-da-justica-escolhe-bruno-salles-para-criar-pasta-de-reforma-do-judiciario-e-mulheres-para-quatro-secretarias/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/jorge-viana-diz-que-nao-havera-retrocessos-na-politica-ambiental-e-que-contara-com-conselhos-de-marina-silva/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/agro/quem-e-domingos-neto-novo-ministro-da-agricultura-e-pecuaria/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/agro/quem-e-murilo-galdino-novo-ministro-da-pesca-e-aquicultura/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/agro/quem-e-fernanda-machiavelli-ministra-do-desenvolvimento-agrario-e-agricultura-familiar/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/fonteles-chama-de-grande-missao-ida-para-o-mec-e-elogia-vice-que-deve-assumir-governo-do-piaui/"
+      },
+      {
+        "nome": "Jovem Pan",
+        "url": "https://jovempan.com.br/politica/marco-aurelio-de-carvalho-escolhe-giuseppe-giamundo-neto-para-ser-o-numero-2-do-ministerio-da-justica/"
+      },
+      {
+        "nome": "Jovem Pan",
+        "url": "https://jovempan.com.br/politica/gleisi-hoffmann-revela-retirada-de-tumor-do-intestino-e-fala-sobre-assumir-ministerio-volto-a-ativa/"
+      },
+      {
+        "nome": "BBC News Brasil (via Correio Braziliense)",
+        "url": "https://www.correiobraziliense.com.br/mundo/2026/12/7561639-com-joao-campos-e-rafael-fonteles-lula-completa-lista-de-ministros-de-seu-novo-mandato.html"
+      },
+      {
+        "nome": "BBC News Brasil (via A Gazeta)",
+        "url": "https://www.agazeta.com.br/mundo/com-camilo-e-fonteles-mas-sem-haddad-e-marina-como-escolhas-de-lula-para-ministerios-posicionam-pecas-para-sua-sucessao-1226"
+      },
+      {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa"
+      },
+      {
+        "nome": "Rádio Senado",
+        "url": "https://www12.senado.leg.br/radio/1/noticia/2026/10/26/presidente-e-governadores-terao-novas-datas-de-posse-em-2027"
+      }
+    ],
+    "grafico": {
+      "tipo": "barras",
+      "titulo": "Ministérios por partido no quarto mandato de Lula",
+      "subtitulo": "41 pastas; em destaque, os cinco partidos do centrão (11 pastas)",
+      "prefixo": "",
+      "sufixo": "",
+      "casas": 0,
+      "dados": [
+        {
+          "rotulo": "PT",
+          "valor": 19
+        },
+        {
+          "rotulo": "MDB",
+          "valor": 3,
+          "destaque": true
+        },
+        {
+          "rotulo": "PSD",
+          "valor": 2,
+          "destaque": true
+        },
+        {
+          "rotulo": "PP",
+          "valor": 2,
+          "destaque": true
+        },
+        {
+          "rotulo": "União Brasil",
+          "valor": 2,
+          "destaque": true
+        },
+        {
+          "rotulo": "Republicanos*",
+          "valor": 2,
+          "destaque": true
+        },
+        {
+          "rotulo": "PSB",
+          "valor": 2
+        },
+        {
+          "rotulo": "PCdoB",
+          "valor": 1
+        },
+        {
+          "rotulo": "Sem partido ou não informado",
+          "valor": 8
+        }
+      ],
+      "fonte": {
+        "nome": "Gazeta do Povo (*inclui Anderson Pomini, sem filiação, indicado pelo Republicanos)",
+        "url": "https://www.gazetadopovo.com.br/republica/lula-fecha-lista-de-ministros-para-quarto-mandato-veja-nomes/"
+      }
+    },
+    "imagem": {
+      "arquivo": "img/ed-2027-01-01/manchete.jpg",
+      "legenda": "Luiz Inácio Lula da Silva durante pronunciamento no Palácio do Planalto, em foto de arquivo.",
+      "credito": "Ricardo Stuckert/PR",
+      "origem": "https://commons.wikimedia.org/wiki/File:06.09.2025_%E2%80%93_Pronunciamento_%C3%A0_na%C3%A7%C3%A3o.jpg",
+      "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rotuloLicenca": "CC BY-SA 4.0"
+    }
+  },
+  "editorial": {
+    "secao": "Editorial",
+    "linhaFina": "Opinião",
+    "titulo": "[Aguardando o editorial do Junior]",
+    "resumo": "Opinião",
+    "texto": [
+      "Falta o texto do editorial do Junior: este espaço será preenchido quando ele enviar."
+    ]
+  },
+  "destaques": [
+    {
+      "secao": "Combustíveis",
+      "titulo": "Governo corta desconto da gasolina em R$ 0,10 por litro e prorroga desoneração até 31 de janeiro",
+      "linhaFina": "Abatimento federal cai de R$ 0,89 para R$ 0,79 por litro da gasolina vendida pelas refinarias; Fazenda estima renúncia de R$ 1,78 bilhão, e o Brent fecha o ano a US$ 90,33",
+      "resumo": "O governo prorrogou até 31 de janeiro a desoneração dos tributos federais sobre a gasolina, mas com desconto menor. O abatimento cai dez centavos, para 79 centavos por litro na refinaria. A Fazenda estima custo de 1,78 bilhão de reais, e o petróleo voltou a subir forte na quinta-feira.",
+      "texto": [
+        "O governo federal reduz em R$ 0,10 o desconto de tributos federais sobre o litro da gasolina e prorroga a desoneração até 31 de janeiro.",
+        "O abatimento, que era de R$ 0,89 por litro de gasolina A, passa a R$ 0,79 a partir desta sexta-feira (1º). A gasolina A é o combustível vendido pelas refinarias e usado na composição da gasolina oferecida nos postos. A mudança está no Decreto nº 13.226, de 30 de dezembro, assinado pelo presidente Luiz Inácio Lula da Silva (PT) e publicado no Diário Oficial da União. Nenhuma das fontes consultadas traz estimativa de quanto da redução chegará ao preço na bomba.",
+        "Segundo o Ministério da Fazenda, o impacto fiscal estimado da prorrogação é de R$ 1,78 bilhão, ante R$ 2 bilhões previstos com o desconto anterior. A pasta confirmou os novos valores na quinta-feira (31).",
+        "## O que volta a ser cobrado",
+        "O desconto de R$ 0,89 somava tributos zerados: R$ 0,79 de PIS/Pasep e Cofins e R$ 0,10 de Cide-Combustíveis, segundo a agência Reuters, em texto reproduzido pela Forbes Brasil. Pelo novo decreto, PIS/Pasep e Cofins voltam a ser cobrados parcialmente a partir de 1º de janeiro, enquanto a Cide segue com alíquota zero, informa a Gazeta do Povo.",
+        "As alíquotas fixadas são de R$ 17,81 por metro cúbico para o PIS/Pasep e de R$ 82,21 por metro cúbico para a Cofins. Pela conta da Nevasca, a soma dá R$ 100,02 por metro cúbico, ou cerca de R$ 0,10 por litro, já que um metro cúbico tem mil litros. É a diferença entre o desconto antigo e o novo.",
+        "Até 31 de dezembro, PIS/Cofins e Cide sobre a gasolina estavam zerados pelo Decreto nº 13.200, de 9 de dezembro de 2026, segundo a Agência Brasil. O corte já havia sido antecipado na terça-feira (29) pela Reuters, que, citando uma fonte da área econômica, informou a redução de R$ 0,89 para R$ 0,79. A informação tinha sido publicada primeiro pelo portal UOL.",
+        "## Etanol e diesel",
+        "O etanol hidratado continua com PIS/Pasep e Cofins zerados até o fim de janeiro, sem mudança no valor. A desoneração equivale a R$ 0,19 por litro, segundo a Gazeta do Povo. De acordo com o ministério, gasolina e etanol são tratados em conjunto para preservar a vantagem competitiva do biocombustível.",
+        "No diesel, o governo já havia renovado por 30 dias, a partir de 27 de dezembro, a subvenção de R$ 2,12 por litro do diesel A rodoviário, paga a produtores e importadores. A renovação consta da Portaria nº 3.832 da Fazenda, publicada em 24 de dezembro. Segundo a Gazeta do Povo, a prorrogação deve custar de R$ 8 bilhões a R$ 10,5 bilhões; o jornal não detalha o período a que o valor se refere. O governo atribui a manutenção do subsídio à volatilidade das cotações internacionais do petróleo e dos combustíveis.",
+        "## Justificativa e custo acumulado",
+        "Para manter a desoneração da gasolina, o governo cita a persistência de riscos de oferta e a exposição do mercado brasileiro a oscilações externas. A pasta afirma que o choque internacional de energia perdeu intensidade, mas que encerrar o benefício de uma vez poderia pressionar os preços ao consumidor.",
+        "A desoneração foi adotada em 2026 para limitar a alta nas bombas depois da disparada do petróleo provocada pela guerra no Irã, segundo a Reuters. As medidas de contenção de preços de combustíveis já custaram cerca de R$ 75 bilhões às contas públicas, sem contar as novas prorrogações, de acordo com a Gazeta do Povo, que não detalha como o valor se divide entre os combustíveis.",
+        "Em 22 de dezembro, a Petrobras vendia o litro de gasolina às distribuidoras por R$ 3,08, cerca de 18% abaixo da paridade de importação calculada pelo banco BTG Pactual, segundo a Reuters.",
+        "## Petróleo volta a subir",
+        "No mesmo dia em que a Fazenda confirmou o novo desconto, o petróleo teve forte alta. Na quinta-feira (31), o Brent para março fechou a US$ 90,33 o barril na bolsa ICE, em Londres, alta de 7,13% no dia, ou US$ 6,01, segundo a Gazeta do Povo. O WTI, referência nos Estados Unidos, terminou a US$ 80,87, alta de 5,9%.",
+        "Segundo a agência EFE, citada pela Gazeta, a alta veio depois de o presidente americano, Donald Trump, levantar a possibilidade de autorizar novos ataques contra o Irã; Teerã respondeu que está preparado para se defender. Pelos dados da CNN Brasil, no meio da sessão de quinta-feira o Brent acumulava alta de 48% em 2026, e o WTI, de 41%, a caminho do maior ganho anual desde 2021.",
+        "## Próximos passos",
+        "O novo desconto vale até 31 de janeiro. O ministro da Fazenda, Dario Durigan, disse em dezembro, em entrevista citada pela Reuters, que os subsídios a combustíveis precisariam ser reduzidos em algum momento. A retirada gradual dos benefícios está entre as preocupações da futura equipe econômica, que terá o banqueiro Luiz Carlos Trabuco no comando da Fazenda, segundo a Gazeta do Povo. O jornal registra que o mercado espera preços de combustíveis elevados em 2027, sobretudo do diesel, e que o fim dos subsídios pode pressionar a inflação."
+      ],
+      "porQueImporta": "O governo começou a desmontar, dez centavos por vez, um subsídio que já custou cerca de R$ 75 bilhões aos cofres públicos. Não há estimativa oficial de quanto do corte chega à bomba. O momento é delicado: o Brent saltou mais de 7% no último dia do ano, com a ameaça de nova ofensiva americana contra o Irã. A conta da saída, no bolso do motorista ou no caixa do Tesouro, fica para a nova equipe da Fazenda.",
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/governo-lula-reduz-desconto-na-gasolina-e-mantem-desoneracao-ate-janeiro/"
+        },
+        {
+          "nome": "Forbes Brasil (Reuters), 31/12",
+          "url": "https://forbes.com.br/forbes-money/2026/12/ministerio-da-fazenda-confirma-reducao-do-subsidio-a-gasolina/"
+        },
+        {
+          "nome": "Forbes Brasil (Reuters), 29/12",
+          "url": "https://forbes.com.br/forbes-money/2026/12/governo-lula-planeja-reduzir-subsidio-a-gasolina-a-partir-de-janeiro/"
+        },
+        {
+          "nome": "Gazeta do Povo (Brent)",
+          "url": "https://www.gazetadopovo.com.br/mundo/brent-fecha-o-ano-em-alta-de-713-a-us-9033-com-temor-de-nova-escalada-entre-eua-e-ira/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/petroleo-sobe-7-enquanto-trump-avalia-retomar-ataques-ao-ira/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Desconto de tributos federais por litro",
+        "subtitulo": "Gasolina A (refinaria) e etanol hidratado, em reais",
+        "prefixo": "R$ ",
+        "sufixo": "",
+        "casas": 2,
+        "dados": [
+          {
+            "rotulo": "Gasolina até 31/12/2026",
+            "valor": 0.89
+          },
+          {
+            "rotulo": "Gasolina a partir de 1º/1/2027",
+            "valor": 0.79,
+            "destaque": true
+          },
+          {
+            "rotulo": "Etanol hidratado (mantido)",
+            "valor": 0.19
+          }
+        ],
+        "fonte": {
+          "nome": "Gazeta do Povo, com dados do Ministério da Fazenda",
+          "url": "https://www.gazetadopovo.com.br/republica/governo-lula-reduz-desconto-na-gasolina-e-mantem-desoneracao-ate-janeiro/"
+        }
+      }
+    },
+    {
+      "secao": "MEI",
+      "titulo": "Perdão das dívidas previdenciárias do MEI começa nesta sexta e alcança 4 milhões, estima PGFN",
+      "linhaFina": "Débitos vencidos até 13 de outubro de 2026 são extintos sem pedido; para manter o benefício, quem segue ativo precisa pagar em dia o DAS de janeiro a junho. Teto de faturamento sobe para R$ 110 mil",
+      "resumo": "A partir desta sexta-feira, as dívidas previdenciárias dos microempreendedores individuais com a União são perdoadas automaticamente. A Procuradoria da Fazenda estima 4 milhões de beneficiados. Para não perder o perdão, quem segue ativo precisa pagar em dia as guias de janeiro a junho.",
+      "texto": [
+        "Microempreendedores individuais (MEIs) têm, a partir desta sexta-feira (1º), as dívidas previdenciárias com a União perdoadas automaticamente, sem pedido, taxa ou intermediário.",
+        "O perdão alcança débitos vencidos até 13 de outubro de 2026, com principal, multas, juros e encargos. A Procuradoria-Geral da Fazenda Nacional (PGFN) estima cerca de 4 milhões de contribuintes beneficiados. Para manter o benefício, porém, quem continuar com o registro ativo precisa pagar em dia as guias do DAS, o documento de arrecadação do Simples Nacional, de janeiro a junho de 2027, com vencimentos entre 20 de fevereiro e 20 de julho. Sem esses pagamentos, o perdão é cancelado e a cobrança volta.",
+        "A medida está na Lei Complementar 238, de 21 de outubro de 2026, que alterou a lei do Simples Nacional e faz parte do programa Prospera MEI. As regras operacionais foram fixadas pela Portaria Conjunta nº 740/2026, da PGFN e da Receita Federal.",
+        "## Quanto é e quem entra",
+        "O estoque de dívidas dos MEIs soma R$ 12,57 bilhões, segundo o Ministério da Fazenda. Cerca de 86% desse total, aproximadamente R$ 11 bilhões, são considerados de recuperação difícil ou impossível. O objetivo declarado pelo governo é reduzir a inadimplência, facilitar o acesso ao crédito e manter pequenos negócios formalizados.",
+        "Entram as dívidas da contribuição previdenciária mensal do MEI, a parte do INSS paga no DAS, estejam elas inscritas ou não na Dívida Ativa da União. As inscritas são administradas pela PGFN; as que ainda não foram inscritas ficam com a Receita Federal. Segundo as perguntas e respostas publicadas pela PGFN, o perdão vale também para débitos parcelados, negociados, garantidos ou com cobrança suspensa.",
+        "Ex-MEIs também são beneficiados. Quem deu baixa no CNPJ, migrou para microempresa ou empresa de pequeno porte ou foi excluído do Simples tem a dívida perdoada, desde que ela seja de um período em que a empresa era MEI regularmente. Para esse grupo, a exigência de pagar em dia os seis meses seguintes não se aplica, informa a PGFN.",
+        "## O que fica de fora",
+        "O ICMS, cobrado pelos estados, e o ISS, cobrado pelos municípios, não são perdoados, mesmo quando aparecem na mesma guia do DAS. Também ficam de fora dívidas que não sejam da contribuição previdenciária do MEI e as vencidas depois de 13 de outubro de 2026. Valores já pagos não são devolvidos: são abatidos, e o saldo restante é cancelado.",
+        "Quem discute a dívida na Justiça precisa desistir da ação e renunciar ao pedido, sem pagamento de honorários por essa desistência. Segundo a PGFN, o contribuinte nessa situação será avisado, e o pedido é feito no Portal de Serviços da Receita, para dívidas não inscritas, ou no Regularize, para as inscritas. Com a extinção, as cobranças judiciais são encerradas e os bens penhorados por essas dívidas são liberados.",
+        "Parcelamentos que reúnam só dívidas perdoadas são cancelados automaticamente; acordos mistos são revistos pela própria PGFN. A partir de 2027, essas dívidas não podem mais ser usadas para desenquadrar o contribuinte do Simples ou do regime do MEI, e exclusões baseadas apenas nelas serão canceladas pela Receita. Os efeitos sobre tempo de contribuição e benefícios previdenciários são definidos pelo INSS, que receberá a lista das competências perdoadas.",
+        "## Como conferir",
+        "A orientação é esperar até 10 de janeiro para consultar o extrato. Segundo a Fazenda, o feriado de Ano Novo e a posse presidencial exigem tempo para a atualização dos sistemas, embora PGFN e Receita pretendam aplicar o perdão já no dia 1º. A consulta das dívidas inscritas é feita no portal Regularize, da PGFN, na opção de consulta à Dívida Ativa; a das não inscritas, no Portal de Serviços da Receita Federal.",
+        "Os veículos divergem sobre o código de receita que identifica a dívida perdoada no extrato. Agência Brasil, Jovem Pan e Revista Oeste citam o código 1573. O Ministério da Fazenda e a PGFN, fontes primárias, informam o código 1537, e é esse o número que esta edição adota.",
+        "Theo Lucas Borges, procurador-geral adjunto da Dívida Ativa da União e do FGTS, afirmou, em nota da Fazenda, que a dívida com esse código será extinta automaticamente e que o empreendedor não precisa fazer nada. A PGFN alerta para golpes que usam seu nome: nenhum pagamento é exigido para liberar o perdão, e o endereço oficial é regularize.pgfn.gov.br.",
+        "## Teto sobe para R$ 110 mil",
+        "Também nesta sexta-feira, o limite anual de faturamento do MEI sobe de R$ 81 mil para R$ 110 mil. Para quem atua o ano inteiro, o teto mensal proporcional em 2027 é de R$ 9.166,67. Em 2028, o limite anual chega a R$ 140 mil.",
+        "O Prospera MEI prevê ainda que o microempreendedor possa contratar até dois empregados, em vez de um, e cria a categoria de nanoempreendedor, para trabalhadores por conta própria que atendam a critérios da reforma tributária. Um benefício de até R$ 5 mil para investimentos, chamado Pix MEI, ainda depende de regras de implementação."
+      ],
+      "porQueImporta": "Para milhões de pequenos empreendedores, a virada do ano apaga a dívida com o INSS do MEI sem fila nem despachante. O perdão, porém, vem com condição: seis meses de guias pagas em dia, ou a cobrança volta. A própria PGFN calcula que 86% dos R$ 12,57 bilhões dificilmente seriam recuperados, o que reduz o custo real da medida para o caixa público. Quem tiver dúvida deve usar só os canais oficiais e desconfiar de quem cobrar para liberar o benefício.",
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/economia/perdao-de-dividas-de-meis-entra-em-vigor-em-janeiro/"
+        },
+        {
+          "nome": "Jovem Pan",
+          "url": "https://jovempan.com.br/economia/dividas-do-mei-serao-perdoadas-automaticamente-a-partir-desta-sexta/"
+        },
+        {
+          "nome": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa"
+        },
+        {
+          "nome": "PGFN (perguntas frequentes)",
+          "url": "https://www.gov.br/pgfn/pt-br/servicos/perguntas-frequentes/perguntas-frequentes-perdao-do-mei"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Teto anual de faturamento do MEI",
+        "subtitulo": "Limite de enquadramento, em reais",
+        "prefixo": "R$ ",
+        "sufixo": "",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Até 2026",
+            "valor": 81000
+          },
+          {
+            "rotulo": "2027",
+            "valor": 110000,
+            "destaque": true
+          },
+          {
+            "rotulo": "2028 (previsto em lei)",
+            "valor": 140000
+          }
+        ],
+        "fonte": {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta"
+        }
+      }
+    },
+    {
+      "secao": "Comércio exterior",
+      "titulo": "Trump impõe tarifa de 15% ao cobre refinado, e aéreas dos EUA pedem isenção para jatos da Embraer",
+      "linhaFina": "Alíquota sobre o metal começa nesta sexta e sobe para 30% em 2028; sobretaxa de 10% sobre aviões brasileiros ainda é proposta e tem audiência marcada para 14 de janeiro",
+      "resumo": "Os Estados Unidos passam a cobrar, a partir desta sexta, tarifa de 15% sobre o cobre refinado importado, e a alíquota dobra em 2028. No mesmo dia do anúncio, companhias aéreas americanas pediram ao governo Trump que não aplique a tarifa proposta de 10% sobre aviões brasileiros, como os jatos da Embraer.",
+      "texto": [
+        "O presidente dos Estados Unidos, Donald Trump, impõe tarifa de 15% sobre as importações de cobre refinado a partir desta sexta-feira (1º). A alíquota sobe para 30% em 1º de janeiro de 2028.",
+        "A medida foi anunciada pela Casa Branca na quarta-feira (30) e pegou investidores de surpresa no último dia de negociações do ano, segundo a Reuters, em texto publicado pela Agência Brasil. No mesmo dia, companhias aéreas americanas pediram ao governo que mantenha a isenção para aeronaves brasileiras: a proposta em análise prevê sobretaxa de 10% sobre aviões prontos, como os jatos E175 da Embraer.",
+        "## O que a tarifa do cobre alcança",
+        "A tarifa também vale para certas ligas metálicas, como bronze e latão, segundo a Revista Oeste. Minério, concentrado e sucata de cobre ficam de fora. A proclamação se apoia na Seção 232 da Lei de Expansão Comercial de 1962, que permite medidas comerciais por razões de segurança nacional.",
+        "No texto, Trump diz considerar a tarifa \"necessária e apropriada\". A Casa Branca afirma que o objetivo é fortalecer o refino de cobre nos Estados Unidos, ampliar a produção doméstica e reduzir a dependência de fornecedores estrangeiros. O governo trata o metal como estratégico para defesa, infraestrutura de energia e tecnologia, incluindo centros de dados de inteligência artificial. Trump também determinou negociações com parceiros comerciais para ajustar as condições de importação de produtos derivados do cobre.",
+        "A investigação de segurança nacional sobre o cobre começou em fevereiro de 2025. Segundo Trump, a tarifa foi recomendada pelo secretário de Comércio, Howard Lutnick.",
+        "## Preço sobe, e Chile lidera fornecimento",
+        "O cobre subiu até 19% nos Estados Unidos na quinta-feira (31), e em Xangai atingiu o limite diário de alta, de 9%, segundo a Reuters. A Revista Oeste registra alta de até 9,02% em Londres. O preço de referência da Bolsa de Metais de Londres (LME) segue várias centenas de dólares abaixo do recorde de US$ 14.875, registrado em setembro.",
+        "Os Estados Unidos importam cerca de metade do cobre que consomem e têm apenas duas fundições em operação, da Freeport-McMoRan e da Rio Tinto. O Chile responde por 46% das importações americanas de cobre refinado, seguido por Canadá, República Democrática do Congo, Peru e México. O Brasil não aparece entre os fornecedores citados pelas fontes.",
+        "Craig Lang, da consultoria CRU, espera que o Chile e outros fornecedores busquem isenções. Ele estima que os Estados Unidos tenham cerca de 1,7 milhão de toneladas de cobre refinado, o suficiente para um ano de consumo. O país concentra cerca de 95% dos estoques globais monitorados pelas bolsas.",
+        "Para Ewa Manthey, do banco ING, o impacto inflacionário recairá mais sobre indústrias que usam muito cobre. Tim Waterer, da corretora KCM Trade, avalia que a medida mira o domínio da China no refino. Segundo a Reuters, a tarifa pode viabilizar projetos de mineração, fundição e refino nos Estados Unidos, mas também pode encarecer equipamentos elétricos, automóveis e outros bens industriais.",
+        "A agência lembra que a decisão vem apesar da inflação, que eleitores atribuíram em parte à política comercial de Trump, um dos fatores apontados para a derrota do Partido Republicano nas eleições de meio de mandato.",
+        "## Aéreas defendem os jatos da Embraer",
+        "A manifestação das companhias aéreas foi enviada ao Escritório do Representante Comercial dos Estados Unidos (USTR) na quarta-feira (30), último dia do prazo para comentários. Assinam entidades como a Airlines for America e a Regional Airline Association, além de empresas como American Airlines e Alaska Airlines, segundo o Estadão Conteúdo, publicado pelo InfoMoney. O site Aeroin cita manifesto assinado também por Delta e United.",
+        "No fim de novembro, o USTR propôs acabar com a isenção das aeronaves brasileiras, numa investigação sobre práticas comerciais do Brasil aberta com base na Seção 301 da Lei de Comércio americana. A proposta do órgão, chefiado por Jamieson Greer, prevê alíquota adicional de 10% sobre aeronaves prontas e açúcar brasileiros, segundo a Forbes Brasil. Nada foi aprovado: há audiência marcada para 14 de janeiro, e depois o governo Trump decide se adota a sobretaxa.",
+        "O argumento das empresas é que o E175 é o único jato regional novo em produção disponível para compra e não concorre com aviões fabricados nos Estados Unidos. Companhias americanas têm 155 das 163 encomendas firmes do modelo. A American Airlines estima custo adicional de mais de US$ 120 milhões até 2030, em média mais de US$ 30 milhões por ano; aviões da Embraer operam 27% das partidas domésticas da empresa. A Delta chamou a proposta de \"contraproducente\", e a SkyWest, maior companhia regional do país, pediu exceções caso a tarifa seja aplicada.",
+        "O presidente da Embraer, Francisco Gomes Neto, enviou documento ao USTR em 22 de dezembro. Segundo a fabricante, seus aviões transportam cerca de 100 milhões de passageiros por ano nos Estados Unidos, e a empresa contribui para 12,7 mil empregos no país. Sem tarifas, as compras da Embraer no mercado americano levariam a um superávit comercial de US$ 8 bilhões para os Estados Unidos entre 2026 e 2030, de acordo com a empresa.",
+        "O governo brasileiro contestou a proposta no USTR em 29 de dezembro e afirmou que os custos recairiam sobre empresas e consumidores americanos, segundo a Forbes Brasil. O documento cita, entre janeiro de 2022 e setembro de 2026, importações brasileiras de US$ 42,7 bilhões do setor aeroespacial americano e exportações brasileiras de US$ 10 bilhões. Segundo o Aeroin, o USTR não havia comentado os pedidos até a publicação da reportagem."
+      ],
+      "porQueImporta": "Washington usa a tarifa como ferramenta de política industrial, agora no cobre, e o efeito apareceu no mesmo dia no preço do metal. Para o Brasil, o ponto sensível é a Embraer. A sobretaxa de 10% sobre aviões ainda é só proposta, e o pedido contra ela vem também dos próprios clientes americanos, que dizem não ter substituto para o E175. A decisão depois da audiência de 14 de janeiro mostrará se esse argumento pesa na disputa comercial com o país.",
+      "fontes": [
+        {
+          "nome": "Agência Brasil (Reuters)",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/mundo/trump-amplia-protecao-a-industria-dos-eua-com-tarifa-sobre-cobre-importado"
+        },
+        {
+          "nome": "InfoMoney (Estadão Conteúdo)",
+          "url": "https://www.infomoney.com.br/mercados/aereas-dos-eua-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/"
+        },
+        {
+          "nome": "Forbes Brasil",
+          "url": "https://forbes.com.br/forbes-money/2026/12/setor-aereo-dos-eua-pede-a-trump-que-desista-de-tarifa-sobre-avioes-da-embraer/"
+        },
+        {
+          "nome": "Aeroin",
+          "url": "https://aeroin.net/companhias-aereas-dos-eua-pedem-que-trump-desista-de-tarifa-de-10-sobre-avioes-brasileiros/"
+        }
+      ]
+    }
+  ],
+  "politica": [
+    {
+      "secao": "STF",
+      "titulo": "Moraes nega a Filipe Martins redução que a defesa diz não ter pedido e mantém 21 anos de prisão",
+      "linhaFina": "Advogado do ex-assessor de Bolsonaro vai contestar a decisão; despachos individuais mostram por que Heleno, Garnier, Torres, Braga Netto, Nogueira e Ramagem também ficaram sem o benefício",
+      "resumo": "Alexandre de Moraes manteve em 21 anos a pena de Filipe Martins e negou a ele a redução da Lei da Dosimetria. A defesa diz que nem tinha pedido o benefício e vai contestar. Os despachos dos generais e ex-ministros seguem a mesma linha.",
+      "texto": [
+        "A defesa de Filipe Martins vai contestar a decisão de Alexandre de Moraes que negou ao ex-assessor de Bolsonaro a redução prevista na Lei da Dosimetria. Os advogados dizem que nem tinham pedido o benefício.",
+        "Na decisão de 38 páginas, assinada na quarta-feira (30), o ministro do Supremo Tribunal Federal (STF) manteve a condenação de 21 anos de Martins, que foi assessor para Assuntos Internacionais da Presidência. No mesmo dia, o ministro despachou um a um os pedidos dos outros condenados do chamado núcleo crucial da ação penal da trama golpista. A manutenção das penas desse grupo já tinha sido noticiada na edição de quinta-feira (31). O que se soube depois foram os fundamentos de cada decisão individual e a reação da defesa de Martins, divulgada na quinta.",
+        "## O caso de Filipe Martins",
+        "Segundo a Revista Oeste, o advogado Tiago Tondinelli afirma que a decisão foi proferida antes de a defesa pedir os benefícios da nova lei e sem manifestação prévia dos advogados, o que, na avaliação dele, pode levar à nulidade parcial do ato. Tondinelli também questiona a interpretação que Moraes deu à lei. Ao Diário do Poder, a defesa disse que não fez o pedido por razões estratégicas e que o ministro negou algo que “sequer havia sido solicitado”. Na quarta-feira, a Gazeta do Povo procurou os advogados, que não haviam respondido até a publicação.",
+        "Moraes afastou dois dispositivos da lei. O primeiro é o concurso formal de crimes, que permitiria somar de forma mais branda as penas de delitos cometidos no mesmo contexto. Para o ministro, a tentativa de golpe de Estado e a abolição violenta do Estado Democrático de Direito ocorreram em contextos distintos. O segundo é a redução de um terço a dois terços para crimes praticados sob influência de multidão. Segundo a Gazeta do Povo, Moraes entendeu que Martins integrou o núcleo estratégico da organização e citou a suposta minuta de decreto golpista e reuniões no Palácio da Alvorada.",
+        "A pena de Martins soma 18 anos e 11 meses de reclusão e 2 anos e 1 mês de detenção, em regime inicial fechado, além de 120 dias-multa, de acordo com a Oeste. Ele já cumpriu 1 ano, 5 meses e 21 dias, sem homologação de remições, e segue preso.",
+        "Num ponto a decisão favorece o condenado. A Lei da Dosimetria reduz para um sexto da pena o tempo mínimo para a progressão de regime nos crimes contra o Estado Democrático de Direito. Como a regra é mais benéfica ao réu, Moraes mandou aplicá-la de imediato e deu cinco dias à 3ª Vara Criminal de Ponta Grossa (PR) para emitir um atestado de pena atualizado, prazo que vale mesmo no recesso por se tratar de réu preso. A Gazeta do Povo observa que isso não muda a pena total nem o regime inicial, mas pode alterar o calendário de uma eventual progressão.",
+        "## Generais e ex-ministros, um a um",
+        "Nos despachos dos demais condenados, Moraes repetiu o raciocínio usado no caso de Bolsonaro, segundo a Gazeta do Povo: os réus não agiram em contexto de multidão, e o concurso formal não se aplica. O ministro os descreveu como articuladores de alto escalão, e não meros executores dos atos de 8 de janeiro de 2023.",
+        "O general Augusto Heleno, ex-ministro do Gabinete de Segurança Institucional, pedia a redução de 21 anos para cerca de 11 anos e 6 meses. A pena foi mantida. Ele cumpriu 1 ano e 14 dias e está em prisão domiciliar humanitária desde 22 de dezembro de 2025, concedida com base em laudo da Polícia Federal que apontou quadro demencial em estágio inicial, segundo a Band.",
+        "O almirante Almir Garnier, ex-comandante da Marinha, teve mantida a pena de 24 anos. Já cumpriu 1 ano e 18 dias, com 23 dias de remição aprovados. Moraes citou sua posição de comando na Força. No caso do general Paulo Sérgio Nogueira, ex-ministro da Defesa, condenado a 19 anos, o ministro apontou a liderança no meio militar para negar os pedidos.",
+        "Anderson Torres, ex-ministro da Justiça, também teve mantida a pena de 24 anos. A defesa pedia a redução e a passagem ao regime semiaberto, com prisão domiciliar e tornozeleira eletrônica. Alexandre Ramagem, ex-diretor da Agência Brasileira de Inteligência condenado a 16 anos, 1 mês e 15 dias, foi para os Estados Unidos antes do fim do julgamento e é considerado foragido. Moraes citou a liderança dele sobre órgãos de inteligência e de polícia.",
+        "O general Walter Braga Netto, ex-ministro da Casa Civil e da Defesa, pedia o recálculo da pena para 14 anos, 1 mês e 10 dias. A Band registra a condenação dele em 26 anos; a Gazeta do Povo, em 25 anos e 6 meses. A Nevasca não localizou a decisão original para resolver a diferença.",
+        "Para todos, Moraes aplicou a nova fração de progressão. Pela regra geral, crimes com violência ou grave ameaça exigem o cumprimento de 25% da pena para réus primários e de 30% para reincidentes; com a lei nova, o patamar cai para um sexto. A Vara de Execuções Penais do Distrito Federal tem cinco dias para enviar ao STF os atestados atualizados.",
+        "## O que vem agora",
+        "Os advogados de Bolsonaro, Paulo Cunha Bueno e Celso Vilardi, anunciaram que vão recorrer da decisão que manteve a pena do ex-presidente em 27 anos e 3 meses. Segundo o jornal O Tempo, a defesa tem cinco dias para apresentar agravo regimental. Moraes pode reconsiderar ou levar o recurso à Primeira Turma do STF, onde os quatro ministros que votaram no caso condenaram Bolsonaro por unanimidade.",
+        "## Réveillon com a família",
+        "Na quinta-feira (31), Moraes autorizou três irmãos da ex-primeira-dama Michelle Bolsonaro (PL) a passar a virada do ano na casa em Brasília onde Bolsonaro cumpre prisão domiciliar humanitária desde março. Suyane Lanuze Ferreira Lima, Geovanna Kathleen Ferreira Lima e Yuri Daniel Ferreira Lima podem dormir no local e ficar até o fim do almoço de 1º de janeiro, segundo a Gazeta do Povo.",
+        "O pedido foi apresentado pela defesa na quarta-feira (30). Os advogados alegaram que os três não têm carro e que voltar para casa de madrugada, com pouca oferta de transporte, os exporia a riscos; um deles, segundo o texto, tem necessidades específicas que exigem acompanhamento. A defesa citou a Constituição e a Lei de Execução Penal, que tratam da proteção à família e do direito de visita. Moraes considerou a autorização adequada “em se tratando de festividades de fim de ano”. No Natal, o ministro já havia liberado a visita de nove familiares, entre eles Suyane e Geovanna."
+      ],
+      "porQueImporta": "O Congresso aprovou uma lei com descontos de pena, e o relator do caso decidiu, réu por réu, que os descontos não valem para quem ele vê como articulador de alto escalão da trama: para esse grupo, sobrou apenas a progressão de regime mais rápida. A queixa da defesa de Martins, de que a negativa veio sem pedido nem manifestação dos advogados, mexe com o direito de defesa de qualquer cidadão. Se houver recurso, caberá à Primeira Turma dizer até onde vai a vontade do Legislativo.",
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/moraes-nega-beneficios-da-lei-da-dosimetria-a-filipe-martins/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/moraes-mantem-pena-de-21-anos-de-prisao-de-filipe-martins/"
+        },
+        {
+          "nome": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/politica/e02-politica/moraes-nega-a-filipe-martins-reducao-de-pena-que-defesa-diz-nao-ter-pedido"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/dosimetria-moraes-nega-reducao-de-pena-de-generais-e-ex-ministros-de-bolsonaro/"
+        },
+        {
+          "nome": "Band",
+          "url": "https://www.band.com.br/colunistas/bastidores-de-brasilia/moraes-rejeita-aplicacao-da-dosimetria-a-heleno-e-mantem-condenacao-de-21-anos"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/moraes-libera-tres-irmaos-de-michelle-para-passar-o-reveillon-com-bolsonaro/"
+        },
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/judiciario/2026/12/31/moraes-libera-e-bolsonaro-recebera-irmaos-de-michelle-em-domiciliar-para-reveillon"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2027-01-01/politica-1.jpg",
+        "legenda": "O ministro Alexandre de Moraes em sessão plenária do STF, em 15 de setembro de 2026, em foto de arquivo.",
+        "credito": "Rosinei Coutinho/STF",
+        "origem": "https://www.flickr.com/photos/supremotribunalfederal/55530502380/",
+        "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rotuloLicenca": "Domínio público"
+      }
+    },
+    {
+      "secao": "Senado",
+      "titulo": "Flávio cobra voto aberto em Marinho e diz que o Senado pode dar “um basta” a Moraes",
+      "linhaFina": "A eleição de 1º de fevereiro é secreta pelo regimento; ministros do STF veem disputa equilibrada entre Marinho e Davi Alcolumbre, e nenhuma contagem de votos é pública",
+      "resumo": "Flávio Bolsonaro pediu que senadores votem às claras em Rogério Marinho para presidir o Senado, depois que Moraes manteve a pena do pai. O voto é secreto pelo regimento. Segundo a CNN, ministros do Supremo veem a disputa com Davi Alcolumbre ainda equilibrada.",
+      "texto": [
+        "O senador Flávio Bolsonaro (PL-RJ) cobra que os colegas votem abertamente em Rogério Marinho (PL-RN) para a presidência do Senado. Para ele, a Casa é quem pode dar “um basta” ao ministro Alexandre de Moraes.",
+        "O pedido foi feito em vídeo publicado no X na noite de quarta-feira (30), horas depois de Moraes negar a redução da pena de 27 anos e 3 meses de Jair Bolsonaro com base na Lei da Dosimetria. A eleição para o comando do Senado está marcada para 1º de fevereiro de 2027. Pelo regimento, a votação é secreta, e a direita aposta na exposição dos votos para evitar traições de bastidor. Do outro lado está o atual presidente, Davi Alcolumbre (União-AP), que tenta mais dois anos no cargo.",
+        "## O que Flávio disse",
+        "No vídeo, segundo a Gazeta do Povo, Flávio afirmou: “É bizarro como o Moraes ignora o Congresso Nacional e faz a própria lei.” Ele também disse esperar que o ministro deixe o STF em breve e pediu que eleitores cobrem dos senadores a divulgação do voto. Lembrou que, em 2019, tornou público o próprio voto na eleição que levou Alcolumbre à presidência pela primeira vez, depois da desistência de Renan Calheiros (MDB-AL).",
+        "Segundo o Estadão, em texto reproduzido pelo portal Terra, o senador dirigiu-se a colegas que ainda consideram votar em Alcolumbre: “Vote aberto em Rogério Marinho, o sistema está em modo sobrevivência.” No mesmo texto, chamou de vagabundo, ou de desconhecedor do jogo de poder em Brasília, quem acredita num acordo de anistia com Alcolumbre, e disse que Moraes não cumpre acordos. O Estadão registra que Flávio mora nos Estados Unidos desde o fim de outubro.",
+        "O próprio Marinho classificou como injusta a decisão sobre Bolsonaro e defendeu a apuração de crimes de responsabilidade, que podem embasar pedidos de impeachment de ministros do STF, segundo o Estadão. À Gazeta do Povo, o senador defendeu que o Congresso discuta a anistia aos condenados pelos atos de 8 de janeiro de 2023.",
+        "Nenhuma das reportagens consultadas traz resposta de Alcolumbre ao vídeo.",
+        "## Por que o comando do Senado pesa no caso",
+        "O presidente do Senado é a porta de entrada de qualquer pedido de impeachment de ministro do Supremo. Segundo o Estadão, ele recebe a denúncia e a encaminha à Advocacia do Senado e depois à Comissão Diretora, antes de uma eventual votação em plenário. A CNN Brasil informa que Marinho tem entre as bandeiras discutir a abertura de processos de impeachment contra ministros do STF.",
+        "Ministros do Supremo acompanham as campanhas com atenção, segundo o analista Teo Cury, da CNN Brasil. Pela apuração dele, os ministros avaliam que o apoio aos dois candidatos está bastante equilibrado. “Há uma disputa ainda muito acirrada, apertada e justa”, disse Cury, no programa CNN Novo Dia. Ainda segundo o analista, a campanha de Alcolumbre envolve promessas de cargos em gabinetes, liberação de recursos e aumento de benefícios, como o auxílio-moradia, que passou de R$ 5.500 para pouco mais de R$ 10 mil, além da cota parlamentar.",
+        "## A conta dos votos",
+        "Para vencer, um candidato precisa de 41 votos entre os 81 senadores. Não há contagem pública confiável. Em reuniões reservadas no início de dezembro, aliados de Marinho contaram cerca de 44 apoios, segundo a Gazeta do Povo. Em novembro, Alcolumbre afirmava ter 48. Na última eleição, em 2023, Marinho teve 32 votos, contra 49 de Rodrigo Pacheco, então no PSD.",
+        "O PL terá a maior bancada do Senado na próxima legislatura, mas não deve votar unido. A Gazeta do Povo informa que pelo menos quatro senadores do partido sinalizam que podem votar em Alcolumbre, por verem nele um canal seguro para verbas e emendas. Na outra ponta, parte do Centrão, com nomes do PP, do União Brasil e do MDB, avalia apoiar Marinho para ganhar poder de barganha diante do quarto mandato de Lula. A campanha de Marinho é coordenada pelo senador Efraim Filho (PL-PB).",
+        "O sigilo do voto alimenta o receio de traições de última hora. Segundo a Gazeta do Povo, muitos senadores pedem garantias a governadores e líderes partidários por temer retaliações de Alcolumbre, do governo federal ou de ministros do STF caso Marinho perca. Marinho promete democratizar a liberação de emendas e se apresenta como defensor da independência do Legislativo.",
+        "## O precedente de 2019",
+        "A tática de expor votos não é nova. Em 2019, o STF chegou a abrir o painel de votação por liminar, derrubada por outro ministro no dia da sessão. Sob pressão nas redes sociais, senadores exibiram as cédulas, e Renan Calheiros desistiu da candidatura, segundo a Gazeta do Povo. O cientista político Ismael Almeida, ouvido pelo jornal em novembro, disse que a oposição lembrará a promessa feita por Alcolumbre naquele ano de acabar com o sigilo do voto.",
+        "A disputa também passou pelo Supremo. Em novembro, Moraes negou pedidos de visita a Bolsonaro feitos por Marinho, pela senadora Tereza Cristina (PP-MS) e pelo presidente do PL, Valdemar Costa Neto, por entender que os encontros poderiam permitir ao ex-presidente participar das negociações sobre a eleição no Senado. Marinho classificou a decisão como arbitrária e disse que a visita tinha o objetivo de prestar solidariedade.",
+        "A eleição de 1º de fevereiro coincide com o início da nova legislatura. Até lá, nenhum dos dois candidatos tem a vitória assegurada pelas contas conhecidas."
+      ],
+      "porQueImporta": "Quem presidir o Senado decide se pedidos de impeachment de ministros do Supremo andam ou ficam na gaveta, e comanda a pauta da Casa no primeiro ano do quarto mandato de Lula. Flávio transformou a decisão de Moraes em bandeira de campanha, enquanto o voto secreto mantém longe do eleitor as negociações de cargos e verbas relatadas pela CNN. As contas dos dois lados não se confirmam por nenhuma fonte independente, e a CNN registra uma disputa equilibrada até aqui.",
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/apos-decisao-de-moraes-flavio-pede-votos-em-rogerio-marinho-para-a-presidencia-do-senado/"
+        },
+        {
+          "nome": "Terra (Estadão Conteúdo)",
+          "url": "https://www.terra.com.br/noticias/brasil/politica/flavio-pede-votos-para-marinho-para-presidencia-do-senado-apos-moraes-manter-pena-de-bolsonaro,1a717d7eeeddc67cff57460b3076a919ji14awx4.html"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/stf-ve-disputa-ainda-acirrada-a-presidencia-do-senado/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/centrao-avalia-apoio-a-rogerio-marinho-para-ganhar-forca-contra-governo-lula/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/direita-aposta-na-exposicao-de-votos-no-senado-para-derrotar-alianca-entre-alcolumbre-lula-e-moraes/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/decisao-de-moraes-restringe-articulacoes-da-oposicao-sobre-disputa-no-senado/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2027-01-01/politica-2.jpg",
+        "legenda": "Plenário do Senado Federal, em Brasília, em foto de arquivo.",
+        "credito": "Lula Marques/Agência Brasil"
+      }
+    },
+    {
+      "secao": "Judiciário",
+      "titulo": "Fachin pede “choque republicano” e lei federal para manter salário de juiz dentro do teto",
+      "linhaFina": "Na véspera, como presidente do CNJ, ele suspendeu R$ 1,2 bilhão em precatórios da Funai a pedido do governo; Zanin anulou sentença que validou R$ 5,8 milhões em penduricalhos no Tribunal de Contas do DF",
+      "resumo": "Em mensagem de fim de ano, o presidente do Supremo, Edson Fachin, pediu um choque republicano, limites aos Poderes e uma lei para pôr o salário dos juízes dentro do teto. Na véspera, ele suspendeu 1,2 bilhão de reais em precatórios da Funai a pedido do governo.",
+      "texto": [
+        "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, defende um “choque republicano” e uma lei federal que uniformize os salários dos juízes. As propostas estão na mensagem de fim de ano divulgada na quinta-feira (31).",
+        "A agenda depende dos colegas. O código de conduta para os ministros, apontado como prioridade da gestão de Fachin, enfrenta resistência de Gilmar Mendes e Alexandre de Moraes, segundo a CNN Brasil. A proposta para conter decisões individuais conflitantes, enviada aos ministros na segunda-feira (28), ainda precisa ser aprovada.",
+        "## O que diz a mensagem",
+        "Segundo a Gazeta do Povo e a CNN Brasil, Fachin afirma que o país precisa de um choque que reafirme as atribuições constitucionais de cada Poder e recoloque a contenção no exercício da autoridade. Ele resume a ideia numa frase: “À política o que é da política; ao Direito o que é do Direito”. Para o ministro, respeitar os limites constitucionais faz parte da defesa do próprio texto da Constituição.",
+        "Fachin liga a independência dos magistrados à integridade, à transparência e à prestação de contas, e diz que a ética deve ocupar lugar central na agenda do Judiciário em 2027. A confiança da sociedade na Justiça, segundo ele, depende da conduta de seus integrantes, da qualidade das decisões, da integridade na administração dos recursos públicos e da observância estrita das competências.",
+        "Na remuneração, o presidente do STF defende uma lei federal com regras claras e uniformes para os salários da magistratura, para garantir o cumprimento do teto constitucional. A mensagem não traz valores. Ao Conselho Nacional de Justiça (CNJ), que ele também preside, Fachin cobra melhorias na gestão de recursos, nos mecanismos de conformidade dos precatórios e na fiscalização dos deveres dos juízes, segundo a CNN. O texto também diz que o Judiciário deve atuar contra a impunidade, a corrupção e o crime organizado, respeitado o devido processo legal.",
+        "## As propostas na mesa",
+        "Duas medidas concretas já circulam no tribunal. A primeira é a emenda ao regimento interno enviada aos ministros na segunda-feira (28) para acabar com a chamada guerra de liminares. Segundo a CNN, o texto prevê que uma decisão individual não possa neutralizar a de outro ministro, limita decisões monocráticas e pedidos de vista e exige que liminares sejam levadas ao referendo do colegiado, com início do julgamento em até cinco dias corridos. A Gazeta do Povo lembra episódios recentes de decisões conflitantes, como as disputas sobre a permanência de Andrei Rodrigues no comando da Polícia Federal e sobre a diplomação de Deltan Dallagnol (Novo-PR) como senador.",
+        "A segunda é o código de conduta dos ministros. A proposta inicial foi elaborada pela ministra Cármen Lúcia e enviada aos integrantes da Corte, que têm 90 dias para apresentar sugestões.",
+        "## Os precatórios da Funai",
+        "Na quarta-feira (30), um dia antes da mensagem, Fachin, como presidente do CNJ, suspendeu o pagamento de sete precatórios que somam R$ 1,2 bilhão, a pedido da Advocacia-Geral da União (AGU) e da Fundação Nacional dos Povos Indígenas (Funai). Precatórios são dívidas do poder público reconhecidas pela Justiça em decisão definitiva. Os sete vêm de uma ação na 1ª Vara Federal Cível e Agrária da Seção Judiciária de Mato Grosso. AGU e Funai alegam que os títulos foram expedidos antes do trânsito em julgado da fase de execução, quando ainda cabia recurso.",
+        "Segundo a Gazeta do Povo, é o primeiro pedido do tipo feito pela União desde a Emenda Constitucional 143/2026, promulgada em 11 de dezembro dentro do pacote de ajuste fiscal do governo. A emenda criou um incidente que permite ao CNJ examinar a regularidade de um precatório antes do pagamento quando houver indícios concretos de erro ou irregularidade. Uma regra de transição deu à União 30 dias para pedir revisões com suspensão de pagamento.",
+        "Os pagamentos ficam parados até que a Câmara de Conformidade de Precatórios, do CNJ, conclua a análise. O credor terá prazo para se manifestar. Se a cobrança for considerada regular, o pagamento segue; se houver irregularidade, o caso volta ao juízo da execução. As reportagens não identificam os credores.",
+        "O ministro do Planejamento, Bruno Moretti, disse à Folha de S.Paulo estar “feliz com o primeiro deferimento do incidente processual” e afirmou que, se o pagamento for considerado improcedente, o dinheiro, já depositado, volta aos cofres como receita em 2027. A despesa anual da União com precatórios gira em torno de R$ 120 bilhões. Segundo a Gazeta do Povo, o governo estima reduzir em R$ 15 bilhões os desembolsos de 2027 com as novas regras.",
+        "No mesmo dia, a AGU publicou a Portaria Normativa 249/2026, com os critérios para novos pedidos. A norma aceita casos de fraude, erro de cálculo, cobrança em duplicidade e falha na identificação do beneficiário, e proíbe usar o mecanismo por conveniência fiscal, para pressionar credores ou para rediscutir questões já decididas. A Ordem dos Advogados do Brasil (OAB) questiona as novas regras no STF desde 12 de dezembro, em ação relatada pelo ministro André Mendonça. A entidade argumenta que o procedimento pode atrasar o cumprimento de decisões definitivas e critica a participação do Executivo na câmara que analisa dívidas da própria União.",
+        "## Penduricalhos no Tribunal de Contas",
+        "Também na quinta-feira (31), veio a público uma decisão do ministro Cristiano Zanin, assinada em 15 de dezembro, que cassou a sentença da 8ª Vara da Fazenda Pública do Distrito Federal que havia validado R$ 5,8 milhões em pagamentos retroativos a dez conselheiros e procuradores do Tribunal de Contas do Distrito Federal (TCDF). Alguns receberam mais de R$ 1 milhão de uma só vez no fim de 2024, segundo o Metrópoles e a Revista Oeste.",
+        "Os pagamentos compensavam o chamado “acúmulo de acervo” entre 2018 e 2022, com base numa resolução do próprio TCDF, de 2023, que permitiu converter dias de folga em dinheiro. Zanin julgou uma reclamação dos autores de uma ação popular e entendeu que a sentença contrariou precedentes do STF sobre gratificações. Ele lembrou que Moraes já havia declarado inconstitucional a resolução e que as regras do Supremo para magistrados e membros do Ministério Público valem para os tribunais de contas. O caso volta à Justiça do DF para novo julgamento. Zanin não mandou devolver o que já foi pago. As reportagens não trazem manifestação do TCDF."
+      ],
+      "porQueImporta": "O chefe do Supremo pediu contenção aos Poderes e salário de juiz dentro do teto. O pedido vale pelo que os colegas aceitarem: o código de conduta enfrenta resistência de Moraes e Gilmar, e a regra contra liminares conflitantes ainda não foi votada. No Tribunal de Contas do DF, os milhões pagos fora da regra ficaram, por ora, com quem recebeu. Nos precatórios, a freada que ajuda as contas do governo põe a União, parte interessada, na câmara que avalia as próprias dívidas, como critica a OAB.",
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/em-mensagem-de-fim-de-ano-fachin-defende-choque-republicano-e-limites-a-atuacao-dos-poderes/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/em-mensagem-de-final-de-ano-fachin-diz-que-pais-precisa-de-choque-republicano-e-que-etica-deve-ocupar-lugar-central/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/fachin-acolhe-pedido-do-governo-lula-e-suspende-r-12-bilhao-em-precatorios/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/fachin-suspende-pagamento-de-r-12-bilhao-em-precatorios-da-funai/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/zanin-anula-decisao-que-liberou-r-58-mi-em-penduricalhos-em-tribunal-de-contas/"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/andreza-matais/zanin-derruba-decisao-que-validou-penduricalhos-de-r-58-milhoes-no-tcdf"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2027-01-01/politica-3.jpg",
+        "legenda": "Edson Fachin, presidente do STF, durante sessão plenária em 28 de outubro de 2026, em foto de arquivo.",
+        "credito": "Victor Piemonte/STF",
+        "origem": "https://www.flickr.com/photos/supremotribunalfederal/55618191004/",
+        "licenca": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rotuloLicenca": "Domínio público"
+      }
+    },
+    {
+      "secao": "Segurança",
+      "titulo": "PF mobiliza agentes de todo o país, equipes táticas e antibombas para a posse de Lula na terça",
+      "linhaFina": "Corporação não divulga o efetivo; esquema vem uma semana depois de operação contra suspeitos de planejar ataques em Brasília, e Hugo Motta pede escolta para Anielle Franco após ameaças",
+      "resumo": "A Polícia Federal mobiliza agentes de todo o país, equipes antibombas, helicópteros e drones para a posse de Lula, na terça-feira, em Brasília. O efetivo não foi divulgado. O presidente da Câmara, Hugo Motta, pediu ao Ministério da Justiça escolta para a deputada eleita Anielle Franco, ameaçada de morte.",
+      "texto": [
+        "A Polícia Federal mobiliza agentes de todo o país, equipes antibombas, helicópteros e drones para a posse de Lula (PT), na terça-feira (5), em Brasília.",
+        "A corporação não informou quantos policiais vão trabalhar no esquema. A chamada Operação Posse 2027, anunciada na quarta-feira (30), vem uma semana depois de uma ação policial contra 15 suspeitos de planejar ataques na capital federal.",
+        "## O esquema",
+        "Segundo a Gazeta do Povo e a Band, a operação reúne o Comando de Operações Táticas (COT), da PF, e os Grupos de Pronta Intervenção, para resposta a situações críticas. Equipes antibombas farão vistorias e varreduras preventivas, e equipes especializadas em crimes cibernéticos monitoram ameaças virtuais ligadas à cerimônia. Os dois helicópteros e as aeronaves remotamente pilotadas darão apoio aéreo, e a PF prevê medidas de prevenção e resposta a ameaças envolvendo drones.",
+        "Os trabalhos começaram com levantamento e análise de informações, identificação de possíveis ameaças e avaliação de riscos. Em nota, a PF afirma que a avaliação tem o objetivo de “antecipar situações que possam comprometer a segurança do evento”. A corporação diz atuar com outros órgãos, observadas as competências legais de cada um. A Superintendência da PF no Distrito Federal ampliou a capacidade de polícia judiciária para o período, segundo a Band.",
+        "## Delegações estrangeiras",
+        "Cabe à PF a segurança de chefes de Estado e de governo, chanceleres e representantes de organismos internacionais que vêm à posse. As primeiras comitivas chegaram ao Brasil em 26 de dezembro e já têm escolta de policiais federais. Os textos não informam quais países enviaram delegações.",
+        "A corporação reforçou o controle migratório e a segurança em aeroportos e fronteiras de todo o país, além do controle das armas usadas pelas equipes de segurança das delegações. A troca de informações envolve a Interpol, adidos policiais estrangeiros no Brasil, adidos da PF no exterior e os Centros de Cooperação Policial Internacional do Rio de Janeiro e da Amazônia, segundo a Band. A PF também fará a segurança de Lula e de outras autoridades federais.",
+        "## O plano investigado",
+        "A operação de segurança vem depois da ação deflagrada na quarta-feira, 23 de dezembro, contra 15 suspeitos, todos homens, a maioria entre 20 e 30 anos. A Gazeta do Povo chama a ação de Operação Ante Impetum e a descreve como trabalho conjunto da PF, da Polícia Civil do DF e da Agência Brasileira de Inteligência (Abin). A Deutsche Welle, em texto reproduzido pelo Terra, grafa Anti Impetum e atribui o comando à Divisão de Prevenção e Combate ao Extremismo Violento da Polícia Civil do DF, com apoio da PF e das polícias civis dos estados.",
+        "Os mandados foram cumpridos em 14 municípios de oito estados: Goiás, Rio de Janeiro, Santa Catarina, Pernambuco, São Paulo, Minas Gerais, Paraná e Mato Grosso. Um suspeito foi preso em flagrante em Diadema, na Grande São Paulo, por posse ilegal de artefato explosivo. Segundo a DW, autoridades disseram em entrevista coletiva que os explosivos tinham grande potencial destrutivo.",
+        "Os investigadores dizem que o grupo pretendia destruir e incendiar a sede do STF e matar ministros da Corte, segundo a Gazeta do Povo. A DW lista ameaças feitas nas redes contra o Congresso, o Palácio do Planalto, aeroportos e o metrô de Brasília. Entre os investigados, há um advogado, um colecionador de armas, suspeitos de tráfico e homens com histórico de agressões contra mulheres. O grupo, ainda segundo os investigadores, se organizava em núcleos com divisão informal de tarefas, como recrutamento, financiamento e planejamento. A Polícia Civil do DF diz apurar associação criminosa, incitação pública à prática de crimes e apologia.",
+        "## Escolta para Anielle Franco",
+        "Na quarta-feira (30), o presidente da Câmara, Hugo Motta (Republicanos-PB), enviou ofício ao ministro da Justiça, Wellington César Lima, pedindo escolta policial para a deputada federal eleita Anielle Franco (PT-RJ) e seus familiares. O ministério confirmou o recebimento e informou que a escolta está sendo providenciada, segundo a CNN Brasil e o Diário do Poder.",
+        "No domingo (27), Anielle recebeu um e-mail com ameaças de morte e de estupro contra ela e a filha de seis anos, além de mensagens racistas e referências à exploração sexual infantil. A mensagem também expôs dados da família, como o endereço. Na terça-feira (29), ela mostrou o e-mail em vídeo nas redes sociais e acionou a PF e a Câmara. Classificou o caso como violência política de gênero e raça e o chamou de “o ápice da crueldade e da desumanidade”, segundo a CNN. Na quarta-feira, disse ter voltado a receber ameaças e pediu proteção emergencial à PF.",
+        "A PF informou que recebeu a notícia-crime e a encaminhou à área competente. As reportagens não identificam o autor das mensagens. Como Anielle ainda não tomou posse, a Polícia Legislativa da Câmara não pode cuidar da segurança dela; o ofício de Motta busca cobrir o período até a posse, em 1º de fevereiro. Ex-ministra da Igualdade Racial no governo Lula e irmã da vereadora Marielle Franco, assassinada no Rio em 2018, ela foi eleita com 149.726 votos, a nona maior votação entre os 46 deputados federais do Rio de Janeiro."
+      ],
+      "porQueImporta": "Uma posse presidencial com chefes de Estado estrangeiros é alvo evidente, e a ação da semana passada contra suspeitos de planejar ataques em Brasília mostra que o risco foi levado a sério. A PF não diz quantos agentes vão às ruas, o que impede medir o esquema. No caso de Anielle Franco, o ministério diz que a escolta está a caminho, mas ameaça de morte contra uma parlamentar eleita e sua filha de seis anos é crime e precisa ter autor identificado, qualquer que seja o partido da vítima.",
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/pf-prepara-operacao-nacional-para-reforcar-seguranca-da-posse-de-lula/"
+        },
+        {
+          "nome": "Band",
+          "url": "https://www.band.com.br/politica/pf-mobiliza-efetivo-nacional-helicopteros-e-cot-para-posse-de-lula-em-2027"
+        },
+        {
+          "nome": "Terra (Deutsche Welle)",
+          "url": "https://www.terra.com.br/noticias/o-que-se-sabe-do-grupo-que-planejou-atacar-brasilia-na-posse-de-lula,b6bb208358f63f11a8b42e094b5247f4gnorz21s.html"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://cnnbrasil.com.br/politica/hugo-oficia-ministro-da-justica-e-pede-escolta-policial-de-anielle-franco-e-de-seus-familiares"
+        },
+        {
+          "nome": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/politica/e02-politica/motta-aciona-ministerio-da-justica-para-proteger-anielle-franco-e-familia"
+        },
+        {
+          "nome": "WSCOM",
+          "url": "https://wscom.com.br/destaque/destaque-relevante/2026/12/31/hugo-motta-escolta-policial-anielle-franco-ameacas/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2027-01-01/politica-4.jpg",
+        "legenda": "Lula e Geraldo Alckmin chegam ao Congresso Nacional para a posse presidencial de 1º de janeiro de 2023, em foto de arquivo.",
+        "credito": "Ricardo Stuckert/PR",
+        "origem": "https://www.flickr.com/photos/palaciodoplanalto/52622116378/",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
+      }
+    }
+  ],
+  "mundo": [
+    {
+      "secao": "Cuba",
+      "titulo": "Díaz-Canel propõe diálogo sem precondições, e Havana amanhece com blindados nas ruas",
+      "linhaFina": "EUA recomendam que americanos considerem deixar a ilha; segundo CNN e CBS, a CIA avaliou que os drones cubanos não alcançavam o território americano",
+      "resumo": "O presidente cubano, Miguel Díaz-Canel, propõe conversar com os Estados Unidos sem precondições, mas avisa que as ameaças não terminaram. Havana tem soldados armados e blindados nas ruas, e a embaixada americana recomenda que seus cidadãos considerem sair do país.",
+      "texto": [
+        "Miguel Díaz-Canel, presidente de Cuba, propõe diálogo com os Estados Unidos \"sem precondições\", três dias após o bombardeio americano ao porto de Havana.",
+        "A oferta, publicada no X na quinta-feira (31), chega com a capital sob forte presença militar e com a Embaixada dos EUA recomendando que os americanos considerem deixar a ilha. Na mensagem de Ano-Novo, o próprio Díaz-Canel afirmou que \"nem as ameaças nem os perigos acabaram\", segundo a agência Reuters.",
+        "## A oferta de diálogo",
+        "Segundo a agência EFE, em texto publicado pela Gazeta do Povo, Díaz-Canel escreveu que as divergências com Washington podem ser tratadas num diálogo respeitoso, baseado no direito internacional, sem ingerência em assuntos internos e em igualdade de condições. Disse ter compartilhado essa visão com outros líderes com quem conversou nos últimos dias. No dia do ataque, ele havia chamado de falsa a versão de que Cuba tinha recorrido a um diálogo e afirmado que seu governo não negocia sob pressão nem coerção.",
+        "O vice-chanceler Carlos Fernández de Cossío completou, também no X, que os assuntos internos dos dois países não têm lugar nas conversas bilaterais. Na quarta-feira (30), ele já tinha dito que não existe negociação nem processo de diálogo estruturado com Washington, embora tenha reconhecido que houve comunicação entre as partes. Cuba rompeu relações diplomáticas com os EUA na segunda-feira (28), dia do ataque, e ainda se aguarda um prazo definitivo para a saída do pessoal diplomático americano, segundo a EFE.",
+        "Na mensagem de fim de ano, Díaz-Canel chamou 2026 de ano duro, encerrado com o que descreveu como agressão do governo americano, e lembrou os 32 militares cubanos mortos na operação dos EUA na Venezuela que terminou com a captura de Nicolás Maduro. Em discurso divulgado pela mídia estatal, disse que o país está em alerta máximo, que fará o possível para evitar uma escalada militar e que se reserva o direito de se defender.",
+        "## Soldados e blindados na capital",
+        "Três testemunhas ouvidas pela Reuters, em reportagem republicada pelo InfoMoney, descreveram na madrugada de quinta-feira uma rua perto do Ministério do Interior vigiada por agentes com fuzis e ao menos um veículo blindado com artilharia e baterias antiaéreas na Plaza de la Revolución, no centro de Havana. Soldados de uniforme verde com armas longas estavam perto do bairro Náutico, a oeste da cidade, e um veículo militar armado foi visto num cruzamento de Siboney, bairro onde moram muitos funcionários do governo.",
+        "Segundo a Reuters, é raro ver soldados com fuzis de alto calibre em espaços públicos na ilha, e alguns moradores disseram não ver tanques nas ruas havia décadas. A EFE também registrou um desdobramento militar incomum em várias vias da capital. Cubanos ouvidos pela agência disseram que pediriam paz na virada do ano; a maioria contou que trocaria a carne de porco da ceia tradicional por frango ou outro prato mais barato.",
+        "## O alerta da embaixada e a avaliação da CIA",
+        "Na quarta-feira (30), a Embaixada dos EUA em Havana endureceu o alerta da véspera. Além de pedir que os americanos limitem a visibilidade em espaços públicos, recomendou que considerem sair de Cuba, porque o ambiente de segurança pode mudar rapidamente. O Aeroporto Internacional José Martí segue em operação, com parte dos voos retomada, segundo a EFE.",
+        "No mesmo período, a CNN revelou, com base em três fontes, que uma avaliação recente da CIA concluiu que os drones fabricados em Cuba não conseguiriam alcançar o território continental americano. A CBS News disse ter confirmado a conclusão com dois funcionários dos EUA. Segundo a CNN, os aparelhos se destinavam à defesa contra uma eventual invasão, usam em grande parte componentes comerciais chineses, e parte do próprio governo cubano via com cautela o projeto de drones de longo alcance. A Casa Branca não respondeu à emissora, e a CIA não quis comentar.",
+        "A avaliação, como relatada pelas emissoras, contradiz o argumento de Donald Trump. O presidente justificou o ataque dizendo que os drones representavam grave risco para os EUA e para navios mercantes na região, mas reconheceu não ter indicação específica de um ataque cubano iminente. O embaixador americano na ONU, Mike Waltz, afirmou que Washington pediu a Havana, em maio, que abandonasse o programa de drones, sem ser atendido. O governo cubano diz que a ilha não representa ameaça a nenhum país.",
+        "## A carta ao Congresso",
+        "Trump notificou formalmente o Congresso numa carta enviada na terça-feira (29) ao senador republicano Chuck Grassley, presidente pro tempore do Senado, dentro do prazo de 48 horas da Lei de Poderes de Guerra, segundo a NBC News, citada pela EFE. No texto, o presidente descreve \"ataques de precisão\" limitados contra instalações usadas para desenvolver e armazenar armas não tripuladas, afirma que forças terrestres não participaram e diz que as Forças Armadas seguem prontas para defender a base naval de Guantánamo e a embaixada, caso Cuba escale a situação.",
+        "Democratas e alguns republicanos criticaram o ataque por ter sido feito sem autorização prévia do Legislativo. Segundo a EFE, os democratas se preparam para agir nos próximos dias para frear novas intervenções em Cuba.",
+        "## Opositor solto e reação de Lula",
+        "Na quinta-feira, o Conselho para a Transição Democrática em Cuba, uma ONG, informou que seu presidente, o opositor Manuel Cuesta Morúa, de 64 anos, foi solto depois de 57 horas detido, mas está em prisão domiciliar, sem poder sair de casa nem receber visitas. Ele é acusado de incitação a delinquir. Segundo a ONG, a acusação se apoia no suposto depoimento de um policial, e não há informação sobre quanto tempo durarão as restrições.",
+        "No Brasil, o presidente Luiz Inácio Lula da Silva (PT) disse na quarta-feira (30), em transmissão nas redes sociais, que os EUA \"inventam histórias\" para justificar o ataque, e comparou o caso ao do Iraque de Saddam Hussein. Lula, que toma posse do quarto mandato em 5 de janeiro, havia conversado por telefone com Díaz-Canel na terça-feira (29) para manifestar solidariedade."
+      ],
+      "porQueImporta": "Washington bombardeou Havana alegando grave risco dos drones cubanos, e agora a própria CIA, segundo CNN e CBS, teria concluído que esses aparelhos nem chegariam ao território americano. Isso não absolve a ditadura cubana, que põe soldados nas ruas e mantém um opositor preso em casa com base no depoimento de um policial. Mas enfraquece a justificativa levada ao Congresso. Para o Brasil, cujo presidente acusa os EUA de inventar histórias, a crise cobra uma posição que combine soberania e direitos humanos.",
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/diaz-canel-propoe-dialogo-sem-precondicoes-com-os-eua-e-cubanos-pedem-paz-na-virada-do-ano/"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/diaz-canel-diz-em-mensagem-de-ano-novo-que-ameacas-e-perigos-nao-terminaram/"
+        },
+        {
+          "nome": "InfoMoney (Reuters)",
+          "url": "https://www.infomoney.com.br/mundo/cuba-veiculos-militares-e-soldados-ocupam-ruas-da-capital-dias-apos-ataque-dos-eua/"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/eua-recomendam-que-cidadaos-deixem-cuba-cbs-e-cnn-dizem-que-cia-viu-drones-sem-alcance-ate-territorio-americano/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/exclusivo-relatorio-da-cia-sobre-drones-de-cuba-coloca-em-duvida-justificativa-de-trump-para-ataques/"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/trump-notifica-o-congresso-sobre-ataque-a-cuba-e-diz-que-nao-houve-tropas-terrestres/"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/opositor-manuel-cuesta-morua-e-solto-apos-57-horas-mas-ong-diz-que-acusacao-se-apoia-em-depoimento-de-policial/"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/lula-diz-que-eua-inventam-historias-para-justificar-ataque-a-cuba-e-nega-risco-de-invasao-a-miami/"
+        }
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2027-01-01/mundo-1.jpg",
+        "legenda": "Miguel Díaz-Canel, presidente de Cuba, e Donald Trump, presidente dos Estados Unidos, em montagem de A Nevasca com fotos de arquivo.",
+        "credito": "Montagem: A Nevasca · Fotos: Ricardo Stuckert/PR (CC BY-SA 4.0) e Official White House Photo",
+        "origem": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "secao": "Irã",
+      "titulo": "Brent sobe 7,13% e fecha 2026 a US$ 90,33 com Trump avaliando voltar a atacar o Irã",
+      "linhaFina": "WTI termina o ano a US$ 80,87; Teerã diz que não se renderá à pressão americana, com inflação de 94,9% e rial perto de 3 milhões por dólar",
+      "resumo": "O petróleo tipo Brent sobe 7,13% no último pregão do ano e fecha a 90 dólares e 33 centavos o barril. O mercado reagiu à notícia de que Donald Trump avalia retomar os ataques ao Irã. Teerã responde que não se renderá e que está pronto para a guerra.",
+      "texto": [
+        "O petróleo Brent sobe 7,13% e fecha 2026 a US$ 90,33 o barril, após relatos de que Donald Trump avalia voltar a atacar o Irã.",
+        "O presidente americano ainda não tomou a decisão final, segundo o The New York Times e o portal Axios. Do outro lado, o governo iraniano diz que não se renderá à pressão econômica e militar dos EUA, com a inflação anual em 94,9% e a moeda local perto de 3 milhões de riais por dólar.",
+        "## Os números do dia",
+        "Os percentuais divulgados ao longo da quinta-feira variam porque se referem a contratos e horários diferentes. Segundo a agência EFE, em texto publicado pela Gazeta do Povo, o Brent para entrega em março, negociado na bolsa ICE de Londres, fechou com alta de US$ 6,01, a US$ 90,33, ante US$ 84,32 na véspera. O WTI, referência americana, para fevereiro, terminou a US$ 80,87, alta de 5,9% ou US$ 4,51.",
+        "A alta de 5,26% noticiada de manhã foi registrada às 9h em Nova York (11h em Brasília), quando o WTI chegava a US$ 80,38. O título da CNN Brasil, \"petróleo sobe 7%\", baseia-se em dados da Reuters às 14h21 de Brasília: naquele momento, o Brent subia 6,83%, a US$ 90,08, e o WTI, 6,05%, a US$ 80,98. Esta edição adota os fechamentos informados pela EFE, por serem os números finais do pregão.",
+        "No ano, o Brent acumulava alta de 48% e o WTI, de 41%, segundo a Reuters, e os dois caminhavam para os maiores ganhos anuais desde 2021. A agência atribui a valorização à guerra de EUA e Israel contra o Irã. Ataques dos houthis, grupo iemenita aliado de Teerã, contra a Arábia Saudita também pressionaram os preços. A alta veio apesar de os estoques comerciais americanos terem subido 5 milhões de barris na semana encerrada em 25 de dezembro, para 428,3 milhões, segundo a Administração de Informação de Energia dos EUA; analistas esperavam queda de 2,1 milhões.",
+        "Ole Hansen, chefe de estratégia de commodities do Saxo Bank, disse à Reuters que a baixa liquidez entre o Natal e o Ano-Novo provavelmente intensificou o movimento e que 2027 deve começar com alto grau de incerteza geopolítica. Priyanka Sachdeva, analista da Phillip Nova, afirmou que o maior desafio continua sendo a interrupção do transporte marítimo pelo Estreito de Ormuz.",
+        "## A reunião em Mar-a-Lago",
+        "Na quarta-feira (30), Trump reuniu sua equipe de segurança nacional em Mar-a-Lago, na Flórida, para discutir os próximos passos da guerra, segundo duas pessoas a par das conversas ouvidas pela Reuters. O Axios, citado pela EFE, informou que a lista de participantes incluiria o vice-presidente JD Vance, o secretário de Estado Marco Rubio, o secretário de Defesa Pete Hegseth, o chefe do Estado-Maior Conjunto, general Dan Caine, e o diretor da CIA, John Ratcliffe. A Casa Branca não anunciou oficialmente o encontro.",
+        "Segundo o Axios, Trump avalia retomar operações militares em larga escala ou autorizar novos ataques para pressionar Teerã a voltar à negociação. O The New York Times, com base em entrevistas com autoridades americanas e israelenses, escreveu que o presidente considera seriamente voltar a atacar, mas ressaltou que ele já cogitou a retomada em outras ocasiões neste ano e recuou. Em 5 de dezembro, Washington propôs negociações diretas com Teerã, que não avançaram por divergências sobre sanções e o bloqueio naval americano.",
+        "## A resposta de Teerã",
+        "O chanceler iraniano, Abbas Araghchi, disse na quinta-feira que o país está mais preparado do que nunca para a guerra. \"Não nos ameacem\", afirmou, segundo a Reuters, em discurso numa escola para meninas atingida durante os bombardeios de EUA e Israel. Ele disse que novos ataques poriam em risco todo o Oriente Médio.",
+        "O presidente Masoud Pezeshkian declarou, numa reunião na província de Gilan, que o Irã não se dobrará diante da força, das ameaças nem das pressões, e acusou Washington de querer humilhar o país, segundo a agência oficial Irna. O comandante do Exército, Amir Hatami, afirmou à agência Fars, ligada à Guarda Revolucionária, que a pressão militar e o bloqueio naval deixaram o país mais decidido e que o inimigo cometeu um erro de cálculo.",
+        "## A conta da guerra na economia iraniana",
+        "Segundo o Centro de Estatísticas do Irã, a inflação em 12 meses chegou a 94,9%, e a dos alimentos e bebidas, a 119,2%. No mercado livre, o rial chegou perto de 3 milhões por dólar na quinta-feira, ante 1,66 milhão antes da guerra, uma desvalorização de cerca de 80% desde 28 de fevereiro, quando começaram os ataques conjuntos de EUA e Israel, segundo a EFE.",
+        "A guerra completa dez meses em impasse, sem grandes operações militares nem avanço no processo de paz, segundo a agência espanhola. Os portos iranianos estão sob bloqueio naval americano, petroleiros foram atingidos em Ormuz e as duas partes disputam o controle do estreito. A Guarda Revolucionária diz que o trânsito seguro pela passagem será garantido quando cessarem as ameaças dos EUA. Não há data anunciada para uma decisão de Trump."
+      ],
+      "porQueImporta": "O preço do barril já embute a possibilidade de uma nova rodada de bombardeios, mesmo sem decisão tomada em Washington. O que existe, por ora, são relatos de imprensa sobre a reunião em Mar-a-Lago e a promessa iraniana de resistir, enquanto a população do Irã convive com inflação de 94,9% e uma moeda que perdeu cerca de 80% do valor. Para quem está longe do Golfo, o recado é que o preço da energia no começo de 2027 depende de uma decisão que ainda não foi tomada.",
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/brent-fecha-o-ano-em-alta-de-713-a-us-9033-com-temor-de-nova-escalada-entre-eua-e-ira/"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/petroleo-wti-sobe-526-e-passa-de-us-80-com-noticia-de-que-trump-avalia-novos-ataques-ao-ira/"
+        },
+        {
+          "nome": "CNN Brasil (Reuters)",
+          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/petroleo-sobe-7-enquanto-trump-avalia-retomar-ataques-ao-ira/"
+        },
+        {
+          "nome": "CNN Brasil (Reuters)",
+          "url": "https://www.cnnbrasil.com.br/internacional/ira-reage-trump-guerra/"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/trump-deve-reunir-cupula-de-seguranca-para-avaliar-opcoes-militares-contra-o-ira/"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/ira-diz-que-nao-se-rendera-a-guerra-economica-dos-eua-com-inflacao-de-949-e-rial-em-queda/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Petróleo no último pregão de 2026",
+        "subtitulo": "Alta no fechamento de quinta-feira (31), em %",
+        "prefixo": "",
+        "sufixo": "%",
+        "casas": 2,
+        "dados": [
+          {
+            "rotulo": "Brent (março, Londres)",
+            "valor": 7.13,
+            "destaque": true
+          },
+          {
+            "rotulo": "WTI (fevereiro, Nova York)",
+            "valor": 5.9
+          }
+        ],
+        "fonte": {
+          "nome": "Gazeta do Povo, com EFE",
+          "url": "https://www.gazetadopovo.com.br/mundo/brent-fecha-o-ano-em-alta-de-713-a-us-9033-com-temor-de-nova-escalada-entre-eua-e-ira/"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2027-01-01/mundo-2.jpg",
+        "legenda": "Donald Trump fala com jornalistas na Casa Branca, em foto de arquivo.",
+        "credito": "Official White House Photo"
+      }
+    },
+    {
+      "secao": "Ucrânia",
+      "titulo": "Trégua de Ano-Novo começa sem mísseis, mas Kiev denuncia 674 violações e uma criança morta em Kharkiv",
+      "linhaFina": "Moscou acusa os ucranianos de 420 violações; governador de Kursk eleva a 23 os mortos em Lgov, e usina de Zaporíjia perde energia externa duas vezes",
+      "resumo": "A trégua de 48 horas do Ano-Novo começa sem mísseis nem bombardeios aéreos, mas Kiev denuncia 674 violações e a morte de um menino em Kharkiv. Moscou acusa a Ucrânia de 420 violações. Russos e ucranianos trocam mais 350 prisioneiros de cada lado.",
+      "texto": [
+        "Kiev denuncia 674 violações russas no primeiro dia da trégua de Ano-Novo, entre elas um ataque de drone que matou um menino em Kharkiv.",
+        "O cessar-fogo de 48 horas, mediado pelos Estados Unidos, começou à 0h de quinta-feira (31) no horário de Moscou e vai até o fim de 1º de janeiro. Os dois lados trocam acusações, mas o próprio porta-voz militar ucraniano admite que a Rússia não lançou mísseis nem fez ataques maciços desde o início da pausa.",
+        "## As acusações de cada lado",
+        "Andrii Kovaliov, porta-voz do Exército ucraniano, disse à agência Interfax que as 674 violações incluem 120 ataques de artilharia e 554 incidentes com drones, segundo a EFE, em texto publicado pela Gazeta do Povo. Ao portal UNIAN, ele reconheceu que, desde o começo do dia, os russos não usaram mísseis nem bombas aéreas e não fizeram ataques maciços com drones de longo alcance. O tenente e blogueiro militar Stanislav Buniatov escreveu que não há cessar-fogo total, que os russos seguem violando a trégua em todos os setores e que houve baixas.",
+        "O Ministério da Defesa russo, por sua vez, afirma que a Ucrânia violou a trégua 420 vezes. Segundo a pasta, foram lançados 407 drones ucranianos, 257 deles do tipo FPV, de visão em primeira pessoa, além de 79 artefatos explosivos contra posições russas e 13 ataques de artilharia e morteiros. Moscou diz que todos os drones foram abatidos e reconhece uma redução geral da intensidade do fogo na linha de frente. Os números de cada lado não foram verificados de forma independente.",
+        "Kyrylo Budanov, chefe do Gabinete da Presidência ucraniana, disse que Kiev repassará imediatamente aos EUA as informações sobre violações russas. Segundo ele, na trégua de 24 e 25 de dezembro os ataques russos diminuíram ou cessaram depois que a maior parte dos relatos foi enviada a Washington. O Comando Europeu dos EUA monitora o cumprimento da pausa, segundo o site Meduza.",
+        "## O menino de Kharkiv",
+        "Em Kharkiv, o prefeito Igor Terekhov informou que um menino morreu quando um drone russo, provavelmente do tipo Molniya, atingiu o carro em que ele viajava com a família. O pai, que dirigia, e o outro filho ficaram feridos. Cerca de uma hora depois, outro drone atingiu o mesmo local, no distrito de Nemishlianski, sem novas vítimas. Em Kherson, um drone de curto alcance atingiu um carro estacionado, sem deixar feridos, segundo a agência portuguesa Lusa.",
+        "## Os mortos de Lgov",
+        "Do lado russo, o balanço do ataque ucraniano à cidade de Lgov, na região de Kursk, horas antes do início da trégua, subiu ao longo do dia. O governador Aleksandr Khinshtein havia anunciado 18 mortos na véspera e, na manhã de quinta-feira, chegou a 21, após duas mortes no hospital, segundo a EFE. Mais tarde, o site Meduza registrou que o governador já contava 23 mortos e 39 feridos. Entre as vítimas estão uma menina de 4 anos e sua mãe, que faziam compras de Ano-Novo num supermercado, três funcionários da loja e o chefe da polícia local.",
+        "Khinshtein decretou luto regional em 2 de janeiro. Segundo o Meduza, uma delegacia foi parcialmente destruída, e lojas, uma farmácia, prédios residenciais e uma instalação de energia foram danificados. A Ucrânia não comentou o ataque. Um canal ucraniano de monitoramento afirmou que as mortes ocorreram depois que equipes antiaéreas russas atiraram num drone, que caiu perto das pessoas; não há confirmação independente dessa versão.",
+        "## A última troca do ano",
+        "Na quinta-feira, os dois países trocaram 350 prisioneiros de cada lado no posto de Novaya Guta, na fronteira entre Ucrânia e Belarus, com apoio dos Emirados Árabes Unidos e dos EUA. Foi a última entrega de 2026: na quarta-feira (30), outros 350 de cada lado já haviam voltado para casa. O presidente ucraniano, Volodymyr Zelensky, escreveu que mais 350 defensores estarão em casa no Ano-Novo e que é preciso trazer todos de volta, segundo o Diário de Notícias, de Portugal.",
+        "Segundo o Meduza, a troca foi acertada em negociações trilaterais em Abu Dhabi, em novembro, e teve uma etapa em 15 e 16 de dezembro, com 1.002 pessoas entregues por cada lado. Pela conta da Nevasca, as três etapas somam 3.404 prisioneiros libertados: 2.004 em meados de dezembro e 1.400 nos dias 30 e 31.",
+        "## Zaporíjia sem energia externa",
+        "Também na quinta-feira, o diretor-geral da Agência Internacional de Energia Atômica (AIEA), Rafael Grossi, alertou que a usina nuclear de Zaporíjia, ocupada pela Rússia, perdeu duas vezes em um só dia o fornecimento externo de energia. Grossi disse que foi a 30ª interrupção desde fevereiro de 2022 e classificou o fato como motivo de grande preocupação. Nos dois cortes, geradores a diesel garantiram a energia dos sistemas de segurança dos seis reatores, que estão desligados.",
+        "Segundo a operadora estatal ucraniana Energoatom, citada pelo site The Defense Post, a usina ficou desligada da rede das 2h47 às 5h20 e das 16h29 às 18h34 de quarta-feira, no horário local, ambas as vezes na linha Ferosplavna-1, de 330 kV, sua única conexão em funcionamento. A empresa diz que o corte da noite foi a 20ª perda total de energia externa em 2026. Antes da guerra, a usina tinha dez linhas externas, segundo a AIEA.",
+        "A AIEA informou ainda que um ônibus foi atingido na quarta-feira numa localidade próxima à usina, onde moram muitos funcionários: um trabalhador morreu e vários ficaram feridos. Em Genebra, o alto-comissário da ONU para Direitos Humanos, Volker Türk, pediu que Moscou e Kiev respeitem integralmente a trégua. A terceira e última pausa está prevista para 6 e 7 de janeiro, no Natal ortodoxo."
+      ],
+      "porQueImporta": "A pausa de Ano-Novo reduziu o fogo pesado, mas não o silenciou. Nas primeiras horas, Kiev contou 674 violações e Moscou, 420, um menino morreu em Kharkiv e a usina nuclear de Zaporíjia, pendurada numa única linha de transmissão, ficou duas vezes no gerador. A troca de prisioneiros é o resultado concreto que a mediação americana consegue mostrar. Fora dessas janelas de 48 horas, a guerra segue sem acordo, e a última pausa acertada é a de 6 e 7 de janeiro.",
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/tregua-de-ano-novo-sem-misseis-mas-com-674-violacoes-e-uma-crianca-morta-em-kharkiv/"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/tregua-de-ano-novo-comeca-com-420-violacoes-denunciadas-407-drones-e-fogo-em-queda-na-frente/"
+        },
+        {
+          "nome": "Notícias ao Minuto (Lusa)",
+          "url": "https://www.noticiasaominuto.com/mundo/3107286/ucrania-crianca-morre-em-ataque-drone-russso-em-kharkiv-entre-quase-674-violacoes-da-tregua-de-ano-novo-acordada-com-russia"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/prisioneiros-voltam-para-casa-mas-kursk-decreta-luto-por-21-mortos-em-ataque-horas-antes-da-tregua/"
+        },
+        {
+          "nome": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city"
+        },
+        {
+          "nome": "Diário de Notícias (Lusa)",
+          "url": "https://www.dn.pt/internacional/ltimo-dia-do-ano-marcado-por-troca-de-350-prisioneiros-de-guerra-entre-kiev-e-moscovo-e-por-segundo-cessar-fogo"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/de-dez-linhas-a-uma-so-usina-de-zaporijia-perde-energia-externa-duas-vezes-em-um-dia/"
+        },
+        {
+          "nome": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/31/ukraine-zaporizhzhia-nuclear-plant-power/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Violações denunciadas no 1º dia da trégua",
+        "subtitulo": "Número de violações que cada lado atribui ao outro, quinta-feira (31)",
+        "prefixo": "",
+        "sufixo": "",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Kiev acusa a Rússia",
+            "valor": 674,
+            "destaque": true
+          },
+          {
+            "rotulo": "Moscou acusa a Ucrânia",
+            "valor": 420
+          }
+        ],
+        "fonte": {
+          "nome": "Gazeta do Povo, com EFE",
+          "url": "https://www.gazetadopovo.com.br/mundo/tregua-de-ano-novo-sem-misseis-mas-com-674-violacoes-e-uma-crianca-morta-em-kharkiv/"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2027-01-01/mundo-3.jpg",
+        "legenda": "Volodimir Zelenski discursa ao Parlamento alemão em 17 de março de 2022, em foto de arquivo.",
+        "credito": "Gabinete do Presidente da Ucrânia/President.gov.ua",
+        "origem": "https://commons.wikimedia.org/wiki/File:Address_by_President_of_Ukraine_Volodymyr_Zelenskyy_to_the_Bundestag.jpg",
+        "licenca": "https://creativecommons.org/licenses/by/4.0/",
+        "rotuloLicenca": "CC BY 4.0"
+      }
+    },
+    {
+      "secao": "ONU",
+      "titulo": "Guterres deixa a ONU sem sucessor, e Catherine Pollard assume como interina por dois meses",
+      "linhaFina": "Conselho de Segurança não chega a acordo depois de 11 rodadas de votação; guianense será a primeira mulher no comando da organização",
+      "resumo": "António Guterres encerra nesta quinta-feira dez anos como secretário-geral da ONU sem que haja um sucessor escolhido. A guianense Catherine Pollard assume interinamente até 28 de fevereiro e será a primeira mulher no cargo. O Conselho de Segurança segue dividido entre os candidatos.",
+      "texto": [
+        "António Guterres deixa a secretaria-geral da ONU na quinta-feira (31), após dez anos, sem que o Conselho de Segurança tenha escolhido sucessor.",
+        "Quem assume a partir desta sexta-feira (1º) é a guianense Catherine Pollard, nomeada como interina por dois meses, até 28 de fevereiro. Ela será a primeira mulher a comandar a organização em mais de 80 anos de história, mas, pelos termos da nomeação, não poderá se candidatar ao posto definitivo, segundo o site português Executive Digest.",
+        "## A despedida",
+        "Guterres, diplomata português de 77 anos, despediu-se numa mensagem no X. \"Não me iludo sobre o estado do nosso mundo\", escreveu, segundo a agência EFE, em texto publicado pela Jovem Pan. Ele descreveu divisões geopolíticas mais profundas, conflitos que se multiplicam, injustiça que se consolida e desigualdades em alta, mas disse ter visto o poder da solidariedade humana em jovens, trabalhadores humanitários e comunidades que se reergueram depois de guerras e desastres. Listou como prioridades a paz, os direitos humanos, a emergência climática, a liderança de mulheres e jovens e a defesa da Carta da ONU, e não informou qual será seu próximo passo profissional.",
+        "No discurso de despedida à Assembleia-Geral, em 14 de dezembro, ele havia chamado o período à frente da organização de \"uma década de extremos\", segundo o Centro de Informação das Nações Unidas para a Europa Ocidental (Unric). Na ocasião, alertou que a guerra está se tornando a norma nas relações internacionais e citou o aumento dos conflitos armados e dos gastos militares, a redução da ajuda humanitária e os recordes de temperatura.",
+        "## Quem é a interina",
+        "Catherine Pollard é contadora de formação e trabalha na ONU desde 1989, segundo o Executive Digest. Ocupa o cargo de subsecretária-geral para Estratégia de Gestão, Políticas e Conformidade, de acordo com a Revista Oeste. A Assembleia-Geral aprovou sua nomeação por aclamação em 23 de dezembro, por recomendação do Conselho de Segurança. Em declaração após a escolha, Pollard disse que sua responsabilidade é preservar o funcionamento eficaz da organização.",
+        "O presidente da Assembleia-Geral, Khalilur Rahman, destacou o caráter provisório da nomeação e defendeu que um sucessor definitivo seja escolhido antes do fim do interinato, segundo a Oeste. A Carta da ONU não traz regras para um secretário-geral interino, e a própria revista já havia observado, em 18 de dezembro, que um interino teria menos peso político.",
+        "## O impasse no Conselho",
+        "O secretário-geral é nomeado pela Assembleia-Geral, mas só depois de recomendação do Conselho de Segurança, onde os cinco membros permanentes, Estados Unidos, Rússia, China, Reino Unido e França, têm poder de veto. Segundo o Executive Digest, o Conselho fez 11 rodadas de votações internas sem chegar a acordo.",
+        "Na votação secreta de 16 de dezembro, segundo a Revista Oeste, a costarriquenha Rebeca Grynspan, ex-vice-presidente do país e chefe da Conferência da ONU sobre Comércio e Desenvolvimento (Unctad), teve 10 votos favoráveis, mas 2 contrários de países com veto. Lana Nusseibeh, ex-embaixadora dos Emirados Árabes Unidos na ONU, teve 8 votos favoráveis e 1 veto. O argentino Rafael Grossi, diretor-geral da Agência Internacional de Energia Atômica (AIEA), teve 8 favoráveis e 3 vetos.",
+        "Grynspan foi a única a obter de forma consistente o mínimo de nove votos no Conselho, mas nenhum candidato superou a resistência dos membros permanentes, segundo a Oeste. A ex-presidente chilena Michelle Bachelet retirou a candidatura em setembro, depois de perder apoio a cada rodada, e o ex-presidente do Senegal Macky Sall desistiu em outubro. O embaixador do Panamá na ONU, Eloy Alfaro de Alba, acusou os países com veto de se articularem contra candidatos que considera capazes e propôs a apresentação de novos nomes.",
+        "Em novembro de 2025, a então presidente da Assembleia-Geral, Annalena Baerbock, e o presidente do Conselho na época pediram aos 193 países-membros que apresentassem candidatos, de preferência mulheres. Nenhuma mulher ocupou o cargo de forma efetiva até hoje. Havia ainda a expectativa, não escrita, de que o posto passasse a outro continente depois de um europeu, e de que a primeira mulher viesse da América Latina, segundo a Oeste.",
+        "## O que fica",
+        "Guterres assumiu em 1º de janeiro de 2017, como nono secretário-geral e primeiro português no cargo. Antes, foi primeiro-ministro de Portugal, de 1995 a 2002, e alto-comissário da ONU para Refugiados (Acnur), de 2005 a 2015. Segundo a Oeste, ele supervisionava mais de 30 mil funcionários civis e 11 operações de paz, com cerca de 60 mil militares e policiais.",
+        "Em março de 2025, lançou a iniciativa ONU80, para reduzir pessoal e custos, segundo o Unric. A revista atribui a crise financeira e diplomática da organização a cortes orçamentários dos Estados Unidos e à perda de protagonismo na mediação de conflitos. Entre as pendências que Guterres deixa, o Executive Digest cita a reforma do Conselho de Segurança, que hoje tem um único membro permanente asiático e nenhum africano ou latino-americano, segundo o Unric. Rahman defende que o sucessor seja escolhido antes de 28 de fevereiro, quando termina o mandato de Pollard."
+      ],
+      "porQueImporta": "A ONU começa 2027 com uma chefe provisória, que não pode disputar o cargo, porque as cinco potências com veto não se entendem sobre um nome. A candidata mais votada, Rebeca Grynspan, esbarrou em dois vetos. Na prática, a escolha do secretário-geral depende menos de apoio amplo e mais do aval simultâneo de Washington, Moscou, Pequim, Londres e Paris. Enquanto esse aval não vem, a organização atravessa a crise financeira e de prestígio com comando provisório e prazo curto para resolver a sucessão.",
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/mundo/guterres-deixa-comando-da-onu-sem-sucessor-definitivo/"
+        },
+        {
+          "nome": "Jovem Pan (EFE)",
+          "url": "https://jovempan.com.br/mundo/guterres-se-despede-da-onu-nao-me-iludo-sobre-o-estado-do-nosso-mundo/"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/mundo/onu-ainda-nao-escolheu-substituto-de-guterres/"
+        },
+        {
+          "nome": "Unric, Centro de Informação da ONU",
+          "url": "https://unric.org/pt/antonio-guterres-termina-mandato-e-despede-se-de-coracao-apertado/"
+        },
+        {
+          "nome": "Executive Digest",
+          "url": "https://executivedigest.sapo.pt/fim-de-uma-era-na-onu-antonio-guterres-despede-se-hoje-apos-uma-decada-de-extremos-e-sem-sucessor-definitivo/"
+        }
+      ],
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "A votação de 16 de dezembro no Conselho de Segurança",
+        "subtitulo": "Votos favoráveis por candidato; entre parênteses, vetos de membros permanentes",
+        "prefixo": "",
+        "sufixo": "",
+        "casas": 0,
+        "dados": [
+          {
+            "rotulo": "Rebeca Grynspan (2 vetos)",
+            "valor": 10,
+            "destaque": true
+          },
+          {
+            "rotulo": "Lana Nusseibeh (1 veto)",
+            "valor": 8
+          },
+          {
+            "rotulo": "Rafael Grossi (3 vetos)",
+            "valor": 8
+          }
+        ],
+        "fonte": {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/mundo/onu-ainda-nao-escolheu-substituto-de-guterres/"
+        }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2027-01-01/mundo-4.jpg",
+        "legenda": "A sala do Conselho de Segurança das Nações Unidas, em Nova York, vazia, em foto de arquivo.",
+        "credito": "Patrick Gruban/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:United_Nations_Security_Council.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
+        "rotuloLicenca": "CC BY-SA 2.0 (redimensionada)"
+      }
+    }
+  ],
+  "cultura": [],
+  "filosofia": [
+    {
+      "secao": "Igreja perseguida",
+      "titulo": "Grupos atacam igrejas evangélicas no Natal da Índia, e pastor vai parar no hospital em Bengala Ocidental",
+      "linhaFina": "Organizações cristãs contam ao menos 416 ataques no país até setembro; no estado governado pelo BJP desde maio, pastor diz que a polícia não aceitou sua queixa",
+      "resumo": "Igrejas evangélicas e cultos em casas foram atacados no Natal no estado indiano de Bengala Ocidental. Um pastor ferido na cabeça foi hospitalizado. A Human Rights Watch diz que a violência contra cristãos cresce na Índia e que as autoridades não os protegem.",
+      "texto": [
+        "Homens mascarados invadiram uma igreja doméstica no dia de Natal em Bengala Ocidental, no leste da Índia, e deixaram o pastor Nitai Pandit ferido na cabeça. Foi um de vários ataques a cultos evangélicos no estado entre 20 e 25 de dezembro.",
+        "Pandit tentou registrar queixa na delegacia de Katwa, mas o policial de plantão não a aceitou formalmente, segundo a EWTN News e a revista indiana Outlook. As reportagens não noticiam prisões pelos ataques no estado.",
+        "## O que aconteceu",
+        "Na sexta-feira (25), cerca de 25 pessoas oravam na New Hope Ministry, em Dainhat, quando homens com barras de ferro e varas de bambu entraram, quebraram a decoração e agrediram os fiéis, segundo o jornal The Telegraph, citado pelas duas publicações. Pandit foi hospitalizado e chamou o ataque de \"inimaginável\" no dia de Natal.",
+        "No mesmo dia, em Kakdwip, mais de 50 pessoas que seriam ligadas ao Vishwa Hindu Parishad (VHP), organização nacionalista hindu, entraram na Gangadharpur Bethel Church, segundo relato de Herod Mullick, do Conselho Cristão de Bengala, à Outlook. Elas teriam quebrado móveis, agredido um menino de 10 anos, levado Bíblias e retirado o disco das câmeras de segurança.",
+        "Na véspera, um grupo entrou na igreja Assembleia de Deus de Dhaniakhali, onde mais de cem pessoas oravam, e mandou interromper o culto. O pastor Sanatan Pakhira disse à EWTN que houve ameaças contra a celebração do dia seguinte. A igreja pediu proteção policial e cancelou um evento marcado para o dia 26.",
+        "Os ataques tinham começado antes. No domingo (20), de 40 a 50 pessoas, que seriam do grupo Bajrang Dal, invadiram uma igreja doméstica no vilarejo de Bilayatpur e espancaram fiéis com varas, segundo a agência UCA News. Mulheres e uma criança estão entre os agredidos.",
+        "## Os números",
+        "Em relatório de 9 de dezembro, a Human Rights Watch registrou que grupos cristãos documentaram ao menos 416 ataques no país de janeiro a setembro de 2026. A diretora da entidade para a Ásia, Elaine Pearson, disse que o governo \"está falhando em proteger os cristãos\". O governo indiano já chamou denúncias desse tipo, feitas na ONU, de \"alegações sem fundamento\".",
+        "Em Bengala Ocidental, os ataques cresceram depois que o BJP, partido do primeiro-ministro Narendra Modi, formou o governo estadual em maio, segundo a HRW. O grupo India Hate Lab contou ao menos 60 casos de maio a setembro. O Conselho Cristão de Bengala diz que a polícia registrou queixa formal em só 16 deles.",
+        "A HRW também cita as leis contra conversão religiosa, usadas por governos do BJP em 13 estados. Em Chhattisgarh, a conversão forçada em massa pode ser punida com prisão perpétua. Os cristãos são cerca de 2% da população da Índia.",
+        "## Próximos passos",
+        "Em 22 de dezembro, o Conselho Cristão de Bengala pediu a intervenção do ministro-chefe do estado, Suvendu Adhikari, segundo o jornal The Hindu, citado pela EWTN. Não houve resposta pública noticiada. O Conselho Cristão Nacional montou uma sala de emergência para acompanhar cinco distritos do estado."
+      ],
+      "fontes": [
+        {
+          "nome": "Outlook India",
+          "url": "https://www.outlookindia.com/national/christmas-2026-attacks-on-christians-india"
+        },
+        {
+          "nome": "EWTN News (via Catholic World Report)",
+          "url": "https://www.catholicworldreport.com/2026/12/26/mobs-attack-christians-celebrating-christmas-in-indias-west-bengal/"
+        },
+        {
+          "nome": "Human Rights Watch",
+          "url": "https://hrw.org/news/2026/12/09/india-anti-christian-violence-on-the-rise"
+        },
+        {
+          "nome": "UCA News",
+          "url": "https://www.ucanews.com/news/more-anti-christian-attacks-in-indias-west-bengal/116808"
+        }
+      ]
+    }
+  ],
+  "tecnologia": [
+    {
+      "secao": "Segurança digital",
+      "titulo": "BRB suspende o Pix após ataque hacker e não dá prazo para retomar o serviço",
+      "linhaFina": "Banco de Brasília diz que contas e dinheiro dos clientes não foram atingidos; TED e outras operações seguem funcionando",
+      "resumo": "O BRB, o Banco de Brasília, suspendeu o Pix depois de sofrer um ataque hacker na noite de quarta-feira. O banco diz que contas, dinheiro e dados dos clientes não foram comprometidos, mas até a tarde de quinta não informava quando o serviço volta.",
+      "texto": [
+        "O BRB, o Banco de Brasília, suspendeu as transferências via Pix depois de sofrer um ataque cibernético na noite de quarta-feira (30). Até a tarde de quinta-feira (31), o banco não havia informado quando o serviço volta a funcionar.",
+        "Em comunicado ao mercado, assinado pelos executivos Antônio José Barreto de Araújo Júnior e Marcos Barros de Almeida, o BRB afirma que as contas e os recursos dos clientes não foram comprometidos e que não houve prejuízo financeiro para eles, segundo a Revista Oeste. De acordo com a Radioagência Nacional, o banco diz também que dados pessoais não foram afetados, que nenhum recurso foi roubado e que acionou o protocolo de segurança assim que identificou o ataque. O comunicado não detalha que tipo de invasão houve.",
+        "Na manhã de quinta, clientes que tentavam fazer um Pix recebiam mensagem de indisponibilidade temporária, apresentada como medida de segurança. Outras transferências, como a TED, continuavam disponíveis, segundo a Radioagência.",
+        "## Outro incidente em setembro",
+        "Não é o primeiro episódio com o Pix do banco neste ano. Em 17 de setembro, segundo o site Convergência Digital, 520 transferências Pix indevidas retiraram R$ 53,1 milhões de contas judiciais do Tribunal de Justiça da Bahia (TJBA) movimentadas pelo sistema BRBJUS, operado pelo BRB. O banco afirmou que a origem do problema foi externa ao ambiente sob sua gestão; o TJBA disse que o incidente ocorreu em ambiente de propriedade do BRB. O banco se comprometeu a recompor todo o valor. Nenhuma das fontes relaciona o ataque desta semana ao de setembro.",
+        "## Banco à venda",
+        "O ataque atinge um banco em crise financeira. Segundo a Revista Oeste, o BRB tem dívidas estimadas em cerca de R$ 25 bilhões, sobretudo ligadas a operações com o Banco Master. O governo do Distrito Federal, acionista majoritário, busca se desfazer do banco: em 10 de dezembro, a Câmara Legislativa aprovou projeto que permite a federalização ou a venda à iniciativa privada, e a Caixa Econômica Federal aparece como possível interessada. Em setembro de 2025, o Banco Central barrou a tentativa do BRB de comprar o Master, negócio de cerca de R$ 2 bilhões.",
+        "O banco ainda não disse qual falha foi explorada pelos invasores nem quando o Pix será restabelecido."
+      ],
+      "fontes": [
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/economia/brb-suspende-transacoes-via-pix/"
+        },
+        {
+          "nome": "Radioagência Nacional (via Repórter PB)",
+          "url": "https://www.reporterpb.com.br/noticia-extra/2026/12/31/brb-suspende-pix-apos-ataque-hacker-e-nao-indica-prazo-de-volta/154907.html"
+        },
+        {
+          "nome": "Convergência Digital",
+          "url": "https://convergenciadigital.com.br/seguranca/hackers-usaram-520-transferencias-pix-para-roubar-r-531-milhoes-no-brb/"
+        }
+      ]
+    }
+  ],
+  "negocios": [
+    {
+      "secao": "Energia",
+      "titulo": "Governo renova por 30 anos a concessão da Enel no Ceará, que vai até 2058",
+      "linhaFina": "Empresa prevê investir R$ 10,43 bilhões até 2030; contrato limita dividendos se a qualidade cair e prevê perda da concessão após falhas em dois anos seguidos",
+      "resumo": "O Ministério de Minas e Energia renovou por 30 anos a concessão da Enel no Ceará, que atende os 184 municípios do estado. A empresa prevê investir mais de 10 bilhões de reais até 2030. O novo contrato prevê limite a dividendos e até a perda da concessão se o serviço piorar.",
+      "texto": [
+        "O Ministério de Minas e Energia (MME) renovou por 30 anos a concessão da Enel no Ceará, em ato publicado na quinta-feira (31) no Diário Oficial. Segundo o eixos, o novo prazo da Enel Distribuição Ceará vai até 13 de maio de 2058.",
+        "A distribuidora prevê investir R$ 10,43 bilhões até 2030: R$ 7,13 bilhões na expansão da rede, R$ 2,23 bilhões na renovação da infraestrutura e R$ 1,07 bilhão em melhorias do sistema de distribuição. A concessão cobre os 184 municípios do Ceará. A CNN Brasil fala em mais de 4,4 milhões de clientes; o eixos, em cerca de 3,7 milhões de unidades consumidoras, das quais mais de 1,4 milhão na Tarifa Social. Os dois veículos usam medidas diferentes, e a empresa não detalhou a conta.",
+        "## O que o contrato exige",
+        "A renovação segue o Decreto 12.068, de 2024, que fixou diretrizes para modernizar as concessões de distribuição. Entre as obrigações estão metas para religar a energia depois de eventos climáticos extremos, melhor atendimento na zona rural, digitalização gradual da rede e dos medidores e divulgação da capacidade disponível para novas conexões, inclusive de geração própria.",
+        "Se a distribuidora descumprir indicadores de qualidade ou critérios econômico-financeiros, dividendos e juros sobre capital próprio ficam limitados a 25% do lucro líquido ajustado, e novos negócios com empresas do mesmo grupo ficam restritos. Falhas nos critérios de continuidade do fornecimento ou de eficiência financeira por dois anos seguidos podem abrir processo de caducidade, que pode terminar na perda da concessão.",
+        "## Histórico",
+        "A Agência Nacional de Energia Elétrica (Aneel) aprovou por maioria, em março de 2026, a recomendação de renovar. Segundo o eixos, a Enel descumpriu parâmetros de eficiência em 2020, 2021 e 2022; como a votação ocorreu em 2026, a janela de análise passou a ser 2021 a 2025, o que tirou 2020 da conta. A regra nega a renovação a quem falha no critério de continuidade por três anos seguidos dentro dos cinco anteriores à recomendação.",
+        "Em nota, a Enel Ceará diz ter investido cerca de R$ 8 bilhões nos últimos cinco anos em subestações, automação da rede, manutenção preventiva e atendimento, e afirma que o novo contrato segue os padrões fixados para as demais distribuidoras do país.",
+        "É a segunda das três concessões de distribuição da Enel renovadas. A do Rio foi prorrogada no início de dezembro até 2056. A de São Paulo segue pendente: segundo o eixos, a Aneel formou maioria em novembro para recomendar a caducidade, mas os votos ainda podem mudar."
+      ],
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/infra/ministerio-de-minas-e-energia-renova-concessao-da-enel-ceara-por-30-anos/"
+        },
+        {
+          "nome": "eixos",
+          "url": "https://eixos.com.br/energia-eletrica/mme-renova-contrato-de-concessao-da-enel-distribuicao-ceara-por-mais-30-anos/"
+        }
+      ]
+    }
+  ],
+  "marketing": [
+    {
+      "secao": "Patrocínio",
+      "titulo": "Corinthians põe a Ademicon no peito da camisa por três anos, a partir de 2027",
+      "linhaFina": "Clube não divulgou o valor; segundo o ge, citado pela Exame, são R$ 24 milhões no total, R$ 8 milhões por temporada",
+      "resumo": "O Corinthians fechou patrocínio de três anos com a Ademicon, administradora de consórcios, que vai ocupar o peito da camisa do time masculino. O valor não foi divulgado. Segundo o ge, são 24 milhões de reais no período, e o acordo inclui um consórcio exclusivo para torcedores.",
+      "texto": [
+        "O Corinthians fechou com a Ademicon, administradora independente de consórcios, um patrocínio de três anos, de janeiro de 2027 a dezembro de 2029. A marca vai ocupar o scudetto, a região central do peito da camisa do time profissional masculino. O acordo foi anunciado na quarta-feira (30).",
+        "O clube não divulgou o valor. Segundo apuração do ge citada pela Exame, são R$ 24 milhões no total, ou R$ 8 milhões por temporada. Pela comparação da Exame, é quase o dobro dos R$ 4,1 milhões previstos pela gestão anterior para o espaço em 2026, quando ele era ocupado pela Broto Legal.",
+        "Além da camisa, a Ademicon terá placas de campo, presença no painel de entrevistas, ações de relacionamento e conteúdo nas redes sociais e nas transmissões da Corinthians TV no YouTube. O contrato prevê ainda um consórcio exclusivo do clube, com parte das vendas repassada ao Corinthians, o que cria uma receita recorrente além do valor fixo.",
+        "\"O futebol é um território estratégico para a Ademicon\", disse a CEO da empresa, Tatiana Schuchovsky Reichmann. O presidente em exercício do Corinthians, Armando Mendonça, disse que a parceria deve fortalecer o clube fora de campo. Segundo a Máquina do Esporte, com o Corinthians a Ademicon estará em 2027 nas camisas de um quarto dos clubes da Série A, ao lado de Athletico-PR, Coritiba, Flamengo e São Paulo."
+      ],
+      "fontes": [
+        {
+          "nome": "Propmark",
+          "url": "https://propmark.com.br/anunciantes/corinthians-e-ademicon-fecham-acordo-de-patrocinio-por-tres-anos/"
+        },
+        {
+          "nome": "Máquina do Esporte",
+          "url": "https://maquinadoesporte.com.br/futebol/corinthians-fecha-patrocinio-com-ademicon-ate-o-fim-de-2029/"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/esporte/corinthians-fecha-patrocinio-milionario-com-a-ademicon-por-tres-anos-veja-valor/"
+        }
+      ]
+    }
+  ],
+  "moda": [
+    {
+      "secao": "Moda e varejo",
+      "titulo": "Azzas 2154, dona de Arezzo e Farm, tem primeira etapa da separação prevista para valer nesta sexta (1º)",
+      "linhaFina": "Farm será dividida, com 57,4% para a Arezzo&Co e 42,6% para a Soma; ainda não há data para as ações das duas empresas na Bolsa",
+      "resumo": "A separação da Azzas 2154, grupo formado em 2024 pela fusão de Arezzo e Soma, tem uma etapa prevista para valer a partir desta sexta-feira. Os acionistas aprovaram o passo em 23 de dezembro. A divisão completa ainda depende de etapas na CVM e na Bolsa.",
+      "texto": [
+        "A Azzas 2154, dona de Arezzo, Schutz e Farm, tem uma etapa da sua separação prevista para valer a partir desta sexta-feira (1º). É a cisão parcial do Grupo de Moda Soma, que depende de uma condição do protocolo da operação. Os acionistas aprovaram o passo em assembleia na quarta-feira, 23 de dezembro, com cerca de 74,07% do capital votante, segundo a Suno e a SpaceMoney. O fato novo desta edição é a data de efeito, que chega agora.",
+        "A Azzas nasceu em 2024 da fusão entre Arezzo&Co e Grupo Soma, e a reorganização foi anunciada em setembro, negociada entre os blocos de acionistas ligados a Alexandre Birman e Roberto Jatahy. A aprovação não significa que as empresas já estejam separadas: as ações das duas ainda não foram entregues e faltam etapas societárias e regulatórias, inclusive a listagem. A subsidiária GMS, que será rebatizada de Soma, pediu em 1º de dezembro registro na CVM e listagem no Novo Mercado da B3. O Cade aprovou a operação sem restrições.",
+        "Pela divisão descrita no fato relevante, segundo o site Acionista, ficam com a Arezzo&Co marcas como Arezzo, Schutz, Anacapri, Vans, Alexandre Birman e Hering; com a Soma, Animale, NV, Maria Filó, Cris Barros, Reserva e Foxton, entre outras. A Farm será compartilhada: 57,4% para a Arezzo&Co e 42,6% para a Soma. Os atuais acionistas devem manter participação proporcional nas duas companhias. A data de início da negociação da Soma na Bolsa não foi divulgada."
+      ],
+      "fontes": [
+        {
+          "nome": "Suno Notícias",
+          "url": "https://suno.com.br/noticias/azzas-azza3-separacao-arezzo-soma-aprovada"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://spacemoney.com.br/investimentos/azzas-2154-aprova-cisao-2027"
+        },
+        {
+          "nome": "Acionista",
+          "url": "https://acionista.com.br/azzas-2154-azza3-detalha-cisao-e-separacao-de-arezzoco-e-soma/"
+        }
+      ]
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Temporal no RS. Temporais deixaram dois mortos no Rio Grande do Sul, um em Cachoeira do Sul e outro na ERS-331, entre Erechim e Gaurama, e atingiram 63 municípios, segundo a Defesa Civil estadual. Em Porto Alegre, o prefeito Sebastião Melo decretou situação de emergência na quinta-feira (31), e a festa de Réveillon no Parque Harmonia foi cancelada depois que o vento derrubou o palco; os shows foram remarcados para domingo (3).",
+      "fonte": {
+        "nome": "O Tempo (Folhapress)",
+        "url": "https://www.otempo.com.br/brasil/2026/12/31/temporal-no-rs-causa-duas-mortes-afeta-mais-de-60-cidades-e-cancela-reveillon-em-porto-alegre"
+      }
+    },
+    {
+      "texto": "Gleisi Hoffmann. A deputada federal Gleisi Hoffmann (PT-PR) contou em vídeo nas redes sociais, na quinta-feira (31), que passou por uma cirurgia de emergência para retirar um tumor no intestino e fez quatro sessões de quimioterapia, a última em dezembro. Indicada por Lula para o Ministério do Desenvolvimento Social, disse que esperou o fim do tratamento para falar: \"Agora eu volto à ativa\".",
+      "fonte": {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/gleisi-anuncia-que-passou-por-uma-cirurgia-de-emergencia-para-retirada-de-tumor-no-intestino-correu-tudo-bem/"
+      }
+    },
+    {
+      "texto": "Endrick. O Real Madrid informou na quinta-feira (31) que o atacante Endrick fraturou a base do primeiro metatarso do pé esquerdo, depois de uma pancada no treino de quarta, e será operado. O clube não deu prazo de retorno. Segundo a Gazzetta dello Sport, citada pela Jovem Pan, a lesão inviabiliza a ida para o Milan nesta janela.",
+      "fonte": {
+        "nome": "Jovem Pan",
+        "url": "https://jovempan.com.br/esportes/futebol/futebol-internacional/endrick-quebra-dedo-do-pe-sera-operado-e-nao-ira-ao-milan-nesta-janela/"
+      }
+    },
+    {
+      "texto": "José Sarney. O ex-presidente José Sarney, de 96 anos, teve alta da UTI do Hospital Sírio-Libanês, em São Paulo, e foi para um leito de semi-intensiva, informou o Estadão na quinta-feira (31). Ele trata pneumonia e infecção urinária, que a equipe médica diz estarem controladas. Ainda não há previsão de alta do hospital.",
+      "fonte": {
+        "nome": "Terra (Estadão Conteúdo)",
+        "url": "https://www.terra.com.br/noticias/brasil/politica/ex-presidente-jose-sarney-tem-alta-da-uti-do-sirio-libanes,5fdea93fd7ab96b10b98f1d1096419cbuqw1mb8e.html"
+      }
+    },
+    {
+      "texto": "Novos mercados. Argélia, Namíbia, Gabão e Costa Rica abriram mercado para produtos agropecuários do Brasil, segundo nota conjunta dos ministérios da Agricultura e das Relações Exteriores: feno para a Argélia, malte de cevada para a Namíbia, ovos férteis e pintos de um dia para o Gabão e uvas frescas para a Costa Rica. Pela conta das pastas, são 742 aberturas de mercado desde 2023.",
+      "fonte": {
+        "nome": "Diário do Grande ABC",
+        "url": "https://www.dgabc.com.br/Noticia/4377273/argelia-namibia-gabao-e-costa-rica-abrem-mercados-para-produtos-do-brasil"
+      }
+    }
+  ],
+  "paraEntender": {
+    "titulo": "Para entender a montagem do ministério",
+    "itens": [
+      "Posse em 5 de janeiro. A Emenda Constitucional 111, de 2021, tirou a posse presidencial do dia 1º, feriado de Ano-Novo, data que dificultava a vinda de chefes de Estado estrangeiros. A regra vale pela primeira vez agora: presidente e vice tomam posse no dia 5, perante o Congresso, e os governadores, no dia 6. Deputados e senadores continuam a assumir em 1º de fevereiro.",
+      "Parlamentar que vira ministro. O deputado ou senador escolhido precisa se licenciar do mandato para assumir a pasta. Na Câmara, a cadeira vai para o candidato mais votado entre os não eleitos do mesmo partido ou coligação. No Senado, assume o primeiro suplente da chapa; se ele não puder ou não quiser, o segundo.",
+      "Centrão. O termo não tem definição formal, e as contas variam. A CNN conta cinco partidos: MDB, PSD, PP, União Brasil e Republicanos. A Revista Oeste inclui também o Podemos e informa que os seis elegeram 234 dos 513 deputados.",
+      "Ministério não é só ministério. Os 41 nomes incluem ministérios propriamente ditos e órgãos com status de ministério, como Casa Civil, Secretaria-Geral, Secretaria de Comunicação, Relações Institucionais, Advocacia-Geral da União, Controladoria-Geral da União e Gabinete de Segurança Institucional. Por isso a contagem passa de 38 para 41, com três estruturas novas."
+    ],
+    "fontes": [
+      {
+        "nome": "Rádio Senado",
+        "url": "https://www12.senado.leg.br/radio/1/noticia/2026/10/26/presidente-e-governadores-terao-novas-datas-de-posse-em-2027"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/lula-indica-14-parlamentares-para-a-esplanada-veja-quem-assume-vagas-no-congresso/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/lula-empodera-centrao-no-quarto-mandato-e-entrega-comando-de-11-ministerios/"
+      },
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/esplanada-de-lula-deve-ter-recorde-de-11-partidos-seis-do-centrao/"
+      },
+      {
+        "nome": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/governo-divulga-nomes-dos-41-ministros-e-confirma-advogado-de-lulinha-na-justica/"
+      },
+      {
+        "nome": "BBC News Brasil (via Correio Braziliense)",
+        "url": "https://www.correiobraziliense.com.br/mundo/2026/12/7561639-com-joao-campos-e-rafael-fonteles-lula-completa-lista-de-ministros-de-seu-novo-mandato.html"
+      }
+    ]
+  },
+  "capaOrdem": [
+    "politica-1",
+    "politica-2",
+    "destaque-1",
+    "politica-3",
+    "mundo-1"
+  ]
+}
