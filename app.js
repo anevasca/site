@@ -279,6 +279,8 @@
       // distribuição: 2 sob o editorial, 2 sob a manchete, o resto sob os colunistas
       // com a mensagem especial do editor sob a manchete, o centro fica mais alto: 3 itens vão para a coluna do editorial
       if(ed.mensagem && ed.mensagem.titulo){ nEsq = 3; nCen = 1; }
+      // capaEsquerda (opcional): quantas chamadas vão para a coluna do editorial, para equilibrar a capa
+      if(typeof ed.capaEsquerda === "number" && ed.capaEsquerda >= 0) nEsq = ed.capaEsquerda;
       destInner = ARTS.slice(0,nEsq).join("") + '<a class="mais-secao" href="'+linkSecao(ed,"economia")+'">Mais em Economia →</a>';
     }
     var resumoEd = e.texto[0];
