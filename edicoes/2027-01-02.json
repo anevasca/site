@@ -28,8 +28,8 @@
     "secao": "STF",
     "titulo": "Fux propõe acabar com as Turmas do STF e exigir 8 votos para manter prisão e quebra de sigilo",
     "linhaFina": "Proposta de 91 páginas, apresentada na véspera do Ano-Novo, leva todos os processos ao plenário de 11 ministros e proíbe que um ministro derrube sozinho a decisão de outro; ainda não há data para votação",
-    "resumo": "O ministro Luiz Fux propôs extinguir as duas Turmas do Supremo e levar todos os julgamentos ao plenário. Pelo texto, prisões cautelares, afastamentos e quebras de sigilo só valeriam com oito dos 11 votos. A proposta muda o regimento interno da Corte e ainda precisa ser votada pelos ministros.",
-    "porQueImporta": "Traduzindo: depois de Fux derrubar uma decisão de Dino e de o tribunal entrar no que a imprensa chama de guerra de liminares, um ministro propõe tirar poder do voto individual e entregar ao plenário. O fato é a proposta; a dúvida é se os colegas vão aprovar, porque nenhum deles se manifestou e não há data. Para o cidadão, o que está em jogo é quanto poder um único ministro tem para mandar prender, afastar um político ou abrir o sigilo de alguém.",
+    "resumo": "O ministro Luiz Fux propôs extinguir as duas Turmas do Supremo e levar todos os julgamentos ao plenário. Pelo texto, prisões cautelares, afastamentos e quebras de sigilo precisariam de oito dos 11 votos para ser concedidos ou mantidos pelo colegiado; decisão individual ficaria para casos excepcionais. A proposta muda o regimento interno da Corte e ainda precisa ser votada pelos ministros.",
+    "porQueImporta": "Em poucas palavras: um ministro do Supremo propõe tirar força da decisão individual e entregar ao plenário o poder de mandar prender, afastar um político ou quebrar um sigilo, com oito dos 11 votos. A proposta existe; a aprovação, não. Nenhum colega se manifestou, e não há data. O pano de fundo é a derrubada de uma decisão de Dino por Fux, que expôs o tribunal dividido. Para o cidadão, a mudança define quanto poder cabe a um só ministro.",
     "texto": [
       "O ministro Luiz Fux propôs extinguir as duas Turmas do Supremo Tribunal Federal e levar todos os processos ao plenário de 11 ministros. O texto exige ainda oito votos para conceder ou manter prisões cautelares, afastamentos de agentes públicos e quebras de sigilo.",
       "O texto tem 91 páginas e altera o Regimento Interno da Corte. Não é uma emenda à Constituição nem um projeto de lei: para valer, precisa ser aprovado pelos próprios ministros, em sessão administrativa. Até a tarde de sexta-feira (1º), nenhum veículo informava data para essa votação, e nenhum ministro tinha comentado a proposta em público.",
@@ -37,7 +37,7 @@
       "A proposta chega depois de duas semanas de choque aberto entre ministros. Em 16 de dezembro, Flávio Dino suspendeu a diplomação do senador eleito Deltan Dallagnol (Novo-PR), e Fux derrubou essa decisão horas depois, segundo a CNN. Desde então, Gilmar Mendes e Fachin apresentaram suas próprias propostas para conter o que a imprensa passou a chamar de \"guerra de liminares\".",
       "## O que muda",
       "Pelo texto de Fux, os processos que hoje estão nas Turmas, cada uma com cinco ministros, passariam ao plenário, físico ou virtual, com os mesmos relatores. Julgamentos já iniciados terminariam na Turma, salvo falta de quórum, segundo o site jurídico Migalhas. A mudança valeria a partir do primeiro dia do período judiciário seguinte à publicação.",
-      "O quórum mínimo para decidir passaria a ser de seis votos, a maioria absoluta. Hoje, segundo a CNN, bastam seis ministros presentes e quatro votos. No texto, citado pelo Metrópoles, Fux afirma que há situações em que \"três votos, em um Tribunal de onze, bastam\".",
+      "Na regra geral, uma decisão passaria a exigir pelo menos seis votos, a maioria absoluta. Hoje, segundo a CNN, bastam seis ministros presentes e quatro votos. No texto, citado pelo Metrópoles, Fux afirma que há situações em que \"três votos, em um Tribunal de onze, bastam\".",
       "A regra dos oito votos, dois terços do tribunal, vale para medidas de urgência que restringem direitos: prisão cautelar, afastamento de agente público e quebra de sigilo. Segundo o Metrópoles, se quatro ministros votarem contra, a medida cai, mesmo com pedido de vista pendente. Medidas favoráveis a réus ou investigados, como liminar em habeas corpus, seguem a maioria de seis. Com cadeira vaga, impedimento ou licença de mais de 30 dias, o mínimo também cai para seis, informa o Migalhas. \"Quanto menor a certeza de que o julgador dispõe, maior deve ser o consenso exigido\", escreveu Fux, segundo o Migalhas.",
       "## Fim da decisão que derruba decisão",
       "A liminar individual vira exceção: só vale nas férias, no recesso ou quando houver risco de dano grave sem tempo de reunir o plenário. Nesses casos, o referendo pelos colegas deve começar em até cinco dias corridos e terminar em 60 dias. Se não terminar, as demais deliberações do plenário ficam suspensas, exceto habeas corpus e medidas urgentes, segundo o Migalhas e o g1.",
@@ -89,11 +89,11 @@
     "grafico": {
       "tipo": "barras",
       "titulo": "Quantos votos decidem no STF",
-      "subtitulo": "Votos mínimos num tribunal de 11 ministros, hoje e pela proposta de Fux",
+      "subtitulo": "Votos mínimos para uma decisão num tribunal de 11 ministros. Hoje, segundo a CNN, com seis presentes bastam quatro; Fux diz que, em certos casos, bastam três",
       "casas": 0,
       "dados": [
         {
-          "rotulo": "Hoje (6 presentes)",
+          "rotulo": "Hoje, com 6 presentes",
           "valor": 4
         },
         {
@@ -133,15 +133,15 @@
     {
       "secao": "Salário mínimo",
       "titulo": "Salário mínimo sobe R$ 122 e chega a R$ 1.743, mas nos salários o valor novo só é pago em fevereiro",
-      "linhaFina": "Reajuste de 7,5% soma a inflação de 4,89% com o teto de 2,5% de ganho real; cada real a mais no piso custa cerca de R$ 413 milhões por ano às contas públicas, segundo o governo",
+      "linhaFina": "Reajuste de 7,5% aplica sobre o piso a inflação de 4,89% e, em seguida, o ganho real de 2,5%, o teto da lei; cada real a mais no piso custa cerca de R$ 413 milhões por ano às contas públicas, segundo o governo",
       "resumo": "O salário mínimo passou a valer 1.743 reais nesta sexta, 122 reais a mais que em 2026. Nos salários, o valor novo é pago em fevereiro. O reajuste também corrige aposentadorias de um salário mínimo, o BPC, o abono salarial e o seguro-desemprego.",
-      "porQueImporta": "Traduzindo: quem ganha o piso terá 122 reais a mais por mês, mas, no salário, só a partir do pagamento de fevereiro, e o aumento acima da inflação bateu no teto que a lei permite. É fato que 62,6 milhões de pessoas têm a renda ligada ao mínimo, segundo o Dieese. Do outro lado da conta está o governo: pela estimativa oficial, cada real de reajuste acrescenta cerca de 413 milhões de reais por ano às despesas, pela estimativa do projeto da LDO.",
+      "porQueImporta": "Para quem recebe o piso, são 122 reais a mais por mês, mas o trabalhador só vê o dinheiro novo no salário pago em fevereiro. O ganho acima da inflação bateu no limite de 2,5% que a lei permite. A conta tem dois lados: segundo o Dieese, 62,6 milhões de pessoas têm renda ligada ao mínimo; segundo o governo, cada real de aumento custa cerca de 413 milhões por ano às contas públicas, perto de 50 bilhões neste reajuste, pela conta da Nevasca.",
       "texto": [
         "O salário mínimo passou a valer R$ 1.743 nesta sexta-feira (1º), R$ 122 a mais que os R$ 1.621 de 2026. Nos salários, o valor novo só é pago em fevereiro, referente a janeiro; aposentados de um salário mínimo recebem a partir de 25 de janeiro.",
         "O reajuste foi fixado pelo Decreto nº 13.219, assinado pelo presidente Luiz Inácio Lula da Silva e publicado em edição extra do Diário Oficial da União em 23 de dezembro, segundo a CNN Brasil e a Agência Brasil. A alta é de cerca de 7,5%. Os veículos arredondam de formas diferentes: o InfoMoney fala em 7,52%; a Agência Brasil e a Revista Oeste, em 7,53%.",
         "## Como se chegou ao valor",
-        "A regra em vigor soma duas parcelas: a inflação medida pelo INPC, o Índice Nacional de Preços ao Consumidor, nos 12 meses até novembro, e o crescimento do PIB de dois anos antes. O INPC ficou em 4,89%, segundo o IBGE. O PIB de 2025 foi revisado de 2,3% para 2,5%.",
-        "Uma lei de 2024 limita o ganho real do mínimo a 2,5% ao ano até 2030, o mesmo teto de crescimento de gastos do arcabouço fiscal. Como o PIB deu exatamente 2,5%, o limite não cortou nada desta vez, explica o InfoMoney. A conta, publicada pelo jornal O Globo e republicada pelo InfoMoney: R$ 1.621 multiplicado por 1,0489 dá R$ 1.700,27; multiplicado por 1,025, chega a R$ 1.742,77, arredondado para R$ 1.743.",
+        "A regra em vigor combina duas correções, aplicadas uma sobre a outra: a inflação medida pelo INPC, o Índice Nacional de Preços ao Consumidor, nos 12 meses até novembro, e o crescimento do PIB de dois anos antes. O INPC ficou em 4,89%, segundo o IBGE. O PIB de 2025 foi revisado de 2,3% para 2,5%.",
+        "Uma lei de 2024 limita o ganho real do mínimo a 2,5% ao ano até 2030, o mesmo teto de crescimento de gastos do arcabouço fiscal. Como o PIB deu exatamente 2,5%, o teto não reduziu o ganho real neste reajuste, explica o InfoMoney. A conta, publicada pelo jornal O Globo e republicada pelo InfoMoney: R$ 1.621 multiplicado por 1,0489 dá R$ 1.700,27; multiplicado por 1,025, chega a R$ 1.742,77, arredondado para R$ 1.743.",
         "O valor ficou acima das projeções do próprio governo. O projeto da Lei de Diretrizes Orçamentárias, enviado em abril, previa R$ 1.717. A proposta de Orçamento, apresentada em agosto pelo hoje ministro da Fazenda, Dario Durigan, previa R$ 1.741, segundo o InfoMoney.",
         "## Por dia e por hora",
         "O mínimo diário passa a R$ 58,10, segundo a Agência Brasil, a Oeste e a CNN. O valor por hora depende da jornada. Para a jornada máxima de 42 horas semanais, fixada pela Emenda Constitucional 141, promulgada em dezembro, a CNN e a Agência Brasil calculam R$ 8,30. Para 40 horas, jornada prevista pela mesma emenda para dezembro de 2027, a hora vale R$ 8,72.",
@@ -155,7 +155,7 @@
         "Segundo o Dieese, o departamento de estudos dos sindicatos, 62,6 milhões de pessoas têm renda referenciada no salário mínimo, e o reajuste acrescenta R$ 97,9 bilhões à renda no ano, segundo a entidade, citada pelo Diário do Comércio. Em novembro, a cesta básica de São Paulo custava R$ 1.018,49, pelo levantamento do Dieese.",
         "Para o governo, o aumento é despesa. Pelo projeto da LDO de 2027, cada R$ 1 de aumento no mínimo eleva os gastos em cerca de R$ 413,2 milhões por ano, segundo o Correio da Manhã. Pela conta da Nevasca, multiplicando os R$ 122 de reajuste por esse valor, o impacto fica perto de R$ 50 bilhões em 2027. O Dieese calcula, só para a Previdência, cerca de R$ 48,7 bilhões.",
         "## O que vem agora",
-        "O salário de fevereiro é o primeiro com o valor novo. Em 12 de janeiro, o IBGE divulga o INPC de 2026, que servirá de base para o reajuste dos benefícios acima do mínimo e para o novo teto do INSS."
+        "O salário referente a janeiro, normalmente pago em fevereiro, é o primeiro com o valor novo. Em 12 de janeiro, o IBGE divulga o INPC de 2026, que servirá de base para o reajuste dos benefícios acima do mínimo e para o novo teto do INSS."
       ],
       "fontes": [
         {
@@ -239,9 +239,9 @@
     {
       "secao": "Investimentos",
       "titulo": "LCI e LCA perdem a isenção e passam a pagar 5% de IR desde 1º de janeiro",
-      "linhaFina": "Regra vale só para títulos comprados em 2027; os antigos seguem isentos até o vencimento. Governo prevê arrecadar R$ 2,5 bilhões com a mudança, parte de um pacote que já começa a valer",
-      "resumo": "Quem aplicar em LCI, LCA, CRI ou CRA desde sexta-feira, 1º de janeiro, paga 5% de Imposto de Renda sobre o rendimento. Os títulos comprados até o fim de 2026 seguem isentos até vencer. A cobrança faz parte do pacote fiscal aprovado em dezembro.",
-      "porQueImporta": "Traduzindo: um dos poucos investimentos de renda fixa livres de imposto para a pessoa física deixou de ser. O fato é a alíquota de 5%, que não muda com o prazo; o que ainda se verá é se os bancos vão subir as taxas desses papéis para compensar. Para o investidor comum, a conta que importa é comparar: uma LCI precisa agora pagar perto de 89,5% do CDI para empatar com um CDB de 100% do CDI mantido por mais de dois anos, segundo a Agência Brasil.",
+      "linhaFina": "Regra vale só para títulos emitidos e integralizados a partir de 2027; os antigos seguem isentos até o vencimento, mesmo se revendidos. Governo prevê arrecadar R$ 2,5 bilhões com a mudança, parte de um pacote que já começa a valer",
+      "resumo": "Quem aplicar em LCI, LCA, CRI ou CRA desde sexta-feira, 1º de janeiro, paga 5% de Imposto de Renda sobre o rendimento. Os títulos emitidos e pagos até o fim de 2026 seguem isentos até vencer. A cobrança faz parte do pacote fiscal aprovado em dezembro.",
+      "porQueImporta": "Um dos poucos investimentos de renda fixa sem imposto para a pessoa física deixou de ser. A alíquota é fixa, de 5%, e vale só para títulos novos: quem já tem LCI ou LCA emitida e paga até 2026 não paga nada até o vencimento. Na hora de aplicar, a comparação muda. Pela conta da Agência Brasil, a LCI precisa pagar perto de 89,5% do CDI para empatar com um CDB de 100% do CDI mantido por mais de dois anos.",
       "texto": [
         "Os títulos de renda fixa LCI, LCA, CRI e CRA perderam a isenção de Imposto de Renda nesta sexta-feira (1º). Agora pagam 5% sobre o rendimento, mas só os emitidos e pagos a partir de 2027.",
         "A mudança está na Lei 15.588, publicada no Diário Oficial da União em 16 de dezembro, segundo a Agência Brasil e a CNN Brasil. Ela faz parte do pacote de ajuste fiscal aprovado pelo Congresso no fim do ano. Além das letras de crédito imobiliário (LCI) e do agronegócio (LCA) e dos certificados de recebíveis (CRI e CRA), a regra alcança a letra imobiliária garantida (LIG).",
@@ -252,11 +252,11 @@
         "Continuam isentas as debêntures incentivadas e a LCD, a letra de crédito do desenvolvimento, segundo a Agência Brasil. Nos fundos imobiliários (FII) e do agronegócio (Fiagro), a isenção dos rendimentos distribuídos ao cotista pessoa física continua; os próprios fundos é que passam a pagar 5% sobre os rendimentos dos títulos novos que comprarem.",
         "## A comparação com o CDB",
         "O CDB, principal concorrente dessas letras nos bancos, segue a tabela regressiva do Imposto de Renda, de 22,5% para aplicações curtas a 15% para as de mais de dois anos. Pela conta da Agência Brasil, um CDB que pague 100% do CDI e fique aplicado por mais de 720 dias rende, livre de imposto, cerca de 85% do CDI. Com o novo IR de 5%, uma LCI ou LCA precisa pagar cerca de 89,5% do CDI para empatar com ele.",
-        "A garantia do Fundo Garantidor de Créditos (FGC) não muda: cobre até R$ 250 mil por CPF em cada instituição, com limite global de R$ 1 milhão a cada quatro anos. CRI e CRA não têm essa proteção.",
+        "A garantia do Fundo Garantidor de Créditos (FGC) não muda: cobre até R$ 250 mil por CPF em cada instituição ou conglomerado financeiro, com limite global de R$ 1 milhão a cada quatro anos. CRI e CRA não têm essa proteção.",
         "## Como a cobrança mudou no caminho",
         "A cobrança foi anunciada em 7 de dezembro pelo ministro da Fazenda, Dario Durigan, como uma cobrança de IOF por decreto, equivalente a 5% de Imposto de Renda, com previsão de arrecadar R$ 4 bilhões em 2027, segundo a CNN. Na Câmara, o relator, deputado Claudio Cajado (PP-BA), transformou a cobrança em Imposto de Renda retido na fonte. No balanço final publicado pela Agência Brasil nesta sexta, a estimativa para LCI, LCA e afins é de R$ 2,5 bilhões.",
         "## O resto do pacote que começa agora",
-        "Outras medidas passaram a valer junto, segundo a Agência Brasil. Os benefícios fiscais sofrem um corte linear adicional de 10 pontos, somando 20%: no Imposto de Renda, desde já; no PIS, na Cofins, na CSLL e no IPI, só a partir de 1º de março, porque tributos desse tipo exigem 90 dias de espera. O Simples Nacional e a Zona Franca de Manaus ficam de fora.",
+        "Outras medidas passaram a valer junto, segundo a Agência Brasil. Os benefícios fiscais sofrem um corte linear adicional de 10 pontos, somando 20%: no Imposto de Renda, desde já; no PIS, na Cofins, na CSLL e no IPI, só a partir de 1º de março, por causa da noventena, o prazo de espera exigido pela Constituição para esses tributos, segundo a Agência Brasil. O Simples Nacional e a Zona Franca de Manaus ficam de fora.",
         "O repasse da Lei Kandir aos estados cai de R$ 4 bilhões para R$ 2 bilhões por ano entre 2027 e 2030. O crescimento real das despesas cai de 2,5% para 2% ao ano se o resultado das contas projetado ficar abaixo do piso da meta. E a Emenda Constitucional 143 cria gatilhos, se a dívida pública subir em relação ao PIB, que incluem corte de 30% no custeio e de 10% nas emendas parlamentares.",
         "Com os tributos, o governo espera arrecadar R$ 15,1 bilhões a mais em 2027, segundo a Agência Brasil. As principais fontes são R$ 7 bilhões com a taxação das grandes empresas de tecnologia, R$ 4 bilhões com a CSLL dos bancos, R$ 2,5 bilhões com as letras de crédito e R$ 1,5 bilhão com o Sistema S. Do lado dos gastos, a economia prevista chega a até R$ 56 bilhões com a lei complementar e a cerca de R$ 60 bilhões com a emenda constitucional.",
         "## O que vem depois",
@@ -328,11 +328,11 @@
     {
       "secao": "Crédito",
       "titulo": "Bancos passam a olhar o rotativo do cliente em outras instituições antes de dar crédito no cartão",
-      "linhaFina": "Regra do Banco Central começa agora, mas o corte gradual de limite para quem entrou no rotativo em três faturas só vale a partir de julho; juros do rotativo chegaram a 445% ao ano em agosto",
-      "resumo": "Desde esta sexta, bancos e emissores de cartão têm de considerar as dívidas do cliente em todas as instituições antes de conceder crédito. A regra mais dura vem em julho: quem financiar três faturas no rotativo em seis meses não terá aumento de limite e verá o limite cair aos poucos.",
-      "porQueImporta": "Traduzindo: o banco agora enxerga se você está pendurado no rotativo de outro cartão, e isso pesa na hora de dar crédito. É fato que nada muda automaticamente em janeiro; o corte de limite para quem vive no rotativo começa em julho e acaba quando o cliente paga seis faturas inteiras seguidas. O que está em jogo é o bolso de cerca de 40 milhões de brasileiros com dívida no rotativo, com juros que chegaram a 445% ao ano em agosto.",
+      "linhaFina": "Regra do Banco Central começa agora, mas a redução gradual de limite para quem entrou no rotativo em três faturas só vale a partir de julho; juros do rotativo chegaram a 445% ao ano em agosto",
+      "resumo": "Desde esta sexta, bancos e emissores de cartão têm de considerar as dívidas do cliente em todas as instituições antes de conceder crédito. A restrição ao limite vem em julho: quem financiar três faturas no rotativo em seis meses não terá aumento de limite e verá o limite cair aos poucos.",
+      "porQueImporta": "O banco passa a enxergar se o cliente tem dívida no rotativo de outro cartão, e isso pesa na decisão de dar crédito. Nada muda automaticamente em janeiro. A restrição começa em julho, para quem financiar três faturas em seis meses, e termina quando o cliente paga seis faturas inteiras seguidas ou quita todo o rotativo. São cerca de 40 milhões de brasileiros com dívida nessa linha, cujos juros chegaram a 445% ao ano em agosto.",
       "texto": [
-        "Bancos e instituições de pagamento passaram a ser obrigados, nesta sexta-feira (1º), a avaliar as dívidas do cliente em todo o sistema financeiro antes de conceder crédito. Isso inclui o rotativo de outros cartões. A regra mais dura, o corte gradual de limite, só começa em julho.",
+        "Bancos e instituições de pagamento passaram a ser obrigados, nesta sexta-feira (1º), a avaliar as dívidas do cliente em todo o sistema financeiro antes de conceder crédito. Isso inclui o rotativo de outros cartões. A restrição ao limite do cartão só começa em julho.",
         "A mudança é parte do pacote do Conselho Monetário Nacional (CMN) e do Banco Central contra o superendividamento, anunciado em 25 de novembro, segundo a Agência Brasil. Para consultar a situação do cliente, as instituições podem usar o Sistema de Informações de Crédito (SCR), do Banco Central, o Open Finance, sistema de compartilhamento de dados autorizado pelo cliente, e outras bases de acesso legal.",
         "A Agência Brasil ressalta que a regra de janeiro não reduz limites automaticamente e que um único atraso não autoriza o corte. O título que circulou na imprensa, de novas regras do cartão a partir de janeiro, vale para essa etapa de análise; as restrições vêm depois.",
         "## O que muda em julho",
@@ -414,10 +414,10 @@
       "secao": "Orçamento",
       "titulo": "Lula veta na LDO a blindagem de Congresso e Judiciário contra cortes e tira de não reeleitos o poder sobre emendas",
       "linhaFina": "Lei sancionada na véspera do Ano-Novo mantém meta de superávit de R$ 73,2 bilhões; veto atinge 111 deputados e 18 senadores que não voltam em fevereiro, e o Congresso pode derrubá-lo depois do recesso",
-      "resumo": "O presidente Lula sancionou a Lei de Diretrizes Orçamentárias de 2027 com vetos. Ele derrubou a regra que livrava Legislativo e Judiciário de bloqueios de verba e proibiu que parlamentares não reeleitos indiquem emendas. O Congresso pode rever os vetos a partir de fevereiro.",
-      "porQueImporta": "Traduzindo: o Planalto decidiu que, se faltar dinheiro, o corte pode alcançar também o Congresso e o Judiciário, e que quem perdeu a eleição não decide mais para onde vai a emenda. É fato que os vetos já valem; é dúvida se sobrevivem, porque o Congresso pode derrubá-los com 257 deputados e 41 senadores. O que está em jogo é quem paga a conta do ajuste e quem controla cerca de 68,7 bilhões de reais em emendas neste ano.",
+      "resumo": "O presidente Lula sancionou a Lei de Diretrizes Orçamentárias de 2027 com vetos. Ele derrubou a regra que livrava Legislativo e Judiciário de bloqueios de verba e vetou que parlamentares não reeleitos mantenham o controle das emendas depois do fim do mandato. O Congresso pode rever os vetos a partir de fevereiro.",
+      "porQueImporta": "Com o veto, se faltar dinheiro, o bloqueio de verbas pode alcançar também o Congresso, o Judiciário, o Ministério Público e a Defensoria, e não só os ministérios. Outro veto tira de quem perdeu a eleição o controle sobre as emendas que indicou. As duas decisões já valem, mas podem cair: o Congresso derruba vetos com 257 deputados e 41 senadores. Em jogo estão a divisão do ajuste entre os Poderes e cerca de 68,7 bilhões de reais em emendas.",
       "texto": [
-        "O presidente Luiz Inácio Lula da Silva vetou a regra da Lei de Diretrizes Orçamentárias de 2027 que livrava Legislativo e Judiciário de bloqueios de verba. Também proibiu que parlamentares não reeleitos indiquem emendas.",
+        "O presidente Luiz Inácio Lula da Silva vetou a regra da Lei de Diretrizes Orçamentárias de 2027 que livrava Legislativo e Judiciário de bloqueios de verba. Também vetou que parlamentares não reeleitos mantenham o controle das emendas depois do fim do mandato.",
         "A LDO, a lei que fixa as regras para montar e executar o Orçamento, foi sancionada como Lei nº 15.623 e publicada em edição extra do Diário Oficial da União na quinta-feira (31), segundo o Congresso em Foco. Os vetos já estão em vigor. O Congresso pode derrubá-los depois do recesso, em sessão conjunta ainda sem data.",
         "Os veículos divergem sobre o tamanho do corte: o Estadão, reproduzido pelo DGABC e pela Jovem Pan, conta 97 dispositivos vetados; o Congresso em Foco, 83. Segundo a CNN Brasil, o governo justificou os vetos por inconstitucionalidade ou por contrariarem o interesse público.",
         "## Cortes para todos os Poderes",
@@ -431,7 +431,7 @@
         "## Municípios, pessoal e transporte",
         "Outros vetos atingem prefeituras e o funcionalismo. O governo derrubou a dispensa de regularidade fiscal para municípios de até 65 mil habitantes receberem transferências da União, o que, segundo O Tempo, alcançaria cerca de 91% das cidades; a justificativa aponta conflito com a Lei de Responsabilidade Fiscal, segundo a Jovem Pan. Foram vetadas mudanças no cálculo dos limites de gasto com pessoal e o uso de saldos de autorizações de contratação de 2026, segundo a CNN.",
         "Foi vetado também o uso da Cide, a contribuição sobre combustíveis, para subsidiar tarifas de transporte público. Segundo O Tempo, o governo alegou que a destinação seria permanente, enquanto a LDO vale por um ano. No agronegócio, a CNN registra vetos a trechos sobre o Proagro, o Funcafé e o uso do Fundo Clima para gás natural e biometano.",
-        "Segundo o Congresso em Foco, ficaram de pé a correção do auxílio-moradia de parlamentares sem imóvel funcional, limitada à inflação, e o Fundo Partidário como despesa obrigatória, protegida de cortes.",
+        "Segundo o Congresso em Foco, foram mantidos a correção do auxílio-moradia de parlamentares sem imóvel funcional, limitada à inflação, e o Fundo Partidário como despesa obrigatória, protegida de cortes.",
         "## A meta e o Orçamento",
         "A lei mantém a meta de superávit primário, a economia antes do pagamento de juros, de R$ 73,2 bilhões para o governo central, o equivalente a 0,5% do PIB. A banda de tolerância vai de R$ 36,6 bilhões a R$ 109,8 bilhões, segundo a Agência Senado e o Congresso em Foco. Parte das despesas com precatórios, 39,4%, entra no cálculo da meta.",
         "O projeto foi enviado em abril. O Congresso aprovou a LDO e o Orçamento de 2027 em 17 de dezembro, com relatoria do senador Eduardo Gomes (PL-TO) na LDO, segundo o jornal A Crítica e a Agência Senado.",
@@ -510,12 +510,12 @@
     },
     {
       "secao": "Oposição",
-      "titulo": "PL abre 2027 com 121 deputados e 29 senadores e põe anistia e freio ao STF no topo da agenda",
+      "titulo": "PL terá 121 deputados e 29 senadores na nova legislatura e põe anistia e freio ao STF no topo da agenda",
       "linhaFina": "Maior bancada das duas Casas quer retomar o perdão aos condenados do 8 de janeiro, mas ainda não fechou posição na disputa pela presidência da Câmara; no Senado, Marinho e Tereza Cristina negociam contra Alcolumbre",
-      "resumo": "O PL começa a nova legislatura com a maior bancada da Câmara e do Senado e promete levar de volta a anistia aos condenados do 8 de janeiro. A agenda inclui mandato para ministros do STF e a redução da maioridade penal. As eleições para o comando das duas Casas são em fevereiro.",
-      "porQueImporta": "Traduzindo: a direita chega a fevereiro com a maior bancada nas duas Casas e já disse o que quer votar. É fato o tamanho da bancada; é dúvida se ela vira maioria, porque o PL ainda não decidiu se apoia Hugo Motta na Câmara e, no Senado, a soma de votos que cada candidato diz ter passa de 81. Para o leitor, o que está em jogo é se temas como anistia, limites ao Supremo e maioridade penal chegam de fato ao plenário.",
+      "resumo": "O PL terá a maior bancada da Câmara e do Senado na nova legislatura e promete levar de volta a anistia aos condenados do 8 de janeiro. A agenda inclui mandato para ministros do STF e a redução da maioridade penal. As eleições para o comando das duas Casas são em fevereiro.",
+      "porQueImporta": "A direita chega a fevereiro com a maior bancada nas duas Casas e já anunciou o que quer votar: anistia, limites ao Supremo e maioridade penal. Bancada grande, porém, não é maioria garantida. O PL ainda não decidiu se apoia Hugo Motta na Câmara, e no Senado os votos que os candidatos dizem ter somam mais de 81. Nas próximas semanas se verá se essa pauta chega de fato ao plenário.",
       "texto": [
-        "O PL começa a legislatura de 2027 com 121 deputados e 29 senadores, a maior bancada nas duas Casas. O partido põe a anistia aos condenados do 8 de janeiro no topo da agenda, mas ainda não decidiu quem apoia na eleição para a presidência da Câmara.",
+        "O PL terá 121 deputados e 29 senadores na legislatura que começa em fevereiro, a maior bancada nas duas Casas. O partido põe a anistia aos condenados do 8 de janeiro no topo da agenda, mas ainda não decidiu quem apoia na eleição para a presidência da Câmara.",
         "Os números de cadeiras aparecem na Gazeta do Povo, na Revista Oeste e na Itatiaia. Dos 121 deputados do PL, 58 são novatos. O PT terá 70 deputados e 10 senadores. Deputados e senadores eleitos tomam posse em 1º de fevereiro, quando também são eleitas as Mesas das duas Casas.",
         "## A agenda",
         "Segundo a Gazeta do Povo, o PL considera insuficiente a Lei da Dosimetria, que reduziu penas dos condenados pelos atos de 8 de janeiro em vez de extingui-las, e quer retomar a anistia. \"Só a anistia é o interesse\", disse à Gazeta o líder do partido na Câmara, Sóstenes Cavalcante (PL-RJ). Em novembro, o presidente do PL, Valdemar Costa Neto, afirmou ao Metrópoles que o partido tem poder para \"parar tudo no Senado\".",
@@ -525,10 +525,10 @@
         "Outro item é a PEC 32/2015, que reduz a maioridade penal de 18 para 16 anos para todos os crimes. Jovens de 16 e 17 anos cumpririam pena separados dos adultos. A comissão especial aprovou o texto em 8 de dezembro, por 22 votos a 7, com parecer do deputado Mendonça Filho (PL-PE), e o Colégio de Líderes adiou a votação em plenário para 2027, segundo a Oeste. \"Ainda não há uma data definida para a votação em plenário\", disse o relator à revista. A proposta precisa de 308 votos, em dois turnos, na Câmara.",
         "Pesquisa Quaest citada pela Oeste, feita de 30 de outubro a 2 de novembro com 2.004 entrevistas, aponta que 92% apoiam a redução para 16 anos; a margem de erro é de dois pontos percentuais.",
         "## A disputa na Câmara",
-        "Na Câmara, a eleição exige 257 votos, em votação secreta. Hugo Motta (Republicanos-PB), atual presidente, busca a reeleição e tem o apoio de 15 partidos, que somam 361 deputados, segundo a Itatiaia em novembro. A Gazeta do Povo descreve Motta como favorito. Paulo Martins (Novo-PR) é o candidato oficial do Novo, e Luiz Philippe de Orléans e Bragança (PL-SP) reafirmou a candidatura em 7 de dezembro e rejeita aliança com Motta, segundo a Gazeta.",
+        "Na Câmara, a votação é secreta, e para vencer no primeiro turno são necessários 257 votos, a maioria absoluta. Hugo Motta (Republicanos-PB), atual presidente, busca a reeleição e tem o apoio de 15 partidos, que somam 361 deputados, segundo a Itatiaia em novembro. A Gazeta do Povo descreve Motta como favorito. Paulo Martins (Novo-PR) é o candidato oficial do Novo, e Luiz Philippe de Orléans e Bragança (PL-SP) reafirmou a candidatura em 7 de dezembro e rejeita aliança com Motta, segundo a Gazeta.",
         "Em 2 de novembro, o deputado Zé Trovão (PL-SC) anunciou que concorreria se o PL não lançasse nome próprio. O PL fez consulta secreta a seus deputados em novembro, segundo a CNN Brasil, e Valdemar marcou nova reunião da bancada. Até esta sexta, nenhuma das fontes consultadas registrava a decisão final do partido.",
         "## A disputa no Senado",
-        "No Senado, são necessários 41 dos 81 votos. Davi Alcolumbre (União-AP) busca a recondução com apoio da federação União-PP, do PT, do MDB e do PSB, segundo o site Painel Político. Seus aliados contam de 47 a 49 votos.",
+        "No Senado, a vitória no primeiro turno exige 41 dos 81 votos. Davi Alcolumbre (União-AP) busca a recondução com apoio da federação União-PP, do PT, do MDB e do PSB, segundo o site Painel Político. Seus aliados contam de 47 a 49 votos.",
         "Rogério Marinho tem o apoio do PL e do Novo. Segundo fonte anônima ouvida pela Oeste em 10 de dezembro, ele tinha 38 votos declarados. A senadora Tereza Cristina (PP-MS) se apresenta como terceira via, e os dois negociam um acordo em que um deles desistiria, segundo a Oeste. As somas que cada lado anuncia passam de 81 votos.",
         "## Quem sai do Senado",
         "O Senado terá 54 eleitos, 40 deles estreantes. Dos 32 senadores que tentaram a reeleição, 14 venceram, segundo a Gazeta. Deixam a Casa nomes como Randolfe Rodrigues (AP), líder do governo, Renan Calheiros (AL), no Senado desde 1995, Esperidião Amin (SC) e Ciro Nogueira (PI), presidente do PP.",
@@ -611,8 +611,8 @@
       "secao": "Distrito Federal",
       "titulo": "Celina exonera os comissionados do GDF no 1º dia do ano e desliga cinco coronéis condenados pelo 8 de janeiro",
       "linhaFina": "Decreto trava 20% dos cargos que ficarem vagos; ex-cúpula da PM do DF, condenada pelo STF, perde posto e patente cinco dias antes da posse da governadora reeleita",
-      "resumo": "A governadora do Distrito Federal, Celina Leão, exonerou os ocupantes de cargos comissionados do governo e bloqueou 20% dos cargos que ficarem vagos. No mesmo Diário Oficial, oficializou o desligamento de cinco coronéis da PM condenados pelo STF por omissão no 8 de janeiro.",
-      "porQueImporta": "Traduzindo: Celina começa o mandato novo desmontando a equipe para remontá-la e, segundo a coluna Grande Angular, do Metrópoles, manteve a data por causa da economia apontada num levantamento interno. É fato o decreto e o travamento de 20% das vagas; não se sabe ainda quantos cargos serão de fato cortados, porque o texto não traz números nem prazo. No caso dos coronéis, ela cumpre decisão do STF. Para o morador do DF, o teste é se saúde e segurança seguem funcionando na troca.",
+      "resumo": "A governadora do Distrito Federal, Celina Leão, exonerou os ocupantes de cargos comissionados do governo, com exceções previstas no decreto, e bloqueou 20% dos cargos que ficarem vagos. No mesmo Diário Oficial, oficializou o desligamento de cinco coronéis da PM condenados pelo STF por omissão no 8 de janeiro.",
+      "porQueImporta": "Celina começa o mandato novo desmontando a equipe para remontá-la, com exceções previstas no decreto. Segundo a coluna Grande Angular, do Metrópoles, ela manteve a data por causa da economia apontada num levantamento interno. O texto, porém, não diz quantos cargos serão cortados nem em que prazo. No caso dos coronéis, ela cumpre decisão do STF. Para o morador do DF, o teste é se saúde e segurança seguem funcionando durante a troca.",
       "texto": [
         "A governadora do Distrito Federal, Celina Leão (PP), exonerou nesta sexta-feira (1º) os ocupantes de cargos políticos e comissionados do governo. Ela também bloqueou 20% das vagas que ficarem abertas.",
         "No mesmo Diário Oficial do Distrito Federal, ela oficializou o desligamento de cinco coronéis da reserva da Polícia Militar, ex-integrantes da cúpula da corporação condenados pelo Supremo Tribunal Federal por omissão nos atos de 8 de janeiro de 2023.",
@@ -662,10 +662,10 @@
     },
     {
       "secao": "STF",
-      "titulo": "Associação de prefeitos pede ao STF que chefes de facção e delatores possam receber o indulto de Natal",
+      "titulo": "Associação de prefeitos pede ao STF que presos apontados como chefes de facção e delatores possam receber o indulto de Natal",
       "linhaFina": "Entidade quer derrubar três vedações do decreto de Lula, mas não contesta a exclusão dos condenados do 8 de janeiro; até esta sexta, não havia decisão",
       "resumo": "A Associação Nacional dos Prefeitos e Vice-Prefeitos pediu ao Supremo que derrube três restrições do indulto de Natal assinado por Lula. Uma delas impede o perdão a presos apontados como chefes de facção. A entidade diz defender a presunção de inocência e prefeitos condenados que fizeram delação.",
-      "porQueImporta": "Traduzindo: uma entidade de prefeitos foi ao Supremo para abrir o indulto de Natal a quem o governo tinha deixado de fora, inclusive presos apontados como líderes de facção. O fato é o pedido; ainda não há decisão nem relator conhecido. O que está em jogo para o leitor é até onde vai o perdão presidencial num país que aprovou a Lei Antifacção em março.",
+      "porQueImporta": "Uma entidade de prefeitos foi ao Supremo para abrir o indulto de Natal a grupos que o governo deixou de fora, entre eles presos apontados como chefes de facção e condenados que fizeram delação. Por enquanto, é só um pedido: não há decisão nem relator conhecido, e o indulto vale como foi publicado. A discussão mede até onde vai o perdão presidencial num país que aprovou a Lei Antifacção em março.",
       "texto": [
         "A Associação Nacional dos Prefeitos e Vice-Prefeitos (ANPV) pediu ao Supremo Tribunal Federal que derrube três restrições do indulto de Natal de 2026. Uma delas impede o perdão a presos apontados como chefes de facções criminosas.",
         "O pedido é datado de quarta-feira (30) e pede que a presidência do STF suspenda os trechos durante o recesso, segundo a Gazeta do Povo e o Jornal Razão, de Santa Catarina. Nenhum dos dois informa o número da ação nem o ministro relator. Até sexta-feira (1º), não havia decisão, e as restrições continuavam em vigor.",
@@ -717,10 +717,10 @@
   "mundo": [
     {
       "secao": "Cuba",
-      "titulo": "Trump diz que os Castros \"vão sair\" de Cuba, e Raúl, aos 95 anos, responde que a ilha vencerá \"todos os obstáculos\"",
+      "titulo": "Trump diz que os Castros \"vão sair\" de Cuba; em mensagem de Ano-Novo, Raúl, aos 95 anos, afirma que a ilha vencerá \"todos os obstáculos\"",
       "linhaFina": "Presidente americano não descarta tropas em terra e assina memorando que manda aplicar lei anticomunista de 1954; milhares de americanos seguem retidos na ilha",
       "resumo": "Donald Trump disse esperar que a família Castro deixe Cuba e afirmou que todas as opções estão abertas. Raúl Castro se manifestou pela primeira vez desde o bombardeio americano de segunda-feira e disse que o país vai superar os obstáculos. Trump também mandou aplicar uma lei anticomunista de 1954.",
-      "porQueImporta": "Traduzindo: quatro dias depois do primeiro ataque americano a Cuba desde 1961, Washington fala abertamente em ver os Castros fora do poder, e Havana responde com resistência. É fato o que cada lado disse; é dúvida se haverá novos ataques, porque Trump não descarta tropas e a inteligência americana, segundo a CNN, não vê sinal de colapso do regime. Enquanto isso, milhares de americanos seguem retidos na ilha, à espera da volta dos voos.",
+      "porQueImporta": "Quatro dias depois do primeiro ataque americano a Cuba desde 1961, Washington fala abertamente em ver os Castros fora do poder, e Havana promete resistência. Trump não descarta tropas em terra, mas a inteligência americana, segundo a CNN, não vê sinal de colapso do regime. No meio disso estão milhares de americanos retidos na ilha, à espera da volta dos voos comerciais, prevista para este sábado.",
       "texto": [
         "O presidente dos Estados Unidos, Donald Trump, disse esperar que a família Castro deixe Cuba. Sobre tropas em terra, afirmou que \"todas as opções estão abertas\". Raúl Castro respondeu que a ilha vai superar \"todos os obstáculos\".",
         "As falas vieram na noite de quinta-feira (31), quatro dias depois do bombardeio americano ao porto de Havana. Trump falou a jornalistas antes da festa de Ano-Novo em Mar-a-Lago, sua residência na Flórida. Segundo o jornal britânico The Telegraph, ele disse acreditar que os Castros vão sair; segundo a CNN, referia-se a Raúl, a um neto e a um bisneto.",
@@ -788,7 +788,7 @@
       "titulo": "China promete \"medidas decisivas\" contra lei sancionada por Trump que barra carros chineses nos EUA",
       "linhaFina": "Lei aprovada por 405 votos a 7 na Câmara proíbe veículos e tecnologia ligados a China, Rússia, Irã e Coreia do Norte; Pequim não disse quando nem como vai reagir",
       "resumo": "A China prometeu retaliar a lei americana que proíbe a venda de carros chineses nos Estados Unidos. Sancionada por Trump na quarta-feira, a lei vale até o fim de 2041 e pode ser prorrogada. O Ministério do Comércio chinês disse que vai anunciar as medidas no momento oportuno.",
-      "porQueImporta": "Traduzindo: os EUA fecharam a porta para os carros chineses até o fim de 2041, com possibilidade de prorrogação, e Pequim avisa que vai responder, sem dizer como. É fato a lei e a ameaça; é dúvida o tamanho da retaliação e se ela abala a trégua comercial entre os dois países. O que está em jogo é a relação entre as duas maiores economias do mundo, que vinham de mais de um ano de trégua comercial e quatro encontros entre Trump e Xi em 2026.",
+      "porQueImporta": "Os Estados Unidos fecharam a porta para os carros chineses até o fim de 2041, com possibilidade de prorrogação, e Pequim avisa que vai responder, sem dizer como. O tamanho da retaliação é a grande incógnita. Em jogo está a relação entre as duas maiores economias do mundo, que vinham de mais de um ano de trégua comercial e de quatro encontros entre Trump e Xi Jinping em 2026.",
       "texto": [
         "A China prometeu \"medidas decisivas\" contra a lei americana que proíbe a venda de carros chineses nos Estados Unidos. O governo chinês não informou quando nem como vai reagir.",
         "A promessa foi feita por um porta-voz do Ministério do Comércio, sem nome divulgado, segundo a agência Reuters, reproduzida pela CNN Brasil. Ele disse que a China se opõe firmemente à lei e que as medidas serão anunciadas em tempo oportuno. O ministério chamou o texto de \"exemplo quintessencial de unilateralismo e protecionismo\" e afirmou que ele viola princípios da Organização Mundial do Comércio, segundo a RFI e a agência AFP, reproduzida pela Jovem Pan.",
@@ -796,7 +796,7 @@
         "## O que diz a lei",
         "A Lei de Segurança de Veículos Conectados de 2026 foi sancionada por Trump na quarta-feira (30), segundo a Crusoé e a Reuters. Ela proíbe a importação, a fabricação e a venda de veículos ligados a China, Rússia, Irã e Coreia do Norte, e também das tecnologias desses países usadas em carros, segundo a RFI e a Jovem Pan.",
         "As empresas desses países ficam impedidas de fabricar nos EUA, inclusive por meio de subsidiárias. O critério é a participação acionária: acima de 25% até o fim de 2029 e acima de 20% a partir de 2030, segundo a Crusoé.",
-        "Pelo cronograma descrito pela Crusoé, a proibição vale para veículos desde 1º de janeiro de 2027, para software a partir dos modelos de 2027 e para componentes físicos de conectividade a partir de 2030. O texto legal prevê término em 30 de dezembro de 2041, mas o Departamento de Comércio pode prorrogar a proibição por períodos de cinco anos, após consulta pública. A Reuters descreve a vigência como até 2042. Para caminhões pesados e ônibus, a regra vale até 2032, segundo a CNN Brasil.",
+        "Pelo cronograma descrito pela Crusoé, a proibição vale para veículos desde 1º de janeiro de 2027, para software a partir dos modelos de 2027 e para componentes físicos de conectividade a partir de 2030. O texto legal prevê término em 30 de dezembro de 2041, mas o Departamento de Comércio pode prorrogar a proibição por períodos de cinco anos, após consulta pública. A Reuters descreve a vigência como até 2042.",
         "A Mercedes-Benz ficou isenta, segundo a Reuters; o site americano MotorBiscuit inclui também a Volvo.",
         "## Como foi aprovada",
         "A Câmara dos Representantes aprovou o projeto em votação simbólica em 9 de dezembro. O Senado aprovou por consentimento unânime, com emenda, em 16 de dezembro, e a Câmara confirmou a versão final por 405 votos a 7 no dia seguinte, segundo os registros do Congresso reunidos pela Wikipedia e o MotorBiscuit. Os autores são o deputado republicano John Moolenaar, de Michigan, e os senadores Bernie Moreno, republicano de Ohio, e Elissa Slotkin, democrata de Michigan.",
@@ -850,7 +850,7 @@
         "casas": 1,
         "dados": [
           {
-            "rotulo": "Total de veículos",
+            "rotulo": "Total de veículos (mais de 10 milhões)",
             "valor": 10.0,
             "destaque": true
           },
@@ -871,10 +871,10 @@
     },
     {
       "secao": "Ucrânia",
-      "titulo": "Trégua de Ano-Novo tem seis civis mortos na Ucrânia, e Kiev e Moscou trocam acusações de quase 10 mil violações",
+      "titulo": "Ucrânia relata seis civis mortos na trégua de Ano-Novo, e Kiev e Moscou trocam acusações de quase 10 mil violações",
       "linhaFina": "Ucrânia acusa a Rússia de 5.726 violações; Moscou aponta 4.007 do outro lado. Zelensky promete caças suecos em fevereiro e negocia 100 F-16 com os EUA",
       "resumo": "A segunda trégua de 48 horas mediada pelos EUA não impediu mortes. A Ucrânia diz que seis civis foram mortos, entre eles um jovem de 16 anos, e acusa a Rússia de quase 6 mil violações. Moscou acusa Kiev de 4 mil. Uma terceira trégua está prevista para o Natal ortodoxo.",
-      "porQueImporta": "Traduzindo: a pausa de Ano-Novo reduziu os ataques longe da frente, mas não parou a guerra, e cada lado conta as violações do outro. É fato que houve mortes; não há número independente de violações, só as contas de Kiev e de Moscou. O que está em jogo é se essas tréguas curtas, negociadas pela Casa Branca, viram um cessar-fogo de verdade. O próximo teste é a terceira trégua, prevista para o Natal ortodoxo.",
+      "porQueImporta": "A pausa de Ano-Novo reduziu os ataques longe da frente, mas não parou a guerra. As quase 10 mil violações são a soma das acusações de cada lado, sem contagem independente, e a própria conta russa não fecha. O que se discute é se essas tréguas curtas, negociadas pela Casa Branca, podem virar um cessar-fogo de verdade. O próximo teste é a terceira trégua, prevista para o Natal ortodoxo.",
       "texto": [
         "A Ucrânia informou que seis civis foram mortos e 15 ficaram feridos durante a trégua de Ano-Novo com a Rússia. Kiev acusa Moscou de 5.726 violações; a Rússia acusa a Ucrânia de 4.007.",
         "Somadas, as acusações dos dois lados chegam a 9.733, o que a Gazeta do Povo, com a agência EFE, resumiu como quase 10 mil violações. Não há contagem independente.",
@@ -955,9 +955,9 @@
     {
       "secao": "Reino Unido",
       "titulo": "Reino Unido proíbe para sempre a venda de cigarros a quem nasceu a partir de 2009",
-      "linhaFina": "Lei que entrou em vigor nesta sexta não proíbe fumar nem inclui os vapes; loja que vender ao público barrado paga multa de 200 libras, e partido de Nigel Farage promete revogar a regra",
+      "linhaFina": "Lei que entrou em vigor nesta sexta não proíbe fumar nem inclui os vapes; na Inglaterra e no País de Gales, loja que vender ao público barrado paga multa de 200 libras, e partido de Nigel Farage promete revogar a regra",
       "resumo": "Desde esta sexta, é crime vender cigarros e outros produtos de tabaco no Reino Unido a quem nasceu a partir de 1º de janeiro de 2009. A data de corte é fixa, e a idade mínima sobe um ano a cada ano. O governo fala em geração livre do fumo; críticos preveem mercado ilegal.",
-      "porQueImporta": "Traduzindo: quem nasceu de 2009 em diante nunca poderá comprar cigarro legalmente no Reino Unido, mesmo adulto. É fato que a regra já vale e que fumar continua permitido; é dúvida se vai funcionar ou empurrar a venda para o mercado ilegal, como dizem os críticos. A Nova Zelândia aprovou algo parecido e revogou antes de começar. As regras sobre publicidade e sabores dos vapes entram em vigor aos poucos até 2029.",
+      "porQueImporta": "Quem nasceu de 2009 em diante nunca poderá comprar cigarro legalmente no Reino Unido, mesmo depois de adulto. Fumar continua permitido, e os vapes ficam fora da regra geracional. O governo aposta numa geração sem fumo; os críticos preveem mercado ilegal. A Nova Zelândia aprovou algo parecido e revogou antes de entrar em vigor, e as regras sobre publicidade e sabores dos vapes entram aos poucos até 2029.",
       "texto": [
         "O Reino Unido começou a aplicar nesta sexta-feira (1º) a proibição de vender cigarros a quem nasceu em 1º de janeiro de 2009 ou depois. A regra vale também para outros produtos de tabaco, por toda a vida dessas pessoas.",
         "A data de corte é fixa, e por isso a idade mínima para comprar sobe um ano a cada ano. Fumar não é proibido. Quem nasceu em 31 de dezembro de 2008 poderá comprar cigarros a vida inteira, segundo a agência Reuters, reproduzida pelo InfoMoney.",
@@ -1008,7 +1008,7 @@
   "tecnologia": [
     {
       "secao": "Games e tarifas",
-      "titulo": "Sony processa o governo dos EUA para reaver o resto do dinheiro das tarifas derrubadas pela Suprema Corte",
+      "titulo": "Sony processa o governo dos EUA para garantir o reembolso integral das tarifas derrubadas pela Suprema Corte",
       "linhaFina": "Dona do PlayStation já tem estimativa de US$ 508 milhões de reembolso e cobra o restante; dias antes, juiz decidiu que ela não precisa repassar nada a quem pagou mais caro pelo PS5",
       "resumo": "A Sony entrou na Justiça americana para receber de volta, com juros, as tarifas de importação que pagou e que a Suprema Corte dos EUA declarou ilegais. Nos Estados Unidos, o PS5 subiu 150 dólares desde 2025.",
       "texto": [
@@ -1065,13 +1065,13 @@
   "marketing": [
     {
       "secao": "Negócio de bolão",
-      "titulo": "\"Rei do Bolão\", que vende cotas pelo WhatsApp e pelo YouTube, está entre os sete ganhadores da Mega da Virada",
+      "titulo": "\"Rei do Bolão\", que vende cotas pelo WhatsApp e divulga no YouTube, está entre os sete ganhadores da Mega da Virada",
       "linhaFina": "Dono de lotérica em Fortaleza montou operação de R$ 60 milhões para a Virada; é o terceiro prêmio principal dele em cerca de sete meses",
       "resumo": "O lotérico Alessandro Montenegro, de Fortaleza, conhecido como Rei do Bolão, teve um dos sete bilhetes premiados da Mega da Virada. O bolão de 100 cotas leva mais de 130 milhões de reais. Ele vende pela internet e usa as redes para mostrar bilhetes premiados.",
       "texto": [
         "O lotérico Alessandro Montenegro, dono da Loteria Aldeota, em Fortaleza, conhecido como \"Rei do Bolão\", teve um dos sete bilhetes premiados da Mega da Virada. O bolão de 100 cotas leva R$ 130,6 milhões, somando sena, quina e quadra, segundo o InfoMoney e a Jovem Pan.",
         "Cada participante pagou R$ 1.621 por cota e recebe cerca de R$ 1,3 milhão. Montenegro ficou com uma cota. Para a Virada, ele montou uma operação de R$ 60 milhões, com jogos de 9 a 20 dezenas, e publicou o bilhete premiado nas redes logo depois do sorteio, segundo o InfoMoney. É o terceiro prêmio principal dele em cerca de sete meses, depois de maio e agosto de 2026.",
-        "O negócio é movido a marketing digital. Segundo perfil publicado pelo InfoMoney em outubro, a lotérica faturou R$ 57 milhões em 2025, vende mais de 70 mil cotas por mês e tem cerca de 50 mil clientes ativos, 85% deles de fora de Fortaleza. As vendas são feitas por WhatsApp, redes sociais e site. O canal no YouTube, criado em 2020, tem quase 130 mil inscritos.",
+        "A divulgação e as vendas usam principalmente canais digitais. Segundo perfil publicado pelo InfoMoney em outubro, a lotérica faturou R$ 57 milhões em 2025, vende mais de 70 mil cotas por mês e tem cerca de 50 mil clientes ativos, 85% deles de fora de Fortaleza. As vendas são feitas por WhatsApp, redes sociais e site. O canal no YouTube, criado em 2020, tem quase 130 mil inscritos.",
         "Montenegro grava vídeos no celular e mostra os bilhetes premiados para ganhar a confiança dos clientes. \"Uma lotérica fica famosa por registrar apostas premiadas\", disse ao InfoMoney, que também registra a ressalva feita por ele: \"não tem nenhum jogo com garantia\". A lotérica pode cobrar taxa de serviço de até 35% nos bolões."
       ],
       "fontes": [
@@ -1157,7 +1157,7 @@
       "Decisão monocrática. É a decisão tomada por um único ministro, em geral uma liminar, decisão provisória e urgente. Ela vale até ser confirmada ou derrubada pelos colegas, no chamado referendo.",
       "Turmas e plenário. O STF tem 11 ministros. O plenário reúne todos; as duas Turmas têm cinco ministros cada e julgam boa parte dos processos. O presidente do tribunal não integra as Turmas.",
       "Pedido de vista. É quando um ministro pede mais tempo para analisar um caso e suspende o julgamento. Foi o que André Mendonça fez, em 22 de dezembro, na questão de ordem de Gilmar Mendes.",
-      "Emenda regimental. O regimento interno é a lei interna do tribunal. Ele é mudado pelos próprios ministros, em sessão administrativa, sem passar pelo Congresso. As propostas de Fachin e de Fux seguem esse caminho."
+      "Emenda regimental. O regimento interno estabelece as regras de funcionamento do tribunal. Ele é mudado pelos próprios ministros, em sessão administrativa, sem passar pelo Congresso. As propostas de Fachin e de Fux seguem esse caminho."
     ],
     "fontes": [
       {
