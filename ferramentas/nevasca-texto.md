@@ -120,6 +120,10 @@ Valem para todos os textos do jornal (matérias, títulos, linhas finas, resumos
 
 A Nevasca não publica notícias da tradição católica romana (papa, Vaticano, Cúria, missas, documentos da Igreja Católica), em nenhuma seção, breves incluídas. A exceção é a notícia que interfira de fato no contexto reformado ou evangélico: um ataque, uma citação ou um fato com relação direta com ele. Na dúvida, deixe de fora e avise o Junior.
 
+## 11-A. Quadro "Não entendeu a matéria? A Nevasca explica" sem molde (Junior, 01/01/2027)
+
+Os quadros do campo `porQueImporta` de uma mesma edição não podem repetir a mesma fórmula. Não abra todos com "Traduzindo:" (no máximo um por edição, se couber) e não use em série o molde "É fato que... é dúvida se... O que está em jogo...". Cada quadro vai direto ao que muda e para quem, com estrutura própria: às vezes começa pelo efeito no bolso, às vezes pelo que falta decidir, às vezes pelo contexto. Continua valendo: só fatos que estão na matéria, separar fato de dúvida, 60 a 90 palavras, sem ligação forçada com o Brasil ou com Tupã. O revisor independente deve apontar repetição de fórmula entre os quadros.
+
 ## 12. Links do podcast nos posts (Junior, 25/12/2026)
 
 Todo post do podcast, no X e no WhatsApp, leva os três links, cada um numa linha com o rótulo: "Spotify: https://open.spotify.com/show/6P4XdGoHyP2Goz3Q7Z1JPL", "YouTube: https://www.youtube.com/@anevascajornal" e "Amazon Music: https://music.amazon.com.br/podcasts/1b37fe37-1554-483f-af5d-a11604e3870d/nevasca-em-10-minutos". Nunca use link de playlist do YouTube. No X, conte os três links no tamanho real; se passar de 280, encurte o texto, nunca os links.
