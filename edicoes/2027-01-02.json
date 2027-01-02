@@ -113,11 +113,11 @@
     },
     "imagem": {
       "arquivo": "img/ed-2027-01-02/manchete.jpg",
-      "legenda": "Plenário do Supremo Tribunal Federal, em Brasília, em foto de arquivo.",
-      "credito": "STF/Wikimedia Commons",
-      "origem": "https://commons.wikimedia.org/wiki/File:STF_Plenario.jpg",
-      "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "rotuloLicenca": "CC BY-SA 3.0"
+      "legenda": "O ministro Luiz Fux no plenário do STF, em 20 de novembro de 2012, durante o julgamento da Ação Penal 470, em foto de arquivo.",
+      "credito": "Agência Brasil/Wikimedia Commons",
+      "origem": "https://commons.wikimedia.org/wiki/File:Luiz_Fux-2012.jpg",
+      "licenca": "https://creativecommons.org/licenses/by/3.0/br/",
+      "rotuloLicenca": "CC BY 3.0 BR"
     }
   },
   "editorial": {
@@ -412,14 +412,6 @@
           "nome": "InfoMoney (O Globo)",
           "url": "https://www.infomoney.com.br/?p=3594670"
         }
-      },
-      "imagem": {
-        "arquivo": "img/ed-2027-01-02/destaque-3.jpg",
-        "legenda": "Fachada do edifício-sede do Banco Central do Brasil, em Brasília, em foto de arquivo.",
-        "credito": "Leonardo Sá/Agência Senado",
-        "origem": "https://commons.wikimedia.org/wiki/File:Imagens_de_Bras%C3%ADlia_Banco_Central_do_Brasil_(52781202542).jpg",
-        "licenca": "https://creativecommons.org/licenses/by/2.0/",
-        "rotuloLicenca": "CC BY 2.0"
       }
     }
   ],
@@ -515,11 +507,11 @@
       },
       "imagem": {
         "arquivo": "img/ed-2027-01-02/politica-1.jpg",
-        "legenda": "Sessão conjunta do Congresso Nacional que aprovou o Orçamento de 2026, em foto de arquivo de 19 de dezembro de 2025.",
-        "credito": "Carlos Moura/Agência Senado",
-        "origem": "https://www12.senado.leg.br/noticias/materias/2025/12/19/congresso-aprova-orcamento-de-r-6-5-trilhoes-e-r-61-bilhoes-em-emendas",
-        "licenca": "https://www12.senado.leg.br/assessoria-de-imprensa/politica-de-uso",
-        "rotuloLicenca": "Reprodução autorizada com crédito"
+        "legenda": "Plenário do Congresso Nacional durante sessão de análise de veto, em 2025, em foto de arquivo.",
+        "credito": "Andressa Anholete/Agência Senado",
+        "origem": "https://commons.wikimedia.org/wiki/File:Plen%C3%A1rio_do_Congresso_-_55284808151.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
       }
     },
     {
@@ -614,11 +606,11 @@
       },
       "imagem": {
         "arquivo": "img/ed-2027-01-02/politica-2.jpg",
-        "legenda": "Rogério Marinho na bancada do Senado durante sessão deliberativa extraordinária, em foto de arquivo.",
-        "credito": "Edilson Rodrigues/Agência Senado",
-        "origem": "https://www.flickr.com/photos/agenciasenado/55461776963/",
-        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "rotuloLicenca": "CC BY-SA 4.0"
+        "legenda": "O senador Rogério Marinho (PL-RN), em 5 de abril de 2023, em foto de arquivo.",
+        "credito": "Agência Senado",
+        "origem": "https://commons.wikimedia.org/wiki/File:Senador_Rogerio_Marinho_(PL-RN)_(52795763830).jpg",
+        "licenca": "https://creativecommons.org/licenses/by/2.0/",
+        "rotuloLicenca": "CC BY 2.0"
       }
     },
     {
@@ -672,7 +664,15 @@
           "nome": "NC News",
           "url": "https://ncnews.com.br/2026/12/20/celina-leao-confirma-decretao-em-1o-de-janeiro-mas-poupa-servidores-da-saude-e-da-seguranca-publica-no-df/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2027-01-02/politica-3.jpg",
+        "legenda": "Celina Leão após a posse como governadora do Distrito Federal, em 30 de março de 2026, em foto de arquivo.",
+        "credito": "Yhenrigames/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:Celina_Leao_Posse_2026.jpg",
+        "licenca": "https://creativecommons.org/licenses/by/4.0/",
+        "rotuloLicenca": "CC BY 4.0"
+      }
     },
     {
       "secao": "STF",
@@ -723,8 +723,11 @@
       ],
       "imagem": {
         "arquivo": "img/ed-2027-01-02/politica-4.jpg",
-        "legenda": "A escultura A Justiça diante do prédio do Supremo Tribunal Federal, em Brasília, em foto de arquivo.",
-        "credito": "Gustavo Moreno/STF"
+        "legenda": "A sede do Supremo Tribunal Federal e a escultura A Justiça, em Brasília, em foto de arquivo de 2005.",
+        "credito": "Mariordo/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:STF_A_Justi%C3%A7a_escultura_BSB_08_2005_22.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
       }
     }
   ],
@@ -792,9 +795,10 @@
       ],
       "imagem": {
         "arquivo": "img/ed-2027-01-02/mundo-1.jpg",
-        "legenda": "Donald Trump fala com jornalistas na Casa Branca, em foto de arquivo.",
-        "credito": "Official White House Photo",
-        "origem": "https://anevasca.com.br/img/ed-2026-12-13/mundo-1.jpg"
+        "legenda": "Retrato oficial de Donald Trump, de 2025, em foto de arquivo.",
+        "credito": "Casa Branca/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "rotuloLicenca": "Domínio público"
       }
     },
     {
@@ -881,6 +885,14 @@
           "nome": "Euronews (dados da associação das montadoras chinesas)",
           "url": "https://www.euronews.com/2026/12/10/china-annual-vehicle-exports-top-10-million-for-first-time"
         }
+      },
+      "imagem": {
+        "arquivo": "img/ed-2027-01-02/mundo-2.jpg",
+        "legenda": "Um BYD Seagull, carro elétrico chinês, em Shenzhen, na China; imagem ilustrativa.",
+        "credito": "Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:2023_BYD_Seagull_(front).jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
       }
     },
     {
@@ -1049,7 +1061,15 @@
           "nome": "Fortune",
           "url": "https://fortune.com/2026/12/21/sony-500-million-tariff-refunds-lawsuit-none-to-playstation-ps5-customers"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2027-01-02/tecnologia-1.jpg",
+        "legenda": "Console PlayStation 5; imagem ilustrativa.",
+        "credito": "RyGuy222/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:Playstation_5.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
     }
   ],
   "negocios": [
@@ -1073,7 +1093,15 @@
           "nome": "Revista Oeste",
           "url": "https://revistaoeste.com/agronegocio/brf-pede-aval-para-comprar-duas-fabricas-da-cargill/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2027-01-02/negocios-1.jpg",
+        "legenda": "Recebimento de ração num silo vertical em propriedade rural; imagem ilustrativa, sem relação com BRF ou Cargill.",
+        "credito": "J0s3l1t0/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:Recebimento_de_ra%C3%A7%C3%A3o_em_silo_vertical.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
     }
   ],
   "marketing": [
@@ -1101,7 +1129,15 @@
           "nome": "InfoMoney",
           "url": "https://www.infomoney.com.br/minhas-financas/rei-do-bolao-o-homem-que-transformou-bolao-da-mega-em-negocio-de-r-57-milhoes/"
         }
-      ]
+      ],
+      "imagem": {
+        "arquivo": "img/ed-2027-01-02/marketing-1.jpg",
+        "legenda": "Preenchimento de um bilhete de loteria; imagem ilustrativa, não é da Mega-Sena.",
+        "credito": "Santeri Viinamäki/Wikimedia Commons",
+        "origem": "https://commons.wikimedia.org/wiki/File:Filling_lottery_ticket_20180215.jpg",
+        "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rotuloLicenca": "CC BY-SA 4.0"
+      }
     }
   ],
   "moda": [
