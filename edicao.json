@@ -123,10 +123,24 @@
   "editorial": {
     "secao": "Editorial",
     "linhaFina": "Opinião",
-    "titulo": "[Aguardando o editorial do Junior]",
-    "resumo": "Falta o texto do editorial, que é do Junior.",
+    "titulo": "A liberdade não pode depender de um único voto",
+    "resumo": "Na véspera do Ano-Novo, o ministro Luiz Fux apresentou uma proposta de 91 páginas que pode modificar profundamente o funcionamento do Supremo Tribunal Federal. A proposta merece ser discutida com seriedade.",
     "texto": [
-      "Falta o texto do editorial do Junior. Este aviso é provisório e não vai ao ar."
+      "Na véspera do Ano-Novo, o ministro Luiz Fux apresentou uma proposta de 91 páginas que pode modificar profundamente o funcionamento do Supremo Tribunal Federal. Entre as mudanças estão a extinção das duas Turmas, a restrição das decisões monocráticas e a exigência de oito votos para aprovar ou manter determinadas medidas cautelares, como prisões, afastamentos de agentes públicos e quebras de sigilo.",
+      "A proposta merece ser discutida com seriedade. Quanto mais grave for a intervenção do Estado na liberdade de um cidadão, maior deve ser a exigência de fundamentação e consenso entre aqueles que autorizam essa intervenção.",
+      "Um dos aspectos mais interessantes da iniciativa de Fux é a distinção entre medidas que restringem direitos e aquelas que os preservam. Enquanto as primeiras exigiriam oito votos, medidas favoráveis aos investigados, como liminares em habeas corpus, seguiriam a regra da maioria de seis ministros.",
+      "Essa diferença tem fundamento. Existe uma responsabilidade especial do Estado quando decide privar alguém de sua liberdade antes de uma condenação definitiva. A presunção de inocência não pode ser tratada como uma formalidade jurídica que se abandona conforme a conveniência do momento.",
+      "Naturalmente, existem situações em que a Justiça precisa agir rapidamente. Uma medida urgente não pode aguardar indefinidamente a reunião de um colegiado. A própria proposta de Fux reconhece essa necessidade, preservando decisões individuais em circunstâncias excepcionais e estabelecendo prazos para sua apreciação pelos demais ministros.",
+      "O desafio está em impedir que a urgência se transforme numa autorização permanente para o exercício individual do poder.",
+      "Também merece atenção a proposta que impede um ministro de derrubar sozinho a decisão de outro. Quando dois integrantes da mais alta Corte do país entram em conflito por meio de decisões individuais, não são apenas suas autoridades pessoais que estão em discussão. É a segurança jurídica de todos aqueles que dependem das decisões do tribunal.",
+      "A tradição reformada oferece uma compreensão bastante realista da natureza humana. A capacidade de julgar, o conhecimento jurídico e a posição institucional não tornam ninguém imune ao erro, às preferências pessoais ou aos próprios interesses. A necessidade de distribuir responsabilidades e estabelecer mecanismos de controle nasce justamente desse reconhecimento.",
+      "Isso também vale para os ministros com os quais eventualmente concordamos.",
+      "A exigência de oito votos, evidentemente, precisa ser examinada em suas consequências práticas. É necessário avaliar se o novo quórum não dificultará excessivamente medidas legítimas de combate ao crime, assim como a extinção das Turmas precisa considerar a capacidade do plenário de absorver os processos sem comprometer a duração dos julgamentos.",
+      "São questões que devem aperfeiçoar a proposta, não servir de pretexto para abandonar a discussão.",
+      "O Supremo tem agora a oportunidade de demonstrar que é capaz de corrigir seus próprios problemas institucionais. E o Congresso não deve abandonar sua responsabilidade constitucional de discutir o funcionamento do Poder Judiciário simplesmente porque os ministros decidiram debater mudanças internas.",
+      "A Nevasca considera positiva a iniciativa de Fux, não por quem a apresenta ou por quem eventualmente será beneficiado, mas pelo princípio que ela coloca em discussão: o Estado deve encontrar mais dificuldades para restringir direitos do que para protegê-los.",
+      "A Justiça precisa ter força suficiente para punir quem viola a lei, mas também precisa oferecer garantias suficientes para proteger quem está submetido ao seu julgamento.",
+      "Afinal, a liberdade do cidadão não é uma concessão do magistrado. É um direito que o magistrado tem o dever de respeitar."
     ]
   },
   "destaques": [
