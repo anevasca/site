@@ -1002,13 +1002,12 @@
 
 // Doodle de Natal no logo: a arte natalina do logo (estrela, neve nas letras e pisca-pisca),
 // com a estrela brilhando, as luzinhas piscando e neve caindo.
-// Só aparece de 24/12/2026 a 5/1/2027, no horário de Brasília: em 6/1, Dia de Reis,
-// o logo volta sozinho ao normal, sem precisar mexer no site. Para ver fora dessas
-// datas, abra qualquer página com ?natal=1 no endereço.
+// Apareceu de 24/12/2026 a 1º/1/2027 e foi desligado a pedido do editor. Para ver a arte, abra qualquer página com ?natal=1 no endereço.
 (function(){
   var br = new Date(Date.now() - 3*3600*1000);
   var y = br.getUTCFullYear(), m = br.getUTCMonth()+1, d = br.getUTCDate();
-  var epoca = (y === 2026 && m === 12 && d >= 24) || (y === 2027 && m === 1 && d <= 5);
+  // Encerrado a pedido do editor em 1º/1/2027: o logo padrão volta com a edição de 2/1.
+  var epoca = false;
   if(!epoca && !/[?&]natal=1\b/.test(location.search)) return;
   var ARTE = "/img/natal/logo-natal-2026.webp";
   // Capa de Natal do podcast no rodapé, no mesmo período (o feed usa a mesma arte até 5/1).
